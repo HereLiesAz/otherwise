@@ -30,6 +30,7 @@
 #   desktop-package           native desktop packaging
 #   maven-package-publish     Maven/GitHub Packages/JitPack-oriented publishing
 #   node-package-publish      Node package publishing
+#   python-package-publish    Python package publishing to PyPI (trusted publishing)
 #   azp-model-release         managed model asset release
 #   azp-sign-release          release signing
 #
@@ -41,17 +42,13 @@ requested:
   - ci-validation            # kotlin, js and python tests: scripts/kotlin-check.sh, js npm test, python unittest
   - codeql-scan
   - node-package-publish     # @hereliesaz/otherwise and the two npm data packages; reuses NPM_AUTH_TOKEN
+  - python-package-publish   # otherwise-engine and its two data packages; PyPI trusted publishing
   - maven-package-publish    # com.hereliesaz:otherwise to GitHub Packages and JitPack only (no Maven Central)
   - artifact-github-release  # otherwise.skill and the zipped data
-  - azp-package-release      # pending the .azp format, see docs/AZP.md
+  - azp-package-release      # .azp format is known; see docs/AZP.md
   - azp-sign-release
 
 # If the needed capability is absent from the menu, describe the GENERAL workflow
 # to add to HereLiesAz/workflows. This is a request, not executable automation.
-new_workflow_request:
-  name: python-package-publish
-  purpose: Build a Python sdist and wheel with `python -m build` and upload them to PyPI; the package directory, index and trusted-publishing choice are inputs.
-  required_inputs: [package_dir, index_url, use_trusted_publishing]
-  required_secrets:
-    - name: PYPI_API_TOKEN
-      purpose: Authenticates to PyPI so the workflow can upload the otherwise-engine distributions (not needed if trusted publishing is configured).
+# python-package-publish was requested and is submitted in HereLiesAz/workflows (PyPI trusted publishing, no new token).
+new_workflow_request: {}

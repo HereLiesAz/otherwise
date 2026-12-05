@@ -4,7 +4,7 @@ set -u
 cd "$(dirname "$0")/../kotlin"
 log="$(mktemp)"
 for i in 1 2 3 4 5 6; do
-  if gradle --no-daemon jvmTest compileProductionExecutableKotlinJs compileKotlinWasmJs >"$log" 2>&1; then
+  if ./gradlew --no-daemon jvmTest compileProductionExecutableKotlinJs compileKotlinWasmJs >"$log" 2>&1; then
     cat "$log"; exit 0
   fi
   grep -qE 'status code (429|502|503|504)' "$log" || { cat "$log"; exit 1; }
