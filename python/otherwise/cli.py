@@ -67,14 +67,16 @@ def _rank(args, data: DataDir) -> str:
     except ValueError as e:
         raise _Fail(str(e))
     embeddings = list(parsed.get("embeddings", []))
-    if args.vectors:
+    if not args.no_vectors:
         known = {r.split("\t")[0] for r in rows}
         supplied_ids = {e.split("\t")[0] for e in embeddings}
         bundled = [l for l in data.read("vectors").splitlines()
                    if l and not l.startswith("#") and l.split("\t")[0] in known and l.split("\t")[0] not in supplied_ids]
         embeddings += bundled
-        concepts = sum(1 for r in rows if r.split("\t")[1] != "MECHANISM_BRIDGE")
-        print(f"otherwise: bundled vectors cover {len(embeddings)} of {concepts} concepts; pairs without both vectors have no cosine", file=sys.stderr)
+        concept_ids = {r.split("\t")[0] for r in rows if r.split("\t")[1] != "MECHANISM_BRIDGE"}
+        concepts = len(concept_ids)
+        if bundled:
+            print(f"otherwise: bundled vectors cover {sum(1 for e in embeddings if e.split(chr(9))[0] in concept_ids)} of {concepts} concepts; pairs without both vectors have no cosine", file=sys.stderr)
     if args.history:
         p = Path(args.history)
         history = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
@@ -113,7 +115,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
     r = sub.add_parser("rank", help='rank pairs from stdin JSON {"rows","observations","embeddings","words"}')
     r.add_argument("--library", action="store_true", help="merge the bundled library under the supplied rows")
-    r.add_argument("--vectors", action="store_true", help="use the bundled MiniLM vectors; adds a cosine distance")
+    r.add_argument("--vectors", action="store_true", help="accepted and ignored: the bundled MiniLM vectors are on by default")
+    r.add_argument("--no-vectors", action="store_true", help="turn off the bundled MiniLM vectors (no cosine distance)")
     r.add_argument("--anchors", help="comma-separated PROBLEM_TENSION ids to rank")
     r.add_argument("--swow", nargs="?", const="", default=None, metavar="DIR",
                    help="append swow_hops and swow_cost columns (DIR holds edges.tsv)")

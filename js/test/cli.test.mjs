@@ -37,13 +37,13 @@ assert.equal(lib.status, 0, lib.stderr);
 assert.ok(cols(lib.stdout).every((c) => c[0] === 'surge_then_lull' && c.length === 6));
 assert.equal(rank({ rows: [] }, ['--library', '--anchors', 'no_such_tension']).status, 1);
 
-// Bundled MiniLM vectors add a cosine distance in [0, 2]; without --vectors the column is empty.
-const plain = cols(lib.stdout);
-assert.ok(plain.every((c) => c[5] === ''));
-const vec = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--vectors']);
-assert.equal(vec.status, 0, vec.stderr);
-assert.match(vec.stderr, /bundled vectors cover \d+ of \d+ concepts/);
-assert.ok(cols(vec.stdout).every((c) => c[5] !== '' && Number(c[5]) >= 0 && Number(c[5]) <= 2));
+// Bundled MiniLM vectors are on by default and add a cosine distance in [0, 2]; --no-vectors leaves the column empty.
+assert.match(lib.stderr, /bundled vectors cover \d+ of \d+ concepts/);
+assert.ok(cols(lib.stdout).every((c) => c[5] !== '' && Number(c[5]) >= 0 && Number(c[5]) <= 2));
+const off = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--no-vectors']);
+assert.equal(off.status, 0, off.stderr);
+assert.ok(cols(off.stdout).every((c) => c[5] === ''));
+assert.equal(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--vectors']).stdout, lib.stdout);
 assert.equal(rank({ rows: [], embeddings: ['ghost\t1,0'] }, ['--library']).status, 1);
 
 // Association columns, and a positive remote weight raises novelty only where a cost exists.
@@ -51,6 +51,7 @@ const swow = cols(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull
 assert.ok(swow.every((c) => c.length === 8 && Number(c[6]) >= 1 && Number(c[7]) > 0));
 const weighted = cols(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--remote-weight', '0.25']).stdout);
 assert.ok(weighted.every((c) => c.length === 6));
+const plain = cols(lib.stdout);
 const base = new Map(plain.map((c) => [c[1], Number(c[2])]));
 assert.ok(weighted.every((c) => Number(c[2]) >= base.get(c[1]) - 1e-9 && Number(c[2]) <= base.get(c[1]) + 0.25 + 1e-9));
 assert.ok(weighted.some((c) => Number(c[2]) > base.get(c[1])));

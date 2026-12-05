@@ -20,8 +20,13 @@ def run(argv, stdin=""):
 
 
 class VectorsTest(unittest.TestCase):
-    def test_bundled_vectors_add_a_cosine_column(self):
-        code, out, err = run(["rank", "--library", "--anchors", "surge_then_lull", "--vectors"], "{}")
+    def test_no_vectors_leaves_the_cosine_column_empty(self):
+        code, out, _ = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors"], "{}")
+        self.assertEqual(0, code)
+        self.assertTrue(all(l.split("\t")[5] == "" for l in out.splitlines()))
+
+    def test_bundled_vectors_are_on_by_default(self):
+        code, out, err = run(["rank", "--library", "--anchors", "surge_then_lull"], "{}")
         self.assertEqual(0, code)
         self.assertIn("bundled vectors cover", err)
         cols = [l.split("\t") for l in out.splitlines()]

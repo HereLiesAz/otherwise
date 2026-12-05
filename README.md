@@ -1,6 +1,6 @@
 # otherwise
 
-The otherwise engine: rank structural-gap pairs between a problem and a distant domain, using a typed concept graph (tensions, domain vehicles, shared mechanisms), optional MiniLM vectors, word-association remoteness (SWOW), and provider-neutral synthesis prompts for problem solving, rhetorical reframing and creative writing. It runs locally and never calls a network service or a model. It is the source of truth for the engine; Infinite Prompts consumes it.
+The otherwise engine: rank structural-gap pairs between a problem and a distant domain, using a typed concept graph (tensions, domain vehicles, shared mechanisms), MiniLM vectors (on by default), word-association remoteness (SWOW), and provider-neutral synthesis prompts for problem solving, rhetorical reframing and creative writing. It runs locally and never calls a network service or a model. It is the source of truth for the engine; Infinite Prompts consumes it.
 
 Novelty and remoteness are evidence for a candidate analogy, not proof that it holds. A shared word is not a mechanism.
 

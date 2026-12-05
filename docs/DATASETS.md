@@ -12,6 +12,8 @@
 | `norms/norms.tsv` | wordfreq Zipf frequencies, 38,382 words | CC BY-SA 4.0; the file stays under that license | `otherwise-data` |
 | `idioms/idioms.tsv` | IdiomKB (4,002 idioms, model-written meanings) plus 12 MAGPIE idioms, with MiniLM cosines to each mechanism | IdiomKB states no license; MAGPIE CC BY 4.0 | `otherwise-data` |
 | `vectors/` | all-MiniLM-L6-v2 embeddings of the library's tensions and vehicles | Model Apache-2.0; derived | `otherwise-data` |
+
+Vectors are on by default in every distribution (cosine term in novelty); `--no-vectors` disables them and caller-supplied `embeddings` override them per concept. Provenance, from `data/vectors/vectors.json`: MiniLM-L6-v2 exported by the caller, **not the pinned upstream weights** (`pinnedWeights: false`); text encoded is the concept id with underscores as spaces. About 0.8 MB raw, 0.3 MB gzipped, per distribution.
 | `swow/edges.tsv` | SWOW-EN18, top 20 responses per cue (De Deyne et al. 2019) | **CC BY-NC-ND 3.0, non-commercial** | `otherwise-data-swow` only |
 
 `otherwise-data` is `@hereliesaz/otherwise-data` on npm and `otherwise-engine-data` on PyPI; the SWOW package is `@hereliesaz/otherwise-data-swow` and `otherwise-engine-data-swow`. SWOW is its own package so its license stays attached to it, but every distribution depends on it: `@hereliesaz/otherwise` and `otherwise-engine` hard-depend on the data packages, `com.hereliesaz:otherwise` depends on the JVM data artifact `com.hereliesaz:otherwise-data` (JS and Wasm consumers use the npm packages), and the skill and `.azp` bundle the files. A fresh install therefore runs the SWOW and idiom paths, and the installed bundle is non-commercial. `scripts/verify-fresh-install.sh` proves it for npm and Python; `BundledDataTest` for the JVM.

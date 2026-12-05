@@ -34,13 +34,13 @@ Rows are `id<TAB>ROLE<TAB>domain<TAB>bridge1|bridge2` with roles `PROBLEM_TENSIO
 
 ~~~sh
 echo '{"rows":["signups\tPROBLEM_TENSION\tvolunteering\tsynchronization|buffering"]}' \
-  | npx otherwise rank --library --anchors signups --vectors --swow
+  | npx otherwise rank --library --anchors signups --swow
 npx otherwise rank --prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold"
 npx otherwise select pick --history h.json --ratings r.json < ranked.tsv
 npx otherwise swow path bundled surge_then_lull mast_seeding
 ~~~
 
-`rank` flags: `--library`, `--anchors a,b`, `--vectors`, `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Run `npx otherwise` for the command list.
+`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Run `npx otherwise` for the command list.
 
 ## Tests
 
