@@ -9,7 +9,7 @@ Nothing is published yet. Every step below needs the owner's go-ahead, and publi
 | Kotlin | `com.hereliesaz:otherwise` | `maven-package-publish`, GitHub Packages and JitPack only (no Maven Central) | `gradle -p kotlin publishToMavenLocal` |
 | PyPI engine | `otherwise-engine` (import `otherwise`) | none in the catalog yet; request one | `cd python && python3 -m build` |
 | PyPI data | `otherwise-engine-data`, `otherwise-engine-data-swow` | same request | `python3 scripts/build_data_packages.py`, then `python3 -m build` in each `dist/python/*` |
-| Skill | `otherwise.skill` | `artifact-github-release` | `python3 scripts/build_skill.py` |
+| Skill | `otherwise.skill` | `artifact-github-release` | `python3 scripts/build_skill.py` (committed to `dist/` by `build-dist.yml`) |
 | `.azp` | see [AZP.md](AZP.md) | `azp-package-release`, `azp-sign-release` | pending |
 
 ## What needs the owner

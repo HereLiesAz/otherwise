@@ -2,7 +2,8 @@
 .idea/
 .vscode/
 build/
-dist/
+dist/npm/
+dist/python/
 node_modules/
 __pycache__/
 *.pyc
@@ -11,5 +12,5 @@ __pycache__/
 kotlin/build/
 js/engine/
 *.tgz
-otherwise.skill
+/otherwise.skill
 python/*.egg-info/

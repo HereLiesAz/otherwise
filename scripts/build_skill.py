@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble the otherwise skill (build/otherwise/ and otherwise.skill) from this repository.
+"""Assemble the otherwise skill (build/otherwise/ and dist/otherwise.skill) from this repository.
 
 Usage: python3 scripts/build_skill.py [--skip-engine]
 The compiled engine comes from js/engine (run scripts/build-engine.mjs after Gradle, or leave --skip-engine off and
@@ -36,11 +36,16 @@ def main():
     (OUT / "bin" / "otherwise.mjs").unlink()  # the skill calls the scripts directly
     shutil.copytree(ROOT / "data", OUT / "data")
     (OUT / "package.json").write_text('{"type":"module"}\n')  # makes the .mjs/.js layout resolve as ES modules
-    archive = ROOT / "otherwise.skill"
+    archive = ROOT / "dist" / "otherwise.skill"
+    archive.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
         for path in sorted(OUT.rglob("*")):
             if path.is_file():
-                z.write(path, Path("otherwise") / path.relative_to(OUT))
+                # Fixed timestamp and mode: the same sources give the same bytes, so CI commits only real changes.
+                info = zipfile.ZipInfo((Path("otherwise") / path.relative_to(OUT)).as_posix(), date_time=(1980, 1, 1, 0, 0, 0))
+                info.compress_type = zipfile.ZIP_DEFLATED
+                info.external_attr = 0o644 << 16
+                z.writestr(info, path.read_bytes())
     print(f"wrote {archive} ({archive.stat().st_size // 1024} KiB)")
 
 

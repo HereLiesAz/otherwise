@@ -4,8 +4,9 @@
 import fs from "node:fs";
 import { verifyAzp, readAzp } from "@azphalt/azp";
 
-const file = fs.readdirSync(".").find((f) => f.endsWith(".azp"));
-if (!file) { console.error("verify: no .azp here; run npm run build"); process.exit(1); }
+const version = JSON.parse(fs.readFileSync("manifest.json", "utf-8")).version;
+const file = `../dist/otherwise-${version}.azp`;
+if (!fs.existsSync(file)) { console.error(`verify: ${file} is missing; run npm run build`); process.exit(1); }
 const bytes = fs.readFileSync(file);
 const result = verifyAzp(new Uint8Array(bytes));
 if (!result.ok) { console.error("verify: verifyAzp failed:\n" + result.errors.join("\n")); process.exit(1); }
