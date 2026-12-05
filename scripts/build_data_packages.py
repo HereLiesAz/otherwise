@@ -23,7 +23,7 @@ SWOW_NOTICE = """# Notice: SWOW association graph
 
 License: CC BY-NC-ND 3.0 (LICENSE-CC-BY-NC-ND-3.0.txt). Non-commercial use only. The 20 strongest R123 responses per cue are kept (244,242 edges, 24,907 words) with R1 strengths. Cite the authors wherever you use it.
 
-It is redistributed here on the package owner's decision and stated permission to reuse the data for research, not on separate permission from the authors for public redistribution. Anyone installing this package is bound by the license above. Do not use it commercially or pass it on in violation of its terms.
+It is shipped here as a graph derived from SWOW, on the package owner's position that this is not a redistribution of the source data and on their stated permission to reuse the data for research; separate permission from the authors for public redistribution has not been obtained. Anyone installing this package is bound by the license above. Do not use it commercially or pass it on in violation of its terms.
 """
 
 
