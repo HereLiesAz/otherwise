@@ -94,6 +94,19 @@ assert.match(writing, /Idioms \(IdiomKB/);
 assert.doesNotMatch(prompt('PROBLEM_SOLVING'), /Idioms/);
 assert.equal(run('rank.mjs', ['--prompt', 'NOPE', 'a', 'b']).status, 1);
 
+// --word-vectors is opt-in, changes only the cosine term, and matches the golden recorded from the Python engine.
+const plainRank = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull']);
+const wvRank = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--word-vectors']);
+assert.equal(wvRank.status, 0, wvRank.stderr);
+assert.equal(cols(wvRank.stdout).length, cols(plainRank.stdout).length);
+assert.notDeepEqual(cols(wvRank.stdout).map((c) => c[5]), cols(plainRank.stdout).map((c) => c[5]));
+const goldenRanks = readFileSync(new URL('../../tests/fixtures/word-vectors-ranking-golden.tsv', import.meta.url), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')).filter((g) => g[0] === 'surge_then_lull');
+cols(wvRank.stdout).slice(0, goldenRanks.length).forEach((c, k) => {
+  assert.equal(c[1], goldenRanks[k][1]);
+  assert.ok(Math.abs(Number(c[2]) - Number(goldenRanks[k][2])) < 1e-9);
+  assert.ok(Math.abs(Number(c[5]) - Number(goldenRanks[k][3])) < 1e-9);
+});
+
 // Association queries accept library concept ids as well as words.
 const chain = run('swowgraph.mjs', ['path', 'bundled', 'surge_then_lull', 'mast_seeding']).stdout;
 assert.match(chain, /^wave\tforest\thops \d+\tcost [\d.]+\twave > /);

@@ -1,0 +1,11 @@
+{
+ "source": "data/swow/edges.tsv (SWOW-EN18, CC BY-NC-ND 3.0; derived data, see NOTICE.md)",
+ "edgesSha256": "259264410cd91a00a833987f1bc695d6275a4e23fb8e3ea785f7e9450b9094a9",
+ "edges": 244242,
+ "words": 24907,
+ "dimensions": 128,
+ "method": "PPMI (context smoothing 0.75) of the symmetrized R123 strengths, truncated SVD, rows scaled by singular values^0.5, L2-normalized, int8 on one global scale",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "tableSha256": "c9690423ea5036a496f9367102e0e61aea502633ce1f3cbfc5fad099c7c329af"
+}

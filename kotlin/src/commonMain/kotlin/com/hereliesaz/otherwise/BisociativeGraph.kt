@@ -5,12 +5,16 @@ import kotlin.math.sqrt
 /** Functional roles constrain associations independently of lexical similarity. */
 enum class NodeRole { DOMAIN_VEHICLE, PROBLEM_TENSION, RHETORICAL_DEVICE, MECHANISM_BRIDGE, CONCEPT }
 
-/** Optional vectors must come from the same genuine embedding model and dimension. */
+/** Optional vectors must come from the same genuine embedding model and dimension.
+ * [wordVector] is the cue word's SWOW-derived vector (see [WordVectors]); when both concepts of a pair have one it
+ * decides the pair's semantic distance, otherwise the encoder [embedding] does. It is a complement, never a substitute for the encoder.
+ */
 data class ConceptNode(
     val id: String,
     val role: NodeRole = NodeRole.CONCEPT,
     val domain: String? = null,
-    val embedding: List<Double>? = null
+    val embedding: List<Double>? = null,
+    val wordVector: List<Double>? = null
 )
 
 /** A candidate with independently inspectable novelty and coherence evidence.
@@ -44,7 +48,10 @@ class BisociativeGraph {
         require(node.embedding == null || (node.embedding.isNotEmpty() && node.embedding.all { it.isFinite() })) {
             "Embedding must contain finite values"
         }
-        nodes[node.id] = node.copy(embedding = node.embedding?.toList())
+        require(node.wordVector == null || (node.wordVector.isNotEmpty() && node.wordVector.all { it.isFinite() })) {
+            "Word vector must contain finite values"
+        }
+        nodes[node.id] = node.copy(embedding = node.embedding?.toList(), wordVector = node.wordVector?.toList())
     }
 
     private fun key(a: String, b: String) = if (a <= b) a to b else b to a
@@ -158,7 +165,7 @@ class BisociativeGraph {
             if (frequency > maxCooccurrence) return@mapNotNull null
             val shared = sourceBridges.intersect(mechanisms[candidate.id].orEmpty()).sorted()
             if (requireBridge && shared.isEmpty()) return@mapNotNull null
-            val distance = cosineDistance(source.embedding, candidate.embedding)
+            val distance = cosineDistance(source.wordVector, candidate.wordVector) ?: cosineDistance(source.embedding, candidate.embedding)
             val separate = if (knownDomains) crossDomain else communities[sourceId] != communities[candidate.id]
             // Rarity is observed evidence, not a calibrated probability. Structural support
             // is bounded so generic mechanisms cannot overwhelm the novelty objective.

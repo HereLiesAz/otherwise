@@ -96,7 +96,10 @@ def _rank(args, data: DataDir) -> str:
         word_of.update(parsed.get("words", {}))
         costs = index.costs("\n".join(f"{i}\t{w}" for i, w in word_of.items()), rows)
     out = []
-    for line in rank_associations(rows, observations, embeddings, costs, weight):
+    word_vecs: List[str] = []
+    if args.word_vectors:
+        word_vecs = data.word_vector_index().rows("\n".join(f"{i}\t{w}" for i, w in {**data.swow_words(), **parsed.get("words", {})}.items()), rows)
+    for line in rank_associations(rows, observations, embeddings, costs, weight, word_vecs):
         f = line.split("\t")
         base = f[:6]
         if not swow:
@@ -120,6 +123,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     r.add_argument("--anchors", help="comma-separated PROBLEM_TENSION ids to rank")
     r.add_argument("--swow", nargs="?", const="", default=None, metavar="DIR",
                    help="append swow_hops and swow_cost columns (DIR holds edges.tsv)")
+    r.add_argument("--word-vectors", action="store_true",
+                   help="use SWOW-derived word vectors for the cosine distance of pairs whose concepts have a cue word; other pairs keep the MiniLM distance")
     r.add_argument("--remote-weight", type=float, default=0.0, help="weight of scaled remoteness added to novelty")
     r.add_argument("--history", help="JSON array of earlier choices ({anchor, remote}); counted as observed")
     p = sub.add_parser("prompt", help="print a synthesis prompt with reference blocks")

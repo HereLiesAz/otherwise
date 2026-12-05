@@ -6,10 +6,11 @@ import com.hereliesaz.otherwise.*
  * Observations contain two tab-separated concept IDs per successful use.
  * Embedding rows contain id and comma-separated genuine vectors from a single encoder.
  * Remoteness rows are `anchor<TAB>remote<TAB>cost` from [AssociationIndex.costs]; the weight (default 0) scales them into novelty.
+ * Word-vector rows are `id<TAB>v1,v2,...` from [WordVectorIndex.rows]; a pair that has them on both sides uses their cosine distance, any other pair falls back to the embeddings.
  * Results contain anchor, remote concept, novelty, observed count, shared mechanisms, optional cosine distance and optional association cost.
  */
 @JsExport
-fun rankAssociations(rows: Array<String>, observations: Array<String>, embeddings: Array<String> = emptyArray(), remoteness: Array<String> = emptyArray(), remotenessWeight: Double = 0.0): Array<String> {
+fun rankAssociations(rows: Array<String>, observations: Array<String>, embeddings: Array<String> = emptyArray(), remoteness: Array<String> = emptyArray(), remotenessWeight: Double = 0.0, wordVectors: Array<String> = emptyArray()): Array<String> {
     val graph = BisociativeGraph()
     val parsed = rows.map { it.split('\t').also { fields -> require(fields.size == 4) } }
     val vectors = mutableMapOf<String, List<Double>>()
@@ -23,7 +24,17 @@ fun rankAssociations(rows: Array<String>, observations: Array<String>, embedding
         require(values.size == dimension)
         vectors[fields[0]] = values
     }
-    for (fields in parsed) graph.addNode(ConceptNode(fields[0], NodeRole.valueOf(fields[1]), fields[2].ifEmpty { null }, vectors[fields[0]]))
+    val wordVecs = mutableMapOf<String, List<Double>>()
+    var wordDimension: Int? = null
+    for (row in wordVectors) {
+        val fields = row.split('\t'); require(fields.size == 2 && fields[0] in known && fields[0] !in wordVecs)
+        val values = fields[1].split(',').map { it.toDouble() }
+        require(values.isNotEmpty() && values.all { it.isFinite() } && values.any { it != 0.0 })
+        if (wordDimension == null) wordDimension = values.size
+        require(values.size == wordDimension)
+        wordVecs[fields[0]] = values
+    }
+    for (fields in parsed) graph.addNode(ConceptNode(fields[0], NodeRole.valueOf(fields[1]), fields[2].ifEmpty { null }, vectors[fields[0]], wordVecs[fields[0]]))
     for (fields in parsed) for (bridge in fields[3].split('|').filter { it.isNotEmpty() }) graph.linkMechanism(fields[0], bridge)
     val ids = graph.concepts().map { it.id }.toSet()
     for (observation in observations) {
@@ -92,6 +103,20 @@ class AssociationIndex(edges: String) {
 
     /** Cosine of response vectors, or NaN when either word is not a cue. */
     fun cosine(a: String, b: String): Double = graph.responseCosine(a, b) ?: Double.NaN
+}
+
+/** SWOW-derived word vectors. Build once from `swow/word-vectors.tsv`, then query. */
+@JsExport
+class WordVectorIndex(table: String) {
+    private val vectors = WordVectors.parse(table)
+    val words: Int get() = vectors.size
+    val dimension: Int get() = vectors.dimension
+
+    /** `id<TAB>v1,v2,...` for every concept whose cue word (id<TAB>word text) is in the table; feed to rankAssociations as wordVectors. */
+    fun rows(words: String, rows: Array<String>): Array<String> = wordVectorRows(vectors, words, rows.toList()).toTypedArray()
+
+    /** Cosine similarity of two words, or NaN when either is not in the table. */
+    fun cosine(a: String, b: String): Double = vectors.cosine(a, b) ?: Double.NaN
 }
 
 /** Executable linking root; exported functions are called by JS consumers, not main. */

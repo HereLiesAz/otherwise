@@ -22,12 +22,17 @@ class NodeRole(Enum):
 
 @dataclass(frozen=True)
 class ConceptNode:
-    """A concept. Optional embeddings must come from one genuine model and dimension."""
+    """A concept. Optional embeddings must come from one genuine model and dimension.
+
+    ``word_vector`` is the cue word's SWOW-derived vector (see :class:`otherwise.WordVectors`); when both concepts of
+    a pair have one it decides the pair's semantic distance, otherwise the encoder ``embedding`` does.
+    """
 
     id: str
     role: NodeRole = NodeRole.CONCEPT
     domain: Optional[str] = None
     embedding: Optional[Sequence[float]] = None
+    word_vector: Optional[Sequence[float]] = None
 
 
 @dataclass(frozen=True)
@@ -83,7 +88,11 @@ class BisociativeGraph:
         emb = node.embedding
         if emb is not None and (len(emb) == 0 or not all(_finite(x) for x in emb)):
             raise ValueError("Embedding must contain finite values")
-        self._nodes[node.id] = replace(node, embedding=None if emb is None else list(emb))
+        wv = node.word_vector
+        if wv is not None and (len(wv) == 0 or not all(_finite(x) for x in wv)):
+            raise ValueError("Word vector must contain finite values")
+        self._nodes[node.id] = replace(node, embedding=None if emb is None else list(emb),
+                                       word_vector=None if wv is None else list(wv))
 
     def add_edge(self, source: str, target: str, weight_delta: float = 1.0) -> None:
         """Increment evidence of a pair's observed use. A self-pair is ignored."""
@@ -201,7 +210,9 @@ class BisociativeGraph:
             shared = sorted(b for b in source_bridges if b in cand_bridges)
             if require_bridge and not shared:
                 continue
-            distance = cosine_distance(source.embedding, cand.embedding)
+            distance = cosine_distance(source.word_vector, cand.word_vector)
+            if distance is None:
+                distance = cosine_distance(source.embedding, cand.embedding)
             separate = cross if known else communities[source_id] != communities[cand.id]
             # Rarity is observed evidence, not a calibrated probability; structural support is
             # bounded so generic mechanisms cannot overwhelm the novelty objective.

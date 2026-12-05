@@ -9,16 +9,19 @@ from .association import AssociationGraph, association_costs
 from .bisociative import BisociativeGraph, ConceptNode, NodeRole, StructuralGap
 from .concept_rows import parse_concept_rows as _parse_rows
 from .prompt_context import PromptContext
+from .word_vectors import WordVectors, word_vector_rows
 from .synthesis import SynthesisMode, synthesis_instruction, synthesis_prompt
 
 
 def rank_associations(rows: Sequence[str], observations: Sequence[str], embeddings: Sequence[str] = (),
-                      remoteness: Sequence[str] = (), remoteness_weight: float = 0.0) -> List[str]:
+                      remoteness: Sequence[str] = (), remoteness_weight: float = 0.0,
+                      word_vectors: Sequence[str] = ()) -> List[str]:
     """Rank every PROBLEM_TENSION x DOMAIN_VEHICLE pair.
 
     ``rows``: ``id<TAB>ROLE<TAB>domain<TAB>bridges``; ``observations``: two tab-separated ids per use;
     ``embeddings``: ``id<TAB>v1,v2,...`` from one encoder; ``remoteness``: ``anchor<TAB>remote<TAB>cost``
-    (see AssociationIndex.costs). Returns tab-joined lines: anchor, remote, novelty, observed count,
+    (see AssociationIndex.costs); ``word_vectors``: ``id<TAB>v1,v2,...`` from WordVectorIndex.rows, whose cosine
+    distance decides a pair that has them on both sides (any other pair falls back to ``embeddings``). Returns tab-joined lines: anchor, remote, novelty, observed count,
     shared mechanisms, optional cosine distance, optional association cost (numbers in JS format).
     """
     graph = BisociativeGraph()
@@ -43,8 +46,22 @@ def rank_associations(rows: Sequence[str], observations: Sequence[str], embeddin
         if len(values) != dimension:
             raise ValueError(f"embedding for {f[0]!r} has dimension {len(values)}, expected {dimension}")
         vectors[f[0]] = values
+    word_vecs: Dict[str, List[float]] = {}
+    word_dimension: Optional[int] = None
+    for row in word_vectors:
+        f = row.split("\t")
+        if not (len(f) == 2 and f[0] in known and f[0] not in word_vecs):
+            raise ValueError(f"word vector row needs a known, unique id: {row[:40]!r}")
+        values = [float(x) for x in f[1].split(",")]
+        if not values or not all(math.isfinite(v) for v in values) or not any(v != 0.0 for v in values):
+            raise ValueError(f"word vector for {f[0]!r} must be finite and non-zero")
+        if word_dimension is None:
+            word_dimension = len(values)
+        if len(values) != word_dimension:
+            raise ValueError(f"word vector for {f[0]!r} has dimension {len(values)}, expected {word_dimension}")
+        word_vecs[f[0]] = values
     for f in parsed:
-        graph.add_node(ConceptNode(f[0], NodeRole[f[1]], f[2] or None, vectors.get(f[0])))
+        graph.add_node(ConceptNode(f[0], NodeRole[f[1]], f[2] or None, vectors.get(f[0]), word_vecs.get(f[0])))
     for f in parsed:
         for bridge in (b for b in f[3].split("|") if b):
             graph.link_mechanism(f[0], bridge)
@@ -138,4 +155,30 @@ class AssociationIndex:
     def cosine(self, a: str, b: str) -> float:
         """Cosine of response vectors, or NaN when either word is not a cue."""
         c = self._graph.response_cosine(a, b)
+        return math.nan if c is None else c
+
+
+class WordVectorIndex:
+    """SWOW-derived word vectors. Build once from ``swow/word-vectors.tsv``, then query."""
+
+    def __init__(self, table: str):
+        self._vectors = WordVectors.parse(table)
+
+    @property
+    def words(self) -> int:
+        """Number of words in the table."""
+        return self._vectors.size
+
+    @property
+    def dimension(self) -> int:
+        """Vector length."""
+        return self._vectors.dimension
+
+    def rows(self, words: str, rows: Sequence[str]) -> List[str]:
+        """``id<TAB>v1,v2,...`` for every concept whose cue word (``id<TAB>word`` text) is in the table; feed to rank_associations as word_vectors."""
+        return word_vector_rows(self._vectors, words, list(rows))
+
+    def cosine(self, a: str, b: str) -> float:
+        """Cosine similarity of two words, or NaN when either is not in the table."""
+        c = self._vectors.cosine(a, b)
         return math.nan if c is None else c

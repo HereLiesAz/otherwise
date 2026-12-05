@@ -15,6 +15,7 @@
 
 Vectors are on by default in every distribution (cosine term in novelty); `--no-vectors` disables them and caller-supplied `embeddings` override them per concept. Provenance, from `data/vectors/vectors.json`: MiniLM-L6-v2 exported by the caller, **not the pinned upstream weights** (`pinnedWeights: false`); text encoded is the concept id with underscores as spaces. About 0.8 MB raw, 0.3 MB gzipped, per distribution.
 | `swow/edges.tsv` | SWOW-EN18, top 20 responses per cue (De Deyne et al. 2019) | **CC BY-NC-ND 3.0, non-commercial** | `otherwise-data-swow` only |
+| `swow/word-vectors.tsv` | Derived: 128-dimension PPMI + SVD vectors for the 24,907 words of `edges.tsv` (9.8 MB, 3.3 MB gzipped); see [WORD-VECTORS.md](WORD-VECTORS.md) | Derived data, same terms and position as `edges.tsv` | `otherwise-data-swow` only |
 
 `otherwise-data` is `@hereliesaz/otherwise-data` on npm and `otherwise-engine-data` on PyPI; the SWOW package is `@hereliesaz/otherwise-data-swow` and `otherwise-engine-data-swow`. SWOW is its own package so its license stays attached to it, but every distribution depends on it: `@hereliesaz/otherwise` and `otherwise-engine` hard-depend on the data packages, `com.hereliesaz:otherwise` depends on the JVM data artifact `com.hereliesaz:otherwise-data` (JS and Wasm consumers use the npm packages), and the skill and `.azp` bundle the files. A fresh install therefore runs the SWOW and idiom paths, and the installed bundle is non-commercial. `scripts/verify-fresh-install.sh` proves it for npm and Python; `BundledDataTest` for the JVM.
 
@@ -32,7 +33,7 @@ The engine has four modes: problem solving, rhetorical reframing, creative writi
 
 ## Regenerating
 
-`scripts/build_lexicon.py`, `scripts/build_idioms.py` and `scripts/build_norms.py` rebuild `lexicon.tsv`, `idioms.tsv` and `norms.tsv` from their sources (they need those sources and, for idioms, an embedding model, so they are build-time only). `scripts/build_data_packages.py` assembles the four data packages in `dist/`.
+`scripts/build_lexicon.py`, `scripts/build_idioms.py` and `scripts/build_norms.py` rebuild `lexicon.tsv`, `idioms.tsv` and `norms.tsv` from their sources (they need those sources and, for idioms, an embedding model, so they are build-time only). `scripts/build_word_vectors.py` rebuilds `swow/word-vectors.tsv` from `swow/edges.tsv` (numpy and scipy, deterministic; `--check` compares with the shipped table) and `scripts/compare_word_vectors.py` reproduces the comparison in [WORD-VECTORS.md](WORD-VECTORS.md). `scripts/build_data_packages.py` assembles the four data packages in `dist/`.
 
 ## Catalog rules
 

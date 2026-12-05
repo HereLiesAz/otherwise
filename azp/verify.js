@@ -14,7 +14,7 @@ const { manifest } = readAzp(new Uint8Array(bytes));
 const files = Object.keys(manifest.files);
 const need = [
   "skills/otherwise/SKILL.md", "skills/otherwise/NOTICE.md", "skills/otherwise/engine/index.mjs",
-  "skills/otherwise/data/swow/edges.tsv", "skills/otherwise/data/idioms/idioms.tsv",
+  "skills/otherwise/data/swow/edges.tsv", "skills/otherwise/data/swow/word-vectors.tsv", "skills/otherwise/data/idioms/idioms.tsv",
   "skills/otherwise/data/core/library.tsv", "skills/otherwise/data/norms/norms.tsv",
   "skills/otherwise/LICENSES/CC-BY-4.0.txt", "skills/otherwise/LICENSES/CC-BY-SA-4.0.txt", "skills/otherwise/LICENSES/CC-BY-NC-ND-3.0.txt",
 ];
