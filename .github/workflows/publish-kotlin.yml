@@ -1,0 +1,13 @@
+# Reviewed target source for HereLiesAz/otherwise. Admitted by its sha256 as a maven-package-publish source;
+# the trigger below is the contract. The central controller publishes com.hereliesaz:otherwise and :otherwise-data
+# to GitHub Packages (JitPack builds the same tag from source; no Maven Central) and replaces this file with a tracker on sync.
+name: Publish Kotlin
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch: {}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Runs centrally in HereLiesAz/workflows."
