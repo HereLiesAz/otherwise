@@ -33,6 +33,10 @@ collect(bundle, `skills/${manifest.skill.skills[0].id}`, payload);
 
 const { azp } = writeAzp({ manifest, payload, license: fs.readFileSync("LICENSE", "utf-8") });
 fs.mkdirSync("../dist", { recursive: true });
+// dist/ keeps exactly one .azp: the current version's. An older version's file is dropped here so CI uploads one.
+for (const old of fs.readdirSync("../dist")) {
+  if (/^otherwise-.*\.azp$/.test(old)) fs.rmSync(path.join("../dist", old));
+}
 const out = `../dist/otherwise-${manifest.version}.azp`;
 fs.writeFileSync(out, azp);
 console.log(`Built ${out} (${azp.length} bytes, ${Object.keys(payload).length} payload files)`);
