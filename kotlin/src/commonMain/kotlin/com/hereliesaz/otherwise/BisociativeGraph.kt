@@ -165,19 +165,27 @@ class BisociativeGraph {
             if (frequency > maxCooccurrence) return@mapNotNull null
             val shared = sourceBridges.intersect(mechanisms[candidate.id].orEmpty()).sorted()
             if (requireBridge && shared.isEmpty()) return@mapNotNull null
-            val distance = cosineDistance(source.wordVector, candidate.wordVector) ?: cosineDistance(source.embedding, candidate.embedding)
+            val swowDistance = cosineDistance(source.wordVector, candidate.wordVector)
+            val distance = swowDistance ?: cosineDistance(source.embedding, candidate.embedding)
             val separate = if (knownDomains) crossDomain else communities[sourceId] != communities[candidate.id]
             // Rarity is observed evidence, not a calibrated probability. Structural support
             // is bounded so generic mechanisms cannot overwhelm the novelty objective.
             val novelty = 1.0 / (1.0 + frequency) + (if (separate) 0.5 else 0.0) +
                 (distance ?: 0.0) * 0.5 + minOf(shared.size, 3) * 0.1
-            StructuralGap(source, candidate, novelty, frequency, shared, distance, crossDomain, associative[key(sourceId, candidate.id)])
+            StructuralGap(source, candidate, novelty, frequency, shared, distance, crossDomain, associative[key(sourceId, candidate.id)]) to (swowDistance != null)
         }.toList()
-        val scale = if (remotenessWeight > 0.0) percentileScale(candidates.mapNotNull { it.associativeCost }) else null
-        return candidates.map { gap ->
+        val scale = if (remotenessWeight > 0.0) percentileScale(candidates.mapNotNull { it.first.associativeCost }) else null
+        // A pair whose distance came from SWOW word vectors already counts SWOW once: only the remoteness
+        // its scaled cost shows above its scaled word-vector distance adds, never less than 0.
+        val distScale = if (scale != null) percentileScale(candidates.filter { it.second }.mapNotNull { it.first.semanticDistance }) else null
+        return candidates.map { (gap, swow) ->
             val cost = gap.associativeCost
             if (scale == null || cost == null) gap
-            else gap.copy(noveltyScore = gap.noveltyScore + remotenessWeight * scale(cost))
+            else {
+                var remote = scale(cost)
+                if (distScale != null && swow) remote = maxOf(0.0, remote - distScale(gap.semanticDistance!!))
+                gap.copy(noveltyScore = gap.noveltyScore + remotenessWeight * remote)
+            }
         }.sortedWith(compareByDescending<StructuralGap> { it.noveltyScore }.thenBy { it.nodeB.id }).take(topK)
     }
 

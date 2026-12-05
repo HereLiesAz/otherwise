@@ -5,8 +5,8 @@
 //     --anchors id1,id2    rank only these PROBLEM_TENSION ids (others are dropped)
 //     --no-vectors         turn off the bundled MiniLM vectors (data/vectors/vectors.tsv), which are on by default and add a cosine distance
 //                          for every concept that has one; vectors supplied as "embeddings" in the input override the bundled ones
-//     --word-vectors       use the SWOW-derived word vectors (data/swow/word-vectors.tsv) for the cosine distance of every pair whose two concepts have a cue word;
-//                          other pairs keep the MiniLM distance. Off by default; vectors supplied as "embeddings" still apply to the pairs it leaves alone
+//     --no-word-vectors    turn off the SWOW-derived word vectors (data/swow/word-vectors.tsv), which are on by default and decide the cosine distance of every
+//                          pair whose two concepts have a cue word; other pairs keep the MiniLM distance. --word-vectors is accepted and does nothing
 //     --history FILE       JSON array of earlier choices (see select.mjs); those pairs count as observed and are penalized
 //     --swow [DIR]         append swow_hops and swow_cost columns (association-graph distance; higher cost = more remote)
 //     --remote-weight W    add W x remoteness (cost scaled 0..1 between the 10th and 90th percentile of the tension's candidates) to novelty; default 0
@@ -118,9 +118,12 @@ if (promptAt > 0) {
     costs = index.costs([...wordOf].map(([id, w]) => `${id}\t${w}`).join('\n'), rows);
   }
   for (const [id, w] of Object.entries(parsed.words ?? {})) wordOf.set(id, w);
-  const wordVectors = flag('--word-vectors') > 0
-    ? new WordVectorIndex(dataText('swow/word-vectors.tsv')).rows([...wordOf].map(([id, w]) => `${id}\t${w}`).join('\n'), rows)
-    : [];
+  let wordVectors = [];
+  if (flag('--no-word-vectors') < 0) {
+    let table = null;
+    try { table = dataText('swow/word-vectors.tsv'); } catch (e) { if (flag('--word-vectors') > 0) throw e; console.error('otherwise rank: no swow/word-vectors.tsv in this data directory; using MiniLM distances only'); }
+    if (table) wordVectors = new WordVectorIndex(table).rows([...wordOf].map(([id, w]) => `${id}\t${w}`).join('\n'), rows);
+  }
   const out = rankAssociations(rows, observations, embeddings, costs, weight, wordVectors).map((line) => {
     const f = line.split('\t');
     const base = f.slice(0, 6);

@@ -40,7 +40,7 @@ assert.equal(rank({ rows: [] }, ['--library', '--anchors', 'no_such_tension']).s
 // Bundled MiniLM vectors are on by default and add a cosine distance in [0, 2]; --no-vectors leaves the column empty.
 assert.match(lib.stderr, /bundled vectors cover \d+ of \d+ concepts/);
 assert.ok(cols(lib.stdout).every((c) => c[5] !== '' && Number(c[5]) >= 0 && Number(c[5]) <= 2));
-const off = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--no-vectors']);
+const off = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--no-vectors', '--no-word-vectors']);
 assert.equal(off.status, 0, off.stderr);
 assert.ok(cols(off.stdout).every((c) => c[5] === ''));
 assert.equal(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--vectors']).stdout, lib.stdout);
@@ -94,18 +94,30 @@ assert.match(writing, /Idioms \(IdiomKB/);
 assert.doesNotMatch(prompt('PROBLEM_SOLVING'), /Idioms/);
 assert.equal(run('rank.mjs', ['--prompt', 'NOPE', 'a', 'b']).status, 1);
 
-// --word-vectors is opt-in, changes only the cosine term, and matches the golden recorded from the Python engine.
-const plainRank = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull']);
-const wvRank = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--word-vectors']);
-assert.equal(wvRank.status, 0, wvRank.stderr);
-assert.equal(cols(wvRank.stdout).length, cols(plainRank.stdout).length);
-assert.notDeepEqual(cols(wvRank.stdout).map((c) => c[5]), cols(plainRank.stdout).map((c) => c[5]));
+// Word vectors are on by default, --no-word-vectors restores the MiniLM-only distances, and the output matches the goldens recorded from the Python engine.
+const wvRank = lib;
+const noWv = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--no-word-vectors']);
+assert.equal(noWv.status, 0, noWv.stderr);
+assert.equal(cols(noWv.stdout).length, cols(wvRank.stdout).length);
+assert.notDeepEqual(cols(noWv.stdout).map((c) => c[5]), cols(wvRank.stdout).map((c) => c[5]));
+assert.equal(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--word-vectors']).stdout, wvRank.stdout);
 const goldenRanks = readFileSync(new URL('../../tests/fixtures/word-vectors-ranking-golden.tsv', import.meta.url), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')).filter((g) => g[0] === 'surge_then_lull');
 cols(wvRank.stdout).slice(0, goldenRanks.length).forEach((c, k) => {
   assert.equal(c[1], goldenRanks[k][1]);
   assert.ok(Math.abs(Number(c[2]) - Number(goldenRanks[k][2])) < 1e-9);
   assert.ok(Math.abs(Number(c[5]) - Number(goldenRanks[k][3])) < 1e-9);
 });
+// With a remote weight SWOW counts once: the bonus is the residual recorded in the golden.
+const remote = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull,bottleneck_jam,runaway_growth', '--remote-weight', '0.25']);
+assert.equal(remote.status, 0, remote.stderr);
+const goldenRemote = readFileSync(new URL('../../tests/fixtures/word-vectors-remote-golden.tsv', import.meta.url), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t'));
+for (const anchor of new Set(goldenRemote.map((g) => g[0]))) {
+  const got = cols(remote.stdout).filter((c) => c[0] === anchor);
+  goldenRemote.filter((g) => g[0] === anchor).forEach((g, k) => {
+    assert.equal(got[k][1], g[1]);
+    assert.ok(Math.abs(Number(got[k][2]) - Number(g[2])) < 1e-9, `${anchor} ${g[1]}`);
+  });
+}
 
 // Association queries accept library concept ids as well as words.
 const chain = run('swowgraph.mjs', ['path', 'bundled', 'surge_then_lull', 'mast_seeding']).stdout;

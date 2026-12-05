@@ -13,7 +13,7 @@
 | `idioms/idioms.tsv` | IdiomKB (4,002 idioms, model-written meanings) plus 12 MAGPIE idioms, with MiniLM cosines to each mechanism | IdiomKB states no license; MAGPIE CC BY 4.0 | `otherwise-data` |
 | `vectors/` | all-MiniLM-L6-v2 embeddings of the library's tensions and vehicles | Model Apache-2.0; derived | `otherwise-data` |
 
-Vectors are on by default in every distribution (cosine term in novelty); `--no-vectors` disables them and caller-supplied `embeddings` override them per concept. Provenance, from `data/vectors/vectors.json`: MiniLM-L6-v2 exported by the caller, **not the pinned upstream weights** (`pinnedWeights: false`); text encoded is the concept id with underscores as spaces. About 0.8 MB raw, 0.3 MB gzipped, per distribution.
+Vectors are on by default in every distribution (cosine term in novelty); the SWOW-derived word vectors in `swow/` are on by default too and take precedence for pairs whose concepts both have a cue word, `--no-word-vectors` disables them; `--no-vectors` disables them and caller-supplied `embeddings` override them per concept. Provenance, from `data/vectors/vectors.json`: MiniLM-L6-v2 exported by the caller, **not the pinned upstream weights** (`pinnedWeights: false`); text encoded is the concept id with underscores as spaces. About 0.8 MB raw, 0.3 MB gzipped, per distribution.
 | `swow/edges.tsv` | SWOW-EN18, top 20 responses per cue (De Deyne et al. 2019) | **CC BY-NC-ND 3.0, non-commercial** | `otherwise-data-swow` only |
 | `swow/word-vectors.tsv` | Derived: 128-dimension PPMI + SVD vectors for the 24,907 words of `edges.tsv` (9.8 MB, 3.3 MB gzipped); see [WORD-VECTORS.md](WORD-VECTORS.md) | Derived data, same terms and position as `edges.tsv` | `otherwise-data-swow` only |
 

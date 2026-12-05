@@ -184,7 +184,9 @@ class BisociativeGraph:
         Defaults exclude directly observed pairs and require a shared typed mechanism. Cross-domain
         filtering applies when both domains are known. A positive ``remoteness_weight`` adds
         weight x remoteness (association cost scaled to [0,1] between the 10th and 90th percentile
-        of this source's candidates); pairs without a recorded cost add nothing.
+        of this source's candidates); pairs without a recorded cost add nothing. For a pair whose distance came from
+        SWOW word vectors, SWOW is already counted once, so only the part of its scaled cost above its scaled
+        word-vector distance (same percentile scaling over such candidates) is added, never less than 0.
         """
         if top_k < 0 or max_cooccurrence < 0 or math.isnan(max_cooccurrence):
             raise ValueError("Invalid top_k or max_cooccurrence")
@@ -194,6 +196,7 @@ class BisociativeGraph:
         source_bridges = self._mechanisms.get(source_id, {})
         communities = self.detect_communities()
         candidates: List[StructuralGap] = []
+        from_swow = set()  # candidates whose distance came from SWOW word vectors
         for cand in self._nodes.values():
             if cand.id == source_id or cand.role == NodeRole.MECHANISM_BRIDGE:
                 continue
@@ -211,7 +214,9 @@ class BisociativeGraph:
             if require_bridge and not shared:
                 continue
             distance = cosine_distance(source.word_vector, cand.word_vector)
-            if distance is None:
+            if distance is not None:
+                from_swow.add(cand.id)
+            else:
                 distance = cosine_distance(source.embedding, cand.embedding)
             separate = cross if known else communities[source_id] != communities[cand.id]
             # Rarity is observed evidence, not a calibrated probability; structural support is
@@ -220,12 +225,17 @@ class BisociativeGraph:
             candidates.append(StructuralGap(source, cand, novelty, freq, shared, distance, cross,
                                             self._associative.get(_key(source_id, cand.id))))
         scale = _percentile_scale([g.associative_cost for g in candidates if g.associative_cost is not None]) if remoteness_weight > 0.0 else None
+        dist_scale = _percentile_scale([g.semantic_distance for g in candidates if g.node_b.id in from_swow]) if scale is not None else None
         scored = []
         for gap in candidates:
             if scale is None or gap.associative_cost is None:
                 scored.append(gap)
-            else:
-                scored.append(replace(gap, novelty_score=gap.novelty_score + remoteness_weight * scale(gap.associative_cost)))
+                continue
+            remote = scale(gap.associative_cost)
+            if dist_scale is not None and gap.node_b.id in from_swow:
+                # SWOW already counted once through the word-vector distance: only the remoteness it does not show adds.
+                remote = max(0.0, remote - dist_scale(gap.semantic_distance))
+            scored.append(replace(gap, novelty_score=gap.novelty_score + remoteness_weight * remote))
         scored.sort(key=lambda g: (-g.novelty_score, g.node_b.id))
         return scored[:top_k]
 
