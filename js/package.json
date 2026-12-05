@@ -1,6 +1,6 @@
 {
   "name": "@hereliesaz/otherwise",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "The otherwise engine: rank structural-gap pairs between a problem and a distant domain, with word-association remoteness and synthesis prompts. Runs locally, calls no network or model. Installs with its data, including the SWOW graph and idioms.",
   "type": "module",
   "license": "MIT",
@@ -42,7 +42,6 @@
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "@hereliesaz/otherwise-data": "0.2.0",
-    "@hereliesaz/otherwise-data-swow": "0.2.0"
+    "@hereliesaz/otherwise-data": "0.2.1"
   }
 }

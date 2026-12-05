@@ -1,8 +1,7 @@
 """Loader for the otherwise data files, which live outside the code package.
 
 An explicit root (the ``root`` argument, else env ``OTHERWISE_DATA``) is used alone. Otherwise these roots are searched in order: the installed
-``otherwise_data`` and ``otherwise_data_swow`` packages (pip ``otherwise-engine-data`` and
-``otherwise-engine-data-swow``), then the ``data`` folder of the source repository. A root holds
+``otherwise_data`` package (pip ``otherwise-engine-data``, mixed licenses; ``swow/`` is CC BY-NC-ND 3.0), then the ``data`` folder of the source repository. A root holds
 ``core/``, ``swow/``, ``idioms/``, ``norms/`` and ``vectors/`` subfolders; the first root that has a file wins.
 """
 from __future__ import annotations
@@ -48,7 +47,7 @@ class DataDir:
             self.roots = [Path(explicit)]
         else:
             self.roots = []
-            for module in ("otherwise_data", "otherwise_data_swow"):
+            for module in ("otherwise_data",):
                 try:
                     self.roots.append(Path(importlib.import_module(module).ROOT))
                 except ImportError:

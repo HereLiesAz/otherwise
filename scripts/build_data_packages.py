@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Assemble the four data packages into dist/ (npm and PyPI, core and SWOW) from data/, NOTICE.md and LICENSES/.
+"""Assemble the two data packages into dist/ (npm and PyPI) from data/, NOTICE.md and LICENSES/.
 
-The SWOW package is separate because its terms (CC BY-NC-ND 3.0, non-commercial) differ from everything else.
+Each package carries every data directory, SWOW included, so its license is a mixed expression: the SWOW files are
+CC BY-NC-ND 3.0 (non-commercial) and the rest keep their own terms (see NOTICE.md). One package, one place to attribute.
 Nothing is published here; `npm pack` / `python -m build` on each directory produce the artifacts.
 """
 import json
@@ -11,23 +12,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-VERSION = "0.2.0"
-CORE_DIRS = ["core", "norms", "idioms", "vectors"]
-SWOW_DIRS = ["swow"]
-CORE_LICENSES = ["CC-BY-4.0.txt", "CC-BY-SA-4.0.txt"]
-SWOW_LICENSES = ["CC-BY-NC-ND-3.0.txt"]
-
-SWOW_NOTICE = """# Notice: SWOW association graph
-
-`swow/edges.tsv` is a pruned adaptation of **Small World of Words, SWOW-EN18**: De Deyne, S., Navarro, D. J., Perfors, A., Brysbaert, M., & Storms, G. (2019). The "Small World of Words" English word association norms for over 12,000 cue words. Behavior Research Methods, 51, 987-1006. https://doi.org/10.3758/s13428-018-1115-7
-
-License: CC BY-NC-ND 3.0 (LICENSE-CC-BY-NC-ND-3.0.txt). Non-commercial use only. The 20 strongest R123 responses per cue are kept (244,242 edges, 24,907 words) with R1 strengths. Cite the authors wherever you use it.
-
-`swow/word-vectors.tsv` is computed from that graph (PPMI + truncated SVD, 128 dimensions, integers; see `word-vectors.json`). It is derived data under the same terms: non-commercial, attribution required.
-
-It is shipped here as a graph derived from SWOW, on the package owner's position that this is not a redistribution of the source data and on their stated permission to reuse the data for research; separate permission from the authors for public redistribution has not been obtained. Anyone installing this package is bound by the license above. Do not use it commercially or pass it on in violation of its terms.
-"""
-
+VERSION = "0.2.1"
+DATA_DIRS = ["core", "norms", "idioms", "vectors", "swow"]
+LICENSE_FILES = ["CC-BY-4.0.txt", "CC-BY-SA-4.0.txt", "CC-BY-NC-ND-3.0.txt"]
 
 def clean(path):
     if path.exists():
@@ -92,14 +79,12 @@ include-package-data = true
 
 
 def main():
-    core_notice = (ROOT / "NOTICE.md").read_text(encoding="utf-8")
-    core_desc = "Data for the otherwise engine: concept library, definitions, WordNet/VerbNet lexicon, frequency norms, idioms, vectors."
-    core_license = "SEE LICENSE IN NOTICE.md"
-    swow_desc = "SWOW-EN18 word-association graph for the otherwise engine (CC BY-NC-ND 3.0, non-commercial)."
-    npm("@hereliesaz/otherwise-data", core_desc, core_license, CORE_DIRS, CORE_LICENSES, core_notice)
-    npm("@hereliesaz/otherwise-data-swow", swow_desc, "CC-BY-NC-ND-3.0", SWOW_DIRS, SWOW_LICENSES, SWOW_NOTICE)
-    py("otherwise-engine-data", "otherwise_data", core_desc, core_license, CORE_DIRS, CORE_LICENSES, core_notice)
-    py("otherwise-engine-data-swow", "otherwise_data_swow", swow_desc, "CC-BY-NC-ND-3.0", SWOW_DIRS, SWOW_LICENSES, SWOW_NOTICE)
+    notice = (ROOT / "NOTICE.md").read_text(encoding="utf-8")
+    desc = ("Data for the otherwise engine: concept library, lexicon, norms, idioms, vectors and the SWOW word-association graph. "
+            "Mixed licenses; the SWOW files are CC BY-NC-ND 3.0 (non-commercial). See NOTICE.md.")
+    license_field = "SEE LICENSE IN NOTICE.md"
+    npm("@hereliesaz/otherwise-data", desc, license_field, DATA_DIRS, LICENSE_FILES, notice)
+    py("otherwise-engine-data", "otherwise_data", desc, license_field, DATA_DIRS, LICENSE_FILES, notice)
     print("data packages written under", DIST)
 
 
