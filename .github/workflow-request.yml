@@ -51,4 +51,6 @@ requested:
 # If the needed capability is absent from the menu, describe the GENERAL workflow
 # to add to HereLiesAz/workflows. This is a request, not executable automation.
 # python-package-publish was requested and is submitted in HereLiesAz/workflows (PyPI trusted publishing, no new token).
+# build-dist.yml is a target-local, reviewed workflow (exact blob admitted in HereLiesAz/workflows
+# scripts/sync_repository.py): it rebuilds dist/otherwise.skill and dist/otherwise-<version>.azp and commits them to main.
 new_workflow_request: {}

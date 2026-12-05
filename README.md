@@ -39,8 +39,8 @@ scripts/kotlin-check.sh                        # Kotlin tests (31), JS and Wasm 
 node scripts/build-engine.mjs                  # copy the compiled engine into js/engine
 (cd js && npm test)                            # 9 unit tests; CLI regression runs via node js/test/cli.test.mjs
 python3 -m unittest discover -s python/tests   # 41 tests
-python3 scripts/build_skill.py                 # otherwise.skill
+python3 scripts/build_skill.py                 # dist/otherwise.skill (then `cd azp && npm ci && npm run build` for dist/otherwise-<version>.azp)
 python3 scripts/build_data_packages.py         # dist/ data packages (npm and PyPI)
 ~~~
 
-Automation comes from the central `HereLiesAz/workflows` catalog (see `.github/workflow-request.yml`); this repository has no local workflows.
+Automation comes from the central `HereLiesAz/workflows` catalog (see `.github/workflow-request.yml`); the one local workflow, `.github/workflows/build-dist.yml`, rebuilds `dist/otherwise.skill` and `dist/otherwise-<version>.azp` from tracked sources on every push to `main` and commits them (`[skip ci]`, no force, only when the bytes change). Do not edit or force-add them.

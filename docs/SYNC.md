@@ -5,7 +5,7 @@
 ~~~
 kotlin/ (source) --compile--> js/engine (generated, gitignored; shipped in the npm package)
 kotlin/ (source) --golden fixtures--> python/ (port) and js/ CLI parity
-kotlin/ + js/ + data/ --scripts/build_skill.py--> otherwise.skill
+kotlin/ + js/ + data/ --scripts/build_skill.py--> dist/otherwise.skill (+ azp/ -> dist/otherwise-<version>.azp, committed by build-dist.yml)
 data/ --scripts/build_data_packages.py--> npm and PyPI data packages
 ~~~
 
