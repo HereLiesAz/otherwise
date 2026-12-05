@@ -7,6 +7,8 @@
 - [x] Skill builder, data package builder
 - [x] .azp package built and verified (docs/AZP.md); store submission awaits Az
 - [x] SWOW and idioms in every distribution (hard deps; scripts/verify-fresh-install.sh; BundledDataTest)
+- [x] IMAGE_PREMISE mode in Kotlin, JS CLI and Python (meanings only; goldens in tests/fixtures/prompt-image-premise-golden.txt)
+- [ ] Version bump (minor, additive) before tagging, after Az confirms the tag plan
 - [ ] CI: central workflows requested in .github/workflow-request.yml; first central run unverified
 - [ ] Publish (needs Az's go-ahead and accounts, docs/PUBLISHING.md)
 - [ ] Python parity for the JS CLI's select/swow subcommands (not ported)

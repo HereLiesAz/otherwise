@@ -57,4 +57,17 @@ class PromptContextTest {
         assertFalse("no meaning" in PromptContext(idioms = idioms, idiomMinCosine = 0.5).blocks(listOf("threshold"), SynthesisMode.CREATIVE_WRITING))
         assertEquals("", PromptContext().blocks(listOf("threshold"), SynthesisMode.CREATIVE_WRITING))
     }
+
+    @Test fun imagePremiseGetsMeaningsOnlyNoWordsNoIdioms() {
+        val ctx = PromptContext(definitions, lexicon, norms, "buy time\tto delay\tthreshold:0.55")
+        val text = synthesisPrompt(gap, SynthesisMode.IMAGE_PREMISE, context = ctx)
+        assertTrue(text.startsWith(synthesisInstruction(SynthesisMode.IMAGE_PREMISE)))
+        assertTrue("Mechanism meanings:\n- threshold: A state change" in text)
+        assertFalse("Lexical material" in text || "limen" in text || "Idioms" in text, text)
+        assertEquals(synthesisPrompt(gap, SynthesisMode.IMAGE_PREMISE), synthesisPrompt(gap, SynthesisMode.IMAGE_PREMISE, context = PromptContext(lexicon = lexicon, norms = norms)))
+        val many = (1..6).map { "m$it" }
+        val out = PromptContext(many.joinToString("\n") { "$it\tmeaning $it" }).blocks(many, SynthesisMode.IMAGE_PREMISE)
+        assertTrue("m4" in out && "m5" !in out)
+        assertEquals("", PromptContext(definitions).blocks(listOf("unknown"), SynthesisMode.IMAGE_PREMISE))
+    }
 }

@@ -7,7 +7,7 @@ python3 scripts/build_skill.py      # assembles build/otherwise
 cd azp && npm install && npm run build && npm run verify
 ~~~
 
-`build.js` writes `otherwise-<version>.azp` with `writeAzp` from `@azphalt/azp` (a ZIP: `manifest.json` with file digests, `LICENSE`, and the skill at `skills/otherwise/`). `verify.js` runs `verifyAzp` and asserts the package carries the SWOW graph, the idioms, NOTICE.md, the three Creative Commons texts and the engine, and no image-mode files.
+`build.js` writes `otherwise-<version>.azp` with `writeAzp` from `@azphalt/azp` (a ZIP: `manifest.json` with file digests, `LICENSE`, and the skill at `skills/otherwise/`). `verify.js` runs `verifyAzp` and asserts the package carries the SWOW graph, the idioms, NOTICE.md, the three Creative Commons texts and the engine.
 
 The package ships SWOW (CC BY-NC-ND 3.0, non-commercial) and IdiomKB (unlicensed) by the owner's decision of 2026-12-05; the manifest license is an SPDX expression listing all of them. See [DATASETS.md](DATASETS.md).
 

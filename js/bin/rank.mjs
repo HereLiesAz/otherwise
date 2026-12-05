@@ -13,7 +13,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { rankAssociations, synthesisPromptWithContext, parseConceptRows, AssociationIndex } from '../engine/index.mjs';
 import { dataText, dataPath } from '../src/data.mjs';
 
-const MODES = ['PROBLEM_SOLVING', 'RHETORICAL_REFRAME', 'CREATIVE_WRITING'];
+const MODES = ['PROBLEM_SOLVING', 'RHETORICAL_REFRAME', 'CREATIVE_WRITING', 'IMAGE_PREMISE'];
 const lines = (body) => body.split('\n').filter((l) => l && !l.startsWith('#'));
 const argv = process.argv;
 const flag = (name) => argv.indexOf(name);

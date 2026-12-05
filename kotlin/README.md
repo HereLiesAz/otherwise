@@ -24,9 +24,11 @@ val context = PromptContext(definitions = definitionsTsv, lexicon = lexiconTsv)
 val prompt = synthesisPrompt(gap, SynthesisMode.PROBLEM_SOLVING, context = context)
 ~~~
 
+`SynthesisMode.IMAGE_PREMISE` builds a prompt whose context is mechanism meanings only (no lexical words, no idioms), because its instruction forbids requiring either domain's vocabulary.
+
 Other entry points: `ConceptRows.parse` (validates row files, names the offending line), `AssociationGraph` and `associationCosts` (SWOW remoteness, fed into `findStructuralGaps(remotenessWeight = ...)`), and the JS exports in `jsMain/BrowserApi.kt`. The library returns instructions only: the caller owns model invocation, access keys and evaluation.
 
-Tests: `scripts/kotlin-check.sh` from the repository root (31 JVM tests including parity against `tests/fixtures/`, plus JS and Wasm compilation). The JVM tests read data from `../data`.
+Tests: `scripts/kotlin-check.sh` from the repository root (JVM tests including parity against `tests/fixtures/`, plus JS and Wasm compilation). The JVM tests read data from `../data`.
 
 ## Bundled data
 

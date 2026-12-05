@@ -97,6 +97,14 @@ class PromptContextParityTest(unittest.TestCase):
                                self.BRIDGES + ["friction"])
         self.assertTrue(any(l.startswith("Idioms (IdiomKB") for l in actual))
 
+    def test_image_premise_matches_the_golden_file_and_carries_meanings_only(self):
+        gap = StructuralGap(ConceptNode("surge_then_lull"), ConceptNode("mast_seeding"), 1.0, 0.0, self.BRIDGES, None, True)
+        text = synthesis_prompt(gap, M.IMAGE_PREMISE, context=DATA.prompt_context())
+        golden = (FIXTURES_DIR / "prompt-image-premise-golden.txt").read_text(encoding="utf-8").rstrip("\n")
+        self.assertEqual(golden, text)
+        self.assertNotIn("Lexical material", text)
+        self.assertNotIn("Idioms", text)
+
     def test_exact_string_equality_with_the_golden_files(self):
         """Full-text equality. The skill lists per-mechanism lines in lexicon-file order while the gap keeps
         its own order (hence Kotlin's set comparison), so the blocks are built from bridges in lexicon order."""

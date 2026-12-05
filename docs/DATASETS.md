@@ -26,9 +26,9 @@ Vectors are on by default in every distribution (cosine term in novelty); `--no-
 - **wordfreq** frequencies are CC BY-SA 4.0: `norms.tsv` stays CC BY-SA 4.0 with attribution.
 - **VerbNet**: its license for the 3.4 release is not confirmed here. Confirm before relying on `lexicon.tsv` outside the owner's own use.
 
-## No image prompts
+## Image premises
 
-The otherwise engine has three modes: problem solving, rhetorical reframing, creative writing. It carries no image-generation prompt and none of the Infinite Prompts app's own concept catalog (`app-concepts.tsv`); both stay in Infinite Prompts.
+The engine has four modes: problem solving, rhetorical reframing, creative writing and `IMAGE_PREMISE`. An image premise prompt carries the mechanism meanings (`core/definitions.tsv`) and nothing else from these datasets: no lexicon words, no idioms. Its instruction forbids requiring either domain's objects, imagery or vocabulary, so word lists and idioms would contradict it. SWOW remoteness still applies, as a ranking signal only. The engine carries no image-generation prompt for any particular generator and none of the Infinite Prompts app's own concept catalog (`app-concepts.tsv`); those stay in Infinite Prompts.
 
 ## Regenerating
 

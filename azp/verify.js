@@ -20,6 +20,4 @@ const need = [
 ];
 const missing = need.filter((p) => !files.includes(p));
 if (missing.length) { console.error("verify: missing from package:\n" + missing.join("\n")); process.exit(1); }
-const mentionsImage = files.filter((p) => /image/i.test(p));
-if (mentionsImage.length) { console.error("verify: unexpected image files:\n" + mentionsImage.join("\n")); process.exit(1); }
 console.log(`verify: ${file} ok (${files.length} files, signed: ${result.signed})`);

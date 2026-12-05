@@ -28,7 +28,7 @@ const prompt = synthesisPromptWithContext(pick.anchor, pick.remote, pick.bridges
   'chiasmus', dataText('core/definitions.tsv'), dataText('core/lexicon.tsv'), '', '');
 ~~~
 
-Rows are `id<TAB>ROLE<TAB>domain<TAB>bridge1|bridge2` with roles `PROBLEM_TENSION`, `DOMAIN_VEHICLE`, `MECHANISM_BRIDGE`. Modes: `PROBLEM_SOLVING`, `RHETORICAL_REFRAME`, `CREATIVE_WRITING`. Record a pair only after a premise was written from it (`rememberAssociation`); pass the history back as observations so reused pairs are penalized.
+Rows are `id<TAB>ROLE<TAB>domain<TAB>bridge1|bridge2` with roles `PROBLEM_TENSION`, `DOMAIN_VEHICLE`, `MECHANISM_BRIDGE`. Modes: `PROBLEM_SOLVING`, `RHETORICAL_REFRAME`, `CREATIVE_WRITING`, `IMAGE_PREMISE` (mechanism meanings only; `imageSynthesisInstruction()` returns its instruction). Record a pair only after a premise was written from it (`rememberAssociation`); pass the history back as observations so reused pairs are penalized.
 
 ## CLI
 

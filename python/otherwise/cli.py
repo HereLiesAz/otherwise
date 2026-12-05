@@ -12,7 +12,7 @@ from .browser_api import AssociationIndex, rank_associations, synthesis_prompt_w
 from .concept_rows import parse_concept_rows
 from .data import DataDir
 
-MODES = ["PROBLEM_SOLVING", "RHETORICAL_REFRAME", "CREATIVE_WRITING"]
+MODES = ["PROBLEM_SOLVING", "RHETORICAL_REFRAME", "CREATIVE_WRITING", "IMAGE_PREMISE"]
 
 
 class _Fail(Exception):

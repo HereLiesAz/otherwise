@@ -40,13 +40,15 @@ class PromptContext(
         if (frequency.isEmpty()) list else list.sortedByDescending { frequency[it.lowercase()] ?: Double.NEGATIVE_INFINITY }
 
     /** The reference blocks for [bridges], or an empty string when there is nothing to add.
-     * At most [maxBridges] mechanisms are described.
+     * IMAGE_PREMISE gets mechanism meanings only: its instruction forbids requiring either domain's
+     * vocabulary, so no word lists or idioms are offered. At most [maxBridges] mechanisms are described.
      */
     fun blocks(bridges: List<String>, mode: SynthesisMode, maxBridges: Int = 4): String {
         val chosen = bridges.filter { it.isNotEmpty() }.take(maxBridges)
         val out = mutableListOf<String>()
         val described = chosen.mapNotNull { b -> meanings[b]?.let { "- $b: $it" } }
         if (described.isNotEmpty()) out.add("Mechanism meanings:\n" + described.joinToString("\n"))
+        if (mode == SynthesisMode.IMAGE_PREMISE) return out.joinToString("\n")
         val lexical = chosen.mapNotNull { b ->
             val entry = words[b] ?: return@mapNotNull null
             val terms = familiar(entry.terms).take(10).joinToString(", ")

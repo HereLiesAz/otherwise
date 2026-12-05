@@ -41,6 +41,10 @@ fun rankAssociations(rows: Array<String>, observations: Array<String>, embedding
         .map { listOf(it.nodeA.id, it.nodeB.id, it.noveltyScore.toString(), it.observedCooccurrence.toString(), it.sharedBridges.joinToString("|"), it.semanticDistance?.toString().orEmpty(), it.associativeCost?.toString().orEmpty()).joinToString("\t") }.toTypedArray()
 }
 
+/** The IMAGE_PREMISE instruction, for callers that build the rest of the prompt themselves. */
+@JsExport
+fun imageSynthesisInstruction(): String = synthesisInstruction(SynthesisMode.IMAGE_PREMISE)
+
 /** Mode names are SynthesisMode constants (e.g. PROBLEM_SOLVING); unknown names throw. */
 @JsExport
 fun synthesisInstructionFor(mode: String, rhetoricalDevice: String = "chiasmus"): String =
@@ -53,7 +57,7 @@ fun synthesisPromptFor(anchor: String, remote: String, bridges: String, mode: St
         StructuralGap(ConceptNode(anchor), ConceptNode(remote), 0.0, 0.0, bridges.split('|').filter { it.isNotEmpty() }, null, true),
         SynthesisMode.valueOf(mode), rhetoricalDevice)
 
-/** Reference blocks (mechanism meanings, lexical material, idioms) for pipe-separated bridges.
+/** Reference blocks (mechanism meanings; lexical material and idioms outside IMAGE_PREMISE) for pipe-separated bridges.
  * Arguments are raw TSV texts; pass an empty string for any that is not needed.
  */
 @JsExport

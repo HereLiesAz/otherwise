@@ -94,13 +94,16 @@ class PromptContext:
     def blocks(self, bridges: List[str], mode: "SynthesisMode", max_bridges: int = 4) -> str:
         """Reference blocks for ``bridges``, or "" when there is nothing to add.
 
-        At most ``max_bridges`` mechanisms are described.
+        IMAGE_PREMISE gets mechanism meanings only: its instruction forbids requiring either domain's
+        vocabulary, so no word lists or idioms are offered. At most ``max_bridges`` mechanisms are described.
         """
         chosen = [b for b in bridges if b][:max_bridges]
         out: List[str] = []
         described = [f"- {b}: {self._meanings[b]}" for b in chosen if b in self._meanings]
         if described:
             out.append("Mechanism meanings:\n" + "\n".join(described))
+        if mode.name == "IMAGE_PREMISE":
+            return "\n".join(out)
         lines = []
         for b in chosen:
             entry = self._words.get(b)
