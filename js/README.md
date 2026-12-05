@@ -2,12 +2,13 @@
 
 The otherwise engine for JavaScript. The ranking and prompt builders are the Kotlin engine compiled to an ES module (`engine/`); `src/selection.mjs` and `src/feedback.mjs` are the original Infinite Prompts PWA's JS layer (least-used pair selection, history, reversible votes). There is deliberately no second JS graph algorithm.
 
-Node 18 or newer. The engine needs data files, which are separate packages with their own licenses:
+Node 18 or newer. One install brings everything, SWOW and the idioms included:
 
 ~~~sh
-npm install @hereliesaz/otherwise @hereliesaz/otherwise-data
-npm install @hereliesaz/otherwise-data-swow   # optional: association remoteness; CC BY-NC-ND 3.0, non-commercial
+npm install @hereliesaz/otherwise
 ~~~
+
+`@hereliesaz/otherwise-data` (library, lexicon, norms, idioms, vectors) and `@hereliesaz/otherwise-data-swow` (SWOW association graph) are hard dependencies and install automatically. They keep their own licenses, and **the SWOW graph is CC BY-NC-ND 3.0, non-commercial**, so the installed bundle as a whole is non-commercial. See NOTICE.md.
 
 Or set `OTHERWISE_DATA` to a folder with `core/ norms/ idioms/ vectors/ swow/`.
 

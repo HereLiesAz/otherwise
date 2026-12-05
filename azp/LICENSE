@@ -1,0 +1,35 @@
+otherwise: licenses in this package
+
+The code (engine, scripts, SKILL.md) is MIT:
+
+    MIT License
+
+    Copyright (c) 2026 HereLiesAz
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+    associated documentation files (the "Software"), to deal in the Software without restriction,
+    including without limitation the rights to use, copy, modify, merge, publish, distribute,
+    sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all copies or
+    substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+    NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+    NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+    DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+    OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The DATA in this package is NOT covered by the MIT license. Each dataset keeps its own terms:
+
+  - data/core/lexicon.tsv       Open English WordNet 2024 (CC-BY-4.0, Princeton notice) and VerbNet 3.4
+  - data/norms/norms.tsv        wordfreq (CC-BY-SA-4.0)
+  - data/idioms/idioms.tsv      IdiomKB (no stated license; LicenseRef-IdiomKB-unlicensed) and MAGPIE (CC-BY-4.0)
+  - data/swow/edges.tsv         SWOW-EN18 (CC-BY-NC-ND-3.0): NON-COMMERCIAL USE ONLY; attribution to De Deyne et al. (2019) required
+  - data/vectors/               all-MiniLM-L6-v2 embeddings (model Apache-2.0)
+  - data/core/library.tsv, definitions.tsv, concepts.md, swow-words.tsv   the project's own, MIT
+
+The sources, attributions and the redistribution decisions of record are in skills/otherwise/NOTICE.md.
+The full texts of CC-BY-4.0, CC-BY-SA-4.0 and CC-BY-NC-ND-3.0 are in skills/otherwise/LICENSES/.
+Anyone receiving this package is bound by those terms; do not use the SWOW data commercially.

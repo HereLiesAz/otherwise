@@ -18,12 +18,7 @@ or run in place with `PYTHONPATH=python`.
 
 ## Data
 
-The code package carries no data; install it separately, because the data has its own licences:
-
-~~~sh
-pip install otherwise-engine-data            # library, lexicon, norms, idioms, vectors
-pip install otherwise-engine-data-swow       # optional: SWOW association graph, CC BY-NC-ND 3.0, non-commercial
-~~~
+`pip install otherwise-engine` installs the data with it, SWOW and the idioms included. `otherwise-engine-data` (library, lexicon, norms, idioms, vectors) and `otherwise-engine-data-swow` (SWOW association graph) are hard dependencies, each keeping its own licence. **SWOW is CC BY-NC-ND 3.0, non-commercial**, so the installed bundle as a whole is non-commercial.
 
 The loader searches the folder given to `DataDir(path)`, else the env var `OTHERWISE_DATA` (either is used alone), then the
 installed data packages, then the repository's `data/`. A missing file raises `DataFileNotFoundError` naming the file.

@@ -17,5 +17,5 @@ Nothing is published yet. Every step below needs the owner's go-ahead, and publi
 - The npm scope `@hereliesaz` must belong to the owner's npm account (the name is free as of 2026-12-05). The central `NPM_AUTH_TOKEN` must be able to publish it.
 - PyPI: `otherwise` is taken by an unrelated 2023 placeholder, so the engine is `otherwise-engine`. The central catalog has no PyPI secret. A new workflow request must name `PYPI_API_TOKEN` (authenticates to PyPI so the workflow can upload the distributions), or use PyPI trusted publishing instead.
 - Kotlin: JitPack needs no account, only a release tag. GitHub Packages needs the workflow's `GITHUB_TOKEN` with `packages: write`.
-- Release order matters: data packages before the engine, since the engine's peer dependencies point at them.
+- Release order matters: data packages before the engine, since the engine hard-depends on them (npm `dependencies`, PyPI `dependencies`, Gradle `api(project(":otherwise-data"))`; publish `com.hereliesaz:otherwise-data` before `com.hereliesaz:otherwise`).
 - The CC BY-NC-ND data is public once its package is published. Unpublishing does not recall copies.

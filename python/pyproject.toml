@@ -8,9 +8,9 @@ version = "0.1.0"
 description = "Dependency-free Python port of the otherwise engine: bisociative ranking, word-association remoteness and synthesis prompts."
 readme = "README.md"
 requires-python = ">=3.9"
-dependencies = []
-# The code is MIT-licensed. The data files (SWOW, WordNet,
-# VerbNet, IdiomKB, wordfreq, ...) are NOT part of this package and carry their own licences; see the data NOTICE.md.
+# The data installs with the engine so SWOW and the idioms work out of the box. The code is MIT; the data packages carry their
+# own licences (SWOW is CC BY-NC-ND 3.0, non-commercial); see their NOTICE.md.
+dependencies = ["otherwise-engine-data==0.1.0", "otherwise-engine-data-swow==0.1.0"]
 license = { text = "MIT" }
 classifiers = [
     "Programming Language :: Python :: 3",

@@ -5,7 +5,8 @@
 - [x] npm package (selection and feedback layer, CLI, compiled engine), 9 tests plus CLI regression
 - [x] Python port, 42 tests
 - [x] Skill builder, data package builder
-- [ ] .azp package: needs the azphalt manifest spec (docs/AZP.md)
+- [x] .azp package built and verified (docs/AZP.md); store submission awaits Az
+- [x] SWOW and idioms in every distribution (hard deps; scripts/verify-fresh-install.sh; BundledDataTest)
 - [ ] CI: central workflows requested in .github/workflow-request.yml; first central run unverified
 - [ ] Publish (needs Az's go-ahead and accounts, docs/PUBLISHING.md)
 - [ ] Python parity for the JS CLI's select/swow subcommands (not ported)
