@@ -1,20 +1,46 @@
-# HereLiesAz Repository Starter
+# otherwise
 
-General-purpose starter for new HereLiesAz repositories.
+The otherwise engine: rank structural-gap pairs between a problem and a distant domain, using a typed concept graph (tensions, domain vehicles, shared mechanisms), optional MiniLM vectors, word-association remoteness (SWOW), and provider-neutral synthesis prompts for problem solving, rhetorical reframing and creative writing. It runs locally and never calls a network service or a model. It is the source of truth for the engine; Infinite Prompts consumes it.
 
-This template deliberately contains **no executable GitHub Actions implementation**. Repository automation is selected from the central `HereLiesAz/workflows` catalog.
+Novelty and remoteness are evidence for a candidate analogy, not proof that it holds. A shared word is not a mechanism.
 
-## Start here
+| Target | Where | Name |
+| --- | --- | --- |
+| Kotlin Multiplatform (jvm, js, wasmJs) | [kotlin/](kotlin/README.md) | `com.hereliesaz:otherwise` |
+| npm (compiled engine plus the Infinite Prompts PWA's selection layer, CLI) | [js/](js/README.md) | `@hereliesaz/otherwise` |
+| Python (standard library only) | [python/](python/README.md) | `otherwise-engine`, import `otherwise` |
+| Claude skill | [skill/](skill/SKILL.md), built by `scripts/build_skill.py` | `otherwise.skill` |
+| `.azp` package for the azphalt store | [docs/AZP.md](docs/AZP.md) | pending the format spec |
 
-1. Rename/update the repository metadata and this README.
-2. Choose automation in `.github/workflow-request.yml`.
-3. Reuse existing central workflows and secrets whenever possible.
-4. If a capability is missing, submit a generalized workflow to `HereLiesAz/workflows`; do not create a one-off local implementation.
-5. Keep `version.properties` as the canonical project version state unless the repository has an established compatible version contract.
+The engine has one implementation (Kotlin). JS runs it compiled; Python is a port held to it by shared golden files in `tests/fixtures/`.
 
-For framework-specific projects, prefer one of the dedicated templates:
+## Data and licenses
 
-- `HereLiesAz/android-app-template`
-- `HereLiesAz/compose-multiplatform-template`
-- `HereLiesAz/react-app-template`
-- `HereLiesAz/gradle-library-template`
+Data is separate from code and keeps its own terms. Read [NOTICE.md](NOTICE.md) and [docs/DATASETS.md](docs/DATASETS.md) before redistributing. In short: the engine is MIT; `@hereliesaz/otherwise-data` carries the library, WordNet/VerbNet lexicon, CC BY-SA norms and IdiomKB idioms; `@hereliesaz/otherwise-data-swow` carries the SWOW graph, **CC BY-NC-ND 3.0, non-commercial**. Both are published at the owner's decision with every attribution kept.
+
+## Layout
+
+~~~
+kotlin/          KMP library and tests (JVM tests read ../data and ../tests/fixtures)
+js/              npm package: bin/ CLI, src/ selection and data lookup, engine/ (generated), test/
+python/          pure-Python port, tests/
+skill/           SKILL.md for the generated skill
+data/            core/ norms/ idioms/ vectors/ swow/
+LICENSES/        license texts for the data
+tests/fixtures/  golden outputs shared by Kotlin, JS and Python
+scripts/         builds: engine, skill, data packages, dataset regeneration
+docs/            DATASETS.md, SYNC.md, PUBLISHING.md, AZP.md
+~~~
+
+## Build and test
+
+~~~sh
+scripts/kotlin-check.sh                        # Kotlin tests (31), JS and Wasm compile; retries transient Maven 429s
+node scripts/build-engine.mjs                  # copy the compiled engine into js/engine
+(cd js && npm test)                            # 9 unit tests; CLI regression runs via node js/test/cli.test.mjs
+python3 -m unittest discover -s python/tests   # 41 tests
+python3 scripts/build_skill.py                 # otherwise.skill
+python3 scripts/build_data_packages.py         # dist/ data packages (npm and PyPI)
+~~~
+
+Automation comes from the central `HereLiesAz/workflows` catalog (see `.github/workflow-request.yml`); this repository has no local workflows.

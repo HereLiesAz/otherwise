@@ -1,0 +1,48 @@
+# @hereliesaz/otherwise
+
+The otherwise engine for JavaScript. The ranking and prompt builders are the Kotlin engine compiled to an ES module (`engine/`); `src/selection.mjs` and `src/feedback.mjs` are the original Infinite Prompts PWA's JS layer (least-used pair selection, history, reversible votes). There is deliberately no second JS graph algorithm.
+
+Node 18 or newer. The engine needs data files, which are separate packages with their own licenses:
+
+~~~sh
+npm install @hereliesaz/otherwise @hereliesaz/otherwise-data
+npm install @hereliesaz/otherwise-data-swow   # optional: association remoteness; CC BY-NC-ND 3.0, non-commercial
+~~~
+
+Or set `OTHERWISE_DATA` to a folder with `core/ norms/ idioms/ vectors/ swow/`.
+
+## Library
+
+~~~js
+import { rankAssociations, synthesisPromptWithContext, dataText,
+         selectAssociation, rememberAssociation, parseRanked } from '@hereliesaz/otherwise';
+
+const rows = [
+  'signups\tPROBLEM_TENSION\tvolunteering\tthreshold|buffering',
+  ...dataText('core/library.tsv').split('\n').filter((l) => l && !l.startsWith('#')),
+];
+const ranked = parseRanked(rankAssociations(rows, []));          // [{anchor, remote, novelty, observed, bridges}]
+const pick = selectAssociation(ranked.filter((g) => g.anchor === 'signups'), [], [], Math.random);
+const prompt = synthesisPromptWithContext(pick.anchor, pick.remote, pick.bridges.join('|'), 'PROBLEM_SOLVING',
+  'chiasmus', dataText('core/definitions.tsv'), dataText('core/lexicon.tsv'), '', '');
+~~~
+
+Rows are `id<TAB>ROLE<TAB>domain<TAB>bridge1|bridge2` with roles `PROBLEM_TENSION`, `DOMAIN_VEHICLE`, `MECHANISM_BRIDGE`. Modes: `PROBLEM_SOLVING`, `RHETORICAL_REFRAME`, `CREATIVE_WRITING`. Record a pair only after a premise was written from it (`rememberAssociation`); pass the history back as observations so reused pairs are penalized.
+
+## CLI
+
+~~~sh
+echo '{"rows":["signups\tPROBLEM_TENSION\tvolunteering\tsynchronization|buffering"]}' \
+  | npx otherwise rank --library --anchors signups --vectors --swow
+npx otherwise rank --prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold"
+npx otherwise select pick --history h.json --ratings r.json < ranked.tsv
+npx otherwise swow path bundled surge_then_lull mast_seeding
+~~~
+
+`rank` flags: `--library`, `--anchors a,b`, `--vectors`, `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Run `npx otherwise` for the command list.
+
+## Tests
+
+`npm test` runs the selection and feedback unit tests; `node test/cli.test.mjs` runs the CLI regression. The engine must be built first (`node ../scripts/build-engine.mjs`, which `prepack` does).
+
+License: MIT (code). Data licenses: see the data packages and the repository NOTICE.md.

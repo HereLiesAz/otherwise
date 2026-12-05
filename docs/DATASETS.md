@@ -1,0 +1,38 @@
+# Datasets
+
+[NOTICE.md](../NOTICE.md) is the authoritative source and license notice for every dataset; this page summarizes status, how each file is used, and the licensing decisions on record. License texts are in [LICENSES/](../LICENSES/).
+
+| File | Origin | Terms | Ships in |
+| --- | --- | --- | --- |
+| `core/library.tsv` | Authored (160 mechanisms, 60 tensions, 167 domain vehicles) | Project's own, MIT | `otherwise-data` |
+| `core/definitions.tsv` | Authored one-line mechanism definitions | Project's own, MIT | `otherwise-data` |
+| `core/concepts.md` | Readable taxonomy of the library | Project's own, MIT | `otherwise-data` |
+| `core/swow-words.tsv` | Authored cue-word choices mapping concepts to SWOW words | Project's own, MIT | `otherwise-data` |
+| `core/lexicon.tsv` | Open English WordNet 2024 (CC BY 4.0, Princeton notice) and VerbNet 3.4 | Attribution required; VerbNet license unconfirmed | `otherwise-data` |
+| `norms/norms.tsv` | wordfreq Zipf frequencies, 38,382 words | CC BY-SA 4.0; the file stays under that license | `otherwise-data` |
+| `idioms/idioms.tsv` | IdiomKB (4,002 idioms, model-written meanings) plus 12 MAGPIE idioms, with MiniLM cosines to each mechanism | IdiomKB states no license; MAGPIE CC BY 4.0 | `otherwise-data` |
+| `vectors/` | all-MiniLM-L6-v2 embeddings of the library's tensions and vehicles | Model Apache-2.0; derived | `otherwise-data` |
+| `swow/edges.tsv` | SWOW-EN18, top 20 responses per cue (De Deyne et al. 2019) | **CC BY-NC-ND 3.0, non-commercial** | `otherwise-data-swow` only |
+
+`otherwise-data` is `@hereliesaz/otherwise-data` on npm and `otherwise-engine-data` on PyPI; the SWOW package is `@hereliesaz/otherwise-data-swow` and `otherwise-engine-data-swow`. SWOW lives in its own package so that the engine and the core data stay usable commercially, and so that installing it is a deliberate act that carries its license.
+
+## Licensing decisions on record
+
+- **2026-12-05, Az (project owner): include SWOW and IdiomKB in the published packages and keep every Creative Commons attribution and license term.** The redistribution call is theirs, as it is in Infinite Prompts.
+- **SWOW-EN18** is CC BY-NC-ND 3.0: non-commercial, no adaptations without permission, not to be passed on without the authors' permission. `swow/edges.tsv` is a pruned adaptation. It is used on the owner's stated permission to reuse the data for research. This repository and its packages are public, so publishing it is a redistribution decision the owner made knowingly; no separate permission for public redistribution has been obtained. If the permission does not cover it, remove `data/swow/` and unpublish the SWOW packages; remoteness then reports unknown.
+- **IdiomKB** states no license; the owner chose to ship it. Remove `data/idioms/` if the authors object.
+- **wordfreq** frequencies are CC BY-SA 4.0: `norms.tsv` stays CC BY-SA 4.0 with attribution.
+- **VerbNet**: its license for the 3.4 release is not confirmed here. Confirm before relying on `lexicon.tsv` outside the owner's own use.
+
+## No image prompts
+
+The otherwise engine has three modes: problem solving, rhetorical reframing, creative writing. It carries no image-generation prompt and none of the Infinite Prompts app's own concept catalog (`app-concepts.tsv`); both stay in Infinite Prompts.
+
+## Regenerating
+
+`scripts/build_lexicon.py`, `scripts/build_idioms.py` and `scripts/build_norms.py` rebuild `lexicon.tsv`, `idioms.tsv` and `norms.tsv` from their sources (they need those sources and, for idioms, an embedding model, so they are build-time only). `scripts/build_data_packages.py` assembles the four data packages in `dist/`.
+
+## Catalog rules
+
+- Concept ids in `library.tsv` are frozen once released; stored histories refer to them.
+- Library ids use underscores; the encoder reads them as words.

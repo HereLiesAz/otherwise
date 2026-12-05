@@ -1,0 +1,82 @@
+# otherwise-engine (Python)
+
+Dependency-free (standard library only, Python >= 3.9) port of the Kotlin `otherwise` module behind
+the otherwise skill: bisociative ranking of concept pairs, word-association (SWOW) remoteness, and
+provider-neutral synthesis prompts. Numbers and prompt text match the Kotlin and JS runtimes (see Tests).
+
+Remoteness is lay word association and novelty is observed rarity. Both are evidence for a candidate
+analogy, never proof that it is valid. The package makes no network requests.
+
+## Install
+
+~~~sh
+pip install ./python          # from the repository root
+python3 -m otherwise --help
+~~~
+
+or run in place with `PYTHONPATH=python`.
+
+## Data
+
+The code package carries no data; install it separately, because the data has its own licences:
+
+~~~sh
+pip install otherwise-engine-data            # library, lexicon, norms, idioms, vectors
+pip install otherwise-engine-data-swow       # optional: SWOW association graph, CC BY-NC-ND 3.0, non-commercial
+~~~
+
+The loader searches the folder given to `DataDir(path)`, else the env var `OTHERWISE_DATA` (either is used alone), then the
+installed data packages, then the repository's `data/`. A missing file raises `DataFileNotFoundError` naming the file.
+See the repository NOTICE.md for the terms of SWOW, WordNet, VerbNet, IdiomKB and wordfreq. The code is MIT.
+
+## Library use
+
+~~~python
+from otherwise import (DataDir, build_graph, NodeRole, SynthesisMode, synthesis_prompt,
+                                  BisociativeGraph, ConceptNode, rank_associations, AssociationIndex)
+
+data = DataDir()                                   # OTHERWISE_DATA or <repo>/data
+rows = data.library_rows()                         # validated concept rows
+graph = build_graph(rows)                          # BisociativeGraph
+gaps = graph.find_structural_gaps("surge_then_lull", NodeRole.DOMAIN_VEHICLE, top_k=3)
+
+# Remoteness from SWOW word associations, blended into novelty:
+index = data.association_index()
+words = "\n".join(f"{k}\t{v}" for k, v in data.swow_words().items())
+costs = index.costs(words, rows)                   # "anchor<TAB>remote<TAB>cost" lines
+for line in rank_associations(rows, [], remoteness=costs, remoteness_weight=0.25)[:3]:
+    print(line)                                    # anchor, remote, novelty, observed, bridges, cosine, cost
+
+print(index.path("wave", "forest"))                # hops<TAB>cost<TAB>chain
+
+# Prompt with mechanism meanings, lexical material and idioms:
+print(synthesis_prompt(gaps[0], SynthesisMode.CREATIVE_WRITING, context=data.prompt_context()))
+~~~
+
+Mirrors of the Kotlin/JS exports (snake_case): `parse_concept_rows`, `rank_associations`,
+`synthesis_instruction_for`, `synthesis_prompt_for`,
+`synthesis_context_for`, `synthesis_prompt_with_context`, `AssociationIndex` (`words`, `costs`, `path`,
+`near`, `cosine`). Core classes: `BisociativeGraph` (`add_node`, `add_edge`, `link_mechanism`,
+`set_associative_cost`, `ingest_text`, `detect_communities`, `find_structural_gaps`, `export_to_gexf`),
+`AssociationGraph`, `PromptContext`, `ConceptNode`, `StructuralGap`.
+
+## Command line
+
+~~~sh
+# rank: stdin JSON {"rows": [...], "observations": [...], "embeddings": [...], "words": {id: cue}}
+echo '{}' | python3 -m otherwise rank --library --anchors surge_then_lull --swow --remote-weight 0.25
+# prompt: MODE ANCHOR REMOTE "bridge1|bridge2" [DEVICE] [--norms FILE | --bundled-norms] [--idiom-min X]
+python3 -m otherwise prompt CREATIVE_WRITING surge_then_lull mast_seeding "buffering|threshold"
+~~~
+
+`rank` options: `--library`, `--anchors a,b`, `--vectors`, `--swow [DIR]` (adds hops and cost columns), `--remote-weight W`,
+`--history FILE`. Global `--data DIR` selects the data directory. Errors print `otherwise: ...` to stderr and exit 1.
+
+## Tests
+
+~~~sh
+python3 -m unittest discover -s python/tests      # from the repository root
+~~~
+
+Includes the Kotlin commonTest cases and golden parity against `tests/fixtures` (library ranking to 1e-9,
+SWOW paths, prompt text).

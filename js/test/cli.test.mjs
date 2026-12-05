@@ -1,0 +1,97 @@
+// Regression tests for the CLI scripts. Run: npm test
+import { spawnSync } from 'node:child_process';
+import { mkdtempSync, writeFileSync, readFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import assert from 'node:assert/strict';
+
+const script = (name) => new URL(`../bin/${name}`, import.meta.url).pathname;
+const run = (name, args = [], input = '') => spawnSync('node', [script(name), ...args], { input, encoding: 'utf8' });
+const rank = (input, args = []) => run('rank.mjs', args, JSON.stringify(input));
+const cols = (stdout) => stdout.replace(/\n$/, '').split('\n').map((l) => l.split('\t'));
+const rows = [
+  't1\tPROBLEM_TENSION\tsoftware\tqueue|latency',
+  'v1\tDOMAIN_VEHICLE\tmedicine\tqueue',
+  'v2\tDOMAIN_VEHICLE\tbeekeeping\tlatency|release',
+];
+
+// A bridge named but not declared is added, and every addition is listed.
+const missing = rank({ rows });
+assert.equal(missing.status, 0, missing.stderr);
+assert.match(missing.stderr, /added 3 missing MECHANISM_BRIDGE row\(s\): queue, latency, release/);
+assert.match(missing.stdout, /^t1\tv1\t/m);
+const declared = rank({ rows: [...rows, 'queue\tMECHANISM_BRIDGE\t\t', 'latency\tMECHANISM_BRIDGE\t\t', 'release\tMECHANISM_BRIDGE\t\t'] });
+assert.equal(declared.status, 0);
+assert.equal(declared.stderr, '');
+assert.equal(declared.stdout, missing.stdout);
+
+// Validation errors come from the Kotlin parser and name the row.
+const badRole = rank({ rows: ['x\tNOPE\t\t'] });
+assert.equal(badRole.status, 1);
+assert.match(badRole.stderr, /line 1.*role must be one of/);
+assert.match(rank({ rows: ['a\tDOMAIN_VEHICLE\tx\t', 'a\tDOMAIN_VEHICLE\ty\t'] }).stderr, /duplicate id "a"/);
+
+// Library merge and anchor scoping.
+const lib = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull']);
+assert.equal(lib.status, 0, lib.stderr);
+assert.ok(cols(lib.stdout).every((c) => c[0] === 'surge_then_lull' && c.length === 6));
+assert.equal(rank({ rows: [] }, ['--library', '--anchors', 'no_such_tension']).status, 1);
+
+// Bundled MiniLM vectors add a cosine distance in [0, 2]; without --vectors the column is empty.
+const plain = cols(lib.stdout);
+assert.ok(plain.every((c) => c[5] === ''));
+const vec = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--vectors']);
+assert.equal(vec.status, 0, vec.stderr);
+assert.match(vec.stderr, /bundled vectors cover \d+ of \d+ concepts/);
+assert.ok(cols(vec.stdout).every((c) => c[5] !== '' && Number(c[5]) >= 0 && Number(c[5]) <= 2));
+assert.equal(rank({ rows: [], embeddings: ['ghost\t1,0'] }, ['--library']).status, 1);
+
+// Association columns, and a positive remote weight raises novelty only where a cost exists.
+const swow = cols(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--swow']).stdout);
+assert.ok(swow.every((c) => c.length === 8 && Number(c[6]) >= 1 && Number(c[7]) > 0));
+const weighted = cols(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--remote-weight', '0.25']).stdout);
+assert.ok(weighted.every((c) => c.length === 6));
+const base = new Map(plain.map((c) => [c[1], Number(c[2])]));
+assert.ok(weighted.every((c) => Number(c[2]) >= base.get(c[1]) - 1e-9 && Number(c[2]) <= base.get(c[1]) + 0.25 + 1e-9));
+assert.ok(weighted.some((c) => Number(c[2]) > base.get(c[1])));
+assert.equal(rank({ rows: [] }, ['--remote-weight', '-1']).status, 1);
+
+// History and selection.
+const dir = mkdtempSync(join(tmpdir(), 'otherwise-'));
+const history = join(dir, 'history.json');
+const ratings = join(dir, 'ratings.json');
+const first = JSON.parse(run('select.mjs', ['pick', '--seed', '7'], lib.stdout).stdout);
+assert.equal(first.anchor, 'surge_then_lull');
+assert.equal(run('select.mjs', ['record', '--history', history, '--core', 'A premise.', '--anchor', first.anchor, '--remote', first.remote, '--bridges', first.bridges.join('|')]).status, 0);
+const again = cols(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--history', history]).stdout);
+assert.equal(Number(again.find((c) => c[1] === first.remote)[3]), 1);
+for (let seed = 0; seed < 25; seed++) {
+  const next = JSON.parse(run('select.mjs', ['pick', '--seed', String(seed), '--history', history], again.map((c) => c.join('\t')).join('\n')).stdout);
+  assert.notEqual(next.remote, first.remote, 'a used pair must not be picked while unused pairs remain');
+}
+assert.deepEqual(run('select.mjs', ['pick', '--seed', '3'], lib.stdout).stdout, run('select.mjs', ['pick', '--seed', '3'], lib.stdout).stdout);
+assert.equal(JSON.parse(readFileSync(history, 'utf8')).length, 1);
+run('select.mjs', ['vote', '--ratings', ratings, '--core', 'A premise.', '--vote', '1']);
+assert.deepEqual(JSON.parse(readFileSync(ratings, 'utf8')), [{ core: 'A premise.', vote: 1 }]);
+run('select.mjs', ['vote', '--ratings', ratings, '--core', 'A premise.', '--vote', '0']);
+assert.deepEqual(JSON.parse(readFileSync(ratings, 'utf8')), []);
+assert.equal(run('select.mjs', ['pick'], 'not ranked output').status, 1);
+writeFileSync(join(dir, 'bad.json'), '{}');
+assert.equal(run('select.mjs', ['pick', '--history', join(dir, 'bad.json')], lib.stdout).status, 1);
+
+// Prompts: meanings and words for every mode, idioms only for the writing modes. There is no image mode.
+const prompt = (mode, bridges = 'friction|threshold') => run('rank.mjs', ['--prompt', mode, 'surge_then_lull', 'mast_seeding', bridges]).stdout;
+assert.match(prompt('PROBLEM_SOLVING'), /Mechanism meanings:\n- friction: /);
+assert.equal(run('rank.mjs', ['--prompt', 'IMAGE_PREMISE', 'a', 'b']).status, 1);
+const writing = prompt('CREATIVE_WRITING');
+assert.match(writing, /Lexical material \(WordNet, VerbNet/);
+assert.match(writing, /Idioms \(IdiomKB/);
+assert.doesNotMatch(prompt('PROBLEM_SOLVING'), /Idioms/);
+assert.equal(run('rank.mjs', ['--prompt', 'NOPE', 'a', 'b']).status, 1);
+
+// Association queries accept library concept ids as well as words.
+const chain = run('swowgraph.mjs', ['path', 'bundled', 'surge_then_lull', 'mast_seeding']).stdout;
+assert.match(chain, /^wave\tforest\thops \d+\tcost [\d.]+\twave > /);
+assert.match(run('swowgraph.mjs', ['near', 'bundled', 'forest', '3']).stdout, /^\S+\t0\.\d+/);
+
+console.log('cli.test.mjs: ok');

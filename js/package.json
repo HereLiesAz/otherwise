@@ -1,0 +1,26 @@
+{
+  "name": "@hereliesaz/otherwise",
+  "version": "0.1.0",
+  "description": "The otherwise engine: rank structural-gap pairs between a problem and a distant domain, with word-association remoteness and synthesis prompts. Runs locally, calls no network or model.",
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/HereLiesAz/otherwise.git", "directory": "js" },
+  "keywords": ["bisociation", "analogy", "creativity", "lateral-thinking", "prompts"],
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./engine/index.mjs",
+    "./selection": "./src/selection.mjs",
+    "./feedback": "./src/feedback.mjs",
+    "./data": "./src/data.mjs"
+  },
+  "bin": { "otherwise": "./bin/otherwise.mjs" },
+  "files": ["bin", "src", "engine", "LICENSE", "README.md"],
+  "engines": { "node": ">=18" },
+  "peerDependencies": { "@hereliesaz/otherwise-data": "^0.1.0", "@hereliesaz/otherwise-data-swow": "^0.1.0" },
+  "peerDependenciesMeta": { "@hereliesaz/otherwise-data": { "optional": true }, "@hereliesaz/otherwise-data-swow": { "optional": true } },
+  "scripts": {
+    "build:engine": "node ../scripts/build-engine.mjs",
+    "prepack": "npm run build:engine",
+    "test": "node --test test/*.test.mjs"
+  }
+}

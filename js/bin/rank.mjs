@@ -1,0 +1,125 @@
+// bin/otherwise rank: CLI over the compiled Kotlin engine. All ranking, validation, remoteness and prompt text come from the
+// runtime; this file only reads files and formats lines.
+//   stdin JSON {rows, observations, embeddings, words}  ->  ranked pairs, one per line
+//     --library            merge data/core/library.tsv under the supplied rows (supplied ids win)
+//     --anchors id1,id2    rank only these PROBLEM_TENSION ids (others are dropped)
+//     --vectors            use the bundled MiniLM vectors (data/vectors/vectors.tsv) for every concept that has one; adds cosine distance
+//     --history FILE       JSON array of earlier choices (see select.mjs); those pairs count as observed and are penalized
+//     --swow [DIR]         append swow_hops and swow_cost columns (association-graph distance; higher cost = more remote)
+//     --remote-weight W    add W x remoteness (cost scaled 0..1 between the 10th and 90th percentile of the tension's candidates) to novelty; default 0
+//   --prompt MODE ANCHOR REMOTE "bridge1|bridge2" [DEVICE] [--norms FILE] [--idiom-min X]  ->  synthesis prompt plus reference blocks
+import { readFileSync, existsSync } from 'node:fs';
+import { rankAssociations, synthesisPromptWithContext, parseConceptRows, AssociationIndex } from '../engine/index.mjs';
+import { dataText, dataPath } from '../src/data.mjs';
+
+const MODES = ['PROBLEM_SOLVING', 'RHETORICAL_REFRAME', 'CREATIVE_WRITING'];
+const lines = (body) => body.split('\n').filter((l) => l && !l.startsWith('#'));
+const argv = process.argv;
+const flag = (name) => argv.indexOf(name);
+const value = (name) => { const i = flag(name); return i > 0 ? argv[i + 1] : undefined; };
+
+const fail = (message) => {
+  console.error(`otherwise rank: ${message}`);
+  process.exit(1);
+};
+
+const promptAt = flag('--prompt');
+if (promptAt > 0) {
+  const takesValue = ['--norms', '--idiom-min'];
+  const positional = argv.slice(promptAt + 1).filter((a, k, all) => !takesValue.includes(a) && !takesValue.includes(all[k - 1]));
+  const [mode, anchor, remote, bridges = '', device = 'chiasmus'] = positional;
+  if (!MODES.includes(mode)) fail(`MODE must be one of ${MODES.join(', ')}; got "${mode}"`);
+  if (!anchor || !remote) fail('usage: --prompt MODE ANCHOR REMOTE "bridge1|bridge2" [DEVICE] [--norms FILE] [--idiom-min X]');
+  const idiomMin = value('--idiom-min') === undefined ? 0.4 : Number(value('--idiom-min'));
+  if (!Number.isFinite(idiomMin)) fail('--idiom-min needs a number between 0 and 1');
+  if (flag('--norms') > 0 && !value('--norms')) fail('--norms needs a file path');
+  const norms = value('--norms') ? readFileSync(value('--norms'), 'utf8') : '';
+  console.log(synthesisPromptWithContext(anchor, remote, bridges, mode, device, dataText('core/definitions.tsv'), dataText('core/lexicon.tsv'), norms, dataText('idioms/idioms.tsv'), idiomMin));
+} else {
+  let input = '';
+  for await (const chunk of process.stdin) input += chunk;
+  let parsed;
+  try {
+    parsed = JSON.parse(input.trim() || '{}');
+  } catch (e) {
+    fail(`stdin is not valid JSON (${e.message})`);
+  }
+  const { embeddings: supplied = [] } = parsed;
+  let rows = parsed.rows ?? [];
+  const observations = [...(parsed.observations ?? [])];
+
+  if (flag('--library') > 0) {
+    const have = new Set(rows.map((r) => r.split('\t')[0]));
+    rows = [...rows, ...lines(dataText('core/library.tsv')).filter((l) => !have.has(l.split('\t')[0]))];
+  }
+  const a = flag('--anchors');
+  if (a > 0) {
+    const keep = new Set((argv[a + 1] ?? '').split(',').filter(Boolean));
+    if (!keep.size) fail('--anchors needs a comma-separated list of PROBLEM_TENSION ids');
+    const tensions = new Set(rows.filter((r) => r.split('\t')[1] === 'PROBLEM_TENSION').map((r) => r.split('\t')[0]));
+    for (const id of keep) if (!tensions.has(id)) fail(`--anchors: "${id}" is not a PROBLEM_TENSION row`);
+    rows = rows.filter((r) => { const f = r.split('\t'); return f[1] !== 'PROBLEM_TENSION' || keep.has(f[0]); });
+  }
+
+  // A bridge named in a row but never declared gets an empty MECHANISM_BRIDGE row; every one is listed so none is added silently.
+  const declared = new Set(rows.map((r) => r.split('\t')).filter((f) => f[1] === 'MECHANISM_BRIDGE').map((f) => f[0]));
+  const added = [];
+  for (const row of rows) {
+    const f = row.split('\t');
+    if (f.length !== 4) continue;
+    for (const b of f[3].split('|').filter(Boolean)) if (!declared.has(b)) { declared.add(b); added.push(b); }
+  }
+  if (added.length) console.error(`otherwise rank: added ${added.length} missing MECHANISM_BRIDGE row(s): ${added.join(', ')}`);
+  rows = [...rows, ...added.map((b) => `${b}\tMECHANISM_BRIDGE\t\t`)];
+  try {
+    parseConceptRows(rows.join('\n'));
+  } catch (e) {
+    fail(e.message);
+  }
+
+  const known = new Set(rows.map((r) => r.split('\t')[0]));
+  const suppliedIds = new Set();
+  supplied.forEach((row, n) => {
+    const f = row.split('\t');
+    if (f.length !== 2 || !known.has(f[0]) || suppliedIds.has(f[0])) fail(`embedding ${n}: need "id<TAB>v1,v2,..." with a known, unique id`);
+    suppliedIds.add(f[0]);
+  });
+  const embeddings = [...supplied];
+  if (flag('--vectors') > 0) {
+    const bundled = lines(dataText('vectors/vectors.tsv')).filter((l) => known.has(l.split('\t')[0]) && !suppliedIds.has(l.split('\t')[0]));
+    embeddings.push(...bundled);
+    const concepts = rows.filter((r) => r.split('\t')[1] !== 'MECHANISM_BRIDGE').length;
+    console.error(`otherwise rank: bundled vectors cover ${embeddings.length} of ${concepts} concepts; pairs without both vectors have no cosine`);
+  }
+  if (flag('--history') > 0) {
+    const file = value('--history');
+    if (!file) fail('--history needs a file path');
+    const history = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : [];
+    if (!Array.isArray(history)) fail(`${file}: expected a JSON array`);
+    for (const h of history) if (h?.anchor && h?.remote) observations.push(`${h.anchor}\t${h.remote}`);
+  }
+
+  const swowAt = flag('--swow');
+  const weight = value('--remote-weight') === undefined ? 0 : Number(value('--remote-weight'));
+  if (!Number.isFinite(weight) || weight < 0) fail('--remote-weight needs a number of at least 0');
+  let costs = [];
+  let index = null;
+  const wordOf = new Map(lines(dataText('core/swow-words.tsv')).map((l) => l.split('\t')));
+  if (swowAt > 0 || weight > 0) {
+    const next = argv[swowAt + 1];
+    const dir = swowAt > 0 && next && !next.startsWith('--') ? next : null;
+    const edges = dir ? `${dir}/edges.tsv` : dataPath('swow/edges.tsv');
+    index = new AssociationIndex(readFileSync(edges, 'utf8'));
+    for (const [id, w] of Object.entries(parsed.words ?? {})) wordOf.set(id, w);
+    costs = index.costs([...wordOf].map(([id, w]) => `${id}\t${w}`).join('\n'), rows);
+  }
+  const out = rankAssociations(rows, observations, embeddings, costs, weight).map((line) => {
+    const f = line.split('\t');
+    const base = f.slice(0, 6);
+    if (!(swowAt > 0)) return base.join('\t');
+    const found = index.path((wordOf.get(f[0]) ?? f[0]).toLowerCase(), (wordOf.get(f[1]) ?? f[1]).toLowerCase());
+    const [hops, cost] = found ? found.split('\t') : ['', ''];
+    return [...base, hops, cost ? Number(cost).toFixed(3) : ''].join('\t');
+  });
+  console.log(out.join('\n'));
+}

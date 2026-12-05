@@ -1,0 +1,161 @@
+# bridge<TAB>wordnet synsets<TAB>wordnet terms<TAB>verbnet classes<TAB>verbnet verbs. Derived from Open English WordNet 2024 and VerbNet 3.4; see NOTICE.md.
+threshold	oewn-15293950-n|oewn-05720373-n	threshold|limen|absolute threshold|difference threshold|differential threshold|difference limen|differential limen	exceed-90	overcome|overleap|transcend|better|exceed|lap|outbid|outdo|outmatch|outnumber|outrace|outshine|outsmart|outstrip
+feedback_loop	oewn-13500583-n	feedback|negative feedback|positive feedback|regeneration		
+buffering	oewn-08706162-n|oewn-02914831-n|oewn-14810100-n	buffer zone|buffer|buffer storage|buffer store|cache|memory cache|frame buffer|keyboard buffer|print buffer	absorb-39.8	absorb|ingest|take
+bottleneck	oewn-13936007-n|oewn-02563728-v	constriction|bottleneck|chokepoint		
+synchronization	oewn-13867436-n|oewn-01003039-n	synchronism|synchrony|synchronicity|synchroneity|synchronization|synchronisation|synchronizing|synchronising		
+selection	oewn-13584949-n	survival|survival of the fittest|natural selection|selection		
+redundancy	oewn-05738108-n|oewn-07105130-n	redundancy		
+phase_transition	oewn-07373176-n	transition|ground swell|leap|jump|saltation		
+signaling	oewn-06804229-n|oewn-09208177-n	signal|signaling|sign|signalling	instr_communication-37.4.1	broadcast|cable|e-mail|fax|modem|netmail|phone|radio|relay|satellite|semaphore|sign|signal|telecast
+diffusion	oewn-13486733-n|oewn-07346200-n	diffusion|osmosis|permeation|pervasion|suffusion|transport		
+friction	oewn-11479937-n|oewn-00713284-n	friction|rubbing|grinding|abrasion|attrition|detrition|grip|traction|adhesive friction		
+scarcity	oewn-05124253-n	scarcity|scarceness|dearth|paucity|rarity|rareness|infrequency		
+hysteresis	oewn-11487718-n	hysteresis		
+turnover	oewn-13848434-n	employee turnover|turnover rate|turnover		
+amplification	oewn-05116624-n|oewn-00366155-n	amplification|gain|loop gain	overstate-37.12	overstate|overdraw|hyperbolize|magnify|amplify|overemphasize|overrate|overstress|tout|glorify
+boundary	oewn-08529331-n|oewn-13926085-n	boundary|bound|bounds|edge	contiguous_location-47.8	bestride|blanket|border|bound|bracket|bridge|cap|circle|cloak|cover|edge|encircle|enclose|encompass
+oscillation	oewn-13549168-n|oewn-07359766-n	oscillation|vibration		
+delay	oewn-15297015-n|oewn-01068087-n	delay|hold|time lag|postponement|wait|holdup		
+saturation	oewn-13948221-n	saturation|saturation point		
+homeostasis	oewn-14026652-n	homeostasis		
+adaptation	oewn-13448251-n	adaptation|adaption|adjustment		
+competition	oewn-01171059-n|oewn-13859208-n	competition|contention|rivalry|contest|price war|price competition		
+symbiosis	oewn-13864821-n	symbiosis|mutualism|trophobiosis		
+parasitism	oewn-13864614-n	parasitism		
+cascade	oewn-08477163-n	cascade		
+catalysis	oewn-13465304-n	catalysis|contact action|autocatalysis		
+dormancy	oewn-14035282-n	dormancy|quiescence|quiescency|hibernation|estivation|aestivation|slumber		
+emergence	oewn-07334509-n	emergence|egress|issue		
+hierarchy	oewn-08394537-n|oewn-08392782-n	hierarchy|power structure|pecking order		
+commons	oewn-08559867-n	commons|common land		
+incentive	oewn-09202673-n	incentive|inducement|motivator		
+tradeoff	oewn-01169250-n	tradeoff|trade-off		
+pruning	oewn-00360969-n	pruning		
+leverage	oewn-11493538-n|oewn-05163864-n	leverage|purchase|bargaining chip		
+mimicry	oewn-01023338-n	mimicry		
+inertia	oewn-11489163-n|oewn-04642988-n	inertia|inactiveness|inactivity		
+resonance	oewn-11498321-n	resonance		
+equilibrium	oewn-13957933-n	equilibrium		
+decay	oewn-13477888-n|oewn-13477740-n	decay|decline		
+accumulation	oewn-00372821-n|oewn-13446038-n	accumulation|accrual|accruement|buildup|accretion|backup|deposition|deposit		
+arbitrage	oewn-01095889-n	arbitrage|risk arbitrage|takeover arbitrage		
+attrition	oewn-07371570-n|oewn-13444788-n	attrition|abrasion|corrasion|detrition		
+bifurcation	oewn-00389518-n|oewn-13909603-n	bifurcation		
+cooperation	oewn-01205394-n|oewn-00412397-n	cooperation		
+coordination	oewn-00808934-n	coordination		
+compression	oewn-07327841-n|oewn-00617323-n	compression|condensation|contraction		
+contagion	oewn-06293036-n|oewn-07375247-n	contagion|infection|transmission		
+convergence	oewn-07429340-n|oewn-00147392-n	convergence|converging|convergency		
+crowding	oewn-13956874-n	crowding|congestion|over-crowding		
+damping	oewn-00354075-n	moderation|mitigation|abatement		
+debt	oewn-13418347-n|oewn-06786148-n	debt		
+disruption	oewn-00554210-n|oewn-07381985-n	disruption|perturbation|dislocation|breakdown|surprise|surprisal		
+diversification	oewn-00196418-n	diversification|variegation		
+drift	oewn-13490877-n|oewn-13491096-n	drift|leeway|melioration		
+entropy	oewn-05019769-n	randomness|entropy		
+exploration	oewn-00947593-n|oewn-00310889-n	exploration|probe|geographic expedition		
+filtering	oewn-03344588-n	filter		
+fragmentation	oewn-00389018-n|oewn-13505506-n	atomization|atomisation|fragmentation		
+habituation	oewn-00195680-n	habituation		
+herding	oewn-08010997-n	herd		
+imitation	oewn-01022878-n|oewn-03567306-n	imitation		
+momentum	oewn-05036303-n|oewn-05042975-n	momentum|angular momentum|impulse		
+monopoly	oewn-14467792-n|oewn-14467580-n	monopoly|corner		
+noise	oewn-07444811-n	noise|interference|disturbance		
+polarization	oewn-14025594-n	polarization|polarisation		
+pooling	oewn-13391030-n|oewn-08498380-n	pool		
+ratchet	oewn-04062292-n	ratchet|rachet|ratch		
+reciprocity	oewn-13863412-n	reciprocality|reciprocity		
+redistribution	oewn-01085274-n	redistribution		
+regulation	oewn-14466900-n|oewn-05854581-n	regulation|rule		
+renewal	oewn-13569128-n|oewn-01251399-n	refilling|replenishment|replacement|renewal|self-renewal		
+reputation	oewn-06216934-n|oewn-14462760-n	reputation|report		
+rhythm	oewn-04775267-n|oewn-15313066-n	rhythm|regular recurrence|cycle|round		
+scaffolding	oewn-04148777-n	scaffolding|staging		
+specialization	oewn-00584784-n|oewn-13580985-n	specialization|specialisation|differentiation		
+stratification	oewn-13583531-n|oewn-05081859-n	stratification		
+subsidy	oewn-13288037-n	subsidy|subvention|price support		
+succession	oewn-13584065-n	succession|ecological succession		
+trust	oewn-05705941-n|oewn-04902441-n	reliance|trust|trustingness|trustfulness		
+variance	oewn-06034344-n|oewn-07381227-n	variance|discrepancy|variant		
+abundance	oewn-05122340-n	abundance|copiousness|teemingness|amplitude|bountifulness|bounty|plenty|plentifulness|plenteousness|plenitude|plentitude|profusion		
+bias	oewn-06211643-n	bias|prejudice|preconception|taboo|tabu|irrational hostility|experimenter bias|homophobia|racism|tendentiousness		
+bubble	oewn-05915845-n	house of cards|bubble		
+clustering	oewn-07976557-n	bunch|clump|cluster|clustering|knot|swad|tuft|tussock		
+collapse	oewn-14089685-n|oewn-07375728-n	collapse|prostration		
+commitment	oewn-04654347-n|oewn-01208643-n	committedness|commitment|allegiance|loyalty|dedication		
+complexity	oewn-04773530-n	complexity|complexness		
+concentration	oewn-05096011-n|oewn-05045748-n	concentration|density|denseness|tightness|compactness		
+consensus	oewn-13995348-n	consensus		
+contrast	oewn-13877824-n	contrast|direct contrast		
+deadlock	oewn-14038832-n	deadlock|dead end|impasse|stalemate|standstill		
+deception	oewn-00753774-n|oewn-06770936-n	deception|deceit|dissembling|dissimulation|misrepresentation		
+decentralization	oewn-01240623-n	decentralization|decentralisation		
+dependency	oewn-14024833-n	dependence|dependance|dependency		
+deterrence	oewn-09203015-n	disincentive|deterrence		
+dilution	oewn-00363485-n	dilution		
+displacement	oewn-00198459-n	supplanting|displacement		
+efficiency	oewn-13843205-n	efficiency		
+enclosure	oewn-00322782-n	enclosure|enclosing|envelopment|inclosure		
+erosion	oewn-13496741-n	erosion|eroding|eating away|wearing|wearing away		
+escalation	oewn-00367672-n	escalation		
+exclusion	oewn-13958260-n	exclusion		
+expansion	oewn-00366535-n	expansion|enlargement		
+extinction	oewn-13986368-n	extinction|defunctness		
+fatigue	oewn-14039832-n|oewn-14487260-n	fatigue|weariness|tiredness		
+flexibility	oewn-05029623-n|oewn-04666644-n	flexibility|flexibleness		
+flow	oewn-07420493-n	flow|flowing|ebb|reflux|backflow|backflowing|airflow|air flow|flow of air|current|stream|freshet		
+focus	oewn-05712641-n	focus|focusing|focussing|focal point|direction|centering|centring		
+foresight	oewn-04900367-n	foresight|foresightedness|foresightfulness		
+gradient	oewn-13881709-n	gradient|concentration gradient|gravity gradient|temperature gradient		
+growth	oewn-13511546-n	growth		
+identity	oewn-04625427-n	identity|personal identity|individuality		
+immunity	oewn-14550773-n	immunity|resistance|immunogenicity|acquired immunity|natural immunity|innate immunity		
+inflation	oewn-13520031-n	inflation|rising prices		
+inheritance	oewn-13283812-n|oewn-00084405-n	inheritance|heritage		
+innovation	oewn-05641230-n|oewn-03587827-n	invention|innovation|excogitation|conception|design		
+integration	oewn-01239980-n	consolidation|integration		
+irreversibility	oewn-04747008-n	irreversibility		
+isolation	oewn-14438119-n	isolation		
+keystone	oewn-05702197-n	anchor|mainstay|keystone|backbone|linchpin|lynchpin		
+latency	oewn-15298227-n|oewn-15322312-n	reaction time|response time|latency|latent period|rotational latency		
+learning	oewn-05760541-n	learning|acquisition		
+maintenance	oewn-00268366-n	care|maintenance|upkeep		
+memory	oewn-05768199-n	memory|remembering		
+migration	oewn-01125416-n	migration		
+mutation	oewn-07439611-n	mutation|genetic mutation|chromosomal mutation|deletion|inversion|transposition|point mutation|gene mutation|reversion|saltation		
+negotiation	oewn-07162900-n	negotiation|dialogue|talks		
+niche	oewn-13949201-n	niche		
+novelty	oewn-04807845-n	freshness|novelty		
+obsolescence	oewn-13545186-n	obsolescence		
+optimization	oewn-00260894-n	optimization|optimisation		
+perception	oewn-05938922-n	percept|perception|perceptual experience		
+persistence	oewn-05061281-n	continuity|persistence		
+pressure	oewn-05202630-n	pressure		
+recovery	oewn-13473520-n|oewn-07434392-n	convalescence|recuperation|recovery		
+recursion	oewn-05856884-n	recursion		
+resilience	oewn-05027863-n	resilience|resiliency		
+retaliation	oewn-01237823-n	retaliation|revenge		
+scale	oewn-13837554-n	scale		
+stability	oewn-04785640-n|oewn-13993571-n	stability|stableness		
+stress	oewn-14399593-n	tension|tenseness|stress		
+substitution	oewn-00197334-n|oewn-07458361-n	substitution|exchange|commutation|permutation|transposition|replacement|switch		
+surplus	oewn-05127014-n	excess|surplus|surplusage|nimiety|trade surplus		
+surprise	oewn-07312772-n	surprise		
+sustainability	oewn-05036760-n	sustainability		
+synergy	oewn-13586113-n	synergy|synergism		
+tension	oewn-14567937-n	tension|tensity|tenseness|tautness		
+timing	oewn-05053160-n|oewn-00808739-n	timing		
+tolerance	oewn-05040565-n	tolerance		
+transparency	oewn-04709475-n	transparency|transparence|transparentness		
+uncertainty	oewn-04764142-n	uncertainty|uncertainness|precariousness		
+vulnerability	oewn-14567533-n	vulnerability|exposure		
+waste	oewn-14880414-n	waste|waste material|waste matter|waste product		
+yield	oewn-00916463-n	output|yield		
+capacity	oewn-13801586-n	capacity|content		
+chain	oewn-08392981-n	chain|concatenation		
+deficit	oewn-05121671-n	deficit|shortage|shortfall		
+turbulence	oewn-11541422-n|oewn-14002658-n	turbulence|turbulency|upheaval		
+cohesion	oewn-14443868-n	coherence|coherency|cohesion|cohesiveness		
+interdependence	oewn-13864062-n	mutuality|interdependence|interdependency		
