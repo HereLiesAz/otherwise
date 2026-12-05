@@ -1,0 +1,29 @@
+# otherwise (Kotlin Multiplatform)
+
+Coordinates: `com.hereliesaz:otherwise:0.1.0`. Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free; Kotlin 2.1.21, Gradle 8.10.2, JDK 17 or 21.
+
+Not published to Maven Central. Routes:
+
+- **JitPack** (builds the tag from source): `implementation("com.github.HereLiesAz:otherwise:0.1.0")` with `maven("https://jitpack.io")`.
+- **GitHub Packages**, published by the central `maven-package-publish` workflow: repository `https://maven.pkg.github.com/HereLiesAz/otherwise`; resolving needs a GitHub token with `read:packages`.
+- **Composite build:** `includeBuild("path/to/otherwise/kotlin")`, or `gradle -p kotlin publishToMavenLocal`.
+
+Data files are not in the artifact (they carry their own licenses). Read the TSVs from the npm or PyPI data packages, or from `data/` in this repository, and pass their text in.
+
+~~~kotlin
+import com.hereliesaz.otherwise.*
+
+val graph = BisociativeGraph()
+graph.addNode(ConceptNode("loss of trust", NodeRole.PROBLEM_TENSION, "social"))
+graph.addNode(ConceptNode("immune tolerance", NodeRole.DOMAIN_VEHICLE, "immunology"))
+graph.addNode(ConceptNode("threshold", NodeRole.MECHANISM_BRIDGE))
+graph.linkMechanism("loss of trust", "threshold")
+graph.linkMechanism("immune tolerance", "threshold")
+val gap = graph.findStructuralGaps("loss of trust", NodeRole.DOMAIN_VEHICLE).first()
+val context = PromptContext(definitions = definitionsTsv, lexicon = lexiconTsv)
+val prompt = synthesisPrompt(gap, SynthesisMode.PROBLEM_SOLVING, context = context)
+~~~
+
+Other entry points: `ConceptRows.parse` (validates row files, names the offending line), `AssociationGraph` and `associationCosts` (SWOW remoteness, fed into `findStructuralGaps(remotenessWeight = ...)`), and the JS exports in `jsMain/BrowserApi.kt`. The library returns instructions only: the caller owns model invocation, access keys and evaluation.
+
+Tests: `scripts/kotlin-check.sh` from the repository root (31 JVM tests including parity against `tests/fixtures/`, plus JS and Wasm compilation). The JVM tests read data from `../data`.

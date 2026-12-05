@@ -1,0 +1,411 @@
+# Concept library
+
+`library.tsv` holds general rows in the graph format. Load them with `--library` (see SKILL.md). Everything in it is author judgment: confirm that a mechanism really applies before relying on a pairing.
+
+## Mechanism bridges (the taxonomy)
+
+- `threshold`: A state change that happens only once a level is crossed.
+- `feedback_loop`: Output returns as input, reinforcing or damping itself.
+- `buffering`: A reserve that absorbs variation between supply and demand in time.
+- `bottleneck`: One narrow stage limits the throughput of the whole chain.
+- `synchronization`: Independent agents act together because they share a cue or coupling.
+- `selection`: Some variants persist and others are removed by a filter.
+- `redundancy`: Duplicate paths or parts so that loss of one is survivable.
+- `phase_transition`: Gradual change in a parameter produces an abrupt change in kind.
+- `signaling`: Information carried between agents that changes what they do.
+- `diffusion`: Spread from high to low concentration through local contact.
+- `friction`: Resistance that costs energy or attention at every step.
+- `scarcity`: A limited resource forces trade-offs and competition.
+- `hysteresis`: The path back differs from the path out; history persists.
+- `turnover`: Continual replacement of parts while the whole persists.
+- `amplification`: A small input is multiplied into a large effect.
+- `boundary`: An edge that decides what passes in or out.
+- `oscillation`: Repeated swings above and below a mean, often because correction arrives late or overshoots.
+- `delay`: A lag between cause and effect, so action responds to a state that no longer holds.
+- `saturation`: Returns flatten because the medium, market or capacity is already full.
+- `homeostasis`: Active correction that holds a variable near a set point against disturbance.
+- `adaptation`: A system changes its own form or behavior to fit the conditions it keeps meeting.
+- `competition`: Parties seek the same limited thing, and one's gain is another's loss.
+- `symbiosis`: Two kinds of party each gain from living together, and neither fares well apart.
+- `parasitism`: One party takes resources from another and gives nothing back, often by deception.
+- `cascade`: One failure or event triggers the next, stage after stage, down a chain.
+- `catalysis`: A small agent speeds a change without being used up.
+- `dormancy`: A system waits inactive, preserved, until a cue wakes it.
+- `emergence`: Group-level order appears from simple local rules with no one directing it.
+- `hierarchy`: Ranked levels in which authority and information flow up and down fixed channels.
+- `commons`: A shared resource everyone can draw on and no one is charged to protect.
+- `incentive`: A reward or penalty that steers behavior, whatever the stated aim.
+- `tradeoff`: Gaining one quality costs another, so no choice wins on every axis.
+- `pruning`: Deliberate removal of parts so the rest grows better.
+- `leverage`: A small force at the right point moves a large load.
+- `mimicry`: One party copies the look or signal of another to borrow its standing or avoid its fate.
+- `inertia`: A system resists change to its state of motion or habit in proportion to its mass.
+- `resonance`: A push matched to a system's natural rhythm builds a large response.
+- `equilibrium`: Opposing forces balance, so the state holds until something shifts them.
+- `decay`: Gradual loss of structure, strength or value over time.
+- `accumulation`: Small deposits add up into a stock or heap that changes the system.
+- `arbitrage`: Profit from a price or value gap between two places, which shrinks the gap as it is used.
+- `attrition`: Slow wearing down by repeated small losses until the thing gives out.
+- `bifurcation`: One path splits into two, and a small difference at the fork sends flow down different branches.
+- `cooperation`: Parties act jointly and each does better than going alone.
+- `coordination`: Separate parts are arranged so their actions fit together without collision.
+- `compression`: Pressing content into less room by dropping what is redundant, at some cost in detail.
+- `contagion`: A state spreads from one party to the next by contact, like an infection or a mood.
+- `convergence`: Different starting points move toward the same state.
+- `crowding`: Too many parties in the same space degrade what each can do.
+- `damping`: Energy or variation is drained so swings shrink instead of growing.
+- `debt`: A claim on the future that pulls present action forward and must be repaid.
+- `disruption`: An outside shock breaks the normal run of things and forces new arrangements.
+- `diversification`: Spreading across many kinds so that no one failure takes everything.
+- `drift`: Slow undirected change away from an original course, with no single cause.
+- `entropy`: Order decays toward disorder unless work is spent to hold it.
+- `exploration`: Searching unfamiliar options at a cost, in case something better exists than what is known.
+- `filtering`: A passage lets some things through and holds others back by a rule.
+- `fragmentation`: A whole breaks into pieces that no longer work as one.
+- `habituation`: Repeated exposure dulls the response until the stimulus stops registering.
+- `herding`: Individuals follow the crowd's direction instead of their own information.
+- `imitation`: Behavior is copied from others instead of worked out from scratch.
+- `momentum`: A moving system keeps going in its direction and takes effort to turn or stop.
+- `monopoly`: One party controls a resource or market and sets the terms for all others.
+- `noise`: Random variation that hides the signal and forces extra effort to read it.
+- `polarization`: A group splits toward opposite extremes and the middle empties.
+- `pooling`: Resources or risks are combined so that individual shocks are shared.
+- `ratchet`: Movement is allowed in one direction only, so gains hold and reversals are blocked.
+- `reciprocity`: Favors and harms are returned in kind, which sustains or sours the relation.
+- `redistribution`: Resources are moved from where they sit to where they are short.
+- `regulation`: Rules bound what parties may do, trading freedom for predictability.
+- `renewal`: Used-up parts are replaced so the whole can keep going.
+- `reputation`: Past conduct is recorded in others' minds and shapes what they will let you do next.
+- `rhythm`: A regular beat or cycle that parts can lock to and plan around.
+- `scaffolding`: Temporary structure that supports building something, then comes down.
+- `specialization`: Parts narrow to one task, gaining skill and losing flexibility.
+- `stratification`: Parts settle into layers that differ in position, access or rank.
+- `subsidy`: An outside payment tilts what would otherwise be chosen.
+- `succession`: One community or occupant gives way to the next in a typical order over time.
+- `trust`: Willingness to rely on another's conduct without checking each time.
+- `variance`: Spread around the average: how far single cases stray from the typical one.
+- `abundance`: More than enough of something, so that its price, care and value all fall.
+- `bias`: A built-in tilt that pushes judgments or outcomes one way regardless of the evidence.
+- `bubble`: Value inflated by expectations alone, until a small shock lets the air out.
+- `clustering`: Parts gather into dense groups with sparse gaps between them.
+- `collapse`: A structure fails all at once when its supports give way past a point of no return.
+- `commitment`: Binding yourself in advance so that your options narrow and others can rely on you.
+- `complexity`: So many interacting parts that no one can hold the whole in mind or predict its behavior.
+- `concentration`: Resources or power gather in few hands or one place, leaving the rest thin.
+- `consensus`: A group settles on one position by agreement instead of by decree or vote.
+- `contrast`: A difference made visible by placing unlike things side by side.
+- `deadlock`: Each party waits on another, so none can move and nothing proceeds.
+- `deception`: Creating a false belief in another so as to gain by it.
+- `decentralization`: Decisions and functions spread out to many nodes instead of one center.
+- `dependency`: One part cannot function without another, so a loss upstream is felt downstream.
+- `deterrence`: The threat of a costly reply keeps an action from being taken.
+- `dilution`: Adding more of the medium weakens the strength of what was there.
+- `displacement`: One occupant pushes out another and takes its place.
+- `efficiency`: Getting the most output from the least input, usually by trimming whatever looks spare.
+- `enclosure`: A shared or open space is fenced off and becomes controlled.
+- `erosion`: Steady removal of material by flow or friction, too slowly to notice until the shape has changed.
+- `escalation`: Each side answers the last move with a bigger one, and the stakes ratchet up.
+- `exclusion`: Some parties are kept out of what others may enter or use.
+- `expansion`: Growing outward in size or reach, with new demands at the edge.
+- `extinction`: A lineage, practice or option disappears for good.
+- `fatigue`: Repeated load wears down capacity until a small strain breaks it.
+- `flexibility`: The ability to bend or change shape under load without breaking.
+- `flow`: A continuous movement of material, people or information along a channel.
+- `focus`: Concentrating attention or energy on one point at the cost of the rest.
+- `foresight`: Seeing what will probably come and acting on it before it arrives.
+- `gradient`: A steady change in a quantity across space or time that drives movement from high to low.
+- `growth`: Increase in size or number that feeds on its own earlier increase.
+- `identity`: What makes a thing the same thing across time and change, and distinct from others.
+- `immunity`: Resistance gained through earlier exposure, so a repeat attack fails.
+- `inflation`: More of the token chases the same stuff, so each unit buys less.
+- `inheritance`: What one generation passes on, with its benefits and its burdens, to the next.
+- `innovation`: A new way of doing something that displaces an established one.
+- `integration`: Separate parts are joined so they work as one.
+- `irreversibility`: Once done, it cannot be undone, so early choices carry permanent weight.
+- `isolation`: A part is cut off from contact and develops alone.
+- `keystone`: One element carries a load far beyond its size, and the whole structure depends on it.
+- `latency`: Time between a request and its first response, felt as sluggishness.
+- `learning`: Behavior improves with experience, as outcomes are fed back into what is done next.
+- `maintenance`: Continuing upkeep that stops slow decay and costs effort every period.
+- `memory`: A past state is stored and shapes later behavior.
+- `migration`: Movement of a population from one place to another in search of better conditions.
+- `mutation`: Random change in a copied pattern, most of it harmful and a little of it useful.
+- `negotiation`: Parties with partly opposed aims trade concessions toward an agreement.
+- `niche`: A specific role or position in a larger system that one kind of occupant fits best.
+- `novelty`: Something unfamiliar that draws attention and fades as it becomes known.
+- `obsolescence`: Something still works but is displaced by a newer standard.
+- `optimization`: Tuning a system for one measured goal, often at the expense of others.
+- `perception`: What is noticed and how it is read, which can differ from what is there.
+- `persistence`: Something keeps going despite pressure to stop.
+- `pressure`: A steady force that builds on a boundary until it finds a way out.
+- `recovery`: Return toward a prior state after a shock, at a pace set by what was damaged.
+- `recursion`: A process is defined in terms of itself, repeating at smaller or larger scale.
+- `resilience`: The capacity to absorb a shock and return to function.
+- `retaliation`: Harm is returned for harm, which invites further return.
+- `scale`: Behavior changes with size, so what works small fails large.
+- `stability`: The system returns to its state after a small push.
+- `stress`: Load on a part that builds strain and, past some level, damage.
+- `substitution`: One input replaces another that has become dear or scarce.
+- `surplus`: Output beyond what is needed, which can be stored, sold or wasted.
+- `surprise`: An outcome outside what was expected, which forces a quick revision.
+- `sustainability`: Using a resource at a pace it can replace, so the practice can continue.
+- `synergy`: Two parts together produce more than the sum of what each does alone.
+- `tension`: Opposing pulls held in balance, ready to release when one gives.
+- `timing`: When something is done matters as much as what is done.
+- `tolerance`: The range of disturbance a system accepts before it responds, or a response that fades with exposure.
+- `transparency`: Inner workings are visible, so others can check and trust or object.
+- `uncertainty`: The outcome cannot be known in advance, only bounded.
+- `vulnerability`: A weak point through which a harm can enter.
+- `waste`: Material or effort that leaves the process unused.
+- `yield`: What a given input returns at the end, which can be thinned by how it was grown.
+- `capacity`: The most that a channel, container or crew can hold or handle at once.
+- `chain`: A series of dependent links in which the whole is only as strong as its weakest one.
+- `deficit`: Spending or using more than comes in, financed by drawing down a reserve.
+- `turbulence`: Flow breaks into chaotic eddies that cannot be predicted in detail.
+- `cohesion`: Forces that hold parts together as a unit and resist pulling apart.
+- `interdependence`: Each party's outcome depends on what the others do.
+
+## Problem tension archetypes
+
+Use one when the user's problem is a recognizable shape; otherwise write a custom tension row.
+
+- `surge_then_lull` (synchronization, threshold, buffering)
+- `bottleneck_jam` (bottleneck, friction, buffering)
+- `drop_off_funnel` (friction, threshold, signaling)
+- `runaway_growth` (feedback_loop, amplification, phase_transition)
+- `stagnation_lock_in` (hysteresis, feedback_loop, redundancy)
+- `burnout_depletion` (scarcity, turnover, buffering)
+- `noise_overload` (selection, boundary, signaling)
+- `single_point_of_failure` (redundancy, bottleneck)
+- `slow_adoption` (diffusion, threshold, signaling)
+- `trust_erosion` (signaling, hysteresis, boundary)
+- `oscillating_overshoot` (oscillation, delay, feedback_loop)
+- `tragedy_of_commons` (commons, incentive, competition, scarcity)
+- `change_resistance` (inertia, equilibrium, incentive)
+- `cascading_failure` (cascade, amplification, hierarchy)
+- `feature_bloat` (accumulation, pruning, decay)
+- `diminishing_returns` (saturation, leverage, tradeoff)
+- `cold_start` (dormancy, catalysis, threshold)
+- `gamed_metric` (incentive, mimicry, signaling)
+- `brittle_optimization` (tradeoff, adaptation, redundancy)
+- `silo_fragmentation` (hierarchy, boundary, signaling)
+- `echo_chamber` (polarization, imitation, filtering, reputation)
+- `bubble_and_crash` (herding, debt, contagion, momentum)
+- `winner_take_all` (monopoly, reputation, stratification, ratchet)
+- `eroding_goodwill` (reciprocity, reputation, trust, attrition)
+- `fragmenting_community` (fragmentation, polarization, convergence)
+- `noisy_signal` (noise, variance, filtering, entropy)
+- `over_specialization` (specialization, diversification, variance)
+- `uneven_burden` (redistribution, subsidy, stratification, debt)
+- `coordination_failure` (coordination, cooperation, reciprocity, trust)
+- `disruption_shock` (disruption, damping, renewal, succession)
+- `drifting_off_course` (drift, entropy, regulation, damping)
+- `premature_scale` (scaffolding, compression, momentum, crowding)
+- `explore_or_exploit` (exploration, specialization, arbitrage, diversification, bifurcation)
+- `sticky_policy` (ratchet, regulation, subsidy, momentum)
+- `arms_race` (escalation, retaliation, deterrence, deadlock)
+- `hidden_costs` (waste, deficit, dependency, transparency)
+- `brittle_success` (stability, fatigue, vulnerability, complexity)
+- `legacy_burden` (inheritance, obsolescence, irreversibility, maintenance)
+- `innovation_stall` (innovation, novelty, learning, bias)
+- `hype_cycle` (bubble, expansion, perception, surprise)
+- `resource_glut` (abundance, surplus, waste, dilution)
+- `capacity_crunch` (capacity, deficit, pressure, stress)
+- `trust_deficit` (transparency, deception, commitment, consensus)
+- `siloed_knowledge` (isolation, memory, integration, cohesion)
+- `burnout_stress` (stress, fatigue, recovery, resilience)
+- `slow_to_adapt` (learning, timing, latency, flexibility)
+- `tipping_collapse` (collapse, tension, uncertainty, turbulence)
+- `mission_creep` (focus, scale, expansion, complexity)
+- `supply_chain_fragility` (chain, interdependence, dependency, vulnerability)
+- `brain_drain` (migration, displacement, exclusion, niche)
+- `negotiation_impasse` (negotiation, deadlock, commitment, tolerance)
+- `over_optimization` (optimization, efficiency, flexibility, yield)
+- `identity_crisis` (identity, perception, cohesion, bias)
+- `panic_spread` (turbulence, surprise, uncertainty, clustering)
+- `wealth_concentration` (concentration, exclusion, inheritance, yield)
+- `growth_limits` (growth, scale, sustainability, capacity)
+- `recursion_trap` (recursion, gradient, persistence, irreversibility)
+- `change_fatigue` (fatigue, tolerance, timing, innovation)
+- `slow_decline` (erosion, obsolescence, maintenance, sustainability)
+- `price_inflation` (inflation, substitution, deficit, yield)
+
+## Domain vehicles
+
+- `mast_seeding` (biology): synchronization, threshold, buffering, signaling
+- `immune_tolerance` (immunology): selection, boundary, signaling
+- `prescribed_burning` (ecology): buffering, selection, turnover, phase_transition
+- `coral_bleaching` (ecology): threshold, hysteresis, phase_transition
+- `reservoir_dams` (hydrology): buffering, bottleneck
+- `river_delta` (geography): diffusion, buffering, friction
+- `option_expiry` (finance): threshold, synchronization, scarcity
+- `bank_run` (finance): feedback_loop, amplification, phase_transition, signaling
+- `airport_security` (logistics): friction, bottleneck, boundary
+- `air_traffic_control` (aviation): bottleneck, synchronization, buffering
+- `traffic_shockwaves` (transport): amplification, bottleneck, synchronization
+- `ant_foraging` (entomology): signaling, feedback_loop, diffusion, redundancy
+- `bee_swarm_decision` (entomology): threshold, signaling, selection, synchronization
+- `mycorrhizal_network` (mycology): redundancy, diffusion, scarcity, signaling
+- `bonsai_pruning` (horticulture): selection, turnover, boundary
+- `sourdough_starter` (cooking): turnover, feedback_loop, buffering
+- `jazz_improvisation` (music): signaling, synchronization, selection
+- `supercooling_nucleation` (physics): threshold, phase_transition, hysteresis
+- `wildfire_spread` (fire science): diffusion, threshold, amplification
+- `language_drift` (linguistics): diffusion, selection, hysteresis
+- `common_law_precedent` (law): hysteresis, selection, signaling
+- `heat_exchanger` (engineering): diffusion, friction, boundary
+- `thermostat_control` (control engineering): homeostasis, feedback_loop, delay
+- `tacoma_resonance` (structural engineering): resonance, oscillation, amplification
+- `predator_prey_cycles` (ecology): oscillation, delay, competition
+- `lichen_partnership` (biology): symbiosis, scarcity, adaptation
+- `cuckoo_brood_parasitism` (ornithology): parasitism, mimicry, signaling
+- `batesian_mimicry` (zoology): mimicry, selection, signaling
+- `enzyme_catalysis` (biochemistry): catalysis, threshold, saturation
+- `seed_dormancy` (botany): dormancy, threshold, signaling
+- `fisheries_commons` (resource economics): commons, competition, scarcity
+- `power_grid_cascade` (electrical engineering): cascade, redundancy, amplification
+- `starling_murmuration` (ethology): emergence, synchronization, signaling
+- `chain_of_command` (military): hierarchy, signaling, delay
+- `dune_migration` (geology): accumulation, equilibrium, diffusion
+- `lever_fulcrum` (mechanics): leverage, tradeoff, amplification
+- `compost_decay` (soil science): decay, turnover, catalysis
+- `flywheel_inertia` (mechanics): inertia, accumulation, equilibrium
+- `carrying_capacity` (population ecology): saturation, scarcity, equilibrium
+- `carbon_tax` (economics): incentive, commons, tradeoff
+- `finch_beaks` (evolution): adaptation, selection, tradeoff
+- `coppicing` (forestry): pruning, turnover, accumulation
+- `tulip_mania` (finance history): herding, debt, contagion, momentum, crowding
+- `epidemic_curve` (epidemiology): contagion, crowding, damping, disruption
+- `fish_school` (ethology): herding, imitation, convergence, bifurcation
+- `wikipedia_editing` (online communities): reputation, regulation, cooperation
+- `medieval_guild` (economic history): monopoly, specialization, reputation, regulation
+- `credit_union` (banking): pooling, reciprocity, trust, redistribution
+- `reef_recovery` (marine ecology): succession, renewal, diversification, disruption
+- `forest_stratification` (forestry ecology): succession, stratification, renewal
+- `sediment_layers` (geology): stratification, compression, attrition
+- `genetic_drift` (genetics): drift, variance, fragmentation
+- `river_bifurcation` (fluvial geomorphology): bifurcation, momentum, damping
+- `double_pendulum` (physics): bifurcation, entropy, variance
+- `heat_death` (thermodynamics): entropy, noise, variance
+- `noise_cancelling` (acoustics): noise, filtering, damping, habituation
+- `espresso_extraction` (food science): filtering, compression, variance
+- `jpeg_compression` (signal processing): compression, noise, filtering
+- `circadian_clock` (chronobiology): rhythm, habituation, regulation
+- `cardiac_pacemaker` (cardiology): rhythm, regulation, coordination
+- `birdsong_learning` (ornithology): imitation, habituation, variance, drift
+- `orchestra_conducting` (music): coordination, rhythm, specialization
+- `building_scaffold` (construction): scaffolding, renewal, coordination
+- `koala_diet` (evolutionary biology): specialization, diversification, attrition
+- `index_fund` (finance): diversification, arbitrage, variance, debt, pooling
+- `commodity_arbitrage` (trade): arbitrage, convergence, noise
+- `welfare_state` (political economy): redistribution, subsidy, stratification, reciprocity
+- `farm_subsidies` (agricultural policy): subsidy, monopoly, debt
+- `ratchet_wrench` (mechanics): ratchet, momentum, attrition
+- `glacier_ablation` (glaciology): attrition, compression, stratification, fragmentation
+- `mutual_aid_network` (community organizing): reciprocity, pooling, cooperation, trust
+- `central_bank_rates` (monetary policy): regulation, damping, debt, trust, disruption
+- `town_meeting_quorum` (civics): cooperation, coordination, polarization
+- `feed_algorithm` (social media): polarization, herding, filtering, reputation
+- `scout_ants` (entomology): exploration, imitation, reputation
+- `polar_expedition` (exploration history): exploration, attrition, debt, scaffolding
+- `cold_war` (international relations): escalation, deterrence, retaliation, deadlock
+- `tit_for_tat` (game theory): retaliation, commitment, negotiation
+- `supply_chain_bullwhip` (logistics): chain, latency, interdependence
+- `just_in_time_factory` (manufacturing): efficiency, chain, vulnerability
+- `rainforest_nutrients` (tropical ecology): waste, niche, keystone
+- `keystone_species` (ecology): keystone, extinction, interdependence
+- `invasive_species` (invasion biology): displacement, niche, expansion
+- `island_biogeography` (biogeography): isolation, extinction, migration
+- `bird_migration` (ornithology): migration, timing, gradient
+- `bacterial_chemotaxis` (microbiology): gradient, persistence, memory
+- `immune_memory` (immunology): immunity, memory, tolerance
+- `herd_immunity` (epidemiology): immunity, clustering, tolerance
+- `antibiotic_resistance` (microbiology): mutation, tolerance, persistence, escalation
+- `metal_fatigue` (materials science): fatigue, stress, tension, irreversibility
+- `bridge_load` (civil engineering): stress, capacity, pressure, resilience
+- `earthquake_fault` (seismology): tension, stress, collapse, surprise
+- `avalanche` (snow science): collapse, pressure, gradient, turbulence
+- `hurricane` (meteorology): turbulence, pressure, gradient
+- `laminar_to_turbulent` (fluid dynamics): flow, turbulence, scale
+- `river_erosion` (geomorphology): erosion, flow, persistence
+- `glass_annealing` (glassmaking): stability, stress, timing
+- `bread_proofing` (baking): timing, growth, yield
+- `crop_rotation` (agriculture): yield, recovery, sustainability, maintenance
+- `alternate_bearing_orchard` (horticulture): yield, timing, memory
+- `family_business_handoff` (business): inheritance, commitment, identity
+- `copyright_term` (intellectual property): inheritance, identity, obsolescence
+- `museum_conservation` (conservation): maintenance, sustainability, irreversibility
+- `legacy_codebase` (software): obsolescence, maintenance, complexity, dependency
+- `open_source_fork` (software): innovation, integration, cohesion
+- `standards_body` (standardization): consensus, negotiation, integration
+- `jury_deliberation` (law): consensus, bias, deadlock
+- `poker_bluff` (games): deception, uncertainty, perception, commitment
+- `stage_magic` (performance): deception, perception, surprise, focus
+- `depth_of_field` (photography): focus, contrast, perception
+- `spotlight_attention` (psychology): focus, contrast, bias
+- `weimar_hyperinflation` (monetary history): inflation, deficit, perception, collapse
+- `gold_standard` (monetary history): stability, commitment, deficit
+- `housing_bubble` (real estate): bubble, debt, expansion, collapse
+- `lake_eutrophication` (limnology): abundance, waste, dilution, irreversibility
+- `salmon_run` (fisheries): abundance, migration, surplus
+- `granary_reserve` (agriculture): surplus, abundance, capacity
+- `landfill` (waste management): waste, capacity, sustainability
+- `recycling_loop` (waste management): waste, substitution, sustainability
+- `platform_lock_in` (technology): substitution, dependency, exclusion
+- `corporate_merger` (business): integration, cohesion, identity, synergy
+- `jazz_ensemble` (music): synergy, interdependence, timing
+- `pollinator_partnership` (botany): synergy, interdependence, niche
+- `zoning_laws` (urban planning): concentration, exclusion, scale
+- `megacity` (urbanism): scale, complexity, capacity, latency
+- `internet_latency` (networking): latency, capacity, chain
+- `open_budget` (public finance): transparency, bias, commitment
+- `flu_mutation` (virology): mutation, surprise, uncertainty
+- `weather_forecast` (meteorology): uncertainty, foresight, turbulence
+- `chess_foresight` (games): foresight, recursion, optimization, uncertainty
+- `fractal_branching` (mathematics): recursion, scale, complexity
+- `model_overfitting` (machine learning): learning, optimization, bias
+- `apprenticeship` (education): learning, memory, identity
+- `cambrian_radiation` (paleontology): novelty, innovation, niche
+- `patent_system` (law): innovation, exclusion, novelty
+- `fashion_cycle` (fashion): novelty, obsolescence, perception, clustering
+- `rush_hour_traffic` (transport): flow, capacity, pressure
+- `shipping_container` (logistics): efficiency, integration, chain, scale
+- `sleep_recovery` (sleep science): fatigue, recovery, tolerance
+- `marathon_pacing` (sport): timing, fatigue, resilience, stress
+- `bamboo_in_storm` (botany): flexibility, resilience, stress
+- `willow_and_oak` (fable): flexibility, stability, vulnerability
+- `diaspora_network` (sociology): migration, identity, cohesion, memory
+- `gated_community` (urban sociology): exclusion, isolation, concentration
+- `quarantine` (public health): isolation, timing, clustering
+- `crowd_crush` (crowd science): clustering, pressure, collapse, turbulence
+- `arms_control_treaty` (diplomacy): negotiation, transparency, commitment, deterrence
+- `labor_strike` (labor relations): negotiation, deadlock, escalation, cohesion
+- `reservoir_siltation` (hydrology): erosion, capacity, maintenance
+- `rust_corrosion` (chemistry): erosion, maintenance, irreversibility
+- `radioactive_half_life` (physics): persistence, timing, uncertainty
+- `peer_to_peer_network` (networking): decentralization, resilience, dependency
+- `federal_government` (political science): decentralization, consensus, integration
+- `octopus_nervous_system` (neurobiology): decentralization, flexibility, latency
+- `enclosure_movement` (agrarian history): enclosure, exclusion, displacement, concentration
+- `walled_garden_store` (technology): enclosure, exclusion, dependency
+- `fenced_pasture` (ranching): enclosure, sustainability, yield
+- `dotcom_bubble` (technology finance): bubble, perception, expansion, collapse
+- `chiaroscuro_painting` (art): contrast, focus, tension
+- `river_pollution_dilution` (environmental science): dilution, flow, abundance
+- `dodo_flightlessness` (evolution): extinction, isolation, vulnerability
+- `seed_vault` (conservation): foresight, resilience, extinction
+- `bacterial_growth_curve` (microbiology): growth, capacity, saturation
+- `vaccination_campaign` (public health): immunity, coordination, clustering
+- `grade_inflation` (education): inflation, perception, bias
+- `stone_arch_keystone` (architecture): keystone, tension, stability, collapse
+- `telephone_game` (communication): mutation, memory, drift, noise
+
+## Lexical grounding
+
+`lexicon.tsv` gives each bridge Open English WordNet 2024 terms (synonyms and, for most, direct hyponyms of hand-chosen synsets) and, for five of the 160, VerbNet verbs. VerbNet groups verbs by syntax, not mechanism, so most bridges have no fitting class and are left empty instead of padded. See `NOTICE.md`.
+
+## Extending
+
+- Add a bridge to the taxonomy only if at least three rows could share it and it names a mechanism, not a topic.
+- Prefer vehicles from fields far from the user's problem; a near domain scores low by design.
+- Keep ids lowercase with underscores, unique across the file. A bridge named in any row needs its own `MECHANISM_BRIDGE` row.

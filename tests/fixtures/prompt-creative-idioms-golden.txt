@@ -1,0 +1,13 @@
+Convey the anchor indirectly through the remote domain's mechanics and sensory vocabulary. Avoid direct emotional synonyms and stock imagery; use subtext.
+Anchor: surge_then_lull
+Remote domain: mast_seeding
+Shared mechanisms: buffering; synchronization; threshold; friction
+Lexical material (WordNet, VerbNet; optional vocabulary for the mechanisms, use only what helps):
+- threshold: threshold, limen, absolute threshold, difference threshold, differential threshold, difference limen, differential limen; verbs: overcome, overleap, transcend, better, exceed, lap, outbid, outdo, outmatch, outnumber
+- buffering: buffer zone, buffer, buffer storage, buffer store, cache, memory cache, frame buffer, keyboard buffer, print buffer; verbs: absorb, ingest, take
+- synchronization: synchronism, synchrony, synchronicity, synchroneity, synchronization, synchronisation, synchronizing, synchronising
+- friction: friction, rubbing, grinding, abrasion, attrition, detrition, grip, traction, adhesive friction
+Idioms (IdiomKB, matched to each mechanism by embedding at cosine >= 0.4; noisy, optional, use only a fit):
+- buffering: "buy time" (to delay or stall for time, often in order to gain an advantage or find a solution); "run out" (to exhaust or deplete the supply of something)
+- synchronization: "in tandem" (working together); "all together now" (to do something simultaneously or in unison); "get _ act together" (to organize oneself or one's thoughts and actions in a more efficient or effective manner); "put your heads together" (to collaborate or work together on a problem or task)
+- friction: "chase your tail" (to engage in a repetitive or futile task, often without making any progress); "grind to a halt" (to come to a complete stop, usually after a gradual decrease in speed or progress); "drag your feet" (to delay or procrastinate); "full speed ahead" (to continue or proceed at maximum speed or with great enthusiasm and energy)

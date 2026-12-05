@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "otherwise-engine"
+version = "0.1.0"
+description = "Dependency-free Python port of the otherwise engine: bisociative ranking, word-association remoteness and synthesis prompts."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+# The code is MIT-licensed. The data files (SWOW, WordNet,
+# VerbNet, IdiomKB, wordfreq, ...) are NOT part of this package and carry their own licences; see the data NOTICE.md.
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+otherwise-engine = "otherwise.cli:main"
+
+[tool.setuptools]
+packages = ["otherwise"]

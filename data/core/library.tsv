@@ -1,0 +1,388 @@
+# Bundled concept library: id<TAB>ROLE<TAB>domain<TAB>bridge1|bridge2. Bridges and tension-to-bridge links are author judgment, not data.
+threshold	MECHANISM_BRIDGE		
+feedback_loop	MECHANISM_BRIDGE		
+buffering	MECHANISM_BRIDGE		
+bottleneck	MECHANISM_BRIDGE		
+synchronization	MECHANISM_BRIDGE		
+selection	MECHANISM_BRIDGE		
+redundancy	MECHANISM_BRIDGE		
+phase_transition	MECHANISM_BRIDGE		
+signaling	MECHANISM_BRIDGE		
+diffusion	MECHANISM_BRIDGE		
+friction	MECHANISM_BRIDGE		
+scarcity	MECHANISM_BRIDGE		
+hysteresis	MECHANISM_BRIDGE		
+turnover	MECHANISM_BRIDGE		
+amplification	MECHANISM_BRIDGE		
+boundary	MECHANISM_BRIDGE		
+oscillation	MECHANISM_BRIDGE		
+delay	MECHANISM_BRIDGE		
+saturation	MECHANISM_BRIDGE		
+homeostasis	MECHANISM_BRIDGE		
+adaptation	MECHANISM_BRIDGE		
+competition	MECHANISM_BRIDGE		
+symbiosis	MECHANISM_BRIDGE		
+parasitism	MECHANISM_BRIDGE		
+cascade	MECHANISM_BRIDGE		
+catalysis	MECHANISM_BRIDGE		
+dormancy	MECHANISM_BRIDGE		
+emergence	MECHANISM_BRIDGE		
+hierarchy	MECHANISM_BRIDGE		
+commons	MECHANISM_BRIDGE		
+incentive	MECHANISM_BRIDGE		
+tradeoff	MECHANISM_BRIDGE		
+pruning	MECHANISM_BRIDGE		
+leverage	MECHANISM_BRIDGE		
+mimicry	MECHANISM_BRIDGE		
+inertia	MECHANISM_BRIDGE		
+resonance	MECHANISM_BRIDGE		
+equilibrium	MECHANISM_BRIDGE		
+decay	MECHANISM_BRIDGE		
+accumulation	MECHANISM_BRIDGE		
+arbitrage	MECHANISM_BRIDGE		
+attrition	MECHANISM_BRIDGE		
+bifurcation	MECHANISM_BRIDGE		
+cooperation	MECHANISM_BRIDGE		
+coordination	MECHANISM_BRIDGE		
+compression	MECHANISM_BRIDGE		
+contagion	MECHANISM_BRIDGE		
+convergence	MECHANISM_BRIDGE		
+crowding	MECHANISM_BRIDGE		
+damping	MECHANISM_BRIDGE		
+debt	MECHANISM_BRIDGE		
+disruption	MECHANISM_BRIDGE		
+diversification	MECHANISM_BRIDGE		
+drift	MECHANISM_BRIDGE		
+entropy	MECHANISM_BRIDGE		
+exploration	MECHANISM_BRIDGE		
+filtering	MECHANISM_BRIDGE		
+fragmentation	MECHANISM_BRIDGE		
+habituation	MECHANISM_BRIDGE		
+herding	MECHANISM_BRIDGE		
+imitation	MECHANISM_BRIDGE		
+momentum	MECHANISM_BRIDGE		
+monopoly	MECHANISM_BRIDGE		
+noise	MECHANISM_BRIDGE		
+polarization	MECHANISM_BRIDGE		
+pooling	MECHANISM_BRIDGE		
+ratchet	MECHANISM_BRIDGE		
+reciprocity	MECHANISM_BRIDGE		
+redistribution	MECHANISM_BRIDGE		
+regulation	MECHANISM_BRIDGE		
+renewal	MECHANISM_BRIDGE		
+reputation	MECHANISM_BRIDGE		
+rhythm	MECHANISM_BRIDGE		
+scaffolding	MECHANISM_BRIDGE		
+specialization	MECHANISM_BRIDGE		
+stratification	MECHANISM_BRIDGE		
+subsidy	MECHANISM_BRIDGE		
+succession	MECHANISM_BRIDGE		
+trust	MECHANISM_BRIDGE		
+variance	MECHANISM_BRIDGE		
+abundance	MECHANISM_BRIDGE		
+bias	MECHANISM_BRIDGE		
+bubble	MECHANISM_BRIDGE		
+clustering	MECHANISM_BRIDGE		
+collapse	MECHANISM_BRIDGE		
+commitment	MECHANISM_BRIDGE		
+complexity	MECHANISM_BRIDGE		
+concentration	MECHANISM_BRIDGE		
+consensus	MECHANISM_BRIDGE		
+contrast	MECHANISM_BRIDGE		
+deadlock	MECHANISM_BRIDGE		
+deception	MECHANISM_BRIDGE		
+decentralization	MECHANISM_BRIDGE		
+dependency	MECHANISM_BRIDGE		
+deterrence	MECHANISM_BRIDGE		
+dilution	MECHANISM_BRIDGE		
+displacement	MECHANISM_BRIDGE		
+efficiency	MECHANISM_BRIDGE		
+enclosure	MECHANISM_BRIDGE		
+erosion	MECHANISM_BRIDGE		
+escalation	MECHANISM_BRIDGE		
+exclusion	MECHANISM_BRIDGE		
+expansion	MECHANISM_BRIDGE		
+extinction	MECHANISM_BRIDGE		
+fatigue	MECHANISM_BRIDGE		
+flexibility	MECHANISM_BRIDGE		
+flow	MECHANISM_BRIDGE		
+focus	MECHANISM_BRIDGE		
+foresight	MECHANISM_BRIDGE		
+gradient	MECHANISM_BRIDGE		
+growth	MECHANISM_BRIDGE		
+identity	MECHANISM_BRIDGE		
+immunity	MECHANISM_BRIDGE		
+inflation	MECHANISM_BRIDGE		
+inheritance	MECHANISM_BRIDGE		
+innovation	MECHANISM_BRIDGE		
+integration	MECHANISM_BRIDGE		
+irreversibility	MECHANISM_BRIDGE		
+isolation	MECHANISM_BRIDGE		
+keystone	MECHANISM_BRIDGE		
+latency	MECHANISM_BRIDGE		
+learning	MECHANISM_BRIDGE		
+maintenance	MECHANISM_BRIDGE		
+memory	MECHANISM_BRIDGE		
+migration	MECHANISM_BRIDGE		
+mutation	MECHANISM_BRIDGE		
+negotiation	MECHANISM_BRIDGE		
+niche	MECHANISM_BRIDGE		
+novelty	MECHANISM_BRIDGE		
+obsolescence	MECHANISM_BRIDGE		
+optimization	MECHANISM_BRIDGE		
+perception	MECHANISM_BRIDGE		
+persistence	MECHANISM_BRIDGE		
+pressure	MECHANISM_BRIDGE		
+recovery	MECHANISM_BRIDGE		
+recursion	MECHANISM_BRIDGE		
+resilience	MECHANISM_BRIDGE		
+retaliation	MECHANISM_BRIDGE		
+scale	MECHANISM_BRIDGE		
+stability	MECHANISM_BRIDGE		
+stress	MECHANISM_BRIDGE		
+substitution	MECHANISM_BRIDGE		
+surplus	MECHANISM_BRIDGE		
+surprise	MECHANISM_BRIDGE		
+sustainability	MECHANISM_BRIDGE		
+synergy	MECHANISM_BRIDGE		
+tension	MECHANISM_BRIDGE		
+timing	MECHANISM_BRIDGE		
+tolerance	MECHANISM_BRIDGE		
+transparency	MECHANISM_BRIDGE		
+uncertainty	MECHANISM_BRIDGE		
+vulnerability	MECHANISM_BRIDGE		
+waste	MECHANISM_BRIDGE		
+yield	MECHANISM_BRIDGE		
+capacity	MECHANISM_BRIDGE		
+chain	MECHANISM_BRIDGE		
+deficit	MECHANISM_BRIDGE		
+turbulence	MECHANISM_BRIDGE		
+cohesion	MECHANISM_BRIDGE		
+interdependence	MECHANISM_BRIDGE		
+surge_then_lull	PROBLEM_TENSION	general	synchronization|threshold|buffering
+bottleneck_jam	PROBLEM_TENSION	general	bottleneck|friction|buffering
+drop_off_funnel	PROBLEM_TENSION	general	friction|threshold|signaling
+runaway_growth	PROBLEM_TENSION	general	feedback_loop|amplification|phase_transition
+stagnation_lock_in	PROBLEM_TENSION	general	hysteresis|feedback_loop|redundancy
+burnout_depletion	PROBLEM_TENSION	general	scarcity|turnover|buffering
+noise_overload	PROBLEM_TENSION	general	selection|boundary|signaling
+single_point_of_failure	PROBLEM_TENSION	general	redundancy|bottleneck
+slow_adoption	PROBLEM_TENSION	general	diffusion|threshold|signaling
+trust_erosion	PROBLEM_TENSION	general	signaling|hysteresis|boundary
+oscillating_overshoot	PROBLEM_TENSION	general	oscillation|delay|feedback_loop
+tragedy_of_commons	PROBLEM_TENSION	general	commons|incentive|competition|scarcity
+change_resistance	PROBLEM_TENSION	general	inertia|equilibrium|incentive
+cascading_failure	PROBLEM_TENSION	general	cascade|amplification|hierarchy
+feature_bloat	PROBLEM_TENSION	general	accumulation|pruning|decay
+diminishing_returns	PROBLEM_TENSION	general	saturation|leverage|tradeoff
+cold_start	PROBLEM_TENSION	general	dormancy|catalysis|threshold
+gamed_metric	PROBLEM_TENSION	general	incentive|mimicry|signaling
+brittle_optimization	PROBLEM_TENSION	general	tradeoff|adaptation|redundancy
+silo_fragmentation	PROBLEM_TENSION	general	hierarchy|boundary|signaling
+echo_chamber	PROBLEM_TENSION	general	polarization|imitation|filtering|reputation
+bubble_and_crash	PROBLEM_TENSION	general	herding|debt|contagion|momentum
+winner_take_all	PROBLEM_TENSION	general	monopoly|reputation|stratification|ratchet
+eroding_goodwill	PROBLEM_TENSION	general	reciprocity|reputation|trust|attrition
+fragmenting_community	PROBLEM_TENSION	general	fragmentation|polarization|convergence
+noisy_signal	PROBLEM_TENSION	general	noise|variance|filtering|entropy
+over_specialization	PROBLEM_TENSION	general	specialization|diversification|variance
+uneven_burden	PROBLEM_TENSION	general	redistribution|subsidy|stratification|debt
+coordination_failure	PROBLEM_TENSION	general	coordination|cooperation|reciprocity|trust
+disruption_shock	PROBLEM_TENSION	general	disruption|damping|renewal|succession
+drifting_off_course	PROBLEM_TENSION	general	drift|entropy|regulation|damping
+premature_scale	PROBLEM_TENSION	general	scaffolding|compression|momentum|crowding
+explore_or_exploit	PROBLEM_TENSION	general	exploration|specialization|arbitrage|diversification|bifurcation
+sticky_policy	PROBLEM_TENSION	general	ratchet|regulation|subsidy|momentum
+arms_race	PROBLEM_TENSION	general	escalation|retaliation|deterrence|deadlock
+hidden_costs	PROBLEM_TENSION	general	waste|deficit|dependency|transparency
+brittle_success	PROBLEM_TENSION	general	stability|fatigue|vulnerability|complexity
+legacy_burden	PROBLEM_TENSION	general	inheritance|obsolescence|irreversibility|maintenance
+innovation_stall	PROBLEM_TENSION	general	innovation|novelty|learning|bias
+hype_cycle	PROBLEM_TENSION	general	bubble|expansion|perception|surprise
+resource_glut	PROBLEM_TENSION	general	abundance|surplus|waste|dilution
+capacity_crunch	PROBLEM_TENSION	general	capacity|deficit|pressure|stress
+trust_deficit	PROBLEM_TENSION	general	transparency|deception|commitment|consensus
+siloed_knowledge	PROBLEM_TENSION	general	isolation|memory|integration|cohesion
+burnout_stress	PROBLEM_TENSION	general	stress|fatigue|recovery|resilience
+slow_to_adapt	PROBLEM_TENSION	general	learning|timing|latency|flexibility
+tipping_collapse	PROBLEM_TENSION	general	collapse|tension|uncertainty|turbulence
+mission_creep	PROBLEM_TENSION	general	focus|scale|expansion|complexity
+supply_chain_fragility	PROBLEM_TENSION	general	chain|interdependence|dependency|vulnerability
+brain_drain	PROBLEM_TENSION	general	migration|displacement|exclusion|niche
+negotiation_impasse	PROBLEM_TENSION	general	negotiation|deadlock|commitment|tolerance
+over_optimization	PROBLEM_TENSION	general	optimization|efficiency|flexibility|yield
+identity_crisis	PROBLEM_TENSION	general	identity|perception|cohesion|bias
+panic_spread	PROBLEM_TENSION	general	turbulence|surprise|uncertainty|clustering
+wealth_concentration	PROBLEM_TENSION	general	concentration|exclusion|inheritance|yield
+growth_limits	PROBLEM_TENSION	general	growth|scale|sustainability|capacity
+recursion_trap	PROBLEM_TENSION	general	recursion|gradient|persistence|irreversibility
+change_fatigue	PROBLEM_TENSION	general	fatigue|tolerance|timing|innovation
+slow_decline	PROBLEM_TENSION	general	erosion|obsolescence|maintenance|sustainability
+price_inflation	PROBLEM_TENSION	general	inflation|substitution|deficit|yield
+mast_seeding	DOMAIN_VEHICLE	biology	synchronization|threshold|buffering|signaling
+immune_tolerance	DOMAIN_VEHICLE	immunology	selection|boundary|signaling
+prescribed_burning	DOMAIN_VEHICLE	ecology	buffering|selection|turnover|phase_transition
+coral_bleaching	DOMAIN_VEHICLE	ecology	threshold|hysteresis|phase_transition
+reservoir_dams	DOMAIN_VEHICLE	hydrology	buffering|bottleneck
+river_delta	DOMAIN_VEHICLE	geography	diffusion|buffering|friction
+option_expiry	DOMAIN_VEHICLE	finance	threshold|synchronization|scarcity
+bank_run	DOMAIN_VEHICLE	finance	feedback_loop|amplification|phase_transition|signaling
+airport_security	DOMAIN_VEHICLE	logistics	friction|bottleneck|boundary
+air_traffic_control	DOMAIN_VEHICLE	aviation	bottleneck|synchronization|buffering
+traffic_shockwaves	DOMAIN_VEHICLE	transport	amplification|bottleneck|synchronization
+ant_foraging	DOMAIN_VEHICLE	entomology	signaling|feedback_loop|diffusion|redundancy
+bee_swarm_decision	DOMAIN_VEHICLE	entomology	threshold|signaling|selection|synchronization
+mycorrhizal_network	DOMAIN_VEHICLE	mycology	redundancy|diffusion|scarcity|signaling
+bonsai_pruning	DOMAIN_VEHICLE	horticulture	selection|turnover|boundary
+sourdough_starter	DOMAIN_VEHICLE	cooking	turnover|feedback_loop|buffering
+jazz_improvisation	DOMAIN_VEHICLE	music	signaling|synchronization|selection
+supercooling_nucleation	DOMAIN_VEHICLE	physics	threshold|phase_transition|hysteresis
+wildfire_spread	DOMAIN_VEHICLE	fire science	diffusion|threshold|amplification
+language_drift	DOMAIN_VEHICLE	linguistics	diffusion|selection|hysteresis
+common_law_precedent	DOMAIN_VEHICLE	law	hysteresis|selection|signaling
+heat_exchanger	DOMAIN_VEHICLE	engineering	diffusion|friction|boundary
+thermostat_control	DOMAIN_VEHICLE	control engineering	homeostasis|feedback_loop|delay
+tacoma_resonance	DOMAIN_VEHICLE	structural engineering	resonance|oscillation|amplification
+predator_prey_cycles	DOMAIN_VEHICLE	ecology	oscillation|delay|competition
+lichen_partnership	DOMAIN_VEHICLE	biology	symbiosis|scarcity|adaptation
+cuckoo_brood_parasitism	DOMAIN_VEHICLE	ornithology	parasitism|mimicry|signaling
+batesian_mimicry	DOMAIN_VEHICLE	zoology	mimicry|selection|signaling
+enzyme_catalysis	DOMAIN_VEHICLE	biochemistry	catalysis|threshold|saturation
+seed_dormancy	DOMAIN_VEHICLE	botany	dormancy|threshold|signaling
+fisheries_commons	DOMAIN_VEHICLE	resource economics	commons|competition|scarcity
+power_grid_cascade	DOMAIN_VEHICLE	electrical engineering	cascade|redundancy|amplification
+starling_murmuration	DOMAIN_VEHICLE	ethology	emergence|synchronization|signaling
+chain_of_command	DOMAIN_VEHICLE	military	hierarchy|signaling|delay
+dune_migration	DOMAIN_VEHICLE	geology	accumulation|equilibrium|diffusion
+lever_fulcrum	DOMAIN_VEHICLE	mechanics	leverage|tradeoff|amplification
+compost_decay	DOMAIN_VEHICLE	soil science	decay|turnover|catalysis
+flywheel_inertia	DOMAIN_VEHICLE	mechanics	inertia|accumulation|equilibrium
+carrying_capacity	DOMAIN_VEHICLE	population ecology	saturation|scarcity|equilibrium
+carbon_tax	DOMAIN_VEHICLE	economics	incentive|commons|tradeoff
+finch_beaks	DOMAIN_VEHICLE	evolution	adaptation|selection|tradeoff
+coppicing	DOMAIN_VEHICLE	forestry	pruning|turnover|accumulation
+tulip_mania	DOMAIN_VEHICLE	finance history	herding|debt|contagion|momentum|crowding
+epidemic_curve	DOMAIN_VEHICLE	epidemiology	contagion|crowding|damping|disruption
+fish_school	DOMAIN_VEHICLE	ethology	herding|imitation|convergence|bifurcation
+wikipedia_editing	DOMAIN_VEHICLE	online communities	reputation|regulation|cooperation
+medieval_guild	DOMAIN_VEHICLE	economic history	monopoly|specialization|reputation|regulation
+credit_union	DOMAIN_VEHICLE	banking	pooling|reciprocity|trust|redistribution
+reef_recovery	DOMAIN_VEHICLE	marine ecology	succession|renewal|diversification|disruption
+forest_stratification	DOMAIN_VEHICLE	forestry ecology	succession|stratification|renewal
+sediment_layers	DOMAIN_VEHICLE	geology	stratification|compression|attrition
+genetic_drift	DOMAIN_VEHICLE	genetics	drift|variance|fragmentation
+river_bifurcation	DOMAIN_VEHICLE	fluvial geomorphology	bifurcation|momentum|damping
+double_pendulum	DOMAIN_VEHICLE	physics	bifurcation|entropy|variance
+heat_death	DOMAIN_VEHICLE	thermodynamics	entropy|noise|variance
+noise_cancelling	DOMAIN_VEHICLE	acoustics	noise|filtering|damping|habituation
+espresso_extraction	DOMAIN_VEHICLE	food science	filtering|compression|variance
+jpeg_compression	DOMAIN_VEHICLE	signal processing	compression|noise|filtering
+circadian_clock	DOMAIN_VEHICLE	chronobiology	rhythm|habituation|regulation
+cardiac_pacemaker	DOMAIN_VEHICLE	cardiology	rhythm|regulation|coordination
+birdsong_learning	DOMAIN_VEHICLE	ornithology	imitation|habituation|variance|drift
+orchestra_conducting	DOMAIN_VEHICLE	music	coordination|rhythm|specialization
+building_scaffold	DOMAIN_VEHICLE	construction	scaffolding|renewal|coordination
+koala_diet	DOMAIN_VEHICLE	evolutionary biology	specialization|diversification|attrition
+index_fund	DOMAIN_VEHICLE	finance	diversification|arbitrage|variance|debt|pooling
+commodity_arbitrage	DOMAIN_VEHICLE	trade	arbitrage|convergence|noise
+welfare_state	DOMAIN_VEHICLE	political economy	redistribution|subsidy|stratification|reciprocity
+farm_subsidies	DOMAIN_VEHICLE	agricultural policy	subsidy|monopoly|debt
+ratchet_wrench	DOMAIN_VEHICLE	mechanics	ratchet|momentum|attrition
+glacier_ablation	DOMAIN_VEHICLE	glaciology	attrition|compression|stratification|fragmentation
+mutual_aid_network	DOMAIN_VEHICLE	community organizing	reciprocity|pooling|cooperation|trust
+central_bank_rates	DOMAIN_VEHICLE	monetary policy	regulation|damping|debt|trust|disruption
+town_meeting_quorum	DOMAIN_VEHICLE	civics	cooperation|coordination|polarization
+feed_algorithm	DOMAIN_VEHICLE	social media	polarization|herding|filtering|reputation
+scout_ants	DOMAIN_VEHICLE	entomology	exploration|imitation|reputation
+polar_expedition	DOMAIN_VEHICLE	exploration history	exploration|attrition|debt|scaffolding
+cold_war	DOMAIN_VEHICLE	international relations	escalation|deterrence|retaliation|deadlock
+tit_for_tat	DOMAIN_VEHICLE	game theory	retaliation|commitment|negotiation
+supply_chain_bullwhip	DOMAIN_VEHICLE	logistics	chain|latency|interdependence
+just_in_time_factory	DOMAIN_VEHICLE	manufacturing	efficiency|chain|vulnerability
+rainforest_nutrients	DOMAIN_VEHICLE	tropical ecology	waste|niche|keystone
+keystone_species	DOMAIN_VEHICLE	ecology	keystone|extinction|interdependence
+invasive_species	DOMAIN_VEHICLE	invasion biology	displacement|niche|expansion
+island_biogeography	DOMAIN_VEHICLE	biogeography	isolation|extinction|migration
+bird_migration	DOMAIN_VEHICLE	ornithology	migration|timing|gradient
+bacterial_chemotaxis	DOMAIN_VEHICLE	microbiology	gradient|persistence|memory
+immune_memory	DOMAIN_VEHICLE	immunology	immunity|memory|tolerance
+herd_immunity	DOMAIN_VEHICLE	epidemiology	immunity|clustering|tolerance
+antibiotic_resistance	DOMAIN_VEHICLE	microbiology	mutation|tolerance|persistence|escalation
+metal_fatigue	DOMAIN_VEHICLE	materials science	fatigue|stress|tension|irreversibility
+bridge_load	DOMAIN_VEHICLE	civil engineering	stress|capacity|pressure|resilience
+earthquake_fault	DOMAIN_VEHICLE	seismology	tension|stress|collapse|surprise
+avalanche	DOMAIN_VEHICLE	snow science	collapse|pressure|gradient|turbulence
+hurricane	DOMAIN_VEHICLE	meteorology	turbulence|pressure|gradient
+laminar_to_turbulent	DOMAIN_VEHICLE	fluid dynamics	flow|turbulence|scale
+river_erosion	DOMAIN_VEHICLE	geomorphology	erosion|flow|persistence
+glass_annealing	DOMAIN_VEHICLE	glassmaking	stability|stress|timing
+bread_proofing	DOMAIN_VEHICLE	baking	timing|growth|yield
+crop_rotation	DOMAIN_VEHICLE	agriculture	yield|recovery|sustainability|maintenance
+alternate_bearing_orchard	DOMAIN_VEHICLE	horticulture	yield|timing|memory
+family_business_handoff	DOMAIN_VEHICLE	business	inheritance|commitment|identity
+copyright_term	DOMAIN_VEHICLE	intellectual property	inheritance|identity|obsolescence
+museum_conservation	DOMAIN_VEHICLE	conservation	maintenance|sustainability|irreversibility
+legacy_codebase	DOMAIN_VEHICLE	software	obsolescence|maintenance|complexity|dependency
+open_source_fork	DOMAIN_VEHICLE	software	innovation|integration|cohesion
+standards_body	DOMAIN_VEHICLE	standardization	consensus|negotiation|integration
+jury_deliberation	DOMAIN_VEHICLE	law	consensus|bias|deadlock
+poker_bluff	DOMAIN_VEHICLE	games	deception|uncertainty|perception|commitment
+stage_magic	DOMAIN_VEHICLE	performance	deception|perception|surprise|focus
+depth_of_field	DOMAIN_VEHICLE	photography	focus|contrast|perception
+spotlight_attention	DOMAIN_VEHICLE	psychology	focus|contrast|bias
+weimar_hyperinflation	DOMAIN_VEHICLE	monetary history	inflation|deficit|perception|collapse
+gold_standard	DOMAIN_VEHICLE	monetary history	stability|commitment|deficit
+housing_bubble	DOMAIN_VEHICLE	real estate	bubble|debt|expansion|collapse
+lake_eutrophication	DOMAIN_VEHICLE	limnology	abundance|waste|dilution|irreversibility
+salmon_run	DOMAIN_VEHICLE	fisheries	abundance|migration|surplus
+granary_reserve	DOMAIN_VEHICLE	agriculture	surplus|abundance|capacity
+landfill	DOMAIN_VEHICLE	waste management	waste|capacity|sustainability
+recycling_loop	DOMAIN_VEHICLE	waste management	waste|substitution|sustainability
+platform_lock_in	DOMAIN_VEHICLE	technology	substitution|dependency|exclusion
+corporate_merger	DOMAIN_VEHICLE	business	integration|cohesion|identity|synergy
+jazz_ensemble	DOMAIN_VEHICLE	music	synergy|interdependence|timing
+pollinator_partnership	DOMAIN_VEHICLE	botany	synergy|interdependence|niche
+zoning_laws	DOMAIN_VEHICLE	urban planning	concentration|exclusion|scale
+megacity	DOMAIN_VEHICLE	urbanism	scale|complexity|capacity|latency
+internet_latency	DOMAIN_VEHICLE	networking	latency|capacity|chain
+open_budget	DOMAIN_VEHICLE	public finance	transparency|bias|commitment
+flu_mutation	DOMAIN_VEHICLE	virology	mutation|surprise|uncertainty
+weather_forecast	DOMAIN_VEHICLE	meteorology	uncertainty|foresight|turbulence
+chess_foresight	DOMAIN_VEHICLE	games	foresight|recursion|optimization|uncertainty
+fractal_branching	DOMAIN_VEHICLE	mathematics	recursion|scale|complexity
+model_overfitting	DOMAIN_VEHICLE	machine learning	learning|optimization|bias
+apprenticeship	DOMAIN_VEHICLE	education	learning|memory|identity
+cambrian_radiation	DOMAIN_VEHICLE	paleontology	novelty|innovation|niche
+patent_system	DOMAIN_VEHICLE	law	innovation|exclusion|novelty
+fashion_cycle	DOMAIN_VEHICLE	fashion	novelty|obsolescence|perception|clustering
+rush_hour_traffic	DOMAIN_VEHICLE	transport	flow|capacity|pressure
+shipping_container	DOMAIN_VEHICLE	logistics	efficiency|integration|chain|scale
+sleep_recovery	DOMAIN_VEHICLE	sleep science	fatigue|recovery|tolerance
+marathon_pacing	DOMAIN_VEHICLE	sport	timing|fatigue|resilience|stress
+bamboo_in_storm	DOMAIN_VEHICLE	botany	flexibility|resilience|stress
+willow_and_oak	DOMAIN_VEHICLE	fable	flexibility|stability|vulnerability
+diaspora_network	DOMAIN_VEHICLE	sociology	migration|identity|cohesion|memory
+gated_community	DOMAIN_VEHICLE	urban sociology	exclusion|isolation|concentration
+quarantine	DOMAIN_VEHICLE	public health	isolation|timing|clustering
+crowd_crush	DOMAIN_VEHICLE	crowd science	clustering|pressure|collapse|turbulence
+arms_control_treaty	DOMAIN_VEHICLE	diplomacy	negotiation|transparency|commitment|deterrence
+labor_strike	DOMAIN_VEHICLE	labor relations	negotiation|deadlock|escalation|cohesion
+reservoir_siltation	DOMAIN_VEHICLE	hydrology	erosion|capacity|maintenance
+rust_corrosion	DOMAIN_VEHICLE	chemistry	erosion|maintenance|irreversibility
+radioactive_half_life	DOMAIN_VEHICLE	physics	persistence|timing|uncertainty
+peer_to_peer_network	DOMAIN_VEHICLE	networking	decentralization|resilience|dependency
+federal_government	DOMAIN_VEHICLE	political science	decentralization|consensus|integration
+octopus_nervous_system	DOMAIN_VEHICLE	neurobiology	decentralization|flexibility|latency
+enclosure_movement	DOMAIN_VEHICLE	agrarian history	enclosure|exclusion|displacement|concentration
+walled_garden_store	DOMAIN_VEHICLE	technology	enclosure|exclusion|dependency
+fenced_pasture	DOMAIN_VEHICLE	ranching	enclosure|sustainability|yield
+dotcom_bubble	DOMAIN_VEHICLE	technology finance	bubble|perception|expansion|collapse
+chiaroscuro_painting	DOMAIN_VEHICLE	art	contrast|focus|tension
+river_pollution_dilution	DOMAIN_VEHICLE	environmental science	dilution|flow|abundance
+dodo_flightlessness	DOMAIN_VEHICLE	evolution	extinction|isolation|vulnerability
+seed_vault	DOMAIN_VEHICLE	conservation	foresight|resilience|extinction
+bacterial_growth_curve	DOMAIN_VEHICLE	microbiology	growth|capacity|saturation
+vaccination_campaign	DOMAIN_VEHICLE	public health	immunity|coordination|clustering
+grade_inflation	DOMAIN_VEHICLE	education	inflation|perception|bias
+stone_arch_keystone	DOMAIN_VEHICLE	architecture	keystone|tension|stability|collapse
+telephone_game	DOMAIN_VEHICLE	communication	mutation|memory|drift|noise

@@ -1,0 +1,49 @@
+# tension<TAB>vehicle<TAB>hops<TAB>cost<TAB>chain (from the skill swowlib.mjs)
+surge_then_lull	mast_seeding	4	8.360137741164495	wave > water > algae > green > forest
+surge_then_lull	immune_tolerance	3	8.643025761051423	wave > water > system > immune
+surge_then_lull	prescribed_burning	2	5.594956007174724	wave > water > fire
+surge_then_lull	coral_bleaching	2	4.295543334785757	wave > ocean > coral
+surge_then_lull	reservoir_dams	2	3.894852366423417	wave > water > dam
+surge_then_lull	river_delta	2	4.016280753357877	wave > water > river
+surge_then_lull	option_expiry	3	10.197958512527679	wave > flag > freedom > option
+surge_then_lull	bank_run	3	6.665491454437653	wave > water > river > bank
+bottleneck_jam	mast_seeding	3	7.068671704224929	traffic > stoplight > green > forest
+bottleneck_jam	immune_tolerance	3	8.77114568736919	traffic > congestion > sick > immune
+bottleneck_jam	prescribed_burning	3	6.18952856640806	traffic > light > torch > fire
+bottleneck_jam	coral_bleaching	3	7.0642154074512575	traffic > stoplight > red > coral
+bottleneck_jam	reservoir_dams	2	7.880785344875398	traffic > divert > dam
+bottleneck_jam	river_delta	2	6.899977091664175	traffic > divert > river
+bottleneck_jam	option_expiry	4	9.80693157970369	traffic > intersection > crossroad > choice > option
+bottleneck_jam	bank_run	3	8.722749089439457	traffic > sell > money > bank
+drop_off_funnel	mast_seeding	4	9.125594845193543	funnel > oil > olive > green > forest
+drop_off_funnel	immune_tolerance	3	9.668152960457057	funnel > water > system > immune
+drop_off_funnel	prescribed_burning	2	6.620083206580356	funnel > water > fire
+drop_off_funnel	coral_bleaching	3	7.76302146901853	funnel > water > ocean > coral
+drop_off_funnel	reservoir_dams	2	4.919979565829049	funnel > water > dam
+drop_off_funnel	river_delta	2	5.041407952763509	funnel > water > river
+drop_off_funnel	option_expiry	5	11.854622041027376	funnel > cooking > food > menu > choice > option
+drop_off_funnel	bank_run	3	7.47525235485319	funnel > oil > money > bank
+runaway_growth	mast_seeding	2	6.329315592969928	growth > tree > forest
+runaway_growth	immune_tolerance	3	8.985311312008669	growth > cancer > disease > immune
+runaway_growth	prescribed_burning	3	7.567077327456833	growth > tree > ash > fire
+runaway_growth	coral_bleaching	4	9.346907320610809	growth > spurt > water > ocean > coral
+runaway_growth	reservoir_dams	3	6.503865417421328	growth > spurt > water > dam
+runaway_growth	river_delta	3	6.625293804355787	growth > spurt > water > river
+runaway_growth	option_expiry	4	11.001439583044442	growth > baby > abortion > choice > option
+runaway_growth	bank_run	3	7.186700865407722	growth > tree > branch > bank
+stagnation_lock_in	mast_seeding	2	6.653550384903058	stuck > lodge > forest
+stagnation_lock_in	immune_tolerance	3	10.464019986947724	stuck > help > aids > immune
+stagnation_lock_in	prescribed_burning	2	7.634415138562675	stuck > lodge > fire
+stagnation_lock_in	coral_bleaching	3	9.489101122632412	stuck > caught > fish > coral
+stagnation_lock_in	reservoir_dams	3	7.192102138843873	stuck > mud > water > dam
+stagnation_lock_in	river_delta	3	7.313530525778332	stuck > mud > water > river
+stagnation_lock_in	option_expiry	3	8.281933422375372	stuck > dilemma > choice > option
+stagnation_lock_in	bank_run	3	9.44862609433817	stuck > stick > branch > bank
+burnout_depletion	mast_seeding	3	8.45566700317561	tired > sap > tree > forest
+burnout_depletion	immune_tolerance	2	6.2717035110114665	tired > sick > immune
+burnout_depletion	prescribed_burning	3	7.046475454487385	tired > exhaust > smoke > fire
+burnout_depletion	coral_bleaching	4	10.348958694545018	tired > anemia > blood > red > coral
+burnout_depletion	reservoir_dams	3	7.735551960665849	tired > thirsty > water > dam
+burnout_depletion	river_delta	4	6.603917562341399	tired > spent > money > banks > river
+burnout_depletion	option_expiry	4	9.673233427803137	tired > worn > out > opt > option
+burnout_depletion	bank_run	3	4.680263391431939	tired > spent > money > bank
