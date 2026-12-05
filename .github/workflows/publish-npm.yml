@@ -1,0 +1,13 @@
+# Reviewed target source for HereLiesAz/otherwise. Admitted by its sha256 as a node-package-publish source;
+# the trigger below is the contract. The central controller runs the build and publish, and replaces this
+# file with a tracker on sync. Publishes @hereliesaz/otherwise and its two data packages to registry.npmjs.org.
+name: Publish npm
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch: {}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Runs centrally in HereLiesAz/workflows."

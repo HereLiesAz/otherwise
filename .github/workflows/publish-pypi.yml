@@ -1,0 +1,13 @@
+# Reviewed target source for HereLiesAz/otherwise. Admitted by its sha256 as a python-package-publish source;
+# the trigger below is the contract. The central controller builds and uploads (PyPI trusted publishing:
+# otherwise-engine-data, otherwise-engine-data-swow, then otherwise-engine) and replaces this file with a tracker on sync.
+name: Publish PyPI
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch: {}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Runs centrally in HereLiesAz/workflows."
