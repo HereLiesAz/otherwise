@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 CORE_DIRS = ["core", "norms", "idioms", "vectors"]
 SWOW_DIRS = ["swow"]
 CORE_LICENSES = ["CC-BY-4.0.txt", "CC-BY-SA-4.0.txt"]
