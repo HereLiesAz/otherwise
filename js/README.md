@@ -40,7 +40,7 @@ npx otherwise select pick --history h.json --ratings r.json < ranked.tsv
 npx otherwise swow path bundled surge_then_lull mast_seeding
 ~~~
 
-`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Run `npx otherwise` for the command list.
+`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Run `npx otherwise` for the command list.
 
 ## Tests
 

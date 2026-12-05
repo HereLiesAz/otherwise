@@ -21,7 +21,7 @@ def run(argv, stdin=""):
 
 class VectorsTest(unittest.TestCase):
     def test_no_vectors_leaves_the_cosine_column_empty(self):
-        code, out, _ = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors"], "{}")
+        code, out, _ = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors", "--no-word-vectors"], "{}")
         self.assertEqual(0, code)
         self.assertTrue(all(l.split("\t")[5] == "" for l in out.splitlines()))
 

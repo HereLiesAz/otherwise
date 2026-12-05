@@ -66,7 +66,7 @@ echo '{}' | python3 -m otherwise rank --library --anchors surge_then_lull --swow
 python3 -m otherwise prompt CREATIVE_WRITING surge_then_lull mast_seeding "buffering|threshold"
 ~~~
 
-`rank` options: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--swow [DIR]` (adds hops and cost columns), `--remote-weight W`,
+`rank` options: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--swow [DIR]` (adds hops and cost columns), `--remote-weight W`,
 `--history FILE`. Global `--data DIR` selects the data directory. Errors print `otherwise: ...` to stderr and exit 1.
 
 ## Tests

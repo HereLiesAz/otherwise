@@ -5,12 +5,16 @@ import kotlin.math.sqrt
 /** Functional roles constrain associations independently of lexical similarity. */
 enum class NodeRole { DOMAIN_VEHICLE, PROBLEM_TENSION, RHETORICAL_DEVICE, MECHANISM_BRIDGE, CONCEPT }
 
-/** Optional vectors must come from the same genuine embedding model and dimension. */
+/** Optional vectors must come from the same genuine embedding model and dimension.
+ * [wordVector] is the cue word's SWOW-derived vector (see [WordVectors]); when both concepts of a pair have one it
+ * decides the pair's semantic distance, otherwise the encoder [embedding] does. It is a complement, never a substitute for the encoder.
+ */
 data class ConceptNode(
     val id: String,
     val role: NodeRole = NodeRole.CONCEPT,
     val domain: String? = null,
-    val embedding: List<Double>? = null
+    val embedding: List<Double>? = null,
+    val wordVector: List<Double>? = null
 )
 
 /** A candidate with independently inspectable novelty and coherence evidence.
@@ -44,7 +48,10 @@ class BisociativeGraph {
         require(node.embedding == null || (node.embedding.isNotEmpty() && node.embedding.all { it.isFinite() })) {
             "Embedding must contain finite values"
         }
-        nodes[node.id] = node.copy(embedding = node.embedding?.toList())
+        require(node.wordVector == null || (node.wordVector.isNotEmpty() && node.wordVector.all { it.isFinite() })) {
+            "Word vector must contain finite values"
+        }
+        nodes[node.id] = node.copy(embedding = node.embedding?.toList(), wordVector = node.wordVector?.toList())
     }
 
     private fun key(a: String, b: String) = if (a <= b) a to b else b to a
@@ -158,19 +165,27 @@ class BisociativeGraph {
             if (frequency > maxCooccurrence) return@mapNotNull null
             val shared = sourceBridges.intersect(mechanisms[candidate.id].orEmpty()).sorted()
             if (requireBridge && shared.isEmpty()) return@mapNotNull null
-            val distance = cosineDistance(source.embedding, candidate.embedding)
+            val swowDistance = cosineDistance(source.wordVector, candidate.wordVector)
+            val distance = swowDistance ?: cosineDistance(source.embedding, candidate.embedding)
             val separate = if (knownDomains) crossDomain else communities[sourceId] != communities[candidate.id]
             // Rarity is observed evidence, not a calibrated probability. Structural support
             // is bounded so generic mechanisms cannot overwhelm the novelty objective.
             val novelty = 1.0 / (1.0 + frequency) + (if (separate) 0.5 else 0.0) +
                 (distance ?: 0.0) * 0.5 + minOf(shared.size, 3) * 0.1
-            StructuralGap(source, candidate, novelty, frequency, shared, distance, crossDomain, associative[key(sourceId, candidate.id)])
+            StructuralGap(source, candidate, novelty, frequency, shared, distance, crossDomain, associative[key(sourceId, candidate.id)]) to (swowDistance != null)
         }.toList()
-        val scale = if (remotenessWeight > 0.0) percentileScale(candidates.mapNotNull { it.associativeCost }) else null
-        return candidates.map { gap ->
+        val scale = if (remotenessWeight > 0.0) percentileScale(candidates.mapNotNull { it.first.associativeCost }) else null
+        // A pair whose distance came from SWOW word vectors already counts SWOW once: only the remoteness
+        // its scaled cost shows above its scaled word-vector distance adds, never less than 0.
+        val distScale = if (scale != null) percentileScale(candidates.filter { it.second }.mapNotNull { it.first.semanticDistance }) else null
+        return candidates.map { (gap, swow) ->
             val cost = gap.associativeCost
             if (scale == null || cost == null) gap
-            else gap.copy(noveltyScore = gap.noveltyScore + remotenessWeight * scale(cost))
+            else {
+                var remote = scale(cost)
+                if (distScale != null && swow) remote = maxOf(0.0, remote - distScale(gap.semanticDistance!!))
+                gap.copy(noveltyScore = gap.noveltyScore + remotenessWeight * remote)
+            }
         }.sortedWith(compareByDescending<StructuralGap> { it.noveltyScore }.thenBy { it.nodeB.id }).take(topK)
     }
 

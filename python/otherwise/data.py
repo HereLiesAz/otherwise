@@ -14,7 +14,7 @@ from typing import List, Optional, Union
 
 from .association import AssociationGraph
 from .bisociative import BisociativeGraph, ConceptNode, NodeRole
-from .browser_api import AssociationIndex
+from .browser_api import AssociationIndex, WordVectorIndex
 from .concept_rows import parse_concept_rows
 from .prompt_context import PromptContext
 
@@ -31,6 +31,7 @@ FILES = {
     "idioms": "idioms/idioms.tsv",
     "norms": "norms/norms.tsv",
     "vectors": "vectors/vectors.tsv",
+    "word_vectors": "swow/word-vectors.tsv",
 }
 
 
@@ -88,6 +89,10 @@ class DataDir:
     def association_graph(self) -> AssociationGraph:
         """The SWOW graph from swow/edges.tsv."""
         return AssociationGraph.parse(self.read("edges"))
+
+    def word_vector_index(self) -> WordVectorIndex:
+        """WordVectorIndex over swow/word-vectors.tsv (SWOW-derived word vectors)."""
+        return WordVectorIndex(self.read("word_vectors"))
 
     def association_index(self) -> AssociationIndex:
         """AssociationIndex over swow/edges.tsv."""
