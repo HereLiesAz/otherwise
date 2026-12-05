@@ -95,6 +95,8 @@ jobs:
         run: |
           set -euo pipefail
           src="$RUNNER_TEMP/dist"
+          # Two upload globs keep their common parent, so the files may sit under dist/ inside the artifact.
+          [[ -d "$src/dist" ]] && src="$src/dist"
           [[ -f "$src/otherwise.skill" && ! -L "$src/otherwise.skill" ]] || { echo "::error::No otherwise.skill built"; exit 1; }
           azps=("$src"/otherwise-*.azp)
           [[ ${#azps[@]} -eq 1 && -f "${azps[0]}" && ! -L "${azps[0]}" ]] || { echo "::error::Expected exactly one .azp"; exit 1; }
