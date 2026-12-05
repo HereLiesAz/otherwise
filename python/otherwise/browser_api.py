@@ -76,6 +76,11 @@ def synthesis_instruction_for(mode: str, rhetorical_device: str = "chiasmus") ->
     return synthesis_instruction(SynthesisMode[mode], rhetorical_device)
 
 
+def image_synthesis_instruction() -> str:
+    """The IMAGE_PREMISE instruction (mirrors the JS ``imageSynthesisInstruction``)."""
+    return synthesis_instruction(SynthesisMode.IMAGE_PREMISE)
+
+
 def _gap(anchor: str, remote: str, bridges: str) -> StructuralGap:
     return StructuralGap(ConceptNode(anchor), ConceptNode(remote), 0.0, 0.0,
                          [b for b in bridges.split("|") if b], None, True)

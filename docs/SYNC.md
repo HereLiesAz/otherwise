@@ -15,6 +15,6 @@ data/ --scripts/build_data_packages.py--> npm and PyPI data packages
 
 ## Infinite Prompts
 
-Infinite Prompts will later consume this repository (Gradle composite build or the published artifact for Kotlin, the npm package for the PWA). It keeps its own layer on top: the image-premise mode and instruction, the app's concept catalog and its encoder. **This repository has no image mode.** Nothing in Infinite Prompts has been changed by this export; moving it onto `otherwise` needs a separate plan approved by the owner, including how its existing `IMAGE_PREMISE` code and goldens move into its own layer.
+Infinite Prompts will later consume this repository (Gradle composite build or the published artifact for Kotlin, the npm package for the PWA). It keeps its own layer on top: the app's concept catalog and its encoder. The `IMAGE_PREMISE` mode, its instruction text and its meanings-only context rule exist here too (the instruction is byte-identical to the app's). Nothing in Infinite Prompts has been changed by this export; moving it onto `otherwise` needs a separate plan approved by the owner, including how its existing `IMAGE_PREMISE` code and goldens defer to this repository's.
 
 Until then the two copies are independent and may drift. The shared goldens (`library-golden.tsv`, `swow-golden.tsv`, the prompt goldens) are the reference for checking that they still agree on shared behavior.

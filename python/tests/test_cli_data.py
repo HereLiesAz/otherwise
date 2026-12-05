@@ -62,6 +62,11 @@ class CliTest(unittest.TestCase):
         self.assertIn("Anchor: surge_then_lull", out)
         self.assertIn("Lexical material", out)
 
+    def test_prompt_image_premise_matches_the_golden(self):
+        code, out, _ = run(["prompt", "IMAGE_PREMISE", "surge_then_lull", "mast_seeding", "buffering|synchronization|threshold"])
+        self.assertEqual(0, code)
+        self.assertEqual((FIXTURES / "prompt-image-premise-golden.txt").read_text(encoding="utf-8"), out)
+
     def test_prompt_rejects_unknown_mode(self):
         code, _, err = run(["prompt", "NOPE", "a", "b"])
         self.assertEqual(1, code)

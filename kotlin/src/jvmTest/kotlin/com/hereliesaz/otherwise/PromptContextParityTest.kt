@@ -37,6 +37,12 @@ class PromptContextParityTest {
         assertTrue(actual.any { it.startsWith("Idioms (IdiomKB") })
     }
 
+    @Test fun imagePremiseMatchesTheGoldenFile() {
+        val context = PromptContext(File("../data/core/definitions.tsv").readText(), lexicon, norms, File("../data/idioms/idioms.tsv").readText())
+        val golden = File("../tests/fixtures/prompt-image-premise-golden.txt").readText().trimEnd('\n')
+        assertEquals(golden, synthesisPrompt(gap, SynthesisMode.IMAGE_PREMISE, context = context))
+    }
+
     @Test fun everyMechanismHasADefinitionInTheBundledData() {
         val defined = File("../data/core/definitions.tsv").readLines().filter { it.isNotBlank() && !it.startsWith("#") }.map { it.substringBefore('\t') }.toSet()
         val library = ConceptRows.parse(File("../data/core/library.tsv").readText()).map { it.split('\t') }.filter { it[1] == "MECHANISM_BRIDGE" }.map { it[0] }

@@ -56,5 +56,6 @@ class GraphTest {
         assertTrue(synthesisPrompt(gap,SynthesisMode.PROBLEM_SOLVING).contains("two interventions"))
         assertTrue(synthesisPrompt(gap,SynthesisMode.RHETORICAL_REFRAME,"litotes").contains("litotes"))
         assertTrue(synthesisPrompt(gap,SynthesisMode.CREATIVE_WRITING).contains("subtext"))
+        assertTrue(synthesisPrompt(gap,SynthesisMode.IMAGE_PREMISE).contains("visually underdetermined"))
     }
 }

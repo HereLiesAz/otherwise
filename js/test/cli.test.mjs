@@ -80,10 +80,14 @@ assert.equal(run('select.mjs', ['pick'], 'not ranked output').status, 1);
 writeFileSync(join(dir, 'bad.json'), '{}');
 assert.equal(run('select.mjs', ['pick', '--history', join(dir, 'bad.json')], lib.stdout).status, 1);
 
-// Prompts: meanings and words for every mode, idioms only for the writing modes. There is no image mode.
+// Prompts: meanings for every mode, words for the three text modes, idioms only for the writing modes.
 const prompt = (mode, bridges = 'friction|threshold') => run('rank.mjs', ['--prompt', mode, 'surge_then_lull', 'mast_seeding', bridges]).stdout;
 assert.match(prompt('PROBLEM_SOLVING'), /Mechanism meanings:\n- friction: /);
-assert.equal(run('rank.mjs', ['--prompt', 'IMAGE_PREMISE', 'a', 'b']).status, 1);
+// Image premises get the meanings only, byte for byte what the Kotlin and Python goldens say.
+const image = run('rank.mjs', ['--prompt', 'IMAGE_PREMISE', 'surge_then_lull', 'mast_seeding', 'buffering|synchronization|threshold']);
+assert.equal(image.status, 0);
+assert.equal(image.stdout, readFileSync(new URL('../../tests/fixtures/prompt-image-premise-golden.txt', import.meta.url), 'utf8'));
+assert.doesNotMatch(image.stdout, /Lexical material|Idioms/);
 const writing = prompt('CREATIVE_WRITING');
 assert.match(writing, /Lexical material \(WordNet, VerbNet/);
 assert.match(writing, /Idioms \(IdiomKB/);

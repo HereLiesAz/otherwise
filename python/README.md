@@ -48,8 +48,10 @@ print(index.path("wave", "forest"))                # hops<TAB>cost<TAB>chain
 print(synthesis_prompt(gaps[0], SynthesisMode.CREATIVE_WRITING, context=data.prompt_context()))
 ~~~
 
+`SynthesisMode.IMAGE_PREMISE` gets mechanism meanings only (no lexical words, no idioms).
+
 Mirrors of the Kotlin/JS exports (snake_case): `parse_concept_rows`, `rank_associations`,
-`synthesis_instruction_for`, `synthesis_prompt_for`,
+`synthesis_instruction_for`, `image_synthesis_instruction`, `synthesis_prompt_for`,
 `synthesis_context_for`, `synthesis_prompt_with_context`, `AssociationIndex` (`words`, `costs`, `path`,
 `near`, `cosine`). Core classes: `BisociativeGraph` (`add_node`, `add_edge`, `link_mechanism`,
 `set_associative_cost`, `ingest_text`, `detect_communities`, `find_structural_gaps`, `export_to_gexf`),
