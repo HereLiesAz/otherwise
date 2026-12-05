@@ -1,13 +1,14 @@
 # .azp package for the azphalt store
 
-Status: **not built.** The `.azp` manifest schema and the store submission steps are not available to this project, so no package has been guessed.
+Status: **built, not submitted.** `azp/` holds the package source; nothing has been sent to the store.
 
-What the central workflows (`HereLiesAz/workflows`) show about the pipeline:
+~~~sh
+python3 scripts/build_skill.py      # assembles build/otherwise
+cd azp && npm install && npm run build && npm run verify
+~~~
 
-- A repository builds its `.azp` packages with `npm run build`; `azp-package-release` then publishes every file matching the profile's `packages_glob` (default `*.azp`) to a tagged GitHub Release.
-- `azp-sign-release` signs each released `.azp` with `signAzp` from `@azphalt/azp`, using the central `AZP_PRIVATE_KEY`.
-- The store catalog is built from pinned extension repositories (`azphalt-registry-sync`), which use the central `AZPHALT_PACKAGE_SIGNING_KEY`.
+`build.js` writes `otherwise-<version>.azp` with `writeAzp` from `@azphalt/azp` (a ZIP: `manifest.json` with file digests, `LICENSE`, and the skill at `skills/otherwise/`). `verify.js` runs `verifyAzp` and asserts the package carries the SWOW graph, the idioms, NOTICE.md, the three Creative Commons texts and the engine, and no image-mode files.
 
-What is needed from the owner: access to `HereLiesAz/azphalt` (its package docs and manifest schema), or a sample `.azp` and the store's submission guide. Then this directory gets the package source (manifest, entry points, bundled data) and an `npm run build` that emits `otherwise.azp`.
+The package ships SWOW (CC BY-NC-ND 3.0, non-commercial) and IdiomKB (unlicensed) by the owner's decision of 2026-12-05; the manifest license is an SPDX expression listing all of them. See [DATASETS.md](DATASETS.md).
 
-Constraint to settle first: a store package redistributes the bundled data. If the store is public or commercial, the SWOW graph (CC BY-NC-ND 3.0, non-commercial) is a problem for the store listing itself. See [DATASETS.md](DATASETS.md); the owner decides whether the `.azp` carries SWOW.
+Pipeline (`HereLiesAz/workflows`): `azp-package-release` publishes `*.azp` to a tagged GitHub Release; `azp-sign-release` signs it with the central key. Store submission (a PR to `HereLiesAz/azphalt`) waits for the owner's go-ahead.

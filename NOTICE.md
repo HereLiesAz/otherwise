@@ -26,7 +26,7 @@ Not bundled and not used: COCA and other english-corpora.org data (licensed) and
 
 On 2026-12-05 the project owner (Az) decided that SWOW and IdiomKB are included in the published `otherwise` packages, with every Creative Commons attribution and license term kept intact, and that the redistribution call is theirs, as it is in Infinite Prompts. The stated basis for SWOW is the owner's permission to reuse the data for research; this project has not obtained separate permission for public redistribution. Consequences:
 
-- SWOW is published only as its own package (`@hereliesaz/otherwise-data-swow`, `otherwise-engine-data-swow`), licensed CC BY-NC-ND 3.0, so the engine and the core data stay usable commercially. Anyone installing the SWOW package is bound by its terms.
+- SWOW ships in every distribution: the skill bundle, the `.azp`, the JVM artifact (`com.hereliesaz:otherwise-data`, a dependency of `com.hereliesaz:otherwise`), and the npm and PyPI data packages (`@hereliesaz/otherwise-data-swow`, `otherwise-engine-data-swow`), which the main packages hard-depend on. Each carries its own copy of this notice and the CC BY-NC-ND 3.0 text. The engine code stays MIT, but anyone installing a distribution receives SWOW and is bound by its non-commercial terms. JS and Wasm Kotlin consumers get the data from the npm packages.
 - IdiomKB ships inside the data package with its status stated here. If its authors object, delete `data/idioms/` and the engine degrades to no idiom block.
 - If the permission does not cover public redistribution, delete `data/swow/`; remoteness then reports unknown.
 

@@ -2,12 +2,13 @@
 
 The otherwise engine for JavaScript. The ranking and prompt builders are the Kotlin engine compiled to an ES module (`engine/`); `src/selection.mjs` and `src/feedback.mjs` are the original Infinite Prompts PWA's JS layer (least-used pair selection, history, reversible votes). There is deliberately no second JS graph algorithm.
 
-Node 18 or newer. The engine needs data files, which are separate packages with their own licenses:
+Node 18 or newer. One install brings everything, SWOW and the idioms included:
 
 ~~~sh
-npm install @hereliesaz/otherwise @hereliesaz/otherwise-data
-npm install @hereliesaz/otherwise-data-swow   # optional: association remoteness; CC BY-NC-ND 3.0, non-commercial
+npm install @hereliesaz/otherwise
 ~~~
+
+`@hereliesaz/otherwise-data` (library, lexicon, norms, idioms, vectors) and `@hereliesaz/otherwise-data-swow` (SWOW association graph) are hard dependencies and install automatically. They keep their own licenses, and **the SWOW graph is CC BY-NC-ND 3.0, non-commercial**, so the installed bundle as a whole is non-commercial. See NOTICE.md.
 
 Or set `OTHERWISE_DATA` to a folder with `core/ norms/ idioms/ vectors/ swow/`.
 
@@ -33,13 +34,13 @@ Rows are `id<TAB>ROLE<TAB>domain<TAB>bridge1|bridge2` with roles `PROBLEM_TENSIO
 
 ~~~sh
 echo '{"rows":["signups\tPROBLEM_TENSION\tvolunteering\tsynchronization|buffering"]}' \
-  | npx otherwise rank --library --anchors signups --vectors --swow
+  | npx otherwise rank --library --anchors signups --swow
 npx otherwise rank --prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold"
 npx otherwise select pick --history h.json --ratings r.json < ranked.tsv
 npx otherwise swow path bundled surge_then_lull mast_seeding
 ~~~
 
-`rank` flags: `--library`, `--anchors a,b`, `--vectors`, `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Run `npx otherwise` for the command list.
+`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Run `npx otherwise` for the command list.
 
 ## Tests
 

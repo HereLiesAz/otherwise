@@ -2,6 +2,7 @@ import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 
 plugins {
     kotlin("multiplatform") version "2.1.21"
+    kotlin("jvm") version "2.1.21" apply false
     `maven-publish`
 }
 
@@ -19,6 +20,8 @@ kotlin {
     @OptIn(ExperimentalWasmDsl::class)
     wasmJs { browser() }
     sourceSets {
+        // SWOW and idioms come with the engine on the JVM. JS and Wasm consumers get them from the npm data packages.
+        jvmMain.dependencies { api(project(":otherwise-data")) }
         commonTest.dependencies { implementation(kotlin("test")) }
     }
 }

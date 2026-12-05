@@ -51,14 +51,14 @@ Or skip the custom row and use an archetype id (e.g. `--anchors surge_then_lull`
 ~~~
 
 2. Optional evidence, each a flag on `rank.mjs`:
-   - `--vectors`: use the bundled MiniLM vectors for every concept that has one, adding a cosine distance to novelty. Concepts you add yourself have no vector, so their pairs get no cosine (unknown, not zero). To use your own vectors instead pass `"embeddings":["id<TAB>v1,v2,..."]` from one real encoder; never invent vectors.
+   - Bundled MiniLM vectors are on by default for every concept that has one, adding a cosine distance to novelty; `--no-vectors` turns them off. Concepts you add yourself have no vector, so their pairs get no cosine (unknown, not zero). To use your own vectors instead pass `"embeddings":["id<TAB>v1,v2,..."]` from one real encoder; never invent vectors.
    - `--swow`: append `swow_hops` and `swow_cost`, the cheapest chain through the bundled association graph between the two concepts' cue words (cost is the sum of -ln strength, so higher is more remote). Words come from `"words":{"id":"word"}` in the JSON, else `data/core/swow-words.tsv`, else the id itself; give your own tension a plain single word the same way.
    - `--remote-weight W` (try 0.25): add W x remoteness to novelty, where remoteness is that cost scaled 0 to 1 between the 10th and 90th percentile of the tension's candidates. Default 0, which leaves scores unchanged. Pairs with no cost add nothing.
    - `--history FILE`: pairs already used (see step 5) count as observed and are penalized. Or pass `"observations":["anchor<TAB>remote"]` directly.
 3. Run from the skill directory:
 
 ~~~sh
-echo '{"rows":[...]}' | node bin/rank.mjs --library --anchors signups --vectors --swow
+echo '{"rows":[...]}' | node bin/rank.mjs --library --anchors signups --swow
 ~~~
 
    Malformed input exits non-zero with a one-line reason that names the offending line; fix the rows and rerun.

@@ -1,6 +1,6 @@
 # otherwise (Kotlin Multiplatform)
 
-Coordinates: `com.hereliesaz:otherwise:0.1.0`. Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free; Kotlin 2.1.21, Gradle 8.10.2, JDK 17 or 21.
+Coordinates: `com.hereliesaz:otherwise:0.1.0`. Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free apart from the bundled data (below); Kotlin 2.1.21, Gradle 8.10.2, JDK 17 or 21.
 
 Not published to Maven Central. Routes:
 
@@ -27,3 +27,7 @@ val prompt = synthesisPrompt(gap, SynthesisMode.PROBLEM_SOLVING, context = conte
 Other entry points: `ConceptRows.parse` (validates row files, names the offending line), `AssociationGraph` and `associationCosts` (SWOW remoteness, fed into `findStructuralGaps(remotenessWeight = ...)`), and the JS exports in `jsMain/BrowserApi.kt`. The library returns instructions only: the caller owns model invocation, access keys and evaluation.
 
 Tests: `scripts/kotlin-check.sh` from the repository root (31 JVM tests including parity against `tests/fixtures/`, plus JS and Wasm compilation). The JVM tests read data from `../data`.
+
+## Bundled data
+
+On the JVM, `com.hereliesaz:otherwise` depends (`api`) on `com.hereliesaz:otherwise-data`, which carries `data/` as classpath resources, SWOW and idioms included, plus the licence texts. Read them with `OtherwiseData.text("swow/edges.tsv")`. SWOW is CC BY-NC-ND 3.0, non-commercial; see NOTICE.md. JS and Wasm consumers install `@hereliesaz/otherwise-data` and `@hereliesaz/otherwise-data-swow` from npm.

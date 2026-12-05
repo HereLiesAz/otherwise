@@ -1,6 +1,6 @@
 # otherwise
 
-The otherwise engine: rank structural-gap pairs between a problem and a distant domain, using a typed concept graph (tensions, domain vehicles, shared mechanisms), optional MiniLM vectors, word-association remoteness (SWOW), and provider-neutral synthesis prompts for problem solving, rhetorical reframing and creative writing. It runs locally and never calls a network service or a model. It is the source of truth for the engine; Infinite Prompts consumes it.
+The otherwise engine: rank structural-gap pairs between a problem and a distant domain, using a typed concept graph (tensions, domain vehicles, shared mechanisms), MiniLM vectors (on by default), word-association remoteness (SWOW), and provider-neutral synthesis prompts for problem solving, rhetorical reframing and creative writing. It runs locally and never calls a network service or a model. It is the source of truth for the engine; Infinite Prompts consumes it.
 
 Novelty and remoteness are evidence for a candidate analogy, not proof that it holds. A shared word is not a mechanism.
 
@@ -16,7 +16,7 @@ The engine has one implementation (Kotlin). JS runs it compiled; Python is a por
 
 ## Data and licenses
 
-Data is separate from code and keeps its own terms. Read [NOTICE.md](NOTICE.md) and [docs/DATASETS.md](docs/DATASETS.md) before redistributing. In short: the engine is MIT; `@hereliesaz/otherwise-data` carries the library, WordNet/VerbNet lexicon, CC BY-SA norms and IdiomKB idioms; `@hereliesaz/otherwise-data-swow` carries the SWOW graph, **CC BY-NC-ND 3.0, non-commercial**. Both are published at the owner's decision with every attribution kept.
+Data is separate from code and keeps its own terms. Read [NOTICE.md](NOTICE.md) and [docs/DATASETS.md](docs/DATASETS.md) before redistributing. In short: the engine is MIT; `@hereliesaz/otherwise-data` carries the library, WordNet/VerbNet lexicon, CC BY-SA norms and IdiomKB idioms; `@hereliesaz/otherwise-data-swow` carries the SWOW graph, **CC BY-NC-ND 3.0, non-commercial**. Every distribution ships both and installs them automatically (npm and PyPI hard-depend on them, the JVM artifact depends on `com.hereliesaz:otherwise-data`, the skill and `.azp` bundle the files), so an installed bundle is non-commercial. Published at the owner's decision with every attribution kept. `scripts/verify-fresh-install.sh` checks it.
 
 ## Layout
 

@@ -1,0 +1,16 @@
+{
+  "name": "otherwise-azp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The otherwise skill as an azphalt package (kind: skill).",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "verify": "node verify.js"
+  },
+  "dependencies": {
+    "@azphalt/azp": "^0.7.0"
+  },
+  "license": "MIT",
+  "author": "HereLiesAz"
+}

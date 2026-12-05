@@ -3,7 +3,8 @@
 //   stdin JSON {rows, observations, embeddings, words}  ->  ranked pairs, one per line
 //     --library            merge data/core/library.tsv under the supplied rows (supplied ids win)
 //     --anchors id1,id2    rank only these PROBLEM_TENSION ids (others are dropped)
-//     --vectors            use the bundled MiniLM vectors (data/vectors/vectors.tsv) for every concept that has one; adds cosine distance
+//     --no-vectors         turn off the bundled MiniLM vectors (data/vectors/vectors.tsv), which are on by default and add a cosine distance
+//                          for every concept that has one; vectors supplied as "embeddings" in the input override the bundled ones
 //     --history FILE       JSON array of earlier choices (see select.mjs); those pairs count as observed and are penalized
 //     --swow [DIR]         append swow_hops and swow_cost columns (association-graph distance; higher cost = more remote)
 //     --remote-weight W    add W x remoteness (cost scaled 0..1 between the 10th and 90th percentile of the tension's candidates) to novelty; default 0
@@ -85,11 +86,12 @@ if (promptAt > 0) {
     suppliedIds.add(f[0]);
   });
   const embeddings = [...supplied];
-  if (flag('--vectors') > 0) {
+  if (flag('--no-vectors') < 0) {  // on by default; --vectors is accepted and does nothing
     const bundled = lines(dataText('vectors/vectors.tsv')).filter((l) => known.has(l.split('\t')[0]) && !suppliedIds.has(l.split('\t')[0]));
     embeddings.push(...bundled);
-    const concepts = rows.filter((r) => r.split('\t')[1] !== 'MECHANISM_BRIDGE').length;
-    console.error(`otherwise rank: bundled vectors cover ${embeddings.length} of ${concepts} concepts; pairs without both vectors have no cosine`);
+    const concepts_ = new Set(rows.filter((r) => r.split('\t')[1] !== 'MECHANISM_BRIDGE').map((r) => r.split('\t')[0]));
+    const concepts = concepts_.size;
+    if (bundled.length) console.error(`otherwise rank: bundled vectors cover ${embeddings.filter((e) => concepts_.has(e.split('\t')[0])).length} of ${concepts} concepts; pairs without both vectors have no cosine`);
   }
   if (flag('--history') > 0) {
     const file = value('--history');
