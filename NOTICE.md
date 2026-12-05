@@ -8,7 +8,7 @@ This repository's **code** is MIT (see LICENSE). The **data** under `data/` is n
 | `lexicon.tsv` | `data/core/` | Derived from Open English WordNet 2024 (CC BY 4.0, with Princeton's WordNet 3.0 notice) and VerbNet 3.4 (license unconfirmed, see below). |
 | `norms.tsv` | `data/norms/` | wordfreq, CC BY-SA 4.0. The file stays CC BY-SA 4.0. |
 | `idioms.tsv` | `data/idioms/` | IdiomKB (no stated license) plus 12 MAGPIE idioms (CC BY 4.0). Redistributed on the project owner's decision, below. |
-| `edges.tsv` | `data/swow/` | SWOW-EN18 (CC BY-NC-ND 3.0), pruned adaptation. Non-commercial. Redistributed on the project owner's decision, below. |
+| `edges.tsv` | `data/swow/` | SWOW-EN18 (CC BY-NC-ND 3.0), pruned adaptation. Non-commercial. Shipped as a derived graph, on the project owner's position, below. |
 | `vectors.tsv`, `vectors.json` | `data/vectors/` | all-MiniLM-L6-v2 embeddings of concept ids (model: Apache-2.0). `vectors.json` records how they were produced. |
 
 ## Sources
@@ -24,10 +24,10 @@ Not bundled and not used: COCA and other english-corpora.org data (licensed) and
 
 ## Redistribution decisions of record
 
-On 2026-12-05 the project owner (Az) decided that SWOW and IdiomKB are included in the published `otherwise` packages, with every Creative Commons attribution and license term kept intact, and that the redistribution call is theirs, as it is in Infinite Prompts. The stated basis for SWOW is the owner's permission to reuse the data for research; this project has not obtained separate permission for public redistribution. Consequences:
+On 2026-12-05 the project owner (Az) decided that SWOW and IdiomKB are included in the published `otherwise` packages, with every Creative Commons attribution and license term kept intact, and that the redistribution call is theirs, as it is in Infinite Prompts. The owner's position on SWOW is that the graph this project ships (`data/swow/edges.tsv`) is derived from the SWOW data and is not a redistribution of it. The licensing call is the owner's. The owner's earlier stated basis, permission to reuse the data for research, stands alongside it; this project has not obtained separate permission from the authors for public redistribution. Attribution to the authors is kept wherever the graph is used. Consequences:
 
 - SWOW ships in every distribution: the skill bundle, the `.azp`, the JVM artifact (`com.hereliesaz:otherwise-data`, a dependency of `com.hereliesaz:otherwise`), and the npm and PyPI data packages (`@hereliesaz/otherwise-data-swow`, `otherwise-engine-data-swow`), which the main packages hard-depend on. Each carries its own copy of this notice and the CC BY-NC-ND 3.0 text. The engine code stays MIT, but anyone installing a distribution receives SWOW and is bound by its non-commercial terms. JS and Wasm Kotlin consumers get the data from the npm packages.
 - IdiomKB ships inside the data package with its status stated here. If its authors object, delete `data/idioms/` and the engine degrades to no idiom block.
-- If the permission does not cover public redistribution, delete `data/swow/`; remoteness then reports unknown.
+- If this position does not hold, delete `data/swow/`; remoteness then reports unknown.
 
 See `docs/DATASETS.md`.
