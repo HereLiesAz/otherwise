@@ -1,14 +1,8 @@
-# Rebuild dist/otherwise.skill and dist/otherwise-<version>.azp from tracked sources and commit them to main.
-# Target-local, admitted by this file's exact blob in HereLiesAz/workflows (scripts/sync_repository.py,
-# REPOSITORY_REVIEWED_WORKFLOW_BLOBS); any edit needs a new review and admission there first.
-#
-# Two jobs, so the repository's build code never runs next to a write credential:
-#   build   contents: read. Runs scripts/build_skill.py and azp/build.js, verifies the .azp, hands on only the two artifacts.
-#   commit  contents: write. Runs no repository code: stages only dist/otherwise.skill and dist/otherwise-*.azp,
-#           commits when their bytes changed, pushes without force.
-# Loop guards: the paths filter lists sources only (dist/ is not a source); the commit is made with the run's
-# GITHUB_TOKEN, which starts no workflow; the message carries [skip ci]; the job refuses a bot actor; and both
-# builds are byte-deterministic, so an unchanged source produces no commit at all.
+# centralized-by: HereLiesAz/workflows
+# central-source-path: .github/workflows/build-dist.yml
+# central-source-sha256: 3d36e048db05f2e39922a06b6307fb3a97df701526d2eb8cb82d858da42e8ced
+# This file intentionally contains no repository secrets.
+# central-run-tracker: HereLiesAz/workflows
 name: Build dist
 on:
   push:
@@ -30,96 +24,15 @@ on:
       - '.github/workflows/build-dist.yml'
   workflow_dispatch:
 permissions: {}
-concurrency:
-  group: build-dist
-  cancel-in-progress: false
 jobs:
-  build:
-    if: ${{ github.ref == 'refs/heads/main' && github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, '[skip ci]') }}
+  central:
+    name: Hand-off
     runs-on: ubuntu-latest
-    timeout-minutes: 45
-    permissions:
-      contents: read
+    timeout-minutes: 2
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.sha }}
-          persist-credentials: false
-      - uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
-        with:
-          distribution: temurin
-          java-version: '21'
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version: '24'
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: '3.12'
-      - name: Build the skill
-        run: python3 scripts/build_skill.py
-      - name: Build and verify the .azp
-        working-directory: azp
-        run: |
-          npm ci --ignore-scripts --no-audit --no-fund
-          npm run build
-          npm run verify
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: dist
-          path: |
-            dist/otherwise.skill
-            dist/otherwise-*.azp
-          compression-level: 0
-          retention-days: 1
-          if-no-files-found: error
-
-  commit:
-    needs: build
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.sha }}
-          persist-credentials: false
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: dist
-          path: ${{ runner.temp }}/dist
-      - name: Commit changed artifacts and push without force
+      - name: Point to central result
         env:
-          GH_TOKEN: ${{ github.token }}
+          STATUS_CONTEXT: .github/workflows/build-dist.yml
+          TARGET_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         shell: bash
-        run: |
-          set -euo pipefail
-          src="$RUNNER_TEMP/dist"
-          # Two upload globs keep their common parent, so the files may sit under dist/ inside the artifact.
-          [[ -d "$src/dist" ]] && src="$src/dist"
-          [[ -f "$src/otherwise.skill" && ! -L "$src/otherwise.skill" ]] || { echo "::error::No otherwise.skill built"; exit 1; }
-          azps=("$src"/otherwise-*.azp)
-          [[ ${#azps[@]} -eq 1 && -f "${azps[0]}" && ! -L "${azps[0]}" ]] || { echo "::error::Expected exactly one .azp"; exit 1; }
-          mkdir -p dist
-          # An older version's .azp is replaced by the current one; history keeps it.
-          git rm -q --ignore-unmatch -- 'dist/otherwise-*.azp'
-          cp -- "$src/otherwise.skill" dist/otherwise.skill
-          cp -- "${azps[0]}" "dist/$(basename "${azps[0]}")"
-          git add -- dist/otherwise.skill "dist/$(basename "${azps[0]}")"
-          staged="$(git diff --cached --name-only --no-renames)"
-          if [[ -z "$staged" ]]; then
-            echo "dist is already current at ${GITHUB_SHA}; nothing to commit." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          while IFS= read -r path; do
-            [[ "$path" == "dist/otherwise.skill" || "$path" =~ ^dist/otherwise-[0-9][0-9A-Za-z.+-]*\.azp$ ]] \
-              || { echo "::error::Refusing to commit $path"; exit 1; }
-          done <<<"$staged"
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit --quiet --no-verify -m "Rebuild dist from ${GITHUB_SHA::7} [skip ci]"
-          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
-          echo "::add-mask::$auth"
-          # Non-force: a main that moved since this run started rejects the push; that newer push has its own run.
-          GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.extraheader GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth" \
-            git push --quiet origin "HEAD:${GITHUB_REF}"
-          echo "Committed $(git rev-parse HEAD): $staged" >> "$GITHUB_STEP_SUMMARY"
+        run: "set -euo pipefail\n# The build runs in HereLiesAz/workflows. Its result is reported on this commit as the\n# commit status named below: pending when the central run starts, then success or\n# failure. This job only points there and ends, so it never holds a runner while the\n# central run waits for one. (Trackers that followed the central run job-by-job held a\n# runner each for the whole build; under the account's concurrent-job limit they\n# starved the very runs they were waiting on: 2026-10-01, illumera waited 3h to start.)\n# No status at all means the gateway intentionally skipped this event.\n{\n  echo \"### Runs in HereLiesAz/workflows\"\n  echo\n  echo \"Result: commit status \\`$STATUS_CONTEXT\\` on \\`$TARGET_SHA\\`.\"\n  echo \"Central runs: $GITHUB_SERVER_URL/HereLiesAz/workflows/actions\"\n} >> \"$GITHUB_STEP_SUMMARY\"\necho \"Result is reported as commit status '$STATUS_CONTEXT' on $TARGET_SHA.\"\n"
