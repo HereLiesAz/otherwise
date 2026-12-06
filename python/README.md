@@ -10,9 +10,12 @@ analogy, never proof that it is valid. The package makes no network requests.
 ## Install
 
 ~~~sh
-pip install ./python          # from the repository root
-python3 -m otherwise --help
+pip install otherwise-engine   # once released; installs otherwise-engine-data with it
+pip install ./python          # from a checkout, repository root; the data comes from the checkout's data/
+python3 -m otherwise --help   # or: otherwise-engine --help
 ~~~
+
+Tutorial and reference: [docs/USAGE.md](../docs/USAGE.md). How the ranking works: [docs/HOW-IT-WORKS.md](../docs/HOW-IT-WORKS.md).
 
 or run in place with `PYTHONPATH=python`.
 

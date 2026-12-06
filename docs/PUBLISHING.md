@@ -1,6 +1,6 @@
 # Publishing
 
-Nothing is published yet. Every step below needs the owner's go-ahead, and publishing runs through the central `HereLiesAz/workflows` catalog (see `.github/workflow-request.yml`), never through local workflows.
+State on 2026-12-06: tag `v0.2.0` and a GitHub release exist; `@hereliesaz/otherwise`, `@hereliesaz/otherwise-data`, `otherwise-engine` and `otherwise-engine-data` return 404 on npm and PyPI. 0.2.0 was never published to a registry; the current version is 0.2.1. Check the registries before assuming otherwise. Every step below needs the owner's go-ahead, and publishing runs through the central `HereLiesAz/workflows` catalog (see `.github/workflow-request.yml`), never through local workflows.
 
 | Artifact | Name | Workflow | Dry run |
 | --- | --- | --- | --- |

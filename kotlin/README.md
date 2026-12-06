@@ -1,14 +1,14 @@
 # otherwise (Kotlin Multiplatform)
 
-Coordinates: `com.hereliesaz:otherwise:0.1.0`. Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free apart from the bundled data (below); Kotlin 2.1.21, Gradle 8.10.2, JDK 17 or 21.
+Coordinates: `com.hereliesaz:otherwise:0.2.1` (with `com.hereliesaz:otherwise-data`, which it depends on). Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free apart from the bundled data (below); Kotlin 2.1.21, Gradle 8.10.2, JDK 17 or 21.
 
-Not published to Maven Central. Routes:
+Not published to Maven Central, and not yet released to JitPack or GitHub Packages (see [docs/PUBLISHING.md](../docs/PUBLISHING.md)). Routes:
 
-- **JitPack** (builds the tag from source): `implementation("com.github.HereLiesAz:otherwise:0.1.0")` with `maven("https://jitpack.io")`.
+- **JitPack** (builds the tag from source): `implementation("com.github.HereLiesAz:otherwise:0.2.1")` with `maven("https://jitpack.io")`.
 - **GitHub Packages**, published by the central `maven-package-publish` workflow: repository `https://maven.pkg.github.com/HereLiesAz/otherwise`; resolving needs a GitHub token with `read:packages`.
 - **Composite build:** `includeBuild("path/to/otherwise/kotlin")`, or `gradle -p kotlin publishToMavenLocal`.
 
-Data files are not in the artifact (they carry their own licenses). Read the TSVs from the npm or PyPI data packages, or from `data/` in this repository, and pass their text in.
+On the JVM the data comes with the dependency (see Bundled data). The engine itself takes data as text you pass in, so JS and Wasm consumers read the TSVs from the npm data package or `data/` in a checkout.
 
 ~~~kotlin
 import com.hereliesaz.otherwise.*

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Publish the three npm packages in dependency order (data first), skipping versions already on the registry so a
+# Publish the two npm packages in dependency order (data first), skipping versions already on the registry so a
 # retry is safe. Run after: python3 scripts/build_data_packages.py && scripts/kotlin-check.sh && node scripts/build-engine.mjs
 # Authentication comes from NODE_AUTH_TOKEN (set by the central node-package-publish workflow).
 set -euo pipefail
