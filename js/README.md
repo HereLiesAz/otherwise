@@ -8,7 +8,7 @@ Node 18 or newer. One install brings everything, SWOW and the idioms included:
 npm install @hereliesaz/otherwise
 ~~~
 
-`@hereliesaz/otherwise-data` (library, lexicon, norms, idioms, vectors) and `@hereliesaz/otherwise-data-swow` (SWOW association graph) are hard dependencies and install automatically. They keep their own licenses, and **the SWOW graph is CC BY-NC-ND 3.0, non-commercial**, so the installed bundle as a whole is non-commercial. See NOTICE.md.
+`@hereliesaz/otherwise-data` (library, lexicon, norms, idioms, vectors and the SWOW association graph) is a hard dependency and installs automatically. Its files keep their own licenses, and **the SWOW graph in it is CC BY-NC-ND 3.0, non-commercial**, so the package as a whole is non-commercial. See NOTICE.md.
 
 Or set `OTHERWISE_DATA` to a folder with `core/ norms/ idioms/ vectors/ swow/`.
 

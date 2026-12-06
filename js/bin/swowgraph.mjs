@@ -3,7 +3,7 @@
 //   path:   otherwise swow path OUT_DIR WORD1 WORD2
 //   near:   otherwise swow near OUT_DIR WORD [N]
 // Writes OUT_DIR/nodes.tsv and OUT_DIR/edges.tsv. The graph is derived from SWOW (CC BY-NC-ND 3.0, non-commercial);
-// a copy built from SWOW-EN18 ships in @hereliesaz/otherwise-data-swow (see its NOTICE.md). Use OUT_DIR "bundled" to query it.
+// a copy built from SWOW-EN18 ships in @hereliesaz/otherwise-data (see its NOTICE.md). Use OUT_DIR "bundled" to query it.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { AssociationIndex } from '../engine/index.mjs';
 import { dataPath, dataText } from '../src/data.mjs';

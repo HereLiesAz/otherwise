@@ -13,17 +13,16 @@ node "$root/scripts/build-engine.mjs" >/dev/null
 
 echo "== npm"
 mkdir "$work/tgz" "$work/npm-app"
-for d in "$root"/dist/npm/otherwise-data "$root"/dist/npm/otherwise-data-swow "$root"/js; do
+for d in "$root"/dist/npm/otherwise-data "$root"/js; do
   (cd "$d" && npm pack --pack-destination "$work/tgz" >/dev/null 2>&1)
 done
 cd "$work/npm-app"
 cat > package.json <<JSON
 {"name":"fresh","private":true,"type":"module","overrides":{
- "@hereliesaz/otherwise-data":"file:$(ls "$work"/tgz/hereliesaz-otherwise-data-0*.tgz)",
- "@hereliesaz/otherwise-data-swow":"file:$(ls "$work"/tgz/hereliesaz-otherwise-data-swow-*.tgz)"}}
+ "@hereliesaz/otherwise-data":"file:$(ls "$work"/tgz/hereliesaz-otherwise-data-0*.tgz)"}}
 JSON
 npm install --no-audit --no-fund "$work"/tgz/hereliesaz-otherwise-0*.tgz >/dev/null
-test -f node_modules/@hereliesaz/otherwise-data-swow/swow/edges.tsv
+test -f node_modules/@hereliesaz/otherwise-data/swow/edges.tsv
 test -f node_modules/@hereliesaz/otherwise-data/idioms/idioms.tsv
 echo '{}' | npx otherwise rank --library --anchors surge_then_lull --swow | head -1 | awk -F'\t' '{ if ($7 == "" || $8 == "") exit 1 }'
 npx otherwise rank --prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold" | grep -q '^Idioms (IdiomKB'
@@ -32,7 +31,7 @@ echo "npm ok"
 
 echo "== python"
 mkdir "$work/whl"
-for d in "$root"/dist/python/otherwise-engine-data "$root"/dist/python/otherwise-engine-data-swow "$root"/python; do
+for d in "$root"/dist/python/otherwise-engine-data "$root"/python; do
   (cd "$d" && python3 -m build --wheel --outdir "$work/whl" >/dev/null 2>&1)
 done
 python3 -m venv "$work/venv"

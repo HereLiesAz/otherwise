@@ -16,7 +16,7 @@ The engine has one implementation (Kotlin). JS runs it compiled; Python is a por
 
 ## Data and licenses
 
-Data is separate from code and keeps its own terms. Read [NOTICE.md](NOTICE.md) and [docs/DATASETS.md](docs/DATASETS.md) before redistributing. In short: the engine is MIT; `@hereliesaz/otherwise-data` carries the library, WordNet/VerbNet lexicon, CC BY-SA norms and IdiomKB idioms; `@hereliesaz/otherwise-data-swow` carries the SWOW graph, **CC BY-NC-ND 3.0, non-commercial**. Every distribution ships both and installs them automatically (npm and PyPI hard-depend on them, the JVM artifact depends on `com.hereliesaz:otherwise-data`, the skill and `.azp` bundle the files), so an installed bundle is non-commercial. Published at the owner's decision with every attribution kept. `scripts/verify-fresh-install.sh` checks it.
+Data is separate from code and keeps its own terms. Read [NOTICE.md](NOTICE.md) and [docs/DATASETS.md](docs/DATASETS.md) before redistributing. In short: the engine is MIT; `@hereliesaz/otherwise-data` carries the library, WordNet/VerbNet lexicon, CC BY-SA norms, IdiomKB idioms and the SWOW graph (**CC BY-NC-ND 3.0, non-commercial**, per file; the package license is a mixed one, see NOTICE.md). Every distribution ships it and installs it automatically (npm and PyPI hard-depend on them, the JVM artifact depends on `com.hereliesaz:otherwise-data`, the skill and `.azp` bundle the files), so an installed bundle is non-commercial. Published at the owner's decision with every attribution kept. `scripts/verify-fresh-install.sh` checks it.
 
 ## Layout
 

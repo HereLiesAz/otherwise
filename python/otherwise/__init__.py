@@ -14,7 +14,7 @@ from .prompt_context import LexiconEntry, PromptContext
 from .synthesis import SynthesisMode, synthesis_instruction, synthesis_prompt
 from .word_vectors import WordVectors, word_vector_rows
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 __all__ = [
     "AssociationGraph", "AssociationIndex", "AssociationPath", "BisociativeGraph", "ConceptNode", "DataDir",
