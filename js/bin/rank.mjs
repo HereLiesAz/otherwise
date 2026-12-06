@@ -89,7 +89,13 @@ if (promptAt > 0) {
   });
   const embeddings = [...supplied];
   if (flag('--no-vectors') < 0) {  // on by default; --vectors is accepted and does nothing
-    const bundled = lines(dataText('vectors/vectors.tsv')).filter((l) => known.has(l.split('\t')[0]) && !suppliedIds.has(l.split('\t')[0]));
+    let bundled = lines(dataText('vectors/vectors.tsv')).filter((l) => known.has(l.split('\t')[0]) && !suppliedIds.has(l.split('\t')[0]));
+    // Supplied vectors of another dimension cannot be compared with the bundled ones; use the supplied set alone.
+    const dim = (row) => row.split('\t')[1].split(',').length;
+    if (bundled.length && supplied.some((e) => dim(e) !== dim(bundled[0]))) {
+      console.error('otherwise rank: supplied embeddings differ in dimension from the bundled vectors; not appending bundled vectors');
+      bundled = [];
+    }
     embeddings.push(...bundled);
     const concepts_ = new Set(rows.filter((r) => r.split('\t')[1] !== 'MECHANISM_BRIDGE').map((r) => r.split('\t')[0]));
     const concepts = concepts_.size;

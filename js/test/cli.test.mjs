@@ -42,9 +42,15 @@ assert.match(lib.stderr, /bundled vectors cover \d+ of \d+ concepts/);
 assert.ok(cols(lib.stdout).every((c) => c[5] !== '' && Number(c[5]) >= 0 && Number(c[5]) <= 2));
 const off = rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--no-vectors', '--no-word-vectors']);
 assert.equal(off.status, 0, off.stderr);
+assert.ok(off.stdout.trim());
 assert.ok(cols(off.stdout).every((c) => c[5] === ''));
 assert.equal(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--vectors']).stdout, lib.stdout);
 assert.equal(rank({ rows: [], embeddings: ['ghost\t1,0'] }, ['--library']).status, 1);
+// Supplied vectors of another dimension than the bundled ones: the bundled append is skipped, not an error.
+const mixed = rank({ rows: [], embeddings: ['surge_then_lull\t1,0'] }, ['--library', '--anchors', 'surge_then_lull', '--no-word-vectors']);
+assert.equal(mixed.status, 0, mixed.stderr);
+assert.match(mixed.stderr, /not appending bundled vectors/);
+assert.ok(mixed.stdout.trim());
 
 // Association columns, and a positive remote weight raises novelty only where a cost exists.
 const swow = cols(rank({ rows: [] }, ['--library', '--anchors', 'surge_then_lull', '--swow']).stdout);

@@ -10,7 +10,7 @@ from typing import List, Optional
 
 from .browser_api import AssociationIndex, rank_associations, synthesis_prompt_with_context
 from .concept_rows import parse_concept_rows
-from .data import DataDir
+from .data import DataDir, DataFileNotFoundError
 
 MODES = ["PROBLEM_SOLVING", "RHETORICAL_REFRAME", "CREATIVE_WRITING", "IMAGE_PREMISE"]
 
@@ -70,8 +70,17 @@ def _rank(args, data: DataDir) -> str:
     if not args.no_vectors:
         known = {r.split("\t")[0] for r in rows}
         supplied_ids = {e.split("\t")[0] for e in embeddings}
-        bundled = [l for l in data.read("vectors").splitlines()
-                   if l and not l.startswith("#") and l.split("\t")[0] in known and l.split("\t")[0] not in supplied_ids]
+        try:
+            vector_lines = [l for l in data.read("vectors").splitlines() if l and not l.startswith("#")]
+        except DataFileNotFoundError:
+            vector_lines = []
+            print("otherwise: no vectors/vectors.tsv in this data directory; no cosine", file=sys.stderr)
+        bundled = [l for l in vector_lines if l.split("\t")[0] in known and l.split("\t")[0] not in supplied_ids]
+        # Supplied vectors of another dimension cannot be compared with the bundled ones; use the supplied set alone.
+        dims = {len(e.split("\t")[1].split(",")) for e in embeddings if "\t" in e}
+        if bundled and dims - {len(bundled[0].split("\t")[1].split(","))}:
+            print("otherwise: supplied embeddings differ in dimension from the bundled vectors; not appending bundled vectors", file=sys.stderr)
+            bundled = []
         embeddings += bundled
         concept_ids = {r.split("\t")[0] for r in rows if r.split("\t")[1] != "MECHANISM_BRIDGE"}
         concepts = len(concept_ids)
