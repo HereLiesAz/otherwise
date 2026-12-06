@@ -7,8 +7,8 @@ State on 2026-12-06: tag `v0.2.0` and a GitHub release exist; `@hereliesaz/other
 | npm engine | `@hereliesaz/otherwise` | `node-package-publish` (central secret `NPM_AUTH_TOKEN`) | `node scripts/build-engine.mjs && (cd js && npm pack --dry-run)` |
 | npm data | `@hereliesaz/otherwise-data` (SWOW included) | `node-package-publish` | `python3 scripts/build_data_packages.py && (cd dist/npm/otherwise-data && npm pack --dry-run)` |
 | Kotlin | `com.hereliesaz:otherwise` | `maven-package-publish`, GitHub Packages and JitPack only (no Maven Central) | `gradle -p kotlin publishToMavenLocal` |
-| PyPI engine | `otherwise-engine` (import `otherwise`) | none in the catalog yet; request one | `cd python && python3 -m build` |
-| PyPI data | `otherwise-engine-data` (SWOW included) | same request | `python3 scripts/build_data_packages.py`, then `python3 -m build` in each `dist/python/*` |
+| PyPI engine | `otherwise-engine` (import `otherwise`) | `python-package-publish` (PyPI trusted publishing) | `cd python && python3 -m build` |
+| PyPI data | `otherwise-engine-data` (SWOW included) | `python-package-publish` | `python3 scripts/build_data_packages.py`, then `python3 -m build` in each `dist/python/*` |
 | Skill | `otherwise.skill` | `artifact-github-release` | `python3 scripts/build_skill.py` (committed to `dist/` by `build-dist.yml`) |
 | `.azp` | see [AZP.md](AZP.md) | `azp-package-release`, `azp-sign-release` | pending |
 
