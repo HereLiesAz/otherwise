@@ -12,6 +12,8 @@ sourceSets.main {
     resources.srcDir("../../data")
     resources.srcDir("../../LICENSES")
 }
+// NOTICE.md travels with the jar, as it does in every other distribution.
+tasks.processResources { from("../../NOTICE.md") }
 
 publishing {
     publications { create<MavenPublication>("maven") { from(components["java"]) } }

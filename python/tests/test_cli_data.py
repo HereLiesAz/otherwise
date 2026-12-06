@@ -1,6 +1,7 @@
 import io
 import json
 import os
+import shutil
 import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
@@ -23,7 +24,22 @@ class VectorsTest(unittest.TestCase):
     def test_no_vectors_leaves_the_cosine_column_empty(self):
         code, out, _ = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors", "--no-word-vectors"], "{}")
         self.assertEqual(0, code)
+        self.assertTrue(out.strip())
         self.assertTrue(all(l.split("\t")[5] == "" for l in out.splitlines()))
+
+    def test_data_root_without_vectors_warns_and_continues(self):
+        with tempfile.TemporaryDirectory() as d:
+            shutil.copytree(DataDir().path("library").parent, os.path.join(d, "core"))
+            code, out, err = run(["--data", d, "rank", "--library", "--anchors", "surge_then_lull", "--no-word-vectors"], "{}")
+        self.assertEqual(0, code, err)
+        self.assertIn("no vectors/vectors.tsv", err)
+        self.assertTrue(out.strip())
+
+    def test_mixed_dimension_supplied_vectors_skip_the_bundled_ones(self):
+        code, out, err = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-word-vectors"],
+                             json.dumps({"embeddings": ["surge_then_lull\t1,0"]}))
+        self.assertEqual(0, code, err)
+        self.assertIn("not appending bundled vectors", err)
 
     def test_bundled_vectors_are_on_by_default(self):
         code, out, err = run(["rank", "--library", "--anchors", "surge_then_lull"], "{}")
