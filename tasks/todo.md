@@ -1,9 +1,9 @@
 # Todo
 
 - [x] Data tree, NOTICE, LICENSES, docs/DATASETS.md
-- [x] Kotlin module renamed, image mode removed (31 JVM tests, JS and Wasm compile)
+- [x] Kotlin module renamed, image mode removed (47 JVM tests, JS and Wasm compile)
 - [x] npm package (selection and feedback layer, CLI, compiled engine), 9 tests plus CLI regression
-- [x] Python port, 42 tests
+- [x] Python port, 67 tests
 - [x] Skill builder, data package builder
 - [x] .azp package built and verified (docs/AZP.md); store submission awaits Az
 - [x] SWOW and idioms in every distribution (hard deps; scripts/verify-fresh-install.sh; BundledDataTest)

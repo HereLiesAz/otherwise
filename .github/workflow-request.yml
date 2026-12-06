@@ -41,7 +41,7 @@
 requested:
   - ci-validation            # kotlin, js and python tests: scripts/kotlin-check.sh, js npm test, python unittest
   - codeql-scan
-  - node-package-publish     # @hereliesaz/otherwise and the two npm data packages; reuses NPM_AUTH_TOKEN
+  - node-package-publish     # @hereliesaz/otherwise and @hereliesaz/otherwise-data; reuses NPM_AUTH_TOKEN
   - python-package-publish   # otherwise-engine and its two data packages; PyPI trusted publishing
   - maven-package-publish    # com.hereliesaz:otherwise to GitHub Packages and JitPack only (no Maven Central)
   - artifact-github-release  # otherwise.skill and the zipped data

@@ -2,6 +2,8 @@
 
 The otherwise engine for JavaScript. The ranking and prompt builders are the Kotlin engine compiled to an ES module (`engine/`); `src/selection.mjs` and `src/feedback.mjs` are the original Infinite Prompts PWA's JS layer (least-used pair selection, history, reversible votes). There is deliberately no second JS graph algorithm.
 
+Tutorial and reference: [docs/USAGE.md](../docs/USAGE.md). How the ranking works: [docs/HOW-IT-WORKS.md](../docs/HOW-IT-WORKS.md).
+
 Node 18 or newer. One install brings everything, SWOW and the idioms included:
 
 ~~~sh

@@ -1,6 +1,6 @@
 # SWOW-derived word vectors
 
-Status: **on by default in the CLIs and the skill; `--no-word-vectors` turns it off.** Default scores change: every pair whose two concepts have a cue word now takes its cosine distance from these vectors instead of MiniLM (library APIs stay as they were: they use word vectors only when you give them some). No version bump yet, nothing published. Anyone who stored or compared rankings should expect different orders.
+Status: **on by default in the CLIs and the skill; `--no-word-vectors` turns it off.** Default scores change: every pair whose two concepts have a cue word now takes its cosine distance from these vectors instead of MiniLM (library APIs stay as they were: they use word vectors only when you give them some). Shipped in 0.2.0 (minor bump); the registries do not list the packages yet (see [PUBLISHING.md](PUBLISHING.md)). Anyone who stored or compared rankings should expect different orders.
 
 ## What it is
 
@@ -13,7 +13,7 @@ edges (R123 strength, both directions summed)
   -> L2-normalize -> quantize to int8 on one global scale
 ~~~
 
-Cosine of two rows ranks how alike two words are by how people associate to them. The engines only read the table and take cosines (Kotlin `WordVectors`, Python `WordVectors`, JS `WordVectorIndex`); they need no linear algebra. The build is deterministic (fixed ARPACK start vector and component signs; `--check` rebuilds in memory and compares, tolerance one integer for BLAS differences). Size: 9.8 MB, 3.3 MB gzipped, inside the SWOW data packages only. It is derived data and is described as such in [NOTICE.md](../NOTICE.md).
+Cosine of two rows ranks how alike two words are by how people associate to them. The engines only read the table and take cosines (Kotlin `WordVectors`, Python `WordVectors`, JS `WordVectorIndex`); they need no linear algebra. The build is deterministic (fixed ARPACK start vector and component signs; `--check` rebuilds in memory and compares, tolerance one integer for BLAS differences). Size: 9.8 MB, 3.3 MB gzipped, inside the data package, in `swow/`. It is derived data and is described as such in [NOTICE.md](../NOTICE.md).
 
 ## How the engine uses it
 
