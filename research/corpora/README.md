@@ -117,6 +117,22 @@ python3 research/corpora/patents_collect.py patents --route hupd --years 2016-20
 
 Work units (years, queries, files) are partitioned disjointly by `--shard I/N`, so the routes run in the pipeline like the other collectors.
 
+## Idea-community acquisition
+
+`ideas_collect.py` reads places where people look for the next idea, filed under the registry's `invention` sector. Short items (a blurb, a title, a post) are grouped into documents of `--batch` items, so each document is long enough for graph statistics. Only counts, graphs, vectors and per-document provenance are written.
+
+- `--route kickstarter`: the newest Web Robots Kickstarter dump (`crowdfunding`, one subfield per Kickstarter category); `--items` caps the project lines read. Live-checked.
+- `--route hackernews`: stories from the Algolia API per `--query` term (`startups`). Live-checked.
+- `--route reddit`: posts from the Arctic Shift public archive API per `--subreddit` (DIY, hacking, startups, foss and emerging_tech communities, mapped in `SUBREDDITS`). No Reddit login and no scraping; Reddit's own endpoints answer 403 from here. Live-checked.
+- `--route rss`: feeds given as `--feed FIELD=URL`. Live-checked with a maker feed.
+- `--route stackexchange`: questions from an extracted Stack Exchange `Posts.xml` (`--posts`); the archive.org dump is a 7z file, which the runner must unpack first. Parser covered by tests only.
+
+~~~
+python3 research/corpora/ideas_collect.py invention --route reddit --subreddit DIY --pages 5 --output /path/to/ideas-graph
+~~~
+
+Work units (dump, query, subreddit, feed) are split disjointly by `--shard I/N`.
+
 ## Keeping a finished crawl
 
 GitLab artifacts expire after seven days. To keep a run, use Actions > Save GitLab graphs > Run workflow on GitHub with the GitLab pipeline id and a directory name (for example `commoncrawl-2026-12`). The workflow downloads the pipeline's `merge` job artifact (the GitLab project is public, so no login is needed to read it), checks it with `ci/save_graphs.py`, and opens a draft pull request adding it under `research/corpora/derived/NAME`. `save_graphs.py` accepts only per-field `nodes.tsv`, `edges.tsv` and `vectors.jsonl` plus `graph-manifest.json` and `provenance.jsonl`, refuses any other file, any file over 50 MiB and an existing destination, so source text cannot be committed. The evidence search finds new directories on its own, because it globs every `nodes.tsv` under `derived`. Runs started by the workflow do not start other workflows, so run a PR's checks by hand if you need them.
