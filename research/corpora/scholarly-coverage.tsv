@@ -1,0 +1,253 @@
+domain_id	domain	field_id	field	subfield_id	subfield	topic_count
+1	Life Sciences	11	Agricultural and Biological Sciences	1100	General Agricultural and Biological Sciences	20
+1	Life Sciences	11	Agricultural and Biological Sciences	1102	Agronomy and Crop Science	11
+1	Life Sciences	11	Agricultural and Biological Sciences	1103	Animal Science and Zoology	8
+1	Life Sciences	11	Agricultural and Biological Sciences	1104	Aquatic Science	7
+1	Life Sciences	11	Agricultural and Biological Sciences	1105	Ecology, Evolution, Behavior and Systematics	33
+1	Life Sciences	11	Agricultural and Biological Sciences	1106	Food Science	32
+1	Life Sciences	11	Agricultural and Biological Sciences	1107	Forestry	7
+1	Life Sciences	11	Agricultural and Biological Sciences	1108	Horticulture	1
+1	Life Sciences	11	Agricultural and Biological Sciences	1109	Insect Science	14
+1	Life Sciences	11	Agricultural and Biological Sciences	1110	Plant Science	90
+1	Life Sciences	11	Agricultural and Biological Sciences	1111	Soil Science	12
+2	Social Sciences	12	Arts and Humanities	1200	General Arts and Humanities	4
+2	Social Sciences	12	Arts and Humanities	1202	History	44
+2	Social Sciences	12	Arts and Humanities	1203	Language and Linguistics	20
+2	Social Sciences	12	Arts and Humanities	1204	Archeology	20
+2	Social Sciences	12	Arts and Humanities	1205	Classics	5
+2	Social Sciences	12	Arts and Humanities	1206	Conservation	6
+2	Social Sciences	12	Arts and Humanities	1207	History and Philosophy of Science	19
+2	Social Sciences	12	Arts and Humanities	1208	Literature and Literary Theory	53
+2	Social Sciences	12	Arts and Humanities	1209	Museology	9
+2	Social Sciences	12	Arts and Humanities	1210	Music	5
+2	Social Sciences	12	Arts and Humanities	1211	Philosophy	49
+2	Social Sciences	12	Arts and Humanities	1212	Religious studies	15
+2	Social Sciences	12	Arts and Humanities	1213	Visual Arts and Performing Arts	17
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1302	Aging	1
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1303	Biochemistry	7
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1304	Biophysics	6
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1305	Biotechnology	8
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1306	Cancer Research	13
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1307	Cell Biology	17
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1308	Clinical Biochemistry	4
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1309	Developmental Biology	2
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1310	Endocrinology	7
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1311	Genetics	40
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1312	Molecular Biology	135
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1313	Molecular Medicine	3
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1314	Physiology	4
+1	Life Sciences	13	Biochemistry, Genetics and Molecular Biology	1315	Structural Biology	1
+2	Social Sciences	14	Business, Management and Accounting	1402	Accounting	22
+2	Social Sciences	14	Business, Management and Accounting	1403	Business and International Management	2
+2	Social Sciences	14	Business, Management and Accounting	1404	Management Information Systems	16
+2	Social Sciences	14	Business, Management and Accounting	1405	Management of Technology and Innovation	16
+2	Social Sciences	14	Business, Management and Accounting	1406	Marketing	15
+2	Social Sciences	14	Business, Management and Accounting	1407	Organizational Behavior and Human Resource Management	30
+2	Social Sciences	14	Business, Management and Accounting	1408	Strategy and Management	42
+2	Social Sciences	14	Business, Management and Accounting	1409	Tourism, Leisure and Hospitality Management	2
+2	Social Sciences	14	Business, Management and Accounting	1410	Industrial relations	1
+3	Physical Sciences	15	Chemical Engineering	1502	Bioengineering	1
+3	Physical Sciences	15	Chemical Engineering	1503	Catalysis	4
+3	Physical Sciences	15	Chemical Engineering	1504	Chemical Health and Safety	1
+3	Physical Sciences	15	Chemical Engineering	1506	Filtration and Separation	1
+3	Physical Sciences	15	Chemical Engineering	1507	Fluid Flow and Transfer Processes	4
+3	Physical Sciences	15	Chemical Engineering	1508	Process Chemistry and Technology	2
+3	Physical Sciences	16	Chemistry	1602	Analytical Chemistry	7
+3	Physical Sciences	16	Chemistry	1603	Electrochemistry	1
+3	Physical Sciences	16	Chemistry	1604	Inorganic Chemistry	12
+3	Physical Sciences	16	Chemistry	1605	Organic Chemistry	61
+3	Physical Sciences	16	Chemistry	1606	Physical and Theoretical Chemistry	8
+3	Physical Sciences	16	Chemistry	1607	Spectroscopy	12
+3	Physical Sciences	17	Computer Science	1702	Artificial Intelligence	77
+3	Physical Sciences	17	Computer Science	1703	Computational Theory and Mathematics	24
+3	Physical Sciences	17	Computer Science	1704	Computer Graphics and Computer-Aided Design	4
+3	Physical Sciences	17	Computer Science	1705	Computer Networks and Communications	43
+3	Physical Sciences	17	Computer Science	1706	Computer Science Applications	10
+3	Physical Sciences	17	Computer Science	1707	Computer Vision and Pattern Recognition	35
+3	Physical Sciences	17	Computer Science	1708	Hardware and Architecture	8
+3	Physical Sciences	17	Computer Science	1709	Human-Computer Interaction	8
+3	Physical Sciences	17	Computer Science	1710	Information Systems	78
+3	Physical Sciences	17	Computer Science	1711	Signal Processing	10
+3	Physical Sciences	17	Computer Science	1712	Software	5
+2	Social Sciences	18	Decision Sciences	1800	General Decision Sciences	2
+2	Social Sciences	18	Decision Sciences	1802	Information Systems and Management	15
+2	Social Sciences	18	Decision Sciences	1803	Management Science and Operations Research	34
+2	Social Sciences	18	Decision Sciences	1804	Statistics, Probability and Uncertainty	9
+3	Physical Sciences	19	Earth and Planetary Sciences	1902	Atmospheric Science	13
+3	Physical Sciences	19	Earth and Planetary Sciences	1904	Earth-Surface Processes	6
+3	Physical Sciences	19	Earth and Planetary Sciences	1906	Geochemistry and Petrology	6
+3	Physical Sciences	19	Earth and Planetary Sciences	1907	Geology	5
+3	Physical Sciences	19	Earth and Planetary Sciences	1908	Geophysics	10
+3	Physical Sciences	19	Earth and Planetary Sciences	1910	Oceanography	9
+3	Physical Sciences	19	Earth and Planetary Sciences	1911	Paleontology	7
+3	Physical Sciences	19	Earth and Planetary Sciences	1912	Space and Planetary Science	1
+2	Social Sciences	20	Economics, Econometrics and Finance	2000	General Economics, Econometrics and Finance	12
+2	Social Sciences	20	Economics, Econometrics and Finance	2002	Economics and Econometrics	79
+2	Social Sciences	20	Economics, Econometrics and Finance	2003	Finance	16
+3	Physical Sciences	21	Energy	2100	General Energy	1
+3	Physical Sciences	21	Energy	2102	Energy Engineering and Power Technology	2
+3	Physical Sciences	21	Energy	2103	Fuel Technology	1
+3	Physical Sciences	21	Energy	2104	Nuclear Energy and Engineering	1
+3	Physical Sciences	21	Energy	2105	Renewable Energy, Sustainability and the Environment	22
+3	Physical Sciences	22	Engineering	2200	General Engineering	1
+3	Physical Sciences	22	Engineering	2202	Aerospace Engineering	44
+3	Physical Sciences	22	Engineering	2203	Automotive Engineering	12
+3	Physical Sciences	22	Engineering	2204	Biomedical Engineering	72
+3	Physical Sciences	22	Engineering	2205	Civil and Structural Engineering	42
+3	Physical Sciences	22	Engineering	2206	Computational Mechanics	30
+3	Physical Sciences	22	Engineering	2207	Control and Systems Engineering	44
+3	Physical Sciences	22	Engineering	2208	Electrical and Electronic Engineering	117
+3	Physical Sciences	22	Engineering	2209	Industrial and Manufacturing Engineering	17
+3	Physical Sciences	22	Engineering	2210	Mechanical Engineering	79
+3	Physical Sciences	22	Engineering	2211	Mechanics of Materials	29
+3	Physical Sciences	22	Engineering	2212	Ocean Engineering	23
+3	Physical Sciences	22	Engineering	2213	Safety, Risk, Reliability and Quality	12
+3	Physical Sciences	22	Engineering	2214	Media Technology	12
+3	Physical Sciences	22	Engineering	2215	Building and Construction	22
+3	Physical Sciences	22	Engineering	2216	Architecture	4
+3	Physical Sciences	23	Environmental Science	2302	Ecological Modeling	3
+3	Physical Sciences	23	Environmental Science	2303	Ecology	33
+3	Physical Sciences	23	Environmental Science	2304	Environmental Chemistry	11
+3	Physical Sciences	23	Environmental Science	2305	Environmental Engineering	19
+3	Physical Sciences	23	Environmental Science	2306	Global and Planetary Change	30
+3	Physical Sciences	23	Environmental Science	2307	Health, Toxicology and Mutagenesis	16
+3	Physical Sciences	23	Environmental Science	2308	Management, Monitoring, Policy and Law	34
+3	Physical Sciences	23	Environmental Science	2309	Nature and Landscape Conservation	12
+3	Physical Sciences	23	Environmental Science	2310	Pollution	11
+3	Physical Sciences	23	Environmental Science	2311	Waste Management and Disposal	9
+3	Physical Sciences	23	Environmental Science	2312	Water Science and Technology	24
+1	Life Sciences	24	Immunology and Microbiology	2402	Applied Microbiology and Biotechnology	2
+1	Life Sciences	24	Immunology and Microbiology	2403	Immunology	26
+1	Life Sciences	24	Immunology and Microbiology	2404	Microbiology	6
+1	Life Sciences	24	Immunology and Microbiology	2405	Parasitology	7
+1	Life Sciences	24	Immunology and Microbiology	2406	Virology	3
+3	Physical Sciences	25	Materials Science	2500	General Materials Science	3
+3	Physical Sciences	25	Materials Science	2502	Biomaterials	13
+3	Physical Sciences	25	Materials Science	2503	Ceramics and Composites	2
+3	Physical Sciences	25	Materials Science	2504	Electronic, Optical and Magnetic Materials	17
+3	Physical Sciences	25	Materials Science	2505	Materials Chemistry	69
+3	Physical Sciences	25	Materials Science	2506	Metals and Alloys	1
+3	Physical Sciences	25	Materials Science	2507	Polymers and Plastics	14
+3	Physical Sciences	25	Materials Science	2508	Surfaces, Coatings and Films	4
+3	Physical Sciences	26	Mathematics	2602	Algebra and Number Theory	5
+3	Physical Sciences	26	Mathematics	2604	Applied Mathematics	17
+3	Physical Sciences	26	Mathematics	2605	Computational Mathematics	1
+3	Physical Sciences	26	Mathematics	2607	Discrete Mathematics and Combinatorics	4
+3	Physical Sciences	26	Mathematics	2608	Geometry and Topology	11
+3	Physical Sciences	26	Mathematics	2610	Mathematical Physics	12
+3	Physical Sciences	26	Mathematics	2611	Modeling and Simulation	6
+3	Physical Sciences	26	Mathematics	2612	Numerical Analysis	5
+3	Physical Sciences	26	Mathematics	2613	Statistics and Probability	20
+3	Physical Sciences	26	Mathematics	2614	Theoretical Computer Science	1
+4	Health Sciences	27	Medicine	2702	Anatomy	1
+4	Health Sciences	27	Medicine	2703	Anesthesiology and Pain Medicine	4
+4	Health Sciences	27	Medicine	2704	Biochemistry	3
+4	Health Sciences	27	Medicine	2705	Cardiology and Cardiovascular Medicine	29
+4	Health Sciences	27	Medicine	2706	Critical Care and Intensive Care Medicine	5
+4	Health Sciences	27	Medicine	2707	Complementary and alternative medicine	20
+4	Health Sciences	27	Medicine	2708	Dermatology	13
+4	Health Sciences	27	Medicine	2711	Emergency Medicine	11
+4	Health Sciences	27	Medicine	2712	Endocrinology, Diabetes and Metabolism	18
+4	Health Sciences	27	Medicine	2713	Epidemiology	42
+4	Health Sciences	27	Medicine	2714	Family Practice	2
+4	Health Sciences	27	Medicine	2715	Gastroenterology	5
+4	Health Sciences	27	Medicine	2716	Genetics	9
+4	Health Sciences	27	Medicine	2717	Geriatrics and Gerontology	3
+4	Health Sciences	27	Medicine	2718	Health Informatics	1
+4	Health Sciences	27	Medicine	2720	Hematology	12
+4	Health Sciences	27	Medicine	2721	Hepatology	6
+4	Health Sciences	27	Medicine	2723	Immunology and Allergy	3
+4	Health Sciences	27	Medicine	2724	Internal Medicine	1
+4	Health Sciences	27	Medicine	2725	Infectious Diseases	21
+4	Health Sciences	27	Medicine	2726	Microbiology	1
+4	Health Sciences	27	Medicine	2727	Nephrology	7
+4	Health Sciences	27	Medicine	2728	Neurology	22
+4	Health Sciences	27	Medicine	2729	Obstetrics and Gynecology	8
+4	Health Sciences	27	Medicine	2730	Oncology	34
+4	Health Sciences	27	Medicine	2731	Ophthalmology	12
+4	Health Sciences	27	Medicine	2732	Orthopedics and Sports Medicine	7
+4	Health Sciences	27	Medicine	2733	Otorhinolaryngology	3
+4	Health Sciences	27	Medicine	2734	Pathology and Forensic Medicine	23
+4	Health Sciences	27	Medicine	2735	Pediatrics, Perinatology and Child Health	20
+4	Health Sciences	27	Medicine	2736	Pharmacology	22
+4	Health Sciences	27	Medicine	2737	Physiology	30
+4	Health Sciences	27	Medicine	2738	Psychiatry and Mental health	16
+4	Health Sciences	27	Medicine	2739	Public Health, Environmental and Occupational Health	54
+4	Health Sciences	27	Medicine	2740	Pulmonary and Respiratory Medicine	52
+4	Health Sciences	27	Medicine	2741	Radiology, Nuclear Medicine and Imaging	30
+4	Health Sciences	27	Medicine	2742	Rehabilitation	7
+4	Health Sciences	27	Medicine	2743	Reproductive Medicine	8
+4	Health Sciences	27	Medicine	2745	Rheumatology	24
+4	Health Sciences	27	Medicine	2746	Surgery	96
+4	Health Sciences	27	Medicine	2747	Transplantation	2
+4	Health Sciences	27	Medicine	2748	Urology	5
+1	Life Sciences	28	Neuroscience	2802	Behavioral Neuroscience	1
+1	Life Sciences	28	Neuroscience	2803	Biological Psychiatry	1
+1	Life Sciences	28	Neuroscience	2804	Cellular and Molecular Neuroscience	13
+1	Life Sciences	28	Neuroscience	2805	Cognitive Neuroscience	28
+1	Life Sciences	28	Neuroscience	2806	Developmental Neuroscience	3
+1	Life Sciences	28	Neuroscience	2807	Endocrine and Autonomic Systems	3
+1	Life Sciences	28	Neuroscience	2808	Neurology	10
+1	Life Sciences	28	Neuroscience	2809	Sensory Systems	3
+4	Health Sciences	29	Nursing	2910	Issues, ethics and legal aspects	2
+4	Health Sciences	29	Nursing	2911	Leadership and Management	1
+4	Health Sciences	29	Nursing	2916	Nutrition and Dietetics	17
+4	Health Sciences	29	Nursing	2922	Research and Theory	1
+1	Life Sciences	30	Pharmacology, Toxicology and Pharmaceutics	3002	Drug Discovery	1
+1	Life Sciences	30	Pharmacology, Toxicology and Pharmaceutics	3003	Pharmaceutical Science	5
+1	Life Sciences	30	Pharmacology, Toxicology and Pharmaceutics	3004	Pharmacology	15
+1	Life Sciences	30	Pharmacology, Toxicology and Pharmaceutics	3005	Toxicology	4
+3	Physical Sciences	31	Physics and Astronomy	3102	Acoustics and Ultrasonics	1
+3	Physical Sciences	31	Physics and Astronomy	3103	Astronomy and Astrophysics	21
+3	Physical Sciences	31	Physics and Astronomy	3104	Condensed Matter Physics	8
+3	Physical Sciences	31	Physics and Astronomy	3105	Instrumentation	2
+3	Physical Sciences	31	Physics and Astronomy	3106	Nuclear and High Energy Physics	13
+3	Physical Sciences	31	Physics and Astronomy	3107	Atomic and Molecular Physics, and Optics	37
+3	Physical Sciences	31	Physics and Astronomy	3108	Radiation	6
+3	Physical Sciences	31	Physics and Astronomy	3109	Statistical and Nonlinear Physics	16
+2	Social Sciences	32	Psychology	3200	General Psychology	1
+2	Social Sciences	32	Psychology	3202	Applied Psychology	7
+2	Social Sciences	32	Psychology	3203	Clinical Psychology	38
+2	Social Sciences	32	Psychology	3204	Developmental and Educational Psychology	20
+2	Social Sciences	32	Psychology	3205	Experimental and Cognitive Psychology	24
+2	Social Sciences	32	Psychology	3206	Neuropsychology and Physiological Psychology	2
+2	Social Sciences	32	Psychology	3207	Social Psychology	52
+2	Social Sciences	33	Social Sciences	3300	General Social Sciences	16
+2	Social Sciences	33	Social Sciences	3302	Archeology	2
+2	Social Sciences	33	Social Sciences	3303	Development	8
+2	Social Sciences	33	Social Sciences	3304	Education	137
+2	Social Sciences	33	Social Sciences	3305	Geography, Planning and Development	15
+2	Social Sciences	33	Social Sciences	3306	Health	14
+2	Social Sciences	33	Social Sciences	3307	Human Factors and Ergonomics	3
+2	Social Sciences	33	Social Sciences	3308	Law	40
+2	Social Sciences	33	Social Sciences	3309	Library and Information Sciences	2
+2	Social Sciences	33	Social Sciences	3310	Linguistics and Language	6
+2	Social Sciences	33	Social Sciences	3311	Safety Research	19
+2	Social Sciences	33	Social Sciences	3312	Sociology and Political Science	224
+2	Social Sciences	33	Social Sciences	3313	Transportation	9
+2	Social Sciences	33	Social Sciences	3314	Anthropology	25
+2	Social Sciences	33	Social Sciences	3315	Communication	16
+2	Social Sciences	33	Social Sciences	3316	Cultural Studies	38
+2	Social Sciences	33	Social Sciences	3317	Demography	27
+2	Social Sciences	33	Social Sciences	3318	Gender Studies	21
+2	Social Sciences	33	Social Sciences	3319	Life-span and Life-course Studies	2
+2	Social Sciences	33	Social Sciences	3320	Political Science and International Relations	118
+2	Social Sciences	33	Social Sciences	3321	Public Administration	3
+2	Social Sciences	33	Social Sciences	3322	Urban Studies	19
+4	Health Sciences	34	Veterinary	3402	Equine	1
+4	Health Sciences	34	Veterinary	3404	Small Animals	10
+4	Health Sciences	35	Dentistry	3500	General Dentistry	1
+4	Health Sciences	35	Dentistry	3504	Oral Surgery	5
+4	Health Sciences	35	Dentistry	3505	Orthodontics	3
+4	Health Sciences	35	Dentistry	3506	Periodontics	4
+4	Health Sciences	36	Health Professions	3600	General Health Professions	50
+4	Health Sciences	36	Health Professions	3603	Complementary and Manual Therapy	2
+4	Health Sciences	36	Health Professions	3604	Emergency Medical Services	7
+4	Health Sciences	36	Health Professions	3605	Health Information Management	12
+4	Health Sciences	36	Health Professions	3607	Medical Laboratory Technology	2
+4	Health Sciences	36	Health Professions	3608	Medical Terminology	1
+4	Health Sciences	36	Health Professions	3609	Occupational Therapy	8
+4	Health Sciences	36	Health Professions	3611	Pharmacy	5
+4	Health Sciences	36	Health Professions	3612	Physical Therapy, Sports Therapy and Rehabilitation	7
+4	Health Sciences	36	Health Professions	3614	Radiological and Ultrasound Technology	3
+4	Health Sciences	36	Health Professions	3616	Speech and Hearing	10

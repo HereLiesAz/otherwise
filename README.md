@@ -74,6 +74,10 @@ The full account, with the formulas, is in [docs/HOW-IT-WORKS.md](docs/HOW-IT-WO
 
 The optional intent planner keeps the original, separates explicit direction from dissatisfaction, and ranks controlled comparisons by what the user's response could teach us. Preferences remain contextual and revisable; only explicit acceptance changes the baseline. Run `otherwise intent` with a session JSON object, or use `Intent.plan`, `intentPlan`, or `plan_intent`. See [the blueprint and row contract](docs/INTENT-DISCOVERY.md). The ordinary ranking and synthesis APIs remain unchanged.
 
+## Cross-domain research
+
+The separate [research corpora](research/corpora/README.md) contain source-backed document-title lists, a scholarly field/subfield hierarchy, and cross-field term frequencies. They are experimental research data, not automatically loaded or distributed by the runtime. See the [source register](research/corpora/SOURCES.md) for coverage, limitations and licences.
+
 ## Data and licenses
 
 The engine code is MIT. Data keeps its own terms. Read [NOTICE.md](NOTICE.md) and [docs/DATASETS.md](docs/DATASETS.md) before redistributing.
