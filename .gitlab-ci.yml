@@ -36,6 +36,9 @@ variables:
   SHARDED:
     value: "false"
     description: "Set to true to run SCRIPT as 8 concurrent, disjoint shards (script must accept --shard I/N) and merge them into one graph"
+  MERGE_MIN_DF:
+    value: "2"
+    description: "Minimum document frequency for the merged graph's nodes and edges, 1-100; use 5 for full-text crawls such as Common Crawl, whose graphs at 2 are over 125 MB"
   BUILD_GRAPHS:
     value: "false"
     description: "Set to true to regenerate the title-corpus graphs and vectors, plus the pinned STM full-text graphs"
