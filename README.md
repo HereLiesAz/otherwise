@@ -39,6 +39,25 @@ PYTHONPATH=python python3 -m otherwise prompt CREATIVE_WRITING surge_then_lull m
 
 The output is the mode's instruction, the anchor, the remote domain, the shared mechanisms, and reference blocks (mechanism meanings, WordNet and VerbNet vocabulary, idioms). Send it to the model you choose. The package never does.
 
+### Call and return
+
+The first call returns ranked candidates (stdout, first three lines; the columns are anchor, remote, novelty, observed, bridges, cosine, tab-separated):
+
+~~~
+signups	air_traffic_control	1.7	0	buffering|synchronization
+signups	mast_seeding	1.7	0	buffering|synchronization
+signups	bee_swarm_decision	1.6	0	synchronization
+~~~
+
+The second call returns a prompt (first four of its twelve lines):
+
+~~~
+Convey the anchor indirectly through the remote domain's mechanics and sensory vocabulary. Avoid direct emotional synonyms and stock imagery; use subtext.
+Anchor: surge_then_lull
+Remote domain: mast_seeding
+Shared mechanisms: buffering; threshold
+~~~
+
 The JS CLI is the same: `npx otherwise rank ...`, `npx otherwise rank --prompt ...`. More in [docs/USAGE.md](docs/USAGE.md).
 
 ## How it works, in short
