@@ -2,7 +2,7 @@
 
 **Make AI fight the slop for you.**
 
-AI can mistake dissatisfaction for direction, making increasingly specific decisions without knowing what the user wants. otherwise finds unexpected connections and helps discover which possibilities serve the user's intent. See [AI, Creativity and the Discovery of Intent](docs/AI-SLOP-AND-INTENT.md).
+AI can mistake dissatisfaction for direction, making increasingly specific decisions without knowing what the user wants. otherwise finds unexpected connections and helps discover which possibilities serve the user's intent. See [AI Slop, 42, and the Monty Hall Paradox](docs/AI-SLOP-42-AND-THE-MONTY-HALL-PARADOX.md).
 
 You give it a tension ("signups spike, then stall"). It ranks candidate vehicles from other fields ("mast seeding", "option expiry") by how much structure they share with it and how far apart they sit, then builds a provider-neutral prompt that asks a model to turn the pair into a solution, a reframe, a story premise or an image premise. It runs locally, calls no network service and no model, and is deterministic.
 
@@ -97,7 +97,7 @@ LICENSES/        license texts for the data
 tests/fixtures/  golden outputs shared by Kotlin, JS and Python
 scripts/         builds: engine, skill, data packages, dataset regeneration, publishing
 dist/            generated skill and .azp, committed by CI on every push to main
-docs/            HOW-IT-WORKS, USAGE, DEVELOPMENT, DATASETS, WORD-VECTORS, SYNC, PUBLISHING, AZP, AI-SLOP-AND-INTENT, INTENT-DISCOVERY
+docs/            HOW-IT-WORKS, USAGE, DEVELOPMENT, DATASETS, WORD-VECTORS, SYNC, PUBLISHING, AZP, AI-SLOP-42-AND-THE-MONTY-HALL-PARADOX, INTENT-DISCOVERY
 ~~~
 
 ## Develop
