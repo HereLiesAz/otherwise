@@ -84,3 +84,7 @@ The prompt is for you to send. You or your model does the synthesis and must val
 - Kotlin is the reference. JS is its compiled output (`js/engine/`, generated, not committed).
 - Python is a port. `tests/fixtures/*-golden.*` pin library ranking (to 1e-9), SWOW paths, word-vector cosines and prompt text; Kotlin, Python and the JS CLI must all match.
 - The skill and `.azp` bundle the compiled engine, the CLI scripts and `data/`.
+
+## Intent discovery (optional)
+
+The pipeline above discovers possibilities; it does not establish whether a person wants them. The separate task-local intent graph replays explicit requirements, delegation, acceptance, dissatisfaction and comparison outcomes. It preserves the baseline until acceptance and ranks controlled experiments by expected information gain. It does not change novelty scores, infer direction from vague criticism, or attribute a whole-output vote to every feature. See [INTENT-DISCOVERY.md](INTENT-DISCOVERY.md) for the design, update rules and API, and [AI-SLOP-AND-INTENT.md](AI-SLOP-AND-INTENT.md) for the hypothesis.

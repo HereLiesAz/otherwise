@@ -119,5 +119,10 @@ class WordVectorIndex(table: String) {
     fun cosine(a: String, b: String): Double = vectors.cosine(a, b) ?: Double.NaN
 }
 
+/** Replay a task-local intent graph. See docs/INTENT-DISCOVERY.md for the row contract. */
+@JsExport
+fun intentPlan(axes: Array<String>, options: Array<String>, comparisons: Array<String>, events: Array<String>): Array<String> =
+    Intent.plan(axes.toList(), options.toList(), comparisons.toList(), events.toList()).toTypedArray()
+
 /** Executable linking root; exported functions are called by JS consumers, not main. */
 fun main() = Unit

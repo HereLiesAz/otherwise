@@ -12,5 +12,5 @@ if (!entry) throw new Error(`no compiled engine found in ${out}; run gradle firs
 rmSync(dest, { recursive: true, force: true });
 mkdirSync(dest, { recursive: true });
 for (const f of files) cpSync(join(out, f), join(dest, f));
-writeFileSync(join(dest, 'index.mjs'), `export { rankAssociations, synthesisInstructionFor, synthesisPromptFor, parseConceptRows, synthesisContextFor, synthesisPromptWithContext, AssociationIndex, WordVectorIndex } from "./${entry}";\n`);
+writeFileSync(join(dest, 'index.mjs'), `export { rankAssociations, synthesisInstructionFor, synthesisPromptFor, parseConceptRows, synthesisContextFor, synthesisPromptWithContext, AssociationIndex, WordVectorIndex, intentPlan } from "./${entry}";\n`);
 console.log(`engine: ${files.length} file(s) from ${entry}`);

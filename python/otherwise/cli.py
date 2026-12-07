@@ -1,4 +1,4 @@
-"""Command line: ``python -m otherwise rank|prompt`` (essentials of the JS rank.mjs)."""
+"""Command line: ``python -m otherwise rank|prompt|intent`` (essentials of the JS rank.mjs)."""
 from __future__ import annotations
 
 import argparse
@@ -11,6 +11,7 @@ from typing import List, Optional
 from .browser_api import AssociationIndex, rank_associations, synthesis_prompt_with_context
 from .concept_rows import parse_concept_rows
 from .data import DataDir, DataFileNotFoundError
+from .intent import plan_intent
 
 MODES = ["PROBLEM_SOLVING", "RHETORICAL_REFRAME", "CREATIVE_WRITING", "IMAGE_PREMISE"]
 
@@ -154,10 +155,19 @@ def main(argv: Optional[List[str]] = None) -> int:
     p.add_argument("--norms", help="norms TSV file ranking lexical words by familiarity")
     p.add_argument("--bundled-norms", action="store_true", help="use the data directory's norms/norms.tsv")
     p.add_argument("--idiom-min", type=float, default=0.4, help="minimum idiom/mechanism cosine (default 0.4)")
+    sub.add_parser("intent", help="replay intent session JSON from stdin; requires no bundled data")
     args = parser.parse_args(argv)
-    data = DataDir(args.data)
     try:
-        print(_rank(args, data) if args.command == "rank" else _prompt(args, data))
+        if args.command == "intent":
+            session = json.loads(sys.stdin.read())
+            keys = ("axes", "options", "comparisons", "events")
+            if not isinstance(session, dict) or any(not isinstance(session.get(k), list) or
+                    any(not isinstance(row, str) for row in session[k]) for k in keys):
+                raise _Fail("Expected axes, options, comparisons and events arrays of strings")
+            print("\n".join(plan_intent(*(session[k] for k in keys))))
+        else:
+            data = DataDir(args.data)
+            print(_rank(args, data) if args.command == "rank" else _prompt(args, data))
     except (_Fail, FileNotFoundError, ValueError, KeyError) as e:
         print(f"otherwise: {e}", file=sys.stderr)
         return 1

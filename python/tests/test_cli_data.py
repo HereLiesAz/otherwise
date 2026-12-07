@@ -72,6 +72,21 @@ class DataDirTest(unittest.TestCase):
 
 
 class CliTest(unittest.TestCase):
+    def test_intent_without_bundled_data(self):
+        session = {
+            "axes": ["tone\tdark|light"],
+            "options": ["base\ttone=light", "dark\ttone=dark"],
+            "comparisons": ["contrast\tbase\tdark\tyes"],
+            "events": ["1\tBASELINE\tbase\t", "2\tDISSATISFIED\tbase\t"],
+        }
+        with tempfile.TemporaryDirectory() as d:
+            code, out, err = run(["--data", d, "intent"], json.dumps(session))
+            self.assertEqual(0, code, err)
+            self.assertEqual("STATE\tbase\topen\tEXPLORE\t\nAXIS\ttone\tUNKNOWN\t\t0\nNEXT\tcontrast\ttone\t188722\t0\n", out)
+            code, _, err = run(["--data", d, "intent"], "{}")
+            self.assertEqual(1, code)
+            self.assertIn("Expected axes, options, comparisons and events arrays", err)
+
     def test_prompt(self):
         code, out, _ = run(["prompt", "CREATIVE_WRITING", "surge_then_lull", "mast_seeding", "buffering|threshold"])
         self.assertEqual(0, code)

@@ -62,3 +62,7 @@ Automation is centralized in `HereLiesAz/workflows`. Files under `.github/workfl
 - Markdown uses `~~~` for code fences.
 - Docs state only what the code does; doc examples are run before they are committed.
 - Records of decisions live in `tasks/` and in [NOTICE.md](../NOTICE.md) (licensing).
+
+## Intent discovery tests
+
+The counts above describe the earlier 0.2.1 snapshot. Intent discovery adds common Kotlin tests (`IntentTest`), Python parity cases (`test_intent.py`), and a compiled-JS/CLI regression (`js/test/intent.test.mjs`). Run the existing full suite, building the JS engine before `npm test`. The planning model and protocol are documented in [INTENT-DISCOVERY.md](INTENT-DISCOVERY.md). Keep the new planner independent of the existing ranking and prompt goldens.

@@ -80,3 +80,7 @@ python3 -m unittest discover -s python/tests      # from the repository root
 
 Includes the Kotlin commonTest cases and golden parity against `tests/fixtures` (library ranking to 1e-9,
 SWOW paths, prompt text).
+
+## Intent discovery
+
+`plan_intent(axes, options, comparisons, events)` replays a task-local intent graph and returns a decision plan, evidence and ranked controlled comparisons. The `python -m otherwise intent` CLI accepts the same arrays in a JSON object on stdin. It is local, does not call a model or alter a baseline, and does not change ordinary analogy ranking. See [the row contract and example](../docs/INTENT-DISCOVERY.md).
