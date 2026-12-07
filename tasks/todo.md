@@ -57,3 +57,9 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - [x] `save-graphs.yml` + `ci/save_graphs.py` (3 tests): GitLab merge artifact to a draft PR under `derived/NAME`; job lookup and download checked against pipeline 3165287889
 - [ ] Run it for Common Crawl pipeline 3165287889 (artifact expires 2026-12-14) after this merges
 - [ ] Rerun the science Wayback pipeline after the diagnostics PR (#39) merges
+
+## Empty Wayback sources (Az, 2026-12-07)
+- [x] Science rerun 3165467885: 109 documents; about 20 sources returned no captures (large domains).
+- [x] `cdx_probe.py` + tests + README section.
+- [ ] After merge: run the probe on GitLab, read the variants, fix the collector's queries for large domains.
+- [ ] Save graphs: workflow dispatched for pipeline 3165467885 as `wayback-science-2026-12`.
