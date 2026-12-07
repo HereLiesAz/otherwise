@@ -24,6 +24,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 from archive_collect import HERE, STOP, collect
 from corpus_graph import write_graph
 from topic_crawl import MAX_BYTES, Page, canonical
+from translate_en import PINS, Translator, Unavailable
 
 AGENT = "OtherwiseResearch/1.0"
 CDX = "https://web.archive.org/cdx/search/cdx"
@@ -120,7 +121,7 @@ def capture_date(timestamp):
         tzinfo=datetime.timezone.utc).isoformat()
 
 
-def captures(registry, topic, query, fetch, per_source, failures, limit=500, start=None, end=None, stats=None):
+def captures(registry, topic, query, fetch, per_source, failures, limit=500, start=None, end=None, stats=None, translator=None):
     """Yield (headers, text) records in the archive collector's schema; `stats` counts each stage for diagnosis."""
     stats = {} if stats is None else stats
     count = lambda key, n=1: stats.__setitem__(key, stats.get(key, 0) + n)
@@ -146,13 +147,29 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
                 continue
             page = Page()
             page.feed(body)
+            text, origin = page.text, ""
             if page.language.lower().split("-")[0] != "en":
-                count("skipped_not_english")
-                continue
+                # Missing or foreign lang metadata is never trusted: detect from the text, then translate.
+                if translator is None:
+                    count("skipped_not_english")
+                    continue
+                try:
+                    detected = translator.detect(text)
+                    if detected == "en":
+                        count("detected_english")
+                    else:
+                        text, origin = translator.translate(text, detected), ":translated-" + detected
+                        count("translated")
+                except Unavailable:
+                    count("skipped_untranslatable")
+                    continue
+                except (OSError, ValueError, RuntimeError) as exc:
+                    failures.append({"url": row["original"], "timestamp": row["timestamp"], "error": "translation: " + str(exc)})
+                    continue
             count("pages_yielded")
             yield {"warc-target-uri": canonical(row["original"]), "warc-date": capture_date(row["timestamp"]),
                    "warc-identified-content-language": "eng",
-                   "warc-record-id": f"wayback:{row['timestamp']}:{row['digest']}"}, page.text
+                   "warc-record-id": f"wayback:{row['timestamp']}:{row['digest']}{origin}"}, text
 
 
 def main():
@@ -165,6 +182,7 @@ def main():
     p.add_argument("--to", dest="end", help="CDX upper bound, YYYY[MMDD]")
     p.add_argument("--delay", type=float, default=2.0)
     p.add_argument("--cdx-limit", type=int, default=500, help="CDX rows fetched per source before sampling (default 500, max 10000)")
+    p.add_argument("--no-translate", action="store_true", help="drop pages not tagged English instead of translating them")
     args = p.parse_args()
     if not 1 <= args.per_source <= 1000:
         p.error("per-source must be between 1 and 1000")
@@ -183,16 +201,23 @@ def main():
     failures = []
     client = Archive(args.delay)
     stats = {}
+    translator = None if args.no_translate else Translator()
     records = captures(registry, args.topic, lambda u: client.get(u)[1], client.get,
-                       args.per_source, failures, limit=args.cdx_limit, start=args.start, end=args.end, stats=stats)
+                       args.per_source, failures, limit=args.cdx_limit, start=args.start, end=args.end, stats=stats,
+                       translator=translator)
 
     def documents():
         for doc in collect(records, selected, args.per_source):
             doc["acquisition"] = "wayback"
             yield doc
 
-    count = write_graph(documents(), args.output, STOP)["documents"]
-    manifest.update(status="complete" if count and not failures else "partial", documents=count, failures=failures, stages=stats)
+    try:
+        count = write_graph(documents(), args.output, STOP)["documents"]
+    finally:
+        if translator:
+            translator.close()
+    manifest.update(status="complete" if count and not failures else "partial", documents=count, failures=failures, stages=stats,
+                    translation={"engine": "argos/ctranslate2", "pins": list(PINS), "models": translator.used} if translator else None)
     path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     print(f"wayback: {len(selected)} registered sources, stages {stats}, documents {count}, failures {len(failures)}", file=sys.stderr)
     for failure in failures[:10]:

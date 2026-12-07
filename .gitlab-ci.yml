@@ -1,0 +1,61 @@
+# Research acquisition on GitLab CI. Tests run on every push and merge request; acquisition runs only
+# when a person starts a pipeline (Build > Pipelines > New pipeline, or the pipelines API) with SCRIPT set (or BUILD_GRAPHS=true to regenerate the graphs and vectors).
+# The script comes from this repository at the pipeline's commit, so it is pinned by that SHA. ci/run_acquisition.py
+# runs it without a shell, with a scrubbed environment (no CI_JOB_TOKEN or other variables) and a hard timeout, and
+# fails the run unless the output holds only .tsv, .json and .jsonl files up to 50 MiB. Output is a 7-day artifact:
+# it is never committed or published automatically. Review source rights before moving derived evidence anywhere.
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api"
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+default:
+  image: python:3.12-slim
+
+variables:
+  SCRIPT:
+    value: ""
+    description: "Python script under research/ to run, e.g. research/corpora/wayback_collect.py"
+  ARGUMENTS_JSON:
+    value: "[]"
+    description: 'JSON array of string arguments; --output is added by the runner, e.g. ["science","--per-source","10"]'
+  TIMEOUT_MINUTES:
+    value: "30"
+    description: "Hard timeout for the script, 1-180"
+  BUILD_GRAPHS:
+    value: "false"
+    description: "Set to true to regenerate the title-corpus graphs and vectors, plus the pinned STM full-text graphs"
+
+test:
+  stage: test
+  rules:
+    - if: $CI_PIPELINE_SOURCE != "web" && $CI_PIPELINE_SOURCE != "api"
+  script:
+    - python3 -m unittest discover -s ci -p 'test_*.py'
+    - python3 -m unittest discover -s research/corpora -p 'test_*.py'
+
+acquire:
+  stage: build
+  timeout: 3h
+  rules:
+    - if: ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $SCRIPT != ""
+  script:
+    - python3 -I ci/run_acquisition.py --root . --script "$SCRIPT" --prefix research/ --arguments-json "$ARGUMENTS_JSON" --timeout-minutes "$TIMEOUT_MINUTES" --output "$CI_PROJECT_DIR/acquisition-output"
+  artifacts:
+    paths:
+      - acquisition-output/
+    expire_in: 7 days
+
+graphs:
+  stage: build
+  timeout: 3h
+  rules:
+    - if: ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $BUILD_GRAPHS == "true"
+  script:
+    - python3 -I ci/run_acquisition.py --root . --script research/corpora/build_derived.py --prefix research/ --arguments-json '["--stm"]' --timeout-minutes 120 --output "$CI_PROJECT_DIR/graphs-output"
+  artifacts:
+    paths:
+      - graphs-output/
+    expire_in: 7 days
