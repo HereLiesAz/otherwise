@@ -66,3 +66,7 @@ See [SOURCES.md](SOURCES.md). These corpora live under `research/`, not bundled 
 ## Secondary evidence lookup
 
 Run `python3 research/corpora/query_secondary.py resonance feedback` alongside the ordinary engine rank command. It searches the observed shared-term index for exact normalized phrases, returns separate field groups with original frequency evidence, and caps results per field. It never modifies primary ranks or asserts a mechanism. This is an initial independent research query, not yet automatic runtime integration; title evidence remains distinct from taxonomy and full-text evidence. The noncommercial research restrictions above still apply.
+
+## Additional science journal collections
+
+`scienceverse-titles.tsv` contains DOI-deduplicated bibliographic titles from the pinned [scienceverse/papers](https://github.com/scienceverse/papers/tree/16a68d13502d0127533b429e1935dc8ce7b4acbd) collection. `scienceverse-provenance.tsv` preserves per-record publication year and upstream licence label; `scienceverse-hierarchy.tsv` maps journal collections to fields and subfields, and `scienceverse-manifest.json` records source blob IDs and counts. Journal scope is not an article-level classification. Only titles are included; use DOI records for attribution and verify article-specific rights before obtaining full text. These collections are not yet included in the existing cross-field index; do not interpret the old index as covering them.

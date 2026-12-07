@@ -1,0 +1,11 @@
+domain_id	sector	field	subfield	record_kind
+scienceverse_bmcmed	science	medicine	general_medicine	research_title
+scienceverse_plosmed	science	medicine	clinical_medicine	research_title
+scienceverse_bmcoral	science	medicine	oral_health	research_title
+scienceverse_ijos	science	medicine	oral_science	research_title
+scienceverse_plosbio	science	biology	general_biology	research_title
+scienceverse_ece3	science	biology	ecology_and_evolution	research_title
+scienceverse_joc	science	psychology	cognition	research_title
+scienceverse_iperc	science	psychology	perception	research_title
+scienceverse_scan	science	neuroscience	social_and_affective	research_title
+scienceverse_jssm	science	medicine	sports_medicine	research_title
