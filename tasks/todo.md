@@ -15,3 +15,13 @@
 - [ ] Confirm VerbNet license; Infinite Prompts consuming otherwise (separate plan)
 
 - [ ] Validate the intent-discovery hypothesis with controlled human comparisons; calibrate or replace the provisional experiment-selection model, and design schema evolution and cross-task preference transfer (docs/INTENT-DISCOVERY.md).
+
+## Research corpus follow-through (2026-12-07)
+
+- [x] Materialize graphs and sparse vectors for business, creative, music, materials, crossbee and scienceverse titles (research/corpora/derived)
+- [x] Stream the 110 pinned STM full-text articles into derived/stm (stm_fulltext.py) and delete research/corpora/stm-fulltext
+- [x] Wayback ingestion (wayback_collect.py, offline tests)
+- [x] Secondary graph retrieval in the Python engine (otherwise.secondary, `secondary` command, `rank --secondary --secondary-json`)
+- [ ] Merge HereLiesAz/workflows#266, then dispatch research-corpus-acquisition for a first live Wayback run (archive.org is unreachable from the build container)
+- [ ] Secondary retrieval in the JS and Kotlin engines (Python only for now)
+- [ ] raw STM text remains in git history before this change; rewriting history is Az's call

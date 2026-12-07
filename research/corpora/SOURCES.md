@@ -48,4 +48,4 @@ Prioritize reliable source-specific classifications over author-created links. C
 | Source | Coverage | Status |
 |---|---|---|
 | [Common Crawl](https://commoncrawl.org/get-started) | WET plaintext web snapshots | Local streaming collector added; live acquisition pending. Archive availability is not a content licence. |
-| [Wayback CDX](https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server) | Targeted historical captures | Candidate; replay acquisition pending, respect exclusions and access limits. |
+| [Wayback CDX](https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server) | Targeted historical captures | Ingestion implemented (`wayback_collect.py`, graph-only output); no live run yet. Respect exclusions and access limits. |

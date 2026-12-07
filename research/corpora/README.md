@@ -65,7 +65,17 @@ See [SOURCES.md](SOURCES.md). These corpora live under `research/`, not bundled 
 
 ## Secondary evidence lookup
 
-Run `python3 research/corpora/query_secondary.py resonance feedback` alongside the ordinary engine rank command. It searches the observed shared-term index for exact normalized phrases, returns separate field groups with original frequency evidence, and caps results per field. It never modifies primary ranks or asserts a mechanism. This is an initial independent research query, not yet automatic runtime integration; title evidence remains distinct from taxonomy and full-text evidence. The noncommercial research restrictions above still apply.
+Run `python3 research/corpora/query_secondary.py resonance feedback` for the shared-term index (exact normalized phrases, separate field groups, original frequency evidence, per-field cap). It never modifies primary ranks or asserts a mechanism.
+
+The Python engine reads the materialized graphs directly and still leaves primary ranks alone:
+
+~~~sh
+python3 -m otherwise secondary research/corpora/derived "quantum" --limit 3
+python3 -m otherwise secondary research/corpora/derived "wave" "echo" --bridge
+python3 -m otherwise rank --library --anchors surge_then_lull --secondary research/corpora/derived --secondary-json evidence.json
+~~~
+
+With `--secondary`, stdout is byte-identical to a run without it; per-pair evidence (observed document frequency, strongest context terms, most similar terms, and context shared by the two ends of a pair) goes only to the JSON file. Evidence is grouped by field, each source in its own context space, with `record_kind` (title or full text) kept visible, and every field gets the same quota whatever its size. The graphs are not bundled with any package; the directory must be supplied explicitly, and the noncommercial research restrictions above still apply. The JavaScript and Kotlin engines do not read these graphs.
 
 ## Additional science journal collections
 
@@ -79,7 +89,27 @@ Run `python3 research/corpora/query_secondary.py resonance feedback` alongside t
 python3 research/corpora/archive_collect.py /path/to/capture.warc.wet.gz --output /path/to/new-archive-corpus
 ~~~
 
-The output directory contains full text with capture provenance, a registry digest, an acquisition manifest and an independent cross-field term index. Exact normalized duplicate text is counted once; near duplicates and URL-history consolidation are not yet implemented. Source quotas and site/subfield averaging limit size bias. The current collector requires English language metadata and does not extract HTML or remove boilerplate beyond the WET conversion. Keep output outside version control: archived material is not automatically licensed for redistribution. Review source rights before publishing either text or derived evidence. No live crawl has been acquired yet. Targeted Wayback replay and automated snapshot discovery remain outstanding.
+The output directory contains full text with capture provenance, a registry digest, an acquisition manifest and an independent cross-field term index. Exact normalized duplicate text is counted once; near duplicates and URL-history consolidation are not yet implemented. Source quotas and site/subfield averaging limit size bias. The current collector requires English language metadata and does not extract HTML or remove boilerplate beyond the WET conversion. Keep output outside version control: archived material is not automatically licensed for redistribution. Review source rights before publishing either text or derived evidence. Targeted Wayback replay is implemented in `wayback_collect.py` (see below). No live Common Crawl run has been acquired yet.
+
+## Wayback acquisition
+
+`wayback_collect.py` discovers captures for a registered sector, field or subfield through the Internet Archive CDX server (successful HTML only, one row per content digest), samples them evenly across capture years, replays each unmodified (`id_`), extracts visible English text and streams it through the archive collector into `corpus_graph.write_graph`. No page text is written.
+
+~~~sh
+python3 research/corpora/wayback_collect.py physics --per-source 20 --from 2005 --output /path/to/wayback-graph
+~~~
+
+Requests are rate limited (at least one second) and honor `Retry-After`; redirects are followed only inside `web.archive.org/web/`. Blocked or excluded captures are recorded as failures in `manifest.json` and not retried another way. Replay does not consult the original site's robots.txt, so keep the registry to sources whose rights you have reviewed. The module is covered by offline tests; a live run was not possible from the build container (archive.org refused the connection), so run it through the central acquisition workflow below.
+
+## Central acquisition workflow
+
+Acquisition runs on a network-enabled runner through `research-corpus-acquisition.yml` in HereLiesAz/workflows (submitted in pull request 266; it must be merged to the default branch before it can be dispatched). Example:
+
+~~~sh
+gh workflow run research-corpus-acquisition.yml --repo HereLiesAz/workflows -f target_repository=HereLiesAz/otherwise -f target_repository_id=ID -f target_sha=SHA -f script=research/corpora/wayback_collect.py -f arguments_json='["physics","--per-source","20"]'
+~~~
+
+The workflow supplies `--output`, runs without a shell or tokens, and uploads only `.tsv`, `.json` and `.jsonl` files as a seven-day artifact.
 
 ## Topic-focused live acquisition
 
@@ -87,6 +117,10 @@ Run `python3 research/corpora/topic_crawl.py physics --keyword quantum --budget 
 
 ## Graph-only acquisition and corpus conversion
 
-Live and WET acquisition now pass each accepted document directly to `corpus_graph.write_graph`; no new raw-text file is written. Outputs are per-field nodes, local-context edges, sparse L2-normalized positive-PMI context vectors, document provenance and graph manifest. These are distributional context vectors, not neural embeddings; no causal relationship is asserted. Site/subfield rates are averaged independently. The graph-only outputs supersede the older text-output descriptions above. Existing raw STM samples are historical input and have not yet been removed.
+Live and WET acquisition now pass each accepted document directly to `corpus_graph.write_graph`; no new raw-text file is written. Outputs are per-field nodes, local-context edges, sparse L2-normalized positive-PMI context vectors, document provenance and graph manifest. These are distributional context vectors, not neural embeddings; no causal relationship is asserted. Site/subfield rates are averaged independently. The graph-only outputs supersede the older text-output descriptions above. The raw STM samples have been removed: `stm_fulltext.py` re-fetches the 110 pinned articles and streams them into `derived/stm`, keeping no text.
 
-Convert each existing title collection independently with `python3 research/corpora/corpus_graph.py research/corpora/arxiv-titles.tsv --hierarchy research/corpora/domain-hierarchy.tsv --output /path/to/arxiv-graph`. Use `scienceverse-hierarchy.tsv` for Scienceverse titles. For STM JSONL use the same command with `research/corpora/stm-fulltext/*.jsonl` and no hierarchy flag. Taxonomy keywords are not document frequencies and must not be silently mixed into title graphs. No primary graph changes; each output field has its own context space. The conversion commands are not yet run on all existing datasets.
+Convert each existing title collection independently with `python3 research/corpora/corpus_graph.py research/corpora/arxiv-titles.tsv --hierarchy research/corpora/domain-hierarchy.tsv --output /path/to/arxiv-graph`. Use `scienceverse-hierarchy.tsv` for Scienceverse titles. Taxonomy keywords are not document frequencies and must not be silently mixed into title graphs. No primary graph changes; each output field has its own context space.
+
+All existing collections are materialized under `derived/`: `arxiv`, `film`, `business`, `creative`, `music`, `materials`, `crossbee`, `scienceverse` (titles) and `stm` (full text, 110 articles, 11 per discipline). Each directory holds `graph-manifest.json`, `provenance.jsonl` and one directory per field with `nodes.tsv`, `edges.tsv` and `vectors.jsonl`. Exact duplicate titles are collapsed, so counts can be a little below the title files. `crossbee` (a benchmark topic, not a field) and `creative--archives_and_libraries` (catalogue records) are kept for inspection but excluded from retrieval, as they are from the field-balanced index. The same field can appear in several collections (for example `science--medicine` from both Scienceverse titles and STM full text); those are separate context spaces and are never merged or compared by coordinate.
+
+Regenerate the full-text graphs with `python3 research/corpora/stm_fulltext.py --output /path/to/stm-graph`. Upstream is pinned by commit and its README states the articles are CC BY.

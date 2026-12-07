@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Targeted Wayback Machine ingestion into graph-only research corpora.
+
+Captures are discovered with the Internet Archive CDX server for registered
+source scopes, sampled evenly across capture years, replayed unmodified (``id_``)
+and passed through the archive collector into ``corpus_graph.write_graph``.
+No page text is written. Archive availability is not a content licence; review
+rights before redistributing derived evidence. Blocked or excluded captures are
+recorded as failures and are never retried by another route.
+"""
+import argparse
+import csv
+import datetime
+import hashlib
+import json
+import time
+from collections import defaultdict
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote, urlencode, urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+from archive_collect import HERE, STOP, collect
+from corpus_graph import write_graph
+from topic_crawl import MAX_BYTES, Page, canonical
+
+AGENT = "OtherwiseResearch/1.0"
+CDX = "https://web.archive.org/cdx/search/cdx"
+REPLAY = "https://web.archive.org/web/"
+
+
+class ArchiveRedirect(HTTPRedirectHandler):
+    """Follow only the archive's own nearest-capture redirects."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        u = urlsplit(newurl)
+        if u.scheme == "https" and u.hostname == "web.archive.org" and u.path.startswith("/web/"):
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
+        return None
+
+
+class Archive:
+    """Rate-limited Wayback client; honors Retry-After on throttling."""
+
+    def __init__(self, delay=2.0):
+        self.delay = max(1.0, delay)
+        self.last = 0.0
+        self.opener = build_opener(ArchiveRedirect())
+
+    def get(self, url, retries=2):
+        for attempt in range(retries + 1):
+            time.sleep(max(0, self.delay - (time.monotonic() - self.last)))
+            self.last = time.monotonic()
+            try:
+                with self.opener.open(Request(url, headers={"User-Agent": AGENT}), timeout=60) as r:
+                    body = r.read(MAX_BYTES + 1)
+                    if len(body) > MAX_BYTES:
+                        raise ValueError("response exceeds size limit")
+                    return r.headers.get_content_type(), body.decode(r.headers.get_content_charset() or "utf-8", errors="replace")
+            except HTTPError as exc:
+                if exc.code in (429, 503) and attempt < retries:
+                    self.last = time.monotonic() + float(exc.headers.get("Retry-After", 30) or 30)
+                    continue
+                raise
+        raise ValueError("retries exhausted")
+
+
+def cdx_url(source, limit, start=None, end=None):
+    """CDX query for one registered scope: successful HTML only, one row per content digest."""
+    params = [("url", source["host"] + source["path"]), ("matchType", "prefix"), ("output", "json"),
+              ("fl", "timestamp,original,mimetype,statuscode,digest"),
+              ("filter", "statuscode:200"), ("filter", "mimetype:text/html"),
+              ("collapse", "digest"), ("limit", str(limit))]
+    if start:
+        params.append(("from", start))
+    if end:
+        params.append(("to", end))
+    return CDX + "?" + urlencode(params)
+
+
+def parse_cdx(body):
+    rows = json.loads(body) if body.strip() else []
+    return [dict(zip(rows[0], r)) for r in rows[1:]] if rows else []
+
+
+def sample_captures(rows, per_source):
+    """One capture per original URL, taken evenly across years, deterministic order."""
+    by_year = defaultdict(list)
+    seen = set()
+    for row in sorted(rows, key=lambda r: (r["timestamp"], r["original"])):
+        url = canonical(row["original"])
+        if url and url not in seen:
+            seen.add(url)
+            by_year[row["timestamp"][:4]].append(row)
+    picked = []
+    queues = [by_year[y] for y in sorted(by_year)]
+    while queues and len(picked) < per_source:
+        for q in list(queues):
+            if len(picked) >= per_source:
+                break
+            picked.append(q.pop(0))
+            if not q:
+                queues.remove(q)
+    return picked
+
+
+def replay_url(row):
+    return f"{REPLAY}{quote(row['timestamp'])}id_/{row['original']}"
+
+
+def capture_date(timestamp):
+    return datetime.datetime.strptime(timestamp[:14].ljust(14, "0"), "%Y%m%d%H%M%S").replace(
+        tzinfo=datetime.timezone.utc).isoformat()
+
+
+def captures(registry, topic, query, fetch, per_source, failures, limit=500, start=None, end=None):
+    """Yield (headers, text) records in the archive collector's schema."""
+    selected = [r for r in registry if topic in (r["sector"], r["field"], r["subfield"])]
+    if not selected:
+        raise ValueError("No registered sources for topic: " + topic)
+    for source in selected:
+        try:
+            rows = sample_captures(parse_cdx(query(cdx_url(source, limit, start, end))), per_source)
+        except (HTTPError, URLError, OSError, ValueError) as exc:
+            failures.append({"source": source["host"] + source["path"], "error": str(exc)})
+            continue
+        for row in rows:
+            try:
+                kind, body = fetch(replay_url(row))
+            except (HTTPError, URLError, OSError, ValueError) as exc:
+                failures.append({"url": row["original"], "timestamp": row["timestamp"], "error": str(exc)})
+                continue
+            if kind not in {"text/html", "application/xhtml+xml"}:
+                continue
+            page = Page()
+            page.feed(body)
+            if page.language.lower().split("-")[0] != "en":
+                continue
+            yield {"warc-target-uri": canonical(row["original"]), "warc-date": capture_date(row["timestamp"]),
+                   "warc-identified-content-language": "eng",
+                   "warc-record-id": f"wayback:{row['timestamp']}:{row['digest']}"}, page.text
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("topic", help="Registered sector, field or subfield")
+    p.add_argument("--registry", type=Path, default=HERE / "archive-sources.tsv")
+    p.add_argument("--output", type=Path, required=True)
+    p.add_argument("--per-source", type=int, default=20, help="Captures replayed per registered source")
+    p.add_argument("--from", dest="start", help="CDX lower bound, YYYY[MMDD]")
+    p.add_argument("--to", dest="end", help="CDX upper bound, YYYY[MMDD]")
+    p.add_argument("--delay", type=float, default=2.0)
+    args = p.parse_args()
+    if not 1 <= args.per_source <= 1000:
+        p.error("per-source must be between 1 and 1000")
+    with args.registry.open(encoding="utf-8", newline="") as f:
+        registry = list(csv.DictReader(f, delimiter="\t"))
+    selected = [r for r in registry if args.topic in (r["sector"], r["field"], r["subfield"])]
+    args.output.mkdir(parents=True, exist_ok=False)
+    manifest = {"status": "incomplete", "topic": args.topic, "per_source": args.per_source,
+                "from": args.start, "to": args.end,
+                "registry_sha256": hashlib.sha256(args.registry.read_bytes()).hexdigest(),
+                "record_kind": "wayback_web_text", "distribution": "local research only"}
+    path = args.output / "manifest.json"
+    path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    failures = []
+    client = Archive(args.delay)
+    records = captures(registry, args.topic, lambda u: client.get(u)[1], client.get,
+                       args.per_source, failures, start=args.start, end=args.end)
+
+    def documents():
+        for doc in collect(records, selected, args.per_source):
+            doc["acquisition"] = "wayback"
+            yield doc
+
+    count = write_graph(documents(), args.output, STOP)["documents"]
+    manifest.update(status="complete" if count and not failures else "partial", documents=count, failures=failures)
+    path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    if not count:
+        raise SystemExit("No eligible captures acquired")
+
+
+if __name__ == "__main__":
+    main()
