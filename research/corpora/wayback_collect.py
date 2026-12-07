@@ -63,6 +63,10 @@ class Archive:
                     self.last = time.monotonic() + float(exc.headers.get("Retry-After", 30) or 30)
                     continue
                 raise
+            except (URLError, TimeoutError):
+                if attempt < retries:
+                    continue
+                raise
         raise ValueError("retries exhausted")
 
 

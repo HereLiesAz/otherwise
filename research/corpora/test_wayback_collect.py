@@ -1,9 +1,9 @@
 import json
 import unittest
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 
 from archive_collect import collect
-from wayback_collect import ArchiveRedirect, captures, capture_date, cdx_url, parse_cdx, replay_url, sample_captures
+from wayback_collect import Archive, ArchiveRedirect, captures, capture_date, cdx_url, parse_cdx, replay_url, sample_captures
 
 SOURCE = dict(host="example.org", path="/science/", sector="science", field="physics",
               subfield="quantum", rights="review_required")
@@ -59,6 +59,22 @@ class WaybackTests(unittest.TestCase):
         self.assertEqual(stats, {"sources_queried": 1, "captures_selected": 2, "pages_yielded": 1})
         with self.assertRaises(ValueError):
             list(captures([SOURCE], "missing", lambda u: body, fetch, 5, []))
+
+
+    def test_transient_timeouts_are_retried_then_raised(self):
+        client = Archive(delay=1.0)
+        client.delay = 0
+        calls = []
+
+        class Opener:
+            def open(self, request, timeout):
+                calls.append(1)
+                raise URLError("timed out")
+
+        client.opener = Opener()
+        with self.assertRaises(URLError):
+            client.get("https://web.archive.org/x")
+        self.assertEqual(len(calls), 3)
 
 
 if __name__ == "__main__":
