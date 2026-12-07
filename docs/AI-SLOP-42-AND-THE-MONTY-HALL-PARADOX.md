@@ -1,4 +1,4 @@
-# otherwise: AI, Creativity and the Discovery of Intent
+# AI Slop: 42 and the Monty Hall Paradox
 
 **My hypothesis is that AI slop arises, in part, from AI mistaking dissatisfaction for direction. Successive revisions become increasingly specific without becoming more intentional. Convention supplies the missing intent. The solution is to help users discover what they want rather than assume it on their behalf.**
 
