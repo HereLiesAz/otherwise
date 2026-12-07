@@ -21,6 +21,7 @@
     "./engine": "./engine/index.mjs",
     "./selection": "./src/selection.mjs",
     "./feedback": "./src/feedback.mjs",
+    "./secondary": "./src/secondary.mjs",
     "./data": "./src/data.mjs"
   },
   "bin": {

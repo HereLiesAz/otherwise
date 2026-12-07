@@ -40,9 +40,14 @@ echo '{"rows":["signups\tPROBLEM_TENSION\tvolunteering\tsynchronization|bufferin
 npx otherwise rank --prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold"
 npx otherwise select pick --history h.json --ratings r.json < ranked.tsv
 npx otherwise swow path bundled surge_then_lull mast_seeding
+npx otherwise secondary research/corpora/derived wave echo --bridge
 ~~~
 
-`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Run `npx otherwise` for the command list.
+`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. `--secondary DIR --secondary-json FILE` (with optional `--secondary-limit N`) writes per-pair research evidence beside the ranks; stdout and ranks are unchanged. Run `npx otherwise` for the command list.
+
+## Secondary research evidence
+
+`otherwise secondary DIR TERM...` (and `SecondaryGraph` from `@hereliesaz/otherwise/secondary`) reads the graphs materialized by `research/corpora/corpus_graph.py` and reports, per field, a term's observed document frequency, strongest context terms and most similar terms; `--bridge` with two terms reports the context they share inside each field. Evidence is co-occurrence only: it never alters ranks, asserts no mechanism, caps every field at the same quota, and compares vectors only inside their own context space. Benchmark and archive-catalogue fields are excluded. The graphs carry noncommercial research terms and are not bundled; pass the directory explicitly. Behavior matches `python/otherwise/secondary.py`.
 
 ## Tests
 
