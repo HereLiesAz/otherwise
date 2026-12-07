@@ -93,6 +93,16 @@ python3 research/corpora/archive_collect.py /path/to/capture.warc.wet.gz --outpu
 
 The output directory contains full text with capture provenance, a registry digest, an acquisition manifest and an independent cross-field term index. Exact normalized duplicate text is counted once; near duplicates and URL-history consolidation are not yet implemented. Source quotas and site/subfield averaging limit size bias. The current collector requires English language metadata and does not extract HTML or remove boilerplate beyond the WET conversion. Keep output outside version control: archived material is not automatically licensed for redistribution. Review source rights before publishing either text or derived evidence. Targeted Wayback replay is implemented in `wayback_collect.py` (see below). No live Common Crawl run has been acquired yet.
 
+## Project Gutenberg acquisition
+
+`gutenberg_collect.py` reads the public Gutenberg catalog (`pg_catalog.csv`), classifies English texts by Library of Congress class into the registry's names (QA mathematics, QB and QC physics, QD chemistry, QE earth_science, QH426 genetics, other Q biology, T engineering, TT and TX diy, BC logic, B philosophy, P linguistics, J politics, HB and HC economics, M music), keeps a hash-ordered sample of `--quota` books per subfield, strips the licence header and footer, and streams the opening 400,000 characters of each through `corpus_graph`. No book text is written. Books outside those classes, such as literature, are skipped. A book with no plain-text edition is recorded as a failure.
+
+~~~
+python3 research/corpora/gutenberg_collect.py mathematics --quota 100 --output /path/to/gutenberg-graph
+~~~
+
+The topic is a sector, field or subfield. `--shard I/N` partitions books disjointly by hash, so `SCRIPT=research/corpora/gutenberg_collect.py` with `SHARDED=true` works in the pipeline and merges exactly like the other crawlers.
+
 ## Wayback acquisition
 
 `wayback_collect.py` discovers captures for a registered sector, field or subfield through the Internet Archive CDX server (successful HTML only, one row per content digest), samples them evenly across capture years, replays each unmodified (`id_`), extracts visible text, translates anything not tagged English, and streams it through the archive collector into `corpus_graph.write_graph`. No page text is written.
