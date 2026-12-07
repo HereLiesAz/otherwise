@@ -5,7 +5,11 @@
 # fails the run unless the output holds only .tsv, .json and .jsonl files up to 50 MiB. Output is a 7-day artifact:
 # it is never committed or published automatically. Review source rights before moving derived evidence anywhere.
 
+# A newer commit or pipeline never cancels a running crawl: no job is interruptible, and auto-cancel is off.
 workflow:
+  auto_cancel:
+    on_new_commit: none
+    on_job_failure: none
   rules:
     - if: $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api"
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
