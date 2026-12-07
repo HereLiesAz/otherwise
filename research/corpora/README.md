@@ -103,13 +103,11 @@ Requests are rate limited (at least one second) and honor `Retry-After`; redirec
 
 ## Central acquisition workflow
 
-Acquisition runs on a network-enabled runner through `research-corpus-acquisition.yml` in HereLiesAz/workflows (submitted in pull request 266; it must be merged to the default branch before it can be dispatched). Example:
+Acquisition runs on a network-enabled runner through `research-corpus-acquisition.yml`, already on the default branch of HereLiesAz/workflows. It accepts a public HereLiesAz repository and a 40-character commit SHA, runs the unit tests under `test_directory` (default `research/corpora`), then runs one Python script with a JSON array of string arguments, without a shell. It uploads nothing: raw text is never published, and the run summary only reports completion. Because no artifact is produced, a run verifies that acquisition succeeds but does not return the graphs; to keep output, the script must write it somewhere the workflow publishes, which is not yet the case. Example:
 
 ~~~sh
-gh workflow run research-corpus-acquisition.yml --repo HereLiesAz/workflows -f target_repository=HereLiesAz/otherwise -f target_repository_id=ID -f target_sha=SHA -f script=research/corpora/wayback_collect.py -f arguments_json='["physics","--per-source","20"]'
+gh workflow run research-corpus-acquisition.yml --repo HereLiesAz/workflows -f target_repository=HereLiesAz/otherwise -f target_sha=FULL_SHA -f script=research/corpora/wayback_collect.py -f arguments_json='["physics","--per-source","20","--output","acquisition-output"]'
 ~~~
-
-The workflow supplies `--output`, runs without a shell or tokens, and uploads only `.tsv`, `.json` and `.jsonl` files as a seven-day artifact.
 
 ## Topic-focused live acquisition
 
