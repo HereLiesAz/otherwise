@@ -22,6 +22,9 @@
 - [x] Stream the 110 pinned STM full-text articles into derived/stm (stm_fulltext.py) and delete research/corpora/stm-fulltext
 - [x] Wayback ingestion (wayback_collect.py, offline tests)
 - [x] Secondary graph retrieval in the Python engine (otherwise.secondary, `secondary` command, `rank --secondary --secondary-json`)
-- [ ] Merge HereLiesAz/workflows#266, then dispatch research-corpus-acquisition for a first live Wayback run (archive.org is unreachable from the build container)
-- [ ] Secondary retrieval in the JS and Kotlin engines (Python only for now)
+- [x] First live Wayback run through the central workflow (science sector: 2 documents; most pages lack lang metadata)
+- [x] Offline translation of untagged and non-English pages (translate_en.py, Argos via CTranslate2)
+- [x] Secondary retrieval in the JS engine
+- [ ] Secondary retrieval in the Kotlin engine
+- [ ] Move the crawler workflow out of HereLiesAz/workflows (destination TBD)
 - [ ] raw STM text remains in git history before this change; rewriting history is Az's call
