@@ -116,6 +116,9 @@ python3 research/corpora/patents_collect.py patents --route hupd --years 2016-20
 ~~~
 
 Work units (years, queries, files) are partitioned disjointly by `--shard I/N`, so the routes run in the pipeline like the other collectors.
+## Keeping a finished crawl
+
+GitLab artifacts expire after seven days. To keep a run, use Actions > Save GitLab graphs > Run workflow on GitHub with the GitLab pipeline id and a directory name (for example `commoncrawl-2026-12`). The workflow downloads the pipeline's `merge` job artifact (the GitLab project is public, so no login is needed to read it), checks it with `ci/save_graphs.py`, and opens a draft pull request adding it under `research/corpora/derived/NAME`. `save_graphs.py` accepts only per-field `nodes.tsv`, `edges.tsv` and `vectors.jsonl` plus `graph-manifest.json` and `provenance.jsonl`, refuses any other file, any file over 50 MiB and an existing destination, so source text cannot be committed. The evidence search finds new directories on its own, because it globs every `nodes.tsv` under `derived`. Runs started by the workflow do not start other workflows, so run a PR's checks by hand if you need them.
 
 ## Wayback acquisition
 
@@ -125,7 +128,7 @@ Work units (years, queries, files) are partitioned disjointly by `--shard I/N`, 
 python3 research/corpora/wayback_collect.py physics --per-source 20 --from 2005 --output /path/to/wayback-graph
 ~~~
 
-`--cdx-limit N` sets how many CDX rows per source are fetched before sampling (default 500, up to 10,000); `--per-source` then samples evenly across capture years. The registry (`archive-sources.tsv`) now lists 59 sources across science, creative and business; since only graphs and vectors are kept and no page text is stored, new sources are added without a rights gate. Refused or timed-out connections are retried four times with doubling backoff (5 s, 10 s, 20 s, 40 s).
+`--cdx-limit N` sets how many CDX rows per source are fetched before sampling (default 500, up to 10,000); `--per-source` then samples evenly across capture years. The registry (`archive-sources.tsv`) now lists 128 sources across science, creative, business, humanities (philosophy, logic, linguistics), society (politics, current_events) and invention (diy, hacking, startups, emerging_tech, foss, crowdfunding: where new ideas surface); since only graphs and vectors are kept and no page text is stored, new sources are added without a rights gate. Refused or timed-out connections are retried four times with doubling backoff (5 s, 10 s, 20 s, 40 s).
 
 Pages whose `lang` is missing or not `en` are never trusted: the language is detected from the text (`langdetect`) and, unless English, translated to English offline with the open Argos Translate models (`translate_en.py`, run directly through CTranslate2, no torch). Translated text feeds term counting only and is never stored; the record id gains a `:translated-XX` suffix. Dependencies are installed lazily and pinned into a temporary directory; models come from `argos-net.com` over HTTPS, at most four languages per run, and each model's SHA-256 is recorded under `translation` in `manifest.json`. Machine translation of small samples is noisy; treat translated-page evidence as lower quality than native English. `--no-translate` restores the old behavior (drop untagged pages). The first use of a language downloads a model of roughly 300 MB.
 
