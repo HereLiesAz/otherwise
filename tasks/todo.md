@@ -63,3 +63,8 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - [x] `cdx_probe.py` + tests + README section.
 - [ ] After merge: run the probe on GitLab, read the variants, fix the collector's queries for large domains.
 - [ ] Save graphs: workflow dispatched for pipeline 3165467885 as `wayback-science-2026-12`.
+
+### CDX probe result (2026-12-07, pipeline 3165783320)
+- The collector's own query returned 500 rows for cdc.gov, noaa.gov, usgs.gov, mayoclinic.org, medlineplus.gov, mathworld and hyperphysics, which had come back empty in the science run: the empties are transient (success with no rows under load), alongside 503, 502 and read timeouts. Only cs.libretexts.org is empty in every variant.
+- [x] Empty CDX answers are asked again (twice, 30 s apart) before a source is called empty; counted as `cdx_empty_retried`.
+- [ ] Rerun the science Wayback pipeline after merge; consider pruning cs.libretexts.org.

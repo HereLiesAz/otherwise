@@ -122,7 +122,8 @@ def capture_date(timestamp):
         tzinfo=datetime.timezone.utc).isoformat()
 
 
-def captures(registry, topic, query, fetch, per_source, failures, limit=500, start=None, end=None, stats=None, translator=None):
+def captures(registry, topic, query, fetch, per_source, failures, limit=500, start=None, end=None, stats=None, translator=None,
+             empty_retries=2, pause=0.0):
     """Yield (headers, text) records in the archive collector's schema; `stats` counts each stage for diagnosis."""
     stats = {} if stats is None else stats
     count = lambda key, n=1: stats.__setitem__(key, stats.get(key, 0) + n)
@@ -131,7 +132,14 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
         raise ValueError("No registered sources for topic: " + topic)
     for source in selected:
         try:
-            rows = sample_captures(parse_cdx(query(cdx_url(source, limit, start, end))), per_source)
+            # The CDX server answers an overloaded query with success and no rows (probe, 2026-12-07: the collector's own query
+            # returned 500 rows for hosts that came back empty in a run), so an empty answer is asked again before it is believed.
+            for attempt in range(empty_retries + 1):
+                rows = sample_captures(parse_cdx(query(cdx_url(source, limit, start, end))), per_source)
+                if rows or attempt == empty_retries:
+                    break
+                count("cdx_empty_retried")
+                time.sleep(pause)
         except (HTTPError, URLError, OSError, ValueError) as exc:
             failures.append({"source": source["host"] + source["path"], "error": str(exc)})
             continue
@@ -234,7 +242,7 @@ def main():
     translator = None if args.no_translate else Translator()
     records = iter(()) if not selected else captures(
         registry, args.topic, lambda u: client.get(u)[1], client.get, args.per_source, failures,
-        limit=args.cdx_limit, start=args.start, end=args.end, stats=stats, translator=translator)
+        limit=args.cdx_limit, start=args.start, end=args.end, stats=stats, translator=translator, pause=30.0)
 
     def documents():
         for doc in collect(records, selected, args.per_source):
