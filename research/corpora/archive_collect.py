@@ -161,18 +161,13 @@ def main():
                 with (gzip.GzipFile(fileobj=raw) if name.endswith(".gz") else io.BufferedReader(raw)) as stream:
                     yield from wet_records(stream)
 
-    with (args.output / "documents.jsonl").open("w", encoding="utf-8") as f:
-        count = 0
-        for doc in collect(records(), registry, args.quota):
-            f.write(json.dumps(doc, ensure_ascii=False) + "\n")
-            count += 1
-    with (args.output / "documents.jsonl").open(encoding="utf-8") as f, \
-         (args.output / "terms.tsv").open("w", encoding="utf-8", newline="") as out:
-        writer = csv.DictWriter(out, fieldnames=["term", "field_rates", "qualifying_domain_df_over_size"], delimiter="\t")
-        writer.writeheader()
-        writer.writerows(index_documents(json.loads(line) for line in f))
-    manifest.update(status="complete", documents=count)
+    from corpus_graph import write_graph
+    result = write_graph(collect(records(), registry, args.quota), args.output, STOP)
+    count = result["documents"]
+    manifest.update(status="complete" if count else "empty", documents=count)
     path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    if not count:
+        raise SystemExit("No eligible documents acquired")
 
 
 if __name__ == "__main__":

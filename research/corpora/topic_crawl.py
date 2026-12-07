@@ -19,7 +19,8 @@ from urllib.request import Request, HTTPRedirectHandler, build_opener
 from urllib.robotparser import RobotFileParser
 from urllib.error import HTTPError, URLError
 
-from archive_collect import HERE, classify, collect, index_documents, terms
+from archive_collect import HERE, STOP, classify, collect, terms
+from corpus_graph import write_graph
 
 AGENT = "OtherwiseResearch"
 MAX_BYTES = 2 * 1024 * 1024
@@ -196,16 +197,12 @@ def main():
     count = 0
     records = crawl(registry, args.topic, Fetcher().page, args.budget, args.depth, args.keyword, failures)
     selected = [r for r in registry if args.topic in (r["sector"], r["field"], r["subfield"])]
-    with (args.output / "documents.jsonl").open("w", encoding="utf-8") as f:
+    def documents():
         for doc in collect(records, selected, args.quota):
             doc["acquisition"] = "live_web"
-            f.write(json.dumps(doc, ensure_ascii=False) + "\n")
-            count += 1
-    with (args.output / "documents.jsonl").open(encoding="utf-8") as f, \
-         (args.output / "terms.tsv").open("w", encoding="utf-8", newline="") as out:
-        writer = csv.DictWriter(out, fieldnames=["term", "field_rates", "qualifying_domain_df_over_size"], delimiter="\t")
-        writer.writeheader()
-        writer.writerows(index_documents(json.loads(line) for line in f))
+            yield doc
+
+    count = write_graph(documents(), args.output, STOP)["documents"]
     manifest.update(status="complete" if count and not failures else "partial", documents=count, failures=failures)
     path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     if not count:
