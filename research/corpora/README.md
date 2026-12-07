@@ -103,6 +103,20 @@ python3 research/corpora/gutenberg_collect.py mathematics --quota 100 --output /
 
 The topic is a sector, field or subfield. `--shard I/N` partitions books disjointly by hash, so `SCRIPT=research/corpora/gutenberg_collect.py` with `SHARDED=true` works in the pipeline and merges exactly like the other crawlers.
 
+## Patent acquisition
+
+`patents_collect.py` reads patent text by three independent routes, all into `invention/patents`, with the CPC section letter as the subfield (for example `cpc_g_physics_and_computing`). Only counts, graphs, vectors and per-patent provenance are written.
+
+- `--route hupd`: the Harvard USPTO Patent Dataset on Hugging Face, applications filed 2004 to 2018. Keyless. Each year is one archive of several gigabytes, but only the first `--quota` records are read before the stream is closed. Live-checked.
+- `--route google`: Google Patents public search for `--query` terms (repeatable). Recent patents, keyless, but an undocumented endpoint: it answered 503 for some pages in a live check, and each such page is recorded as a failure. Use a larger `--delay` for bigger runs.
+- `--route odp`: the USPTO Open Data Portal bulk full-text product (`--product`, default `PTGRXML`; the newest `--files` files). Needs a free key in the `USPTO_ODP_API_KEY` environment variable (a GitLab CI variable on the runners); without one it stops with a message. Written against the published product listing and covered by mocked tests only, not yet run against the live service.
+
+~~~
+python3 research/corpora/patents_collect.py patents --route hupd --years 2016-2018 --quota 200 --output /path/to/patent-graph
+~~~
+
+Work units (years, queries, files) are partitioned disjointly by `--shard I/N`, so the routes run in the pipeline like the other collectors.
+
 ## Wayback acquisition
 
 `wayback_collect.py` discovers captures for a registered sector, field or subfield through the Internet Archive CDX server (successful HTML only, one row per content digest), samples them evenly across capture years, replays each unmodified (`id_`), extracts visible text, translates anything not tagged English, and streams it through the archive collector into `corpus_graph.write_graph`. No page text is written.

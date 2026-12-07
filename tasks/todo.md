@@ -49,5 +49,5 @@ Az: the engine must return pertinent results; `--secondary` should be unnecessar
 Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExchange DIY, RSS.
 
 - [x] Project Gutenberg adapter (`gutenberg_collect.py`, 6 offline tests, live-checked on mathematics)
-- [ ] USPTO: PatentsView moved to the USPTO Open Data Portal (needs a free API key); HUPD on Hugging Face is keyless but covers 2004 to 2018. Awaiting Az's choice.
+- [x] Patents (`patents_collect.py`): HUPD and Google Patents live-checked; USPTO Open Data Portal route mocked only. Needs Az: a free USPTO ODP key as a GitLab CI variable `USPTO_ODP_API_KEY`, then a live check
 - [ ] Kickstarter (Web Robots dumps), Hacker News (Algolia), Reddit (Arctic Shift, unverified from runners), StackExchange DIY dumps, RSS feeds
