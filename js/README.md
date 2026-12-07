@@ -46,6 +46,10 @@ npx otherwise swow path bundled surge_then_lull mast_seeding
 
 ## Tests
 
-`npm test` runs the selection and feedback unit tests; `node test/cli.test.mjs` runs the CLI regression. The engine must be built first (`node ../scripts/build-engine.mjs`, which `prepack` does).
+`npm test` runs selection, feedback and compiled intent/CLI regression tests; `node test/cli.test.mjs` runs the CLI regression. The engine must be built first (`node ../scripts/build-engine.mjs`, which `prepack` does).
 
 License: MIT (code). Data licenses: see the data packages and the repository NOTICE.md.
+
+## Intent discovery
+
+`intentPlan(axes, options, comparisons, events)` replays a task-local intent graph and returns a decision plan, evidence and ranked controlled comparisons. The `otherwise intent` CLI accepts the same arrays in a JSON object on stdin. It is local, does not call a model or alter a baseline, and does not change ordinary analogy ranking. See [the row contract and example](../docs/INTENT-DISCOVERY.md).

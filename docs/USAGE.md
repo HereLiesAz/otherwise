@@ -135,3 +135,7 @@ Details, including bundled data on the JVM: [kotlin/README.md](../kotlin/README.
 - Among near-ties, prefer the higher `swow_cost`: a real mechanism between associatively distant concepts is the point.
 - Word association measures lay semantic distance, not whether a mechanism is real.
 - An empty `cosine` means unknown, not zero.
+
+## Discover intent before revising
+
+For vague dissatisfaction, preserve the baseline and prepare verified contrasts. Use `otherwise intent` (JS or Python) with JSON arrays `axes`, `options`, `comparisons`, `events` on stdin. The engine returns a plan and ranks the experiments; it does not generate or accept replacements. The [intent contract and worked example](INTENT-DISCOVERY.md) describe what each response means and how to preserve prior evidence. Explicit revisions can use the same planner without invoking concept ranking. The ordinary rank, select and prompt commands remain unchanged.

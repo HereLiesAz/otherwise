@@ -13,3 +13,5 @@
 - [ ] Publish (needs Az's go-ahead and accounts, docs/PUBLISHING.md)
 - [ ] Python parity for the JS CLI's select/swow subcommands (not ported)
 - [ ] Confirm VerbNet license; Infinite Prompts consuming otherwise (separate plan)
+
+- [ ] Validate the intent-discovery hypothesis with controlled human comparisons; calibrate or replace the provisional experiment-selection model, and design schema evolution and cross-task preference transfer (docs/INTENT-DISCOVERY.md).

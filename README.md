@@ -2,7 +2,7 @@
 
 **Make AI fight the slop for you.**
 
-Slop is the first, most average idea. otherwise finds the unexpected connection between a problem and a distant domain, and says why it might hold.
+AI can mistake dissatisfaction for direction, making increasingly specific decisions without knowing what the user wants. otherwise finds unexpected connections and helps discover which possibilities serve the user's intent. See [AI, Creativity and the Discovery of Intent](docs/AI-SLOP-AND-INTENT.md).
 
 You give it a tension ("signups spike, then stall"). It ranks candidate vehicles from other fields ("mast seeding", "option expiry") by how much structure they share with it and how far apart they sit, then builds a provider-neutral prompt that asks a model to turn the pair into a solution, a reframe, a story premise or an image premise. It runs locally, calls no network service and no model, and is deterministic.
 
@@ -70,6 +70,10 @@ The JS CLI is the same: `npx otherwise rank ...`, `npx otherwise rank --prompt .
 
 The full account, with the formulas, is in [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
 
+## Discovering intent
+
+The optional intent planner keeps the original, separates explicit direction from dissatisfaction, and ranks controlled comparisons by what the user's response could teach us. Preferences remain contextual and revisable; only explicit acceptance changes the baseline. Run `otherwise intent` with a session JSON object, or use `Intent.plan`, `intentPlan`, or `plan_intent`. See [the blueprint and row contract](docs/INTENT-DISCOVERY.md). The ordinary ranking and synthesis APIs remain unchanged.
+
 ## Data and licenses
 
 The engine code is MIT. Data keeps its own terms. Read [NOTICE.md](NOTICE.md) and [docs/DATASETS.md](docs/DATASETS.md) before redistributing.
@@ -89,7 +93,7 @@ LICENSES/        license texts for the data
 tests/fixtures/  golden outputs shared by Kotlin, JS and Python
 scripts/         builds: engine, skill, data packages, dataset regeneration, publishing
 dist/            generated skill and .azp, committed by CI on every push to main
-docs/            HOW-IT-WORKS, USAGE, DEVELOPMENT, DATASETS, WORD-VECTORS, SYNC, PUBLISHING, AZP
+docs/            HOW-IT-WORKS, USAGE, DEVELOPMENT, DATASETS, WORD-VECTORS, SYNC, PUBLISHING, AZP, AI-SLOP-AND-INTENT, INTENT-DISCOVERY
 ~~~
 
 ## Develop

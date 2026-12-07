@@ -35,3 +35,7 @@ Tests: `scripts/kotlin-check.sh` from the repository root (JVM tests including p
 `WordVectors.parse(OtherwiseData.text("swow/word-vectors.tsv"))` reads the SWOW-derived word vectors; `wordVectorRows` turns them into `ConceptNode.wordVector` values (JS: `WordVectorIndex.rows` into `rankAssociations`' `wordVectors` argument). A pair with word vectors on both sides uses their cosine distance, any other pair keeps the encoder embedding's. The JS and Python CLIs and the skill use them by default (`--no-word-vectors` to turn off); library callers pass them explicitly. With a remote weight, SWOW counts once per pair. See [docs/WORD-VECTORS.md](../docs/WORD-VECTORS.md).
 
 On the JVM, `com.hereliesaz:otherwise` depends (`api`) on `com.hereliesaz:otherwise-data`, which carries `data/` as classpath resources, SWOW and idioms included, plus the licence texts. Read them with `OtherwiseData.text("swow/edges.tsv")`. SWOW is CC BY-NC-ND 3.0, non-commercial; see NOTICE.md. JS and Wasm consumers install `@hereliesaz/otherwise-data` from npm.
+
+## Intent discovery
+
+`Intent.plan(axes, options, comparisons, events)` replays a task-local intent graph and returns a decision plan, evidence and ranked controlled comparisons. It is local, does not call a model or alter a baseline, and does not change ordinary analogy ranking. See [the row contract and example](../docs/INTENT-DISCOVERY.md).

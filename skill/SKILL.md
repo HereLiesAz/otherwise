@@ -1,6 +1,6 @@
 ---
 name: "otherwise"
-description: Find unexpected but structurally grounded connections between a problem and a distant domain. Ranks cross-domain "structural gap" pairs from a typed concept graph, using a bundled library of problem archetypes, domain vehicles and shared mechanisms (threshold, feedback loop, buffering, bottleneck and more), optional bundled semantic vectors and word-association remoteness, picks the next pair the way the Infinite Prompts app does (least-used first, steered by votes), and builds synthesis prompts for problem solving, rhetorical reframing, creative writing or image premises. Use whenever the user wants novel analogies, bisociation, lateral thinking, an unexpected angle, a metaphor from another field, a cross-domain comparison ("what is this like elsewhere?", "what could ecology or finance teach us?"), a reframe of a stuck problem, a non-obvious pitch opener, or a fresh story premise, even if they never say "bisociation".
+description: Find unexpected but structurally grounded connections between a problem and a distant domain. Ranks cross-domain "structural gap" pairs from a typed concept graph, using a bundled library of problem archetypes, domain vehicles and shared mechanisms (threshold, feedback loop, buffering, bottleneck and more), optional bundled semantic vectors and word-association remoteness, picks the next pair the way the Infinite Prompts app does (least-used first, steered by votes), and builds synthesis prompts for problem solving, rhetorical reframing, creative writing or image premises. Use whenever the user wants novel analogies, bisociation, lateral thinking, an unexpected angle, a metaphor from another field, a cross-domain comparison ("what is this like elsewhere?", "what could ecology or finance teach us?"), a reframe of a stuck problem, a non-obvious pitch opener, or a fresh story premise, even if they never say "bisociation". Also use its intent planner for vague creative revision requests to discover preferences through controlled comparisons rather than inventing direction.
 ---
 
 # Otherwise
@@ -88,6 +88,21 @@ node bin/swowgraph.mjs near bundled forest 10
 ~~~
 
    Words must be among SWOW's roughly 12,000 cues and their common responses. Only the 20 strongest responses per cue are stored, so "no path" means no path through those edges, not none in the full data. To check against a full SWOW file or rebuild the graph: `node bin/swowgraph.mjs build strength.SWOW-EN.R123.*.csv OUT_DIR --r1 strength.SWOW-EN.R1.*.csv --cues cueStats.SWOW-EN.R123.*.csv --responses responseStats.SWOW-EN.*.csv`, then pass `OUT_DIR` in place of `bundled`. `bin/assoc.mjs FILE WORD1 WORD2 ...` gives direct strength and association-vector cosine from a full strength file.
+
+## Intent discovery for revisions
+
+Use this in addition to analogy ranking when the user wants improvement but has not established the direction. Do not convert "make it better" into a guessed requirement. Keep the accepted artifact unchanged until explicit acceptance. The user can choose, reject both, express no preference, or grant discretion. If the user gives explicit direction, apply only that direction while preserving the rest.
+
+`node bin/intent.mjs` reads one task's JSON object with four arrays of tab-separated rows:
+
+- `axes`: `axis<TAB>value1|value2`; propose meaningful dimensions, not presumed preferences.
+- `options`: `artifact_id<TAB>axis=value|axis=value`; describe actual immutable artifacts, leaving unknown values out.
+- `comparisons`: `comparison_id<TAB>left_id<TAB>right_id<TAB>yes|no`; `yes` means you verified the actual alternatives differ in only one declared dimension and hold the others constant. If uncertain, use `no`.
+- `events`: `event_id<TAB>kind<TAB>target<TAB>value`; append in order, unique IDs. `BASELINE` initializes an artifact; `DISSATISFIED` or `EXPLORE` targets that baseline (empty if none). `REQUIRE` targets an axis and value; `DELEGATE` and `REOPEN` target an axis, empty value. `SHOW` targets a comparison, empty value, only after showing both real alternatives. `VOTE` targets a shown comparison with value `A`, `B`, `TIE`, `NEITHER`, `UNSURE`, or `WITHDRAW`. `ACCEPT` targets the explicitly accepted artifact, empty value. Other unused values are empty. Use ASCII identifiers (letters, digits, underscore, dot, colon, hyphen). Keep the session ledger and artifacts in caller-owned storage; never reuse another task's requirements as defaults.
+
+The result starts with `STATE<TAB>baseline<TAB>open|closed<TAB>action<TAB>mismatched_required_axes`. `REFINE` means change only the named required axes; `HOLD` means preserve; `EXPLORE` means take a `NEXT` comparison (highest expected information first), not a replacement; `DELEGATE` means act only on explicitly delegated axes; `ASK` means obtain a meaningful contrast or ask for direction. `AXIS` rows show requirements/delegation/unknown and epoch; `EVIDENCE` rows show contextual pairwise counts; `OUTCOME` rows show the latest response and attribution status. `NEXT` gives comparison ID, axis, information score and directional observation count. Unknown is not disapproval. A whole-output vote is not permission to change its parts; a controlled vote is evidence, not an instruction. An explicitly reopened axis retires earlier directional evidence without erasing history. Do not repeatedly ask when the user already gave direction or delegated discretion.
+
+Use the normal rank procedure to suggest unfamiliar, structurally grounded possibilities, then verify which dimensions actually changed. Show contrasts as experiments, not improvements. If no comparison can be verified, retain whole-output evidence and ask for a meaningful direction instead of inventing one. Only the caller can record actual user feedback or acceptance. The engine does not infer natural-language intent or generate the alternatives itself.
 
 ## Rules
 
