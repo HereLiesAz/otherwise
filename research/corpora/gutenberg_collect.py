@@ -27,6 +27,7 @@ from corpus_graph import write_graph, write_shard
 AGENT = "OtherwiseResearch/1.0"
 CATALOG = "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
 TEXT = "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt"
+CATALOG_LIMIT = 128 * 1024 * 1024  # the catalog is about 20 MB; a truncated catalog would silently sample a prefix
 MAX_CHARS = 400_000  # the opening of a book is enough for graph statistics; also bounds memory and time
 SOURCE = "gutenberg.org"
 
@@ -42,7 +43,7 @@ CLASSES = [
     (r"TT|TX", "invention", "diy", "classic_texts"),
     (r"BC", "humanities", "logic", "classic_texts"),
     (r"B[DFHJ]?(?:\d|$)", "humanities", "philosophy", "classic_texts"),
-    (r"P(?:E|B|C|D|F|G|H|J|K|L|M|N)?\d", "humanities", "linguistics", "classic_texts"),
+    (r"P(?:[BCDEFGHJKLMN])?(?:\d|$)", "humanities", "linguistics", "classic_texts"),
     (r"J[A-Z]", "society", "politics", "classic_texts"),
     (r"H[B-C]", "business", "economics", "classic_texts"),
     (r"M", "creative", "music", "classic_texts"),
@@ -90,11 +91,15 @@ def strip_licence(text):
     return body[:MAX_CHARS]
 
 
-def fetch(url, opener=None):
+def fetch(url, opener=None, limit=8 * 1024 * 1024, strict=False):
+    """Read up to `limit` bytes. A book may be cut (its opening is enough); with `strict`, anything longer is an error."""
     opener = opener or urlopen
     request = Request(url, headers={"User-Agent": AGENT})
-    with opener(request, timeout=60) as response:
-        return response.read(8 * 1024 * 1024).decode("utf-8", errors="replace")
+    with opener(request, timeout=120) as response:
+        data = response.read(limit + 1)
+    if strict and len(data) > limit:
+        raise ValueError(f"{url} is larger than {limit} bytes; refusing a truncated copy")
+    return data[:limit].decode("utf-8", errors="replace")
 
 
 def documents(chosen, failures, opener=None, delay=1.0):
@@ -136,7 +141,7 @@ def main():
         if args.catalog:
             raw = Path(args.catalog).read_text(encoding="utf-8")
         else:
-            raw = fetch(CATALOG)
+            raw = fetch(CATALOG, limit=CATALOG_LIMIT, strict=True)
     except (URLError, OSError, ValueError) as exc:
         raise SystemExit(f"Cannot read the Gutenberg catalog: {exc}")
     chosen = select(csv.DictReader(io.StringIO(raw)), args.topic, args.quota)
