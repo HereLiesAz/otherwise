@@ -51,3 +51,9 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - [x] Project Gutenberg adapter (`gutenberg_collect.py`, 6 offline tests, live-checked on mathematics)
 - [x] Patents (`patents_collect.py`): HUPD and Google Patents live-checked; USPTO Open Data Portal route mocked only. Needs Az: a free USPTO ODP key as a GitLab CI variable `USPTO_ODP_API_KEY`, then a live check
 - [ ] Kickstarter (Web Robots dumps), Hacker News (Algolia), Reddit (Arctic Shift, unverified from runners), StackExchange DIY dumps, RSS feeds
+
+## Keeping crawl output (Az, 2026-12-07)
+
+- [x] `save-graphs.yml` + `ci/save_graphs.py` (3 tests): GitLab merge artifact to a draft PR under `derived/NAME`; job lookup and download checked against pipeline 3165287889
+- [ ] Run it for Common Crawl pipeline 3165287889 (artifact expires 2026-12-14) after this merges
+- [ ] Rerun the science Wayback pipeline after the diagnostics PR (#39) merges

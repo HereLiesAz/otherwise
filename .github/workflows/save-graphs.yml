@@ -1,0 +1,71 @@
+# Saves a finished GitLab crawl to GitHub: downloads the graphs and vectors from a GitLab pipeline's merge job
+# (the project is public, so nothing is needed to read its artifacts) and opens a pull request that adds them under
+# research/corpora/derived/NAME. GitLab artifacts expire after seven days; this is how a run is kept.
+# Run it by hand: Actions > Save GitLab graphs > Run workflow, with the GitLab pipeline id and a directory name.
+# Nothing is merged here: a person merges the pull request. Only graph, vector and provenance files are accepted
+# (ci/save_graphs.py), so no source text can be committed. No third-party actions are used.
+# Pushes made with the workflow's own GitHub token do not start other workflows, so run the PR's checks by hand if needed.
+name: Save GitLab graphs
+on:
+  workflow_dispatch:
+    inputs:
+      pipeline:
+        description: GitLab pipeline id (the number in the pipeline URL)
+        required: true
+      name:
+        description: Directory name under research/corpora/derived (lowercase, for example commoncrawl-2026-12)
+        required: true
+      job:
+        description: GitLab job that produced the graphs
+        default: merge
+      directory:
+        description: Directory inside that job's artifact
+        default: merged-output
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: save-graphs-${{ inputs.name }}
+  cancel-in-progress: false
+jobs:
+  save:
+    name: Open a pull request with the graphs
+    if: github.repository == 'HereLiesAz/otherwise'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Download, validate and open the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PIPELINE: ${{ inputs.pipeline }}
+          NAME: ${{ inputs.name }}
+          JOB: ${{ inputs.job }}
+          DIRECTORY: ${{ inputs.directory }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$PIPELINE" =~ ^[0-9]+$ ]] || { echo "::error::pipeline must be a number"; exit 1; }
+          [[ "$NAME" =~ ^[a-z0-9][a-z0-9._-]{0,62}$ ]] || { echo "::error::name must be lowercase letters, digits, dot, dash, underscore"; exit 1; }
+          [[ "$JOB" =~ ^[A-Za-z0-9_\ -]+$ && "$DIRECTORY" =~ ^[A-Za-z0-9_-]+$ ]] || { echo "::error::bad job or directory"; exit 1; }
+          api=https://gitlab.com/api/v4/projects/89987817
+          curl -fsS "$api/pipelines/$PIPELINE/jobs?per_page=100" -o jobs.json
+          job_id=$(python3 -I -c '
+          import json, os, sys
+          jobs = [j for j in json.load(open("jobs.json")) if j["name"] == os.environ["JOB"] and j["status"] == "success"]
+          if not jobs:
+              sys.exit("no successful job named " + os.environ["JOB"] + " in that pipeline")
+          print(jobs[-1]["id"])
+          ')
+          curl -fsSL "https://gitlab.com/hereliesaz/otherwise/-/jobs/$job_id/artifacts/download?file_type=archive" -o artifact.zip
+          mkdir artifact
+          python3 -I -c "import zipfile; zipfile.ZipFile('artifact.zip').extractall('artifact')"
+          git clone --quiet --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+          cd repo
+          python3 -I ci/save_graphs.py --source "../artifact/$DIRECTORY" --name "$NAME"
+          branch="data/$NAME"
+          git checkout --quiet -b "$branch"
+          git add research/corpora/derived
+          git -c user.name="github-actions" -c user.email="actions@users.noreply.github.com" commit --quiet -m "Save GitLab pipeline $PIPELINE graphs as derived/$NAME"
+          git push --quiet origin "$branch"
+          body="Graphs, vectors and provenance from GitLab pipeline $PIPELINE (job $JOB, job id $job_id), saved before the artifact expires. No source text. Document counts are in research/corpora/derived/$NAME/graph-manifest.json."
+          gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="Save graphs: $NAME" -f head="$branch" -f base=main -f body="$body" -F draft=true --jq .html_url

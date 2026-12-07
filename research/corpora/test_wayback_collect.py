@@ -62,6 +62,18 @@ class WaybackTests(unittest.TestCase):
             list(captures([SOURCE], "missing", lambda u: body, fetch, 5, []))
 
 
+    def test_diagnostics_name_empty_sources_and_count_short_pages(self):
+        empty = json.dumps([HEADER])
+        stats = {}
+        self.assertEqual(list(captures([SOURCE], "physics", lambda u: empty, lambda u: None, 5, [], stats=stats)), [])
+        self.assertEqual(stats["sources_without_captures"], [SOURCE["host"] + SOURCE["path"]])
+        body = json.dumps([HEADER, row("20050101000000", "https://example.org/science/a")])
+        short = lambda u: ("text/html", '<html lang="en"><p>too short</p></html>')
+        stats = {}
+        self.assertEqual(list(captures([SOURCE], "physics", lambda u: body, short, 5, [], stats=stats)), [])
+        self.assertEqual(stats.get("skipped_short"), 1)
+        self.assertNotIn("pages_yielded", stats)
+
     def test_transient_timeouts_are_retried_then_raised(self):
         client = Archive(delay=1.0)
         client.delay = 0
