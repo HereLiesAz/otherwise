@@ -62,3 +62,7 @@ These numeric source field IDs select agricultural and biological sciences, bioc
 ## Source register and rights
 
 See [SOURCES.md](SOURCES.md). These corpora live under `research/`, not bundled `data/`, so none of the additional datasets is part of the distributable runtime. Retain source rights and attribution. Do not use the noncommercial datasets or their combined derived indexes for commercial purposes. Do not assume that an open repository licence grants rights to underlying third-party documents or media.
+
+## Secondary evidence lookup
+
+Run `python3 research/corpora/query_secondary.py resonance feedback` alongside the ordinary engine rank command. It searches the observed shared-term index for exact normalized phrases, returns separate field groups with original frequency evidence, and caps results per field. It never modifies primary ranks or asserts a mechanism. This is an initial independent research query, not yet automatic runtime integration; title evidence remains distinct from taxonomy and full-text evidence. The noncommercial research restrictions above still apply.
