@@ -55,7 +55,7 @@ The full account, with the formulas, is in [docs/HOW-IT-WORKS.md](docs/HOW-IT-WO
 
 The engine code is MIT. Data keeps its own terms. Read [NOTICE.md](NOTICE.md) and [docs/DATASETS.md](docs/DATASETS.md) before redistributing.
 
-One data package per registry, `@hereliesaz/otherwise-data` (npm) and `otherwise-engine-data` (PyPI), carries the library, WordNet/VerbNet lexicon, CC BY-SA norms, IdiomKB idioms, MiniLM vectors and the SWOW graph. The package license is mixed. **The SWOW files are CC BY-NC-ND 3.0, non-commercial**, so an installed bundle is non-commercial. SWOW is its own data directory (`data/swow/`) and its own license text, so it can be told apart, but it is not a separate package: 0.2.1 folded the `-swow` packages in. Every distribution ships it (npm and PyPI hard-depend on the data package, the JVM artifact depends on `com.hereliesaz:otherwise-data`, the skill and `.azp` bundle the files). Published at the owner's decision with every attribution kept. `scripts/verify-fresh-install.sh` checks fresh installs.
+One data package per registry, `@hereliesaz/otherwise-data` (npm) and `otherwise-engine-data` (PyPI), carries the library, WordNet/VerbNet lexicon, CC BY-SA norms, IdiomKB idioms, MiniLM vectors and the SWOW graph. The package license is mixed. Published at the owner's decision with every attribution kept. `scripts/verify-fresh-install.sh` checks fresh installs.
 
 ## Layout
 
@@ -77,4 +77,3 @@ docs/            HOW-IT-WORKS, USAGE, DEVELOPMENT, DATASETS, WORD-VECTORS, SYNC,
 
 The engine has one implementation (Kotlin). JS runs it compiled; Python is a port held to it by shared golden files. Setup, tests and the change workflow are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md). Releasing is in [docs/PUBLISHING.md](docs/PUBLISHING.md). Source-of-truth rules and the relationship to Infinite Prompts are in [docs/SYNC.md](docs/SYNC.md).
 
-Automation comes from the central `HereLiesAz/workflows` catalog (see `.github/workflow-request.yml`). Local files in `.github/workflows/` are controller-managed trackers that point at the central runs. `build-dist.yml` rebuilds `dist/otherwise.skill` and `dist/otherwise-<version>.azp` from tracked sources on every push to `main` and commits them (`[skip ci]`, no force, only when the bytes change). Do not edit or force-add them.
