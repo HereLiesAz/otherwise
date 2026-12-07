@@ -10,6 +10,7 @@ This repository's **code** is MIT (see LICENSE). The **data** under `data/` is n
 | `idioms.tsv` | `data/idioms/` | IdiomKB (no stated license) plus 12 MAGPIE idioms (CC BY 4.0). Redistributed on the project owner's decision, below. |
 | `edges.tsv` | `data/swow/` | SWOW-EN18 (CC BY-NC-ND 3.0), pruned adaptation. Non-commercial. Shipped as a derived graph, on the project owner's position, below. |
 | `word-vectors.tsv`, `word-vectors.json` | `data/swow/` | PPMI + SVD word vectors computed from `edges.tsv` (derived data; terms and position as for `edges.tsv`, below). Non-commercial. |
+| `evidence/` | built from `research/corpora/derived` | Observed term graphs and sparse context vectors computed from the research corpora (titles, abstracts and crawled pages). No source text is kept. Included on the project owner's decision, 2026-12-07; see `research/corpora/SOURCES.md` for the sources. |
 | `vectors.tsv`, `vectors.json` | `data/vectors/` | all-MiniLM-L6-v2 embeddings of concept ids (model: Apache-2.0). `vectors.json` records how they were produced. |
 
 ## Sources

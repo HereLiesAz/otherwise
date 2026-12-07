@@ -41,5 +41,5 @@ Az: the engine must return pertinent results; `--secondary` should be unnecessar
 - [ ] Python: `DataDir.evidence_dir()` (package `evidence/`, then `research/corpora/derived`); `rank` appends a `#evidence` section (one JSON object per ranked pair) by default; `--no-secondary` opts out; `--secondary DIR` only overrides the directory; `--secondary-json` still writes the file
 - [ ] Data packages carry `evidence/` (npm and PyPI) built from `research/corpora/derived`
 - [ ] JS `rank.mjs` parity
-- [ ] Tests, README/docs/NOTICE updated; existing rank goldens run with `--no-secondary` where they compare whole stdout
+- [x] Tests, README/docs/NOTICE updated; existing rank goldens run with `--no-secondary` where they compare whole stdout
 - [ ] Kotlin secondary retrieval (still open)

@@ -43,7 +43,7 @@ npx otherwise swow path bundled surge_then_lull mast_seeding
 npx otherwise secondary research/corpora/derived wave echo --bridge
 ~~~
 
-`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. `--secondary DIR --secondary-json FILE` (with optional `--secondary-limit N`) writes per-pair research evidence beside the ranks; stdout and ranks are unchanged. Run `npx otherwise` for the command list.
+`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Research evidence is returned by default: after the ranked rows, a `#evidence` line and one JSON object per ranked pair, from the graphs bundled in the data package; the ranked rows are unchanged. `--no-secondary` leaves it out, `--secondary DIR` reads another directory, `--secondary-json FILE` also writes it to a file, `--secondary-limit N` sets items per field. Run `npx otherwise` for the command list.
 
 ## Secondary research evidence
 
