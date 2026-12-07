@@ -67,8 +67,11 @@ class Page(HTMLParser):
 
 def canonical(url):
     """Retain query parameters (which may identify content); discard fragments."""
-    u = urlsplit(url)
-    if u.scheme != "https" or not u.hostname or u.username or u.password or u.port not in (None, 443):
+    try:
+        u = urlsplit(url)
+        if u.scheme != "https" or not u.hostname or u.username or u.password or u.port not in (None, 443):
+            return None
+    except ValueError:  # malformed port or bracketed host in a discovered link
         return None
     return urlunsplit(("https", u.hostname.lower(), u.path or "/", u.query, ""))
 
@@ -160,7 +163,10 @@ def crawl(registry, topic, fetch, budget, depth=2, keywords=(), failures=None):
             continue
         if level < depth:
             for link in page.links:
-                candidate = canonical(urljoin(url, link))
+                try:
+                    candidate = canonical(urljoin(url, link))
+                except ValueError:
+                    continue
                 if candidate and candidate not in seen and classify(candidate, selected):
                     queue.append((candidate, level + 1))
         # Missing language metadata is not guessed. English only for this index.

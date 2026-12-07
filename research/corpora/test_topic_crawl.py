@@ -46,6 +46,23 @@ class TopicTests(unittest.TestCase):
         self.assertIsNone(canonical("https://user@example.org/a"))
         self.assertEqual(canonical("https://EXAMPLE.org/a?q=1#x"), "https://example.org/a?q=1")
 
+    def test_malformed_links_are_skipped_not_fatal(self):
+        self.assertIsNone(canonical("https://elsewhere.org:invalid/path"))
+        self.assertIsNone(canonical("https://[bad/path"))
+        registry = [dict(host="example.org", path="/", sector="science", field="physics", subfield="general")]
+        seen = []
+
+        def fetch(url):
+            seen.append(url)
+            page = Page()
+            page.feed('<html lang="en"><p>' + "quantum wave " * 100 + '</p><a href="https://elsewhere.org:invalid/x">bad</a>'
+                      '<a href="/ok">ok</a></html>')
+            return page
+
+        docs = list(crawl(registry, "physics", fetch, 5, keywords=["quantum"]))
+        self.assertEqual(seen, ["https://example.org/", "https://example.org/ok"])
+        self.assertEqual(len(docs), 2)
+
 
 if __name__ == "__main__":
     unittest.main()
