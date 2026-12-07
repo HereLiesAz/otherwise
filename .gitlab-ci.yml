@@ -11,6 +11,11 @@ workflow:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 
+stages:
+  - test
+  - build
+  - merge
+
 default:
   image: python:3.12-slim
 
@@ -24,6 +29,9 @@ variables:
   TIMEOUT_MINUTES:
     value: "30"
     description: "Hard timeout for the script, 1-180"
+  SHARDED:
+    value: "false"
+    description: "Set to true to run SCRIPT as 8 concurrent, disjoint shards (script must accept --shard I/N) and merge them into one graph"
   BUILD_GRAPHS:
     value: "false"
     description: "Set to true to regenerate the title-corpus graphs and vectors, plus the pinned STM full-text graphs"
@@ -40,12 +48,41 @@ acquire:
   stage: build
   timeout: 3h
   rules:
-    - if: ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $SCRIPT != ""
+    - if: ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $SCRIPT != "" && $SHARDED != "true"
   script:
     - python3 -I ci/run_acquisition.py --root . --script "$SCRIPT" --prefix research/ --arguments-json "$ARGUMENTS_JSON" --timeout-minutes "$TIMEOUT_MINUTES" --output "$CI_PROJECT_DIR/acquisition-output"
   artifacts:
     paths:
       - acquisition-output/
+    expire_in: 7 days
+
+# Sharded run: 8 jobs start together, each owning a disjoint slice of the work (shard.py hashes stable keys, so no
+# source is fetched twice). Each writes only counts and provenance to shards/N; `merge` adds them exactly.
+acquire_sharded:
+  stage: build
+  parallel: 8
+  timeout: 3h
+  rules:
+    - if: ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $SCRIPT != "" && $SHARDED == "true"
+  script:
+    - ARGS=$(python3 -I ci/pipeline_arguments.py shard)
+    - python3 -I ci/run_acquisition.py --root . --script "$SCRIPT" --prefix research/ --arguments-json "$ARGS" --timeout-minutes "$TIMEOUT_MINUTES" --output "$CI_PROJECT_DIR/shards/$CI_NODE_INDEX"
+  artifacts:
+    paths:
+      - shards/
+    expire_in: 7 days
+
+merge:
+  stage: merge
+  needs: [acquire_sharded]
+  rules:
+    - if: ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $SCRIPT != "" && $SHARDED == "true"
+  script:
+    - ARGS=$(python3 -I ci/pipeline_arguments.py merge "$CI_PROJECT_DIR/shards")
+    - python3 -I ci/run_acquisition.py --root . --script research/corpora/merge_shards.py --prefix research/ --arguments-json "$ARGS" --timeout-minutes 60 --output "$CI_PROJECT_DIR/merged-output"
+  artifacts:
+    paths:
+      - merged-output/
     expire_in: 7 days
 
 graphs:

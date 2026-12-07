@@ -40,6 +40,75 @@ def document_features(text, stop, window=8):
     return nodes, edges
 
 
+class Tally:
+    """Per-(field, group) document counts, node document frequencies and edge document frequencies.
+
+    Tallies add exactly: counting shards separately and summing their tallies equals counting everything at once,
+    because document frequencies and group sizes are additive and thresholds (min_df) apply only at render time.
+    """
+
+    def __init__(self):
+        self.sizes = Counter()
+        self.nodes = defaultdict(Counter)
+        self.edges = defaultdict(Counter)
+
+    def add(self, key, nodes, edges):
+        self.sizes[key] += 1
+        self.nodes[key].update(nodes)
+        self.edges[key].update(edges)
+
+    def merge(self, other):
+        for key, n in other.sizes.items():
+            self.sizes[key] += n
+            self.nodes[key].update(other.nodes[key])
+            self.edges[key].update(other.edges[key])
+
+    @property
+    def documents(self):
+        return sum(self.sizes.values())
+
+    def dump(self, path):
+        """Write one sorted JSON line per group: statistics only, no text and no per-document features."""
+        with Path(path).open("w", encoding="utf-8") as f:
+            for key in sorted(self.sizes):
+                (sector, field), (subfield, source) = key
+                f.write(json.dumps({"sector": sector, "field": field, "subfield": subfield, "source": source,
+                                    "documents": self.sizes[key],
+                                    "nodes": dict(sorted(self.nodes[key].items())),
+                                    "edges": [[a, b, n] for (a, b), n in sorted(self.edges[key].items())]},
+                                   ensure_ascii=False) + "\n")
+
+    @classmethod
+    def load(cls, *paths):
+        tally = cls()
+        for path in paths:
+            with Path(path).open(encoding="utf-8") as f:
+                for line in f:
+                    row = json.loads(line)
+                    key = ((row["sector"], row["field"]), (row["subfield"], row["source"]))
+                    tally.sizes[key] += row["documents"]
+                    tally.nodes[key].update(row["nodes"])
+                    tally.edges[key].update({(a, b): n for a, b, n in row["edges"]})
+        return tally
+
+
+def tally_documents(documents, stop, provenance, window=8):
+    """Count documents once each (exact-text deduplication) and write per-document provenance without text."""
+    tally, seen = Tally(), set()
+    for doc in documents:
+        text = doc["text"]
+        digest = hashlib.sha256(" ".join(text.split()).encode()).hexdigest()
+        if digest in seen:
+            continue
+        seen.add(digest)
+        nodes, edges = document_features(text, stop, window)
+        tally.add(((doc["sector"], doc["field"]), (doc["subfield"], doc["source"])), nodes, edges)
+        meta = {k: v for k, v in doc.items() if k != "text"}
+        meta.update(content_sha256=digest, nodes=len(nodes), edges=len(edges))
+        provenance.write(json.dumps(meta, ensure_ascii=False) + "\n")
+    return tally
+
+
 def write_graph(documents, output, stop, min_df=2, window=8):
     """Write per-field graphs and vectors; normalize sites/subfields equally.
 
@@ -51,31 +120,19 @@ def write_graph(documents, output, stop, min_df=2, window=8):
     if min_df < 1 or window < 1:
         raise ValueError("min_df and window must be positive")
     output = Path(output)
-    sizes = Counter()
-    node_counts = defaultdict(Counter)
-    edge_counts = defaultdict(Counter)
-    seen = set()
-    count = 0
     with (output / "provenance.jsonl").open("w", encoding="utf-8") as provenance:
-        for doc in documents:
-            text = doc["text"]
-            digest = hashlib.sha256(" ".join(text.split()).encode()).hexdigest()
-            if digest in seen:
-                continue
-            seen.add(digest)
-            field = (doc["sector"], doc["field"])
-            group = (doc["subfield"], doc["source"])
-            key = (field, group)
-            nodes, edges = document_features(text, stop, window)
-            sizes[key] += 1
-            node_counts[key].update(nodes)
-            edge_counts[key].update(edges)
-            meta = {k: v for k, v in doc.items() if k != "text"}
-            meta.update(content_sha256=digest, nodes=len(nodes), edges=len(edges))
-            provenance.write(json.dumps(meta, ensure_ascii=False) + "\n")
-            count += 1
+        tally = tally_documents(documents, stop, provenance, window)
+    return render_graph(tally, output, min_df, window)
+
+
+def render_graph(tally, output, min_df=2, window=8):
+    """Turn a tally into per-field nodes, edges, sparse PPMI vectors and graph-manifest.json."""
+    if min_df < 1 or window < 1:
+        raise ValueError("min_df and window must be positive")
+    output = Path(output)
+    sizes, node_counts, edge_counts, count = tally.sizes, tally.nodes, tally.edges, tally.documents
     by_field = defaultdict(lambda: defaultdict(list))
-    for field, group in sizes:
+    for field, group in sorted(sizes):
         by_field[field][group[0]].append(group)
     summaries = []
     for field, subs in sorted(by_field.items()):
