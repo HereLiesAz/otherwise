@@ -50,6 +50,9 @@ class GutenbergTests(unittest.TestCase):
         self.assertEqual(g.classify("TT100")[1], "diy")
         self.assertEqual(g.classify("TA10")[1], "engineering")
         self.assertEqual(g.classify("PE1408")[1], "linguistics")
+        self.assertEqual(g.classify("PE")[1], "linguistics")  # bare class codes, as in the real catalog
+        self.assertEqual(g.classify("P")[1], "linguistics")
+        self.assertIsNone(g.classify("PR"))
         self.assertIsNone(g.classify("PS1000"))  # literature is not a registered discipline here
         self.assertIsNone(g.classify(""))
 
@@ -64,6 +67,13 @@ class GutenbergTests(unittest.TestCase):
                               {"Text#": "", "Type": "Text", "Language": "en", "LoCC": "QA1"},
                               {"Text#": "12", "Type": "Text", "Language": "en", "LoCC": None}]
         self.assertEqual(sorted(b for _, b in g.select(rows, "mathematics", 10)), ["1", "2"])
+
+    def test_catalog_is_never_silently_truncated(self):
+        big = lambda request, timeout=0: FakeResponse(b"x" * 100)
+        with self.assertRaises(ValueError):
+            g.fetch("https://x/c.csv", big, limit=50, strict=True)
+        self.assertEqual(len(g.fetch("https://x/c.csv", big, limit=50)), 50)  # a book may be cut
+        self.assertEqual(len(g.fetch("https://x/c.csv", big, limit=100, strict=True)), 100)
 
     def test_strip_licence(self):
         body = g.strip_licence(book(1))
