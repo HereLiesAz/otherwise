@@ -103,9 +103,19 @@ Pages whose `lang` is missing or not `en` are never trusted: the language is det
 
 Requests are rate limited (at least one second) and honor `Retry-After`; redirects are followed only inside `web.archive.org/web/`. Blocked or excluded captures are recorded as failures in `manifest.json` and not retried another way. Replay does not consult the original site's robots.txt, so keep the registry to sources whose rights you have reviewed. The module is covered by offline tests; the build container cannot reach archive.org, so live runs go through the central acquisition workflow below.
 
-## Central acquisition workflow
+## GitLab acquisition pipeline
 
-Acquisition runs on a network-enabled runner through `research-corpus-acquisition.yml` in HereLiesAz/workflows (dispatch from that repository). It checks out a public HereLiesAz repository at an exact SHA, runs one Python script under `research/` with a JSON array of string arguments (no shell, no tokens, hard timeout), supplies `--output` itself, and uploads only `.tsv`, `.json` and `.jsonl` files as a seven-day artifact. Raw pages or media fail the run. Example:
+The source lives on GitHub, where everything deploys from; crawlers run on GitLab. The GitLab project `hereliesaz/otherwise` mirrors GitHub main, and its own pipeline (`.gitlab-ci.yml`) runs the crawlers, so nothing is edited on GitLab and no second repository, token or cross-repository checkout is involved. A change reaches GitLab only after it is merged to GitHub main and mirrored. Start a pipeline by hand (Build > Pipelines > New pipeline) or through the pipelines API, setting `SCRIPT` (a Python file under `research/`), `ARGUMENTS_JSON` (a JSON array of strings) and optionally `TIMEOUT_MINUTES`. The script runs from the pipeline's own commit through `ci/run_acquisition.py`: no shell, a scrubbed environment (no job token), a hard timeout, and only `.tsv`, `.json` and `.jsonl` output up to 50 MiB, kept as a seven-day artifact. Nothing is committed or published automatically. Graph and vector generation runs there too: start a pipeline with `BUILD_GRAPHS=true` and the `graphs` job runs `build_derived.py`, which regenerates `business`, `creative`, `music`, `materials`, `crossbee` and `scienceverse` (byte-identical to the committed `derived/` copies, checked) and re-fetches the pinned STM full texts into `stm`. The `arxiv` and `film` graphs came from a connector-side method that is not reproduced and stay as committed. The artifact is a seven-day `graphs-output/`; to update `derived/`, copy it into a GitHub pull request, since GitHub holds the source. Manifests record the pipeline commit as `source_revision`.
+
+Pushes and merge requests run the `ci/` and `research/corpora/` tests. The GitHub workflow below is legacy and is to be retired once a live GitLab run succeeds; do not start new crawls there.
+
+~~~sh
+curl --request POST --header "PRIVATE-TOKEN: $TOKEN" --header "Content-Type: application/json" --data '{"ref":"main","variables":[{"key":"SCRIPT","value":"research/corpora/wayback_collect.py"},{"key":"ARGUMENTS_JSON","value":"[\"science\",\"--per-source\",\"10\"]"}]}' https://gitlab.com/api/v4/projects/89987817/pipeline
+~~~
+
+## Central acquisition workflow (legacy)
+
+Acquisition ran on a network-enabled runner through `research-corpus-acquisition.yml` in HereLiesAz/workflows (dispatch from that repository). It checks out a public HereLiesAz repository at an exact SHA, runs one Python script under `research/` with a JSON array of string arguments (no shell, no tokens, hard timeout), supplies `--output` itself, and uploads only `.tsv`, `.json` and `.jsonl` files as a seven-day artifact. Raw pages or media fail the run. Example:
 
 ~~~sh
 gh workflow run research-corpus-acquisition.yml --repo HereLiesAz/workflows -f target_repository=HereLiesAz/otherwise -f target_repository_id=ID -f target_sha=SHA -f script=research/corpora/wayback_collect.py -f arguments_json='["physics","--per-source","20"]'
