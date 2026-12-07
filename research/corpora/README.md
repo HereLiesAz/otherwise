@@ -62,3 +62,31 @@ These numeric source field IDs select agricultural and biological sciences, bioc
 ## Source register and rights
 
 See [SOURCES.md](SOURCES.md). These corpora live under `research/`, not bundled `data/`, so none of the additional datasets is part of the distributable runtime. Retain source rights and attribution. Do not use the noncommercial datasets or their combined derived indexes for commercial purposes. Do not assume that an open repository licence grants rights to underlying third-party documents or media.
+
+## Secondary evidence lookup
+
+Run `python3 research/corpora/query_secondary.py resonance feedback` alongside the ordinary engine rank command. It searches the observed shared-term index for exact normalized phrases, returns separate field groups with original frequency evidence, and caps results per field. It never modifies primary ranks or asserts a mechanism. This is an initial independent research query, not yet automatic runtime integration; title evidence remains distinct from taxonomy and full-text evidence. The noncommercial research restrictions above still apply.
+
+## Additional science journal collections
+
+`scienceverse-titles.tsv` contains DOI-deduplicated bibliographic titles from the pinned [scienceverse/papers](https://github.com/scienceverse/papers/tree/16a68d13502d0127533b429e1935dc8ce7b4acbd) collection. `scienceverse-provenance.tsv` preserves per-record publication year and upstream licence label; `scienceverse-hierarchy.tsv` maps journal collections to fields and subfields, and `scienceverse-manifest.json` records source blob IDs and counts. Journal scope is not an article-level classification. Only titles are included; use DOI records for attribution and verify article-specific rights before obtaining full text. These collections are not yet included in the existing cross-field index; do not interpret the old index as covering them.
+
+## Archived web text (local research)
+
+`archive_collect.py` streams Common Crawl WET files from local storage or explicit `https://data.commoncrawl.org/` URLs. `archive-sources.tsv` is an initial editorial host/path registry, not a validated corpus or a claim of coverage. Inspect and refine classifications before acquisition. For example:
+
+~~~sh
+python3 research/corpora/archive_collect.py /path/to/capture.warc.wet.gz --output /path/to/new-archive-corpus
+~~~
+
+The output directory contains full text with capture provenance, a registry digest, an acquisition manifest and an independent cross-field term index. Exact normalized duplicate text is counted once; near duplicates and URL-history consolidation are not yet implemented. Source quotas and site/subfield averaging limit size bias. The current collector requires English language metadata and does not extract HTML or remove boilerplate beyond the WET conversion. Keep output outside version control: archived material is not automatically licensed for redistribution. Review source rights before publishing either text or derived evidence. No live crawl has been acquired yet. Targeted Wayback replay and automated snapshot discovery remain outstanding.
+
+## Topic-focused live acquisition
+
+Run `python3 research/corpora/topic_crawl.py physics --keyword quantum --budget 100 --output /path/to/new-corpus`. Use any registered sector, field or subfield; omit keywords for source-scoped sampling. The crawler discovers same-topic links within the registered host/path scope, observes robots.txt and crawl delays, bounds requests and response size, extracts visible English HTML text, and uses the archive collector's document schema, exact-text deduplication, source quotas and independent field-balanced index. Redirects are not followed automatically. Acquisition is local research only; review rights before redistribution. The initial crawler does not yet use sitemaps, incremental checkpoints, near-duplicate detection or automatic search discovery. It is not run by the primary engine.
+
+## Graph-only acquisition and corpus conversion
+
+Live and WET acquisition now pass each accepted document directly to `corpus_graph.write_graph`; no new raw-text file is written. Outputs are per-field nodes, local-context edges, sparse L2-normalized positive-PMI context vectors, document provenance and graph manifest. These are distributional context vectors, not neural embeddings; no causal relationship is asserted. Site/subfield rates are averaged independently. The graph-only outputs supersede the older text-output descriptions above. Existing raw STM samples are historical input and have not yet been removed.
+
+Convert each existing title collection independently with `python3 research/corpora/corpus_graph.py research/corpora/arxiv-titles.tsv --hierarchy research/corpora/domain-hierarchy.tsv --output /path/to/arxiv-graph`. Use `scienceverse-hierarchy.tsv` for Scienceverse titles. For STM JSONL use the same command with `research/corpora/stm-fulltext/*.jsonl` and no hierarchy flag. Taxonomy keywords are not document frequencies and must not be silently mixed into title graphs. No primary graph changes; each output field has its own context space. The conversion commands are not yet run on all existing datasets.

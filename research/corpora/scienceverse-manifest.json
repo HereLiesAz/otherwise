@@ -1,0 +1,89 @@
+{
+  "repository": "scienceverse/papers",
+  "revision": "16a68d13502d0127533b429e1935dc8ce7b4acbd",
+  "record_kind": "research_title",
+  "classification": "journal-level editorial mapping; not article-level subject tags",
+  "sampling": "all valid unique DOI rows returned from pinned manifests; no claim of comprehensive field coverage",
+  "sources": [
+    {
+      "path": "bmcmed/manifest.csv",
+      "blob_sha": "8a6cd9f88c9707f0d0857f5fe0eb806347e4d1ff",
+      "field": "medicine",
+      "subfield": "general_medicine",
+      "records": 1000,
+      "source_rows": 1000
+    },
+    {
+      "path": "plosmed/manifest.csv",
+      "blob_sha": "3f1619fd2c5ce240cc69700164a68d3b0488f1d7",
+      "field": "medicine",
+      "subfield": "clinical_medicine",
+      "records": 1000,
+      "source_rows": 1000
+    },
+    {
+      "path": "bmcoral/manifest.csv",
+      "blob_sha": "9696afd724048a98c54a3fc04a277da5a363061a",
+      "field": "medicine",
+      "subfield": "oral_health",
+      "records": 1000,
+      "source_rows": 1000
+    },
+    {
+      "path": "ijos/manifest.csv",
+      "blob_sha": "4cba8cf4a19441155bf2077868848ea455bbe957",
+      "field": "medicine",
+      "subfield": "oral_science",
+      "records": 728,
+      "source_rows": 728
+    },
+    {
+      "path": "plosbio/manifest.csv",
+      "blob_sha": "12adc336f403183f45ce8e44d5720c3024ae1d16",
+      "field": "biology",
+      "subfield": "general_biology",
+      "records": 1000,
+      "source_rows": 1000
+    },
+    {
+      "path": "ece3/manifest.csv",
+      "blob_sha": "7e5ada6571a1393faeac76fedec303d71e691a25",
+      "field": "biology",
+      "subfield": "ecology_and_evolution",
+      "records": 1543,
+      "source_rows": 1543
+    },
+    {
+      "path": "joc/manifest.csv",
+      "blob_sha": "49b62df875804756effc29ce5a6bd83a6a9a36de",
+      "field": "psychology",
+      "subfield": "cognition",
+      "records": 448,
+      "source_rows": 448
+    },
+    {
+      "path": "iperc/manifest.csv",
+      "blob_sha": "790bcfffffaac3fa3a5aef3ff0b0f7519fa20970",
+      "field": "psychology",
+      "subfield": "perception",
+      "records": 496,
+      "source_rows": 496
+    },
+    {
+      "path": "scan/manifest.csv",
+      "blob_sha": "19f0a7a094e52ac2206c16c576f82238c8439804",
+      "field": "neuroscience",
+      "subfield": "social_and_affective",
+      "records": 831,
+      "source_rows": 831
+    },
+    {
+      "path": "jssm/manifest.csv",
+      "blob_sha": "72ef7f210f463db2a4e89b58e5a4a2936214a88a",
+      "field": "medicine",
+      "subfield": "sports_medicine",
+      "records": 434,
+      "source_rows": 1000
+    }
+  ]
+}

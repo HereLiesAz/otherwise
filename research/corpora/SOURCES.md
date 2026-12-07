@@ -42,3 +42,10 @@ This is a survey of useful public sources, not an exhaustive inventory of the In
 ### Acquisition policy
 
 Prioritize reliable source-specific classifications over author-created links. Collect a comparable sample within each subfield across time; record the actual count and source limitations, avoid splitting one work into multiple votes, deduplicate DOI and other canonical IDs, and retain the original source labels. Do not claim a full field has been sampled until there are actual records for it. Collect abstracts or descriptions only where allowed; keep metadata, text, derived statistics, and media permissions separate. Check each source's terms before expanding or using derived indexes commercially. No automated source fetches happen at runtime.
+
+## Web archives
+
+| Source | Coverage | Status |
+|---|---|---|
+| [Common Crawl](https://commoncrawl.org/get-started) | WET plaintext web snapshots | Local streaming collector added; live acquisition pending. Archive availability is not a content licence. |
+| [Wayback CDX](https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server) | Targeted historical captures | Candidate; replay acquisition pending, respect exclusions and access limits. |

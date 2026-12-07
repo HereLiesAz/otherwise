@@ -53,4 +53,8 @@ requested:
 # python-package-publish was requested and is submitted in HereLiesAz/workflows (PyPI trusted publishing, no new token).
 # build-dist.yml is a target-local, reviewed workflow (exact blob admitted in HereLiesAz/workflows
 # scripts/sync_repository.py): it rebuilds dist/otherwise.skill and dist/otherwise-<version>.azp and commits them to main.
-new_workflow_request: {}
+new_workflow_request:
+  research-corpus-acquisition:
+    description: "Manually run repository-provided, bounded research acquisition and analysis commands on a network-enabled runner. Parameterize checkout ref, command arguments, timeout and allowed artifact paths; do not publish raw third-party content automatically."
+    required_secrets: []
+    example: "python3 research/corpora/topic_crawl.py physics --budget 100 --output corpus-output"
