@@ -46,10 +46,11 @@ class Archive:
 
     def __init__(self, delay=2.0):
         self.delay = max(1.0, delay)
+        self.backoff = 5.0  # seconds, doubled on each retry after a refused or timed-out connection
         self.last = 0.0
         self.opener = build_opener(ArchiveRedirect())
 
-    def get(self, url, retries=2):
+    def get(self, url, retries=4):
         for attempt in range(retries + 1):
             time.sleep(max(0, self.delay - (time.monotonic() - self.last)))
             self.last = time.monotonic()
@@ -66,6 +67,7 @@ class Archive:
                 raise
             except (URLError, TimeoutError):
                 if attempt < retries:
+                    self.last = time.monotonic() + self.backoff * 2 ** attempt
                     continue
                 raise
         raise ValueError("retries exhausted")
@@ -179,10 +181,13 @@ def main():
     p.add_argument("--from", dest="start", help="CDX lower bound, YYYY[MMDD]")
     p.add_argument("--to", dest="end", help="CDX upper bound, YYYY[MMDD]")
     p.add_argument("--delay", type=float, default=2.0)
+    p.add_argument("--cdx-limit", type=int, default=500, help="CDX rows fetched per source before sampling (default 500, max 10000)")
     p.add_argument("--no-translate", action="store_true", help="drop pages not tagged English instead of translating them")
     args = p.parse_args()
     if not 1 <= args.per_source <= 1000:
         p.error("per-source must be between 1 and 1000")
+    if not args.per_source <= args.cdx_limit <= 10000:
+        p.error("cdx-limit must be between per-source and 10000")
     with args.registry.open(encoding="utf-8", newline="") as f:
         registry = list(csv.DictReader(f, delimiter="\t"))
     selected = [r for r in registry if args.topic in (r["sector"], r["field"], r["subfield"])]
@@ -198,7 +203,8 @@ def main():
     stats = {}
     translator = None if args.no_translate else Translator()
     records = captures(registry, args.topic, lambda u: client.get(u)[1], client.get,
-                       args.per_source, failures, start=args.start, end=args.end, stats=stats, translator=translator)
+                       args.per_source, failures, limit=args.cdx_limit, start=args.start, end=args.end, stats=stats,
+                       translator=translator)
 
     def documents():
         for doc in collect(records, selected, args.per_source):

@@ -65,6 +65,7 @@ class WaybackTests(unittest.TestCase):
     def test_transient_timeouts_are_retried_then_raised(self):
         client = Archive(delay=1.0)
         client.delay = 0
+        client.backoff = 0
         calls = []
 
         class Opener:
@@ -75,7 +76,7 @@ class WaybackTests(unittest.TestCase):
         client.opener = Opener()
         with self.assertRaises(URLError):
             client.get("https://web.archive.org/x")
-        self.assertEqual(len(calls), 3)
+        self.assertEqual(len(calls), 5)
 
 
     def test_untagged_and_foreign_pages_are_detected_and_translated(self):
