@@ -27,7 +27,11 @@ class PipelineArgumentTests(unittest.TestCase):
                 pa.shard_arguments(raw, 1, 2)
 
     def test_merge_arguments(self):
-        self.assertEqual(self.run_main(["merge", "/x/shards"], {}), ["--shards", "/x/shards"])
+        self.assertEqual(self.run_main(["merge", "/x/shards"], {}), ["--shards", "/x/shards", "--min-df", "2"])
+        self.assertEqual(self.run_main(["merge", "/x/shards"], {"MERGE_MIN_DF": "5"}), ["--shards", "/x/shards", "--min-df", "5"])
+        for bad in ("0", "101", "x"):
+            with self.assertRaises(ValueError, msg=bad):
+                self.run_main(["merge", "/x/shards"], {"MERGE_MIN_DF": bad})
 
     def test_unknown_mode_exits(self):
         with self.assertRaises(SystemExit):
