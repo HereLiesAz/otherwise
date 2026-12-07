@@ -1,6 +1,6 @@
 # Intent discovery
 
-See [AI Slop, 42, and the Monty Hall Paradox](AI-SLOP-42-AND-THE-MONTY-HALL-PARADOX.md) for the hypothesis. This document describes the design and the first implementation, not proof that the hypothesis is true.
+See [AI Slop: 42 and the Monty Hall Paradox](AI-SLOP-42-AND-THE-MONTY-HALL-PARADOX.md) for the hypothesis. This document describes the design and the first implementation, not proof that the hypothesis is true.
 
 ## Principle
 
