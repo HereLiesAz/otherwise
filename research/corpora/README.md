@@ -99,6 +99,8 @@ The output directory contains full text with capture provenance, a registry dige
 python3 research/corpora/wayback_collect.py physics --per-source 20 --from 2005 --output /path/to/wayback-graph
 ~~~
 
+`--cdx-limit N` sets how many CDX rows per source are fetched before sampling (default 500, up to 10,000); `--per-source` then samples evenly across capture years. The registry (`archive-sources.tsv`) now lists 59 sources across science, creative and business; since only graphs and vectors are kept and no page text is stored, new sources are added without a rights gate. Refused or timed-out connections are retried four times with doubling backoff (5 s, 10 s, 20 s, 40 s).
+
 Requests are rate limited (at least one second) and honor `Retry-After`; redirects are followed only inside `web.archive.org/web/`. Blocked or excluded captures are recorded as failures in `manifest.json` and not retried another way. Replay does not consult the original site's robots.txt, so keep the registry to sources whose rights you have reviewed. The module is covered by offline tests; a live run was not possible from the build container (archive.org refused the connection), so run it through the central acquisition workflow below.
 
 ## Central acquisition workflow
