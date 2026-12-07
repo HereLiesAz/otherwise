@@ -75,17 +75,28 @@ test('secondary command prints JSON and validates its arguments', () => {
   assert.equal(node([bin('otherwise.mjs'), 'secondary', root, 'wave']).status, 0);
 });
 
-test('rank --secondary leaves stdout byte-identical and writes evidence separately', () => {
+test('rank returns evidence as a second section; the ranked rows are unchanged', () => {
   const root = fixture();
   const input = JSON.stringify({ rows: ['t1\tPROBLEM_TENSION\tsoftware\tqueue', 'v1\tDOMAIN_VEHICLE\tmedicine\tqueue', 'queue\tMECHANISM_BRIDGE\t\t'], words: { t1: 'wave', v1: 'echo' } });
-  const plain = node([bin('rank.mjs')], input);
+  const plain = node([bin('rank.mjs'), '--no-secondary'], input);
+  assert.ok(!plain.stdout.includes('#evidence'));
   const file = join(mkdtempSync(join(tmpdir(), 'out-')), 'evidence.json');
   const withEvidence = node([bin('rank.mjs'), '--secondary', root, '--secondary-json', file], input);
   assert.equal(withEvidence.status, 0, withEvidence.stderr);
-  assert.equal(withEvidence.stdout, plain.stdout);
-  const [pair] = JSON.parse(readFileSync(file, 'utf8'));
+  const [ranked, section] = withEvidence.stdout.split('\n#evidence\n');
+  assert.equal(`${ranked}\n`, plain.stdout);
+  const pairs = section.trim().split('\n').map((l) => JSON.parse(l));
+  assert.deepEqual(pairs, JSON.parse(readFileSync(file, 'utf8')));
+  const [pair] = pairs;
   assert.deepEqual([pair.anchor, pair.remote], ['t1', 'v1']);
   assert.ok(pair.bridge['science--physics']);
   assert.ok(pair.anchor_evidence.wave['science--physics']);
-  assert.equal(node([bin('rank.mjs'), '--secondary', root], input).status, 1);
+  assert.equal(node([bin('rank.mjs'), '--no-secondary', '--secondary-json', file], input).status, 1);
+});
+
+test('rank finds the repository evidence with no flag at all', () => {
+  const input = JSON.stringify({ rows: ['t1\tPROBLEM_TENSION\tsoftware\tqueue', 'v1\tDOMAIN_VEHICLE\tmedicine\tqueue', 'queue\tMECHANISM_BRIDGE\t\t'], words: { t1: 'wave', v1: 'echo' } });
+  const out = node([bin('rank.mjs')], input);
+  assert.equal(out.status, 0, out.stderr);
+  assert.ok(out.stdout.includes('\n#evidence\n'));
 });

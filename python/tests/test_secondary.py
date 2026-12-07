@@ -9,6 +9,7 @@ from unittest import mock
 from _common import *  # noqa: F401,F403
 from otherwise import SecondaryGraph
 from otherwise.cli import main
+from otherwise.data import DataDir
 from otherwise.secondary import terms_for
 
 REAL = ROOT / "research" / "corpora" / "derived"
@@ -96,21 +97,35 @@ class SecondaryCliTest(unittest.TestCase):
             self.assertEqual(1, code)
             self.assertIn("exactly two", err)
 
-    def test_rank_output_is_identical_with_secondary_evidence(self):
+    def test_evidence_is_a_second_section_and_ranks_are_unchanged(self):
         base = ["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors", "--no-word-vectors"]
         with tempfile.TemporaryDirectory() as d:
             write_space(d, "papers", "science--physics", "title", {"surge": {"pulse": 1.0}, "lull": {"pulse": 1.0}})
             target = Path(d) / "evidence.json"
-            _, plain, _ = run(base)
+            _, plain, _ = run(base + ["--no-secondary"])
+            self.assertNotIn("#evidence", plain)
             code, extra, err = run(base + ["--secondary", d, "--secondary-json", str(target)])
             self.assertEqual(0, code, err)
-            self.assertEqual(plain, extra)
-            report = json.loads(target.read_text())
-            self.assertEqual(len(plain.splitlines()), len(report))
-            self.assertIn("anchor_evidence", report[0])
-            code, _, err = run(base + ["--secondary", d])
+            ranked, _, section = extra.partition("\n#evidence\n")
+            self.assertEqual(plain.rstrip("\n"), ranked)
+            pairs = [json.loads(line) for line in section.splitlines()]
+            self.assertEqual(len(plain.splitlines()), len(pairs))
+            self.assertIn("anchor_evidence", pairs[0])
+            self.assertEqual(pairs, json.loads(target.read_text()))
+            code, _, err = run(base + ["--no-secondary", "--secondary-json", str(target)])
             self.assertEqual(1, code)
             self.assertIn("--secondary-json", err)
+
+    @unittest.skipUnless(REAL.is_dir(), "research graphs not present")
+    def test_bundled_evidence_is_found_without_any_flag(self):
+        base = ["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors", "--no-word-vectors"]
+        code, out, err = run(base)
+        self.assertEqual(0, code, err)
+        self.assertIn("\n#evidence\n", out)
+        with tempfile.TemporaryDirectory() as d:  # an explicit data root is exclusive: no silent fallback to the repository's evidence
+            self.assertIsNone(DataDir(d).evidence_dir())
+            (Path(d) / "evidence").mkdir()
+            self.assertEqual(Path(d) / "evidence", DataDir(d).evidence_dir())
 
     @unittest.skipUnless(REAL.is_dir(), "research graphs not present")
     def test_materialized_graphs_load_and_exclude_benchmarks(self):

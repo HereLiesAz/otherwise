@@ -1,7 +1,7 @@
 // Locates the otherwise data files. Order: $OTHERWISE_DATA, installed data packages, the repository's data/ folder.
 // Layout under a data root: core/, norms/, idioms/, vectors/, swow/. One package carries all of it:
 //   @hereliesaz/otherwise-data  (mixed licenses; swow/ is CC BY-NC-ND 3.0, see its NOTICE.md and LICENSE-* files)
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -29,3 +29,10 @@ export function dataPath(rel) {
 
 /** Text of a data file (see dataPath). */
 export const dataText = (rel) => readFileSync(dataPath(rel), 'utf8');
+
+/** Directory of materialized research graphs: `evidence/` under the first data root that has one, else the repository's research/corpora/derived. Null when none. */
+export function evidenceDir() {
+  const candidates = roots().map((root) => join(root, 'evidence'));
+  if (!process.env.OTHERWISE_DATA) candidates.push(join(here, '..', '..', 'research', 'corpora', 'derived'));
+  return candidates.find((c) => existsSync(c) && statSync(c).isDirectory()) ?? null;
+}

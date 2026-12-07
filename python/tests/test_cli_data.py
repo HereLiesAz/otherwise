@@ -22,7 +22,7 @@ def run(argv, stdin=""):
 
 class VectorsTest(unittest.TestCase):
     def test_no_vectors_leaves_the_cosine_column_empty(self):
-        code, out, _ = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors", "--no-word-vectors"], "{}")
+        code, out, _ = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors", "--no-word-vectors", "--no-secondary"], "{}")
         self.assertEqual(0, code)
         self.assertTrue(out.strip())
         self.assertTrue(all(l.split("\t")[5] == "" for l in out.splitlines()))
@@ -42,7 +42,7 @@ class VectorsTest(unittest.TestCase):
         self.assertIn("not appending bundled vectors", err)
 
     def test_bundled_vectors_are_on_by_default(self):
-        code, out, err = run(["rank", "--library", "--anchors", "surge_then_lull"], "{}")
+        code, out, err = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-secondary"], "{}")
         self.assertEqual(0, code)
         self.assertIn("bundled vectors cover", err)
         cols = [l.split("\t") for l in out.splitlines()]

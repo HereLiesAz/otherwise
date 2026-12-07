@@ -33,3 +33,13 @@
 - [ ] Add the GitLab access-token repository secret (name in `.github/workflows/gitlab-handoff.yml`) so merges fast-forward GitLab main (Az)
 - [ ] First live GitLab runs: `BUILD_GRAPHS=true`, then `SHARDED=true` Wayback over all 59 sources and Common Crawl (blocked on GitLab main receiving #25 to #28)
 - [ ] Measure shard output size against the 50 MiB cap on a live run; tune `--per-source`
+
+## Evidence by default (Az, 2026-12-07)
+
+Az: the engine must return pertinent results; `--secondary` should be unnecessary. Output option 1: evidence is a second section after the ranked rows.
+
+- [ ] Python: `DataDir.evidence_dir()` (package `evidence/`, then `research/corpora/derived`); `rank` appends a `#evidence` section (one JSON object per ranked pair) by default; `--no-secondary` opts out; `--secondary DIR` only overrides the directory; `--secondary-json` still writes the file
+- [ ] Data packages carry `evidence/` (npm and PyPI) built from `research/corpora/derived`
+- [ ] JS `rank.mjs` parity
+- [ ] Tests, README/docs/NOTICE updated; existing rank goldens run with `--no-secondary` where they compare whole stdout
+- [ ] Kotlin secondary retrieval (still open)

@@ -20,6 +20,7 @@ from .prompt_context import PromptContext
 #: Env var naming the data directory.
 ENV_VAR = "OTHERWISE_DATA"
 _DEFAULT = Path(__file__).resolve().parents[2] / "data"
+_DERIVED = Path(__file__).resolve().parents[2] / "research" / "corpora" / "derived"
 
 FILES = {
     "library": "core/library.tsv",
@@ -43,6 +44,7 @@ class DataDir:
 
     def __init__(self, root: Union[str, "os.PathLike[str]", None] = None):
         explicit = root or os.environ.get(ENV_VAR)
+        self.explicit = bool(explicit)
         if explicit:  # an explicit root is exclusive: no silent fallback to other data
             self.roots = [Path(explicit)]
         else:
@@ -62,6 +64,13 @@ class DataDir:
             if (root / rel).exists():
                 return root / rel
         return self.roots[0] / rel
+
+    def evidence_dir(self) -> Optional[Path]:
+        """Directory of materialized research graphs, or None: ``evidence/`` in a root, else the repository's ``research/corpora/derived``."""
+        candidates = [root / "evidence" for root in self.roots]
+        if not self.explicit:  # an explicit root is exclusive here too
+            candidates.append(_DERIVED)
+        return next((c for c in candidates if c.is_dir()), None)
 
     def read(self, name: str) -> str:
         """Text of a data file; raises DataFileNotFoundError naming the missing file."""

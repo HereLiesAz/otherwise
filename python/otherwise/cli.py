@@ -14,6 +14,8 @@ from .data import DataDir, DataFileNotFoundError
 from .intent import plan_intent
 from .secondary import SecondaryGraph, terms_for
 
+#: Line that starts the evidence section of ``rank`` output; one JSON object per ranked pair follows.
+EVIDENCE_MARK = "#evidence"
 MODES = ["PROBLEM_SOLVING", "RHETORICAL_REFRAME", "CREATIVE_WRITING", "IMAGE_PREMISE"]
 
 
@@ -127,16 +129,24 @@ def _rank(args, data: DataDir) -> str:
         found = index.path(word_of.get(f[0], f[0]).lower(), word_of.get(f[1], f[1]).lower())
         hops, cost = found.split("\t")[:2] if found else ("", "")
         out.append("\t".join(base + [hops, f"{float(cost):.3f}" if cost else ""]))
-    if args.secondary:
-        _write_secondary(args, out, {**word_of, **parsed.get("words", {})})
-    return "\n".join(out)
+    evidence = None if args.no_secondary else _evidence(args, data, out, {**word_of, **parsed.get("words", {})})
+    if args.secondary_json:
+        if evidence is None:
+            raise _Fail("--secondary-json needs research evidence, which --no-secondary or a missing evidence directory leaves out")
+        Path(args.secondary_json).write_text(json.dumps(evidence, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    ranked = "\n".join(out)
+    if evidence:  # a second section: the ranked rows above it are exactly what they were without evidence
+        ranked += "\n" + EVIDENCE_MARK + "\n" + "\n".join(json.dumps(p, ensure_ascii=False) for p in evidence)
+    return ranked
 
 
-def _write_secondary(args, ranked: List[str], words) -> None:
-    """Write per-pair research evidence beside the ranks; the ranked output itself is unchanged."""
-    if not args.secondary_json:
-        raise _Fail("--secondary needs --secondary-json FILE (evidence never alters the ranked output)")
-    graph = SecondaryGraph(args.secondary)
+def _evidence(args, data: DataDir, ranked: List[str], words) -> Optional[list]:
+    """Per-pair research evidence for the ranked pairs; None when there is no evidence directory (said once on stderr)."""
+    directory = Path(args.secondary) if args.secondary else data.evidence_dir()
+    if directory is None:
+        print("otherwise: no research evidence found (install otherwise-engine-data or pass --secondary DIR); ranking without it", file=sys.stderr)
+        return None
+    graph = SecondaryGraph(directory)
     report = []
     for line in ranked:
         anchor, remote = line.split("\t")[:2]
@@ -148,7 +158,7 @@ def _write_secondary(args, ranked: List[str], words) -> None:
         pair["anchor_evidence"] = {t: graph.evidence(t, args.secondary_limit) for t in terms_for(anchor, words)}
         pair["remote_evidence"] = {t: graph.evidence(t, args.secondary_limit) for t in terms_for(remote, words)}
         report.append(pair)
-    Path(args.secondary_json).write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return report
 
 
 def _secondary(args) -> str:
@@ -178,8 +188,9 @@ def main(argv: Optional[List[str]] = None) -> int:
     r.add_argument("--no-word-vectors", action="store_true",
                    help="turn off the SWOW-derived word vectors (pairs then use the MiniLM distance only, as before they existed)")
     r.add_argument("--remote-weight", type=float, default=0.0, help="weight of scaled remoteness added to novelty")
-    r.add_argument("--secondary", metavar="DIR", help="directory of materialized research graphs (research/corpora/derived); not bundled")
-    r.add_argument("--secondary-json", metavar="FILE", help="write per-pair research evidence here; ranks are unchanged")
+    r.add_argument("--secondary", metavar="DIR", help="use this directory of materialized research graphs instead of the bundled evidence")
+    r.add_argument("--no-secondary", action="store_true", help="leave the research evidence section out of the output")
+    r.add_argument("--secondary-json", metavar="FILE", help="also write the per-pair research evidence to this file")
     r.add_argument("--secondary-limit", type=int, default=5, help="evidence items per field (default 5)")
     r.add_argument("--history", help="JSON array of earlier choices ({anchor, remote}); counted as observed")
     p = sub.add_parser("prompt", help="print a synthesis prompt with reference blocks")
