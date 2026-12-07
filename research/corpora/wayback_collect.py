@@ -137,6 +137,8 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
             continue
         count("sources_queried")
         count("captures_selected", len(rows))
+        if not rows:
+            stats.setdefault("sources_without_captures", []).append(source["host"] + source["path"])
         for row in rows:
             try:
                 kind, body = fetch(replay_url(row))
@@ -167,6 +169,9 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
                 except (OSError, ValueError, RuntimeError) as exc:
                     failures.append({"url": row["original"], "timestamp": row["timestamp"], "error": "translation: " + str(exc)})
                     continue
+            if len(" ".join(text.split()).split()) < 100:
+                count("skipped_short")  # the collector would drop it silently; say so in the stage counts
+                continue
             count("pages_yielded")
             yield {"warc-target-uri": canonical(row["original"]), "warc-date": capture_date(row["timestamp"]),
                    "warc-identified-content-language": "eng",
