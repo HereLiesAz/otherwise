@@ -61,7 +61,7 @@ These numeric source field IDs select agricultural and biological sciences, bioc
 
 ## Source register and rights
 
-See [SOURCES.md](SOURCES.md). These corpora live under `research/`, not bundled `data/`, so none of the additional datasets is part of the distributable runtime. Retain source rights and attribution. Do not use the noncommercial datasets or their combined derived indexes for commercial purposes. Do not assume that an open repository licence grants rights to underlying third-party documents or media.
+See [SOURCES.md](SOURCES.md). These corpora live under `research/`, not bundled `data/`, so the additional source corpora are not part of the runtime; only the graphs and vectors derived from them ship, as `evidence/` in the data packages. Retain source rights and attribution. Do not use the noncommercial datasets or their combined derived indexes for commercial purposes. Do not assume that an open repository licence grants rights to underlying third-party documents or media.
 
 ## Secondary evidence lookup
 
@@ -72,10 +72,12 @@ The Python engine reads the materialized graphs directly and still leaves primar
 ~~~sh
 python3 -m otherwise secondary research/corpora/derived "quantum" --limit 3
 python3 -m otherwise secondary research/corpora/derived "wave" "echo" --bridge
+python3 -m otherwise rank --library --anchors surge_then_lull
+python3 -m otherwise rank --library --anchors surge_then_lull --no-secondary
 python3 -m otherwise rank --library --anchors surge_then_lull --secondary research/corpora/derived --secondary-json evidence.json
 ~~~
 
-With `--secondary`, stdout is byte-identical to a run without it; per-pair evidence (observed document frequency, strongest context terms, most similar terms, and context shared by the two ends of a pair) goes only to the JSON file. Evidence is grouped by field, each source in its own context space, with `record_kind` (title or full text) kept visible, and every field gets the same quota whatever its size. The graphs are not bundled with any package; the directory must be supplied explicitly, and the noncommercial research restrictions above still apply. The JavaScript and Kotlin engines do not read these graphs.
+`rank` returns evidence by default: after the ranked rows come a `#evidence` line and one JSON object per ranked pair (observed document frequency, strongest context terms, most similar terms, and context shared by the two ends of a pair). The ranked rows are byte-identical to a run with `--no-secondary`. `--secondary DIR` reads another directory instead of the bundled graphs, and `--secondary-json FILE` also writes the evidence to a file. Evidence is grouped by field, each source in its own context space, with `record_kind` (title or full text) kept visible, and every field gets the same quota whatever its size. The graphs ship in the data packages as `evidence/` (built from `research/corpora/derived`, no source text), and the Python and JavaScript CLIs find them with no flag; the Kotlin engine does not read them yet.
 
 ## Additional science journal collections
 

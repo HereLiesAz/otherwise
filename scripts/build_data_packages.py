@@ -25,6 +25,8 @@ def clean(path):
 def copy(dirs, dest):
     for d in dirs:
         shutil.copytree(ROOT / "data" / d, dest / d)
+    # Observed term graphs and sparse vectors (no text) that every rank run reads for research evidence.
+    shutil.copytree(ROOT / "research" / "corpora" / "derived", dest / "evidence")
 
 
 def licenses(names, dest):
@@ -41,7 +43,7 @@ def npm(name, desc, license_field, dirs, lic, notice_text):
     (d / "package.json").write_text(json.dumps({
         "name": name, "version": VERSION, "description": desc, "license": license_field,
         "repository": {"type": "git", "url": "git+https://github.com/HereLiesAz/otherwise.git"},
-        "files": [*dirs, "NOTICE.md", "LICENSE-*"],
+        "files": [*dirs, "evidence", "NOTICE.md", "LICENSE-*"],
         "exports": {"./package.json": "./package.json"},
     }, indent=2) + "\n", encoding="utf-8")
 
@@ -55,7 +57,7 @@ def py(dist_name, module, desc, license_field, dirs, lic, notice_text):
     licenses(lic, pkg)
     (pkg / "NOTICE.md").write_text(notice_text, encoding="utf-8")
     (pkg / "__init__.py").write_text(
-        f'"""Data files for otherwise-engine. ROOT is the folder holding {", ".join(dirs)}."""\n'
+        f'"""Data files for otherwise-engine. ROOT is the folder holding {", ".join(dirs)} and evidence."""\n'
         "from pathlib import Path\n\nROOT = Path(__file__).resolve().parent\n", encoding="utf-8")
     (d / "pyproject.toml").write_text(f'''[build-system]
 requires = ["setuptools>=68"]
@@ -80,7 +82,7 @@ include-package-data = true
 
 def main():
     notice = (ROOT / "NOTICE.md").read_text(encoding="utf-8")
-    desc = ("Data for the otherwise engine: concept library, lexicon, norms, idioms, vectors and the SWOW word-association graph. "
+    desc = ("Data for the otherwise engine: concept library, lexicon, norms, idioms, vectors, the SWOW word-association graph and research evidence graphs. "
             "Mixed licenses; the SWOW files are CC BY-NC-ND 3.0 (non-commercial). See NOTICE.md.")
     license_field = "SEE LICENSE IN NOTICE.md"
     npm("@hereliesaz/otherwise-data", desc, license_field, DATA_DIRS, LICENSE_FILES, notice)
