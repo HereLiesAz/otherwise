@@ -1,5 +1,5 @@
 # Research acquisition on GitLab CI. Tests run on every push and merge request; acquisition runs only
-# when a person starts a pipeline (Build > Pipelines > New pipeline, or the pipelines API) with SCRIPT set.
+# when a person starts a pipeline (Build > Pipelines > New pipeline, or the pipelines API) with SCRIPT set (or BUILD_GRAPHS=true to regenerate the graphs and vectors).
 # The script comes from this repository at the pipeline's commit, so it is pinned by that SHA. ci/run_acquisition.py
 # runs it without a shell, with a scrubbed environment (no CI_JOB_TOKEN or other variables) and a hard timeout, and
 # fails the run unless the output holds only .tsv, .json and .jsonl files up to 50 MiB. Output is a 7-day artifact:
@@ -24,6 +24,9 @@ variables:
   TIMEOUT_MINUTES:
     value: "30"
     description: "Hard timeout for the script, 1-180"
+  BUILD_GRAPHS:
+    value: "false"
+    description: "Set to true to regenerate the title-corpus graphs and vectors, plus the pinned STM full-text graphs"
 
 test:
   stage: test
@@ -43,4 +46,16 @@ acquire:
   artifacts:
     paths:
       - acquisition-output/
+    expire_in: 7 days
+
+graphs:
+  stage: build
+  timeout: 3h
+  rules:
+    - if: ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $BUILD_GRAPHS == "true"
+  script:
+    - python3 -I ci/run_acquisition.py --root . --script research/corpora/build_derived.py --prefix research/ --arguments-json '["--stm"]' --timeout-minutes 120 --output "$CI_PROJECT_DIR/graphs-output"
+  artifacts:
+    paths:
+      - graphs-output/
     expire_in: 7 days
