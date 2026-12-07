@@ -115,6 +115,34 @@ class WaybackTests(unittest.TestCase):
         self.assertEqual(list(captures([SOURCE], "physics", lambda u: body, lambda u: ("text/html", "<html><p>x</p></html>"), 5, [], stats=stats)), [])
         self.assertEqual(stats["skipped_not_english"], 1)
 
+class ShardedMainTests(unittest.TestCase):
+    def test_shard_owns_only_its_sources_and_empty_shard_succeeds(self):
+        import sys
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+
+        import shard
+        import wayback_collect
+        with tempfile.TemporaryDirectory() as tmp:
+            registry = Path(tmp) / "r.tsv"
+            registry.write_text("host\tpath\tsector\tfield\tsubfield\trights\n"
+                                "example.org\t/science/\tscience\tphysics\tquantum\treview_required\n")
+            owner = next(i for i in (1, 2) if shard.owns("example.org/science/", i, 2))
+            idle = 3 - owner
+            out = Path(tmp) / "idle"
+            argv = ["wayback_collect.py", "physics", "--registry", str(registry), "--no-translate", "--shard", f"{idle}/2",
+                    "--output", str(out)]
+            with mock.patch.object(sys, "argv", argv), mock.patch.object(wayback_collect, "Archive") as archive:
+                wayback_collect.main()
+            archive.return_value.get.assert_not_called()
+            info = json.loads((out / "shard.json").read_text())
+            self.assertEqual((info["sources"], info["documents"], info["index"], info["total"]), ([], 0, idle, 2))
+            self.assertEqual(json.loads((out / "manifest.json").read_text())["documents"], 0)
+            argv = ["wayback_collect.py", "physics", "--registry", str(registry), "--shard", "3/2", "--output", str(Path(tmp) / "bad")]
+            with mock.patch.object(sys, "argv", argv), self.assertRaises(SystemExit):
+                wayback_collect.main()
+
 
 if __name__ == "__main__":
     unittest.main()

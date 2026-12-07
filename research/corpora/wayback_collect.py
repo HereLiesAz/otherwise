@@ -22,7 +22,8 @@ from urllib.parse import quote, urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from archive_collect import HERE, STOP, collect
-from corpus_graph import write_graph
+import shard as sharding
+from corpus_graph import write_graph, write_shard as write_counts
 from topic_crawl import MAX_BYTES, Page, canonical
 from translate_en import PINS, Translator, Unavailable
 
@@ -172,6 +173,17 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
                    "warc-record-id": f"wayback:{row['timestamp']}:{row['digest']}{origin}"}, text
 
 
+def source_key(source):
+    """Stable shard key of a registered source."""
+    return source["host"] + source["path"]
+
+
+def write_shard(documents, args, selected, registry_sha256):
+    """Write this shard's exact counts (statistics only) and provenance for merge_shards.py."""
+    return write_counts(documents, args.output, STOP, args.shard, args.topic, registry_sha256,
+                        [source_key(r) for r in selected])
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("topic", help="Registered sector, field or subfield")
@@ -183,7 +195,14 @@ def main():
     p.add_argument("--delay", type=float, default=2.0)
     p.add_argument("--cdx-limit", type=int, default=500, help="CDX rows fetched per source before sampling (default 500, max 10000)")
     p.add_argument("--no-translate", action="store_true", help="drop pages not tagged English instead of translating them")
+    p.add_argument("--shard", metavar="I/N", help="work on shard I of N: sources are partitioned deterministically and "
+                   "disjointly; writes counts.jsonl and shard.json for merge_shards.py instead of a graph")
     args = p.parse_args()
+    if args.shard:
+        try:
+            sharding.parse(args.shard)
+        except ValueError as exc:
+            p.error(str(exc))
     if not 1 <= args.per_source <= 1000:
         p.error("per-source must be between 1 and 1000")
     if not args.per_source <= args.cdx_limit <= 10000:
@@ -191,6 +210,12 @@ def main():
     with args.registry.open(encoding="utf-8", newline="") as f:
         registry = list(csv.DictReader(f, delimiter="\t"))
     selected = [r for r in registry if args.topic in (r["sector"], r["field"], r["subfield"])]
+    if not selected:
+        p.error("No registered sources for topic: " + args.topic)
+    if args.shard:
+        owned = set(sharding.select([source_key(r) for r in selected], args.shard))
+        selected = [r for r in selected if source_key(r) in owned]
+        registry = selected
     args.output.mkdir(parents=True, exist_ok=False)
     manifest = {"status": "incomplete", "topic": args.topic, "per_source": args.per_source,
                 "from": args.start, "to": args.end,
@@ -202,9 +227,9 @@ def main():
     client = Archive(args.delay)
     stats = {}
     translator = None if args.no_translate else Translator()
-    records = captures(registry, args.topic, lambda u: client.get(u)[1], client.get,
-                       args.per_source, failures, limit=args.cdx_limit, start=args.start, end=args.end, stats=stats,
-                       translator=translator)
+    records = iter(()) if not selected else captures(
+        registry, args.topic, lambda u: client.get(u)[1], client.get, args.per_source, failures,
+        limit=args.cdx_limit, start=args.start, end=args.end, stats=stats, translator=translator)
 
     def documents():
         for doc in collect(records, selected, args.per_source):
@@ -212,7 +237,10 @@ def main():
             yield doc
 
     try:
-        count = write_graph(documents(), args.output, STOP)["documents"]
+        if args.shard:
+            count = write_shard(documents(), args, selected, manifest["registry_sha256"])
+        else:
+            count = write_graph(documents(), args.output, STOP)["documents"]
     finally:
         if translator:
             translator.close()
@@ -222,7 +250,7 @@ def main():
     print(f"wayback: {len(selected)} registered sources, stages {stats}, documents {count}, failures {len(failures)}", file=sys.stderr)
     for failure in failures[:10]:
         print("wayback failure: " + json.dumps(failure), file=sys.stderr)
-    if not count:
+    if not count and not args.shard:  # an empty shard is legitimate; merge_shards.py rejects an empty whole
         raise SystemExit("No eligible captures acquired")
 
 
