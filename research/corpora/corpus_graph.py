@@ -31,7 +31,8 @@ def document_features(text, stop, window=8):
                 nodes.add(term)
                 spans.append((start, start + length, term))
         for i, (start, end, left) in enumerate(spans):
-            for other, finish, right in spans[i + 1:]:
+            for j in range(i + 1, len(spans)):  # index, not a slice: no copy of the remaining spans per window
+                other, finish, right = spans[j]
                 if other >= end + window:
                     break
                 if other >= end and left != right:
@@ -149,7 +150,7 @@ def title_documents(paths, hierarchy):
                 mapping[row["domain_id"]] = row
     for path in paths:
         with path.open(encoding="utf-8", newline="") as f:
-            for id_, domain, title in csv.reader(f, delimiter="\t"):
+            for id_, domain, title in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE):  # titles hold literal quotation marks
                 r = mapping[domain]
                 yield {"id":id_,"sector":r["sector"],"field":r["field"],"subfield":r["subfield"],
                        "source":path.name,"domain":domain,"record_kind":r["record_kind"],"text":title}

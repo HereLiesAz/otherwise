@@ -9,6 +9,11 @@ import re
 HERE = Path(__file__).resolve().parent
 
 
+def key(term):
+    """Fold case and split on anything that is not a letter or digit, accents included."""
+    return " ".join(re.findall(r"[^\W_]+", term.lower()))
+
+
 def query(index, terms, limit=5):
     """Return exact normalized terms, at most limit per field, with original evidence.
 
@@ -17,10 +22,10 @@ def query(index, terms, limit=5):
     """
     if limit < 0:
         raise ValueError("limit must be nonnegative")
-    wanted = {" ".join(re.findall(r"[a-z0-9]+", t.lower())) for t in terms}
+    wanted = {key(t) for t in terms}
     groups = {}
     for row in index:
-        if row["term"] not in wanted:
+        if key(row["term"]) not in wanted:
             continue
         for item in row["field_rates"].split("|"):
             field, rate = item.split("=", 1)

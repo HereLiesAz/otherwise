@@ -3,7 +3,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from corpus_graph import document_features, write_graph
+import time
+
+from corpus_graph import document_features, title_documents, write_graph
 
 
 class CorpusGraphTests(unittest.TestCase):
@@ -29,6 +31,22 @@ class CorpusGraphTests(unittest.TestCase):
             provenance = [json.loads(x) for x in (p/"provenance.jsonl").read_text().splitlines()]
             self.assertTrue(all("text" not in r for r in provenance))
             self.assertFalse((p/"documents.jsonl").exists())
+
+
+    def test_context_window_extraction_is_linear_in_line_length(self):
+        start = time.perf_counter()
+        nodes, edges = document_features("quantum wave " * 20000, set())
+        self.assertIn(("quantum", "wave"), edges)
+        self.assertLess(time.perf_counter() - start, 5)
+
+    def test_title_tsv_quotes_are_literal(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            (p / "hier.tsv").write_text("domain_id\tsector\tfield\tsubfield\trecord_kind\nd\tscience\tphysics\tgeneral\ttitle\n")
+            (p / "titles.tsv").write_text('1\td\t"Hadron-in-fat-jet\'\'\n2\td\tsecond title\n3\td\tthird title\n')
+            docs = list(title_documents([p / "titles.tsv"], [p / "hier.tsv"]))
+            self.assertEqual([d["id"] for d in docs], ["1", "2", "3"])
+            self.assertTrue(docs[0]["text"].startswith('"Hadron'))
 
 
 if __name__ == "__main__":
