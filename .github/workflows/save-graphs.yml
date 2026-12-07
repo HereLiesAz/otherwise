@@ -2,7 +2,8 @@
 # (the project is public, so nothing is needed to read its artifacts) and opens a pull request that adds them under
 # research/corpora/derived/NAME. GitLab artifacts expire after seven days; this is how a run is kept.
 # Run it by hand: Actions > Save GitLab graphs > Run workflow, with the GitLab pipeline id and a directory name.
-# Nothing is merged here: a person merges the pull request. Only graph, vector and provenance files are accepted
+# Nothing is merged here: a person merges the pull request. If the repository forbids Actions from opening pull requests
+# (Settings > Actions > General), the branch is still pushed and the run says where to open one. Only graph, vector and provenance files are accepted
 # (ci/save_graphs.py), so no source text can be committed. No third-party actions are used.
 # Pushes made with the workflow's own GitHub token do not start other workflows, so run the PR's checks by hand if needed.
 name: Save GitLab graphs
@@ -68,4 +69,8 @@ jobs:
           git -c user.name="github-actions" -c user.email="actions@users.noreply.github.com" commit --quiet -m "Save GitLab pipeline $PIPELINE graphs as derived/$NAME"
           git push --quiet origin "$branch"
           body="Graphs, vectors and provenance from GitLab pipeline $PIPELINE (job $JOB, job id $job_id), saved before the artifact expires. No source text. Document counts are in research/corpora/derived/$NAME/graph-manifest.json."
-          gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="Save graphs: $NAME" -f head="$branch" -f base=main -f body="$body" -F draft=true --jq .html_url
+          if ! gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="Save graphs: $NAME" -f head="$branch" -f base=main -f body="$body" -F draft=true --jq .html_url; then
+            # The repository setting "Allow GitHub Actions to create and approve pull requests" is off. The branch is pushed;
+            # a person opens the pull request from it.
+            echo "::warning::Could not open the pull request; the graphs are on branch $branch. Open one at https://github.com/$GITHUB_REPOSITORY/compare/$branch"
+          fi
