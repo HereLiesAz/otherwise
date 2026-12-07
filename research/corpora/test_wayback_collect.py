@@ -3,6 +3,7 @@ import unittest
 from urllib.error import HTTPError, URLError
 
 from archive_collect import collect
+from translate_en import Translator, Unavailable
 from wayback_collect import Archive, ArchiveRedirect, captures, capture_date, cdx_url, parse_cdx, replay_url, sample_captures
 
 SOURCE = dict(host="example.org", path="/science/", sector="science", field="physics",
@@ -76,6 +77,43 @@ class WaybackTests(unittest.TestCase):
         with self.assertRaises(URLError):
             client.get("https://web.archive.org/x")
         self.assertEqual(len(calls), 5)
+
+
+    def test_untagged_and_foreign_pages_are_detected_and_translated(self):
+        body = json.dumps([HEADER, row("20050101000000", "https://example.org/science/a"),
+                           row("20060101000000", "https://example.org/science/b", "E"),
+                           row("20070101000000", "https://example.org/science/c", "F"),
+                           row("20080101000000", "https://example.org/science/d", "G")])
+        languages = {"untagged-es": "es", "untagged-en": "en", "untagged-xx": "xx", "tagged-fr": "fr"}
+        names = {"a": "untagged-es", "b": "untagged-en", "c": "untagged-xx", "d": "tagged-fr"}
+
+        def fetch(url):
+            lang = ' lang="fr"' if url.endswith("d") else ""
+            return "text/html", f"<html{lang}><p>" + (names[url[-1]] + " ") * 200 + "</p></html>"
+
+        def detect(text):
+            return languages[text.split()[0]]
+
+        def loader(code):
+            if code == "xx":
+                raise Unavailable("no model")
+            return lambda text: "translated " + text
+
+        t = Translator(loader=loader, detect=detect)
+        stats = {}
+        records = list(captures([SOURCE], "physics", lambda u: body, fetch, 5, [], stats=stats, translator=t))
+        self.assertEqual(sorted(h["warc-record-id"] for h, _ in records),
+                         ["wayback:20050101000000:D:translated-es", "wayback:20060101000000:E", "wayback:20080101000000:G:translated-fr"])
+        self.assertEqual(sorted(text.split()[0] for _, text in records), ["translated", "translated", "untagged-en"])
+        self.assertEqual(stats["translated"], 2)
+        self.assertEqual(stats["detected_english"], 1)
+        self.assertEqual(stats["skipped_untranslatable"], 1)
+
+    def test_without_a_translator_untagged_pages_are_still_dropped(self):
+        body = json.dumps([HEADER, row("20050101000000", "https://example.org/science/a")])
+        stats = {}
+        self.assertEqual(list(captures([SOURCE], "physics", lambda u: body, lambda u: ("text/html", "<html><p>x</p></html>"), 5, [], stats=stats)), [])
+        self.assertEqual(stats["skipped_not_english"], 1)
 
 
 if __name__ == "__main__":
