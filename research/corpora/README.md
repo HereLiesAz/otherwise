@@ -103,6 +103,20 @@ python3 research/corpora/gutenberg_collect.py mathematics --quota 100 --output /
 
 The topic is a sector, field or subfield. `--shard I/N` partitions books disjointly by hash, so `SCRIPT=research/corpora/gutenberg_collect.py` with `SHARDED=true` works in the pipeline and merges exactly like the other crawlers.
 
+## Patent acquisition
+
+`patents_collect.py` reads patent text by three independent routes, all into `invention/patents`, with the CPC section letter as the subfield (for example `cpc_g_physics_and_computing`). Only counts, graphs, vectors and per-patent provenance are written.
+
+- `--route hupd`: the Harvard USPTO Patent Dataset on Hugging Face, applications filed 2004 to 2018. Keyless. Each year is one archive of several gigabytes, but only the first `--quota` records are read before the stream is closed. Live-checked.
+- `--route google`: Google Patents public search for `--query` terms (repeatable). Recent patents, keyless, but an undocumented endpoint: it answered 503 for some pages in a live check, and each such page is recorded as a failure. Use a larger `--delay` for bigger runs.
+- `--route odp`: the USPTO Open Data Portal bulk full-text product (`--product`, default `PTGRXML`; the newest `--files` files). Needs a free key in the `USPTO_ODP_API_KEY` environment variable (a GitLab CI variable on the runners); without one it stops with a message. Written against the published product listing and covered by mocked tests only, not yet run against the live service.
+
+~~~
+python3 research/corpora/patents_collect.py patents --route hupd --years 2016-2018 --quota 200 --output /path/to/patent-graph
+~~~
+
+Work units (years, queries, files) are partitioned disjointly by `--shard I/N`, so the routes run in the pipeline like the other collectors.
+
 ## Keeping a finished crawl
 
 GitLab artifacts expire after seven days. To keep a run, use Actions > Save GitLab graphs > Run workflow on GitHub with the GitLab pipeline id and a directory name (for example `commoncrawl-2026-12`). The workflow downloads the pipeline's `merge` job artifact (the GitLab project is public, so no login is needed to read it), checks it with `ci/save_graphs.py`, and opens a draft pull request adding it under `research/corpora/derived/NAME`. `save_graphs.py` accepts only per-field `nodes.tsv`, `edges.tsv` and `vectors.jsonl` plus `graph-manifest.json` and `provenance.jsonl`, refuses any other file, any file over 50 MiB and an existing destination, so source text cannot be committed. The evidence search finds new directories on its own, because it globs every `nodes.tsv` under `derived`. Runs started by the workflow do not start other workflows, so run a PR's checks by hand if you need them.
