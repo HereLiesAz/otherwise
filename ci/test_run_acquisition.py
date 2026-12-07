@@ -20,6 +20,17 @@ class RunAcquisitionTests(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def test_size_bound_is_adjustable_up_to_the_ceiling(self):
+        out = self.root / "o"
+        out.mkdir()
+        (out / "big.json").write_bytes(b"x" * (2 * 1024 * 1024))
+        with self.assertRaises(ValueError):
+            check_output(out, 1024 * 1024)
+        self.assertEqual(check_output(out, 3 * 1024 * 1024), 2 * 1024 * 1024)
+        for bad in (0, 96):
+            with self.assertRaises(ValueError):
+                run("research/collect.py", "research/", "[]", 1, self.root / "o2", self.root, bad)
+
     def test_script_must_be_python_under_prefix(self):
         for bad in ("../x.py", "research/../x.py", "/etc/x.py", "other/collect.py", "research/collect.sh"):
             with self.assertRaises(ValueError, msg=bad):
