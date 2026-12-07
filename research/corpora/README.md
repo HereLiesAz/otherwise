@@ -93,13 +93,15 @@ The output directory contains full text with capture provenance, a registry dige
 
 ## Wayback acquisition
 
-`wayback_collect.py` discovers captures for a registered sector, field or subfield through the Internet Archive CDX server (successful HTML only, one row per content digest), samples them evenly across capture years, replays each unmodified (`id_`), extracts visible English text and streams it through the archive collector into `corpus_graph.write_graph`. No page text is written.
+`wayback_collect.py` discovers captures for a registered sector, field or subfield through the Internet Archive CDX server (successful HTML only, one row per content digest), samples them evenly across capture years, replays each unmodified (`id_`), extracts visible text, translates anything not tagged English, and streams it through the archive collector into `corpus_graph.write_graph`. No page text is written.
 
 ~~~sh
 python3 research/corpora/wayback_collect.py physics --per-source 20 --from 2005 --output /path/to/wayback-graph
 ~~~
 
-Requests are rate limited (at least one second) and honor `Retry-After`; redirects are followed only inside `web.archive.org/web/`. Blocked or excluded captures are recorded as failures in `manifest.json` and not retried another way. Replay does not consult the original site's robots.txt, so keep the registry to sources whose rights you have reviewed. The module is covered by offline tests; a live run was not possible from the build container (archive.org refused the connection), so run it through the central acquisition workflow below.
+Pages whose `lang` is missing or not `en` are never trusted: the language is detected from the text (`langdetect`) and, unless English, translated to English offline with the open Argos Translate models (`translate_en.py`, run directly through CTranslate2, no torch). Translated text feeds term counting only and is never stored; the record id gains a `:translated-XX` suffix. Dependencies are installed lazily and pinned into a temporary directory; models come from `argos-net.com` over HTTPS, at most four languages per run, and each model's SHA-256 is recorded under `translation` in `manifest.json`. Machine translation of small samples is noisy; treat translated-page evidence as lower quality than native English. `--no-translate` restores the old behavior (drop untagged pages). The first use of a language downloads a model of roughly 300 MB.
+
+Requests are rate limited (at least one second) and honor `Retry-After`; redirects are followed only inside `web.archive.org/web/`. Blocked or excluded captures are recorded as failures in `manifest.json` and not retried another way. Replay does not consult the original site's robots.txt, so keep the registry to sources whose rights you have reviewed. The module is covered by offline tests; the build container cannot reach archive.org, so live runs go through the central acquisition workflow below.
 
 ## Central acquisition workflow
 
