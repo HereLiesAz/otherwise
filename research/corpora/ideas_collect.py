@@ -131,20 +131,29 @@ def reddit_items(subreddit, min_score, pages, opener=None, delay=1.0):
 def rss_items(url, opener=None, delay=1.0):
     root = ET.fromstring(get(url, opener, delay=delay))
     for item in list(root.iter("item")) + list(root.iter("{http://www.w3.org/2005/Atom}entry")):
-        parts = [(child.text or "") for child in item if child.tag.split("}")[-1] in ("title", "description", "summary", "content")]
+        # itertext keeps the body of Atom XHTML content (nested elements); escaped HTML is plain text and passes through plain().
+        parts = ["".join(child.itertext()) for child in item if child.tag.split("}")[-1] in ("title", "description", "summary", "content")]
         text = plain(" ".join(parts))
         if text:
             yield "feeds", text
 
 
 def stackexchange_items(posts_xml):
-    """Questions from a Stack Exchange Posts.xml: title and body, as plain text."""
-    for _, element in ET.iterparse(io.BytesIO(posts_xml)):
-        if element.tag == "row" and element.get("PostTypeId") == "1":
-            text = plain((element.get("Title") or "") + ". " + (element.get("Body") or ""))
-            if text:
-                yield "q_and_a", text
-        element.clear()
+    """Questions from a Stack Exchange Posts.xml (a path, or bytes), streamed: title and body, as plain text.
+    Finished rows are cleared from the root so memory does not grow with the dump."""
+    source = io.BytesIO(posts_xml) if isinstance(posts_xml, (bytes, bytearray)) else str(posts_xml)
+    root = None
+    for event, element in ET.iterparse(source, events=("start", "end")):
+        if event == "start":
+            if root is None:
+                root = element
+            continue
+        if element.tag == "row":
+            if element.get("PostTypeId") == "1":
+                text = plain((element.get("Title") or "") + ". " + (element.get("Body") or ""))
+                if text:
+                    yield "q_and_a", text
+            root.clear()
 
 
 def kickstarter_dump(opener=None):
@@ -235,7 +244,7 @@ def main():
         for unit in units:
             if args.route == "stackexchange":
                 try:
-                    stream = stackexchange_items(Path(args.posts).read_bytes())
+                    stream = stackexchange_items(args.posts)
                     for i, (sub, text) in enumerate(batches(stream, args.batch)):
                         doc = document("stackexchange", unit, i, "diy", sub, text, "")
                         if doc:

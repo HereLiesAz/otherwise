@@ -81,6 +81,20 @@ class IdeaTests(unittest.TestCase):
         xml = b'<posts><row PostTypeId="1" Title="How to?" Body="&lt;p&gt;Fix a sink&lt;/p&gt;"/><row PostTypeId="2" Body="answer"/></posts>'
         self.assertEqual(list(ic.stackexchange_items(xml)), [("q_and_a", "How to?. Fix a sink")])
 
+    def test_atom_xhtml_content_keeps_nested_text(self):
+        atom = (b'<feed xmlns="http://www.w3.org/2005/Atom" xmlns:h="http://www.w3.org/1999/xhtml"><entry><title>T</title>'
+                b'<content type="xhtml"><h:div><h:p>Nested</h:p> <h:p>words</h:p></h:div></content></entry></feed>')
+        self.assertEqual(list(ic.rss_items("https://x/f", lambda r, timeout=0: Resp(atom), delay=0)), [("feeds", "T Nested words")])
+
+    def test_stackexchange_streams_from_a_path_and_frees_rows(self):
+        import tempfile
+        from pathlib import Path
+        rows = "".join(f'<row PostTypeId="1" Title="Q{i}" Body="b{i}"/>' for i in range(3))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "Posts.xml"
+            path.write_text(f"<posts>{rows}</posts>", encoding="utf-8")
+            self.assertEqual([t for _, t in ic.stackexchange_items(path)], ["Q0. b0", "Q1. b1", "Q2. b2"])
+
     def test_failed_unit_is_recorded(self):
         def opener(request, timeout=0):
             raise OSError("down")
