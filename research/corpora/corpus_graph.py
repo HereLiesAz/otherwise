@@ -125,6 +125,20 @@ def write_graph(documents, output, stop, min_df=2, window=8):
     return render_graph(tally, output, min_df, window)
 
 
+def write_shard(documents, output, stop, spec, topic, registry_sha256, sources, window=8):
+    """Write one shard's exact counts, provenance and descriptor for merge_shards.py; returns its document count."""
+    import shard
+    index, total = shard.parse(spec)
+    output = Path(output)
+    with (output / "provenance.jsonl").open("w", encoding="utf-8") as provenance:
+        tally = tally_documents(documents, stop, provenance, window)
+    tally.dump(output / "counts.jsonl")
+    (output / "shard.json").write_text(json.dumps({
+        "index": index, "total": total, "topic": topic, "registry_sha256": registry_sha256, "window": window,
+        "sources": sorted(sources), "documents": tally.documents}, indent=2), encoding="utf-8")
+    return tally.documents
+
+
 def render_graph(tally, output, min_df=2, window=8):
     """Turn a tally into per-field nodes, edges, sparse PPMI vectors and graph-manifest.json."""
     if min_df < 1 or window < 1:

@@ -23,7 +23,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from archive_collect import HERE, STOP, collect
 import shard as sharding
-from corpus_graph import tally_documents, write_graph
+from corpus_graph import write_graph, write_shard as write_counts
 from topic_crawl import MAX_BYTES, Page, canonical
 from translate_en import PINS, Translator, Unavailable
 
@@ -180,14 +180,8 @@ def source_key(source):
 
 def write_shard(documents, args, selected, registry_sha256):
     """Write this shard's exact counts (statistics only) and provenance for merge_shards.py."""
-    index, total = sharding.parse(args.shard)
-    with (args.output / "provenance.jsonl").open("w", encoding="utf-8") as provenance:
-        tally = tally_documents(documents, STOP, provenance)
-    tally.dump(args.output / "counts.jsonl")
-    (args.output / "shard.json").write_text(json.dumps({
-        "index": index, "total": total, "topic": args.topic, "registry_sha256": registry_sha256, "window": 8,
-        "sources": sorted(source_key(r) for r in selected), "documents": tally.documents}, indent=2), encoding="utf-8")
-    return tally.documents
+    return write_counts(documents, args.output, STOP, args.shard, args.topic, registry_sha256,
+                        [source_key(r) for r in selected])
 
 
 def main():

@@ -29,6 +29,6 @@
 - [ ] Move the crawler workflow out of HereLiesAz/workflows (destination TBD)
 - [ ] raw STM text remains in git history before this change; rewriting history is Az's call
 - [x] Sharded, concurrent, disjoint crawler runs with exact merge (shard.py, `--shard I/N`, merge_shards.py, `SHARDED=true` GitLab jobs)
-- [ ] Common Crawl WET acquisition on the shard framework (needs a WET file list; shard key = file path)
+- [x] Common Crawl WET acquisition on the shard framework (`archive_collect.py --crawl --files --shard`; live-checked 8 files, 2 shards, merged)
 - [ ] First live GitLab runs: `BUILD_GRAPHS=true`, then `SHARDED=true` Wayback over all 59 sources (blocked on #25, #26, #27 merging and mirroring)
 - [ ] Measure shard output size against the 50 MiB cap on a live run; tune `--per-source`
