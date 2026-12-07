@@ -1,0 +1,1087 @@
+{
+  "schema": "crossbee-tsv-v1",
+  "record_fields": [
+    "document_id",
+    "domain",
+    "text"
+  ],
+  "text_kind": "bibliographic_or_catalog_title; no abstracts or full text",
+  "sources": [
+    {
+      "repository": "akastrin/ida2025lbd",
+      "revision": "7f5df6c4fa2b070cd3d422dda0349be8b380dcb3",
+      "path": "notebooks/input/Magnesium_Migraine_before1988.txt",
+      "encoding": "source bytes decoded ISO-8859-1",
+      "blob_sha": "32436ec2d170c6c1e2b4fe6f92884fcef64c9671"
+    },
+    {
+      "repository": "bldavies/nberwp",
+      "revision": "d57fbc5e2233c654c7a7576676ef6b7c95ad723d",
+      "path": "data-raw/papers.csv",
+      "encoding": "utf-8",
+      "blob_sha": "6812406e49f89de3466941cd8ba04c77425f87fc"
+    },
+    {
+      "repository": "bldavies/nberwp",
+      "revision": "d57fbc5e2233c654c7a7576676ef6b7c95ad723d",
+      "path": "data-raw/paper_programs.csv",
+      "encoding": "utf-8",
+      "blob_sha": "ec7254453eed65f1e8392329d49994231b614d46"
+    },
+    {
+      "repository": "bldavies/nberwp",
+      "revision": "d57fbc5e2233c654c7a7576676ef6b7c95ad723d",
+      "path": "data-raw/programs.csv",
+      "encoding": "utf-8",
+      "blob_sha": "9597e56b4e85b6bbbb2a0c2bdd6120be0aba905a"
+    },
+    {
+      "repository": "art-institute-of-chicago/api-data",
+      "revision": "0e195caa5d9fbbf84c362315b29216116ffdd360",
+      "path": "getting-started/allArtworks.jsonl",
+      "encoding": "utf-8",
+      "blob_sha": "743984ddece7457645f861f29d8344212eb966c8",
+      "rights": "CC0 metadata; artwork images and other media not included"
+    },
+    {
+      "repository": "olivettigroup/cross-domain-exploration",
+      "revision": "dfba5d083c6c201fb5c42c2a27221bc0d767daf1",
+      "path": "domain-dataset/dataset_materials_science_subdomains.json",
+      "encoding": "utf-8",
+      "blob_sha": "409c86b13b8a2813d50151553129f2768c6b9639",
+      "rights": "CC BY-NC 4.0 per domain-dataset/datasheet.md; title-only sample; research use only"
+    },
+    {
+      "repository": "ourresearch/openalex-topic-classification",
+      "revision": "98df3b96c36128819075dd86949c9f18411fab40",
+      "path": "v2/data/topics/topics.json",
+      "blob_sha": "c1620122f33f35b87218abe122fdc026b1d61555",
+      "encoding": "utf-8",
+      "rights": "CC0; topic names, hierarchy and keywords only"
+    },
+    {
+      "repository": "leonardocppn/arxiv-pulse",
+      "revision": "9f84e565cb2992c99fab0273cce2e5cdb0918845",
+      "path": "data/arxiv_sample.csv",
+      "blob_sha": "478e58a58725647738efad93f1d95c5caa0acc15",
+      "encoding": "utf-8",
+      "rights": "arXiv bibliographic titles and primary categories; source project has no declared licence, metadata facts only; verify further reuse"
+    },
+    {
+      "repository": "MTG/mtg-jamendo-dataset",
+      "revision": "cafd8e20c265ed84f1e61f1c875327971f43a62f",
+      "path": "data/raw.meta.tsv",
+      "blob_sha": "b04c274789a6de3c0f8d40ef69aa5699e48d5e4f",
+      "encoding": "utf-8",
+      "rights": "CC BY-NC-SA 4.0, non-commercial research only; metadata, not audio"
+    },
+    {
+      "repository": "MTG/mtg-jamendo-dataset",
+      "revision": "cafd8e20c265ed84f1e61f1c875327971f43a62f",
+      "path": "data/raw.tsv",
+      "blob_sha": "ceed27d242523964ed35e67b0de8175fca0ff0af",
+      "encoding": "utf-8",
+      "rights": "CC BY-NC-SA 4.0, non-commercial research only; genre tags, not audio"
+    },
+    {
+      "repository": "google-research-datasets/genre2movies",
+      "revision": "73b8f5047393e73ed91a349df8bd010632cad070",
+      "path": "genre2movies.csv",
+      "blob_sha": "505297e00ba7e7316c7aad2660d6ac43a371bb83",
+      "encoding": "utf-8",
+      "rights": "CC BY 4.0, Google LLC; derived from Wikidata annotations"
+    }
+  ],
+  "sampling": {
+    "method": "FNV-1a 32-bit of prefixed record ID; ascending hash with ID tie-break; sorted by ID in each domain",
+    "caps": {
+      "science_per_domain": 1000,
+      "business_per_domain": 500,
+      "creative_per_domain": 500,
+      "materials_science_per_domain": 300,
+      "arxiv_per_primary_category": 300,
+      "music_per_single_genre": 150,
+      "film_per_single_genre": 150
+    },
+    "crossbee_raw_records": 16156,
+    "crossbee_excluded": 364,
+    "nber_input_papers": 30083,
+    "nber_excluded": {
+      "missing_program": 306,
+      "multiple_programs": 16053,
+      "duplicate_or_blank": 0
+    },
+    "art_input_records": 140127,
+    "art_excluded": 45509,
+    "materials_input_records": 39699,
+    "materials_excluded": 0
+  },
+  "domains": {
+    "business_asset_pricing": {
+      "available": 932,
+      "selected": 500
+    },
+    "business_children": {
+      "available": 92,
+      "selected": 92
+    },
+    "business_corporate_finance": {
+      "available": 601,
+      "selected": 500
+    },
+    "business_development_economics": {
+      "available": 213,
+      "selected": 213
+    },
+    "business_development_of_the_american_economy": {
+      "available": 581,
+      "selected": 500
+    },
+    "business_economic_fluctuations_and_growth": {
+      "available": 1590,
+      "selected": 500
+    },
+    "business_economics_of_aging": {
+      "available": 305,
+      "selected": 305
+    },
+    "business_economics_of_education": {
+      "available": 188,
+      "selected": 188
+    },
+    "business_environment_and_energy_economics": {
+      "available": 364,
+      "selected": 364
+    },
+    "business_health_care": {
+      "available": 216,
+      "selected": 216
+    },
+    "business_health_economics": {
+      "available": 542,
+      "selected": 500
+    },
+    "business_industrial_organization": {
+      "available": 413,
+      "selected": 413
+    },
+    "business_international_finance_and_macroeconomics": {
+      "available": 1106,
+      "selected": 500
+    },
+    "business_international_trade_and_investment": {
+      "available": 1112,
+      "selected": 500
+    },
+    "business_labor_studies": {
+      "available": 1833,
+      "selected": 500
+    },
+    "business_law_and_economics": {
+      "available": 202,
+      "selected": 202
+    },
+    "business_monetary_economics": {
+      "available": 790,
+      "selected": 500
+    },
+    "business_political_economics": {
+      "available": 267,
+      "selected": 267
+    },
+    "business_productivity_innovation_and_entrepreneurship": {
+      "available": 719,
+      "selected": 500
+    },
+    "business_public_economics": {
+      "available": 1478,
+      "selected": 500
+    },
+    "business_technical_working_papers": {
+      "available": 180,
+      "selected": 180
+    },
+    "science_magnesium": {
+      "available": 9980,
+      "selected": 1000
+    },
+    "science_migraine": {
+      "available": 5812,
+      "selected": 1000
+    },
+    "creative_aic_archives": {
+      "available": 232,
+      "selected": 232
+    },
+    "creative_applied_arts_of_europe": {
+      "available": 2401,
+      "selected": 500
+    },
+    "creative_architecture_and_design": {
+      "available": 5221,
+      "selected": 500
+    },
+    "creative_arts_of_africa": {
+      "available": 1053,
+      "selected": 500
+    },
+    "creative_arts_of_asia": {
+      "available": 14537,
+      "selected": 500
+    },
+    "creative_arts_of_greece_rome_and_byzantium": {
+      "available": 1042,
+      "selected": 500
+    },
+    "creative_arts_of_the_americas": {
+      "available": 3159,
+      "selected": 500
+    },
+    "creative_contemporary_art": {
+      "available": 1676,
+      "selected": 500
+    },
+    "creative_modern_and_contemporary_art": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_modern_art": {
+      "available": 446,
+      "selected": 446
+    },
+    "creative_painting_and_sculpture_of_europe": {
+      "available": 2036,
+      "selected": 500
+    },
+    "creative_photography_and_media": {
+      "available": 17408,
+      "selected": 500
+    },
+    "creative_prints_and_drawings": {
+      "available": 40803,
+      "selected": 500
+    },
+    "creative_ryerson_and_burnham_libraries_special_collections": {
+      "available": 338,
+      "selected": 338
+    },
+    "creative_textiles": {
+      "available": 4261,
+      "selected": 500
+    },
+    "science_materials_alloys": {
+      "available": 187,
+      "selected": 187
+    },
+    "science_materials_biomaterials": {
+      "available": 139,
+      "selected": 139
+    },
+    "science_materials_carbon_materials": {
+      "available": 53,
+      "selected": 53
+    },
+    "science_materials_ceramics": {
+      "available": 1197,
+      "selected": 300
+    },
+    "science_materials_composite_materials": {
+      "available": 2026,
+      "selected": 300
+    },
+    "science_materials_electrochemistry": {
+      "available": 2364,
+      "selected": 300
+    },
+    "science_materials_fuel_cells": {
+      "available": 3074,
+      "selected": 300
+    },
+    "science_materials_lithium_ion_batteries": {
+      "available": 531,
+      "selected": 300
+    },
+    "science_materials_magnetic_materials": {
+      "available": 1620,
+      "selected": 300
+    },
+    "science_materials_microstructure": {
+      "available": 4032,
+      "selected": 300
+    },
+    "science_materials_nanomaterials": {
+      "available": 10865,
+      "selected": 300
+    },
+    "science_materials_optical_properties": {
+      "available": 2142,
+      "selected": 300
+    },
+    "science_materials_photocatalysis": {
+      "available": 2146,
+      "selected": 300
+    },
+    "science_materials_polymers": {
+      "available": 1147,
+      "selected": 300
+    },
+    "science_materials_semiconductors": {
+      "available": 1223,
+      "selected": 300
+    },
+    "science_materials_solar_cells": {
+      "available": 1846,
+      "selected": 300
+    },
+    "science_materials_thermodynamics": {
+      "available": 277,
+      "selected": 277
+    },
+    "science_materials_thin_films": {
+      "available": 4830,
+      "selected": 300
+    },
+    "science_computer_science_artificial_intelligence": {
+      "available": 154,
+      "selected": 154
+    },
+    "science_computer_science_computational_linguistics": {
+      "available": 256,
+      "selected": 256
+    },
+    "science_computer_science_computer_vision": {
+      "available": 337,
+      "selected": 300
+    },
+    "science_computer_science_machine_learning": {
+      "available": 273,
+      "selected": 273
+    },
+    "science_physics_general_relativity_and_quantum_cosmology": {
+      "available": 232,
+      "selected": 232
+    },
+    "science_physics_high_energy_phenomenology": {
+      "available": 282,
+      "selected": 282
+    },
+    "science_physics_high_energy_theory": {
+      "available": 220,
+      "selected": 220
+    },
+    "science_physics_nuclear_theory": {
+      "available": 23,
+      "selected": 23
+    },
+    "science_physics_quantum_physics": {
+      "available": 324,
+      "selected": 300
+    },
+    "science_statistics_machine_learning": {
+      "available": 19,
+      "selected": 19
+    },
+    "creative_music_60s": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_70s": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_80s": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_8bit": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_acidjazz": {
+      "available": 22,
+      "selected": 22
+    },
+    "creative_music_african": {
+      "available": 8,
+      "selected": 8
+    },
+    "creative_music_alternative": {
+      "available": 116,
+      "selected": 116
+    },
+    "creative_music_alternativerock": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_music_ambient": {
+      "available": 384,
+      "selected": 150
+    },
+    "creative_music_asian": {
+      "available": 14,
+      "selected": 14
+    },
+    "creative_music_atmospheric": {
+      "available": 6,
+      "selected": 6
+    },
+    "creative_music_blues": {
+      "available": 113,
+      "selected": 113
+    },
+    "creative_music_bluesrock": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_bossanova": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_music_breakbeat": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_music_breakcore": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_britpop": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_cabaret": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_music_celtic": {
+      "available": 18,
+      "selected": 18
+    },
+    "creative_music_chanson": {
+      "available": 7,
+      "selected": 7
+    },
+    "creative_music_chansonfrancaise": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_music_chillout": {
+      "available": 36,
+      "selected": 36
+    },
+    "creative_music_choral": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_christian": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_classical": {
+      "available": 1560,
+      "selected": 150
+    },
+    "creative_music_classicrock": {
+      "available": 9,
+      "selected": 9
+    },
+    "creative_music_country": {
+      "available": 45,
+      "selected": 45
+    },
+    "creative_music_dance": {
+      "available": 37,
+      "selected": 37
+    },
+    "creative_music_darkambient": {
+      "available": 8,
+      "selected": 8
+    },
+    "creative_music_darkwave": {
+      "available": 14,
+      "selected": 14
+    },
+    "creative_music_deathmetal": {
+      "available": 9,
+      "selected": 9
+    },
+    "creative_music_deephouse": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_disco": {
+      "available": 6,
+      "selected": 6
+    },
+    "creative_music_downtempo": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_music_drumnbass": {
+      "available": 18,
+      "selected": 18
+    },
+    "creative_music_dub": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_dubstep": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_music_easylistening": {
+      "available": 318,
+      "selected": 150
+    },
+    "creative_music_electrodance": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_electronic": {
+      "available": 2083,
+      "selected": 150
+    },
+    "creative_music_electronik": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_electropop": {
+      "available": 17,
+      "selected": 17
+    },
+    "creative_music_electrorock": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_eletronica": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_ethnicrock": {
+      "available": 9,
+      "selected": 9
+    },
+    "creative_music_ethno": {
+      "available": 12,
+      "selected": 12
+    },
+    "creative_music_experimental": {
+      "available": 271,
+      "selected": 150
+    },
+    "creative_music_flamenco": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_music_folk": {
+      "available": 126,
+      "selected": 126
+    },
+    "creative_music_freejazz": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_funk": {
+      "available": 50,
+      "selected": 50
+    },
+    "creative_music_fusion": {
+      "available": 11,
+      "selected": 11
+    },
+    "creative_music_gangstarap": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_music_gospel": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_music_gothic": {
+      "available": 36,
+      "selected": 36
+    },
+    "creative_music_grindcore": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_grunge": {
+      "available": 9,
+      "selected": 9
+    },
+    "creative_music_hardcore": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_music_hardrock": {
+      "available": 31,
+      "selected": 31
+    },
+    "creative_music_hardtek": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_hiphop": {
+      "available": 339,
+      "selected": 150
+    },
+    "creative_music_house": {
+      "available": 65,
+      "selected": 65
+    },
+    "creative_music_idm": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_improvisation": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_indie": {
+      "available": 41,
+      "selected": 41
+    },
+    "creative_music_industrial": {
+      "available": 31,
+      "selected": 31
+    },
+    "creative_music_instrumentalpop": {
+      "available": 14,
+      "selected": 14
+    },
+    "creative_music_instrumentalrock": {
+      "available": 7,
+      "selected": 7
+    },
+    "creative_music_jazz": {
+      "available": 306,
+      "selected": 150
+    },
+    "creative_music_jazzfunk": {
+      "available": 12,
+      "selected": 12
+    },
+    "creative_music_jazzfusion": {
+      "available": 6,
+      "selected": 6
+    },
+    "creative_music_jungle": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_latin": {
+      "available": 35,
+      "selected": 35
+    },
+    "creative_music_lofi": {
+      "available": 9,
+      "selected": 9
+    },
+    "creative_music_lounge": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_music_medieval": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_metal": {
+      "available": 184,
+      "selected": 150
+    },
+    "creative_music_middleeastern": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_music_minimal": {
+      "available": 24,
+      "selected": 24
+    },
+    "creative_music_minimalism": {
+      "available": 21,
+      "selected": 21
+    },
+    "creative_music_minimaltechno": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_music_newage": {
+      "available": 159,
+      "selected": 150
+    },
+    "creative_music_newwave": {
+      "available": 12,
+      "selected": 12
+    },
+    "creative_music_noise": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_orchestral": {
+      "available": 32,
+      "selected": 32
+    },
+    "creative_music_oriental": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_pop": {
+      "available": 851,
+      "selected": 150
+    },
+    "creative_music_popfolk": {
+      "available": 43,
+      "selected": 43
+    },
+    "creative_music_popfunk": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_music_poprock": {
+      "available": 285,
+      "selected": 150
+    },
+    "creative_music_postrock": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_powerpop": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_progressive": {
+      "available": 18,
+      "selected": 18
+    },
+    "creative_music_progressiverock": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_psychedelic": {
+      "available": 14,
+      "selected": 14
+    },
+    "creative_music_psytrance": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_punk": {
+      "available": 52,
+      "selected": 52
+    },
+    "creative_music_punkrock": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_ragtime": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_rap": {
+      "available": 33,
+      "selected": 33
+    },
+    "creative_music_rave": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_reggae": {
+      "available": 205,
+      "selected": 150
+    },
+    "creative_music_reggaeton": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_music_rhythmandblues": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_rnb": {
+      "available": 15,
+      "selected": 15
+    },
+    "creative_music_rock": {
+      "available": 618,
+      "selected": 150
+    },
+    "creative_music_rockandroll": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_music_rockfrancais": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_rocknroll": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_music_salsa": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_samba": {
+      "available": 7,
+      "selected": 7
+    },
+    "creative_music_singersongwriter": {
+      "available": 27,
+      "selected": 27
+    },
+    "creative_music_ska": {
+      "available": 18,
+      "selected": 18
+    },
+    "creative_music_smoothjazz": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_music_soul": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_music_soundscapes": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_soundtrack": {
+      "available": 706,
+      "selected": 150
+    },
+    "creative_music_soundtracks": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_swing": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_symphonic": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_synthpop": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_music_techhouse": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_techno": {
+      "available": 51,
+      "selected": 51
+    },
+    "creative_music_technoindustrial": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_trance": {
+      "available": 56,
+      "selected": 56
+    },
+    "creative_music_tribal": {
+      "available": 2,
+      "selected": 2
+    },
+    "creative_music_trip": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_music_triphop": {
+      "available": 36,
+      "selected": 36
+    },
+    "creative_music_world": {
+      "available": 70,
+      "selected": 70
+    },
+    "creative_film_action": {
+      "available": 38,
+      "selected": 38
+    },
+    "creative_film_adventure": {
+      "available": 17,
+      "selected": 17
+    },
+    "creative_film_animation": {
+      "available": 24,
+      "selected": 24
+    },
+    "creative_film_biographical": {
+      "available": 3,
+      "selected": 3
+    },
+    "creative_film_children": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_film_comedy": {
+      "available": 1086,
+      "selected": 150
+    },
+    "creative_film_comedy_drama": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_film_crime": {
+      "available": 7,
+      "selected": 7
+    },
+    "creative_film_documentary": {
+      "available": 1260,
+      "selected": 150
+    },
+    "creative_film_drama": {
+      "available": 2423,
+      "selected": 150
+    },
+    "creative_film_historical": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_film_imax": {
+      "available": 1,
+      "selected": 1
+    },
+    "creative_film_musical": {
+      "available": 23,
+      "selected": 23
+    },
+    "creative_film_mystery": {
+      "available": 4,
+      "selected": 4
+    },
+    "creative_film_romance": {
+      "available": 11,
+      "selected": 11
+    },
+    "creative_film_silent": {
+      "available": 5,
+      "selected": 5
+    },
+    "creative_film_thriller": {
+      "available": 57,
+      "selected": 57
+    },
+    "creative_film_war": {
+      "available": 7,
+      "selected": 7
+    },
+    "creative_film_western": {
+      "available": 139,
+      "selected": 139
+    }
+  },
+  "totals": {
+    "benchmark": 2000,
+    "materials_science": 4856,
+    "arxiv": 2059,
+    "visual_collections": 6521,
+    "music": 3779,
+    "film": 795,
+    "business": 7940,
+    "all": 27950
+  },
+  "notes": [
+    "The CrossBee reproduction snapshot contains more title records than the historical publication; it is not the original gold-standard split. Its original synthetic IDs are retained.",
+    "Museum records are deduplicated by normalized title within the department and exclude wholly generic titles. NBER papers are restricted to exactly one assigned program.",
+    "Materials titles use the upstream gold_cluster labels and normalized DOI identifiers; noncommercial use only.",
+    "Domain labels are collection labels, not verified mechanism labels. These collections are separate from the default engine data.",
+    "CrossBee magnesium/migraine data is a benchmark, excluded from the field-balanced term index; a topic query is not a scientific field.",
+    "OpenAlex taxonomy is source-classification vocabulary, not paper observations. Full taxonomy coverage does not mean corpus coverage.",
+    "Museum department names and film/music genres are source categories, not complete artistic discipline taxonomies. Archive/library catalog records excluded from field-balanced term index.",
+    "Literature is an arts field, not a proxy for all creative work; archives and libraries are retained but excluded from the field-balanced index. Future literature data must occupy its own field with equal weight. No primary literature texts, lyrics, artwork images or audio are bundled.",
+    "The complete OpenAlex hierarchy is for all scholarly disciplines, including business and humanities. Field coverage in document corpora is separate; source domain IDs are never silently equated to OpenAlex subfield IDs."
+  ],
+  "term_index": {
+    "method": "NFKC lowercase Unicode word tokenization; contiguous one-to-three word phrases; reject any token shorter than three characters or a listed English stopword; one count per document; require at least two documents per qualifying domain and at least two qualifying domains. Cross-sector candidates require at least two sectors.",
+    "all_cross_domain_terms": 3551,
+    "cross_sector_terms": 944,
+    "stopwords": [
+      "a",
+      "an",
+      "and",
+      "are",
+      "as",
+      "at",
+      "be",
+      "been",
+      "being",
+      "by",
+      "can",
+      "could",
+      "did",
+      "do",
+      "does",
+      "for",
+      "from",
+      "had",
+      "has",
+      "have",
+      "how",
+      "in",
+      "into",
+      "is",
+      "it",
+      "its",
+      "may",
+      "might",
+      "no",
+      "not",
+      "of",
+      "on",
+      "or",
+      "our",
+      "over",
+      "per",
+      "should",
+      "so",
+      "than",
+      "that",
+      "the",
+      "their",
+      "them",
+      "these",
+      "they",
+      "this",
+      "those",
+      "through",
+      "to",
+      "under",
+      "use",
+      "used",
+      "using",
+      "was",
+      "we",
+      "were",
+      "what",
+      "when",
+      "where",
+      "which",
+      "who",
+      "will",
+      "with",
+      "within",
+      "would",
+      "you",
+      "your"
+    ],
+    "sort": "descending sectors, qualifying domains, total document frequency, then lexical term",
+    "cross_field_terms": 1919,
+    "eligible_documents": 25380,
+    "excluded": "benchmark topics and archival/library catalog records",
+    "field_balancing": "Per-subfield document frequency rate averaged equally across all sampled subfields of its field, including zero rates; across fields, equal weights for fields with qualifying evidence. Counts remain visible; not a calibrated measure of association. A rare label needs >=2 documents. No literature source included in current title corpus.",
+    "eligible_fields": 12
+  },
+  "taxonomy": {
+    "source": "OpenAlex v2 topic classification data, separate from document counts",
+    "domains": 4,
+    "fields": 26,
+    "subfields": 252,
+    "topics": 4516,
+    "vocabulary_rows": 38378,
+    "vocabulary_kind": "Published OpenAlex topic keywords, counted once per topic within each subfield; not document counts or human associations."
+  }
+}

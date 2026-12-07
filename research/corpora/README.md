@@ -1,0 +1,64 @@
+# Cross-domain research corpora
+
+This is the first source-backed research collection for otherwise. It is not the runtime concept library, a replacement for SWOW, or a reproduction of CrossBee's learning algorithm. Nothing in these files is automatically loaded by the engine.
+
+## Why collect by field?
+
+A corpus of papers about magnesium is not a corpus of chemistry. A large collection of novels is not a representative corpus of art. Collect by discipline, then by subdiscipline. Preserve the original source classification and the document identifier so that every relationship can be investigated.
+
+The `scholarly-fields.tsv` and `scholarly-topics.tsv` files contain the OpenAlex hierarchy (4 scholarly domains, 26 fields, 252 subfields and 4,516 topics). They include medicine, biology, chemistry, physics and astronomy, earth sciences, engineering, mathematics, computer science, business and humanities. `scholarly-vocabulary.tsv` lists the keywords published for those topics, grouped by their original field and subfield. These are taxonomy entries, not observed document frequencies. They must not be mixed with the document-derived statistics.
+
+The title corpora use source-specific leaf IDs. `domain-hierarchy.tsv` maps each source label to sector, field, subfield and record kind; it is an explicit editorial grouping, not an assertion that source labels are equivalent to OpenAlex IDs. In particular CrossBee's magnesium and migraine sets are retained as a benchmark, not treated as representative samples of chemistry and medicine. The arXiv primary-category sample includes quantum physics, high energy physics, relativity, nuclear physics, machine learning and other computer science categories. The materials collection includes electrochemistry, thermodynamics, polymers, semiconductors and related material subfields. Broad paper collections for medicine, biology, astronomy, chemistry and the other under-covered scientific fields still need to be acquired. The taxonomy and source register expose those gaps instead of inventing coverage.
+
+## The arts are not literature
+
+Use separate collections for literature (fiction, poetry, drama, essays), visual art, architecture and design, craft and textiles, music, film, photography, dance and other performance, and interactive media. Maintain separate fields for primary works and for research or criticism about those works. A painting's title is not the painting; a track title is not its sound. For nontextual work, collect catalog terminology, work descriptions, techniques, materials, instrumentation, movement notation, and structured features where their licences allow. Use those alongside, not as substitutes for, actual works or validated observations about them.
+
+Do not merge literary text with all other arts just because it is easier to tokenize. Sample within each subfield, average the subfield rates within a field, and weight fields equally at comparison time. Do not give a novel more votes because it has more words. For longer texts, count a term at most once per document (or one fixed-size, documented segment if the record unit differs); keep the record kind visible and compare like with like. The current index excludes archive/library catalog records and the biomedical benchmark. It contains no primary literature texts. When literature is added it should contribute as one field, not as an arbitrarily large denominator for the arts.
+
+## Collected data
+
+The manifest records exact upstream repository revisions, file hashes, sampling caps, exclusions, source labels and counts. These title collections were extracted from real source records; they are not AI-written example titles.
+
+| File | Content |
+|---|---|
+| `science-titles.tsv` | CrossBee-style magnesium/migraine benchmark reproduction |
+| `materials-science-titles.tsv` | Materials research titles, by upstream gold cluster |
+| `arxiv-titles.tsv` | Physics, computing and statistics titles, by primary arXiv category |
+| `creative-titles.tsv` | Art Institute of Chicago catalog titles, by department |
+| `music-titles.tsv` | MTG-Jamendo track titles with one source genre tag |
+| `film-titles.tsv` | Genre2Movies movie titles with one source genre |
+| `business-titles.tsv` | NBER working-paper titles associated with exactly one research program |
+| `scholarly-fields.tsv` | OpenAlex field and subfield hierarchy |
+| `scholarly-topics.tsv` | OpenAlex topic labels and keywords |
+| `scholarly-vocabulary.tsv` | Keyword occurrences across source topics, by scholarly subfield |
+| `scholarly-coverage.tsv` | Number of taxonomy topics per OpenAlex subfield (not paper counts) |
+| `domain-hierarchy.tsv` | Source-domain to sector/field/subfield mapping |
+| `corpus-coverage.tsv` | Actual collected document coverage, by research field |
+| `cross-domain-terms.tsv` | Shared term/phrase document frequencies by source label |
+| `cross-sector-terms.tsv` | Shared terms/phrases spanning science, arts or business |
+| `cross-field-terms.tsv` | Shared terms/phrases with equal-subfield and equal-field rate estimates |
+
+Title files have no header: document ID, source-domain ID, title. Other TSV files have headers. All files are UTF-8. IDs preserve DOI, arXiv ID, museum or track ID where available; Genre2Movies uses its source title/year key and the CrossBee reproduction uses its original corpus-local IDs. Source URLs are in `manifest.json`. The bibliography titles and source tags are not evidence that a mechanism exists.
+
+## Method and limits
+
+The corpus is a capped deterministic sample of the available source records (FNV-1a of the source-prefixed ID); caps differ by source because availability and record type differ. No artificial equality of raw document counts is claimed. OpenAlex keywords are copied as vocabulary, not treated as sampled works. The sample is English-oriented; it contains multilingual titles and the tokenizer is not language-specific. There is no guarantee of unique works across different sources or editions. Single-category restrictions introduce selection bias and remove interdisciplinary examples; use them for the initial comparison collections, and preserve multi-label works in a separate future validation set.
+
+The term index tokenizes normalized titles, counts each distinct contiguous one-to-three-word term once per record, and removes short words and a documented English stopword list. A candidate needs support from at least two documents in at least two source subfields. Rates are document frequency / number of documents in that source subfield. The field-balanced index averages those rates over all sampled subfields within a field, including zero rates, and averages over qualifying fields equally. It lists the qualifying raw counts as well. This prevents a large collection from contributing proportionally more evidence by size, though the candidate threshold and source availability still affect which terms appear. Scores are descriptive, not probabilities, causal links or CrossBee's original score. Common terms and coincidental homonyms remain possible.
+
+Next, collect source-licensed abstracts and descriptions by scientific field and subfield, not just titles; store source identifiers, source classification, date, record kind, text licence and query/snapshot details. Use the `collect_openalex.py` command for a title-only, stratified sample; abstract and full-text acquisition requires separately confirmed rights. Validate candidate bridges against the original records and actual shared mechanisms before adding any to the otherwise concept library.
+
+## Acquiring the missing science collections
+
+With an OpenAlex key supplied in the `OPENALEX_API_KEY` environment variable, run from the repository root:
+
+~~~sh
+python3 research/corpora/collect_openalex.py --field 11 --field 13 --field 16 --field 27 --field 31 --per-subfield 100 --output /path/to/new-science-collection
+~~~
+
+These numeric source field IDs select agricultural and biological sciences, biochemistry/genetics/molecular biology, chemistry, medicine, and physics/astronomy. Repeat `--field` for additional fields (see the hierarchy file). The command writes bibliographic titles and provenance as JSONL, plus a per-subfield collection manifest. It refuses to overwrite an existing collection and records an incomplete status if acquisition stops. It does not fetch abstracts, spend API credits automatically, or append results to the engine. The live OpenAlex index changes; the fixed seed makes the sampling procedure repeatable, not a guarantee of identical results across snapshots. The current environment could not reach the live API, so the broader paper collection is pending; the checked-in title samples were acquired through the source snapshots in the manifest.
+
+## Source register and rights
+
+See [SOURCES.md](SOURCES.md). These corpora live under `research/`, not bundled `data/`, so none of the additional datasets is part of the distributable runtime. Retain source rights and attribution. Do not use the noncommercial datasets or their combined derived indexes for commercial purposes. Do not assume that an open repository licence grants rights to underlying third-party documents or media.
