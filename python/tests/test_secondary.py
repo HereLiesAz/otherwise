@@ -1,0 +1,124 @@
+import io
+import json
+import tempfile
+import unittest
+from contextlib import redirect_stderr, redirect_stdout
+from pathlib import Path
+from unittest import mock
+
+from _common import *  # noqa: F401,F403
+from otherwise import SecondaryGraph
+from otherwise.cli import main
+from otherwise.secondary import terms_for
+
+REAL = ROOT / "research" / "corpora" / "derived"
+
+
+def write_space(root, collection, field, kind, vectors, nodes=None):
+    directory = Path(root) / collection / field
+    directory.mkdir(parents=True)
+    (Path(root) / collection / "graph-manifest.json").write_text(json.dumps({"record_kind": kind}))
+    names = nodes or sorted(vectors)
+    (directory / "nodes.tsv").write_text("term\tdocument_frequency\tbalanced_rate\n" +
+                                         "".join(f"{t}\t3\t0.25000000\n" for t in names))
+    (directory / "vectors.jsonl").write_text("".join(json.dumps({"term": t, "context": vectors.get(t, {})}) + "\n" for t in names))
+
+
+class SecondaryGraphTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        root = self.tmp.name
+        write_space(root, "papers", "science--physics", "title",
+                    {"wave": {"pulse": 0.8, "field": 0.6}, "echo": {"pulse": 0.6, "field": 0.8}, "rock": {"stone": 1.0}})
+        write_space(root, "essays", "science--physics", "full_text", {"wave": {"pulse": 1.0}, "echo": {"pulse": 1.0}})
+        write_space(root, "music", "creative--music", "title", {"wave": {"beat": 1.0}, "echo": {"beat": 1.0}})
+        write_space(root, "bench", "benchmark--crossbee", "title", {"wave": {"x": 1.0}, "echo": {"x": 1.0}})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_benchmark_fields_are_excluded_by_default(self):
+        graph = SecondaryGraph(self.tmp.name)
+        self.assertEqual(["creative--music", "science--physics"], graph.fields())
+        self.assertIn("benchmark--crossbee", SecondaryGraph(self.tmp.name, exclude=()).fields())
+
+    def test_evidence_is_grouped_by_field_and_source_and_normalized(self):
+        found = SecondaryGraph(self.tmp.name).evidence("  WAVE ", limit=1)
+        self.assertEqual(["creative--music", "science--physics"], list(found))
+        physics = found["science--physics"]
+        self.assertEqual({"papers", "essays"}, {e["collection"] for e in physics})
+        papers = next(e for e in physics if e["collection"] == "papers")
+        self.assertEqual("title", papers["record_kind"])
+        self.assertEqual(3, papers["document_frequency"])
+        self.assertEqual([{"term": "pulse", "weight": 0.8}], papers["context"])
+        self.assertEqual("echo", papers["similar"][0]["term"])
+        self.assertEqual({}, SecondaryGraph(self.tmp.name).evidence("missing"))
+
+    def test_limit_applies_per_field_not_per_corpus_size(self):
+        found = SecondaryGraph(self.tmp.name).evidence("wave", limit=0)
+        self.assertTrue(all(e["context"] == [] and e["similar"] == [] for es in found.values() for e in es))
+        with self.assertRaises(ValueError):
+            SecondaryGraph(self.tmp.name).evidence("wave", limit=-1)
+
+    def test_bridge_stays_within_one_space(self):
+        found = SecondaryGraph(self.tmp.name).bridge("wave", "echo")
+        self.assertEqual({"creative--music", "science--physics"}, set(found))
+        papers = next(e for e in found["science--physics"] if e["collection"] == "papers")
+        self.assertEqual(["field", "pulse"], [t["term"] for t in papers["shared_context"]])  # tie at 0.6 sorts by term
+        self.assertEqual({}, SecondaryGraph(self.tmp.name).bridge("wave", "rock-only-in-one-space-missing"))
+
+    def test_empty_directory_is_an_error(self):
+        with tempfile.TemporaryDirectory() as empty, self.assertRaises(FileNotFoundError):
+            SecondaryGraph(empty)
+
+    def test_terms_for_prefers_word_then_spelled_id(self):
+        self.assertEqual(["tide", "high tide"], terms_for("high_tide", {"high_tide": "Tide"}))
+        self.assertEqual(["high tide"], terms_for("high_tide"))
+
+
+def run(argv, stdin="{}"):
+    out, err = io.StringIO(), io.StringIO()
+    with redirect_stdout(out), redirect_stderr(err), mock.patch("sys.stdin", io.StringIO(stdin)):
+        code = main(argv)
+    return code, out.getvalue(), err.getvalue()
+
+
+class SecondaryCliTest(unittest.TestCase):
+    def test_secondary_command_and_bridge(self):
+        with tempfile.TemporaryDirectory() as d:
+            write_space(d, "papers", "science--physics", "title", {"wave": {"pulse": 1.0}, "echo": {"pulse": 1.0}})
+            code, out, _ = run(["secondary", d, "wave"])
+            self.assertEqual(0, code)
+            self.assertIn("science--physics", json.loads(out)["wave"])
+            code, out, _ = run(["secondary", d, "wave", "echo", "--bridge"])
+            self.assertEqual("pulse", json.loads(out)["science--physics"][0]["shared_context"][0]["term"])
+            code, _, err = run(["secondary", d, "wave", "--bridge"])
+            self.assertEqual(1, code)
+            self.assertIn("exactly two", err)
+
+    def test_rank_output_is_identical_with_secondary_evidence(self):
+        base = ["rank", "--library", "--anchors", "surge_then_lull", "--no-vectors", "--no-word-vectors"]
+        with tempfile.TemporaryDirectory() as d:
+            write_space(d, "papers", "science--physics", "title", {"surge": {"pulse": 1.0}, "lull": {"pulse": 1.0}})
+            target = Path(d) / "evidence.json"
+            _, plain, _ = run(base)
+            code, extra, err = run(base + ["--secondary", d, "--secondary-json", str(target)])
+            self.assertEqual(0, code, err)
+            self.assertEqual(plain, extra)
+            report = json.loads(target.read_text())
+            self.assertEqual(len(plain.splitlines()), len(report))
+            self.assertIn("anchor_evidence", report[0])
+            code, _, err = run(base + ["--secondary", d])
+            self.assertEqual(1, code)
+            self.assertIn("--secondary-json", err)
+
+    @unittest.skipUnless(REAL.is_dir(), "research graphs not present")
+    def test_materialized_graphs_load_and_exclude_benchmarks(self):
+        graph = SecondaryGraph(REAL)
+        self.assertNotIn("benchmark--crossbee", graph.fields())
+        self.assertNotIn("creative--archives_and_libraries", graph.fields())
+        self.assertIn("science--physics", graph.fields())
+
+
+if __name__ == "__main__":
+    unittest.main()

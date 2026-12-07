@@ -12,6 +12,7 @@ from .browser_api import AssociationIndex, rank_associations, synthesis_prompt_w
 from .concept_rows import parse_concept_rows
 from .data import DataDir, DataFileNotFoundError
 from .intent import plan_intent
+from .secondary import SecondaryGraph, terms_for
 
 MODES = ["PROBLEM_SOLVING", "RHETORICAL_REFRAME", "CREATIVE_WRITING", "IMAGE_PREMISE"]
 
@@ -126,7 +127,39 @@ def _rank(args, data: DataDir) -> str:
         found = index.path(word_of.get(f[0], f[0]).lower(), word_of.get(f[1], f[1]).lower())
         hops, cost = found.split("\t")[:2] if found else ("", "")
         out.append("\t".join(base + [hops, f"{float(cost):.3f}" if cost else ""]))
+    if args.secondary:
+        _write_secondary(args, out, {**word_of, **parsed.get("words", {})})
     return "\n".join(out)
+
+
+def _write_secondary(args, ranked: List[str], words) -> None:
+    """Write per-pair research evidence beside the ranks; the ranked output itself is unchanged."""
+    if not args.secondary_json:
+        raise _Fail("--secondary needs --secondary-json FILE (evidence never alters the ranked output)")
+    graph = SecondaryGraph(args.secondary)
+    report = []
+    for line in ranked:
+        anchor, remote = line.split("\t")[:2]
+        pair = {"anchor": anchor, "remote": remote, "bridge": {}}
+        for a in terms_for(anchor, words):
+            for b in terms_for(remote, words):
+                for field, hits in graph.bridge(a, b, args.secondary_limit).items():
+                    pair["bridge"].setdefault(field, []).extend(hits)
+        pair["anchor_evidence"] = {t: graph.evidence(t, args.secondary_limit) for t in terms_for(anchor, words)}
+        pair["remote_evidence"] = {t: graph.evidence(t, args.secondary_limit) for t in terms_for(remote, words)}
+        report.append(pair)
+    Path(args.secondary_json).write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def _secondary(args) -> str:
+    graph = SecondaryGraph(args.directory)
+    if args.bridge:
+        if len(args.terms) != 2:
+            raise _Fail("--bridge needs exactly two terms")
+        found = graph.bridge(args.terms[0], args.terms[1], args.limit)
+    else:
+        found = {t: graph.evidence(t, args.limit) for t in args.terms}
+    return json.dumps(found, indent=2, ensure_ascii=False)
 
 
 def main(argv: Optional[List[str]] = None) -> int:
@@ -145,6 +178,9 @@ def main(argv: Optional[List[str]] = None) -> int:
     r.add_argument("--no-word-vectors", action="store_true",
                    help="turn off the SWOW-derived word vectors (pairs then use the MiniLM distance only, as before they existed)")
     r.add_argument("--remote-weight", type=float, default=0.0, help="weight of scaled remoteness added to novelty")
+    r.add_argument("--secondary", metavar="DIR", help="directory of materialized research graphs (research/corpora/derived); not bundled")
+    r.add_argument("--secondary-json", metavar="FILE", help="write per-pair research evidence here; ranks are unchanged")
+    r.add_argument("--secondary-limit", type=int, default=5, help="evidence items per field (default 5)")
     r.add_argument("--history", help="JSON array of earlier choices ({anchor, remote}); counted as observed")
     p = sub.add_parser("prompt", help="print a synthesis prompt with reference blocks")
     p.add_argument("mode", help="one of " + ", ".join(MODES))
@@ -155,6 +191,11 @@ def main(argv: Optional[List[str]] = None) -> int:
     p.add_argument("--norms", help="norms TSV file ranking lexical words by familiarity")
     p.add_argument("--bundled-norms", action="store_true", help="use the data directory's norms/norms.tsv")
     p.add_argument("--idiom-min", type=float, default=0.4, help="minimum idiom/mechanism cosine (default 0.4)")
+    q = sub.add_parser("secondary", help="look up observed research evidence for terms (independent of ranking)")
+    q.add_argument("directory", help="directory of materialized research graphs")
+    q.add_argument("terms", nargs="+")
+    q.add_argument("--bridge", action="store_true", help="show shared context for exactly two terms")
+    q.add_argument("--limit", type=int, default=5)
     sub.add_parser("intent", help="replay intent session JSON from stdin; requires no bundled data")
     args = parser.parse_args(argv)
     try:
@@ -165,6 +206,8 @@ def main(argv: Optional[List[str]] = None) -> int:
                     any(not isinstance(row, str) for row in session[k]) for k in keys):
                 raise _Fail("Expected axes, options, comparisons and events arrays of strings")
             print("\n".join(plan_intent(*(session[k] for k in keys))))
+        elif args.command == "secondary":
+            print(_secondary(args))
         else:
             data = DataDir(args.data)
             print(_rank(args, data) if args.command == "rank" else _prompt(args, data))
