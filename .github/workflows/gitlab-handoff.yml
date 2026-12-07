@@ -1,0 +1,38 @@
+# Hands every merge to main over to GitLab, where the crawlers run (.gitlab-ci.yml). GitHub stays the source of truth:
+# nothing is edited on GitLab, and this only fast-forwards GitLab main to this repository's main. It never forces.
+# One repository secret is required: GITLAB_TOKEN, a GitLab project access token for hereliesaz/otherwise with role
+# Maintainer and scope write_repository (Settings > Access tokens on GitLab). Without it the job fails with a clear
+# message and nothing else is affected. No third-party actions are used; the repository is public, so it is cloned plainly.
+name: Hand off to GitLab
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: gitlab-handoff
+  cancel-in-progress: false
+jobs:
+  handoff:
+    name: Fast-forward GitLab main
+    if: github.repository == 'HereLiesAz/otherwise'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Push main to GitLab
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          SOURCE_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "${GITLAB_TOKEN:-}" ]; then
+            echo "::error::Repository secret GITLAB_TOKEN is not set (GitLab project access token, write_repository)."
+            exit 1
+          fi
+          git clone --quiet --no-checkout https://github.com/HereLiesAz/otherwise.git repo
+          cd repo
+          git checkout --quiet --detach "$SOURCE_SHA"
+          # Fast-forward only: a rejected push means GitLab has commits GitHub lacks, which a person must look at.
+          git push "https://oauth2:${GITLAB_TOKEN}@gitlab.com/hereliesaz/otherwise.git" "$SOURCE_SHA:refs/heads/main"
+          echo "GitLab main is now $SOURCE_SHA" >> "$GITHUB_STEP_SUMMARY"

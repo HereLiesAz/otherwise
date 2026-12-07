@@ -30,5 +30,6 @@
 - [ ] raw STM text remains in git history before this change; rewriting history is Az's call
 - [x] Sharded, concurrent, disjoint crawler runs with exact merge (shard.py, `--shard I/N`, merge_shards.py, `SHARDED=true` GitLab jobs)
 - [x] Common Crawl WET acquisition on the shard framework (`archive_collect.py --crawl --files --shard`; live-checked 8 files, 2 shards, merged)
-- [ ] First live GitLab runs: `BUILD_GRAPHS=true`, then `SHARDED=true` Wayback over all 59 sources (blocked on #25, #26, #27 merging and mirroring)
+- [ ] Add the GitLab access-token repository secret (name in `.github/workflows/gitlab-handoff.yml`) so merges fast-forward GitLab main (Az)
+- [ ] First live GitLab runs: `BUILD_GRAPHS=true`, then `SHARDED=true` Wayback over all 59 sources and Common Crawl (blocked on GitLab main receiving #25 to #28)
 - [ ] Measure shard output size against the 50 MiB cap on a live run; tune `--per-source`
