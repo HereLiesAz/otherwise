@@ -13,6 +13,7 @@ import csv
 import datetime
 import hashlib
 import json
+import sys
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -113,8 +114,10 @@ def capture_date(timestamp):
         tzinfo=datetime.timezone.utc).isoformat()
 
 
-def captures(registry, topic, query, fetch, per_source, failures, limit=500, start=None, end=None):
-    """Yield (headers, text) records in the archive collector's schema."""
+def captures(registry, topic, query, fetch, per_source, failures, limit=500, start=None, end=None, stats=None):
+    """Yield (headers, text) records in the archive collector's schema; `stats` counts each stage for diagnosis."""
+    stats = {} if stats is None else stats
+    count = lambda key, n=1: stats.__setitem__(key, stats.get(key, 0) + n)
     selected = [r for r in registry if topic in (r["sector"], r["field"], r["subfield"])]
     if not selected:
         raise ValueError("No registered sources for topic: " + topic)
@@ -124,6 +127,8 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
         except (HTTPError, URLError, OSError, ValueError) as exc:
             failures.append({"source": source["host"] + source["path"], "error": str(exc)})
             continue
+        count("sources_queried")
+        count("captures_selected", len(rows))
         for row in rows:
             try:
                 kind, body = fetch(replay_url(row))
@@ -131,11 +136,14 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
                 failures.append({"url": row["original"], "timestamp": row["timestamp"], "error": str(exc)})
                 continue
             if kind not in {"text/html", "application/xhtml+xml"}:
+                count("skipped_not_html")
                 continue
             page = Page()
             page.feed(body)
             if page.language.lower().split("-")[0] != "en":
+                count("skipped_not_english")
                 continue
+            count("pages_yielded")
             yield {"warc-target-uri": canonical(row["original"]), "warc-date": capture_date(row["timestamp"]),
                    "warc-identified-content-language": "eng",
                    "warc-record-id": f"wayback:{row['timestamp']}:{row['digest']}"}, page.text
@@ -165,8 +173,9 @@ def main():
     path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     failures = []
     client = Archive(args.delay)
+    stats = {}
     records = captures(registry, args.topic, lambda u: client.get(u)[1], client.get,
-                       args.per_source, failures, start=args.start, end=args.end)
+                       args.per_source, failures, start=args.start, end=args.end, stats=stats)
 
     def documents():
         for doc in collect(records, selected, args.per_source):
@@ -174,8 +183,11 @@ def main():
             yield doc
 
     count = write_graph(documents(), args.output, STOP)["documents"]
-    manifest.update(status="complete" if count and not failures else "partial", documents=count, failures=failures)
+    manifest.update(status="complete" if count and not failures else "partial", documents=count, failures=failures, stages=stats)
     path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    print(f"wayback: {len(selected)} registered sources, stages {stats}, documents {count}, failures {len(failures)}", file=sys.stderr)
+    for failure in failures[:10]:
+        print("wayback failure: " + json.dumps(failure), file=sys.stderr)
     if not count:
         raise SystemExit("No eligible captures acquired")
 
