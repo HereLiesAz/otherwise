@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// otherwise <rank|select|swow|assoc|intent> ...: dispatches to the scripts beside this file.
+// otherwise <rank|select|swow|assoc|intent|secondary> ...: dispatches to the scripts beside this file.
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-const commands = { rank: 'rank.mjs', select: 'select.mjs', swow: 'swowgraph.mjs', assoc: 'assoc.mjs', intent: 'intent.mjs' };
+const commands = { rank: 'rank.mjs', select: 'select.mjs', swow: 'swowgraph.mjs', assoc: 'assoc.mjs', intent: 'intent.mjs', secondary: 'secondary.mjs' };
 const [name, ...rest] = process.argv.slice(2);
 if (!commands[name]) {
   console.error(`usage: otherwise <${Object.keys(commands).join('|')}> [args]   (see the README for each command)`);

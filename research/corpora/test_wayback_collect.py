@@ -1,9 +1,9 @@
 import json
 import unittest
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 
 from archive_collect import collect
-from wayback_collect import ArchiveRedirect, captures, capture_date, cdx_url, parse_cdx, replay_url, sample_captures
+from wayback_collect import Archive, ArchiveRedirect, captures, capture_date, cdx_url, parse_cdx, replay_url, sample_captures
 
 SOURCE = dict(host="example.org", path="/science/", sector="science", field="physics",
               subfield="quantum", rights="review_required")
@@ -50,14 +50,31 @@ class WaybackTests(unittest.TestCase):
                 raise HTTPError(url, 403, "blocked", {}, None)
             return "text/html", '<html lang="en"><p>' + "quantum wave " * 100 + "</p></html>"
 
-        failures = []
-        records = captures([SOURCE], "physics", lambda u: body, fetch, 5, failures)
+        failures, stats = [], {}
+        records = captures([SOURCE], "physics", lambda u: body, fetch, 5, failures, stats=stats)
         docs = list(collect(records, [SOURCE], 5))
         self.assertEqual(len(docs), 1)
         self.assertEqual(docs[0]["date"], "2005-01-01T00:00:00+00:00")
         self.assertEqual(failures[0]["timestamp"], "20150101000000")
+        self.assertEqual(stats, {"sources_queried": 1, "captures_selected": 2, "pages_yielded": 1})
         with self.assertRaises(ValueError):
             list(captures([SOURCE], "missing", lambda u: body, fetch, 5, []))
+
+
+    def test_transient_timeouts_are_retried_then_raised(self):
+        client = Archive(delay=1.0)
+        client.delay = 0
+        calls = []
+
+        class Opener:
+            def open(self, request, timeout):
+                calls.append(1)
+                raise URLError("timed out")
+
+        client.opener = Opener()
+        with self.assertRaises(URLError):
+            client.get("https://web.archive.org/x")
+        self.assertEqual(len(calls), 3)
 
 
 if __name__ == "__main__":
