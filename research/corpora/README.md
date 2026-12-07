@@ -101,6 +101,14 @@ python3 research/corpora/wayback_collect.py physics --per-source 20 --from 2005 
 
 Requests are rate limited (at least one second) and honor `Retry-After`; redirects are followed only inside `web.archive.org/web/`. Blocked or excluded captures are recorded as failures in `manifest.json` and not retried another way. Replay does not consult the original site's robots.txt, so keep the registry to sources whose rights you have reviewed. The module is covered by offline tests; a live run was not possible from the build container (archive.org refused the connection), so run it through the central acquisition workflow below.
 
+## GitLab acquisition pipeline
+
+Acquisition also runs from this repository's own GitLab pipeline (`.gitlab-ci.yml`, project `hereliesaz/otherwise` on GitLab), so it needs no second repository, token or cross-repository checkout. Start a pipeline by hand (Build > Pipelines > New pipeline) or through the pipelines API, setting `SCRIPT` (a Python file under `research/`), `ARGUMENTS_JSON` (a JSON array of strings) and optionally `TIMEOUT_MINUTES`. The script runs from the pipeline's own commit through `ci/run_acquisition.py`: no shell, a scrubbed environment (no job token), a hard timeout, and only `.tsv`, `.json` and `.jsonl` output up to 50 MiB, kept as a seven-day artifact. Nothing is committed or published automatically. Pushes and merge requests run the `ci/` and `research/corpora/` tests. The GitHub workflow below remains until it is retired.
+
+~~~sh
+curl --request POST --header "PRIVATE-TOKEN: $TOKEN" --header "Content-Type: application/json" --data '{"ref":"main","variables":[{"key":"SCRIPT","value":"research/corpora/wayback_collect.py"},{"key":"ARGUMENTS_JSON","value":"[\"science\",\"--per-source\",\"10\"]"}]}' https://gitlab.com/api/v4/projects/89987817/pipeline
+~~~
+
 ## Central acquisition workflow
 
 Acquisition runs on a network-enabled runner through `research-corpus-acquisition.yml` in HereLiesAz/workflows (dispatch from that repository). It checks out a public HereLiesAz repository at an exact SHA, runs one Python script under `research/` with a JSON array of string arguments (no shell, no tokens, hard timeout), supplies `--output` itself, and uploads only `.tsv`, `.json` and `.jsonl` files as a seven-day artifact. Raw pages or media fail the run. Example:
