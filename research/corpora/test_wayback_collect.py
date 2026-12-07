@@ -74,6 +74,19 @@ class WaybackTests(unittest.TestCase):
         self.assertEqual(stats.get("skipped_short"), 1)
         self.assertNotIn("pages_yielded", stats)
 
+    def test_empty_cdx_answer_is_asked_again_before_it_is_believed(self):
+        empty, body = json.dumps([HEADER]), json.dumps([HEADER, row("20050101000000", "https://example.org/science/a")])
+        answers = iter([empty, empty, body])
+        stats = {}
+        list(captures([SOURCE], "physics", lambda u: next(answers), lambda u: ("text/html", "<html lang=\"en\"></html>"), 5, [], stats=stats))
+        self.assertEqual(stats["cdx_empty_retried"], 2)
+        self.assertEqual(stats["captures_selected"], 1)
+        self.assertNotIn("sources_without_captures", stats)
+        calls, stats = [], {}
+        list(captures([SOURCE], "physics", lambda u: calls.append(u) or empty, lambda u: None, 5, [], stats=stats, empty_retries=1))
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(stats["sources_without_captures"], [SOURCE["host"] + SOURCE["path"]])
+
     def test_transient_timeouts_are_retried_then_raised(self):
         client = Archive(delay=1.0)
         client.delay = 0
