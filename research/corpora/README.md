@@ -116,6 +116,7 @@ python3 research/corpora/patents_collect.py patents --route hupd --years 2016-20
 ~~~
 
 Work units (years, queries, files) are partitioned disjointly by `--shard I/N`, so the routes run in the pipeline like the other collectors.
+
 ## Keeping a finished crawl
 
 GitLab artifacts expire after seven days. To keep a run, use Actions > Save GitLab graphs > Run workflow on GitHub with the GitLab pipeline id and a directory name (for example `commoncrawl-2026-12`). The workflow downloads the pipeline's `merge` job artifact (the GitLab project is public, so no login is needed to read it), checks it with `ci/save_graphs.py`, and opens a draft pull request adding it under `research/corpora/derived/NAME`. `save_graphs.py` accepts only per-field `nodes.tsv`, `edges.tsv` and `vectors.jsonl` plus `graph-manifest.json` and `provenance.jsonl`, refuses any other file, any file over 50 MiB and an existing destination, so source text cannot be committed. The evidence search finds new directories on its own, because it globs every `nodes.tsv` under `derived`. Runs started by the workflow do not start other workflows, so run a PR's checks by hand if you need them.
