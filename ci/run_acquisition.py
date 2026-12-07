@@ -20,6 +20,7 @@ ALLOWED_SUFFIXES = {".tsv", ".json", ".jsonl"}
 MAX_TIMEOUT_MINUTES = 180
 MAX_ARGUMENTS = 64
 MAX_OUTPUT_BYTES = 50 * 1024 * 1024
+CEILING_MIB = 95  # GitLab.com artifacts stop at 100 MB
 
 
 def validate_script(script, prefix, root):
@@ -50,7 +51,7 @@ def parse_arguments(raw):
     return arguments
 
 
-def check_output(output):
+def check_output(output, max_bytes=MAX_OUTPUT_BYTES):
     """Fail when the output directory holds a disallowed file type or exceeds the size bound."""
     output = Path(output)
     total = 0
@@ -61,12 +62,14 @@ def check_output(output):
             if path.suffix not in ALLOWED_SUFFIXES:
                 raise ValueError(f"Disallowed output file type: {path.relative_to(output)}")
             total += path.stat().st_size
-    if total > MAX_OUTPUT_BYTES:
-        raise ValueError("Output exceeds size bound")
+    if total > max_bytes:
+        raise ValueError(f"Output exceeds size bound ({total} > {max_bytes} bytes)")
     return total
 
 
-def run(script, prefix, arguments_json, timeout_minutes, output, root="."):
+def run(script, prefix, arguments_json, timeout_minutes, output, root=".", max_mib=50):
+    if not 1 <= max_mib <= CEILING_MIB:
+        raise ValueError(f"max_mib must be between 1 and {CEILING_MIB}")
     if not 1 <= timeout_minutes <= MAX_TIMEOUT_MINUTES:
         raise ValueError(f"timeout_minutes must be between 1 and {MAX_TIMEOUT_MINUTES}")
     resolved = validate_script(script, prefix, root)
@@ -87,7 +90,7 @@ def run(script, prefix, arguments_json, timeout_minutes, output, root="."):
         raise
     if code:
         raise subprocess.CalledProcessError(code, command)
-    return check_output(output)
+    return check_output(output, max_mib * 1024 * 1024)
 
 
 def main():
@@ -98,8 +101,9 @@ def main():
     p.add_argument("--timeout-minutes", type=int, default=30)
     p.add_argument("--output", required=True)
     p.add_argument("--root", default=".")
+    p.add_argument("--max-mib", type=int, default=50)
     args = p.parse_args()
-    size = run(args.script, args.prefix, args.arguments_json, args.timeout_minutes, args.output, args.root)
+    size = run(args.script, args.prefix, args.arguments_json, args.timeout_minutes, args.output, args.root, args.max_mib)
     print(f"Acquisition complete: {size} bytes of derived data")
 
 
