@@ -43,3 +43,11 @@ Az: the engine must return pertinent results; `--secondary` should be unnecessar
 - [ ] JS `rank.mjs` parity
 - [x] Tests, README/docs/NOTICE updated; existing rank goldens run with `--no-secondary` where they compare whole stdout
 - [ ] Kotlin secondary retrieval (still open)
+
+## More means of acquisition (Az, 2026-12-07)
+
+Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExchange DIY, RSS.
+
+- [x] Project Gutenberg adapter (`gutenberg_collect.py`, 6 offline tests, live-checked on mathematics)
+- [ ] USPTO: PatentsView moved to the USPTO Open Data Portal (needs a free API key); HUPD on Hugging Face is keyless but covers 2004 to 2018. Awaiting Az's choice.
+- [ ] Kickstarter (Web Robots dumps), Hacker News (Algolia), Reddit (Arctic Shift, unverified from runners), StackExchange DIY dumps, RSS feeds
