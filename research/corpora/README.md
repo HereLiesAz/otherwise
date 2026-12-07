@@ -70,3 +70,13 @@ Run `python3 research/corpora/query_secondary.py resonance feedback` alongside t
 ## Additional science journal collections
 
 `scienceverse-titles.tsv` contains DOI-deduplicated bibliographic titles from the pinned [scienceverse/papers](https://github.com/scienceverse/papers/tree/16a68d13502d0127533b429e1935dc8ce7b4acbd) collection. `scienceverse-provenance.tsv` preserves per-record publication year and upstream licence label; `scienceverse-hierarchy.tsv` maps journal collections to fields and subfields, and `scienceverse-manifest.json` records source blob IDs and counts. Journal scope is not an article-level classification. Only titles are included; use DOI records for attribution and verify article-specific rights before obtaining full text. These collections are not yet included in the existing cross-field index; do not interpret the old index as covering them.
+
+## Archived web text (local research)
+
+`archive_collect.py` streams Common Crawl WET files from local storage or explicit `https://data.commoncrawl.org/` URLs. `archive-sources.tsv` is an initial editorial host/path registry, not a validated corpus or a claim of coverage. Inspect and refine classifications before acquisition. For example:
+
+~~~sh
+python3 research/corpora/archive_collect.py /path/to/capture.warc.wet.gz --output /path/to/new-archive-corpus
+~~~
+
+The output directory contains full text with capture provenance, a registry digest, an acquisition manifest and an independent cross-field term index. Exact normalized duplicate text is counted once; near duplicates and URL-history consolidation are not yet implemented. Source quotas and site/subfield averaging limit size bias. The current collector requires English language metadata and does not extract HTML or remove boilerplate beyond the WET conversion. Keep output outside version control: archived material is not automatically licensed for redistribution. Review source rights before publishing either text or derived evidence. No live crawl has been acquired yet. Targeted Wayback replay and automated snapshot discovery remain outstanding.

@@ -1,0 +1,16 @@
+host	path	sector	field	subfield	rights
+physics.aps.org	/	science	physics	general_physics	review_required
+science.nasa.gov	/astrophysics/	science	physics	astrophysics	review_required
+quantum.country	/	science	physics	quantum_physics	review_required
+chem.libretexts.org	/	science	chemistry	general_chemistry	review_required
+bio.libretexts.org	/	science	biology	general_biology	review_required
+ncbi.nlm.nih.gov	/books/	science	medicine	biomedical_reference	review_required
+cdc.gov	/	science	medicine	public_health	review_required
+tate.org.uk	/art/art-terms/	creative	visual_art	techniques	review_required
+metmuseum.org	/essays/	creative	visual_art	art_history	review_required
+smarthistory.org	/	creative	visual_art	art_history	review_required
+architecture.com	/	creative	architecture	practice	review_required
+openmusictheory.com	/	creative	music	theory	review_required
+sba.gov	/business-guide/	business	management	small_business	review_required
+federalreserve.gov	/econres/	business	economics	monetary_economics	review_required
+sec.gov	/	business	finance	regulation	review_required
