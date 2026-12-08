@@ -197,13 +197,17 @@ def write_shard(documents, args, selected, registry_sha256):
                         [source_key(r) for r in selected])
 
 
+DEFAULT_FROM = "2018"  # CDX is oldest-first and sampling keeps only https originals; earlier rows are all http
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("topic", help="Registered sector, field or subfield")
     p.add_argument("--registry", type=Path, default=HERE / "archive-sources.tsv")
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--per-source", type=int, default=20, help="Captures replayed per registered source")
-    p.add_argument("--from", dest="start", help="CDX lower bound, YYYY[MMDD]")
+    p.add_argument("--from", dest="start", default=DEFAULT_FROM,
+                   help="CDX lower bound, YYYY[MMDD] (default %s: older captures are http and are dropped)" % DEFAULT_FROM)
     p.add_argument("--to", dest="end", help="CDX upper bound, YYYY[MMDD]")
     p.add_argument("--delay", type=float, default=2.0)
     p.add_argument("--cdx-limit", type=int, default=500, help="CDX rows fetched per source before sampling (default 500, max 10000)")

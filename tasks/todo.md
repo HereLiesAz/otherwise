@@ -68,3 +68,9 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - The collector's own query returned 500 rows for cdc.gov, noaa.gov, usgs.gov, mayoclinic.org, medlineplus.gov, mathworld and hyperphysics, which had come back empty in the science run: the empties are transient (success with no rows under load), alongside 503, 502 and read timeouts. Only cs.libretexts.org is empty in every variant.
 - [x] Empty CDX answers are asked again (twice, 30 s apart) before a source is called empty; counted as `cdx_empty_retried`.
 - [ ] Rerun the science Wayback pipeline after merge; consider pruning cs.libretexts.org.
+
+### Row-level result (2026-12-08, pipeline 3167769546)
+- Concurrency refuted (unsharded rerun: same 16 empty). Retry ineffective for these: the answer is deterministic.
+- cdc, nasa, noaa, nih, physicsworld, nature, mayoclinic: 500 rows each, 100% `http` (many `:80`), oldest-first (1996-1999; mayoclinic 2014). `canonical()` rejects all, so 0 survive sampling.
+- [x] Default `--from 2018` (https era); https-only rule and its test unchanged. Regression test `DefaultWindowTests`.
+- [ ] Rerun science Wayback on GitLab with the fix; confirm the 16 sources return documents; prune any still empty (cs.libretexts.org).
