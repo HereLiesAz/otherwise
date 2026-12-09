@@ -169,5 +169,28 @@ class ShardedMainTests(unittest.TestCase):
                 wayback_collect.main()
 
 
+class DefaultWindowTests(unittest.TestCase):
+    def test_cdx_query_defaults_to_the_https_era_and_an_explicit_from_wins(self):
+        import sys
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+
+        import wayback_collect
+        with tempfile.TemporaryDirectory() as tmp:
+            registry = Path(tmp) / "r.tsv"
+            registry.write_text("host\tpath\tsector\tfield\tsubfield\trights\n"
+                                "example.org\t/science/\tscience\tphysics\tquantum\treview_required\n")
+            for extra, expected in (([], "from=" + wayback_collect.DEFAULT_FROM), (["--from", "2005"], "from=2005")):
+                argv = ["wayback_collect.py", "physics", "--registry", str(registry), "--no-translate",
+                        "--output", str(Path(tmp) / ("o" + expected)), *extra]
+                with mock.patch.object(sys, "argv", argv), mock.patch.object(wayback_collect, "Archive") as archive, \
+                        mock.patch.object(wayback_collect.time, "sleep"), self.assertRaises(SystemExit):
+                    archive.return_value.get.return_value = ("application/json", "[]")
+                    wayback_collect.main()
+                urls = [c.args[0] for c in archive.return_value.get.call_args_list]
+                self.assertTrue(any(expected in u for u in urls), (expected, urls))
+
+
 if __name__ == "__main__":
     unittest.main()
