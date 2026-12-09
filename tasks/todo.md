@@ -73,4 +73,6 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - Concurrency refuted (unsharded rerun: same 16 empty). Retry ineffective for these: the answer is deterministic.
 - cdc, nasa, noaa, nih, physicsworld, nature, mayoclinic: 500 rows each, 100% `http` (many `:80`), oldest-first (1996-1999; mayoclinic 2014). `canonical()` rejects all, so 0 survive sampling.
 - [x] Default `--from 2018` (https era); https-only rule and its test unchanged. Regression test `DefaultWindowTests`.
-- [ ] Rerun science Wayback on GitLab with the fix; confirm the 16 sources return documents; prune any still empty (cs.libretexts.org).
+- [x] Rerun on GitLab (pipeline 3168304042, `--from 2018`): 140 documents (was 109); empty sources 16 -> 3 (feynmanlectures.caltech.edu, noaa.gov, cs.libretexts.org); no failures.
+- [ ] Investigate the 3 (feynman and noaa returned rows in the earlier probe; libretexts is empty in every variant); prune libretexts.
+- [ ] Save graphs for 3168304042 when asked.
