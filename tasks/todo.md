@@ -77,3 +77,9 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - [x] Pruned cs.libretexts.org (empty in every probe variant, including `--from 2018`).
 - [ ] noaa.gov and feynmanlectures.caltech.edu still empty at `--from 2018`; row-level GitLab runs 3172532831 and 3172539967 failed at once with an empty log and no reason exposed (runner or quota, not the script). Rerun `cdx_rows.py --from 2018 --scope noaa.gov/ --scope feynmanlectures.caltech.edu/` when GitLab runs jobs.
 - [ ] Save graphs for 3168304042 when asked.
+
+### Last two empty sources (2026-12-11, crawler repo runs 48724385510, 48724644805, 48734876878)
+- feynmanlectures.caltech.edu: 0 CDX rows in every variant that answered, including domain-wide. Pruned.
+- noaa.gov: 500 rows at `--from 2018`, all `http` (CDX `original` is the crawl URL, not what the site serves), so 0 survived the https-only rule. Fix: `archived_key` treats http (port 80/none) as its https equivalent; refused: other ports, userinfo, non-http(s). Test `test_http_originals_count_as_their_https_equivalent`.
+- [ ] Rerun the science Wayback crawl in the crawler repo and confirm noaa.gov yields documents.
+- [ ] GitLab is out of compute minutes; crawls now run in `azcamehere/otherwise-crawler` (Actions > Acquire).
