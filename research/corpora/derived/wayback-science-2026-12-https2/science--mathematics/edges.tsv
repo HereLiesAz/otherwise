@@ -1,0 +1,577 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	listen	2	0.10000000	2.28916207
+about	news	2	0.10000000	3.23935436
+about	news stories	2	0.10000000	5.22035583
+about	proofwiki	4	0.20000000	3.34855365
+about	stories	2	0.10000000	4.81489072
+above	image	3	0.15000000	4.85263104
+above	image listen	3	0.15000000	4.85263104
+above	listen	3	0.15000000	2.61458447
+above	question	2	0.10000000	3.96165812
+above	report	2	0.10000000	3.58216850
+above image	listen	3	0.15000000	3.57009592
+above image	question	2	0.10000000	4.91716957
+above image listen	listen	3	0.15000000	3.57009592
+above image listen	question	2	0.10000000	4.91716957
+above report	listen	2	0.10000000	4.08092154
+account	request	4	0.20000000	7.01211529
+action	limited	6	0.30000000	3.31081332
+action	requested	6	0.30000000	4.12174354
+action	users	6	0.30000000	3.11014262
+address	before	6	0.30000000	1.51905385
+address	before editing	6	0.30000000	1.77036828
+address	before editing pages	6	0.30000000	1.92451896
+address	confirm	6	0.30000000	1.15132907
+address	editing	6	0.30000000	1.41369334
+address	editing pages	6	0.30000000	1.51905385
+address	email	6	0.30000000	0.67175599
+address	must	6	0.30000000	1.15132907
+address	must confirm	6	0.30000000	1.23137178
+address	pages	6	0.30000000	1.17730456
+address	please	6	0.30000000	1.63683689
+address	please set	6	0.30000000	1.51905385
+address	preferences	6	0.30000000	1.63683689
+address	set	6	0.30000000	1.41369334
+address	through	6	0.30000000	1.41369334
+address	user	6	0.30000000	1.41369334
+address	user preferences	6	0.30000000	1.51905385
+address	validate	6	0.30000000	1.23137178
+address before	confirm	6	0.30000000	2.09579068
+address before	editing	6	0.30000000	2.35815494
+address before	editing pages	6	0.30000000	2.46351546
+address before	email	6	0.30000000	1.61621760
+address before	must	6	0.30000000	2.09579068
+address before	must confirm	6	0.30000000	2.17583339
+address before	pages	6	0.30000000	2.12176617
+address before editing	confirm	6	0.30000000	2.43226292
+address before editing	email	6	0.30000000	1.95268984
+address before editing	must	6	0.30000000	2.43226292
+address before editing	must confirm	6	0.30000000	2.51230562
+address before editing	pages	6	0.30000000	2.45823840
+address through	email	6	0.30000000	1.48268621
+address through	please	6	0.30000000	2.44776710
+address through	please set	6	0.30000000	2.32998407
+address through	preferences	6	0.30000000	2.44776710
+address through	set	6	0.30000000	2.22462355
+address through	user	6	0.30000000	2.22462355
+address through	user preferences	6	0.30000000	2.32998407
+address through	validate	6	0.30000000	2.04230199
+all	articles	2	0.10000000	3.89859999
+all	categories	4	0.20000000	6.09582456
+all	incomplete	2	0.10000000	5.40267738
+all	incomplete articles	2	0.10000000	6.09582456
+all incomplete	articles	2	0.10000000	5.50803790
+arrive	listen	2	0.10000000	2.98230925
+arrive	page	2	0.10000000	2.84545007
+arrive	top	2	0.10000000	5.91350301
+articles	incomplete	2	0.10000000	4.81489072
+articles	proofread	4	0.20000000	5.50803790
+articles	stub	4	0.20000000	5.50803790
+articles	tidy	4	0.20000000	5.50803790
+authorlist	source	3	0.15000000	2.25852510
+authorlist	template	3	0.15000000	2.46882051
+authorlist	view	3	0.15000000	2.53477848
+authorlist	view source	3	0.15000000	2.95167228
+authorlist view	source	3	0.15000000	2.95167228
+authorlist view	template	3	0.15000000	3.16196769
+authorlist view source	template	3	0.15000000	3.85511487
+authorref	protected	4	0.20000000	1.96386314
+authorref	source	4	0.20000000	1.69890932
+authorref	source protected	4	0.20000000	2.29361642
+authorref	template	4	0.20000000	1.90920472
+authorref	view	4	0.20000000	1.97516269
+authorref	view source	4	0.20000000	2.39205650
+authorref	view source protected	4	0.20000000	2.98676360
+authorref view	protected	4	0.20000000	2.52347892
+authorref view	source	4	0.20000000	2.25852510
+authorref view	source protected	4	0.20000000	2.85323221
+authorref view	template	4	0.20000000	2.46882051
+authorref view source	protected	4	0.20000000	3.21662611
+authorref view source	template	4	0.20000000	3.16196769
+axiom	index	4	0.20000000	5.62582093
+background	listen	3	0.15000000	2.78163856
+background	news	2	0.10000000	3.32636573
+background	news page	2	0.10000000	4.39107647
+background	news report	2	0.10000000	3.92107284
+background	report	2	0.10000000	3.74922258
+before	confirm	6	0.30000000	1.84447625
+before	editing	6	0.30000000	2.10684052
+before	editing pages	6	0.30000000	2.21220103
+before	email	6	0.30000000	1.36490317
+before	email address	6	0.30000000	1.57621226
+before	must	6	0.30000000	1.84447625
+before	must confirm	6	0.30000000	1.92451896
+before	pages	6	0.30000000	1.87045174
+before editing	confirm	6	0.30000000	2.09579068
+before editing	email	6	0.30000000	1.61621760
+before editing	email address	6	0.30000000	1.82752669
+before editing	must	6	0.30000000	2.09579068
+before editing	must confirm	6	0.30000000	2.17583339
+before editing	pages	6	0.30000000	2.12176617
+before editing pages	confirm	6	0.30000000	2.24994136
+before editing pages	email	6	0.30000000	1.77036828
+before editing pages	email address	6	0.30000000	1.98167737
+before editing pages	must	6	0.30000000	2.24994136
+before editing pages	must confirm	6	0.30000000	2.32998407
+book	https	2	0.10000000	1.47675147
+book	https proofwiki	2	0.10000000	1.96225929
+book	https proofwiki org	2	0.10000000	2.59478185
+book	org	2	0.10000000	1.79040903
+book	org wiki	2	0.10000000	2.16989865
+book	proofwiki	2	0.10000000	1.47675147
+book	proofwiki org	2	0.10000000	2.24994136
+book	proofwiki org wiki	2	0.10000000	2.78893786
+book	protected	2	0.10000000	0.93935882
+book	retrieved	2	0.10000000	1.23834045
+book	return	2	0.10000000	4.73484801
+book	source	3	0.15000000	1.07987011
+book	source protected	2	0.10000000	1.26911211
+book	template	2	0.10000000	0.88470041
+book	view	3	0.15000000	1.35612348
+book	view source	3	0.15000000	1.77301729
+book	view source protected	2	0.10000000	1.96225929
+book	wiki	2	0.10000000	1.64380556
+book view	protected	2	0.10000000	2.52347892
+book view	source	2	0.10000000	2.25852510
+book view	source protected	2	0.10000000	2.85323221
+book view	template	2	0.10000000	2.46882051
+book view source	protected	2	0.10000000	3.21662611
+book view source	template	2	0.10000000	3.16196769
+bookreference	protected	2	0.10000000	1.96386314
+bookreference	source	2	0.10000000	1.69890932
+bookreference	source protected	2	0.10000000	2.29361642
+bookreference	template	2	0.10000000	1.90920472
+bookreference	view	2	0.10000000	1.97516269
+bookreference	view source	2	0.10000000	2.39205650
+bookreference	view source protected	2	0.10000000	2.98676360
+bookreference view	protected	2	0.10000000	2.52347892
+bookreference view	source	2	0.10000000	2.25852510
+bookreference view	source protected	2	0.10000000	2.85323221
+bookreference view	template	2	0.10000000	2.46882051
+bookreference view source	protected	2	0.10000000	3.21662611
+bookreference view source	template	2	0.10000000	3.16196769
+books	category	2	0.10000000	4.37305796
+books	mathematics	2	0.10000000	4.52720864
+books	recreational	2	0.10000000	4.93267375
+books	recreational mathematics	2	0.10000000	5.22035583
+books recreational	category	2	0.10000000	5.06620515
+books recreational	mathematics	2	0.10000000	5.22035583
+books recreational mathematics	category	2	0.10000000	5.75935233
+bounded	bounded sequence	2	0.10000000	4.99721227
+bounded	definition	2	0.10000000	3.79323947
+bounded	definition bounded	2	0.10000000	4.70953020
+bounded	sequence	2	0.10000000	3.69792929
+bounded	sequence bounded	2	0.10000000	4.70953020
+bounded sequence	definition	2	0.10000000	4.30406509
+bounded sequence	sequence	2	0.10000000	4.20875491
+cat	cat2	2	0.10000000	6.31896811
+cat	name2	2	0.10000000	5.91350301
+cat2	name2	2	0.10000000	5.91350301
+catalan	conjecture	2	0.10000000	7.70526247
+category	mathematics	2	0.10000000	3.96759286
+category	recreational	2	0.10000000	4.37305796
+category	recreational mathematics	2	0.10000000	4.66074004
+category	sequences	2	0.10000000	5.75935233
+category books	mathematics	2	0.10000000	4.81489072
+category books	recreational	2	0.10000000	5.22035583
+category books	recreational mathematics	2	0.10000000	5.50803790
+category books recreational	mathematics	2	0.10000000	5.91350301
+changes	recent	4	0.20000000	6.31896811
+changes	related	4	0.20000000	6.31896811
+check	listen	2	0.10000000	2.98230925
+check	out	2	0.10000000	5.22035583
+check	phone	2	0.10000000	5.50803790
+community	discussion	4	0.20000000	6.31896811
+community	portal	4	0.20000000	6.31896811
+confirm	editing	6	0.30000000	1.73911574
+confirm	editing pages	6	0.30000000	1.84447625
+confirm	email	6	0.30000000	0.99717839
+confirm	email address	6	0.30000000	1.20848748
+confirm	email address before	6	0.30000000	2.24994136
+confirm	must	6	0.30000000	1.47675147
+confirm	pages	6	0.30000000	1.50272696
+content	questionable	4	0.20000000	7.01211529
+copy	page	6	0.30000000	2.84545007
+copy	source	6	0.30000000	2.54620718
+copy	view	6	0.30000000	2.82246055
+date	source	2	0.10000000	2.25852510
+date	template	2	0.10000000	2.46882051
+date	view	2	0.10000000	2.53477848
+date	view source	2	0.10000000	2.95167228
+date view	source	2	0.10000000	2.95167228
+date view	template	2	0.10000000	3.16196769
+date view source	template	2	0.10000000	3.85511487
+definition	definition bounded	2	0.10000000	4.01638302
+definition	index	4	0.20000000	4.01638302
+definition	number	2	0.10000000	4.70953020
+definition	numbers	2	0.10000000	4.70953020
+definition	one	2	0.10000000	1.96869018
+definition	sequence	2	0.10000000	3.00478211
+definition	sequence bounded	2	0.10000000	4.01638302
+definition bounded	sequence	2	0.10000000	3.92107284
+definition bounded	sequence bounded	2	0.10000000	4.93267375
+deletions	proposed	4	0.20000000	6.31896811
+denote	let	2	0.10000000	7.70526247
+divisors	sum	2	0.10000000	7.70526247
+edit	following	6	0.30000000	3.61091791
+edit	following reasons	6	0.30000000	3.89859999
+edit	page	6	0.30000000	2.33462445
+edit	permission	6	0.30000000	3.38777436
+edit	reasons	6	0.30000000	3.61091791
+editing	email	6	0.30000000	1.25954266
+editing	email address	6	0.30000000	1.47085175
+editing	email address before	6	0.30000000	2.51230562
+editing	must	6	0.30000000	1.73911574
+editing	must confirm	6	0.30000000	1.81915844
+editing	pages	6	0.30000000	1.76509122
+editing pages	email	6	0.30000000	1.36490317
+editing pages	email address	6	0.30000000	1.57621226
+editing pages	email address before	6	0.30000000	2.61766614
+editing pages	must	6	0.30000000	1.84447625
+editing pages	must confirm	6	0.30000000	1.92451896
+edition	edpage	2	0.10000000	5.22035583
+edition	prev	2	0.10000000	4.70953020
+edition	sequence	2	0.10000000	3.92107284
+edition	sequence next	2	0.10000000	5.22035583
+edition prev	edpage	2	0.10000000	5.22035583
+edition prev	next	2	0.10000000	5.22035583
+edition prev	sequence	2	0.10000000	3.92107284
+edition prev	sequence next	2	0.10000000	5.22035583
+edpage	prev	2	0.10000000	4.99721227
+email	must	6	0.30000000	0.99717839
+email	must confirm	6	0.30000000	1.07722110
+email	pages	6	0.30000000	1.02315388
+email	please	6	0.30000000	1.48268621
+email	please set	6	0.30000000	1.36490317
+email	preferences	6	0.30000000	1.48268621
+email	set	6	0.30000000	1.25954266
+email	through	6	0.30000000	1.25954266
+email	user	6	0.30000000	1.25954266
+email	user preferences	6	0.30000000	1.36490317
+email	validate	6	0.30000000	1.07722110
+email address	must	6	0.30000000	1.20848748
+email address	must confirm	6	0.30000000	1.28853019
+email address	pages	6	0.30000000	1.23446297
+email address	please	6	0.30000000	1.69399530
+email address	please set	6	0.30000000	1.57621226
+email address	preferences	6	0.30000000	1.69399530
+email address	set	6	0.30000000	1.47085175
+email address	through	6	0.30000000	1.47085175
+email address	user	6	0.30000000	1.47085175
+email address	user preferences	6	0.30000000	1.57621226
+email address	validate	6	0.30000000	1.28853019
+email address before	must	6	0.30000000	2.24994136
+email address before	must confirm	6	0.30000000	2.32998407
+email address before	pages	6	0.30000000	2.27591685
+email address through	please	6	0.30000000	2.58129850
+email address through	please set	6	0.30000000	2.46351546
+email address through	preferences	6	0.30000000	2.58129850
+email address through	set	6	0.30000000	2.35815494
+email address through	user	6	0.30000000	2.35815494
+email address through	user preferences	6	0.30000000	2.46351546
+email address through	validate	6	0.30000000	2.17583339
+every	real	2	0.55000000	6.00051438
+find	listen	2	0.10000000	3.38777436
+find	single	2	0.10000000	6.31896811
+following	page	6	0.30000000	2.55776800
+following	permission	6	0.30000000	3.61091791
+following	reasons	6	0.30000000	3.83406146
+following reasons	page	6	0.30000000	2.84545007
+following reasons	permission	6	0.30000000	3.89859999
+ground	listen	2	0.10000000	2.69462718
+ground	news	2	0.10000000	3.64481946
+ground	news report	2	0.10000000	4.23952657
+ground	report	2	0.10000000	4.06767632
+ground listen	listen	2	0.10000000	2.69462718
+ground listen	news	2	0.10000000	3.64481946
+ground listen	news report	2	0.10000000	4.23952657
+ground listen	report	2	0.10000000	4.06767632
+groups	limited	6	0.30000000	2.46351546
+groups	one	6	0.30000000	2.32536512
+groups	trusted	6	0.30000000	3.27444568
+groups	trusted users	6	0.30000000	3.27444568
+groups	users	6	0.30000000	2.26284476
+groups	users trusted	6	0.30000000	3.27444568
+groups	users trusted users	6	0.30000000	3.27444568
+groups users	limited	6	0.30000000	2.79998770
+groups users	one	6	0.30000000	2.66183736
+groups users	trusted	6	0.30000000	3.61091791
+groups users	trusted users	6	0.30000000	3.61091791
+groups users	users	6	0.30000000	2.59931700
+groups users trusted	limited	6	0.30000000	3.31081332
+groups users trusted	one	6	0.30000000	3.17266298
+groups users trusted	users	6	0.30000000	3.11014262
+help	needed	4	0.20000000	6.60665019
+here	links	4	0.20000000	6.31896811
+historical	historical note	2	0.10000000	3.89859999
+historical	note	2	0.10000000	3.56212775
+historical	note historical	2	0.10000000	4.81489072
+historical	note historical note	2	0.10000000	5.50803790
+historical	note view	2	0.10000000	4.81489072
+historical	note view source	2	0.10000000	5.50803790
+historical	source	2	0.10000000	1.44759489
+historical	view	2	0.10000000	1.72384826
+historical	view source	2	0.10000000	2.14074207
+historical note	note	2	0.10000000	4.14991441
+historical note	source	2	0.10000000	2.03538155
+historical note	view	2	0.10000000	2.31163493
+historical note	view source	2	0.10000000	2.72852873
+historical note historical	note	2	0.10000000	5.75935233
+historical note view	source	2	0.10000000	3.64481946
+history	view	4	0.20000000	3.92107284
+https	org	7	0.35000000	2.75548993
+https	org wiki	6	0.30000000	2.98082887
+https	org wiki book	2	0.10000000	3.06087158
+https	proofwiki	7	0.35000000	2.44183237
+https	proofwiki org	7	0.35000000	3.21502226
+https	proofwiki org wiki	6	0.30000000	3.59986808
+https	retrieved	7	0.35000000	2.20342134
+https	wiki	6	0.30000000	2.45473577
+https	wiki book	2	0.10000000	2.50125579
+https proofwiki	org	7	0.35000000	3.24099774
+https proofwiki	org wiki	6	0.30000000	3.46633668
+https proofwiki	org wiki book	2	0.10000000	3.54637939
+https proofwiki	retrieved	7	0.35000000	2.68892916
+https proofwiki	wiki	6	0.30000000	2.94024359
+https proofwiki	wiki book	2	0.10000000	2.98676360
+https proofwiki org	retrieved	7	0.35000000	3.32145172
+https proofwiki org	wiki	6	0.30000000	3.57276615
+https proofwiki org	wiki book	2	0.10000000	3.61928616
+image	listen	3	0.15000000	3.10009229
+image	question	2	0.10000000	4.44716594
+image listen	listen	3	0.15000000	3.10009229
+image listen	question	2	0.10000000	4.44716594
+improvements	invited	4	0.20000000	7.01211529
+index	proof	4	0.20000000	4.93267375
+index	symbol	4	0.20000000	5.62582093
+information	page	4	0.20000000	3.94406236
+internet	listen	2	0.10000000	3.38777436
+internet	news	2	0.10000000	4.33796664
+jump	navigation	7	0.35000000	4.67789312
+jump	navigation search	3	0.15000000	5.56519631
+jump	search	7	0.35000000	5.20852137
+just	more	2	0.55000000	6.00051438
+limited	one	6	0.30000000	2.07405069
+limited	requested	6	0.30000000	3.02313125
+limited	users	6	0.30000000	2.01153034
+limited	users trusted	6	0.30000000	3.02313125
+limited	users trusted users	6	0.30000000	3.02313125
+linking	listen	2	0.10000000	3.38777436
+linking	news	2	0.10000000	4.33796664
+links	missing	4	0.20000000	6.31896811
+listen	news	3	0.15000000	1.81223800
+listen	news page	2	0.10000000	2.47148363
+listen	news report	2	0.10000000	2.00148000
+listen	news stories	2	0.10000000	3.38777436
+listen	news stories about	2	0.10000000	4.08092154
+listen	out	2	0.10000000	2.69462718
+listen	page	2	0.10000000	0.31972143
+listen	part	2	0.10000000	3.38777436
+listen	phone	2	0.10000000	2.98230925
+listen	phone check	2	0.10000000	3.38777436
+listen	plg	2	0.10000000	4.08092154
+listen	question	3	0.15000000	2.61458447
+listen	report	3	0.15000000	2.23509485
+listen	row	2	0.10000000	4.08092154
+listen	single	2	0.10000000	3.38777436
+listen	stories	2	0.10000000	2.98230925
+listen	stories about	2	0.10000000	3.38777436
+listen	www	2	0.10000000	3.38777436
+main	page	4	0.20000000	3.94406236
+maintenance	needed	2	0.10000000	6.60665019
+mathematics	recreational	2	0.10000000	4.52720864
+menu	navigation	7	0.35000000	5.56519631
+mergers	proposed	4	0.20000000	6.31896811
+message	part	2	0.10000000	7.01211529
+mobile	view	2	0.10000000	3.92107284
+must	pages	6	0.30000000	1.50272696
+must confirm	pages	6	0.30000000	1.58276967
+name2	namedfor	2	0.10000000	4.52720864
+namedfor	protected	2	0.10000000	1.83033174
+namedfor	source	2	0.10000000	1.56537792
+namedfor	source protected	2	0.10000000	2.16008503
+namedfor	template	2	0.10000000	1.77567333
+namedfor	view	2	0.10000000	1.84163130
+namedfor	view source	2	0.10000000	2.25852510
+namedfor	view source protected	2	0.10000000	2.85323221
+namedfor view	protected	2	0.10000000	2.52347892
+namedfor view	source	2	0.10000000	2.25852510
+namedfor view	source protected	2	0.10000000	2.85323221
+namedfor view	template	2	0.10000000	2.46882051
+namedfor view source	protected	2	0.10000000	3.21662611
+namedfor view source	template	2	0.10000000	3.16196769
+navigation	search	3	0.15000000	4.36122351
+news	news page	2	0.10000000	3.42167591
+news	news report	2	0.10000000	2.95167228
+news	page	2	0.10000000	1.26991371
+news	report	2	0.10000000	2.77982203
+news	stories	2	0.10000000	3.93250154
+news	stories about	2	0.10000000	4.33796664
+news	www	2	0.10000000	4.33796664
+news page	news report	2	0.10000000	4.01638302
+news page	report	2	0.10000000	3.84453276
+news report	page	2	0.10000000	1.86462082
+news report	report	2	0.10000000	3.37452913
+next	prev	2	0.10000000	4.99721227
+next	sequence	2	0.10000000	4.20875491
+note	note historical	2	0.10000000	5.06620515
+note	source	2	0.10000000	1.69890932
+note	view	2	0.10000000	1.97516269
+note	view source	2	0.10000000	2.39205650
+note view	source	2	0.10000000	2.95167228
+number	sequence	2	0.10000000	4.61422002
+numbers	sequence	2	0.10000000	4.61422002
+one	requested	6	0.30000000	2.88498091
+one	trusted	6	0.30000000	2.88498091
+one	trusted users	6	0.30000000	2.88498091
+one	users	6	0.30000000	1.87338000
+one	users trusted	6	0.30000000	2.88498091
+one	users trusted users	6	0.30000000	2.88498091
+org	proofwiki	7	0.35000000	2.75548993
+org	retrieved	7	0.35000000	2.51707890
+org	wiki	6	0.30000000	2.76839333
+org	wiki book	2	0.10000000	2.81491335
+org wiki	proofwiki	6	0.30000000	2.98082887
+org wiki	retrieved	6	0.30000000	2.74241784
+org wiki book	proofwiki	2	0.10000000	3.06087158
+org wiki book	retrieved	2	0.10000000	2.82246055
+other	see	2	0.10000000	7.70526247
+out	phone	2	0.10000000	5.22035583
+out	phone check	2	0.10000000	5.62582093
+page	permission	6	0.30000000	2.33462445
+page	reasons	6	0.30000000	2.55776800
+page	report	2	0.10000000	1.69277056
+page	source	6	0.30000000	0.98223164
+page	template	2	0.10000000	0.09391476
+page	template used	2	0.10000000	3.94406236
+page	templates	4	0.20000000	3.25091518
+page	templates used	4	0.20000000	3.94406236
+page	top	2	0.10000000	3.25091518
+page	used	6	0.30000000	3.25091518
+page	view	6	0.30000000	1.25848501
+pages	special	4	0.20000000	4.06767632
+permission	reasons	6	0.30000000	3.61091791
+personal	tools	4	0.20000000	7.01211529
+please	set	6	0.30000000	2.22462355
+please	through	6	0.30000000	2.22462355
+please	validate	6	0.30000000	2.04230199
+please set	through	6	0.30000000	2.10684052
+please set	user	6	0.30000000	2.10684052
+please set	user preferences	6	0.30000000	2.21220103
+please set	validate	6	0.30000000	1.92451896
+policy	privacy	4	0.20000000	7.01211529
+preferences	through	6	0.30000000	2.22462355
+preferences	user	6	0.30000000	2.22462355
+preferences	validate	6	0.30000000	2.04230199
+prev	sequence	2	0.10000000	3.69792929
+prev	sequence next	2	0.10000000	4.99721227
+proof	random	4	0.20000000	6.31896811
+proofs	wanted	4	0.20000000	7.01211529
+proofwiki	retrieved	7	0.35000000	2.20342134
+proofwiki	source	3	0.15000000	0.79218803
+proofwiki	view	3	0.15000000	1.06844141
+proofwiki	view source	3	0.15000000	1.48533521
+proofwiki	wiki	6	0.30000000	2.45473577
+proofwiki	wiki book	2	0.10000000	2.50125579
+proofwiki org	retrieved	7	0.35000000	2.97661123
+proofwiki org	wiki	6	0.30000000	3.22792566
+proofwiki org	wiki book	2	0.10000000	3.27444568
+proofwiki org wiki	retrieved	6	0.30000000	3.36145705
+protected	qed	3	0.15000000	1.96386314
+protected	qed view	3	0.15000000	2.52347892
+protected	qed view source	3	0.15000000	3.21662611
+protected	source	6	0.30000000	0.94794256
+protected	template	6	0.30000000	1.15823797
+protected	template authorref	4	0.20000000	2.11801382
+protected	template authorref view	4	0.20000000	2.81116100
+protected	template book	2	0.10000000	2.11801382
+protected	template book view	2	0.10000000	2.81116100
+protected	template bookreference	2	0.10000000	2.11801382
+protected	template bookreference view	2	0.10000000	2.81116100
+protected	template namedfor	2	0.10000000	2.11801382
+protected	template namedfor view	2	0.10000000	2.81116100
+protected	template qed	3	0.15000000	2.11801382
+protected	template qed view	3	0.15000000	2.81116100
+protected	view	6	0.30000000	1.22419594
+protected	view source	6	0.30000000	1.64108974
+qed	source	3	0.15000000	1.69890932
+qed	source protected	3	0.15000000	2.29361642
+qed	template	3	0.15000000	1.90920472
+qed	view	3	0.15000000	1.97516269
+qed	view source	3	0.15000000	2.39205650
+qed	view source protected	3	0.15000000	2.98676360
+qed view	source	3	0.15000000	2.25852510
+qed view	source protected	3	0.15000000	2.85323221
+qed view	template	3	0.15000000	2.46882051
+qed view source	template	3	0.15000000	3.16196769
+really	way	2	0.10000000	7.70526247
+requested	users	6	0.30000000	2.82246055
+retrieved	wiki	6	0.30000000	2.21632475
+retrieved	wiki book	2	0.10000000	2.26284476
+root	square	2	0.10000000	7.70526247
+sequence	sequence bounded	2	0.10000000	3.92107284
+set	through	6	0.30000000	2.00148000
+set	user	6	0.30000000	2.00148000
+set	user preferences	6	0.30000000	2.10684052
+set	validate	6	0.30000000	1.81915844
+source	template	6	0.30000000	0.89328415
+source	template authorlist	3	0.15000000	2.54620718
+source	template authorlist view	3	0.15000000	3.64481946
+source	template authorref	4	0.20000000	1.85306000
+source	template authorref view	4	0.20000000	2.54620718
+source	template book	2	0.10000000	1.85306000
+source	template book view	2	0.10000000	2.54620718
+source	template bookreference	2	0.10000000	1.85306000
+source	template bookreference view	2	0.10000000	2.54620718
+source	template date	2	0.10000000	2.54620718
+source	template date view	2	0.10000000	3.64481946
+source	template namedfor	2	0.10000000	1.85306000
+source	template namedfor view	2	0.10000000	2.54620718
+source	template qed	3	0.15000000	1.85306000
+source	template qed view	3	0.15000000	2.54620718
+source	view	6	0.30000000	0.95924212
+source protected	template	6	0.30000000	1.48799126
+source protected	template authorref	4	0.20000000	2.44776710
+source protected	template authorref view	4	0.20000000	3.14091428
+source protected	template book	2	0.10000000	2.44776710
+source protected	template book view	2	0.10000000	3.14091428
+source protected	template bookreference	2	0.10000000	2.44776710
+source protected	template bookreference view	2	0.10000000	3.14091428
+source protected	template namedfor	2	0.10000000	2.44776710
+source protected	template namedfor view	2	0.10000000	3.14091428
+source protected	template qed	3	0.15000000	2.44776710
+source protected	template qed view	3	0.15000000	3.14091428
+source protected	view	6	0.30000000	1.55394923
+template	used	2	0.10000000	2.06335540
+template	view	6	0.30000000	1.16953753
+template	view source	6	0.30000000	1.58643133
+template	view source protected	6	0.30000000	2.18113844
+template authorlist	view	3	0.15000000	2.82246055
+template authorlist	view source	3	0.15000000	3.23935436
+template authorref	view	4	0.20000000	2.12931337
+template authorref	view source	4	0.20000000	2.54620718
+template authorref	view source protected	4	0.20000000	3.14091428
+template book	view	2	0.10000000	2.12931337
+template book	view source	2	0.10000000	2.54620718
+template book	view source protected	2	0.10000000	3.14091428
+template bookreference	view	2	0.10000000	2.12931337
+template bookreference	view source	2	0.10000000	2.54620718
+template bookreference	view source protected	2	0.10000000	3.14091428
+template date	view	2	0.10000000	2.82246055
+template date	view source	2	0.10000000	3.23935436
+template namedfor	view	2	0.10000000	2.12931337
+template namedfor	view source	2	0.10000000	2.54620718
+template namedfor	view source protected	2	0.10000000	3.14091428
+template qed	view	3	0.15000000	2.12931337
+template qed	view source	3	0.15000000	2.54620718
+template qed	view source protected	3	0.15000000	3.14091428
+templates	used	4	0.20000000	5.22035583
+through	user	6	0.30000000	2.00148000
+through	user preferences	6	0.30000000	2.10684052
+through	validate	6	0.30000000	1.81915844
+trusted	users	6	0.30000000	2.82246055
+trusted users	users	6	0.30000000	2.82246055
+user	validate	6	0.30000000	1.81915844
+user preferences	validate	6	0.30000000	1.92451896
+users	users trusted	6	0.30000000	2.82246055
+users	users trusted users	6	0.30000000	2.82246055

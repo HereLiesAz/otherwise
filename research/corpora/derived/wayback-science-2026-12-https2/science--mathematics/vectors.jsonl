@@ -1,0 +1,386 @@
+{"term": "about", "context": {"listen": 0.2602299, "news": 0.3682469, "news stories": 0.59344538, "proofwiki": 0.38066058, "stories": 0.54735247}}
+{"term": "about proofwiki", "context": {}}
+{"term": "above", "context": {"image": 0.53439063, "image listen": 0.53439063, "listen": 0.28792823, "question": 0.43627322, "report": 0.39448235}}
+{"term": "above image", "context": {"listen": 0.58752274, "question": 0.80920765}}
+{"term": "above image listen", "context": {"listen": 0.58752274, "question": 0.80920765}}
+{"term": "above report", "context": {"listen": 1.0}}
+{"term": "account", "context": {"request": 1.0}}
+{"term": "action", "context": {"limited": 0.53976732, "requested": 0.6719746, "users": 0.50705165}}
+{"term": "add", "context": {}}
+{"term": "address", "context": {"before": 0.24992812, "before editing": 0.29127658, "before editing pages": 0.31663881, "confirm": 0.1894268, "editing": 0.23259328, "editing pages": 0.24992812, "email": 0.11052321, "must": 0.1894268, "must confirm": 0.20259613, "pages": 0.19370052, "please": 0.26930682, "please set": 0.24992812, "preferences": 0.26930682, "set": 0.23259328, "through": 0.23259328, "user": 0.23259328, "user preferences": 0.24992812, "validate": 0.20259613}}
+{"term": "address before", "context": {"confirm": 0.36897505, "editing": 0.41516566, "editing pages": 0.43371494, "email": 0.28454367, "must": 0.36897505, "must confirm": 0.38306699, "pages": 0.37354817}}
+{"term": "address before editing", "context": {"confirm": 0.45965925, "email": 0.36902752, "must": 0.45965925, "must confirm": 0.47478606, "pages": 0.46456821}}
+{"term": "address through", "context": {"email": 0.23709165, "please": 0.39141467, "please set": 0.37258036, "preferences": 0.39141467, "set": 0.35573249, "user": 0.35573249, "user preferences": 0.37258036, "validate": 0.32657803}}
+{"term": "advertisements", "context": {}}
+{"term": "all", "context": {"articles": 0.35782613, "categories": 0.55949452, "incomplete": 0.49587522, "incomplete articles": 0.55949452}}
+{"term": "all categories", "context": {}}
+{"term": "all incomplete", "context": {"articles": 1.0}}
+{"term": "all incomplete articles", "context": {}}
+{"term": "arrive", "context": {"listen": 0.41372996, "page": 0.39474375, "top": 0.82036876}}
+{"term": "articles", "context": {"all": 0.30846581, "all incomplete": 0.43580807, "incomplete": 0.38096474, "proofread": 0.43580807, "stub": 0.43580807, "tidy": 0.43580807}}
+{"term": "author", "context": {}}
+{"term": "authorlist", "context": {"source": 0.44011967, "template": 0.48110002, "view": 0.49395328, "view source": 0.57519354}}
+{"term": "authorlist view", "context": {"source": 0.68238033, "template": 0.73099733}}
+{"term": "authorlist view source", "context": {"template": 1.0}}
+{"term": "authorref", "context": {"protected": 0.33584912, "source": 0.29053816, "source protected": 0.39224172, "template": 0.32650173, "view": 0.3377815, "view source": 0.4090764, "view source protected": 0.51077995}}
+{"term": "authorref view", "context": {"protected": 0.49772769, "source": 0.44546855, "source protected": 0.5627678, "template": 0.48694694}}
+{"term": "authorref view source", "context": {"protected": 0.71313982, "template": 0.70102182}}
+{"term": "axiom", "context": {"index": 1.0}}
+{"term": "axiom index", "context": {}}
+{"term": "background", "context": {"listen": 0.33853201, "news": 0.4048266, "news page": 0.53440442, "news report": 0.47720386, "report": 0.45628928}}
+{"term": "bar", "context": {}}
+{"term": "based", "context": {}}
+{"term": "before", "context": {"address": 0.27736735, "confirm": 0.33678693, "editing": 0.38469259, "editing pages": 0.4039306, "email": 0.24922064, "email address": 0.28780403, "must": 0.33678693, "must confirm": 0.3514021, "pages": 0.34152985}}
+{"term": "before editing", "context": {"address": 0.3400342, "confirm": 0.402538, "email": 0.31042652, "email address": 0.3510126, "must": 0.402538, "must confirm": 0.41791178, "pages": 0.4075271}}
+{"term": "before editing pages", "context": {"address": 0.37513977, "confirm": 0.43857323, "email": 0.34509172, "email address": 0.38628146, "must": 0.43857323, "must confirm": 0.45417567}}
+{"term": "big", "context": {}}
+{"term": "book", "context": {"https": 0.1698103, "https proofwiki": 0.22563839, "https proofwiki org": 0.29837158, "org": 0.20587749, "org wiki": 0.24951465, "proofwiki": 0.1698103, "proofwiki org": 0.25871869, "proofwiki org wiki": 0.3206974, "protected": 0.10801601, "retrieved": 0.14239563, "return": 0.54445583, "source": 0.12417327, "source protected": 0.14593404, "template": 0.10173089, "view": 0.15593939, "view source": 0.20387763, "view source protected": 0.22563839, "wiki": 0.18901969}}
+{"term": "book view", "context": {"protected": 0.49772769, "source": 0.44546855, "source protected": 0.5627678, "template": 0.48694694}}
+{"term": "book view source", "context": {"protected": 0.71313982, "template": 0.70102182}}
+{"term": "bookreference", "context": {"protected": 0.33584912, "source": 0.29053816, "source protected": 0.39224172, "template": 0.32650173, "view": 0.3377815, "view source": 0.4090764, "view source protected": 0.51077995}}
+{"term": "bookreference view", "context": {"protected": 0.49772769, "source": 0.44546855, "source protected": 0.5627678, "template": 0.48694694}}
+{"term": "bookreference view source", "context": {"protected": 0.71313982, "template": 0.70102182}}
+{"term": "books", "context": {"category": 0.45791148, "mathematics": 0.4740529, "recreational": 0.51650995, "recreational mathematics": 0.5466337}}
+{"term": "books recreational", "context": {"category": 0.69643214, "mathematics": 0.71762265}}
+{"term": "books recreational mathematics", "context": {"category": 1.0}}
+{"term": "bounded", "context": {"bounded sequence": 0.50636054, "definition": 0.38436366, "definition bounded": 0.47721012, "sequence": 0.37470601, "sequence bounded": 0.47721012}}
+{"term": "bounded sequence", "context": {"bounded": 0.63872518, "definition": 0.55012967, "sequence": 0.53794748}}
+{"term": "bringing", "context": {}}
+{"term": "calendar", "context": {}}
+{"term": "card", "context": {}}
+{"term": "cards", "context": {}}
+{"term": "cat", "context": {"cat2": 0.73014399, "name2": 0.68329332}}
+{"term": "cat2", "context": {"cat": 0.73014399, "name2": 0.68329332}}
+{"term": "catalan", "context": {"conjecture": 1.0}}
+{"term": "categories", "context": {"all": 1.0}}
+{"term": "category", "context": {"books": 0.33767199, "books recreational": 0.39119435, "books recreational mathematics": 0.44471671, "mathematics": 0.30636342, "recreational": 0.33767199, "recreational mathematics": 0.35988578, "sequences": 0.44471671}}
+{"term": "category books", "context": {"mathematics": 0.53573653, "recreational": 0.58085125, "recreational mathematics": 0.61286066}}
+{"term": "category books recreational", "context": {"mathematics": 1.0}}
+{"term": "chain", "context": {}}
+{"term": "changes", "context": {"recent": 0.70710678, "related": 0.70710678}}
+{"term": "chapter", "context": {}}
+{"term": "check", "context": {"listen": 0.36575612, "out": 0.64023445, "phone": 0.67551633}}
+{"term": "coins", "context": {}}
+{"term": "colour", "context": {}}
+{"term": "common", "context": {}}
+{"term": "community", "context": {"discussion": 0.70710678, "portal": 0.70710678}}
+{"term": "community discussion", "context": {}}
+{"term": "community portal", "context": {}}
+{"term": "complete", "context": {}}
+{"term": "confirm", "context": {"address": 0.17583567, "address before": 0.3200777, "address before editing": 0.37146511, "before": 0.28169593, "before editing": 0.3200777, "before editing pages": 0.34362022, "editing": 0.26560484, "editing pages": 0.28169593, "email": 0.15229315, "email address": 0.18456513, "email address before": 0.34362022, "must": 0.2255355, "pages": 0.22950259}}
+{"term": "conjecture", "context": {"catalan": 1.0}}
+{"term": "content", "context": {"questionable": 1.0}}
+{"term": "contents", "context": {}}
+{"term": "copy", "context": {"page": 0.59926074, "source": 0.53623924, "view": 0.59441908}}
+{"term": "curious", "context": {}}
+{"term": "date", "context": {"source": 0.44011967, "template": 0.48110002, "view": 0.49395328, "view source": 0.57519354}}
+{"term": "date view", "context": {"source": 0.68238033, "template": 0.73099733}}
+{"term": "date view source", "context": {"template": 1.0}}
+{"term": "david", "context": {}}
+{"term": "definition", "context": {"bounded": 0.3222355, "bounded sequence": 0.36563011, "definition bounded": 0.34119154, "index": 0.34119154, "number": 0.40007435, "numbers": 0.40007435, "one": 0.16724013, "sequence": 0.25525609, "sequence bounded": 0.34119154}}
+{"term": "definition bounded", "context": {"bounded": 0.53319088, "definition": 0.45471601, "sequence": 0.44392544, "sequence bounded": 0.55845415}}
+{"term": "definition index", "context": {}}
+{"term": "deletions", "context": {"proposed": 1.0}}
+{"term": "denote", "context": {"let": 1.0}}
+{"term": "denotes", "context": {}}
+{"term": "dice", "context": {}}
+{"term": "digital", "context": {}}
+{"term": "dirichlet", "context": {}}
+{"term": "disclaimers", "context": {}}
+{"term": "discussion", "context": {"community": 1.0}}
+{"term": "divisors", "context": {"sum": 1.0}}
+{"term": "edit", "context": {"following": 0.47330502, "following reasons": 0.51101326, "page": 0.30601345, "permission": 0.44405623, "reasons": 0.47330502}}
+{"term": "editing", "context": {"address": 0.2405658, "address before": 0.40128323, "before": 0.35851748, "confirm": 0.29594237, "email": 0.21433424, "email address": 0.25029235, "email address before": 0.42751479, "must": 0.29594237, "must confirm": 0.30956311, "pages": 0.30036258}}
+{"term": "editing pages", "context": {"address": 0.25684841, "address before": 0.4165422, "before": 0.37404883, "confirm": 0.31187228, "email": 0.23078393, "email address": 0.26651301, "email address before": 0.44260668, "must": 0.31187228, "must confirm": 0.32540626}}
+{"term": "edition", "context": {"edpage": 0.54408612, "prev": 0.49084585, "sequence": 0.40866971, "sequence next": 0.54408612}}
+{"term": "edition prev", "context": {"edpage": 0.52968884, "next": 0.52968884, "sequence": 0.39785574, "sequence next": 0.52968884}}
+{"term": "edpage", "context": {"edition": 0.5855731, "edition prev": 0.5855731, "prev": 0.56054284}}
+{"term": "email", "context": {"address": 0.10844389, "address before": 0.26091158, "address before editing": 0.31522945, "address through": 0.23935515, "before": 0.22034103, "before editing": 0.26091158, "before editing pages": 0.28579666, "confirm": 0.16097795, "editing": 0.20333231, "editing pages": 0.22034103, "must": 0.16097795, "must confirm": 0.17389952, "pages": 0.16517126, "please": 0.23935515, "please set": 0.22034103, "preferences": 0.23935515, "set": 0.20333231, "through": 0.20333231, "user": 0.20333231, "user preferences": 0.22034103, "validate": 0.17389952}}
+{"term": "email address", "context": {"before": 0.25122967, "before editing": 0.29128623, "before editing pages": 0.31585603, "confirm": 0.19261867, "editing": 0.23443644, "editing pages": 0.25122967, "must": 0.19261867, "must confirm": 0.20537654, "pages": 0.19675886, "please": 0.2700029, "please set": 0.25122967, "preferences": 0.2700029, "set": 0.23443644, "through": 0.23443644, "user": 0.23443644, "user preferences": 0.25122967, "validate": 0.20537654}}
+{"term": "email address before", "context": {"confirm": 0.38644784, "editing": 0.43151128, "editing pages": 0.4496079, "must": 0.38644784, "must confirm": 0.4001959, "pages": 0.39090936}}
+{"term": "email address through", "context": {"please": 0.40156675, "please set": 0.38324351, "preferences": 0.40156675, "set": 0.36685282, "user": 0.36685282, "user preferences": 0.38324351, "validate": 0.33848947}}
+{"term": "even", "context": {}}
+{"term": "ever", "context": {}}
+{"term": "every", "context": {"real": 1.0}}
+{"term": "faq", "context": {}}
+{"term": "find", "context": {"listen": 0.47250455, "single": 0.88132823}}
+{"term": "five", "context": {}}
+{"term": "following", "context": {"edit": 0.52492445, "page": 0.3718265, "permission": 0.52492445, "reasons": 0.55736316}}
+{"term": "following reasons", "context": {"edit": 0.62835912, "page": 0.45861707, "permission": 0.62835912}}
+{"term": "four", "context": {}}
+{"term": "front", "context": {}}
+{"term": "full", "context": {}}
+{"term": "function", "context": {}}
+{"term": "get", "context": {}}
+{"term": "ground", "context": {"listen": 0.36312795, "news": 0.49117586, "news report": 0.57131859, "report": 0.54816005}}
+{"term": "ground listen", "context": {"listen": 0.36312795, "news": 0.49117586, "news report": 0.57131859, "report": 0.54816005}}
+{"term": "groups", "context": {"limited": 0.31941311, "one": 0.30150089, "trusted": 0.42455625, "trusted users": 0.42455625, "users": 0.29339466, "users trusted": 0.42455625, "users trusted users": 0.42455625}}
+{"term": "groups users", "context": {"limited": 0.40516091, "one": 0.38517042, "trusted": 0.52250329, "trusted users": 0.52250329, "users": 0.37612367}}
+{"term": "groups users trusted", "context": {"limited": 0.59753541, "one": 0.57260205, "users": 0.56131838}}
+{"term": "hand", "context": {}}
+{"term": "handkerchiefs", "context": {}}
+{"term": "heed", "context": {}}
+{"term": "help", "context": {"needed": 1.0}}
+{"term": "help needed", "context": {}}
+{"term": "here", "context": {"links": 1.0}}
+{"term": "historical", "context": {"historical note": 0.32422978, "note": 0.29624684, "note historical": 0.40043374, "note historical note": 0.45807981, "note view": 0.40043374, "note view source": 0.45807981, "source": 0.12039024, "view": 0.14336504, "view source": 0.17803631}}
+{"term": "historical note", "context": {"historical": 0.55495214, "note": 0.59072587, "source": 0.28972948, "view": 0.32905319, "view source": 0.38839657}}
+{"term": "historical note historical", "context": {"note": 1.0}}
+{"term": "historical note view", "context": {"source": 1.0}}
+{"term": "history", "context": {"view": 1.0}}
+{"term": "http", "context": {}}
+{"term": "https", "context": {"book": 0.17118051, "org": 0.31940796, "org wiki": 0.34552856, "org wiki book": 0.35480686, "proofwiki": 0.28304973, "proofwiki org": 0.37267554, "proofwiki org wiki": 0.41728569, "retrieved": 0.25541386, "wiki": 0.28454546, "wiki book": 0.28993791}}
+{"term": "https proofwiki", "context": {"book": 0.24577647, "org": 0.40594074, "org wiki": 0.43416484, "org wiki book": 0.44419033, "retrieved": 0.33679316, "wiki": 0.36827074, "wiki book": 0.37409746}}
+{"term": "https proofwiki org", "context": {"book": 0.39283855, "retrieved": 0.50285316, "wiki": 0.54090106, "wiki book": 0.54794399}}
+{"term": "identity", "context": {}}
+{"term": "image", "context": {"above": 0.66696368, "listen": 0.42608823, "question": 0.61123504}}
+{"term": "image listen", "context": {"above": 0.66696368, "listen": 0.42608823, "question": 0.61123504}}
+{"term": "improvements", "context": {"invited": 1.0}}
+{"term": "improvements invited", "context": {}}
+{"term": "incomplete", "context": {"all": 0.74655027, "articles": 0.66532901}}
+{"term": "incomplete articles", "context": {"all": 1.0}}
+{"term": "index", "context": {"axiom": 0.55228857, "definition": 0.39428956, "proof": 0.4842421, "symbol": 0.55228857}}
+{"term": "infinite", "context": {}}
+{"term": "information", "context": {"page": 1.0}}
+{"term": "internet", "context": {"listen": 0.61550164, "news": 0.7881356}}
+{"term": "invited", "context": {"improvements": 1.0}}
+{"term": "jokes", "context": {}}
+{"term": "jump", "context": {"navigation": 0.52306062, "navigation search": 0.6222748, "search": 0.58239304}}
+{"term": "just", "context": {"more": 1.0}}
+{"term": "knowledge", "context": {}}
+{"term": "let", "context": {"denote": 1.0}}
+{"term": "life", "context": {}}
+{"term": "like", "context": {}}
+{"term": "limited", "context": {"action": 0.39127771, "groups": 0.29114256, "groups users": 0.33090744, "groups users trusted": 0.39127771, "one": 0.24511494, "requested": 0.35727894, "users": 0.23772617, "users trusted": 0.35727894, "users trusted users": 0.35727894}}
+{"term": "link", "context": {}}
+{"term": "linking", "context": {"listen": 0.61550164, "news": 0.7881356}}
+{"term": "links", "context": {"here": 0.70710678, "missing": 0.70710678}}
+{"term": "links here", "context": {}}
+{"term": "listen", "context": {"about": 0.12854641, "above": 0.1468203, "above image": 0.20047642, "above image listen": 0.20047642, "above report": 0.2291615, "arrive": 0.16746964, "background": 0.15620111, "check": 0.16746964, "find": 0.19023827, "ground": 0.15131504, "ground listen": 0.15131504, "image": 0.17408367, "image listen": 0.17408367, "internet": 0.19023827, "linking": 0.19023827, "news": 0.10176505, "news page": 0.13878456, "news report": 0.11239181, "news stories": 0.19023827, "news stories about": 0.2291615, "out": 0.15131504, "page": 0.01795375, "part": 0.19023827, "phone": 0.16746964, "phone check": 0.19023827, "plg": 0.2291615, "question": 0.1468203, "report": 0.1255103, "row": 0.2291615, "single": 0.19023827, "stories": 0.16746964, "stories about": 0.19023827, "www": 0.19023827}}
+{"term": "little", "context": {}}
+{"term": "log", "context": {}}
+{"term": "long", "context": {}}
+{"term": "loyd", "context": {}}
+{"term": "magic", "context": {}}
+{"term": "main", "context": {"page": 1.0}}
+{"term": "main page", "context": {}}
+{"term": "maintenance", "context": {"needed": 1.0}}
+{"term": "maintenance needed", "context": {}}
+{"term": "married", "context": {}}
+{"term": "match", "context": {}}
+{"term": "matches", "context": {}}
+{"term": "math", "context": {}}
+{"term": "mathematical", "context": {}}
+{"term": "mathematicians", "context": {}}
+{"term": "mathematics", "context": {"books": 0.37973066, "books recreational": 0.43787007, "category": 0.33279152, "category books": 0.40386069, "category books recreational": 0.49600948, "recreational": 0.37973066}}
+{"term": "matter", "context": {}}
+{"term": "menu", "context": {"navigation": 1.0}}
+{"term": "mergers", "context": {"proposed": 1.0}}
+{"term": "message", "context": {"part": 1.0}}
+{"term": "missing", "context": {"links": 1.0}}
+{"term": "missing links", "context": {}}
+{"term": "mobile", "context": {"view": 1.0}}
+{"term": "mobile view", "context": {}}
+{"term": "more", "context": {"just": 1.0}}
+{"term": "most", "context": {}}
+{"term": "much", "context": {}}
+{"term": "multiplication", "context": {}}
+{"term": "must", "context": {"address": 0.17583567, "address before": 0.3200777, "address before editing": 0.37146511, "before": 0.28169593, "before editing": 0.3200777, "before editing pages": 0.34362022, "confirm": 0.2255355, "editing": 0.26560484, "editing pages": 0.28169593, "email": 0.15229315, "email address": 0.18456513, "email address before": 0.34362022, "pages": 0.22950259}}
+{"term": "must confirm", "context": {"address": 0.18522237, "address before": 0.32728785, "address before editing": 0.37789985, "before": 0.28948525, "before editing": 0.32728785, "before editing pages": 0.35047513, "editing": 0.27363697, "editing pages": 0.28948525, "email": 0.1620351, "email address": 0.19382012, "email address before": 0.35047513, "pages": 0.23807948}}
+{"term": "name", "context": {}}
+{"term": "name2", "context": {"cat": 0.62183818, "cat2": 0.62183818, "namedfor": 0.47606151}}
+{"term": "named", "context": {}}
+{"term": "namedfor", "context": {"name2": 0.63550428, "protected": 0.25693175, "source": 0.21973902, "source protected": 0.30322068, "template": 0.24925911, "view": 0.25851792, "view source": 0.31703915, "view source protected": 0.40052081}}
+{"term": "namedfor view", "context": {"protected": 0.49772769, "source": 0.44546855, "source protected": 0.5627678, "template": 0.48694694}}
+{"term": "namedfor view source", "context": {"protected": 0.71313982, "template": 0.70102182}}
+{"term": "namespaces", "context": {}}
+{"term": "navigation", "context": {"jump": 0.55177661, "menu": 0.65643765, "search": 0.51442413}}
+{"term": "navigation menu", "context": {}}
+{"term": "navigation search", "context": {"jump": 1.0}}
+{"term": "needed", "context": {"help": 0.70710678, "maintenance": 0.70710678}}
+{"term": "new", "context": {}}
+{"term": "news", "context": {"about": 0.24706421, "background": 0.25370053, "ground": 0.27798886, "ground listen": 0.27798886, "internet": 0.33085491, "linking": 0.33085491, "listen": 0.13821864, "news page": 0.26096979, "news report": 0.22512281, "page": 0.09685579, "report": 0.21201587, "stories": 0.29993025, "stories about": 0.33085491, "www": 0.33085491}}
+{"term": "news page", "context": {"background": 0.53245938, "listen": 0.29969067, "news": 0.41491043, "news report": 0.48702427, "report": 0.46618581}}
+{"term": "news report", "context": {"background": 0.40221767, "ground": 0.43488417, "ground listen": 0.43488417, "listen": 0.20530876, "news": 0.30277804, "news page": 0.41199444, "page": 0.19126996, "report": 0.34615405}}
+{"term": "news stories", "context": {"about": 0.83884406, "listen": 0.54437178}}
+{"term": "news stories about", "context": {"listen": 1.0}}
+{"term": "next", "context": {"edition prev": 0.62422898, "prev": 0.59754638, "sequence": 0.50326584}}
+{"term": "nine", "context": {}}
+{"term": "note", "context": {"historical": 0.35399554, "historical note": 0.41240834, "historical note historical": 0.57235035, "note historical": 0.50346708, "source": 0.16883345, "view": 0.19628684, "view source": 0.23771672}}
+{"term": "note historical", "context": {"historical": 0.68889954, "note": 0.72485683}}
+{"term": "note historical note", "context": {"historical": 1.0}}
+{"term": "note view", "context": {"historical": 0.85255311, "source": 0.5226406}}
+{"term": "note view source", "context": {"historical": 1.0}}
+{"term": "now", "context": {}}
+{"term": "number", "context": {"definition": 0.71429772, "sequence": 0.69984196}}
+{"term": "numbers", "context": {"definition": 0.71429772, "sequence": 0.69984196}}
+{"term": "one", "context": {"definition": 0.22603098, "groups": 0.26698185, "groups users": 0.3056132, "groups users trusted": 0.36426255, "limited": 0.23812772, "requested": 0.33123295, "trusted": 0.33123295, "trusted users": 0.33123295, "users": 0.21508814, "users trusted": 0.33123295, "users trusted users": 0.33123295}}
+{"term": "only", "context": {}}
+{"term": "onlyinclude", "context": {}}
+{"term": "org", "context": {"book": 0.2511547, "https": 0.38653416, "https proofwiki": 0.45464015, "proofwiki": 0.38653416, "retrieved": 0.35309038, "wiki": 0.38834422, "wiki book": 0.39486995}}
+{"term": "org wiki", "context": {"book": 0.33476092, "https": 0.4598671, "https proofwiki": 0.53476877, "proofwiki": 0.4598671, "retrieved": 0.42308626}}
+{"term": "org wiki book", "context": {"https": 0.48837572, "https proofwiki": 0.56584066, "proofwiki": 0.48837572, "retrieved": 0.45033617}}
+{"term": "other", "context": {"see": 1.0}}
+{"term": "out", "context": {"check": 0.5401216, "listen": 0.27879831, "phone": 0.5401216, "phone check": 0.58207286}}
+{"term": "over", "context": {}}
+{"term": "page", "context": {"arrive": 0.23017834, "copy": 0.23017834, "edit": 0.18885588, "following": 0.20690673, "following reasons": 0.23017834, "information": 0.3190489, "listen": 0.02586338, "main": 0.3190489, "news": 0.10272773, "news report": 0.15083565, "permission": 0.18885588, "reasons": 0.20690673, "report": 0.13693409, "source": 0.07945613, "template": 0.00759709, "template used": 0.3190489, "templates": 0.26297782, "templates used": 0.3190489, "top": 0.26297782, "used": 0.26297782, "view": 0.10180322}}
+{"term": "page information", "context": {}}
+{"term": "pages", "context": {"address": 0.15967218, "address before": 0.28776498, "address before editing": 0.3333991, "before": 0.25368041, "before editing": 0.28776498, "confirm": 0.20380766, "editing": 0.23939087, "email": 0.13876546, "email address": 0.1674243, "email address before": 0.3086717, "must": 0.20380766, "must confirm": 0.21466347, "special": 0.55167946}}
+{"term": "paradox", "context": {}}
+{"term": "parent", "context": {}}
+{"term": "part", "context": {"listen": 0.4350214, "message": 0.90042012}}
+{"term": "permission", "context": {"edit": 0.44405623, "following": 0.47330502, "following reasons": 0.51101326, "page": 0.30601345, "reasons": 0.47330502}}
+{"term": "personal", "context": {"tools": 1.0}}
+{"term": "personal tools", "context": {}}
+{"term": "phone", "context": {"check": 0.67551633, "listen": 0.36575612, "out": 0.64023445}}
+{"term": "phone check", "context": {"listen": 0.51587024, "out": 0.85666673}}
+{"term": "piece", "context": {}}
+{"term": "please", "context": {"address": 0.27879172, "address through": 0.41691216, "email": 0.25253624, "email address": 0.28852714, "email address through": 0.43965569, "set": 0.37890558, "through": 0.37890558, "validate": 0.34785194}}
+{"term": "please set", "context": {"address": 0.25449457, "address through": 0.3903537, "email": 0.22866894, "email address": 0.2640706, "email address through": 0.41272487, "through": 0.35296936, "user": 0.35296936, "user preferences": 0.37062092, "validate": 0.32242413}}
+{"term": "plg", "context": {"listen": 1.0}}
+{"term": "plz", "context": {}}
+{"term": "point", "context": {}}
+{"term": "policy", "context": {"privacy": 1.0}}
+{"term": "portal", "context": {"community": 1.0}}
+{"term": "preferences", "context": {"address": 0.27879172, "address through": 0.41691216, "email": 0.25253624, "email address": 0.28852714, "email address through": 0.43965569, "through": 0.37890558, "user": 0.37890558, "validate": 0.34785194}}
+{"term": "prev", "context": {"edition": 0.44747115, "edpage": 0.47480497, "next": 0.47480497, "sequence": 0.35135494, "sequence next": 0.47480497}}
+{"term": "previous", "context": {}}
+{"term": "prime", "context": {}}
+{"term": "privacy", "context": {"policy": 1.0}}
+{"term": "privacy policy", "context": {}}
+{"term": "problem", "context": {}}
+{"term": "proof", "context": {"index": 0.61533258, "random": 0.78826761}}
+{"term": "proof index", "context": {}}
+{"term": "proofread", "context": {"articles": 1.0}}
+{"term": "proofread articles", "context": {}}
+{"term": "proofs", "context": {"wanted": 1.0}}
+{"term": "proofwiki", "context": {"about": 0.41119658, "book": 0.18134252, "https": 0.29985278, "org": 0.33836938, "org wiki": 0.36604061, "org wiki book": 0.37586972, "retrieved": 0.27057632, "source": 0.09727932, "view": 0.13120275, "view source": 0.18239659, "wiki": 0.30143729, "wiki book": 0.30714987}}
+{"term": "proofwiki org", "context": {"book": 0.33391948, "https": 0.47714957, "retrieved": 0.44176639, "wiki": 0.4790646, "wiki book": 0.48596875}}
+{"term": "proofwiki org wiki", "context": {"book": 0.49273738, "https": 0.63600899, "retrieved": 0.59388757}}
+{"term": "proposed", "context": {"deletions": 0.70710678, "mergers": 0.70710678}}
+{"term": "proposed deletions", "context": {}}
+{"term": "proposed mergers", "context": {}}
+{"term": "protected", "context": {"authorref": 0.15162778, "authorref view": 0.19483511, "authorref view source": 0.24835227, "book": 0.07252689, "book view": 0.19483511, "book view source": 0.24835227, "bookreference": 0.15162778, "bookreference view": 0.19483511, "bookreference view source": 0.24835227, "namedfor": 0.14131796, "namedfor view": 0.19483511, "namedfor view source": 0.24835227, "qed": 0.15162778, "qed view": 0.19483511, "qed view source": 0.24835227, "source": 0.07318963, "template": 0.08942632, "template authorref": 0.16352959, "template authorref view": 0.21704674, "template book": 0.16352959, "template book view": 0.21704674, "template bookreference": 0.16352959, "template bookreference view": 0.21704674, "template namedfor": 0.16352959, "template namedfor view": 0.21704674, "template qed": 0.16352959, "template qed view": 0.21704674, "view": 0.09451886, "view source": 0.12670679}}
+{"term": "pure", "context": {}}
+{"term": "puzzle", "context": {}}
+{"term": "qed", "context": {"protected": 0.33584912, "source": 0.29053816, "source protected": 0.39224172, "template": 0.32650173, "view": 0.3377815, "view source": 0.4090764, "view source protected": 0.51077995}}
+{"term": "qed view", "context": {"protected": 0.49772769, "source": 0.44546855, "source protected": 0.5627678, "template": 0.48694694}}
+{"term": "qed view source", "context": {"protected": 0.71313982, "template": 0.70102182}}
+{"term": "quad", "context": {}}
+{"term": "question", "context": {"above": 0.37697187, "above image": 0.46789363, "above image listen": 0.46789363, "image": 0.4231704, "image listen": 0.4231704, "listen": 0.24879098}}
+{"term": "questionable", "context": {"content": 1.0}}
+{"term": "questionable content", "context": {}}
+{"term": "questions", "context": {}}
+{"term": "random", "context": {"proof": 1.0}}
+{"term": "random proof", "context": {}}
+{"term": "read", "context": {}}
+{"term": "real", "context": {"every": 1.0}}
+{"term": "really", "context": {"way": 1.0}}
+{"term": "reasons", "context": {"edit": 0.52492445, "following": 0.55736316, "page": 0.3718265, "permission": 0.52492445}}
+{"term": "recent", "context": {"changes": 1.0}}
+{"term": "recent changes", "context": {}}
+{"term": "recreational", "context": {"books": 0.51650995, "category": 0.45791148, "category books": 0.5466337, "mathematics": 0.4740529}}
+{"term": "recreational mathematics", "context": {"books": 0.5861755, "category": 0.5233382, "category books": 0.61847831}}
+{"term": "refactoring", "context": {}}
+{"term": "related", "context": {"changes": 1.0}}
+{"term": "related changes", "context": {}}
+{"term": "report", "context": {"above": 0.3551457, "background": 0.37170789, "ground": 0.40328024, "ground listen": 0.40328024, "listen": 0.22159324, "news": 0.27559894, "news page": 0.38115719, "news report": 0.33455978, "page": 0.16782577}}
+{"term": "request", "context": {"account": 1.0}}
+{"term": "request account", "context": {}}
+{"term": "requested", "context": {"action": 0.63286121, "limited": 0.46417796, "one": 0.44296606, "users": 0.43336656}}
+{"term": "retrieved", "context": {"book": 0.137153, "https": 0.24404101, "https proofwiki": 0.29781367, "https proofwiki org": 0.36786901, "org": 0.27878031, "org wiki": 0.30373783, "org wiki book": 0.312603, "proofwiki": 0.24404101, "proofwiki org": 0.32967604, "proofwiki org wiki": 0.37229982, "wiki": 0.24547013, "wiki book": 0.25062248}}
+{"term": "return", "context": {"book": 1.0}}
+{"term": "root", "context": {"square": 1.0}}
+{"term": "row", "context": {"listen": 1.0}}
+{"term": "same", "context": {}}
+{"term": "sandbox", "context": {}}
+{"term": "say", "context": {}}
+{"term": "search", "context": {"jump": 0.76671413, "navigation": 0.64198866}}
+{"term": "second", "context": {}}
+{"term": "see", "context": {"other": 1.0}}
+{"term": "sequence", "context": {"bounded": 0.27883174, "bounded sequence": 0.31734908, "definition": 0.22656697, "definition bounded": 0.29565724, "edition": 0.29565724, "edition prev": 0.29565724, "next": 0.31734908, "number": 0.34792201, "numbers": 0.34792201, "prev": 0.27883174, "sequence bounded": 0.29565724}}
+{"term": "sequence bounded", "context": {"bounded": 0.53319088, "definition": 0.45471601, "definition bounded": 0.55845415, "sequence": 0.44392544}}
+{"term": "sequence next", "context": {"edition": 0.5855731, "edition prev": 0.5855731, "prev": 0.56054284}}
+{"term": "sequences", "context": {"category": 1.0}}
+{"term": "set", "context": {"address": 0.23251304, "address through": 0.36588839, "email": 0.20715956, "email address": 0.241914, "email address through": 0.38785058, "please": 0.36588839, "through": 0.32918752, "user": 0.32918752, "user preferences": 0.34651638, "validate": 0.29920072}}
+{"term": "side", "context": {}}
+{"term": "single", "context": {"find": 0.88132823, "listen": 0.47250455}}
+{"term": "someone", "context": {}}
+{"term": "source", "context": {"authorlist": 0.16118292, "authorlist view": 0.21065038, "authorref": 0.12124513, "authorref view": 0.16118292, "book": 0.0770665, "book view": 0.16118292, "bookreference": 0.12124513, "bookreference view": 0.16118292, "copy": 0.18171377, "date": 0.16118292, "date view": 0.21065038, "historical": 0.10330971, "historical note": 0.14525796, "historical note view": 0.26011783, "namedfor": 0.11171547, "namedfor view": 0.16118292, "note": 0.12124513, "note view": 0.21065038, "page": 0.07009839, "proofwiki": 0.05653565, "protected": 0.0676513, "qed": 0.12124513, "qed view": 0.16118292, "template": 0.06375052, "template authorlist": 0.18171377, "template authorlist view": 0.26011783, "template authorref": 0.13224632, "template authorref view": 0.18171377, "template book": 0.13224632, "template book view": 0.18171377, "template bookreference": 0.13224632, "template bookreference view": 0.18171377, "template date": 0.18171377, "template date view": 0.26011783, "template namedfor": 0.13224632, "template namedfor view": 0.18171377, "template qed": 0.13224632, "template qed view": 0.18171377, "view": 0.06845771}}
+{"term": "source protected", "context": {"authorref": 0.18938265, "authorref view": 0.23558982, "book": 0.10478989, "book view": 0.23558982, "bookreference": 0.18938265, "bookreference view": 0.23558982, "namedfor": 0.17835704, "namedfor view": 0.23558982, "qed": 0.18938265, "qed view": 0.23558982, "template": 0.12286262, "template authorref": 0.20211079, "template authorref view": 0.25934357, "template book": 0.20211079, "template book view": 0.25934357, "template bookreference": 0.20211079, "template bookreference view": 0.25934357, "template namedfor": 0.20211079, "template namedfor view": 0.25934357, "template qed": 0.20211079, "template qed view": 0.25934357, "view": 0.12830874}}
+{"term": "sources", "context": {}}
+{"term": "special", "context": {"pages": 1.0}}
+{"term": "special pages", "context": {}}
+{"term": "square", "context": {"root": 1.0}}
+{"term": "square root", "context": {}}
+{"term": "squares", "context": {}}
+{"term": "states", "context": {}}
+{"term": "stewart", "context": {}}
+{"term": "stories", "context": {"about": 0.69830978, "listen": 0.43252814, "news": 0.57033574}}
+{"term": "stories about", "context": {"listen": 0.61550164, "news": 0.7881356}}
+{"term": "string", "context": {}}
+{"term": "stub", "context": {"articles": 1.0}}
+{"term": "stub articles", "context": {}}
+{"term": "sum", "context": {"divisors": 1.0}}
+{"term": "sure", "context": {}}
+{"term": "symbol", "context": {"index": 1.0}}
+{"term": "symbol index", "context": {}}
+{"term": "take", "context": {}}
+{"term": "template", "context": {"authorlist": 0.18688802, "authorlist view": 0.23935878, "authorlist view source": 0.29182955, "authorref": 0.14452549, "authorref view": 0.18688802, "authorref view source": 0.23935878, "book": 0.06697121, "book view": 0.18688802, "book view source": 0.23935878, "bookreference": 0.14452549, "bookreference view": 0.18688802, "bookreference view source": 0.23935878, "date": 0.18688802, "date view": 0.23935878, "date view source": 0.29182955, "namedfor": 0.13441725, "namedfor view": 0.18688802, "namedfor view source": 0.23935878, "page": 0.00710928, "protected": 0.08767782, "qed": 0.14452549, "qed view": 0.18688802, "qed view source": 0.23935878, "source": 0.067621, "source protected": 0.11263992, "used": 0.15619459, "view": 0.08853319, "view source": 0.12009176, "view source protected": 0.16511068}}
+{"term": "template authorlist", "context": {"source": 0.50982428, "view": 0.56513819, "view source": 0.64861238}}
+{"term": "template authorlist view", "context": {"source": 1.0}}
+{"term": "template authorref", "context": {"protected": 0.35906861, "source": 0.31415077, "source protected": 0.41497195, "view": 0.36098423, "view source": 0.43166058, "view source protected": 0.53248176}}
+{"term": "template authorref view", "context": {"protected": 0.57084689, "source": 0.51704419, "source protected": 0.63780807}}
+{"term": "template book", "context": {"protected": 0.35906861, "source": 0.31415077, "source protected": 0.41497195, "view": 0.36098423, "view source": 0.43166058, "view source protected": 0.53248176}}
+{"term": "template book view", "context": {"protected": 0.57084689, "source": 0.51704419, "source protected": 0.63780807}}
+{"term": "template bookreference", "context": {"protected": 0.35906861, "source": 0.31415077, "source protected": 0.41497195, "view": 0.36098423, "view source": 0.43166058, "view source protected": 0.53248176}}
+{"term": "template bookreference view", "context": {"protected": 0.57084689, "source": 0.51704419, "source protected": 0.63780807}}
+{"term": "template date", "context": {"source": 0.50982428, "view": 0.56513819, "view source": 0.64861238}}
+{"term": "template date view", "context": {"source": 1.0}}
+{"term": "template namedfor", "context": {"protected": 0.35906861, "source": 0.31415077, "source protected": 0.41497195, "view": 0.36098423, "view source": 0.43166058, "view source protected": 0.53248176}}
+{"term": "template namedfor view", "context": {"protected": 0.57084689, "source": 0.51704419, "source protected": 0.63780807}}
+{"term": "template qed", "context": {"protected": 0.35906861, "source": 0.31415077, "source protected": 0.41497195, "view": 0.36098423, "view source": 0.43166058, "view source protected": 0.53248176}}
+{"term": "template qed view", "context": {"protected": 0.57084689, "source": 0.51704419, "source protected": 0.63780807}}
+{"term": "template used", "context": {"page": 1.0}}
+{"term": "templates", "context": {"page": 0.52861762, "used": 0.84886007}}
+{"term": "templates used", "context": {"page": 1.0}}
+{"term": "theorem", "context": {}}
+{"term": "theorems", "context": {}}
+{"term": "through", "context": {"address": 0.23612437, "email": 0.21037711, "email address": 0.24567135, "please": 0.37157128, "please set": 0.35189838, "preferences": 0.37157128, "set": 0.33430037, "user": 0.33430037, "user preferences": 0.35189838, "validate": 0.30384782}}
+{"term": "tidy", "context": {"articles": 1.0}}
+{"term": "tidy articles", "context": {}}
+{"term": "time", "context": {}}
+{"term": "title", "context": {}}
+{"term": "tools", "context": {"personal": 1.0}}
+{"term": "top", "context": {"arrive": 0.87631047, "page": 0.48174678}}
+{"term": "treasure", "context": {}}
+{"term": "trick", "context": {}}
+{"term": "trusted", "context": {"groups": 0.51741126, "groups users": 0.57057889, "one": 0.45587001, "users": 0.44599087}}
+{"term": "trusted users", "context": {"groups": 0.51741126, "groups users": 0.57057889, "one": 0.45587001, "users": 0.44599087}}
+{"term": "two", "context": {}}
+{"term": "used", "context": {"page": 0.50116195, "template": 0.31808742, "templates": 0.80477145}}
+{"term": "user", "context": {"address": 0.23251304, "address through": 0.36588839, "email": 0.20715956, "email address": 0.241914, "email address through": 0.38785058, "please set": 0.34651638, "preferences": 0.36588839, "set": 0.32918752, "through": 0.32918752, "validate": 0.29920072}}
+{"term": "user preferences", "context": {"address": 0.25449457, "address through": 0.3903537, "email": 0.22866894, "email address": 0.2640706, "email address through": 0.41272487, "please set": 0.37062092, "set": 0.35296936, "through": 0.35296936, "validate": 0.32242413}}
+{"term": "users", "context": {"action": 0.35078506, "groups": 0.2552205, "groups users": 0.29317034, "groups users trusted": 0.35078506, "limited": 0.22687538, "one": 0.21129376, "requested": 0.31833813, "trusted": 0.31833813, "trusted users": 0.31833813, "users trusted": 0.31833813, "users trusted users": 0.31833813}}
+{"term": "users trusted", "context": {"groups": 0.54460214, "limited": 0.5028038, "one": 0.47982679, "users": 0.46942848}}
+{"term": "users trusted users", "context": {"groups": 0.54460214, "limited": 0.5028038, "one": 0.47982679, "users": 0.46942848}}
+{"term": "using", "context": {}}
+{"term": "validate", "context": {"address": 0.19738036, "address through": 0.32736685, "email": 0.17267107, "email address": 0.20654245, "email address through": 0.348771, "please": 0.32736685, "please set": 0.30848704, "preferences": 0.32736685, "set": 0.29159848, "through": 0.29159848, "user": 0.29159848, "user preferences": 0.30848704}}
+{"term": "variants", "context": {}}
+{"term": "view", "context": {"authorlist": 0.2238296, "authorref": 0.17441361, "book": 0.11975034, "bookreference": 0.17441361, "copy": 0.24923291, "date": 0.2238296, "historical": 0.15222169, "historical note": 0.20412526, "history": 0.34624413, "mobile": 0.34624413, "namedfor": 0.16262234, "note": 0.17441361, "page": 0.11112853, "proofwiki": 0.09434703, "protected": 0.10810068, "qed": 0.17441361, "source": 0.08470436, "source protected": 0.13721903, "template": 0.10327416, "template authorlist": 0.24923291, "template authorref": 0.18802565, "template book": 0.18802565, "template bookreference": 0.18802565, "template date": 0.24923291, "template namedfor": 0.18802565, "template qed": 0.18802565}}
+{"term": "view history", "context": {}}
+{"term": "view source", "context": {"authorlist": 0.26788756, "authorref": 0.21709801, "book": 0.16091531, "bookreference": 0.21709801, "date": 0.26788756, "historical": 0.19428924, "historical note": 0.24763552, "namedfor": 0.20497898, "note": 0.21709801, "proofwiki": 0.13480589, "protected": 0.14894185, "qed": 0.21709801, "template": 0.14398116, "template authorlist": 0.29399697, "template authorref": 0.2310884, "template book": 0.2310884, "template bookreference": 0.2310884, "template date": 0.29399697, "template namedfor": 0.2310884, "template qed": 0.2310884}}
+{"term": "view source protected", "context": {"authorref": 0.30998349, "book": 0.20365454, "bookreference": 0.30998349, "namedfor": 0.29612483, "qed": 0.30998349, "template": 0.22637108, "template authorref": 0.32598213, "template book": 0.32598213, "template bookreference": 0.32598213, "template namedfor": 0.32598213, "template qed": 0.32598213}}
+{"term": "views", "context": {}}
+{"term": "wanted", "context": {"proofs": 1.0}}
+{"term": "wanted proofs", "context": {}}
+{"term": "way", "context": {"really": 1.0}}
+{"term": "why", "context": {}}
+{"term": "wiki", "context": {"book": 0.21371776, "https": 0.31915005, "https proofwiki": 0.38227287, "https proofwiki org": 0.46450966, "org": 0.35992993, "proofwiki": 0.31915005, "proofwiki org": 0.41967557, "retrieved": 0.28815327}}
+{"term": "wiki book", "context": {"https": 0.32758838, "https proofwiki": 0.39117513, "https proofwiki org": 0.47401633, "org": 0.36866798, "proofwiki": 0.32758838, "proofwiki org": 0.42885273, "retrieved": 0.29636379}}
+{"term": "wives", "context": {}}
+{"term": "word", "context": {}}
+{"term": "world", "context": {}}
+{"term": "worlds", "context": {}}
+{"term": "wrong", "context": {}}
+{"term": "www", "context": {"listen": 0.61550164, "news": 0.7881356}}
