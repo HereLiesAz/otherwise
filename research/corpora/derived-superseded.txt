@@ -1,0 +1,4 @@
+# Graph directories under derived/ that a newer run replaces; merge_derived.py skips them unless named with --include.
+# One directory name per line.
+wayback-science-2026-12
+wayback-science-2026-12-https

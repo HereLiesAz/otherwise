@@ -197,6 +197,22 @@ All existing collections are materialized under `derived/`: `arxiv`, `film`, `bu
 
 Regenerate the full-text graphs with `python3 research/corpora/stm_fulltext.py --output /path/to/stm-graph`. Upstream is pinned by commit and its README states the articles are CC BY.
 
+## Merging across sources
+
+Source graphs under `derived/` are never averaged, rewritten or touched. `merge_derived.py` reads them only and builds new vector files in a new directory; it never reads text, because none exists in its path. It has two modes.
+
+`--mode vectors` (the default) builds one vector per term per field (`science--physics` and so on). A term's vector is the sum of that term's own unit vector from each source's `vectors.jsonl` for the field, equally weighted (`--weighting documents` weights by that source's document count for the field), then L2-renormalized. Nothing is recomputed from edges: no PPMI, no rate averaging, no `nodes.tsv` or `edges.tsv`. Each field directory holds `vectors.jsonl` (`{"term", "context"}` per line) and `vector-sources.jsonl`, one audit line per term listing the sources that contributed with their weight, whether the source vector was non-empty (`norm_in_source`) and its context size. `vector-manifest.json` records the sources with the sha256 of each source manifest, per-field counts (terms, non-empty vectors, terms in one source and in two or more), contributing fields, `raw_text_retained` false and the limits. `--global DIR` writes one vector per term across fields: the sum of that term's per-field vectors, equally weighted per field containing the term (`--weighting documents` weights by the field's document count), renormalized, with an audit file of contributing fields and weights. `benchmark--*` fields (`crossbee`) are left out of the global vectors unless `--global-include-benchmark` is given.
+
+~~~
+python3 research/corpora/merge_derived.py --derived research/corpora/derived --output /path/to/merged --global /path/to/merged-global
+~~~
+
+`--mode graph` is the earlier behaviour, kept so the two can be compared: it sums document frequencies, averages rates over contributing sources, recomputes PPMI and vectors with `--min-df`, and writes `nodes.tsv`, `edges.tsv`, `vectors.jsonl` and `graph-manifest.json` per field (and for `--global`, one graph across fields).
+
+Runs listed in `derived-superseded.txt` are skipped unless named with `--include`. The output directories must not exist; `merged-sources.json` records the sha256 of every source manifest. Limits, also written to the manifests: each source applied its own `min_df`, so a term a source dropped contributes nothing from it (and in graph mode a term below it in every source but above it in the sum is absent); a page captured by two sources counts twice; a summed vector blends source contexts once, at the end; a global vector blends a term's senses across fields, so the per-field vectors remain the sense-specific ones. `crossbee` merges under its own key, `benchmark--crossbee`; leave it out downstream of retrieval.
+
+`compare_vectors.py A B --output NEWDIR` compares two vector sets (merge outputs, a `derived/<run>` directory, or a `--global` directory): per field, term counts and Jaccard, the cosine distribution over shared terms, top-k neighbour overlap, terms only in one side, and with `--sources DERIVED_DIR` the cosine from each merged vector to its source vectors. It writes `report.json` and `report.md`.
+
 ## Wikipedia, Crossref, DOAJ and Europe PMC collectors
 
 These collectors live in the crawler repository, `azcamehere/otherwise-crawler` (`research/corpora/`), and run on its Actions (workflow Acquire); GitLab is out of compute minutes. This repository keeps the derived graphs and vectors. Collectors keep everything they find; filter noise afterward on the graphs.
