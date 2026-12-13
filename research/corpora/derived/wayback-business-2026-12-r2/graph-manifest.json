@@ -1,0 +1,47 @@
+{
+  "documents": 45,
+  "fields": [
+    {
+      "sector": "business",
+      "field": "economics",
+      "documents": 26,
+      "nodes": 2038,
+      "edges": 3835,
+      "nonempty_vectors": 1270
+    },
+    {
+      "sector": "business",
+      "field": "finance",
+      "documents": 10,
+      "nodes": 1549,
+      "edges": 7058,
+      "nonempty_vectors": 1108
+    },
+    {
+      "sector": "business",
+      "field": "management",
+      "documents": 9,
+      "nodes": 2595,
+      "edges": 18866,
+      "nonempty_vectors": 2209
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "business",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
