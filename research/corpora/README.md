@@ -196,3 +196,18 @@ Convert each existing title collection independently with `python3 research/corp
 All existing collections are materialized under `derived/`: `arxiv`, `film`, `business`, `creative`, `music`, `materials`, `crossbee`, `scienceverse` (titles) and `stm` (full text, 110 articles, 11 per discipline). Each directory holds `graph-manifest.json`, `provenance.jsonl` and one directory per field with `nodes.tsv`, `edges.tsv` and `vectors.jsonl`. Exact duplicate titles are collapsed, so counts can be a little below the title files. `crossbee` (a benchmark topic, not a field) and `creative--archives_and_libraries` (catalogue records) are kept for inspection but excluded from retrieval, as they are from the field-balanced index. The same field can appear in several collections (for example `science--medicine` from both Scienceverse titles and STM full text); those are separate context spaces and are never merged or compared by coordinate.
 
 Regenerate the full-text graphs with `python3 research/corpora/stm_fulltext.py --output /path/to/stm-graph`. Upstream is pinned by commit and its README states the articles are CC BY.
+
+## Wikipedia, Crossref, DOAJ and Europe PMC collectors
+
+Run these on the crawler repository's Actions (`azcamehere/otherwise-crawler`, workflow Acquire); GitLab is out of compute minutes. Collectors keep everything they find; filter noise afterward on the graphs.
+
+- Title-only, no text: `wikipedia_collect.py` (titles and category membership via the MediaWiki API), `crossref_collect.py` (Crossref has no subject filter and its `subject` field is empty, so samples are relevance-ranked and about half off-topic in a physics check) and `doaj_collect.py` (LCC subject terms; language is the code `EN`, newest first, 50 per page, since the oldest records lack DOIs).
+- Text used in memory, graphs only: `wikipedia_fulltext.py` (MediaWiki extracts, sharded by article), `doaj_fulltext.py` (abstract plus the full-text page where fetchable, falling back to the abstract) and `europepmc_fulltext.py` (CC-licensed open-access JATS full text). Each hands documents to `corpus_graph.write_graph` or `write_shard`; no article text is written, and each test suite scans every output file for a sentinel phrase.
+
+~~~
+python3 research/corpora/europepmc_fulltext.py genetics --per-field 50 --output /path/to/new-dir
+python3 research/corpora/doaj_fulltext.py philosophy --per-subject 50 --output /path/to/new-dir
+python3 research/corpora/wikipedia_fulltext.py physics --per-category 50 --output /path/to/new-dir
+~~~
+
+Add `--shard I/N` for sharded runs. The runner accepts at most 64 arguments, so split long `--scope` lists for `cdx_rows.py` into batches of 30.

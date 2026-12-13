@@ -6,3 +6,6 @@
 - Infinite Prompts has no pure-JS graph engine in its history. "The original JS" is the PWA's selection and feedback layer over compiled Kotlin.
 - Data licenses are kept intact, SWOW and IdiomKB included, at Az's decision (docs/DATASETS.md).
 - Crawls on GitLab are never cancelled for newer commits or pipelines (`workflow:auto_cancel: none`). When a job fails, find the root cause, fix it through a GitHub PR, and rerun the job. Do not leave a failed crawl for a person to restart.
+- Collectors keep everything they find. Noise (off-topic pages, loose category members, weak matches) is filtered afterward on the graphs, never at collection time (Az, 2026-12-13).
+- Run a new collector against its live API before relying on it: Crossref rejected `select=language`, and DOAJ rejected `sort=id`, stores language as `EN`, caps pages at 50 and has DOI-less old records. Offline tests with injected fakes did not catch any of this.
+- The GitHub Actions runner takes at most 64 arguments per script; split long `--scope` lists into batches of 30.
