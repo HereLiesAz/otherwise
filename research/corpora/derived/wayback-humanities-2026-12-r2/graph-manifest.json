@@ -1,0 +1,47 @@
+{
+  "documents": 79,
+  "fields": [
+    {
+      "sector": "humanities",
+      "field": "linguistics",
+      "documents": 37,
+      "nodes": 2915,
+      "edges": 13338,
+      "nonempty_vectors": 2152
+    },
+    {
+      "sector": "humanities",
+      "field": "logic",
+      "documents": 17,
+      "nodes": 1417,
+      "edges": 6579,
+      "nonempty_vectors": 1066
+    },
+    {
+      "sector": "humanities",
+      "field": "philosophy",
+      "documents": 25,
+      "nodes": 11135,
+      "edges": 37798,
+      "nonempty_vectors": 5211
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "humanities",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
