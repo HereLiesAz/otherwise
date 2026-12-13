@@ -212,3 +212,12 @@ python3 research/corpora/merge_derived.py --derived research/corpora/derived --o
 Runs listed in `derived-superseded.txt` are skipped unless named with `--include`. The output directories must not exist; `merged-sources.json` records the sha256 of every source manifest. Limits, also written to the manifests: each source applied its own `min_df`, so a term a source dropped contributes nothing from it (and in graph mode a term below it in every source but above it in the sum is absent); a page captured by two sources counts twice; a summed vector blends source contexts once, at the end; a global vector blends a term's senses across fields, so the per-field vectors remain the sense-specific ones. `crossbee` merges under its own key, `benchmark--crossbee`; leave it out downstream of retrieval.
 
 `compare_vectors.py A B --output NEWDIR` compares two vector sets (merge outputs, a `derived/<run>` directory, or a `--global` directory): per field, term counts and Jaccard, the cosine distribution over shared terms, top-k neighbour overlap, terms only in one side, and with `--sources DERIVED_DIR` the cosine from each merged vector to its source vectors. It writes `report.json` and `report.md`.
+
+## Wikipedia, Crossref, DOAJ and Europe PMC collectors
+
+These collectors live in the crawler repository, `azcamehere/otherwise-crawler` (`research/corpora/`), and run on its Actions (workflow Acquire); GitLab is out of compute minutes. This repository keeps the derived graphs and vectors. Collectors keep everything they find; filter noise afterward on the graphs.
+
+- Title-only, no text: `wikipedia_collect.py`, `crossref_collect.py` (Crossref has no subject filter and its `subject` field is empty, so samples are relevance-ranked and about half off-topic in a physics check) and `doaj_collect.py` (language is the code `EN`, newest first, 50 per page, since the oldest records lack DOIs).
+- Text used in memory, graphs only: `wikipedia_fulltext.py`, `doaj_fulltext.py` (abstract plus the full-text page where fetchable, falling back to the abstract) and `europepmc_fulltext.py` (CC-licensed open-access full text). No article text is written.
+
+Save a finished run here with the crawler repository's Save graphs workflow. The runner accepts at most 64 arguments, so split long `--scope` lists for `cdx_rows.py` into batches of 30.
