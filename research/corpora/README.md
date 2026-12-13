@@ -196,3 +196,12 @@ Convert each existing title collection independently with `python3 research/corp
 All existing collections are materialized under `derived/`: `arxiv`, `film`, `business`, `creative`, `music`, `materials`, `crossbee`, `scienceverse` (titles) and `stm` (full text, 110 articles, 11 per discipline). Each directory holds `graph-manifest.json`, `provenance.jsonl` and one directory per field with `nodes.tsv`, `edges.tsv` and `vectors.jsonl`. Exact duplicate titles are collapsed, so counts can be a little below the title files. `crossbee` (a benchmark topic, not a field) and `creative--archives_and_libraries` (catalogue records) are kept for inspection but excluded from retrieval, as they are from the field-balanced index. The same field can appear in several collections (for example `science--medicine` from both Scienceverse titles and STM full text); those are separate context spaces and are never merged or compared by coordinate.
 
 Regenerate the full-text graphs with `python3 research/corpora/stm_fulltext.py --output /path/to/stm-graph`. Upstream is pinned by commit and its README states the articles are CC BY.
+
+## Wikipedia, Crossref, DOAJ and Europe PMC collectors
+
+These collectors live in the crawler repository, `azcamehere/otherwise-crawler` (`research/corpora/`), and run on its Actions (workflow Acquire); GitLab is out of compute minutes. This repository keeps the derived graphs and vectors. Collectors keep everything they find; filter noise afterward on the graphs.
+
+- Title-only, no text: `wikipedia_collect.py`, `crossref_collect.py` (Crossref has no subject filter and its `subject` field is empty, so samples are relevance-ranked and about half off-topic in a physics check) and `doaj_collect.py` (language is the code `EN`, newest first, 50 per page, since the oldest records lack DOIs).
+- Text used in memory, graphs only: `wikipedia_fulltext.py`, `doaj_fulltext.py` (abstract plus the full-text page where fetchable, falling back to the abstract) and `europepmc_fulltext.py` (CC-licensed open-access full text). No article text is written.
+
+Save a finished run here with the crawler repository's Save graphs workflow. The runner accepts at most 64 arguments, so split long `--scope` lists for `cdx_rows.py` into batches of 30.
