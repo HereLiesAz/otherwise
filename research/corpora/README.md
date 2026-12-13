@@ -199,15 +199,9 @@ Regenerate the full-text graphs with `python3 research/corpora/stm_fulltext.py -
 
 ## Wikipedia, Crossref, DOAJ and Europe PMC collectors
 
-Run these on the crawler repository's Actions (`azcamehere/otherwise-crawler`, workflow Acquire); GitLab is out of compute minutes. Collectors keep everything they find; filter noise afterward on the graphs.
+These collectors live in the crawler repository, `azcamehere/otherwise-crawler` (`research/corpora/`), and run on its Actions (workflow Acquire); GitLab is out of compute minutes. This repository keeps the derived graphs and vectors. Collectors keep everything they find; filter noise afterward on the graphs.
 
-- Title-only, no text: `wikipedia_collect.py` (titles and category membership via the MediaWiki API), `crossref_collect.py` (Crossref has no subject filter and its `subject` field is empty, so samples are relevance-ranked and about half off-topic in a physics check) and `doaj_collect.py` (LCC subject terms; language is the code `EN`, newest first, 50 per page, since the oldest records lack DOIs).
-- Text used in memory, graphs only: `wikipedia_fulltext.py` (MediaWiki extracts, sharded by article), `doaj_fulltext.py` (abstract plus the full-text page where fetchable, falling back to the abstract) and `europepmc_fulltext.py` (CC-licensed open-access JATS full text). Each hands documents to `corpus_graph.write_graph` or `write_shard`; no article text is written, and each test suite scans every output file for a sentinel phrase.
+- Title-only, no text: `wikipedia_collect.py`, `crossref_collect.py` (Crossref has no subject filter and its `subject` field is empty, so samples are relevance-ranked and about half off-topic in a physics check) and `doaj_collect.py` (language is the code `EN`, newest first, 50 per page, since the oldest records lack DOIs).
+- Text used in memory, graphs only: `wikipedia_fulltext.py`, `doaj_fulltext.py` (abstract plus the full-text page where fetchable, falling back to the abstract) and `europepmc_fulltext.py` (CC-licensed open-access full text). No article text is written.
 
-~~~
-python3 research/corpora/europepmc_fulltext.py genetics --per-field 50 --output /path/to/new-dir
-python3 research/corpora/doaj_fulltext.py philosophy --per-subject 50 --output /path/to/new-dir
-python3 research/corpora/wikipedia_fulltext.py physics --per-category 50 --output /path/to/new-dir
-~~~
-
-Add `--shard I/N` for sharded runs. The runner accepts at most 64 arguments, so split long `--scope` lists for `cdx_rows.py` into batches of 30.
+Save a finished run here with the crawler repository's Save graphs workflow. The runner accepts at most 64 arguments, so split long `--scope` lists for `cdx_rows.py` into batches of 30.
