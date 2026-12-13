@@ -73,7 +73,7 @@ class MergeDerivedTests(unittest.TestCase):
 
     def test_sums_df_and_equal_mean(self):
         self.two_sources()
-        md.merge(self.derived, self.out(), min_df=1)
+        md.merge_graphs(self.derived, self.out(), min_df=1)
         _, nodes = tsv(self.out() / "science--physics" / "nodes.tsv")
         n = {r[0]: r for r in nodes}
         self.assertEqual(n["x"][1], "7")
@@ -88,7 +88,7 @@ class MergeDerivedTests(unittest.TestCase):
 
     def test_documents_weighting(self):
         self.two_sources()
-        md.merge(self.derived, self.out(), min_df=1, weighting="documents")
+        md.merge_graphs(self.derived, self.out(), min_df=1, weighting="documents")
         _, edges = tsv(self.out() / "science--physics" / "edges.tsv")
         e = {(r[0], r[1]): r for r in edges}
         self.assertAlmostEqual(float(e["x", "y"][3]), (10 * 0.3 + 30 * 0.5) / 40)
@@ -98,7 +98,7 @@ class MergeDerivedTests(unittest.TestCase):
 
     def test_min_df_filters_nodes_and_edges(self):
         self.two_sources()
-        md.merge(self.derived, self.out(), min_df=3)
+        md.merge_graphs(self.derived, self.out(), min_df=3)
         _, nodes = tsv(self.out() / "science--physics" / "nodes.tsv")
         self.assertEqual({r[0] for r in nodes}, {"x", "y"})
         _, edges = tsv(self.out() / "science--physics" / "edges.tsv")
@@ -107,7 +107,7 @@ class MergeDerivedTests(unittest.TestCase):
     def test_ppmi_and_vectors_recomputed(self):
         write_source(self.derived, "a", "science--physics", {"p": (2, .1), "q": (2, .1), "r": (2, .1)},
                      {("p", "q"): (2, 0.4), ("p", "r"): (2, 0.01), ("q", "r"): (2, 0.4)}, 5)
-        md.merge(self.derived, self.out(), min_df=2)
+        md.merge_graphs(self.derived, self.out(), min_df=2)
         _, edges = tsv(self.out() / "science--physics" / "edges.tsv")
         total = 2 * (0.4 + 0.01 + 0.4)
         marg = {"p": 0.41, "q": 0.8, "r": 0.41}
@@ -122,7 +122,7 @@ class MergeDerivedTests(unittest.TestCase):
 
     def test_single_source_reproduces_render_graph(self):
         build_source(self.derived, "solo", DOCS, min_df=2)
-        md.merge(self.derived, self.out(), includes=["solo"], min_df=2)
+        md.merge_graphs(self.derived, self.out(), includes=["solo"], min_df=2)
         src, dst = self.derived / "solo" / "science--physics", self.out() / "science--physics"
         for name in ("nodes.tsv", "edges.tsv"):
             h1, r1 = tsv(src / name)
@@ -157,7 +157,7 @@ class MergeDerivedTests(unittest.TestCase):
     def test_skips_dirs_without_files(self):
         self.two_sources()
         write_source(self.derived, "c", "science--chemistry", {}, {}, 4, with_files=False)
-        m = md.merge(self.derived, self.out(), min_df=1)
+        m = md.merge_graphs(self.derived, self.out(), min_df=1)
         self.assertEqual(m["skipped"], ["c/science--chemistry"])
         self.assertFalse((self.out() / "science--chemistry").exists())
 
@@ -165,12 +165,12 @@ class MergeDerivedTests(unittest.TestCase):
         self.two_sources()
         self.out().mkdir()
         with self.assertRaises(ValueError):
-            md.merge(self.derived, self.out())
+            md.merge_graphs(self.derived, self.out())
 
     def test_manifest_and_provenance(self):
         self.two_sources()
         write_source(self.derived, "c", "benchmark--crossbee", {"m": (2, .1)}, {}, 7)
-        md.merge(self.derived, self.out(), min_df=1)
+        md.merge_graphs(self.derived, self.out(), min_df=1)
         m = json.loads((self.out() / "graph-manifest.json").read_text())
         self.assertEqual(m["documents"], 47)
         self.assertEqual(m["min_df"], 1)
@@ -190,8 +190,8 @@ class MergeDerivedTests(unittest.TestCase):
 
     def test_deterministic(self):
         self.two_sources()
-        md.merge(self.derived, self.out("o1"), min_df=1)
-        md.merge(self.derived, self.out("o2"), min_df=1)
+        md.merge_graphs(self.derived, self.out("o1"), min_df=1)
+        md.merge_graphs(self.derived, self.out("o2"), min_df=1)
         files = sorted(p.relative_to(self.out("o1")) for p in self.out("o1").rglob("*") if p.is_file())
         self.assertTrue(files)
         for rel in files:
@@ -200,7 +200,7 @@ class MergeDerivedTests(unittest.TestCase):
     def test_size_cap(self):
         self.two_sources()
         with self.assertRaises(ValueError):
-            md.merge(self.derived, self.out(), min_df=1, max_mib=0.00001)
+            md.merge_graphs(self.derived, self.out(), min_df=1, max_mib=0.00001)
         self.assertFalse(self.out().exists())
 
     def global_sources(self):
@@ -214,7 +214,7 @@ class MergeDerivedTests(unittest.TestCase):
     def test_global_sum_and_blended_vector(self):
         self.global_sources()
         g = self.root / "g"
-        m = md.merge(self.derived, self.out(), min_df=1, global_output=g)
+        m = md.merge_graphs(self.derived, self.out(), min_df=1, global_output=g)
         _, nodes = tsv(g / "nodes.tsv")
         n = {r[0]: r for r in nodes}
         self.assertEqual(n["bank"][1], "7")
@@ -235,7 +235,7 @@ class MergeDerivedTests(unittest.TestCase):
     def test_global_documents_weighting(self):
         self.global_sources()
         g = self.root / "g"
-        md.merge(self.derived, self.out(), min_df=1, weighting="documents", global_output=g)
+        md.merge_graphs(self.derived, self.out(), min_df=1, weighting="documents", global_output=g)
         _, nodes = tsv(g / "nodes.tsv")
         n = {r[0]: r for r in nodes}
         self.assertAlmostEqual(float(n["bank"][2]), (10 * 0.2 + 30 * 0.4) / 40)
@@ -243,7 +243,7 @@ class MergeDerivedTests(unittest.TestCase):
     def test_global_benchmark_flag(self):
         self.global_sources()
         g = self.root / "g"
-        md.merge(self.derived, self.out(), min_df=1, global_output=g, global_include_benchmark=True)
+        md.merge_graphs(self.derived, self.out(), min_df=1, global_output=g, global_include_benchmark=True)
         _, nodes = tsv(g / "nodes.tsv")
         n = {r[0]: r for r in nodes}
         self.assertEqual(n["bank"][1], "9")
@@ -255,23 +255,153 @@ class MergeDerivedTests(unittest.TestCase):
         self.global_sources()
         (self.root / "g").mkdir()
         with self.assertRaises(ValueError):
-            md.merge(self.derived, self.out(), min_df=1, global_output=self.root / "g")
+            md.merge_graphs(self.derived, self.out(), min_df=1, global_output=self.root / "g")
         self.assertFalse(self.out().exists())
-        md.merge(self.derived, self.out("o1"), min_df=1, global_output=self.root / "g1")
-        md.merge(self.derived, self.out("o2"), min_df=1, global_output=self.root / "g2")
+        md.merge_graphs(self.derived, self.out("o1"), min_df=1, global_output=self.root / "g1")
+        md.merge_graphs(self.derived, self.out("o2"), min_df=1, global_output=self.root / "g2")
         for name in ("nodes.tsv", "edges.tsv", "vectors.jsonl", "graph-manifest.json"):
             self.assertEqual((self.root / "g1" / name).read_bytes(), (self.root / "g2" / name).read_bytes())
         with self.assertRaises(ValueError):
-            md.merge(self.derived, self.out("o3"), min_df=1, max_mib=0.00001, global_output=self.root / "g3")
+            md.merge_graphs(self.derived, self.out("o3"), min_df=1, max_mib=0.00001, global_output=self.root / "g3")
         self.assertFalse((self.root / "g3").exists())
 
     def test_cli(self):
         self.two_sources()
         r = subprocess.run([sys.executable, str(HERE / "merge_derived.py"), "--derived", str(self.derived),
-                            "--include", "a", "--include", "b", "--output", str(self.out()), "--min-df", "1"],
+                            "--include", "a", "--include", "b", "--output", str(self.out()), "--min-df", "1", "--mode", "graph"],
                            capture_output=True, text=True, cwd=self.root)
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("1 field graphs", r.stdout)
+
+
+def write_vectors(derived, name, field_key, vectors, documents):
+    d = Path(derived) / name
+    f = d / field_key
+    f.mkdir(parents=True)
+    (f / "vectors.jsonl").write_text("".join(json.dumps({"term": t, "context": c}) + "\n"
+                                             for t, c in sorted(vectors.items())), encoding="utf-8")
+    sector, _, field = field_key.partition("--")
+    (d / "graph-manifest.json").write_text(json.dumps({"documents": documents, "min_df": 2, "fields": [
+        {"sector": sector, "field": field, "documents": documents}]}), encoding="utf-8")
+
+
+def vec(path):
+    return {json.loads(l)["term"]: json.loads(l)["context"] for l in Path(path).read_text().splitlines()}
+
+
+class VectorsModeTests(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.root = Path(self._tmp.name)
+        self.derived = self.root / "derived"
+        self.derived.mkdir()
+        write_vectors(self.derived, "a", "science--physics",
+                      {"x": {"p": 1.0}, "y": {"p": 0.6, "q": 0.8}, "e": {}}, 10)
+        write_vectors(self.derived, "b", "science--physics", {"x": {"q": 1.0}, "z": {"r": 1.0}}, 30)
+        write_vectors(self.derived, "c", "creative--music", {"x": {"s": 1.0}}, 5)
+        write_vectors(self.derived, "d", "benchmark--crossbee", {"x": {"t": 1.0}}, 5)
+
+    def out(self, name="out"):
+        return self.root / name
+
+    def test_sum_and_renormalize(self):
+        md.merge(self.derived, self.out())
+        v = vec(self.out() / "science--physics" / "vectors.jsonl")
+        r = 1 / math.sqrt(2)
+        self.assertAlmostEqual(v["x"]["p"], r, places=6)
+        self.assertAlmostEqual(v["x"]["q"], r, places=6)
+        for ctx in v.values():
+            if ctx:
+                self.assertAlmostEqual(sum(c * c for c in ctx.values()), 1.0, places=6)
+        self.assertEqual(v["e"], {})
+
+    def test_single_source_term_equals_source(self):
+        md.merge(self.derived, self.out())
+        v = vec(self.out() / "science--physics" / "vectors.jsonl")
+        self.assertEqual(v["y"], {"p": 0.6, "q": 0.8})
+        self.assertEqual(v["z"], {"r": 1.0})
+
+    def test_documents_weighting(self):
+        md.merge(self.derived, self.out(), weighting="documents")
+        v = vec(self.out() / "science--physics" / "vectors.jsonl")
+        n = math.sqrt(10 ** 2 + 30 ** 2)
+        self.assertAlmostEqual(v["x"]["p"], 10 / n, places=6)
+        self.assertAlmostEqual(v["x"]["q"], 30 / n, places=6)
+
+    def test_audit_trail(self):
+        md.merge(self.derived, self.out())
+        audit = {json.loads(l)["term"]: json.loads(l) for l in
+                 (self.out() / "science--physics" / "vector-sources.jsonl").read_text().splitlines()}
+        self.assertEqual(audit["x"]["n_sources"], 2)
+        self.assertEqual(audit["x"]["sources"][0], {"source": "a", "weight": 1.0, "norm_in_source": 1.0, "context_size": 1})
+        self.assertEqual(audit["e"]["sources"][0]["norm_in_source"], 0)
+        self.assertEqual(audit["z"]["n_sources"], 1)
+
+    def test_no_graph_files_and_manifest(self):
+        md.merge(self.derived, self.out())
+        names = {p.name for p in self.out().rglob("*") if p.is_file()}
+        self.assertNotIn("nodes.tsv", names)
+        self.assertNotIn("edges.tsv", names)
+        m = json.loads((self.out() / "vector-manifest.json").read_text())
+        self.assertEqual(m["mode"], "vectors")
+        self.assertFalse(m["raw_text_retained"])
+        self.assertEqual(m["sources"]["a"]["graph_manifest_sha256"], md.sha256_file(self.derived / "a" / "graph-manifest.json"))
+        f = {x["field"]: x for x in m["fields"]}["physics"]
+        self.assertEqual((f["terms"], f["terms_in_1_source"], f["terms_in_2plus_sources"]), (4, 3, 1))
+        self.assertTrue(any("twice" in x for x in m["limitations"]))
+
+    def test_global_fields_and_benchmark(self):
+        g = self.root / "g"
+        md.merge(self.derived, self.out(), global_output=g)
+        v = vec(g / "vectors.jsonl")
+        self.assertEqual(set(v["x"]), {"p", "q", "s"})  # no benchmark neighbour 't'
+        self.assertAlmostEqual(sum(c * c for c in v["x"].values()), 1.0, places=6)
+        a = {json.loads(l)["term"]: json.loads(l) for l in (g / "vector-sources.jsonl").read_text().splitlines()}
+        self.assertEqual([f["field"] for f in a["x"]["fields"]], ["creative--music", "science--physics"])
+        gm = json.loads((g / "vector-manifest.json").read_text())
+        self.assertEqual(gm["excluded_fields"], ["benchmark--crossbee"])
+        g2 = self.root / "g2"
+        md.merge(self.derived, self.out("o2"), global_output=g2, global_include_benchmark=True)
+        self.assertIn("t", vec(g2 / "vectors.jsonl")["x"])
+
+    def test_global_documents_weighting(self):
+        g = self.root / "g"
+        md.merge(self.derived, self.out(), weighting="documents", global_output=g)
+        v = vec(g / "vectors.jsonl")["x"]
+        # physics field has 40 documents, music 5; physics x vector is (p+q)/sqrt2
+        n = math.sqrt(2 * (40 / math.sqrt(2)) ** 2 + 5 ** 2)
+        self.assertAlmostEqual(v["s"], 5 / n, places=6)
+
+    def test_superseded_and_include(self):
+        md.merge(self.derived, self.out(), superseded=["b"])
+        self.assertEqual(set(vec(self.out() / "science--physics" / "vectors.jsonl")), {"x", "y", "e"})
+        md.merge(self.derived, self.out("o2"), includes=["b"])
+        self.assertEqual(set(vec(self.out("o2") / "science--physics" / "vectors.jsonl")), {"x", "z"})
+
+    def test_refuses_existing_and_cap_and_determinism(self):
+        self.out().mkdir()
+        with self.assertRaises(ValueError):
+            md.merge(self.derived, self.out())
+        (self.root / "g").mkdir()
+        with self.assertRaises(ValueError):
+            md.merge(self.derived, self.out("o"), global_output=self.root / "g")
+        md.merge(self.derived, self.out("o1"), global_output=self.root / "g1")
+        md.merge(self.derived, self.out("o2"), global_output=self.root / "g2")
+        for a, b in (("o1", "o2"), ("g1", "g2")):
+            for p in sorted((self.root / a).rglob("*")):
+                if p.is_file():
+                    self.assertEqual(p.read_bytes(), (self.root / b / p.relative_to(self.root / a)).read_bytes())
+        with self.assertRaises(ValueError):
+            md.merge(self.derived, self.out("o3"), max_mib=0.00001, global_output=self.root / "g3")
+        self.assertFalse(self.out("o3").exists() or (self.root / "g3").exists())
+
+    def test_cli_default_is_vectors(self):
+        r = subprocess.run([sys.executable, str(HERE / "merge_derived.py"), "--derived", str(self.derived),
+                            "--output", str(self.out())], capture_output=True, text=True, cwd=self.root)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("vectors mode", r.stdout)
+        self.assertTrue((self.out() / "vector-manifest.json").is_file())
 
 
 if __name__ == "__main__":

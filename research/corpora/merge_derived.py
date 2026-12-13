@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Merge already-built per-source graphs under derived/ into one cross-source graph per (sector, field).
+"""Merge already-built per-source graphs under derived/ across sources, per (sector, field).
+
+Two modes. `--mode vectors` (default) never touches a graph: each term's vector is the weighted sum of that term's own
+unit vector from every source's vectors.jsonl for the field, L2-renormalised, with a per-term audit trail
+(vector-sources.jsonl) and vector-manifest.json; no nodes.tsv or edges.tsv are written, and any vector can be
+recomputed from the untouched source graphs. `--global DIR` then sums each term's per-field vectors (field vectors,
+equal weight per field, or by field document count with `--weighting documents`) into one vector per term.
+`--mode graph` is the legacy behaviour described next.
 
 Inputs are graphs only (nodes.tsv, edges.tsv, per-source graph-manifest.json); no text exists here or is read. Source
 field graphs are grouped by their directory name (`sector--field`, also `benchmark--crossbee`). For each key, one field
@@ -89,14 +96,14 @@ def field_key(entry):
     return f"{entry['sector']}--{field}" if entry.get("sector") and "--" not in field else field
 
 
-def load_source(derived, name):
+def load_source(derived, name, required=("nodes.tsv", "edges.tsv")):
     directory = Path(derived) / name
     manifest_path = directory / "graph-manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     docs = {field_key(e): e.get("documents") for e in manifest.get("fields", [])}
     usable, skipped = {}, []
     for sub in sorted(p for p in directory.iterdir() if p.is_dir()):
-        if (sub / "nodes.tsv").is_file() and (sub / "edges.tsv").is_file():
+        if all((sub / r).is_file() for r in required):
             usable[sub.name] = sub
         else:
             skipped.append(f"{name}/{sub.name}")
@@ -205,8 +212,9 @@ def write_field(directory, nodes, edges, vectors, max_bytes):
     return largest
 
 
-def merge(derived, output, includes=None, superseded=(), min_df=2, weighting="equal", max_mib=95,
-          global_output=None, global_include_benchmark=False):
+def merge_graphs(derived, output, includes=None, superseded=(), min_df=2, weighting="equal", max_mib=95,
+                 global_output=None, global_include_benchmark=False):
+    """Legacy --mode graph: merge graphs (sum df, mean rates), recompute PPMI and vectors."""
     if min_df < 1:
         raise ValueError("min_df must be positive")
     if weighting not in ("equal", "documents"):
@@ -284,6 +292,167 @@ def merge(derived, output, includes=None, superseded=(), min_df=2, weighting="eq
     return manifest
 
 
+VECTOR_LIMITATIONS = [
+    "min_df is not applied here: a term absent from a source's vectors because that source's own min_df dropped it "
+    "contributes nothing from that source.",
+    "A page captured by two sources contributes twice.",
+    "A summed vector blends source contexts once, at the end; source graphs are untouched and any vector can be "
+    "recomputed from them.",
+]
+VECTOR_GLOBAL_LIMITATIONS = [
+    "A term's single global vector blends its senses across fields; the per-field vectors remain the sense-specific ones.",
+]
+
+
+def read_vectors(path):
+    with Path(path).open(encoding="utf-8") as f:
+        for line in f:
+            if line.strip():
+                row = json.loads(line)
+                yield row["term"], row.get("context") or {}
+
+
+def unit(context):
+    norm = math.sqrt(sum(v * v for v in context.values()))
+    return {k: round(v / norm, 8) for k, v in sorted(context.items())} if norm else {}
+
+
+def check_size(path, max_bytes):
+    size = Path(path).stat().st_size
+    if size > max_bytes:
+        raise ValueError(f"{Path(path).parent.name}/{Path(path).name} is {size} bytes, over the {max_bytes} byte cap")
+    return size
+
+
+def sum_vectors(key, sources, weighting):
+    """One field: returns ({term: summed context}, {term: audit entries}, documents, used source names)."""
+    acc, audit, documents, used = {}, {}, 0, []
+    for src in sources:
+        directory = src["fields"].get(key)
+        if directory is None:
+            continue
+        docs = src["docs"].get(key)
+        if weighting == "documents" and not docs:
+            raise ValueError(f"{src['name']}/{key}: no document count for documents weighting")
+        weight = float(docs) if weighting == "documents" else 1.0
+        used.append(src["name"])
+        documents += docs or 0
+        for term, context in read_vectors(directory / "vectors.jsonl"):
+            total = acc.setdefault(term, {})
+            for k, v in context.items():
+                total[k] = total.get(k, 0.0) + weight * v
+            norm = math.sqrt(sum(v * v for v in context.values()))
+            audit.setdefault(term, []).append({"source": src["name"], "weight": weight,
+                                               "norm_in_source": 1.0 if norm else 0, "context_size": len(context)})
+    return acc, audit, documents, used
+
+
+def merge_vectors(derived, output, includes=None, superseded=(), min_df=2, weighting="equal", max_mib=95,
+                  global_output=None, global_include_benchmark=False):
+    """Default --mode vectors: per-field summed unit vectors with audit trail, plus optional global vectors."""
+    if weighting not in ("equal", "documents"):
+        raise ValueError("weighting must be equal or documents")
+    output = Path(output)
+    if output.exists():
+        raise ValueError(f"Output {output} already exists")
+    global_output = Path(global_output) if global_output else None
+    if global_output and (global_output.exists() or global_output.resolve() == output.resolve()):
+        raise ValueError(f"Global output {global_output} already exists")
+    names = select_sources(derived, includes, superseded)
+    if not names:
+        raise ValueError("No sources selected")
+    sources = [load_source(derived, n, ("vectors.jsonl",)) for n in names]
+    keys = sorted({k for s in sources for k in s["fields"]})
+    if not keys:
+        raise ValueError("No field vectors found in the selected sources")
+    max_bytes = int(max_mib * 1024 * 1024)
+    output.mkdir(parents=True)
+    if global_output:
+        global_output.mkdir(parents=True)
+    summaries, largest = [], 0
+    gacc, gaudit, gfields = {}, {}, []
+    try:
+        for key in keys:
+            acc, audit, documents, used = sum_vectors(key, sources, weighting)
+            directory = output / key
+            directory.mkdir()
+            vectors = {t: unit(acc[t]) for t in sorted(acc)}
+            del acc
+            with (directory / "vectors.jsonl").open("w", encoding="utf-8") as f:
+                for term, ctx in vectors.items():
+                    f.write(json.dumps({"term": term, "context": ctx}) + "\n")
+            with (directory / "vector-sources.jsonl").open("w", encoding="utf-8") as f:
+                for term in vectors:
+                    f.write(json.dumps({"term": term, "sources": audit[term], "n_sources": len(audit[term])}) + "\n")
+            for name in ("vectors.jsonl", "vector-sources.jsonl"):
+                largest = max(largest, check_size(directory / name, max_bytes))
+            sector, _, field = key.partition("--")
+            summaries.append({"sector": sector, "field": field, "documents": documents, "terms": len(vectors),
+                              "nonempty_vectors": sum(bool(v) for v in vectors.values()),
+                              "terms_in_1_source": sum(len(a) == 1 for a in audit.values()),
+                              "terms_in_2plus_sources": sum(len(a) > 1 for a in audit.values()), "sources": used})
+            if global_output and (global_include_benchmark or not key.startswith("benchmark--")):
+                gfields.append(key)
+                weight = float(documents) if weighting == "documents" else 1.0
+                if weighting == "documents" and not documents:
+                    raise ValueError(f"{key}: no document count for documents weighting")
+                for term, ctx in vectors.items():
+                    total = gacc.setdefault(term, {})
+                    for k, v in ctx.items():
+                        total[k] = total.get(k, 0.0) + weight * v
+                    gaudit.setdefault(term, []).append({"field": key, "weight": weight, "context_size": len(ctx)})
+            del vectors, audit
+        excluded = [k for k in keys if k.startswith("benchmark--") and k not in gfields]
+        manifest = {
+            "mode": "vectors", "weighting": weighting,
+            "min_df": f"not applied; each source applied its own (requested {min_df} is ignored in vectors mode)",
+            "sources": {s["name"]: {"documents": s["manifest"].get("documents"),
+                                    "graph_manifest_sha256": s["sha256"], "min_df": s["manifest"].get("min_df")}
+                        for s in sources},
+            "fields": summaries, "contributing_fields": gfields if global_output else keys,
+            "benchmark_excluded": bool(excluded) if global_output else False,
+            "vector_method": "sum of per-source L2-normalized sparse context vectors, L2-renormalized",
+            "raw_text_retained": False,
+            "skipped": sorted(x for s in sources for x in s["skipped"]),
+            "limitations": VECTOR_LIMITATIONS,
+        }
+        (output / "vector-manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+        if global_output:
+            with (global_output / "vectors.jsonl").open("w", encoding="utf-8") as f, \
+                    (global_output / "vector-sources.jsonl").open("w", encoding="utf-8") as g:
+                for term in sorted(gacc):
+                    f.write(json.dumps({"term": term, "context": unit(gacc[term])}) + "\n")
+                    g.write(json.dumps({"term": term, "fields": gaudit[term], "n_fields": len(gaudit[term])}) + "\n")
+            for name in ("vectors.jsonl", "vector-sources.jsonl"):
+                largest = max(largest, check_size(global_output / name, max_bytes))
+            gm = {"mode": "vectors", "weighting": weighting, "terms": len(gacc),
+                  "nonempty_vectors": sum(bool(unit(v)) for v in gacc.values()),
+                  "contributing_fields": gfields, "excluded_fields": excluded, "benchmark_excluded": bool(excluded),
+                  "vector_method": "sum of per-field vectors (equal per field, or by field documents), L2-renormalized",
+                  "raw_text_retained": False, "sources": manifest["sources"],
+                  "limitations": VECTOR_LIMITATIONS + VECTOR_GLOBAL_LIMITATIONS}
+            (global_output / "vector-manifest.json").write_text(json.dumps(gm, indent=2) + "\n", encoding="utf-8")
+            manifest["global"] = {"terms": len(gacc), "contributing_fields": gfields, "excluded_fields": excluded}
+        provenance = {"sources": {s["name"]: {"graph_manifest_sha256": s["sha256"]} for s in sources},
+                      "mode": "vectors", "weighting": weighting}
+        (output / "merged-sources.json").write_text(json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
+    except BaseException:
+        shutil.rmtree(output, ignore_errors=True)
+        if global_output:
+            shutil.rmtree(global_output, ignore_errors=True)
+        raise
+    manifest["largest_file_bytes"] = largest
+    return manifest
+
+
+def merge(*args, mode="vectors", **kwargs):
+    if mode == "vectors":
+        return merge_vectors(*args, **kwargs)
+    if mode == "graph":
+        return merge_graphs(*args, **kwargs)
+    raise ValueError("mode must be vectors or graph")
+
+
 def main():
     here = Path(__file__).resolve().parent
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -291,6 +460,8 @@ def main():
     p.add_argument("--include", action="append", help="source directory name; repeatable. Default: all not superseded")
     p.add_argument("--superseded", type=Path, default=here / "derived-superseded.txt")
     p.add_argument("--output", type=Path, required=True)
+    p.add_argument("--mode", choices=["vectors", "graph"], default="vectors",
+                   help="vectors (default): sum per-source vectors, graphs untouched; graph: legacy graph merge")
     p.add_argument("--min-df", type=int, default=2)
     p.add_argument("--weighting", choices=["equal", "documents"], default="equal")
     p.add_argument("--global", dest="global_output", type=Path, help="also write one all-fields graph here (new dir)")
@@ -301,13 +472,18 @@ def main():
     start = time.time()
     try:
         m = merge(args.derived, args.output, args.include, superseded, args.min_df, args.weighting, args.max_mib,
-                  args.global_output, args.global_include_benchmark)
+                  args.global_output, args.global_include_benchmark, mode=args.mode)
     except ValueError as exc:
         raise SystemExit(f"merge_derived: {exc}")
-    print(f"merged {len(m['sources'])} sources into {len(m['fields'])} field graphs, "
-          f"{sum(f['nodes'] for f in m['fields'])} nodes, {sum(f['edges'] for f in m['fields'])} edges, "
-          f"{'global graph %d nodes, %d edges, ' % (m['global']['nodes'], m['global']['edges']) if 'global' in m else ''}"
-          f"largest file {m['largest_file_bytes']} bytes, {time.time() - start:.1f}s", file=sys.stdout)
+    g = m.get("global", {})
+    if args.mode == "graph":
+        counts = (f"{len(m['fields'])} field graphs, {sum(f['nodes'] for f in m['fields'])} nodes, "
+                  f"{sum(f['edges'] for f in m['fields'])} edges" + (f", global {g['nodes']} nodes, {g['edges']} edges" if g else ""))
+    else:
+        counts = (f"{len(m['fields'])} field vector files, {sum(f['terms'] for f in m['fields'])} terms"
+                  + (f", global {g['terms']} terms" if g else ""))
+    print(f"merged {len(m['sources'])} sources ({args.mode} mode): {counts}, "
+          f"largest file {m['largest_file_bytes']} bytes, {time.time() - start:.1f}s")
 
 
 if __name__ == "__main__":
