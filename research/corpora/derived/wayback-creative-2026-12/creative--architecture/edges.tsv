@@ -1,0 +1,793 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+1ad	info	2	0.50000000	1.53856357
+1ad	info riba	2	0.50000000	1.71041383
+1ad	info riba org	2	0.50000000	1.77495235
+1ad	london	2	0.50000000	2.08510728
+1ad	london w1b	2	0.50000000	2.18041746
+1ad	org	2	0.50000000	1.99809590
+1ad	org registered	2	0.50000000	2.08510728
+1ad	org registered charity	2	0.50000000	2.18041746
+1ad	place	2	0.50000000	2.40356101
+1ad	place london	2	0.50000000	2.53709240
+1ad	place london w1b	2	0.50000000	2.40356101
+1ad	portland	2	0.50000000	2.18041746
+1ad	portland place	2	0.50000000	2.53709240
+1ad	portland place london	2	0.50000000	2.69124308
+1ad	riba	2	0.50000000	0.00000000
+1ad	riba org	2	0.50000000	1.91805319
+1ad	riba org registered	2	0.50000000	1.99809590
+1ad	w1b	2	0.50000000	1.91805319
+30am	4pm	2	0.50000000	7.37337431
+30pm	7pm	2	0.50000000	7.37337431
+about	architecture	2	0.75000000	3.84212380
+about	riba	2	0.50000000	1.77495235
+all	events	2	0.50000000	5.29393277
+all	view	2	0.50000000	5.58161484
+all events	view	2	0.50000000	6.27476202
+appointments	riba	2	0.50000000	2.69124308
+architect	architecture	2	0.50000000	2.27350788
+architect	collective voice	2	0.50000000	3.34802262
+architect	find	2	0.50000000	4.37764204
+architect	practice	2	0.50000000	3.21449123
+architect	professional	2	0.50000000	3.21449123
+architect	representative	2	0.50000000	3.50217330
+architect	student	2	0.50000000	3.34802262
+architect	voice	2	0.50000000	3.34802262
+architecture	collective	2	0.50000000	2.40703927
+architecture	collective voice	2	0.50000000	2.40703927
+architecture	com	2	0.75000000	3.50565156
+architecture	help	2	0.75000000	4.35294942
+architecture	industry	2	0.50000000	2.40703927
+architecture	industry visit	2	0.50000000	2.56118995
+architecture	practice	2	0.50000000	2.27350788
+architecture	practices	2	0.50000000	1.58036070
+architecture	professional	2	0.50000000	2.27350788
+architecture	professional architect	2	0.50000000	2.40703927
+architecture	related	2	0.50000000	2.27350788
+architecture	related industry	2	0.50000000	2.56118995
+architecture	related industry visit	2	0.50000000	2.74351151
+architecture	representative	2	0.50000000	2.56118995
+architecture	student	2	0.50000000	2.40703927
+architecture	voice	2	0.50000000	2.40703927
+architecture	work	2	0.50000000	1.71389209
+area	chartered	2	0.50000000	2.76820412
+area	chartered practices	2	0.50000000	2.87356464
+area	expertise	2	0.50000000	2.87356464
+area	location	2	0.50000000	2.87356464
+area	name	2	0.50000000	2.58588257
+area	name location	2	0.50000000	2.76820412
+area	practices	2	0.50000000	2.29820049
+area	riba	2	0.50000000	0.38865799
+area	riba chartered	2	0.50000000	2.87356464
+area	riba chartered practices	2	0.50000000	2.99134768
+available	collections	2	0.50000000	2.41052968
+available	download	2	0.50000000	2.61120038
+available	download purchase	2	0.50000000	2.72898341
+available	image	2	0.50000000	2.50583986
+available	image library	2	0.50000000	2.61120038
+available	image library images	2	0.50000000	2.61120038
+available	images	2	0.50000000	1.91805319
+available	library	2	0.50000000	2.50583986
+available	library images	2	0.50000000	2.50583986
+available	license	2	0.50000000	2.61120038
+available	purchase	2	0.50000000	2.61120038
+available	riba	2	0.50000000	0.12629373
+available	riba collections	2	0.50000000	2.50583986
+award	next	2	0.50000000	4.19532048
+award	next riba	2	0.50000000	4.88846766
+award	riba	2	0.50000000	1.30494872
+award	winner	2	0.50000000	4.19532048
+award winner	next	2	0.50000000	4.48300255
+award winner	next riba	2	0.50000000	5.17614973
+award winner	riba	2	0.50000000	1.59263079
+awards	enter	2	0.50000000	6.68022713
+awards	riba	2	0.50000000	1.99809590
+bistro	caf	2	0.50000000	5.58161484
+bistro	riba	2	0.50000000	1.59263079
+bistro	riba caf	2	0.50000000	6.27476202
+bookshop	riba	2	0.50000000	2.69124308
+bookshops	riba	2	0.50000000	2.69124308
+caf	riba	2	0.50000000	1.99809590
+campaigns	policy	2	0.50000000	6.68022713
+chapters	nations	2	0.50000000	5.17614973
+chapters	nations regions	2	0.50000000	6.27476202
+chapters	regions	2	0.50000000	5.58161484
+charity	charter	2	0.50000000	2.41052968
+charity	incorporated	2	0.50000000	1.97521161
+charity	info	2	0.50000000	1.86398597
+charity	info riba	2	0.50000000	2.03583623
+charity	info riba org	2	0.50000000	2.10037475
+charity	org	2	0.50000000	2.32351830
+charity	org registered	2	0.50000000	2.41052968
+charity	registered	2	0.50000000	2.41052968
+charity	riba	2	0.50000000	0.12629373
+charity	riba org	2	0.50000000	2.24347559
+charity	riba org registered	2	0.50000000	2.32351830
+charity	royal	2	0.50000000	2.16936762
+charity	royal charter	2	0.50000000	2.24347559
+charter	incorporated	2	0.50000000	2.14226569
+charter	org registered	2	0.50000000	2.57758376
+charter	org registered charity	2	0.50000000	2.67289394
+charter	rc000484	2	0.50000000	3.36604112
+charter	rc000484 riba	2	0.50000000	3.58918468
+charter	registered	2	0.50000000	2.57758376
+charter	registered charity	2	0.50000000	2.67289394
+charter	riba	2	0.50000000	0.29334781
+charter	riba org registered	2	0.50000000	2.49057239
+charter	royal	2	0.50000000	2.33642171
+chartered	expertise	2	0.50000000	2.87356464
+chartered	location	2	0.50000000	2.87356464
+chartered	name	2	0.50000000	2.58588257
+chartered	name location	2	0.50000000	2.76820412
+chartered	over	2	0.50000000	2.50583986
+chartered	practices	2	0.50000000	2.29820049
+chartered	riba	2	0.50000000	0.38865799
+chartered	search	2	0.50000000	2.76820412
+chartered	search over	2	0.50000000	2.87356464
+chartered practices	expertise	2	0.50000000	2.97892516
+chartered practices	location	2	0.50000000	2.97892516
+chartered practices	name	2	0.50000000	2.69124308
+chartered practices	name location	2	0.50000000	2.87356464
+chartered practices	over	2	0.50000000	2.61120038
+chartered practices	riba	2	0.50000000	0.49401851
+chartered practices	search	2	0.50000000	2.87356464
+chartered practices	search over	2	0.50000000	2.97892516
+collections	discover	2	0.50000000	3.18371957
+collections	discover over	2	0.50000000	3.36604112
+collections	image	2	0.50000000	2.67289394
+collections	image library	2	0.50000000	2.77825446
+collections	image library images	2	0.50000000	2.77825446
+collections	images	2	0.50000000	2.08510728
+collections	library	2	0.50000000	2.67289394
+collections	library images	2	0.50000000	2.67289394
+collections	over	2	0.50000000	2.41052968
+collections	riba	2	0.50000000	0.29334781
+collective	members	2	0.50000000	3.81802625
+collective	practices	2	0.50000000	2.65487544
+collective	professional	2	0.50000000	3.34802262
+collective	professional architect	2	0.50000000	3.48155401
+collective	riba	2	0.50000000	0.74533293
+collective	voice	2	0.50000000	3.48155401
+collective voice	members	2	0.50000000	3.81802625
+collective voice	practices	2	0.50000000	2.65487544
+collective voice	professional	2	0.50000000	3.34802262
+collective voice	professional architect	2	0.50000000	3.48155401
+collective voice	riba	2	0.50000000	0.74533293
+com	ribaj	2	0.50000000	6.12061134
+com	ribapix	2	0.50000000	6.12061134
+commercial	design	2	0.50000000	2.77825446
+commercial	design house	2	0.50000000	3.18371957
+commercial	design house extension	2	0.50000000	3.36604112
+commercial	extension	2	0.50000000	2.67289394
+commercial	grand	2	0.50000000	2.67289394
+commercial	grand design	2	0.50000000	3.02956889
+commercial	grand design house	2	0.50000000	3.36604112
+commercial	house	2	0.50000000	2.77825446
+commercial	house extension	2	0.50000000	3.02956889
+commercial	planning	2	0.50000000	2.49057239
+commercial	project	2	0.50000000	2.57758376
+commercial project	design	2	0.50000000	2.87356464
+commercial project	design house	2	0.50000000	3.27902975
+commercial project	design house extension	2	0.50000000	3.46135130
+commercial project	extension	2	0.50000000	2.76820412
+commercial project	grand	2	0.50000000	2.76820412
+commercial project	grand design	2	0.50000000	3.12487907
+commercial project	grand design house	2	0.50000000	3.46135130
+commercial project	house	2	0.50000000	2.87356464
+commercial project	house extension	2	0.50000000	3.12487907
+commercial project	planning	2	0.50000000	2.58588257
+contact	riba	2	0.50000000	1.99809590
+contact	visit	2	0.50000000	4.19532048
+contracts	riba	2	0.50000000	2.69124308
+cookie	statement	2	0.50000000	7.37337431
+design	extension	2	0.50000000	2.87356464
+design	grand	2	0.50000000	2.87356464
+design	house	3	1.00000000	3.67207234
+design	house extension	2	0.50000000	3.23023958
+design	planning	2	0.50000000	2.69124308
+design	project	2	0.50000000	2.77825446
+design house	extension	2	0.50000000	3.27902975
+design house	grand	2	0.50000000	3.27902975
+design house	planning	2	0.50000000	3.09670819
+design house	project	2	0.50000000	3.18371957
+design house extension	grand	2	0.50000000	3.46135130
+design house extension	planning	2	0.50000000	3.27902975
+design house extension	project	2	0.50000000	3.36604112
+discover	images	2	0.50000000	2.69124308
+discover	over	2	0.50000000	3.01666548
+discover	riba	2	0.50000000	0.89948361
+discover	riba collections	2	0.50000000	3.27902975
+discover	search	2	0.50000000	3.27902975
+discover over	images	2	0.50000000	2.87356464
+discover over	riba	2	0.50000000	1.08180517
+discover over	riba collections	2	0.50000000	3.46135130
+discover over	search	2	0.50000000	3.46135130
+diversity	equality	2	0.50000000	5.58161484
+diversity	inclusion	2	0.50000000	5.58161484
+diversity inclusion	equality	2	0.50000000	6.27476202
+download	image	2	0.50000000	2.87356464
+download	image library	2	0.50000000	2.97892516
+download	image library images	2	0.50000000	2.97892516
+download	images	2	0.50000000	2.28577797
+download	library	2	0.50000000	2.87356464
+download	library images	2	0.50000000	2.87356464
+download	license	2	0.50000000	2.97892516
+download	purchase	2	0.50000000	2.97892516
+download purchase	image	2	0.50000000	2.99134768
+download purchase	image library	2	0.50000000	3.09670819
+download purchase	image library images	2	0.50000000	3.09670819
+download purchase	images	2	0.50000000	2.40356101
+download purchase	library	2	0.50000000	2.99134768
+download purchase	library images	2	0.50000000	2.99134768
+download purchase	license	2	0.50000000	3.09670819
+east	midlands	2	0.50000000	3.68449486
+east	north	2	0.50000000	3.21449123
+east	riba	2	0.50000000	0.61180154
+east	riba north	2	0.50000000	3.68449486
+east	riba south	2	0.50000000	3.50217330
+east	riba south south	2	0.50000000	5.29393277
+east	south	2	0.50000000	3.34802262
+east	south south	2	0.50000000	4.60078559
+east midlands	riba	2	0.50000000	2.69124308
+england	london	2	0.50000000	4.97547904
+equality	inclusion	2	0.50000000	5.17614973
+equality diversity	inclusion	2	0.50000000	6.27476202
+events	featured	2	0.50000000	5.98707995
+events	view	2	0.50000000	4.88846766
+events	view all	2	0.50000000	5.98707995
+expertise	location	2	0.50000000	2.97892516
+expertise	name	2	0.50000000	2.69124308
+expertise	name location	2	0.50000000	2.87356464
+expertise	practices	2	0.50000000	2.40356101
+expertise	riba chartered	2	0.50000000	2.97892516
+expertise	riba chartered practices	2	0.50000000	3.09670819
+extension	grand	2	0.50000000	2.76820412
+extension	grand design	2	0.50000000	3.12487907
+extension	grand design house	2	0.50000000	3.46135130
+extension	house	2	0.50000000	2.87356464
+extension	planning	2	0.50000000	2.58588257
+extension	project	2	0.50000000	2.67289394
+financial	riba	2	0.50000000	1.99809590
+financial	services	2	0.50000000	5.07078922
+financial services	riba	2	0.50000000	2.69124308
+find	out	2	0.75000000	6.45708358
+fire	fire including	2	0.50000000	1.50974313
+fire	fire safety	2	0.50000000	1.64327453
+fire	fire safety information	2	0.50000000	1.79742521
+fire	grenfell	2	0.50000000	1.23780942
+fire	grenfell tower	2	0.50000000	1.39196010
+fire	grenfell tower fire	2	0.50000000	1.44911851
+fire	including	2	0.50000000	1.50974313
+fire	including fire	2	0.50000000	1.64327453
+fire	including fire safety	2	0.50000000	1.88443658
+fire	information	2	0.50000000	1.50974313
+fire	information published	2	0.50000000	1.57428166
+fire	latest updates	2	0.50000000	1.97974676
+fire	november	2	0.50000000	1.44911851
+fire	published	2	0.50000000	1.39196010
+fire	riba	2	0.50000000	0.00000000
+fire	safety	2	0.50000000	1.50974313
+fire	safety information	2	0.50000000	1.64327453
+fire	safety information published	2	0.50000000	1.71738250
+fire	tower	2	0.50000000	1.33789288
+fire	tower fire	2	0.50000000	1.39196010
+fire	tower fire including	2	0.50000000	1.57428166
+fire	updates	2	0.50000000	1.88443658
+fire including	fire safety	2	0.50000000	1.96172826
+fire including	fire safety information	2	0.50000000	2.11587894
+fire including	grenfell	2	0.50000000	1.55626315
+fire including	grenfell tower	2	0.50000000	1.71041383
+fire including	information	2	0.50000000	1.82819687
+fire including	information published	2	0.50000000	1.89273539
+fire including	latest updates	2	0.50000000	2.29820049
+fire including	november	2	0.50000000	1.76757224
+fire including	published	2	0.50000000	1.71041383
+fire including	riba	2	0.50000000	0.00000000
+fire including	safety	2	0.50000000	1.82819687
+fire including	safety information	2	0.50000000	1.96172826
+fire including	safety information published	2	0.50000000	2.03583623
+fire including	tower	2	0.50000000	1.65634661
+fire including	updates	2	0.50000000	2.20289031
+fire including fire	grenfell	2	0.50000000	1.76390251
+fire including fire	grenfell tower	2	0.50000000	1.91805319
+fire including fire	information	2	0.50000000	2.03583623
+fire including fire	information published	2	0.50000000	2.10037475
+fire including fire	latest updates	2	0.50000000	2.50583986
+fire including fire	november	2	0.50000000	1.97521161
+fire including fire	published	2	0.50000000	1.91805319
+fire including fire	riba	2	0.50000000	0.12629373
+fire including fire	safety	2	0.50000000	2.03583623
+fire including fire	safety information	2	0.50000000	2.16936762
+fire including fire	safety information published	2	0.50000000	2.24347559
+fire including fire	tower	2	0.50000000	1.86398597
+fire including fire	updates	2	0.50000000	2.41052968
+fire safety	grenfell	2	0.50000000	1.68979454
+fire safety	grenfell tower	2	0.50000000	1.84394522
+fire safety	grenfell tower fire	2	0.50000000	1.90110364
+fire safety	including	2	0.50000000	1.96172826
+fire safety	information	2	0.50000000	1.96172826
+fire safety	information published	2	0.50000000	2.02626678
+fire safety	november	2	0.50000000	1.90110364
+fire safety	published	2	0.50000000	1.84394522
+fire safety	riba	2	0.50000000	0.05218575
+fire safety	tower	2	0.50000000	1.78987800
+fire safety	tower fire	2	0.50000000	1.84394522
+fire safety	tower fire including	2	0.50000000	2.02626678
+fire safety information	grenfell	2	0.50000000	1.84394522
+fire safety information	grenfell tower	2	0.50000000	1.99809590
+fire safety information	grenfell tower fire	2	0.50000000	2.05525432
+fire safety information	including	2	0.50000000	2.11587894
+fire safety information	november	2	0.50000000	2.05525432
+fire safety information	published	2	0.50000000	1.99809590
+fire safety information	riba	2	0.50000000	0.20633643
+fire safety information	tower	2	0.50000000	1.94402868
+fire safety information	tower fire	2	0.50000000	1.99809590
+fire safety information	tower fire including	2	0.50000000	2.18041746
+gold	through	2	0.75000000	6.96790920
+grand	house	2	0.50000000	2.87356464
+grand	house extension	2	0.50000000	3.12487907
+grand	planning	2	0.50000000	2.58588257
+grand	project	2	0.50000000	2.67289394
+grand design	house	2	0.50000000	3.23023958
+grand design	house extension	2	0.50000000	3.48155401
+grand design	planning	2	0.50000000	2.94255751
+grand design	project	2	0.50000000	3.02956889
+grand design house	planning	2	0.50000000	3.27902975
+grand design house	project	2	0.50000000	3.36604112
+grenfell	including	2	0.50000000	1.55626315
+grenfell	including fire	2	0.50000000	1.68979454
+grenfell	including fire safety	2	0.50000000	1.93095660
+grenfell	information	2	0.50000000	1.55626315
+grenfell	information published	2	0.50000000	1.62080167
+grenfell	latest	2	0.50000000	2.24941033
+grenfell	latest updates	2	0.50000000	2.02626678
+grenfell	published	2	0.50000000	1.43848011
+grenfell	riba	2	0.50000000	0.00000000
+grenfell	safety	2	0.50000000	1.55626315
+grenfell	safety information	2	0.50000000	1.68979454
+grenfell	safety information published	2	0.50000000	1.76390251
+grenfell	tower	2	0.50000000	1.38441289
+grenfell	tower fire	2	0.50000000	1.43848011
+grenfell	tower fire including	2	0.50000000	1.62080167
+grenfell	updates	2	0.50000000	1.93095660
+grenfell tower	including	2	0.50000000	1.71041383
+grenfell tower	including fire	2	0.50000000	1.84394522
+grenfell tower	including fire safety	2	0.50000000	2.08510728
+grenfell tower	information	2	0.50000000	1.71041383
+grenfell tower	information published	2	0.50000000	1.77495235
+grenfell tower	latest	2	0.50000000	2.40356101
+grenfell tower	latest updates	2	0.50000000	2.18041746
+grenfell tower	published	2	0.50000000	1.59263079
+grenfell tower	riba	2	0.50000000	0.00000000
+grenfell tower	safety	2	0.50000000	1.71041383
+grenfell tower	safety information	2	0.50000000	1.84394522
+grenfell tower	safety information published	2	0.50000000	1.91805319
+grenfell tower	updates	2	0.50000000	2.08510728
+grenfell tower fire	including	2	0.50000000	1.76757224
+grenfell tower fire	including fire	2	0.50000000	1.90110364
+grenfell tower fire	including fire safety	2	0.50000000	2.14226569
+grenfell tower fire	information	2	0.50000000	1.76757224
+grenfell tower fire	information published	2	0.50000000	1.83211076
+grenfell tower fire	latest	2	0.50000000	2.46071942
+grenfell tower fire	latest updates	2	0.50000000	2.23757587
+grenfell tower fire	november	2	0.50000000	1.70694762
+grenfell tower fire	published	2	0.50000000	1.64978921
+grenfell tower fire	riba	2	0.50000000	0.00000000
+grenfell tower fire	safety	2	0.50000000	1.76757224
+grenfell tower fire	safety information	2	0.50000000	1.90110364
+grenfell tower fire	safety information published	2	0.50000000	1.97521161
+grenfell tower fire	updates	2	0.50000000	2.14226569
+hire	north	2	0.50000000	3.90763841
+hire	riba	2	0.50000000	1.30494872
+hire	riba north	2	0.50000000	4.37764204
+hire	venue	2	0.50000000	4.19532048
+hire riba	north	2	0.50000000	4.60078559
+hire riba	venue	2	0.50000000	4.88846766
+hire riba north	venue	2	0.50000000	5.58161484
+house	planning	2	0.50000000	2.69124308
+house	project	2	0.50000000	2.77825446
+house extension	planning	2	0.50000000	2.94255751
+house extension	project	2	0.50000000	3.02956889
+image	images	2	0.50000000	2.18041746
+image	library	2	0.50000000	2.76820412
+image	library images	2	0.50000000	2.76820412
+image	purchase	2	0.50000000	2.87356464
+image	riba	2	0.50000000	0.38865799
+image	riba collections	2	0.50000000	2.76820412
+image library	images	2	0.50000000	2.28577797
+image library	license	2	0.50000000	2.97892516
+image library	purchase	2	0.50000000	2.97892516
+image library	riba	2	0.50000000	0.49401851
+image library	riba collections	2	0.50000000	2.87356464
+image library images	images	2	0.50000000	2.28577797
+image library images	license	2	0.50000000	2.97892516
+image library images	purchase	2	0.50000000	2.97892516
+image library images	riba	2	0.50000000	0.49401851
+image library images	riba collections	2	0.50000000	2.87356464
+images	library	2	0.50000000	2.18041746
+images	library images	2	0.50000000	2.18041746
+images	license	2	0.50000000	2.28577797
+images	over	2	0.50000000	1.91805319
+images	purchase	2	0.50000000	2.28577797
+images	riba	2	0.50000000	0.00000000
+images	riba collections	2	0.50000000	2.18041746
+images	search	2	0.50000000	2.18041746
+images	search over	2	0.50000000	2.28577797
+including	information	2	0.50000000	1.82819687
+including	information published	2	0.50000000	1.89273539
+including	november	2	0.50000000	1.76757224
+including	published	2	0.50000000	1.71041383
+including	riba	2	0.50000000	0.00000000
+including	safety	2	0.50000000	1.82819687
+including	safety information	2	0.50000000	1.96172826
+including	safety information published	2	0.50000000	2.03583623
+including	tower	2	0.50000000	1.65634661
+including	tower fire	2	0.50000000	1.71041383
+including fire	information	2	0.50000000	1.96172826
+including fire	information published	2	0.50000000	2.02626678
+including fire	november	2	0.50000000	1.90110364
+including fire	published	2	0.50000000	1.84394522
+including fire	riba	2	0.50000000	0.05218575
+including fire	safety	2	0.50000000	1.96172826
+including fire	safety information	2	0.50000000	2.09525965
+including fire	safety information published	2	0.50000000	2.16936762
+including fire	tower	2	0.50000000	1.78987800
+including fire	tower fire	2	0.50000000	1.84394522
+including fire safety	information	2	0.50000000	2.20289031
+including fire safety	information published	2	0.50000000	2.26742884
+including fire safety	november	2	0.50000000	2.14226569
+including fire safety	published	2	0.50000000	2.08510728
+including fire safety	riba	2	0.50000000	0.29334781
+including fire safety	tower	2	0.50000000	2.03104006
+including fire safety	tower fire	2	0.50000000	2.08510728
+incorporated	info	2	0.50000000	1.59572199
+incorporated	info riba	2	0.50000000	1.76757224
+incorporated	info riba org	2	0.50000000	1.83211076
+incorporated	org	2	0.50000000	2.05525432
+incorporated	org registered	2	0.50000000	2.14226569
+incorporated	org registered charity	2	0.50000000	2.23757587
+incorporated	rc000484	2	0.50000000	2.93072305
+incorporated	rc000484 riba	2	0.50000000	3.15386660
+incorporated	registered	2	0.50000000	2.14226569
+incorporated	registered charity	2	0.50000000	2.23757587
+incorporated	riba	2	0.50000000	0.00000000
+incorporated	riba org	2	0.50000000	1.97521161
+incorporated	riba org registered	2	0.50000000	2.05525432
+incorporated	royal	2	0.50000000	1.90110364
+incorporated	royal charter	2	0.50000000	1.97521161
+industry	membership	2	0.50000000	3.34802262
+industry	membership page	2	0.50000000	3.48155401
+industry	page	2	0.50000000	3.34802262
+industry	related	2	0.50000000	3.34802262
+industry	visit	2	0.50000000	2.94255751
+industry	work	2	0.50000000	2.78840683
+industry visit	membership	2	0.50000000	3.50217330
+industry visit	membership page	2	0.50000000	3.63570469
+industry visit	page	2	0.50000000	3.50217330
+industry visit	related	2	0.50000000	3.50217330
+industry visit	work	2	0.50000000	2.94255751
+info	london	2	0.50000000	2.03104006
+info	london w1b	2	0.50000000	2.12635024
+info	london w1b 1ad	2	0.50000000	1.94402868
+info	org	2	0.50000000	1.94402868
+info	org registered	2	0.50000000	2.03104006
+info	org registered charity	2	0.50000000	2.12635024
+info	place london	2	0.50000000	2.48302518
+info	place london w1b	2	0.50000000	2.34949379
+info	portland place london	2	0.50000000	2.63717586
+info	registered	2	0.50000000	2.03104006
+info	registered charity	2	0.50000000	2.12635024
+info	riba	2	0.50000000	0.00000000
+info	riba org	2	0.50000000	1.86398597
+info	riba org registered	2	0.50000000	1.94402868
+info	w1b	2	0.50000000	1.86398597
+info	w1b 1ad	2	0.50000000	1.72088513
+info riba	london	2	0.50000000	2.20289031
+info riba	london w1b	2	0.50000000	2.29820049
+info riba	london w1b 1ad	2	0.50000000	2.11587894
+info riba	org	2	0.50000000	2.11587894
+info riba	org registered	2	0.50000000	2.20289031
+info riba	org registered charity	2	0.50000000	2.29820049
+info riba	place london	2	0.50000000	2.65487544
+info riba	place london w1b	2	0.50000000	2.52134405
+info riba	portland place london	2	0.50000000	2.80902612
+info riba	registered	2	0.50000000	2.20289031
+info riba	registered charity	2	0.50000000	2.29820049
+info riba	w1b	2	0.50000000	2.03583623
+info riba	w1b 1ad	2	0.50000000	1.89273539
+info riba org	london	2	0.50000000	2.26742884
+info riba org	london w1b	2	0.50000000	2.36273902
+info riba org	london w1b 1ad	2	0.50000000	2.18041746
+info riba org	place london	2	0.50000000	2.71941396
+info riba org	place london w1b	2	0.50000000	2.58588257
+info riba org	portland place london	2	0.50000000	2.87356464
+info riba org	registered	2	0.50000000	2.26742884
+info riba org	registered charity	2	0.50000000	2.36273902
+info riba org	royal	2	0.50000000	2.02626678
+info riba org	royal charter	2	0.50000000	2.10037475
+info riba org	w1b	2	0.50000000	2.10037475
+info riba org	w1b 1ad	2	0.50000000	1.95727391
+information	november	2	0.50000000	1.76757224
+information	published	2	0.50000000	1.71041383
+information	safety	2	0.50000000	1.82819687
+information	tower	2	0.50000000	1.65634661
+information	tower fire	2	0.50000000	1.71041383
+information	tower fire including	2	0.50000000	1.89273539
+information published	november	2	0.50000000	1.83211076
+information published	safety	2	0.50000000	1.89273539
+information published	tower	2	0.50000000	1.72088513
+information published	tower fire	2	0.50000000	1.77495235
+information published	tower fire including	2	0.50000000	1.95727391
+insurance	riba	2	0.50000000	2.69124308
+international	riba	2	0.50000000	2.69124308
+join	riba	2	0.50000000	2.69124308
+journal	riba	2	0.50000000	2.69124308
+latest	riba	2	0.50000000	0.61180154
+latest	tower	2	0.50000000	2.34949379
+latest	tower fire	2	0.50000000	2.40356101
+latest	tower fire including	2	0.50000000	2.58588257
+latest	updates	2	0.50000000	2.89603750
+latest updates	riba	2	0.50000000	0.38865799
+latest updates	tower	2	0.50000000	2.12635024
+latest updates	tower fire	2	0.50000000	2.18041746
+latest updates	tower fire including	2	0.50000000	2.36273902
+library	license	2	0.50000000	2.87356464
+library	purchase	2	0.50000000	2.87356464
+library	riba	2	0.50000000	0.38865799
+library	riba collections	2	0.50000000	2.76820412
+library images	license	2	0.50000000	2.87356464
+library images	purchase	2	0.50000000	2.87356464
+library images	riba	2	0.50000000	0.38865799
+library images	riba collections	2	0.50000000	2.76820412
+license	purchase	2	0.50000000	2.97892516
+local	riba	2	0.50000000	2.69124308
+location	name	2	0.50000000	2.69124308
+location	practices	2	0.50000000	2.40356101
+location	riba	2	0.50000000	0.49401851
+location	riba chartered	2	0.50000000	2.97892516
+location	riba chartered practices	2	0.50000000	3.09670819
+london	place	2	0.50000000	2.89603750
+london	portland	2	0.50000000	2.67289394
+london	portland place	2	0.50000000	3.02956889
+london	riba	2	0.50000000	0.29334781
+london	w1b	2	0.50000000	2.41052968
+london	w1b 1ad	2	0.50000000	2.26742884
+london w1b	place	2	0.50000000	2.99134768
+london w1b	portland	2	0.50000000	2.76820412
+london w1b	portland place	2	0.50000000	3.12487907
+london w1b	riba	2	0.50000000	0.38865799
+london w1b	riba org	2	0.50000000	2.50583986
+london w1b	riba org registered	2	0.50000000	2.58588257
+london w1b 1ad	org	2	0.50000000	2.40356101
+london w1b 1ad	org registered	2	0.50000000	2.49057239
+london w1b 1ad	org registered charity	2	0.50000000	2.58588257
+london w1b 1ad	place	2	0.50000000	2.80902612
+london w1b 1ad	portland	2	0.50000000	2.58588257
+london w1b 1ad	portland place	2	0.50000000	2.94255751
+london w1b 1ad	riba	2	0.50000000	0.20633643
+london w1b 1ad	riba org	2	0.50000000	2.32351830
+london w1b 1ad	riba org registered	2	0.50000000	2.40356101
+members	practices	2	0.50000000	2.99134768
+members	riba	2	0.50000000	1.08180517
+members	voice	2	0.50000000	3.81802625
+membership	page	2	0.50000000	3.21449123
+membership	related	2	0.50000000	3.21449123
+membership	related industry	2	0.50000000	3.50217330
+membership	related industry visit	2	0.50000000	3.68449486
+membership	visit	2	0.50000000	2.80902612
+membership	work	2	0.50000000	2.65487544
+membership page	related	2	0.50000000	3.34802262
+membership page	related industry	2	0.50000000	3.63570469
+membership page	related industry visit	2	0.50000000	3.81802625
+membership page	visit	2	0.50000000	2.94255751
+membership page	work	2	0.50000000	2.78840683
+midlands	riba	2	0.50000000	1.08180517
+midlands	riba east	2	0.50000000	5.76393640
+midlands	riba west	2	0.50000000	5.76393640
+midlands	west	2	0.50000000	3.81802625
+more	read	2	0.75000000	6.96790920
+name	over	2	0.50000000	2.32351830
+name	practice	2	0.50000000	2.80902612
+name	practices	2	0.50000000	2.11587894
+name	riba	2	0.50000000	0.20633643
+name	riba chartered	2	0.50000000	2.69124308
+name	riba chartered practices	2	0.50000000	2.80902612
+name	search over	2	0.50000000	2.69124308
+name location	over	2	0.50000000	2.50583986
+name location	practices	2	0.50000000	2.29820049
+name location	riba	2	0.50000000	0.38865799
+name location	riba chartered	2	0.50000000	2.87356464
+name location	riba chartered practices	2	0.50000000	2.99134768
+name location	search over	2	0.50000000	2.87356464
+nations	regions	2	0.50000000	5.58161484
+nations	regions chapters	2	0.50000000	6.27476202
+next	riba	2	0.50000000	0.89948361
+next	riba award	2	0.50000000	4.88846766
+next	riba award winner	2	0.50000000	5.58161484
+next	winner	2	0.50000000	3.78985537
+next riba	winner	2	0.50000000	4.48300255
+next riba award	winner	2	0.50000000	5.58161484
+north	riba	2	0.50000000	0.61180154
+north	venue	2	0.50000000	3.50217330
+north	venue hire	2	0.50000000	4.19532048
+north	venue hire riba	2	0.50000000	5.29393277
+north	west	2	0.50000000	3.34802262
+north east	riba	2	0.50000000	2.69124308
+north west	riba	2	0.50000000	2.69124308
+november	published	2	0.50000000	1.64978921
+november	safety	2	0.50000000	1.76757224
+november	safety information	2	0.50000000	1.90110364
+november	safety information published	2	0.50000000	1.97521161
+november	tower fire	2	0.50000000	1.64978921
+november	tower fire including	2	0.50000000	1.83211076
+now	open	2	0.50000000	7.37337431
+office	press	2	0.50000000	7.37337431
+org	registered	2	0.50000000	2.49057239
+org	registered charity	2	0.50000000	2.58588257
+org	riba	2	0.50000000	0.20633643
+org	royal	2	0.50000000	2.24941033
+org	royal charter	2	0.50000000	2.32351830
+org	w1b 1ad	2	0.50000000	2.18041746
+org registered	riba	2	0.50000000	0.29334781
+org registered	royal	2	0.50000000	2.33642171
+org registered	royal charter	2	0.50000000	2.41052968
+org registered	w1b 1ad	2	0.50000000	2.26742884
+org registered charity	riba	2	0.50000000	0.38865799
+org registered charity	royal	2	0.50000000	2.43173189
+org registered charity	royal charter	2	0.50000000	2.50583986
+org registered charity	w1b 1ad	2	0.50000000	2.36273902
+other	riba	2	0.50000000	1.59263079
+other	riba services	2	0.50000000	6.27476202
+other	services	2	0.50000000	4.66532411
+other riba	services	2	0.50000000	5.76393640
+over	practices	2	0.50000000	2.03583623
+over	riba	2	0.50000000	0.12629373
+over	riba chartered	2	0.50000000	2.61120038
+over	riba chartered practices	2	0.50000000	2.72898341
+over	riba collections	2	0.50000000	2.50583986
+over	search	2	0.50000000	2.50583986
+page	related	2	0.50000000	3.21449123
+page	related industry	2	0.50000000	3.50217330
+page	related industry visit	2	0.50000000	3.68449486
+page	visit	2	0.50000000	2.80902612
+page	work	2	0.50000000	2.65487544
+pension	riba	2	0.50000000	2.69124308
+place	portland	2	0.50000000	2.99134768
+place	visit	2	0.50000000	2.80902612
+place	w1b	2	0.50000000	2.72898341
+place	w1b 1ad	2	0.50000000	2.58588257
+place london	portland	2	0.50000000	3.12487907
+place london	w1b	2	0.50000000	2.86251480
+place london	w1b 1ad	2	0.50000000	2.71941396
+place london w1b	portland	2	0.50000000	2.99134768
+place london w1b	riba	2	0.50000000	0.61180154
+place london w1b	riba org	2	0.50000000	2.72898341
+place london w1b	riba org registered	2	0.50000000	2.80902612
+planning	project	2	0.50000000	2.49057239
+policy	privacy	2	0.50000000	6.68022713
+portland	visit	2	0.50000000	2.58588257
+portland	w1b	2	0.50000000	2.50583986
+portland	w1b 1ad	2	0.50000000	2.36273902
+portland place	visit	2	0.50000000	2.94255751
+portland place	w1b	2	0.50000000	2.86251480
+portland place	w1b 1ad	2	0.50000000	2.71941396
+portland place london	w1b	2	0.50000000	3.01666548
+portland place london	w1b 1ad	2	0.50000000	2.87356464
+practice	professional	2	0.50000000	3.21449123
+practice	professional architect	2	0.50000000	3.34802262
+practice	representative	2	0.50000000	3.50217330
+practice	student	2	0.50000000	3.34802262
+practice	work	2	0.50000000	2.65487544
+practices	riba	2	0.50000000	0.00000000
+practices	riba chartered	2	0.50000000	2.40356101
+practices	search	2	0.50000000	2.29820049
+practices	search over	2	0.50000000	2.40356101
+practices	voice	2	0.50000000	2.65487544
+professional	representative	2	0.50000000	3.50217330
+professional	student	2	0.50000000	3.34802262
+professional	voice	2	0.50000000	3.34802262
+professional architect	representative	2	0.50000000	3.63570469
+professional architect	student	2	0.50000000	3.48155401
+professional architect	voice	2	0.50000000	3.48155401
+provided	spaces	2	0.75000000	6.96790920
+published	safety	2	0.50000000	1.71041383
+published	safety information	2	0.50000000	1.84394522
+published	tower	2	0.50000000	1.53856357
+published	tower fire	2	0.50000000	1.59263079
+published	tower fire including	2	0.50000000	1.77495235
+publishing	riba	2	0.50000000	2.69124308
+rc000484	riba	2	0.50000000	1.08180517
+rc000484	royal	2	0.50000000	3.12487907
+rc000484	royal charter	2	0.50000000	3.19898704
+rc000484 riba	royal	2	0.50000000	3.34802262
+rc000484 riba	royal charter	2	0.50000000	3.42213059
+registered	riba	2	0.50000000	0.29334781
+registered	riba org	2	0.50000000	2.41052968
+registered	royal	2	0.50000000	2.33642171
+registered	royal charter	2	0.50000000	2.41052968
+registered charity	riba	2	0.50000000	0.38865799
+registered charity	riba org	2	0.50000000	2.50583986
+registered charity	royal	2	0.50000000	2.43173189
+registered charity	royal charter	2	0.50000000	2.50583986
+related	visit	2	0.50000000	2.80902612
+related	work	2	0.50000000	2.65487544
+related industry	visit	2	0.50000000	3.09670819
+related industry	work	2	0.50000000	2.94255751
+related industry visit	work	2	0.50000000	3.12487907
+representative	student	2	0.50000000	3.63570469
+riba	royal	2	0.50000000	0.05218575
+riba	royal charter	2	0.50000000	0.12629373
+riba	safety	2	0.50000000	0.00000000
+riba	safety information	2	0.50000000	0.05218575
+riba	safety information published	2	0.50000000	0.12629373
+riba	search	2	0.50000000	0.38865799
+riba	search over	2	0.50000000	0.49401851
+riba	services	2	0.50000000	1.08180517
+riba	south	2	0.50000000	0.74533293
+riba	south east	2	0.50000000	1.59263079
+riba	south south	2	0.50000000	1.99809590
+riba	south south east	2	0.50000000	2.69124308
+riba	south west	2	0.50000000	1.99809590
+riba	south west wessex	2	0.50000000	2.69124308
+riba	tower	2	0.50000000	0.00000000
+riba	tower fire	2	0.50000000	0.00000000
+riba	tower fire including	2	0.50000000	0.00000000
+riba	updates	2	0.50000000	0.29334781
+riba	venue	2	0.50000000	0.89948361
+riba	venue hire	2	0.50000000	1.59263079
+riba	visit	2	0.50000000	0.20633643
+riba	w1b	2	0.50000000	0.12629373
+riba	w1b 1ad	2	0.50000000	0.00000000
+riba	wessex	2	0.50000000	0.89948361
+riba	west	2	0.50000000	0.74533293
+riba	west midlands	2	0.50000000	2.69124308
+riba	west wessex	2	0.50000000	1.59263079
+riba	winner	2	0.50000000	0.89948361
+riba	work	2	0.50000000	0.05218575
+riba	yorkshire	2	0.50000000	2.69124308
+riba award	winner	2	0.50000000	4.88846766
+riba chartered	search	2	0.50000000	2.87356464
+riba chartered	search over	2	0.50000000	2.97892516
+riba chartered practices	search	2	0.50000000	2.99134768
+riba chartered practices	search over	2	0.50000000	3.09670819
+riba financial	services	2	0.50000000	5.76393640
+riba north	venue	2	0.50000000	3.97217693
+riba north	venue hire	2	0.50000000	4.66532411
+riba north	west	2	0.50000000	3.81802625
+riba org	royal	2	0.50000000	2.16936762
+riba org	royal charter	2	0.50000000	2.24347559
+riba org	w1b	2	0.50000000	2.24347559
+riba org	w1b 1ad	2	0.50000000	2.10037475
+riba org registered	royal	2	0.50000000	2.24941033
+riba org registered	royal charter	2	0.50000000	2.32351830
+riba org registered	w1b	2	0.50000000	2.32351830
+riba org registered	w1b 1ad	2	0.50000000	2.18041746
+riba south	south	2	0.50000000	3.63570469
+riba south	south east	2	0.50000000	4.48300255
+riba south	wessex	2	0.50000000	3.78985537
+riba south	west	2	0.50000000	3.63570469
+riba south	west wessex	2	0.50000000	4.48300255
+riba south west	wessex	2	0.50000000	5.58161484
+safety	tower	2	0.50000000	1.65634661
+safety	tower fire	2	0.50000000	1.71041383
+safety	tower fire including	2	0.50000000	1.89273539
+safety information	tower	2	0.50000000	1.78987800
+safety information	tower fire	2	0.50000000	1.84394522
+safety information	tower fire including	2	0.50000000	2.02626678
+safety information published	tower	2	0.50000000	1.86398597
+safety information published	tower fire	2	0.50000000	1.91805319
+safety information published	tower fire including	2	0.50000000	2.10037475
+south	south east	2	0.50000000	4.32885187
+south	wessex	2	0.50000000	3.63570469
+south	west	2	0.50000000	3.48155401
+south	west wessex	2	0.50000000	4.32885187
+south west	wessex	2	0.50000000	4.88846766
+student	work	2	0.50000000	2.78840683
+support	work	2	0.50000000	4.73431698
+survey	take	2	0.50000000	7.37337431
+terms	use	2	0.50000000	7.37337431
+tower	updates	2	0.50000000	2.03104006
+tower fire	updates	2	0.50000000	2.08510728
+tower fire including	updates	2	0.50000000	2.26742884
+visit	work	2	0.50000000	2.24941033
+wessex	west	2	0.50000000	3.63570469

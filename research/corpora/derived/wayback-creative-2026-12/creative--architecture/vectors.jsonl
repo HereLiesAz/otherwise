@@ -1,0 +1,300 @@
+{"term": "1ad", "context": {"info": 0.17374702, "info riba": 0.19315374, "info riba org": 0.20044195, "london": 0.23546715, "london w1b": 0.24623034, "org": 0.22564112, "org registered": 0.23546715, "org registered charity": 0.24623034, "place": 0.27142951, "place london": 0.28650896, "place london w1b": 0.27142951, "portland": 0.24623034, "portland place": 0.28650896, "portland place london": 0.3039169, "riba org": 0.21660205, "riba org registered": 0.22564112, "w1b": 0.21660205}}
+{"term": "30am", "context": {"4pm": 1.0}}
+{"term": "30pm", "context": {"7pm": 1.0}}
+{"term": "4pm", "context": {"30am": 1.0}}
+{"term": "7pm", "context": {"30pm": 1.0}}
+{"term": "about", "context": {"architecture": 0.90780969, "riba": 0.41938236}}
+{"term": "all", "context": {"events": 0.68816154, "view": 0.72555751}}
+{"term": "all events", "context": {"view": 1.0}}
+{"term": "appointments", "context": {"riba": 1.0}}
+{"term": "architect", "context": {"architecture": 0.23847062, "collective voice": 0.35117759, "find": 0.45917545, "practice": 0.33717134, "professional": 0.33717134, "representative": 0.36734662, "student": 0.35117759, "voice": 0.35117759}}
+{"term": "architects", "context": {}}
+{"term": "architecture", "context": {"about": 0.3318112, "architect": 0.19634333, "collective": 0.20787529, "collective voice": 0.20787529, "com": 0.30275298, "help": 0.37592681, "industry": 0.20787529, "industry visit": 0.22118795, "practice": 0.19634333, "practices": 0.13648217, "professional": 0.19634333, "professional architect": 0.20787529, "related": 0.19634333, "related industry": 0.22118795, "related industry visit": 0.2369335, "representative": 0.22118795, "student": 0.20787529, "voice": 0.20787529, "work": 0.14801412}}
+{"term": "area", "context": {"chartered": 0.33223548, "chartered practices": 0.34488068, "expertise": 0.34488068, "location": 0.34488068, "name": 0.31035353, "name location": 0.33223548, "practices": 0.27582639, "riba": 0.04664612, "riba chartered": 0.34488068, "riba chartered practices": 0.35901681}}
+{"term": "around", "context": {}}
+{"term": "available", "context": {"collections": 0.27621312, "download": 0.29920719, "download purchase": 0.31270348, "image": 0.28713434, "image library": 0.29920719, "image library images": 0.29920719, "images": 0.21978218, "library": 0.28713434, "library images": 0.28713434, "license": 0.29920719, "purchase": 0.29920719, "riba": 0.0144715, "riba collections": 0.28713434}}
+{"term": "award", "context": {"next": 0.53803215, "next riba": 0.62692535, "riba": 0.16735417, "winner": 0.53803215}}
+{"term": "award winner", "context": {"next": 0.63766105, "next riba": 0.73625411, "riba": 0.22653537}}
+{"term": "awards", "context": {"enter": 0.9580617, "riba": 0.28656199}}
+{"term": "best", "context": {}}
+{"term": "bistro", "context": {"caf": 0.6529945, "riba": 0.18632227, "riba caf": 0.73408596}}
+{"term": "bookshop", "context": {"riba": 1.0}}
+{"term": "bookshops", "context": {"riba": 1.0}}
+{"term": "buildings", "context": {}}
+{"term": "caf", "context": {"bistro": 0.94149257, "riba": 0.33703373}}
+{"term": "campaigns", "context": {"policy": 1.0}}
+{"term": "chapters", "context": {"nations": 0.52469473, "nations regions": 0.6360586, "regions": 0.56579582}}
+{"term": "charity", "context": {"charter": 0.31395726, "incorporated": 0.25725965, "info": 0.24277317, "info riba": 0.26515565, "info riba org": 0.27356141, "org": 0.30262454, "org registered": 0.31395726, "registered": 0.31395726, "riba": 0.01644901, "riba org": 0.29219945, "riba org registered": 0.30262454, "royal": 0.28254732, "royal charter": 0.29219945}}
+{"term": "charter", "context": {"charity": 0.28033792, "incorporated": 0.24913956, "org registered": 0.29976585, "org registered charity": 0.31085016, "rc000484": 0.39146125, "rc000484 riba": 0.41741223, "registered": 0.29976585, "registered charity": 0.31085016, "riba": 0.03411554, "riba org registered": 0.28964667, "royal": 0.27171937}}
+{"term": "chartered", "context": {"area": 0.34033065, "expertise": 0.35328396, "location": 0.35328396, "name": 0.31791554, "name location": 0.34033065, "over": 0.30807487, "practices": 0.28254711, "riba": 0.04778269, "search": 0.34033065, "search over": 0.35328396}}
+{"term": "chartered practices", "context": {"area": 0.35451984, "expertise": 0.36751846, "location": 0.36751846, "name": 0.33202631, "name location": 0.35451984, "over": 0.32215121, "riba": 0.06094847, "search": 0.35451984, "search over": 0.36751846}}
+{"term": "collections", "context": {"available": 0.27947946, "discover": 0.36912395, "discover over": 0.39026251, "image": 0.30989826, "image library": 0.32211388, "image library images": 0.32211388, "images": 0.24174963, "library": 0.30989826, "library images": 0.30989826, "over": 0.27947946, "riba": 0.03401107}}
+{"term": "collective", "context": {"architecture": 0.30223655, "members": 0.47940517, "practices": 0.33335575, "professional": 0.42038982, "professional architect": 0.4371565, "riba": 0.0935867, "voice": 0.4371565}}
+{"term": "collective voice", "context": {"architect": 0.42344503, "architecture": 0.30443308, "members": 0.48288928, "practices": 0.33577844, "professional": 0.42344503, "professional architect": 0.44033357, "riba": 0.09426684}}
+{"term": "com", "context": {"architecture": 0.37538528, "ribaj": 0.65539526, "ribapix": 0.65539526}}
+{"term": "commercial", "context": {"design": 0.28697344, "design house": 0.32885503, "design house extension": 0.34768752, "extension": 0.27609046, "grand": 0.27609046, "grand design": 0.31293239, "grand design house": 0.34768752, "house": 0.28697344, "house extension": 0.31293239, "planning": 0.25725798, "project": 0.26624562}}
+{"term": "commercial project", "context": {"design": 0.29834211, "design house": 0.34043872, "design house extension": 0.35936789, "extension": 0.28740327, "grand": 0.28740327, "grand design": 0.32443433, "grand design house": 0.35936789, "house": 0.29834211, "house extension": 0.32443433, "planning": 0.2684741}}
+{"term": "construction", "context": {}}
+{"term": "contact", "context": {"riba": 0.42999046, "visit": 0.90283343}}
+{"term": "contracts", "context": {"riba": 1.0}}
+{"term": "cookie", "context": {"statement": 1.0}}
+{"term": "cookie statement", "context": {}}
+{"term": "created", "context": {}}
+{"term": "day", "context": {}}
+{"term": "design", "context": {"commercial": 0.32886036, "commercial project": 0.34014217, "extension": 0.34014217, "grand": 0.34014217, "house": 0.43466106, "house extension": 0.38236157, "planning": 0.31856087, "project": 0.32886036}}
+{"term": "design house", "context": {"commercial": 0.40394906, "commercial project": 0.41604197, "extension": 0.41604197, "grand": 0.41604197, "planning": 0.39290909, "project": 0.40394906}}
+{"term": "design house extension", "context": {"commercial": 0.44438594, "commercial project": 0.45696882, "grand": 0.45696882, "planning": 0.43289867, "project": 0.44438594}}
+{"term": "detailed", "context": {}}
+{"term": "develop", "context": {}}
+{"term": "discover", "context": {"collections": 0.45578422, "images": 0.38528083, "over": 0.4318686, "riba": 0.1287709, "riba collections": 0.46942891, "search": 0.46942891}}
+{"term": "discover over", "context": {"collections": 0.50334924, "images": 0.42970556, "riba": 0.1617704, "riba collections": 0.51760169, "search": 0.51760169}}
+{"term": "diversity", "context": {"equality": 0.70710678, "inclusion": 0.70710678}}
+{"term": "diversity inclusion", "context": {"equality": 1.0}}
+{"term": "download", "context": {"available": 0.30706991, "image": 0.33792322, "image library": 0.35031333, "image library images": 0.35031333, "images": 0.26880114, "library": 0.33792322, "library images": 0.33792322, "license": 0.35031333, "purchase": 0.35031333}}
+{"term": "download purchase", "context": {"available": 0.32891796, "image": 0.3605401, "image library": 0.37323896, "image library images": 0.37323896, "images": 0.28969556, "library": 0.3605401, "library images": 0.3605401, "license": 0.37323896}}
+{"term": "east", "context": {"midlands": 0.35046637, "north": 0.30575998, "riba": 0.0581941, "riba north": 0.35046637, "riba south": 0.33312408, "riba south south": 0.50355489, "south": 0.31846138, "south south": 0.43762325}}
+{"term": "east midlands", "context": {"riba": 1.0}}
+{"term": "england", "context": {"london": 1.0}}
+{"term": "england london", "context": {}}
+{"term": "enhance", "context": {}}
+{"term": "enter", "context": {"awards": 1.0}}
+{"term": "equality", "context": {"diversity": 0.56579582, "diversity inclusion": 0.6360586, "inclusion": 0.52469473}}
+{"term": "equality diversity", "context": {"inclusion": 1.0}}
+{"term": "equality diversity inclusion", "context": {}}
+{"term": "events", "context": {"all": 0.47615263, "featured": 0.53849642, "view": 0.43968385, "view all": 0.53849642}}
+{"term": "expertise", "context": {"area": 0.33403697, "chartered": 0.33403697, "chartered practices": 0.34628459, "location": 0.34628459, "name": 0.31284304, "name location": 0.33403697, "practices": 0.27940149, "riba chartered": 0.34628459, "riba chartered practices": 0.35997625}}
+{"term": "extension", "context": {"commercial": 0.289382, "commercial project": 0.29970079, "design": 0.31110769, "design house": 0.35500555, "grand": 0.29970079, "grand design": 0.33831636, "grand design house": 0.37474467, "house": 0.31110769, "planning": 0.27996167, "project": 0.289382}}
+{"term": "featured", "context": {"events": 1.0}}
+{"term": "featured events", "context": {}}
+{"term": "february", "context": {}}
+{"term": "financial", "context": {"riba": 0.36660588, "services": 0.93037634}}
+{"term": "financial services", "context": {"riba": 1.0}}
+{"term": "find", "context": {"architect": 0.56115464, "out": 0.82771098}}
+{"term": "find out", "context": {}}
+{"term": "fire", "context": {"fire including": 0.20794592, "fire safety": 0.22633799, "fire safety information": 0.24757009, "grenfell": 0.17049087, "grenfell tower": 0.19172296, "grenfell tower fire": 0.19959573, "including": 0.20794592, "including fire": 0.22633799, "including fire safety": 0.25955468, "information": 0.20794592, "information published": 0.2168352, "latest updates": 0.27268232, "november": 0.19959573, "published": 0.19172296, "safety": 0.20794592, "safety information": 0.22633799, "safety information published": 0.23654533, "tower": 0.18427596, "tower fire": 0.19172296, "tower fire including": 0.2168352, "updates": 0.25955468}}
+{"term": "fire including", "context": {"fire": 0.20710593, "fire safety": 0.26910906, "fire safety information": 0.29025538, "grenfell": 0.21348753, "grenfell tower": 0.23463385, "information": 0.25079128, "information published": 0.25964465, "latest updates": 0.31526618, "november": 0.24247482, "published": 0.23463385, "safety": 0.25079128, "safety information": 0.26910906, "safety information published": 0.27927516, "tower": 0.22721693, "updates": 0.30219157}}
+{"term": "fire including fire", "context": {"grenfell": 0.2436945, "grenfell tower": 0.26499141, "information": 0.2812639, "information published": 0.29018031, "latest updates": 0.34619793, "november": 0.27288822, "published": 0.26499141, "riba": 0.01744829, "safety": 0.2812639, "safety information": 0.29971212, "safety information published": 0.30995062, "tower": 0.25752168, "updates": 0.33303022}}
+{"term": "fire safety", "context": {"fire": 0.24242577, "fire including": 0.28940599, "grenfell": 0.24928869, "grenfell tower": 0.27202992, "grenfell tower fire": 0.28046228, "including": 0.28940599, "information": 0.28940599, "information published": 0.2989271, "november": 0.28046228, "published": 0.27202992, "riba": 0.00769876, "tower": 0.2640536, "tower fire": 0.27202992, "tower fire including": 0.2989271}}
+{"term": "fire safety information", "context": {"fire": 0.26918513, "fire including": 0.31687725, "grenfell": 0.27615204, "grenfell tower": 0.29923788, "grenfell tower fire": 0.30779801, "including": 0.31687725, "november": 0.30779801, "published": 0.29923788, "riba": 0.03090126, "tower": 0.29114069, "tower fire": 0.29923788, "tower fire including": 0.32654263}}
+{"term": "get", "context": {}}
+{"term": "gold", "context": {"through": 1.0}}
+{"term": "grand", "context": {"commercial": 0.289382, "commercial project": 0.29970079, "design": 0.31110769, "design house": 0.35500555, "design house extension": 0.37474467, "extension": 0.29970079, "house": 0.31110769, "house extension": 0.33831636, "planning": 0.27996167, "project": 0.289382}}
+{"term": "grand design", "context": {"commercial": 0.36445159, "commercial project": 0.37591723, "extension": 0.37591723, "house": 0.3885919, "house extension": 0.41882457, "planning": 0.35398428, "project": 0.36445159}}
+{"term": "grand design house", "context": {"commercial": 0.44438594, "commercial project": 0.45696882, "extension": 0.45696882, "planning": 0.43289867, "project": 0.44438594}}
+{"term": "grenfell", "context": {"fire": 0.1634638, "fire including": 0.20551846, "fire including fire": 0.2329391, "fire safety": 0.22315248, "fire safety information": 0.24350945, "including": 0.20551846, "including fire": 0.22315248, "including fire safety": 0.25500008, "information": 0.20551846, "information published": 0.21404135, "latest": 0.29705475, "latest updates": 0.26758665, "published": 0.18996416, "safety": 0.20551846, "safety information": 0.22315248, "safety information published": 0.2329391, "tower": 0.1828241, "tower fire": 0.18996416, "tower fire including": 0.21404135, "updates": 0.25500008}}
+{"term": "grenfell tower", "context": {"fire": 0.17954595, "fire including": 0.22062261, "fire including fire": 0.24740557, "fire safety": 0.23784654, "fire safety information": 0.2577301, "including": 0.22062261, "including fire": 0.23784654, "including fire safety": 0.26895352, "information": 0.22062261, "information published": 0.2289473, "latest": 0.31003018, "latest updates": 0.28124737, "published": 0.20543003, "safety": 0.22062261, "safety information": 0.23784654, "safety information published": 0.24740557, "updates": 0.26895352}}
+{"term": "grenfell tower fire", "context": {"fire": 0.18759135, "fire safety": 0.24610175, "fire safety information": 0.26605687, "including": 0.22881584, "including fire": 0.24610175, "including fire safety": 0.27732067, "information": 0.22881584, "information published": 0.23717048, "latest": 0.31854516, "latest updates": 0.28965877, "november": 0.22096786, "published": 0.21356859, "safety": 0.22881584, "safety information": 0.24610175, "safety information published": 0.25569518, "updates": 0.27732067}}
+{"term": "help", "context": {"architecture": 1.0}}
+{"term": "hire", "context": {"north": 0.53306196, "riba": 0.17801507, "riba north": 0.59717768, "venue": 0.57230622}}
+{"term": "hire riba", "context": {"north": 0.68535481, "venue": 0.7282093}}
+{"term": "hire riba north", "context": {"venue": 1.0}}
+{"term": "history", "context": {}}
+{"term": "home", "context": {}}
+{"term": "house", "context": {"commercial": 0.32886036, "commercial project": 0.34014217, "design": 0.43466106, "extension": 0.34014217, "grand": 0.34014217, "grand design": 0.38236157, "planning": 0.31856087, "project": 0.32886036}}
+{"term": "house extension", "context": {"commercial": 0.36445159, "commercial project": 0.37591723, "design": 0.3885919, "grand": 0.37591723, "grand design": 0.41882457, "planning": 0.35398428, "project": 0.36445159}}
+{"term": "image", "context": {"available": 0.30663945, "collections": 0.32708184, "download": 0.3516379, "download purchase": 0.366051, "images": 0.26681753, "library": 0.33874494, "library images": 0.33874494, "purchase": 0.3516379, "riba": 0.04756005, "riba collections": 0.33874494}}
+{"term": "image library", "context": {"available": 0.32519585, "collections": 0.34600057, "download": 0.37099186, "download purchase": 0.38566042, "images": 0.28466812, "license": 0.37099186, "purchase": 0.37099186, "riba": 0.06152449, "riba collections": 0.35787039}}
+{"term": "image library images", "context": {"available": 0.32519585, "collections": 0.34600057, "download": 0.37099186, "download purchase": 0.38566042, "images": 0.28466812, "license": 0.37099186, "purchase": 0.37099186, "riba": 0.06152449, "riba collections": 0.35787039}}
+{"term": "images", "context": {"available": 0.20434609, "collections": 0.22214374, "discover": 0.28672041, "discover over": 0.30614463, "download": 0.24352285, "download purchase": 0.25607125, "image": 0.23229792, "image library": 0.24352285, "image library images": 0.24352285, "library": 0.23229792, "library images": 0.23229792, "license": 0.24352285, "over": 0.20434609, "purchase": 0.24352285, "riba collections": 0.23229792, "search": 0.23229792, "search over": 0.24352285}}
+{"term": "improve", "context": {}}
+{"term": "including", "context": {"fire": 0.21555595, "fire safety": 0.28008884, "fire safety information": 0.30209795, "grenfell": 0.22219792, "grenfell tower": 0.24420703, "grenfell tower fire": 0.25236791, "information": 0.26102369, "information published": 0.27023828, "november": 0.25236791, "published": 0.24420703, "safety": 0.26102369, "safety information": 0.28008884, "safety information published": 0.29066972, "tower": 0.2364875, "tower fire": 0.24420703}}
+{"term": "including fire", "context": {"fire": 0.23946778, "grenfell": 0.24624695, "grenfell tower": 0.26871071, "grenfell tower fire": 0.27704018, "information": 0.28587476, "information published": 0.2952797, "november": 0.27704018, "published": 0.26871071, "riba": 0.00760482, "safety": 0.28587476, "safety information": 0.30533375, "safety information published": 0.31613321, "tower": 0.26083171, "tower fire": 0.26871071}}
+{"term": "including fire safety", "context": {"fire": 0.28504193, "grenfell": 0.2920786, "grenfell tower": 0.3153956, "grenfell tower fire": 0.32404144, "information": 0.33321159, "information published": 0.34297375, "november": 0.32404144, "published": 0.3153956, "riba": 0.04437211, "tower": 0.30721733, "tower fire": 0.3153956}}
+{"term": "inclusion", "context": {"diversity": 0.56579582, "equality": 0.52469473, "equality diversity": 0.6360586}}
+{"term": "incorporated", "context": {"charity": 0.22790859, "charter": 0.24718403, "info": 0.18412141, "info riba": 0.20395025, "info riba org": 0.21139699, "org": 0.23714427, "org registered": 0.24718403, "org registered charity": 0.25818134, "rc000484": 0.3381597, "rc000484 riba": 0.36390699, "registered": 0.24718403, "registered charity": 0.25818134, "riba org": 0.22790859, "riba org registered": 0.23714427, "royal": 0.21935769, "royal charter": 0.22790859}}
+{"term": "industry", "context": {"architecture": 0.29194645, "membership": 0.40607702, "membership page": 0.42227285, "page": 0.40607702, "related": 0.40607702, "visit": 0.35689872, "work": 0.33820199}}
+{"term": "industry visit", "context": {"architecture": 0.31711027, "membership": 0.43361685, "membership page": 0.45014986, "page": 0.43361685, "related": 0.43361685, "work": 0.36432878}}
+{"term": "info", "context": {"1ad": 0.17859425, "charity": 0.21636882, "incorporated": 0.18522912, "london": 0.23576022, "london w1b": 0.24682369, "london w1b 1ad": 0.22566006, "org": 0.22566006, "org registered": 0.23576022, "org registered charity": 0.24682369, "place london": 0.288226, "place london w1b": 0.27272587, "portland place london": 0.30611959, "registered": 0.23576022, "registered charity": 0.24682369, "riba org": 0.21636882, "riba org registered": 0.22566006, "w1b": 0.21636882, "w1b 1ad": 0.19975788}}
+{"term": "info riba", "context": {"1ad": 0.19295639, "charity": 0.22966817, "incorporated": 0.19940459, "london": 0.24851399, "london w1b": 0.25926619, "london w1b 1ad": 0.238698, "org": 0.238698, "org registered": 0.24851399, "org registered charity": 0.25926619, "place london": 0.29950365, "place london w1b": 0.28443961, "portland place london": 0.3168938, "registered": 0.24851399, "registered charity": 0.25926619, "w1b": 0.22966817, "w1b 1ad": 0.21352458}}
+{"term": "info riba org", "context": {"1ad": 0.20330746, "charity": 0.24058215, "incorporated": 0.20985453, "london": 0.25971694, "london w1b": 0.27063401, "london w1b 1ad": 0.24975044, "place london": 0.31148844, "place london w1b": 0.29619342, "portland place london": 0.32914524, "registered": 0.25971694, "registered charity": 0.27063401, "royal": 0.23209364, "royal charter": 0.24058215, "w1b": 0.24058215, "w1b 1ad": 0.22419102}}
+{"term": "information", "context": {"fire": 0.20782391, "fire including": 0.25166071, "fire including fire": 0.28024334, "fire safety": 0.27004199, "grenfell": 0.21422763, "grenfell tower": 0.23544727, "grenfell tower fire": 0.24331542, "including": 0.25166071, "including fire": 0.27004199, "including fire safety": 0.30323919, "november": 0.24331542, "published": 0.23544727, "safety": 0.25166071, "tower": 0.22800464, "tower fire": 0.23544727, "tower fire including": 0.26054477}}
+{"term": "information published", "context": {"fire": 0.21538528, "fire including": 0.25895451, "fire including fire": 0.28736268, "fire safety": 0.2772236, "grenfell": 0.22174991, "grenfell tower": 0.24284003, "grenfell tower fire": 0.25066016, "including": 0.25895451, "including fire": 0.2772236, "including fire safety": 0.31021818, "november": 0.25066016, "safety": 0.25895451, "tower": 0.23544282, "tower fire": 0.24284003, "tower fire including": 0.26778435}}
+{"term": "insurance", "context": {"riba": 1.0}}
+{"term": "international", "context": {"riba": 1.0}}
+{"term": "january", "context": {}}
+{"term": "join", "context": {"riba": 1.0}}
+{"term": "journal", "context": {"riba": 1.0}}
+{"term": "journey", "context": {}}
+{"term": "latest", "context": {"grenfell": 0.34051719, "grenfell tower": 0.36385262, "grenfell tower fire": 0.3725053, "riba": 0.09261491, "tower": 0.35566789, "tower fire": 0.36385262, "tower fire including": 0.39145258, "updates": 0.43840403}}
+{"term": "latest updates", "context": {"fire": 0.29725708, "fire including": 0.3450726, "fire including fire": 0.37624945, "grenfell": 0.30424201, "grenfell tower": 0.32738759, "grenfell tower fire": 0.33596987, "riba": 0.05835662, "tower": 0.31926945, "tower fire": 0.32738759, "tower fire including": 0.354763}}
+{"term": "lead", "context": {}}
+{"term": "learn", "context": {}}
+{"term": "library", "context": {"available": 0.30528378, "collections": 0.3256358, "download": 0.35008329, "download purchase": 0.36443267, "image": 0.33724733, "images": 0.26563792, "license": 0.35008329, "purchase": 0.35008329, "riba": 0.04734979, "riba collections": 0.33724733}}
+{"term": "library images", "context": {"available": 0.30528378, "collections": 0.3256358, "download": 0.35008329, "download purchase": 0.36443267, "image": 0.33724733, "images": 0.26563792, "license": 0.35008329, "purchase": 0.35008329, "riba": 0.04734979, "riba collections": 0.33724733}}
+{"term": "license", "context": {"available": 0.30427975, "download": 0.34713024, "download purchase": 0.36085534, "image library": 0.34713024, "image library images": 0.34713024, "images": 0.26635871, "library": 0.33485272, "library images": 0.33485272, "purchase": 0.34713024}}
+{"term": "like", "context": {}}
+{"term": "list", "context": {}}
+{"term": "local", "context": {"riba": 1.0}}
+{"term": "local riba", "context": {}}
+{"term": "location", "context": {"area": 0.3537374, "chartered": 0.3537374, "chartered practices": 0.36670733, "expertise": 0.36670733, "name": 0.33129351, "practices": 0.29587969, "riba": 0.06081395, "riba chartered": 0.36670733, "riba chartered practices": 0.38120649}}
+{"term": "london", "context": {"1ad": 0.2346378, "england": 0.55989226, "info": 0.22855359, "info riba": 0.24789196, "info riba org": 0.2551545, "place": 0.32589203, "portland": 0.30078162, "portland place": 0.34091836, "riba": 0.03301052, "w1b": 0.27125768, "w1b 1ad": 0.2551545}}
+{"term": "london w1b", "context": {"1ad": 0.28235576, "info": 0.27535426, "info riba": 0.29760822, "info riba org": 0.30596571, "place": 0.38736814, "portland": 0.3584719, "portland place": 0.40465995, "riba": 0.05032973, "riba org": 0.32449673, "riba org registered": 0.33486195}}
+{"term": "london w1b 1ad", "context": {"info": 0.23905493, "info riba": 0.26018716, "info riba org": 0.26812338, "org": 0.29556309, "org registered": 0.30626277, "org registered charity": 0.31798295, "place": 0.34542266, "portland": 0.31798295, "portland place": 0.36184285, "riba": 0.02537295, "riba org": 0.28572033, "riba org registered": 0.29556309}}
+{"term": "make", "context": {}}
+{"term": "members", "context": {"collective": 0.52028858, "collective voice": 0.52028858, "practices": 0.40763576, "riba": 0.14741933, "voice": 0.52028858}}
+{"term": "membership", "context": {"industry": 0.36331485, "industry visit": 0.38004271, "page": 0.34882453, "related": 0.34882453, "related industry": 0.38004271, "related industry visit": 0.39982756, "visit": 0.30482498, "work": 0.28809712}}
+{"term": "membership page", "context": {"industry": 0.38736969, "industry visit": 0.40452103, "related": 0.37251253, "related industry": 0.40452103, "related industry visit": 0.42480675, "visit": 0.32739909, "work": 0.31024775}}
+{"term": "midlands", "context": {"east": 0.37650032, "riba": 0.11054433, "riba east": 0.58898818, "riba west": 0.58898818, "west": 0.39014524}}
+{"term": "model", "context": {}}
+{"term": "more", "context": {"read": 1.0}}
+{"term": "name", "context": {"area": 0.29802226, "chartered": 0.29802226, "chartered practices": 0.31016503, "expertise": 0.31016503, "location": 0.31016503, "over": 0.26778485, "practice": 0.32373949, "practices": 0.24385447, "riba": 0.02378022, "riba chartered": 0.31016503, "riba chartered practices": 0.32373949, "search over": 0.31016503}}
+{"term": "name location", "context": {"area": 0.333215, "chartered": 0.333215, "chartered practices": 0.34589749, "expertise": 0.34589749, "over": 0.30163362, "practices": 0.2766396, "riba": 0.04678364, "riba chartered": 0.34589749, "riba chartered practices": 0.3600753, "search over": 0.34589749}}
+{"term": "nations", "context": {"chapters": 0.52469473, "regions": 0.56579582, "regions chapters": 0.6360586}}
+{"term": "nations regions", "context": {"chapters": 1.0}}
+{"term": "nations regions chapters", "context": {}}
+{"term": "new", "context": {}}
+{"term": "next", "context": {"award": 0.40384143, "award winner": 0.4315337, "riba": 0.08658427, "riba award": 0.47056376, "riba award winner": 0.53728609, "winner": 0.36481137}}
+{"term": "next riba", "context": {"award": 0.58102676, "award winner": 0.61521968, "winner": 0.53283455}}
+{"term": "next riba award", "context": {"winner": 1.0}}
+{"term": "north", "context": {"east": 0.29814329, "hire": 0.36243253, "hire riba": 0.42672176, "riba": 0.05674445, "venue": 0.32482574, "venue hire": 0.38911497, "venue hire riba": 0.491011, "west": 0.3105283}}
+{"term": "north east", "context": {"riba": 1.0}}
+{"term": "north west", "context": {"riba": 1.0}}
+{"term": "november", "context": {"fire": 0.19172762, "fire including": 0.23386108, "fire including fire": 0.26133309, "fire safety": 0.25152813, "fire safety information": 0.27192325, "grenfell tower fire": 0.22584006, "including": 0.23386108, "including fire": 0.25152813, "including fire safety": 0.28343541, "information": 0.23386108, "information published": 0.24239994, "published": 0.21827763, "safety": 0.23386108, "safety information": 0.25152813, "safety information published": 0.26133309, "tower fire": 0.21827763, "tower fire including": 0.24239994}}
+{"term": "now", "context": {"open": 1.0}}
+{"term": "now open", "context": {}}
+{"term": "office", "context": {"press": 1.0}}
+{"term": "one", "context": {}}
+{"term": "open", "context": {"now": 1.0}}
+{"term": "opportunity", "context": {}}
+{"term": "org", "context": {"1ad": 0.26750019, "charity": 0.31106695, "incorporated": 0.27515242, "info": 0.2602618, "info riba": 0.2832687, "london w1b 1ad": 0.32178287, "registered": 0.33343174, "registered charity": 0.34619163, "riba": 0.02762382, "royal": 0.30114555, "royal charter": 0.31106695, "w1b 1ad": 0.29190896}}
+{"term": "org registered", "context": {"1ad": 0.28622479, "charity": 0.33089585, "charter": 0.35382754, "incorporated": 0.29407098, "info": 0.27880293, "info riba": 0.30239299, "london w1b 1ad": 0.3418834, "riba": 0.04026815, "royal": 0.32072298, "royal charter": 0.33089585, "w1b 1ad": 0.31125226}}
+{"term": "org registered charity", "context": {"1ad": 0.30436213, "charter": 0.37310639, "incorporated": 0.31234081, "info": 0.29681494, "info riba": 0.32080333, "london w1b 1ad": 0.36096056, "riba": 0.05425235, "royal": 0.33944284, "royal charter": 0.34978749, "w1b 1ad": 0.32981219}}
+{"term": "other", "context": {"riba": 0.19958726, "riba services": 0.78634832, "services": 0.58465481}}
+{"term": "other riba", "context": {"services": 1.0}}
+{"term": "other riba services", "context": {}}
+{"term": "out", "context": {"find": 1.0}}
+{"term": "over", "context": {"chartered": 0.29061115, "chartered practices": 0.30283019, "collections": 0.27955769, "discover": 0.34985342, "images": 0.22244345, "name": 0.26946668, "name location": 0.29061115, "practices": 0.23610316, "riba": 0.01464673, "riba chartered": 0.30283019, "riba chartered practices": 0.3164899, "riba collections": 0.29061115, "search": 0.29061115}}
+{"term": "pablo", "context": {}}
+{"term": "page", "context": {"industry": 0.36331485, "industry visit": 0.38004271, "membership": 0.34882453, "related": 0.34882453, "related industry": 0.38004271, "related industry visit": 0.39982756, "visit": 0.30482498, "work": 0.28809712}}
+{"term": "pension", "context": {"riba": 1.0}}
+{"term": "people", "context": {}}
+{"term": "place", "context": {"1ad": 0.30531201, "london": 0.36786877, "london w1b": 0.37997553, "london w1b 1ad": 0.35681616, "portland": 0.37997553, "visit": 0.35681616, "w1b": 0.34664874, "w1b 1ad": 0.32847138}}
+{"term": "place london", "context": {"1ad": 0.35048631, "info": 0.3430172, "info riba": 0.36675743, "info riba org": 0.37567309, "portland": 0.43168602, "w1b": 0.39544174, "w1b 1ad": 0.37567309}}
+{"term": "place london w1b", "context": {"1ad": 0.34336014, "info": 0.33563638, "info riba": 0.36018601, "info riba org": 0.36940565, "portland": 0.42732827, "riba": 0.08739877, "riba org": 0.38984828, "riba org registered": 0.40128277}}
+{"term": "planning", "context": {"commercial": 0.25504079, "commercial project": 0.26480079, "design": 0.27558997, "design house": 0.3171106, "design house extension": 0.33578078, "extension": 0.26480079, "grand": 0.26480079, "grand design": 0.30132519, "grand design house": 0.33578078, "house": 0.27558997, "house extension": 0.30132519, "project": 0.25504079}}
+{"term": "policy", "context": {"campaigns": 0.70710678, "privacy": 0.70710678}}
+{"term": "portland", "context": {"1ad": 0.25615112, "london": 0.31400628, "london w1b": 0.32520313, "london w1b 1ad": 0.30378436, "place": 0.35141759, "place london": 0.3671046, "place london w1b": 0.35141759, "visit": 0.30378436, "w1b": 0.2943811, "w1b 1ad": 0.27756989}}
+{"term": "portland place", "context": {"1ad": 0.33231684, "london": 0.39682305, "london w1b": 0.4093071, "london w1b 1ad": 0.38542601, "visit": 0.38542601, "w1b": 0.37494175, "w1b 1ad": 0.35619792}}
+{"term": "portland place london", "context": {"1ad": 0.38965431, "info": 0.38182613, "info riba": 0.40670764, "info riba org": 0.41605191, "w1b": 0.43677091, "w1b 1ad": 0.41605191}}
+{"term": "practice", "context": {"architect": 0.37005062, "architecture": 0.26172509, "name": 0.32337368, "professional": 0.37005062, "professional architect": 0.38542269, "representative": 0.40316844, "student": 0.38542269, "work": 0.30562793}}
+{"term": "practice name", "context": {}}
+{"term": "practices", "context": {"architecture": 0.17096455, "area": 0.24862097, "chartered": 0.24862097, "collective": 0.28720632, "collective voice": 0.28720632, "expertise": 0.26001894, "location": 0.26001894, "members": 0.32360612, "name": 0.22889729, "name location": 0.24862097, "over": 0.22023822, "riba chartered": 0.26001894, "search": 0.24862097, "search over": 0.26001894, "voice": 0.28720632}}
+{"term": "press", "context": {"office": 1.0}}
+{"term": "press office", "context": {}}
+{"term": "privacy", "context": {"policy": 1.0}}
+{"term": "privacy policy", "context": {}}
+{"term": "professional", "context": {"architect": 0.35297027, "architecture": 0.24964469, "collective": 0.36763281, "collective voice": 0.36763281, "practice": 0.35297027, "representative": 0.38455947, "student": 0.36763281, "voice": 0.36763281}}
+{"term": "professional architect", "context": {"architecture": 0.27131786, "collective": 0.39243555, "collective voice": 0.39243555, "practice": 0.37738409, "representative": 0.40981119, "student": 0.39243555, "voice": 0.39243555}}
+{"term": "project", "context": {"commercial": 0.26624562, "design": 0.28697344, "design house": 0.32885503, "design house extension": 0.34768752, "extension": 0.27609046, "grand": 0.27609046, "grand design": 0.31293239, "grand design house": 0.34768752, "house": 0.28697344, "house extension": 0.31293239, "planning": 0.25725798}}
+{"term": "projects", "context": {}}
+{"term": "provided", "context": {"spaces": 1.0}}
+{"term": "published", "context": {"fire": 0.18948773, "fire including": 0.23283888, "fire including fire": 0.26110486, "fire safety": 0.25101653, "fire safety information": 0.27200108, "grenfell": 0.1958205, "grenfell tower": 0.21680506, "grenfell tower fire": 0.22458604, "including": 0.23283888, "including fire": 0.25101653, "including fire safety": 0.28384595, "information": 0.23283888, "november": 0.22458604, "safety": 0.23283888, "safety information": 0.25101653, "tower": 0.20944488, "tower fire": 0.21680506, "tower fire including": 0.24162452}}
+{"term": "publishing", "context": {"riba": 1.0}}
+{"term": "purchase", "context": {"available": 0.30706991, "download": 0.35031333, "image": 0.33792322, "image library": 0.35031333, "image library images": 0.35031333, "images": 0.26880114, "library": 0.33792322, "library images": 0.33792322, "license": 0.35031333}}
+{"term": "rc000484", "context": {"charter": 0.52512367, "incorporated": 0.45721131, "riba": 0.16876844, "royal": 0.48750087, "royal charter": 0.49906218}}
+{"term": "rc000484 riba", "context": {"charter": 0.53064408, "incorporated": 0.46628435, "royal": 0.4949894, "royal charter": 0.50594591}}
+{"term": "read", "context": {"more": 1.0}}
+{"term": "read more", "context": {}}
+{"term": "regions", "context": {"chapters": 0.70710678, "nations": 0.70710678}}
+{"term": "regions chapters", "context": {"nations": 1.0}}
+{"term": "registered", "context": {"charity": 0.32642706, "charter": 0.34904905, "incorporated": 0.29009952, "info": 0.27503766, "info riba": 0.29830913, "info riba org": 0.30704876, "org": 0.33726622, "riba": 0.03972432, "riba org": 0.32642706, "royal": 0.31639157, "royal charter": 0.32642706}}
+{"term": "registered charity", "context": {"charter": 0.36768352, "incorporated": 0.30780113, "info": 0.29250092, "info riba": 0.31614066, "info riba org": 0.32501858, "org": 0.35571423, "riba": 0.05346383, "riba org": 0.34470355, "royal": 0.33450925, "royal charter": 0.34470355}}
+{"term": "related", "context": {"architecture": 0.26172509, "industry": 0.38542269, "industry visit": 0.40316844, "membership": 0.37005062, "membership page": 0.38542269, "page": 0.37005062, "visit": 0.32337368, "work": 0.30562793}}
+{"term": "related industry", "context": {"architecture": 0.32382084, "membership": 0.44279288, "membership page": 0.45967576, "page": 0.44279288, "visit": 0.39152841, "work": 0.37203856}}
+{"term": "related industry visit", "context": {"architecture": 0.35711409, "membership": 0.47959887, "membership page": 0.49698023, "page": 0.47959887, "work": 0.40675548}}
+{"term": "representative", "context": {"architect": 0.41921293, "architecture": 0.30657648, "practice": 0.41921293, "professional": 0.41921293, "professional architect": 0.43519675, "student": 0.43519675}}
+{"term": "riba", "context": {"about": 0.12526376, "appointments": 0.18992918, "area": 0.02742877, "available": 0.00891293, "award": 0.09209418, "award winner": 0.11239678, "awards": 0.14101168, "bistro": 0.11239678, "bookshop": 0.18992918, "bookshops": 0.18992918, "caf": 0.14101168, "charity": 0.00891293, "charter": 0.02070244, "chartered": 0.02742877, "chartered practices": 0.03486438, "collections": 0.02070244, "collective": 0.0526004, "collective voice": 0.0526004, "contact": 0.14101168, "contracts": 0.18992918, "discover": 0.06347928, "discover over": 0.07634627, "east": 0.04317669, "east midlands": 0.18992918, "financial": 0.14101168, "financial services": 0.18992918, "fire including fire": 0.00891293, "fire safety": 0.00368291, "fire safety information": 0.01456179, "hire": 0.09209418, "image": 0.02742877, "image library": 0.03486438, "image library images": 0.03486438, "including fire": 0.00368291, "including fire safety": 0.02070244, "insurance": 0.18992918, "international": 0.18992918, "join": 0.18992918, "journal": 0.18992918, "latest": 0.04317669, "latest updates": 0.02742877, "library": 0.02742877, "library images": 0.02742877, "local": 0.18992918, "location": 0.03486438, "london": 0.02070244, "london w1b": 0.02742877, "london w1b 1ad": 0.01456179, "members": 0.07634627, "midlands": 0.07634627, "name": 0.01456179, "name location": 0.02742877, "next": 0.06347928, "north": 0.04317669, "north east": 0.18992918, "north west": 0.18992918, "org": 0.01456179, "org registered": 0.02070244, "org registered charity": 0.02742877, "other": 0.11239678, "over": 0.00891293, "pension": 0.18992918, "place london w1b": 0.04317669, "publishing": 0.18992918, "rc000484": 0.07634627, "registered": 0.02070244, "registered charity": 0.02742877, "royal": 0.00368291, "royal charter": 0.00891293, "safety information": 0.00368291, "safety information published": 0.00891293, "search": 0.02742877, "search over": 0.03486438, "services": 0.07634627, "south": 0.0526004, "south east": 0.11239678, "south south": 0.14101168, "south south east": 0.18992918, "south west": 0.14101168, "south west wessex": 0.18992918, "updates": 0.02070244, "venue": 0.06347928, "venue hire": 0.11239678, "visit": 0.01456179, "w1b": 0.00891293, "wessex": 0.06347928, "west": 0.0526004, "west midlands": 0.18992918, "west wessex": 0.11239678, "winner": 0.06347928, "work": 0.00368291, "yorkshire": 0.18992918}}
+{"term": "riba appointments", "context": {}}
+{"term": "riba award", "context": {"next": 0.70710678, "winner": 0.70710678}}
+{"term": "riba award winner", "context": {"next": 1.0}}
+{"term": "riba awards", "context": {}}
+{"term": "riba bookshop", "context": {}}
+{"term": "riba bookshops", "context": {}}
+{"term": "riba caf", "context": {"bistro": 1.0}}
+{"term": "riba chartered", "context": {"area": 0.34047269, "expertise": 0.35295627, "location": 0.35295627, "name": 0.31887042, "name location": 0.34047269, "over": 0.3093866, "practices": 0.28478457, "search": 0.34047269, "search over": 0.35295627}}
+{"term": "riba chartered practices", "context": {"area": 0.35512956, "expertise": 0.36763784, "location": 0.36763784, "name": 0.33348454, "name location": 0.35512956, "over": 0.32398195, "search": 0.35512956, "search over": 0.36763784}}
+{"term": "riba collections", "context": {"available": 0.28095397, "discover": 0.36764377, "discover over": 0.38808561, "image": 0.31037017, "image library": 0.32218315, "image library images": 0.32218315, "images": 0.24446771, "library": 0.31037017, "library images": 0.31037017, "over": 0.28095397}}
+{"term": "riba contracts", "context": {}}
+{"term": "riba east", "context": {"midlands": 1.0}}
+{"term": "riba east midlands", "context": {}}
+{"term": "riba financial", "context": {"services": 1.0}}
+{"term": "riba financial services", "context": {}}
+{"term": "riba insurance", "context": {}}
+{"term": "riba international", "context": {}}
+{"term": "riba journal", "context": {}}
+{"term": "riba library", "context": {}}
+{"term": "riba london", "context": {}}
+{"term": "riba north", "context": {"east": 0.39996906, "hire": 0.47521342, "venue": 0.43119829, "venue hire": 0.50644264, "west": 0.41446452}}
+{"term": "riba north east", "context": {}}
+{"term": "riba north west", "context": {}}
+{"term": "riba org", "context": {"1ad": 0.2352292, "charity": 0.27513886, "incorporated": 0.24223909, "info": 0.22859842, "london w1b": 0.3073151, "london w1b 1ad": 0.28495527, "place london w1b": 0.33468133, "registered": 0.2956263, "registered charity": 0.3073151, "royal": 0.26605029, "royal charter": 0.27513886, "w1b": 0.27513886, "w1b 1ad": 0.25758904}}
+{"term": "riba org registered", "context": {"1ad": 0.24866974, "charity": 0.28916965, "charter": 0.30996009, "incorporated": 0.2557833, "info": 0.24194089, "london w1b": 0.32182176, "london w1b 1ad": 0.29913123, "place london w1b": 0.34959273, "royal": 0.27994666, "royal charter": 0.28916965, "w1b": 0.28916965, "w1b 1ad": 0.27136027}}
+{"term": "riba pension", "context": {}}
+{"term": "riba publishing", "context": {}}
+{"term": "riba services", "context": {"other": 1.0}}
+{"term": "riba south", "context": {"east": 0.36265276, "south": 0.37648004, "south east": 0.4642184, "wessex": 0.39244247, "west": 0.37648004, "west wessex": 0.4642184}}
+{"term": "riba south south", "context": {"east": 1.0}}
+{"term": "riba south west", "context": {"wessex": 1.0}}
+{"term": "riba west", "context": {"midlands": 1.0}}
+{"term": "riba west midlands", "context": {}}
+{"term": "riba yorkshire", "context": {}}
+{"term": "ribaj", "context": {"com": 1.0}}
+{"term": "ribaj com", "context": {}}
+{"term": "ribapix", "context": {"com": 1.0}}
+{"term": "ribapix com", "context": {}}
+{"term": "royal", "context": {"charity": 0.24813922, "charter": 0.2672474, "incorporated": 0.21745433, "info riba org": 0.23177089, "org": 0.25729476, "org registered": 0.2672474, "org registered charity": 0.27814929, "rc000484": 0.35743368, "rc000484 riba": 0.38295756, "registered": 0.2672474, "registered charity": 0.27814929, "riba": 0.00596917, "riba org": 0.24813922, "riba org registered": 0.25729476}}
+{"term": "royal charter", "context": {"charity": 0.25850835, "incorporated": 0.22759717, "info riba org": 0.24201931, "org": 0.26773141, "org registered": 0.27775744, "org registered charity": 0.28873972, "rc000484": 0.3686088, "rc000484 riba": 0.3943209, "registered": 0.27775744, "registered charity": 0.28873972, "riba": 0.01455241, "riba org": 0.25850835, "riba org registered": 0.26773141}}
+{"term": "rsaw", "context": {}}
+{"term": "safety", "context": {"fire": 0.21870061, "fire including": 0.26483165, "fire including fire": 0.29491018, "grenfell": 0.22543947, "grenfell tower": 0.24776966, "grenfell tower fire": 0.2560496, "including": 0.26483165, "including fire": 0.28417493, "information": 0.26483165, "information published": 0.27418066, "november": 0.2560496, "published": 0.24776966, "tower": 0.23993751, "tower fire": 0.24776966, "tower fire including": 0.27418066}}
+{"term": "safety information", "context": {"fire": 0.23946778, "fire including": 0.28587476, "fire including fire": 0.31613321, "grenfell": 0.24624695, "grenfell tower": 0.26871071, "grenfell tower fire": 0.27704018, "including": 0.28587476, "including fire": 0.30533375, "november": 0.27704018, "published": 0.26871071, "riba": 0.00760482, "tower": 0.26083171, "tower fire": 0.26871071, "tower fire including": 0.2952797}}
+{"term": "safety information published", "context": {"fire": 0.25010163, "fire including": 0.2964779, "fire including fire": 0.32671633, "grenfell": 0.25687632, "grenfell tower": 0.27932521, "grenfell tower fire": 0.28764917, "including": 0.2964779, "including fire": 0.31592402, "november": 0.28764917, "riba": 0.0183921, "tower": 0.27145143, "tower fire": 0.27932521, "tower fire including": 0.30587662}}
+{"term": "search", "context": {"chartered": 0.32550198, "chartered practices": 0.3378909, "discover": 0.38556791, "discover over": 0.40700637, "images": 0.25638651, "over": 0.29465162, "practices": 0.27023614, "riba": 0.04570073, "riba chartered": 0.3378909, "riba chartered practices": 0.35174053}}
+{"term": "search over", "context": {"chartered": 0.3639434, "chartered practices": 0.37728754, "images": 0.2894989, "name": 0.34085197, "name location": 0.3639434, "practices": 0.30441639, "riba": 0.06256855, "riba chartered": 0.37728754, "riba chartered practices": 0.39220503}}
+{"term": "selection", "context": {}}
+{"term": "services", "context": {"financial": 0.47265962, "other": 0.43486531, "other riba": 0.53726942, "riba": 0.10083748, "riba financial": 0.53726942}}
+{"term": "short", "context": {}}
+{"term": "skills", "context": {}}
+{"term": "social", "context": {}}
+{"term": "some", "context": {}}
+{"term": "south", "context": {"east": 0.35730543, "riba": 0.07954292, "riba south": 0.38800725, "south east": 0.46198084, "wessex": 0.38800725, "west": 0.37155608, "west wessex": 0.46198084}}
+{"term": "south east", "context": {"riba": 0.24760417, "riba south": 0.69696638, "south": 0.67300078}}
+{"term": "south south", "context": {"east": 0.91723369, "riba": 0.39834955}}
+{"term": "south south east", "context": {"riba": 1.0}}
+{"term": "south west", "context": {"riba": 0.37835192, "wessex": 0.92566183}}
+{"term": "south west wessex", "context": {"riba": 1.0}}
+{"term": "spaces", "context": {"provided": 1.0}}
+{"term": "statement", "context": {"cookie": 1.0}}
+{"term": "student", "context": {"architect": 0.39310669, "architecture": 0.28262152, "practice": 0.39310669, "professional": 0.39310669, "professional architect": 0.40878522, "representative": 0.42688476, "work": 0.32739963}}
+{"term": "success", "context": {}}
+{"term": "support", "context": {"work": 1.0}}
+{"term": "survey", "context": {"take": 1.0}}
+{"term": "take", "context": {"survey": 1.0}}
+{"term": "terms", "context": {"use": 1.0}}
+{"term": "through", "context": {"gold": 1.0}}
+{"term": "time", "context": {}}
+{"term": "tower", "context": {"fire": 0.17471269, "fire including": 0.21629891, "fire including fire": 0.24341411, "fire safety": 0.2337365, "fire safety information": 0.25386673, "grenfell": 0.18078765, "including": 0.21629891, "including fire": 0.2337365, "including fire safety": 0.26522936, "information": 0.21629891, "information published": 0.22472687, "latest": 0.30681558, "latest updates": 0.27767572, "published": 0.20091787, "safety": 0.21629891, "safety information": 0.2337365, "safety information published": 0.24341411, "updates": 0.26522936}}
+{"term": "tower fire", "context": {"fire": 0.18231739, "fire safety": 0.2415179, "fire safety information": 0.26170839, "grenfell": 0.18841053, "including": 0.22402811, "including fire": 0.2415179, "including fire safety": 0.27310504, "information": 0.22402811, "information published": 0.23248129, "latest": 0.31481576, "latest updates": 0.28558866, "november": 0.21608756, "published": 0.20860102, "safety": 0.22402811, "safety information": 0.2415179, "safety information published": 0.25122448, "updates": 0.27310504}}
+{"term": "tower fire including", "context": {"fire": 0.20779789, "fire safety": 0.26745783, "fire safety information": 0.28780501, "grenfell": 0.21393832, "information": 0.24983231, "information published": 0.2583511, "latest": 0.34132453, "latest updates": 0.31187061, "november": 0.24183014, "published": 0.23428549, "safety": 0.24983231, "safety information": 0.26745783, "safety information published": 0.27723974, "updates": 0.29929011}}
+{"term": "unique", "context": {}}
+{"term": "updates", "context": {"fire": 0.26929547, "fire including": 0.31480411, "fire including fire": 0.34447682, "grenfell": 0.27594342, "grenfell tower": 0.29797232, "grenfell tower fire": 0.30614055, "latest": 0.41385833, "riba": 0.04192088, "tower": 0.29024585, "tower fire": 0.29797232, "tower fire including": 0.32402699}}
+{"term": "use", "context": {"terms": 1.0}}
+{"term": "venue", "context": {"hire": 0.41641081, "hire riba": 0.48520984, "hire riba north": 0.55400887, "north": 0.34761178, "riba": 0.08927916, "riba north": 0.39426247}}
+{"term": "venue hire", "context": {"north": 0.6481052, "riba": 0.2460342, "riba north": 0.72071272}}
+{"term": "venue hire riba", "context": {"north": 1.0}}
+{"term": "view", "context": {"all": 0.57440506, "all events": 0.64573697, "events": 0.50307315}}
+{"term": "view all", "context": {"events": 1.0}}
+{"term": "view all events", "context": {}}
+{"term": "visit", "context": {"contact": 0.42703262, "industry": 0.29951658, "membership": 0.28592471, "membership page": 0.29951658, "page": 0.28592471, "place": 0.28592471, "portland": 0.26321141, "portland place": 0.29951658, "related": 0.28592471, "related industry": 0.31520725, "riba": 0.02100254, "work": 0.22896262}}
+{"term": "voice", "context": {"architect": 0.38898827, "architecture": 0.27966061, "collective": 0.40450255, "members": 0.4435954, "practices": 0.30845533, "professional": 0.38898827, "professional architect": 0.40450255}}
+{"term": "w1b", "context": {"1ad": 0.22733835, "info": 0.22093, "info riba": 0.24129865, "info riba org": 0.24894812, "london": 0.28570941, "place": 0.32345432, "place london": 0.3392812, "portland": 0.2970061, "portland place": 0.3392812, "portland place london": 0.357552, "riba": 0.01496904, "riba org": 0.26590922, "riba org registered": 0.27539633}}
+{"term": "w1b 1ad", "context": {"info": 0.19808186, "info riba": 0.21786262, "info riba org": 0.2252913, "london": 0.26099157, "org": 0.25097616, "org registered": 0.26099157, "org registered charity": 0.27196222, "place": 0.29764707, "place london": 0.31301716, "portland": 0.27196222, "portland place": 0.31301716, "portland place london": 0.33076061, "riba org": 0.24176287, "riba org registered": 0.25097616}}
+{"term": "well", "context": {}}
+{"term": "wessex", "context": {"riba": 0.09148906, "riba south": 0.38547706, "riba south west": 0.56772206, "south": 0.36979795, "south west": 0.49722007, "west": 0.36979795}}
+{"term": "west", "context": {"midlands": 0.4282696, "north": 0.37554909, "riba": 0.08360431, "riba north": 0.4282696, "riba south": 0.40781851, "south": 0.39052737, "wessex": 0.40781851}}
+{"term": "west midlands", "context": {"riba": 1.0}}
+{"term": "west wessex", "context": {"riba": 0.24760417, "riba south": 0.69696638, "south": 0.67300078}}
+{"term": "winner", "context": {"award": 0.40384143, "next": 0.36481137, "next riba": 0.4315337, "next riba award": 0.53728609, "riba": 0.08658427, "riba award": 0.47056376}}
+{"term": "work", "context": {"architecture": 0.16414979, "industry": 0.26706255, "industry visit": 0.2818265, "membership": 0.25427345, "membership page": 0.26706255, "page": 0.25427345, "practice": 0.25427345, "related": 0.25427345, "related industry": 0.2818265, "related industry visit": 0.29928853, "riba": 0.00499814, "student": 0.26706255, "support": 0.45343412, "visit": 0.21543961}}
+{"term": "world", "context": {}}
+{"term": "year", "context": {}}
+{"term": "yorkshire", "context": {"riba": 1.0}}
