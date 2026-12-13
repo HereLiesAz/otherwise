@@ -196,3 +196,13 @@ Convert each existing title collection independently with `python3 research/corp
 All existing collections are materialized under `derived/`: `arxiv`, `film`, `business`, `creative`, `music`, `materials`, `crossbee`, `scienceverse` (titles) and `stm` (full text, 110 articles, 11 per discipline). Each directory holds `graph-manifest.json`, `provenance.jsonl` and one directory per field with `nodes.tsv`, `edges.tsv` and `vectors.jsonl`. Exact duplicate titles are collapsed, so counts can be a little below the title files. `crossbee` (a benchmark topic, not a field) and `creative--archives_and_libraries` (catalogue records) are kept for inspection but excluded from retrieval, as they are from the field-balanced index. The same field can appear in several collections (for example `science--medicine` from both Scienceverse titles and STM full text); those are separate context spaces and are never merged or compared by coordinate.
 
 Regenerate the full-text graphs with `python3 research/corpora/stm_fulltext.py --output /path/to/stm-graph`. Upstream is pinned by commit and its README states the articles are CC BY.
+
+## Merging graphs across sources
+
+`merge_derived.py` merges the per-field graphs of every run under `derived/` into one graph and one vector file per field (`science--physics` and so on). It reads graphs only; no text exists in its path. Document frequencies are summed, each source's weighted edge rate is averaged (`--weighting equal`, the default, so a large source does not dominate; `documents` weights by document count), and PPMI and the L2-normalized vectors are recomputed as `corpus_graph.render_graph` does. Vectors stay per field: there is no single global vector space.
+
+~~~
+python3 research/corpora/merge_derived.py --derived research/corpora/derived --output /path/to/new-merged-dir
+~~~
+
+Runs listed in `derived-superseded.txt` are skipped unless named with `--include`. `merged-sources.json` records the sha256 of every source manifest. Limits, also written to the output manifest: each source applied its own `min_df`, so a term below it in every source but above it in the sum is absent and summed frequencies are lower bounds; a page captured by two sources counts twice; a rate is averaged over only the sources that contain the term or edge. `crossbee` is a benchmark and merges under its own key, `benchmark--crossbee`; leave it out downstream of retrieval. The merge matches terms by string, so the earlier note that fields are never compared by coordinate still holds for the vectors within one field.
