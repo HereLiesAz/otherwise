@@ -1,0 +1,1347 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+1ad	info	7	0.35000000	1.35955104
+1ad	info riba	7	0.35000000	1.53140129
+1ad	info riba org	7	0.35000000	1.59593981
+1ad	london	10	0.50000000	1.98160230
+1ad	london w1b	10	0.50000000	2.00140492
+1ad	org	10	0.50000000	1.81908337
+1ad	org registered	10	0.50000000	1.90609474
+1ad	org registered charity	10	0.50000000	2.00140492
+1ad	place	10	0.50000000	2.22454847
+1ad	place london	10	0.50000000	2.35807987
+1ad	place london w1b	10	0.50000000	2.22454847
+1ad	portland	10	0.50000000	2.00140492
+1ad	portland place	10	0.50000000	2.35807987
+1ad	portland place london	10	0.50000000	2.51223055
+1ad	riba	10	0.50000000	0.00000000
+1ad	riba org	10	0.50000000	1.73904066
+1ad	riba org registered	10	0.50000000	1.81908337
+1ad	support	3	0.15000000	1.11214286
+1ad	support riba	3	0.15000000	1.53140129
+1ad	support riba org	3	0.15000000	1.59593981
+1ad	w1b	10	0.50000000	1.73904066
+about	architecture	3	0.22500000	1.61055223
+about	architecture com	2	0.10000000	2.56645210
+about	architecture com take	2	0.10000000	3.09254520
+about	com	2	0.10000000	1.14938608
+about	com take	2	0.10000000	2.94944435
+about	learn	2	0.10000000	3.09254520
+about	learn more	2	0.10000000	3.17258790
+about	more	3	0.15000000	2.72186620
+about	office	2	0.25000000	4.55888226
+about	people	2	0.10000000	2.71305557
+about	riba	10	0.50000000	1.34000644
+about	take	2	0.10000000	2.45882144
+about	visit	2	0.10000000	1.74547155
+about	visit architecture	2	0.10000000	2.94944435
+about	visit architecture com	2	0.10000000	3.01843722
+about	want	2	0.10000000	3.35490946
+accessed	apr	3	0.37500000	2.42934289
+accessed	archdaily	3	0.37500000	2.07039779
+accessed	archdaily com	3	0.37500000	2.47586290
+accessed	com	3	0.37500000	1.92856760
+accessed	house	2	0.25000000	1.92856760
+accessed	https	3	0.37500000	2.52465307
+accessed	https www	3	0.37500000	2.81233514
+accessed	https www archdaily	3	0.37500000	2.91769565
+accessed	www	3	0.37500000	2.57594636
+accessed	www archdaily	3	0.37500000	2.65818446
+accessed	www archdaily com	3	0.37500000	2.77954532
+accessed https	apr	3	0.37500000	2.75958457
+accessed https	archdaily	3	0.37500000	2.40063948
+accessed https	archdaily com	3	0.37500000	2.80610459
+accessed https	com	3	0.37500000	2.25880929
+accessed https	house	2	0.25000000	2.25880929
+accessed https	www	3	0.37500000	2.90618805
+accessed https	www archdaily	3	0.37500000	2.98842615
+accessed https	www archdaily com	3	0.37500000	3.10978700
+accessed https www	apr	3	0.37500000	3.12249007
+accessed https www	archdaily	3	0.37500000	2.76354497
+accessed https www	archdaily com	3	0.37500000	3.16901008
+accessed https www	com	3	0.37500000	2.62171478
+accessed https www	house	2	0.25000000	2.62171478
+accessed https www	issn	2	0.25000000	3.50548232
+account	first	3	0.37500000	4.55530444
+account	following	3	0.37500000	3.32316076
+account	started	3	0.37500000	4.70945512
+account	started following	3	0.37500000	4.99713720
+advice	cookie	3	0.15000000	3.14431747
+advice	cookie statement	3	0.15000000	3.41625119
+advice	covid	3	0.15000000	3.62389055
+advice	information	3	0.15000000	3.12078697
+advice	information website	3	0.15000000	3.54978258
+advice	information website terms	3	0.15000000	3.66311126
+advice	latest	3	0.15000000	3.32663903
+advice	latest covid	2	0.10000000	3.48078971
+advice	read	3	0.15000000	4.01978621
+advice	riba	3	0.15000000	0.26191388
+advice	terms	3	0.15000000	2.73885236
+advice	use	3	0.15000000	2.57118796
+advice	website	3	0.15000000	3.12078697
+advice	website terms	3	0.15000000	3.24440093
+affordable	development	2	0.10000000	7.41750532
+affordable	high	2	0.10000000	5.80806741
+affordable	high quality	2	0.10000000	7.41750532
+affordable	quality	2	0.10000000	6.31889304
+agree	architecture	2	0.10000000	1.64334205
+agree	architecture com	2	0.10000000	3.41017214
+agree	com	2	0.10000000	1.99310612
+agree	experience	2	0.10000000	4.10331932
+agree	improve	2	0.10000000	3.41017214
+agree	terms	2	0.10000000	3.05122705
+agree	use	2	0.10000000	2.88356265
+agree	using	2	0.10000000	4.19862950
+agree	using architecture	2	0.10000000	4.42177305
+agree	using architecture com	2	0.10000000	4.55530444
+all	architecture	2	0.10000000	2.24117905
+all	events	3	0.15000000	6.58822597
+all	one	2	0.10000000	7.09905159
+all	riba	2	0.10000000	1.17212557
+all	roof	2	0.10000000	7.09905159
+allshow	less	3	0.37500000	5.54570315
+allshow	see	3	0.37500000	5.69028438
+allshow less	see	3	0.37500000	6.38343156
+anti	bribery	6	0.30000000	4.93259867
+anti	corruption	6	0.30000000	4.93259867
+anti	corruption policy	6	0.30000000	5.22028075
+anti	policy	6	0.30000000	4.01630794
+anti bribery	corruption	6	0.30000000	5.22028075
+anti bribery	corruption policy	6	0.30000000	5.50796282
+anti bribery	policy	6	0.30000000	4.30399002
+any	riba	2	0.10000000	2.87687366
+appointments	riba	4	0.20000000	2.87687366
+apr	archdaily	3	0.37500000	1.75194406
+apr	archdaily accessed	3	0.37500000	2.42934289
+apr	archdaily accessed https	3	0.37500000	2.75958457
+apr	archdaily com	3	0.37500000	2.15740917
+apr	com	3	0.37500000	1.61011387
+apr	house	2	0.25000000	1.61011387
+apr	https	3	0.37500000	2.20619933
+apr	https www	3	0.37500000	2.49388141
+apr	https www archdaily	3	0.37500000	2.59924192
+apr	www	3	0.37500000	2.25749263
+apr	www archdaily	3	0.37500000	2.33973073
+apr	www archdaily com	3	0.37500000	2.46109158
+april	published	3	0.37500000	7.48204385
+archdaily	archdaily accessed	3	0.37500000	2.07039779
+archdaily	archdaily accessed https	3	0.37500000	2.40063948
+archdaily	archdaily com	3	0.37500000	1.79846408
+archdaily	architecture	2	0.25000000	0.49593960
+archdaily	arquitetura	2	0.25000000	2.13493631
+archdaily	com	4	0.50000000	1.53885085
+archdaily	house	3	0.37500000	1.65663388
+archdaily	https	4	0.50000000	2.13493631
+archdaily	https www	4	0.50000000	2.42261839
+archdaily	https www archdaily	3	0.37500000	2.24029683
+archdaily	issn	2	0.25000000	2.13493631
+archdaily	new	2	0.25000000	1.91982494
+archdaily	take	3	0.37500000	2.56060413
+archdaily	there	3	0.37500000	3.33890912
+archdaily	www	4	0.50000000	2.18622961
+archdaily	www archdaily	3	0.37500000	1.98078564
+archdaily	www archdaily com	3	0.37500000	2.10214649
+archdaily accessed	archdaily com	3	0.37500000	2.47586290
+archdaily accessed	com	3	0.37500000	1.92856760
+archdaily accessed	house	2	0.25000000	1.92856760
+archdaily accessed	https	3	0.37500000	2.52465307
+archdaily accessed	https www	3	0.37500000	2.81233514
+archdaily accessed	https www archdaily	3	0.37500000	2.91769565
+archdaily accessed	www	3	0.37500000	2.57594636
+archdaily accessed	www archdaily	3	0.37500000	2.65818446
+archdaily accessed	www archdaily com	3	0.37500000	2.77954532
+archdaily accessed https	archdaily com	3	0.37500000	2.80610459
+archdaily accessed https	com	3	0.37500000	2.25880929
+archdaily accessed https	house	2	0.25000000	2.25880929
+archdaily accessed https	www	3	0.37500000	2.90618805
+archdaily accessed https	www archdaily	3	0.37500000	2.98842615
+archdaily accessed https	www archdaily com	3	0.37500000	3.10978700
+archdaily com	architecture	2	0.25000000	0.90140471
+archdaily com	arquitetura	2	0.25000000	2.54040142
+archdaily com	house	3	0.37500000	2.06209899
+archdaily com	https	4	0.50000000	2.54040142
+archdaily com	https www	4	0.50000000	2.82808350
+archdaily com	issn	2	0.25000000	2.54040142
+archdaily com	www	4	0.50000000	2.59169472
+archdaily take	there	3	0.37500000	6.38343156
+architect	architecture	2	0.10000000	1.54803187
+architect	collective voice	2	0.10000000	4.45999426
+architect	find	2	0.10000000	4.23685071
+architect	practice	2	0.10000000	4.39100139
+architect	professional	2	0.10000000	4.20867984
+architect	project	3	0.30000000	4.01561374
+architect	representative	2	0.10000000	4.61414494
+architect	student	2	0.10000000	4.45999426
+architect	voice	2	0.10000000	4.45999426
+architects	architecture	3	0.15000000	0.64393641
+architects	british	4	0.20000000	3.22454167
+architects	clients	2	0.17500000	5.09634385
+architects	description	2	0.25000000	3.99773156
+architects	description provided	2	0.25000000	4.40319667
+architects	housing	2	0.10000000	4.40319667
+architects	institute	4	0.20000000	3.59226645
+architects	lead	2	0.17500000	5.09634385
+architects	must	2	0.17500000	5.09634385
+architects	new	3	0.22500000	2.47328686
+architects	primary	2	0.17500000	3.99773156
+architects	primary school	2	0.17500000	5.09634385
+architects	provided	2	0.25000000	3.71004948
+architects	riba	3	0.15000000	0.00000000
+architects	royal	4	0.20000000	1.42004317
+architects	royal institute	4	0.20000000	3.99773156
+architects	school	2	0.17500000	4.40319667
+architects	sector	2	0.10000000	5.09634385
+architects	text	2	0.25000000	3.71004948
+architects	text description	2	0.25000000	4.40319667
+architects	text description provided	2	0.25000000	5.09634385
+architectural	design	2	0.17500000	4.14373555
+architectural	education	3	0.15000000	6.66373352
+architectural	exports	2	0.10000000	6.66373352
+architectural	high	2	0.10000000	5.05429561
+architectural	profession	3	0.22500000	6.66373352
+architectural	recognition	2	0.10000000	6.66373352
+architecture	area	3	0.30000000	2.96509789
+architecture	around	2	0.10000000	1.64334205
+architecture	become	2	0.17500000	3.94592715
+architecture	best	4	0.27500000	2.49367482
+architecture	both	2	0.17500000	3.94592715
+architecture	brands	2	0.25000000	2.15416768
+architecture	british	2	0.10000000	1.38097779
+architecture	celebrated	2	0.10000000	1.86648560
+architecture	championed	2	0.10000000	1.86648560
+architecture	collective	2	0.10000000	2.00001700
+architecture	collective voice	2	0.10000000	2.00001700
+architecture	com	6	0.45000000	0.94189607
+architecture	com take	2	0.10000000	1.23787694
+architecture	completion	2	0.25000000	2.55963278
+architecture	completion year	2	0.25000000	2.84731486
+architecture	cookies	2	0.10000000	1.64334205
+architecture	design	4	0.35000000	2.11907636
+architecture	excellence	2	0.10000000	3.94592715
+architecture	experience	2	0.10000000	1.54803187
+architecture	global	3	0.15000000	3.94592715
+architecture	help	4	0.27500000	2.10971591
+architecture	house	2	0.25000000	0.75957451
+architecture	https www archdaily	2	0.25000000	1.34323746
+architecture	improve	2	0.10000000	0.85488469
+architecture	industry	2	0.10000000	2.00001700
+architecture	industry visit	2	0.10000000	2.15416768
+architecture	learn	2	0.10000000	1.38097779
+architecture	learn more	2	0.10000000	1.46102050
+architecture	learn more about	2	0.10000000	1.54803187
+architecture	more	2	0.10000000	0.60483369
+architecture	more about	2	0.10000000	1.46102050
+architecture	most	2	0.17500000	3.25277997
+architecture	news	2	0.17500000	3.94592715
+architecture	people	2	0.10000000	1.00148817
+architecture	practice	3	0.15000000	2.33648923
+architecture	practices	2	0.10000000	2.00001700
+architecture	products	2	0.25000000	2.33648923
+architecture	products used	2	0.25000000	2.55963278
+architecture	professional	4	0.20000000	2.44184975
+architecture	professional architect	2	0.10000000	2.00001700
+architecture	project	2	0.25000000	1.37331492
+architecture	related	2	0.10000000	1.86648560
+architecture	related industry	2	0.10000000	2.15416768
+architecture	related industry visit	2	0.10000000	2.33648923
+architecture	representative	2	0.10000000	2.15416768
+architecture	riba	8	0.40000000	0.00000000
+architecture	rooms	6	0.30000000	2.15416768
+architecture	short	2	0.10000000	1.30686982
+architecture	short survey	2	0.10000000	1.38097779
+architecture	student	2	0.10000000	2.00001700
+architecture	students	2	0.10000000	3.94592715
+architecture	study	7	0.35000000	2.67296147
+architecture	study rooms	6	0.30000000	2.84731486
+architecture	survey	2	0.10000000	1.27177850
+architecture	take	2	0.10000000	0.74725403
+architecture	terms	2	0.10000000	0.49593960
+architecture	use	2	0.10000000	0.32827520
+architecture	use cookies	2	0.10000000	1.86648560
+architecture	used	2	0.25000000	2.33648923
+architecture	using	2	0.10000000	1.64334205
+architecture	visit	2	0.10000000	0.03390414
+architecture	voice	2	0.10000000	2.00001700
+architecture	way	2	0.17500000	3.94592715
+architecture	work	2	0.10000000	0.62269131
+architecture	world	3	0.22500000	2.17285981
+architecture	worldwide	2	0.17500000	3.94592715
+architecture	www archdaily	2	0.25000000	1.08372627
+architecture	www archdaily com	2	0.25000000	1.20508712
+architecture	year	3	0.37500000	2.74195434
+architecture com	cookies	2	0.10000000	3.41017214
+architecture com	experience	2	0.10000000	3.31486196
+architecture com	help	2	0.10000000	2.86494509
+architecture com	improve	4	0.20000000	3.31486196
+architecture com	learn	2	0.10000000	3.14780787
+architecture com	learn more	2	0.10000000	3.22785058
+architecture com	learn more about	2	0.10000000	3.31486196
+architecture com	more	2	0.10000000	2.37166377
+architecture com	more about	2	0.10000000	3.22785058
+architecture com	people	2	0.10000000	2.76831825
+architecture com	short	2	0.10000000	3.07369990
+architecture com	short survey	2	0.10000000	3.14780787
+architecture com	survey	2	0.10000000	3.03860858
+architecture com	take	2	0.10000000	2.51408411
+architecture com	terms	2	0.10000000	2.26276969
+architecture com	use	2	0.10000000	2.09510529
+architecture com	use cookies	2	0.10000000	3.63331569
+architecture com	using	2	0.10000000	3.41017214
+architecture com	visit	2	0.10000000	1.80073423
+architecture com take	help	2	0.10000000	3.39103818
+architecture com take	improve	2	0.10000000	3.14780787
+architecture com take	learn	2	0.10000000	3.67390097
+architecture com take	learn more	2	0.10000000	3.75394368
+architecture com take	learn more about	2	0.10000000	3.84095506
+architecture com take	more	2	0.10000000	2.89775687
+architecture com take	more about	2	0.10000000	3.75394368
+architecture com take	people	2	0.10000000	3.29441135
+architecture com take	short	2	0.10000000	3.59979300
+architecture com take	short survey	2	0.10000000	3.67390097
+architecture com take	survey	2	0.10000000	3.56470168
+architecture com take	visit	2	0.10000000	2.32682732
+architecture project	area	2	0.25000000	4.64491660
+architecture project	brands	2	0.25000000	4.01630794
+architecture project	completion	2	0.25000000	4.42177305
+architecture project	completion year	2	0.25000000	4.70945512
+architecture project	products	2	0.25000000	4.19862950
+architecture project	products used	2	0.25000000	4.42177305
+architecture project	used	2	0.25000000	4.19862950
+architecture project	year	2	0.25000000	4.19862950
+architecture study	riba	6	0.30000000	2.18372648
+architecture study	rooms	6	0.30000000	5.22028075
+architecture study rooms	riba	6	0.30000000	2.87687366
+area	project	2	0.25000000	4.15174591
+around	best	2	0.10000000	4.03736135
+around	best architecture	2	0.10000000	4.89177668
+around	celebrated	2	0.10000000	4.42177305
+around	form	3	0.15000000	5.03487752
+around	form size	2	0.10000000	5.11492023
+around	matter	2	0.10000000	4.70945512
+around	size	2	0.10000000	4.89177668
+around	world	3	0.15000000	4.32268215
+arquitetura	com	2	0.25000000	1.99310612
+arquitetura	house	2	0.25000000	2.39857123
+arquitetura	https	2	0.25000000	2.58919159
+arquitetura	https www	2	0.25000000	2.87687366
+arquitetura	https www archdaily	2	0.25000000	2.98223418
+arquitetura	www	2	0.25000000	2.64048488
+arquitetura	www archdaily	2	0.25000000	2.72272298
+arquitetura	www archdaily com	2	0.25000000	2.84408384
+arrow	keyboard	8	0.40000000	5.62574586
+arrow	right	8	0.40000000	5.54570315
+arrow right	keyboard	8	0.40000000	6.31889304
+associates	courtesy	2	0.25000000	7.88750895
+attract	retain	2	0.10000000	8.80379969
+australia	new	2	0.10000000	4.27120019
+australia	new zealand	2	0.10000000	7.70518740
+australia	zealand	2	0.10000000	7.01204022
+authors	favorite	3	0.37500000	2.85707103
+authors	follow personalize	3	0.37500000	2.39444751
+authors	following	3	0.37500000	2.51223055
+authors	offices	3	0.37500000	3.20537773
+authors	personalize	3	0.37500000	2.34038029
+authors	start	3	0.37500000	2.77251364
+authors	start following	3	0.37500000	2.88692400
+authors	stream	3	0.37500000	2.39444751
+authors	users	3	0.37500000	3.08759469
+authors offices	favorite	3	0.37500000	2.97485407
+authors offices	follow personalize	3	0.37500000	2.51223055
+authors offices	following	3	0.37500000	2.63001358
+authors offices	personalize	3	0.37500000	2.45816332
+authors offices	start	3	0.37500000	2.89029668
+authors offices	start following	3	0.37500000	3.00470703
+authors offices	stream	3	0.37500000	2.51223055
+authors offices	users	3	0.37500000	3.20537773
+available	collections	2	0.10000000	3.71620335
+available	download	2	0.10000000	3.92099776
+available	download purchase	2	0.10000000	4.23945149
+available	image	2	0.10000000	4.01630794
+available	image library	2	0.10000000	4.12166846
+available	image library images	2	0.10000000	4.12166846
+available	images	2	0.10000000	3.54630431
+available	library	2	0.10000000	3.51553265
+available	library images	2	0.10000000	4.12166846
+available	license	2	0.10000000	4.12166846
+available	purchase	2	0.10000000	4.12166846
+available	riba collections	2	0.10000000	4.01630794
+award	national	2	0.10000000	5.97796645
+award	riba	3	0.15000000	1.77826137
+award	riba national	2	0.10000000	7.29972229
+award	winner	2	0.10000000	7.29972229
+awards	celebrated	2	0.10000000	4.64491660
+awards	championed	2	0.10000000	4.64491660
+awards	competitions	3	0.15000000	6.72435814
+awards	enter	2	0.10000000	5.62574586
+awards	prizes	2	0.10000000	4.64491660
+awards	riba	3	0.15000000	1.20289723
+awards	years	2	0.10000000	5.11492023
+bar	riba	6	0.30000000	2.87687366
+based	follow	3	0.37500000	2.34624541
+based	follow personalize	3	0.37500000	2.28908699
+based	now	3	0.37500000	2.92466432
+based	now receive	3	0.37500000	3.38769928
+based	now receive updates	3	0.37500000	3.57002084
+based	personalize	3	0.37500000	2.23501977
+based	receive	3	0.37500000	3.23354860
+based	receive updates	3	0.37500000	3.38769928
+based	stream	3	0.37500000	2.28908699
+based	updates	3	0.37500000	3.10001721
+benefits	riba	2	0.10000000	2.87687366
+best	buildings	2	0.10000000	5.24133416
+best	celebrated	2	0.10000000	4.26050490
+best	championed	2	0.10000000	4.26050490
+best	discover	2	0.10000000	4.39403630
+best	new	3	0.15000000	3.31142435
+best	prizes	2	0.10000000	4.26050490
+best	world	3	0.15000000	4.16141400
+best architecture	celebrated	2	0.10000000	5.11492023
+best architecture	championed	2	0.10000000	5.11492023
+best architecture	prizes	2	0.10000000	5.11492023
+best architecture	world	2	0.10000000	4.61036422
+better	deliver	2	0.10000000	7.41750532
+better	sustainable	2	0.10000000	7.41750532
+bistro	caf	2	0.10000000	5.91342793
+bistro	riba	2	0.10000000	1.77826137
+bistro	riba caf	2	0.10000000	7.70518740
+body	membership	2	0.10000000	6.60657511
+books	riba	6	0.30000000	2.87687366
+bookshop	riba	10	0.50000000	2.87687366
+bookshops	riba	4	0.20000000	2.87687366
+brands	products	2	0.25000000	4.48631157
+brands	products used	2	0.25000000	4.70945512
+brands	project	2	0.25000000	3.52313725
+brands	used	2	0.25000000	4.48631157
+bribery	corruption	6	0.30000000	4.93259867
+bribery	corruption policy	6	0.30000000	5.22028075
+bribery	policy	6	0.30000000	4.01630794
+british	institute	4	0.20000000	4.73477293
+british	new	2	0.10000000	2.80486312
+british	riba	3	0.15000000	0.71738941
+british	royal	4	0.20000000	2.56254966
+british	royal institute	4	0.20000000	5.14023804
+british	work	3	0.15000000	3.32107960
+british architects	institute	4	0.20000000	5.50796282
+british architects	royal	4	0.20000000	3.33573954
+british architects	royal institute	4	0.20000000	5.91342793
+budget	form	2	0.10000000	5.32255960
+budget	form size	2	0.10000000	5.80806741
+budget	matter	2	0.10000000	5.40260230
+budget	size	2	0.10000000	5.58492386
+budget	world	2	0.10000000	4.61036422
+building	most	2	0.17500000	7.55103672
+buildings	exhibitions	2	0.10000000	7.01204022
+buildings	riba	2	0.10000000	1.77826137
+built	environment	2	0.10000000	8.11065251
+business	riba	6	0.30000000	2.87687366
+caf	riba	10	0.50000000	2.69455210
+campaigns	policy	10	0.50000000	5.40260230
+celebrated	championed	2	0.10000000	4.64491660
+celebrated	prizes	2	0.10000000	4.64491660
+celebrated	riba awards	2	0.10000000	5.11492023
+center	founded	2	0.25000000	7.19436177
+championed	prizes	2	0.10000000	4.64491660
+championed	riba	2	0.10000000	0.79743212
+championed	riba awards	2	0.10000000	5.11492023
+chapters	nations	10	0.50000000	4.99713720
+chapters	nations regions	10	0.50000000	6.09574948
+chapters	regions	10	0.50000000	5.40260230
+charity	charter	10	0.50000000	2.23151714
+charity	incorporated	10	0.50000000	1.79619907
+charity	info	7	0.35000000	1.68497344
+charity	info riba	7	0.35000000	1.85682369
+charity	info riba org	7	0.35000000	1.92136221
+charity	org	10	0.50000000	2.14450577
+charity	org registered	10	0.50000000	2.23151714
+charity	registered	10	0.50000000	2.23151714
+charity	riba	10	0.50000000	0.31192430
+charity	riba org	10	0.50000000	2.06446306
+charity	riba org registered	10	0.50000000	2.14450577
+charity	royal	10	0.50000000	1.86940248
+charity	royal charter	10	0.50000000	2.06446306
+charity	support	3	0.15000000	1.43756526
+charity	support riba	3	0.15000000	1.85682369
+charity	support riba org	3	0.15000000	1.92136221
+charter	incorporated	10	0.50000000	1.96325316
+charter	org registered	10	0.50000000	2.39857123
+charter	org registered charity	10	0.50000000	2.49388141
+charter	rc000484	10	0.50000000	3.18702859
+charter	rc000484 riba	10	0.50000000	3.41017214
+charter	registered	10	0.50000000	2.39857123
+charter	registered charity	10	0.50000000	2.49388141
+charter	riba	10	0.50000000	0.47897839
+charter	riba org registered	10	0.50000000	2.31155985
+charter	royal	10	0.50000000	2.03645656
+chartered	practices	2	0.10000000	6.16474236
+chartered	riba	2	0.10000000	2.18372648
+chartered practices	riba	2	0.10000000	2.87687366
+cite	house	2	0.25000000	4.70115632
+city	new	2	0.25000000	4.83918423
+city	public	2	0.17500000	7.35688070
+class	world	2	0.10000000	6.21980213
+collections	discover	2	0.10000000	4.25519985
+collections	discover over	2	0.10000000	4.59167209
+collections	image	2	0.10000000	3.89852491
+collections	image library	2	0.10000000	4.00388542
+collections	image library images	2	0.10000000	4.00388542
+collections	images	2	0.10000000	3.42852128
+collections	library	7	0.35000000	4.65051259
+collections	library images	2	0.10000000	4.00388542
+collections	over	2	0.10000000	4.18620698
+collections	riba	2	0.10000000	0.27418397
+collective	members	2	0.10000000	5.24845162
+collective	practices	2	0.10000000	4.91197939
+collective	professional	2	0.10000000	4.66066496
+collective	professional architect	2	0.10000000	4.91197939
+collective	riba	2	0.10000000	0.93096351
+collective	voice	2	0.10000000	4.91197939
+collective voice	members	2	0.10000000	5.24845162
+collective voice	practices	2	0.10000000	4.91197939
+collective voice	professional	2	0.10000000	4.66066496
+collective voice	professional architect	2	0.10000000	4.91197939
+collective voice	riba	2	0.10000000	0.93096351
+com	cookies	2	0.10000000	1.99310612
+com	experience	2	0.10000000	1.89779594
+com	help	2	0.10000000	1.44787907
+com	house	3	0.37500000	1.51480369
+com	https	4	0.50000000	1.99310612
+com	https www	4	0.50000000	2.28078819
+com	https www archdaily	4	0.50000000	2.38614871
+com	improve	4	0.20000000	1.89779594
+com	issn	2	0.25000000	1.99310612
+com	learn	2	0.10000000	1.73074186
+com	learn more	2	0.10000000	1.81078456
+com	learn more about	2	0.10000000	1.89779594
+com	more	2	0.10000000	0.95459775
+com	more about	2	0.10000000	1.81078456
+com	people	2	0.10000000	1.35125223
+com	ribaj	2	0.10000000	4.29569121
+com	short	2	0.10000000	1.65663388
+com	short survey	2	0.10000000	1.73074186
+com	survey	2	0.10000000	1.62154256
+com	take	2	0.10000000	1.09701809
+com	terms	2	0.10000000	0.84570367
+com	use	2	0.10000000	0.67803927
+com	use cookies	2	0.10000000	2.21624967
+com	using	2	0.10000000	1.99310612
+com	using architecture	2	0.10000000	2.21624967
+com	visit	2	0.10000000	0.38366821
+com	visit architecture	2	0.10000000	1.58764101
+com	www	4	0.50000000	2.04439941
+com	www archdaily	4	0.50000000	2.12663751
+com take	help	2	0.10000000	3.24793734
+com take	improve	2	0.10000000	3.00470703
+com take	learn	2	0.10000000	3.53080013
+com take	learn more	2	0.10000000	3.61084283
+com take	learn more about	2	0.10000000	3.69785421
+com take	more	2	0.10000000	2.75465603
+com take	more about	2	0.10000000	3.61084283
+com take	people	2	0.10000000	3.15131051
+com take	short	2	0.10000000	3.45669215
+com take	short survey	2	0.10000000	3.53080013
+com take	survey	2	0.10000000	3.42160084
+com take	visit	2	0.10000000	2.18372648
+com take	visit architecture	2	0.10000000	3.38769928
+completion	project	2	0.25000000	3.92860236
+completion	year	2	0.25000000	4.89177668
+completion year	project	2	0.25000000	4.21628443
+complex	schemes	2	0.10000000	8.80379969
+contact	riba	10	0.50000000	2.18372648
+contact	visit	10	0.50000000	4.19862950
+content	help	2	0.10000000	4.34654963
+content	improve	2	0.10000000	4.10331932
+content	short	2	0.10000000	4.55530444
+content	short survey	2	0.10000000	4.62941242
+content	survey	2	0.10000000	4.52021312
+contracts	riba	10	0.50000000	2.87687366
+cookie	information	3	0.15000000	3.09668942
+cookie	information website	3	0.15000000	3.52568503
+cookie	information website terms	3	0.15000000	3.63901371
+cookie	statement	10	0.50000000	3.91872761
+cookie	terms	5	0.25000000	3.22558043
+cookie	use	5	0.25000000	3.05791603
+cookie	website	5	0.25000000	3.60751504
+cookie	website terms	5	0.25000000	3.73112900
+cookie statement	information	3	0.15000000	3.36862314
+cookie statement	information website	3	0.15000000	3.79761874
+cookie statement	information website terms	3	0.15000000	3.91094743
+cookie statement	terms	5	0.25000000	3.49751415
+cookie statement	use	5	0.25000000	3.32984975
+cookie statement	website	5	0.25000000	3.87944876
+cookie statement	website terms	5	0.25000000	4.00306272
+cookies	experience	2	0.10000000	4.10331932
+cookies	improve	2	0.10000000	3.41017214
+cookies	terms	2	0.10000000	3.05122705
+cookies	use	2	0.10000000	2.88356265
+cookies	using	2	0.10000000	4.19862950
+cookies	using architecture	2	0.10000000	4.42177305
+cookies	using architecture com	2	0.10000000	4.55530444
+core	high	2	0.10000000	7.19436177
+corruption	policy	6	0.30000000	4.01630794
+covid	information	2	0.10000000	3.17079739
+covid	information website	2	0.10000000	3.59979300
+covid	information website terms	2	0.10000000	3.71312168
+covid	latest	3	0.15000000	3.78211456
+covid	read	3	0.15000000	4.47526174
+covid	riba	3	0.15000000	0.71738941
+covid	terms	2	0.10000000	2.78886278
+covid	use	2	0.10000000	2.62119838
+covid	website	2	0.10000000	3.17079739
+covid	website terms	2	0.10000000	3.29441135
+culture	held	2	0.17500000	8.24418390
+deliver	quality	2	0.10000000	7.01204022
+description	provided	2	0.25000000	5.40260230
+description	text	2	0.25000000	5.40260230
+description provided	text	2	0.25000000	5.80806741
+design	first	2	0.25000000	3.77827578
+design	high	2	0.10000000	4.11474802
+design	home	2	0.17500000	5.72418593
+design	house	2	0.17500000	2.18115835
+design	project	2	0.17500000	2.79489875
+design	review	2	0.17500000	5.72418593
+design	team	2	0.25000000	5.38771369
+design	well	2	0.17500000	5.72418593
+design	work	2	0.17500000	2.96056588
+discover	images	2	0.10000000	4.08530081
+discover	over	2	0.10000000	4.84298652
+discover	riba	2	0.10000000	0.93096351
+discover	riba collections	2	0.10000000	4.55530444
+discover	search	2	0.10000000	5.47159518
+discover over	images	2	0.10000000	4.42177305
+discover over	riba	2	0.10000000	1.26743575
+discover over	riba collections	2	0.10000000	4.89177668
+discover over	search	2	0.10000000	5.80806741
+diversity	equality	6	0.30000000	5.40260230
+diversity	equity	4	0.20000000	5.80806741
+diversity	inclusion	10	0.50000000	5.40260230
+diversity inclusion	equality	6	0.30000000	6.60657511
+download	image	2	0.10000000	4.10331932
+download	image library	2	0.10000000	4.20867984
+download	image library images	2	0.10000000	4.20867984
+download	images	2	0.10000000	3.63331569
+download	library	2	0.10000000	3.60254403
+download	library images	2	0.10000000	4.20867984
+download	license	2	0.10000000	4.20867984
+download	online	2	0.10000000	6.40590441
+download	pdf	2	0.10000000	5.71275723
+download	purchase	2	0.10000000	4.20867984
+download purchase	image	2	0.10000000	4.42177305
+download purchase	image library	2	0.10000000	4.52713357
+download purchase	image library images	2	0.10000000	4.52713357
+download purchase	images	2	0.10000000	3.95176942
+download purchase	library	2	0.10000000	3.92099776
+download purchase	library images	2	0.10000000	4.52713357
+download purchase	license	2	0.10000000	4.52713357
+east	midlands	10	0.50000000	3.50548232
+east	north	10	0.50000000	3.24311805
+east	riba	10	0.50000000	0.79743212
+east	riba north	10	0.50000000	3.70393326
+east	riba south	10	0.50000000	3.32316076
+east	riba south south	10	0.50000000	5.11492023
+east	south	10	0.50000000	3.16901008
+east	south south	10	0.50000000	4.42177305
+east midlands	riba	10	0.50000000	2.87687366
+england	london	2	0.10000000	4.87197405
+enter	riba	2	0.10000000	1.77826137
+enter	riba awards	2	0.10000000	6.09574948
+environment	sustainable	2	0.10000000	7.41750532
+equality	inclusion	6	0.30000000	4.99713720
+equality diversity	inclusion	6	0.30000000	6.09574948
+equity	inclusion	4	0.20000000	5.40260230
+equity diversity	inclusion	4	0.20000000	6.09574948
+events	riba	2	0.10000000	1.96058293
+exhibitions	riba	2	0.10000000	2.18372648
+existing	new	2	0.10000000	4.35821157
+existing	urban	2	0.17500000	7.09905159
+experience	improve	2	0.10000000	3.31486196
+experience	use	2	0.10000000	2.78825247
+experience	use cookies	2	0.10000000	4.32646287
+experience	using	2	0.10000000	4.10331932
+experience	using architecture	2	0.10000000	4.32646287
+experience	using architecture com	2	0.10000000	4.45999426
+explore	riba	2	0.10000000	2.87687366
+favorite	follow	3	0.37500000	2.22108227
+favorite	follow personalize	3	0.37500000	2.16392385
+favorite	following	3	0.37500000	2.28170689
+favorite	offices	3	0.37500000	2.97485407
+favorite	personalize	3	0.37500000	2.10985663
+favorite	start	4	0.50000000	2.82967206
+favorite	start following	3	0.37500000	2.65640034
+favorite	stream	3	0.37500000	2.16392385
+favorite	users	3	0.37500000	2.85707103
+favorite authors	follow	3	0.37500000	2.45160592
+favorite authors	follow personalize	3	0.37500000	2.39444751
+favorite authors	following	3	0.37500000	2.51223055
+favorite authors	offices	3	0.37500000	3.20537773
+favorite authors	personalize	3	0.37500000	2.34038029
+favorite authors	start	3	0.37500000	2.77251364
+favorite authors	start following	3	0.37500000	2.88692400
+favorite authors	stream	3	0.37500000	2.39444751
+favorite authors	users	3	0.37500000	3.08759469
+favorite authors offices	follow	3	0.37500000	2.56938896
+favorite authors offices	follow personalize	3	0.37500000	2.51223055
+favorite authors offices	following	3	0.37500000	2.63001358
+favorite authors offices	personalize	3	0.37500000	2.45816332
+favorite authors offices	start	3	0.37500000	2.89029668
+favorite authors offices	start following	3	0.37500000	3.00470703
+favorite authors offices	stream	3	0.37500000	2.51223055
+favorite authors offices	users	3	0.37500000	3.20537773
+financial	riba	4	0.20000000	2.06594344
+financial	services	5	0.25000000	5.24559856
+financial services	riba	4	0.20000000	2.87687366
+find	more	3	0.15000000	3.69911764
+find	out	6	0.37500000	6.29827375
+find	out more	3	0.15000000	6.63474599
+find	riba	2	0.10000000	0.70781996
+find out	more	3	0.15000000	5.46270623
+first	following	3	0.37500000	3.16901008
+first	started	3	0.37500000	4.55530444
+first	started following	3	0.37500000	4.84298652
+first account	following	3	0.37500000	3.61084283
+first account	started	3	0.37500000	4.99713720
+first account	started following	3	0.37500000	5.28481927
+focal	point	2	0.25000000	7.88750895
+follow	following	3	0.37500000	1.87624178
+follow	now	3	0.37500000	2.39403607
+follow	now receive	3	0.37500000	2.85707103
+follow	now receive updates	3	0.37500000	3.03939259
+follow	personalize	3	0.37500000	1.70439152
+follow	receive	3	0.37500000	2.70292035
+follow	receive updates	3	0.37500000	2.85707103
+follow	receive updates based	3	0.37500000	3.03939259
+follow	start	3	0.37500000	2.13652488
+follow	start following	3	0.37500000	2.25093523
+follow	stream	3	0.37500000	1.75845874
+follow	updates	3	0.37500000	2.56938896
+follow	updates based	3	0.37500000	2.70292035
+follow personalize	following	3	0.37500000	1.81908337
+follow personalize	now	3	0.37500000	2.33687766
+follow personalize	now receive	3	0.37500000	2.79991262
+follow personalize	now receive updates	3	0.37500000	2.98223418
+follow personalize	receive	3	0.37500000	2.64576194
+follow personalize	receive updates	3	0.37500000	2.79991262
+follow personalize	receive updates based	3	0.37500000	2.98223418
+follow personalize	start	3	0.37500000	2.07936646
+follow personalize	start following	3	0.37500000	2.19377681
+follow personalize	stream	3	0.37500000	1.70130033
+follow personalize	updates	3	0.37500000	2.51223055
+follow personalize	updates based	3	0.37500000	2.64576194
+following	offices	3	0.37500000	2.63001358
+following	personalize	3	0.37500000	1.76501614
+following	start	3	0.37500000	2.19714950
+following	started	3	0.37500000	3.32316076
+following	stream	3	0.37500000	1.81908337
+following	users	3	0.37500000	2.51223055
+form	matter	2	0.10000000	5.14023804
+form	riba	2	0.10000000	1.00507148
+form	size	2	0.10000000	5.32255960
+form	world	2	0.10000000	4.34799996
+form size	matter	2	0.10000000	5.62574586
+form size	world	2	0.10000000	4.83350777
+founded	since	2	0.25000000	7.19436177
+free	government	2	0.10000000	8.11065251
+gallery	project	2	0.25000000	5.31489672
+gold	medal	2	0.10000000	8.80379969
+government	support	2	0.10000000	4.51334024
+group	work	2	0.17500000	5.48056385
+help	improve	2	0.10000000	2.86494509
+help	short	2	0.10000000	3.31693021
+help	short survey	2	0.10000000	3.39103818
+help	support	2	0.10000000	2.35867528
+help	survey	3	0.15000000	3.68730400
+help	take	2	0.10000000	2.75731442
+help	visit	2	0.10000000	2.04396454
+help	visit architecture	2	0.10000000	3.24793734
+help	visit architecture com	2	0.10000000	3.31693021
+high	quality	2	0.10000000	6.09574948
+hire	north	7	0.35000000	3.83448254
+hire	riba	7	0.35000000	1.38879660
+hire	riba north	7	0.35000000	4.29529774
+hire	venue	10	0.50000000	4.55888226
+hire riba	north	7	0.35000000	4.62941242
+hire riba	venue	7	0.35000000	4.99713720
+hire riba north	venue	7	0.35000000	5.69028438
+house	https	3	0.37500000	2.11088916
+house	https www	3	0.37500000	2.39857123
+house	https www archdaily	3	0.37500000	2.50393174
+house	issn	2	0.25000000	2.39857123
+house	www	3	0.37500000	2.16218245
+house	www archdaily	3	0.37500000	2.24442055
+house	www archdaily com	3	0.37500000	2.36578140
+housing	much	2	0.10000000	8.11065251
+https	new	2	0.25000000	2.37408021
+https	www	4	0.50000000	2.64048488
+https	www archdaily	4	0.50000000	2.72272298
+https	www archdaily com	4	0.50000000	2.84408384
+https www	issn	2	0.25000000	2.87687366
+https www	new	2	0.25000000	2.66176228
+https www archdaily	issn	2	0.25000000	2.98223418
+https www archdaily	new	2	0.25000000	2.76712280
+image	images	2	0.10000000	3.72862587
+image	library	2	0.10000000	3.69785421
+image	library images	2	0.10000000	4.30399002
+image	purchase	2	0.10000000	4.30399002
+image	riba	2	0.10000000	0.57428857
+image	riba collections	2	0.10000000	4.19862950
+image library	images	2	0.10000000	3.83398639
+image library	license	2	0.10000000	4.40935053
+image library	purchase	2	0.10000000	4.40935053
+image library	riba	2	0.10000000	0.67964908
+image library	riba collections	2	0.10000000	4.30399002
+image library images	images	2	0.10000000	3.83398639
+image library images	license	2	0.10000000	4.40935053
+image library images	purchase	2	0.10000000	4.40935053
+image library images	riba	2	0.10000000	0.67964908
+image library images	riba collections	2	0.10000000	4.30399002
+images	library	2	0.10000000	3.22785058
+images	license	2	0.10000000	3.83398639
+images	over	2	0.10000000	4.01630794
+images	purchase	2	0.10000000	3.83398639
+images	riba	2	0.10000000	0.10428494
+images	riba collections	2	0.10000000	3.72862587
+images	search	2	0.10000000	4.64491660
+important	information	2	0.10000000	5.73574675
+improve	short	2	0.10000000	3.07369990
+improve	short survey	2	0.10000000	3.14780787
+improve	survey	2	0.10000000	3.03860858
+improve	take	2	0.10000000	2.51408411
+improve	use	2	0.10000000	2.09510529
+improve	use cookies	2	0.10000000	3.63331569
+improve	using	2	0.10000000	3.41017214
+improve	using architecture	2	0.10000000	3.63331569
+improve	using architecture com	2	0.10000000	3.76684708
+improve	visit architecture com	2	0.10000000	3.07369990
+included	new	2	0.17500000	5.36981248
+including	riba	2	0.10000000	2.87687366
+incorporated	info	7	0.35000000	1.41670945
+incorporated	info riba	7	0.35000000	1.58855971
+incorporated	info riba org	7	0.35000000	1.65309823
+incorporated	org	10	0.50000000	1.87624178
+incorporated	org registered	10	0.50000000	1.96325316
+incorporated	org registered charity	10	0.50000000	2.05856334
+incorporated	rc000484	10	0.50000000	2.75171052
+incorporated	rc000484 riba	10	0.50000000	2.97485407
+incorporated	registered	10	0.50000000	1.96325316
+incorporated	registered charity	10	0.50000000	2.05856334
+incorporated	riba	10	0.50000000	0.04366032
+incorporated	riba org	10	0.50000000	1.79619907
+incorporated	riba org registered	10	0.50000000	1.87624178
+incorporated	royal	10	0.50000000	1.60113849
+incorporated	royal charter	10	0.50000000	1.79619907
+incorporated	support	3	0.15000000	1.16930128
+incorporated	support riba	3	0.15000000	1.58855971
+incorporated	support riba org	3	0.15000000	1.65309823
+industry	membership	2	0.10000000	4.66066496
+industry	membership page	2	0.10000000	4.91197939
+industry	page	2	0.10000000	4.77844799
+industry	related	2	0.10000000	4.77844799
+industry	visit	2	0.10000000	2.94586653
+industry	work	2	0.10000000	3.53465370
+industry visit	membership	2	0.10000000	4.81481564
+industry visit	membership page	2	0.10000000	5.06613007
+industry visit	page	2	0.10000000	4.93259867
+industry visit	related	2	0.10000000	4.93259867
+industry visit	work	2	0.10000000	3.68880438
+info	london	7	0.35000000	1.92753507
+info	london w1b	7	0.35000000	1.94733770
+info	london w1b 1ad	7	0.35000000	1.76501614
+info	org	7	0.35000000	1.76501614
+info	org registered	7	0.35000000	1.85202752
+info	org registered charity	7	0.35000000	1.94733770
+info	place london	7	0.35000000	2.30401264
+info	place london w1b	7	0.35000000	2.17048125
+info	portland place london	7	0.35000000	2.45816332
+info	registered	7	0.35000000	1.85202752
+info	registered charity	7	0.35000000	1.94733770
+info	riba	7	0.35000000	0.00000000
+info	riba org	7	0.35000000	1.68497344
+info	riba org registered	7	0.35000000	1.76501614
+info	w1b	7	0.35000000	1.68497344
+info	w1b 1ad	7	0.35000000	1.54187259
+info riba	london	7	0.35000000	2.09938533
+info riba	london w1b	7	0.35000000	2.11918796
+info riba	london w1b 1ad	7	0.35000000	1.93686640
+info riba	org	7	0.35000000	1.93686640
+info riba	org registered	7	0.35000000	2.02387778
+info riba	org registered charity	7	0.35000000	2.11918796
+info riba	place london	7	0.35000000	2.47586290
+info riba	place london w1b	7	0.35000000	2.34233151
+info riba	portland place london	7	0.35000000	2.63001358
+info riba	registered	7	0.35000000	2.02387778
+info riba	registered charity	7	0.35000000	2.11918796
+info riba	w1b	7	0.35000000	1.85682369
+info riba	w1b 1ad	7	0.35000000	1.71372285
+info riba org	london	7	0.35000000	2.16392385
+info riba org	london w1b	7	0.35000000	2.18372648
+info riba org	london w1b 1ad	7	0.35000000	2.00140492
+info riba org	place london	7	0.35000000	2.54040142
+info riba org	place london w1b	7	0.35000000	2.40687003
+info riba org	portland place london	7	0.35000000	2.69455210
+info riba org	registered	7	0.35000000	2.08841630
+info riba org	registered charity	7	0.35000000	2.18372648
+info riba org	royal	7	0.35000000	1.72630163
+info riba org	royal charter	7	0.35000000	1.92136221
+info riba org	w1b	7	0.35000000	1.92136221
+info riba org	w1b 1ad	7	0.35000000	1.77826137
+information	latest	4	0.20000000	3.56669305
+information	latest covid	2	0.10000000	3.43316166
+information	riba	4	0.20000000	0.50196791
+information	right	2	0.10000000	3.17079739
+information	statement	3	0.15000000	2.69122431
+information	terms	4	0.20000000	2.97890639
+information	use	3	0.15000000	2.52355991
+information	website	4	0.20000000	3.36084100
+information	website terms	4	0.20000000	3.48445495
+information website	latest	3	0.15000000	3.70800658
+information website	latest covid	2	0.10000000	3.86215726
+information website	riba	3	0.15000000	0.64328144
+information website	statement	3	0.15000000	3.12021992
+information website	terms	3	0.15000000	3.12021992
+information website	use	3	0.15000000	2.95255552
+information website terms	latest	3	0.15000000	3.82133527
+information website terms	latest covid	2	0.10000000	3.97548595
+information website terms	riba	3	0.15000000	0.75661012
+information website terms	statement	3	0.15000000	3.23354860
+information website terms	use	3	0.15000000	3.06588420
+institute	new	2	0.10000000	3.17258790
+institute	royal	4	0.20000000	2.93027444
+insurance	riba	10	0.50000000	2.87687366
+international	new	2	0.10000000	3.57805301
+international	riba	10	0.50000000	2.69455210
+issn	www	2	0.25000000	2.64048488
+issn	www archdaily	2	0.25000000	2.72272298
+issn	www archdaily com	2	0.25000000	2.84408384
+jobs	riba	6	0.30000000	2.87687366
+join	riba	10	0.50000000	2.87687366
+journal	riba	10	0.50000000	2.87687366
+keyboard	right	8	0.40000000	5.14023804
+keyboard arrow	right	8	0.40000000	6.23885033
+latest	read	3	0.15000000	4.17801021
+latest	riba	5	0.25000000	0.93096351
+latest	terms	3	0.15000000	2.89707637
+latest	website	4	0.20000000	3.56669305
+latest	website terms	4	0.20000000	3.69030701
+latest covid	read	2	0.10000000	4.33216089
+latest covid	riba	2	0.10000000	0.57428857
+latest covid	terms	2	0.10000000	3.05122705
+latest covid	use	2	0.10000000	2.88356265
+latest covid	website	2	0.10000000	3.43316166
+latest covid	website terms	2	0.10000000	3.55677561
+learn	more	2	0.10000000	2.89775687
+learn	more about	2	0.10000000	3.75394368
+learn	people	2	0.10000000	3.29441135
+learn	visit	2	0.10000000	2.32682732
+learn	visit architecture	2	0.10000000	3.53080013
+learn	visit architecture com	2	0.10000000	3.59979300
+learn	want	2	0.10000000	3.93626524
+learn more	people	2	0.10000000	3.37445406
+learn more	take	2	0.10000000	3.12021992
+learn more	visit	2	0.10000000	2.40687003
+learn more	visit architecture	2	0.10000000	3.61084283
+learn more	visit architecture com	2	0.10000000	3.67983571
+learn more	want	2	0.10000000	4.01630794
+learn more about	people	2	0.10000000	3.46146543
+learn more about	take	2	0.10000000	3.20723130
+learn more about	visit	2	0.10000000	2.49388141
+learn more about	visit architecture	2	0.10000000	3.69785421
+learn more about	visit architecture com	2	0.10000000	3.76684708
+learn more about	want	2	0.10000000	4.10331932
+less	projects	2	0.17500000	6.23885033
+less	see	3	0.37500000	5.14023804
+less	see allshow	3	0.37500000	6.23885033
+library	license	2	0.10000000	3.80321473
+library	purchase	2	0.10000000	3.80321473
+library	riba	10	0.50000000	1.68295119
+library	riba collections	2	0.10000000	3.69785421
+library images	license	2	0.10000000	4.40935053
+library images	purchase	2	0.10000000	4.40935053
+library images	riba	2	0.10000000	0.67964908
+library images	riba collections	2	0.10000000	4.30399002
+license	purchase	2	0.10000000	4.40935053
+local	riba	10	0.50000000	2.87687366
+london	place	10	0.50000000	2.79253251
+london	portland	10	0.50000000	2.56938896
+london	portland place	10	0.50000000	2.92606390
+london	riba	10	0.50000000	0.55448594
+london	support	3	0.15000000	1.68012690
+london	support riba	3	0.15000000	2.09938533
+london	support riba org	3	0.15000000	2.16392385
+london	w1b	10	0.50000000	2.30702470
+london	w1b 1ad	10	0.50000000	2.16392385
+london w1b	place	10	0.50000000	2.81233514
+london w1b	portland	10	0.50000000	2.58919159
+london w1b	portland place	10	0.50000000	2.94586653
+london w1b	riba	10	0.50000000	0.57428857
+london w1b	riba org	10	0.50000000	2.32682732
+london w1b	riba org registered	10	0.50000000	2.40687003
+london w1b	support	3	0.15000000	1.69992953
+london w1b	support riba	3	0.15000000	2.11918796
+london w1b	support riba org	3	0.15000000	2.18372648
+london w1b 1ad	org	10	0.50000000	2.22454847
+london w1b 1ad	org registered	10	0.50000000	2.31155985
+london w1b 1ad	org registered charity	10	0.50000000	2.40687003
+london w1b 1ad	place	10	0.50000000	2.63001358
+london w1b 1ad	portland	10	0.50000000	2.40687003
+london w1b 1ad	portland place	10	0.50000000	2.76354497
+london w1b 1ad	riba	10	0.50000000	0.39196701
+london w1b 1ad	riba org	10	0.50000000	2.14450577
+london w1b 1ad	riba org registered	10	0.50000000	2.22454847
+london w1b 1ad	support	3	0.15000000	1.51760797
+london w1b 1ad	support riba	3	0.15000000	1.93686640
+london w1b 1ad	support riba org	3	0.15000000	2.00140492
+markets	open	2	0.10000000	8.11065251
+materials	tags	2	0.25000000	6.97121822
+matter	size	2	0.10000000	5.40260230
+matter	world	2	0.10000000	4.42804266
+media	policy	4	0.20000000	4.70945512
+media	social	4	0.20000000	6.31889304
+media policy	social	4	0.20000000	7.01204022
+members	practices	2	0.10000000	5.24845162
+members	riba	2	0.10000000	1.26743575
+members	voice	2	0.10000000	5.24845162
+membership	page	2	0.10000000	4.52713357
+membership	related	2	0.10000000	4.52713357
+membership	related industry	2	0.10000000	4.81481564
+membership	related industry visit	2	0.10000000	4.99713720
+membership	visit	2	0.10000000	2.69455210
+membership	work	2	0.10000000	3.28333927
+membership page	related	2	0.10000000	4.77844799
+membership page	related industry	2	0.10000000	5.06613007
+membership page	related industry visit	2	0.10000000	5.24845162
+membership page	visit	2	0.10000000	2.94586653
+membership page	work	2	0.10000000	3.53465370
+midlands	riba	10	0.50000000	1.26743575
+midlands	riba east	10	0.50000000	5.58492386
+midlands	riba west	10	0.50000000	5.58492386
+midlands	west	10	0.50000000	3.63901371
+modern	slavery	8	0.40000000	5.62574586
+modern	slavery statement	8	0.40000000	6.31889304
+modern	statement	8	0.40000000	4.25519985
+modern slavery	statement	8	0.40000000	5.35381214
+more	out	3	0.15000000	4.20994326
+more	people	2	0.10000000	2.51826725
+more	read	2	0.17500000	3.85326832
+more	riba	2	0.10000000	0.00000000
+more	specs	2	0.25000000	4.36409394
+more	specsless	2	0.25000000	4.76955905
+more	specsless specs	2	0.25000000	5.46270623
+more	take	2	0.10000000	2.26403311
+more	visit	2	0.10000000	1.55068322
+more	visit architecture	2	0.10000000	2.75465603
+more	visit architecture com	2	0.10000000	2.82364890
+more	want	2	0.10000000	3.16012114
+more about	people	2	0.10000000	3.37445406
+more about	take	2	0.10000000	3.12021992
+more about	visit	2	0.10000000	2.40687003
+more about	visit architecture	2	0.10000000	3.61084283
+more about	visit architecture com	2	0.10000000	3.67983571
+more about	want	2	0.10000000	4.01630794
+more specsless	specs	2	0.25000000	6.78889667
+multi	new	2	0.17500000	5.36981248
+national	riba	2	0.10000000	1.55511782
+national	studio	2	0.17500000	7.48204385
+national award	riba	2	0.10000000	2.87687366
+nations	regions	10	0.50000000	5.40260230
+nations	regions chapters	10	0.50000000	6.09574948
+need	support	2	0.10000000	5.20648743
+new	primary	2	0.17500000	4.27120019
+new	system	2	0.17500000	5.36981248
+new	urban	2	0.17500000	4.67666530
+new	zealand	2	0.10000000	4.67666530
+north	riba	10	0.50000000	1.00507148
+north	venue	7	0.35000000	3.46180726
+north	venue hire	7	0.35000000	4.22394731
+north	venue hire riba	7	0.35000000	5.32255960
+north	west	10	0.50000000	3.37664945
+north east	riba	10	0.50000000	2.87687366
+north west	riba	10	0.50000000	2.87687366
+now	open	2	0.10000000	4.53410224
+now	personalize	3	0.37500000	2.28281044
+now	receive	3	0.37500000	3.28133927
+now	receive updates	3	0.37500000	3.43548995
+now	receive updates based	3	0.37500000	3.61781150
+now	riba	2	0.10000000	0.00000000
+now	updates	3	0.37500000	3.14780787
+now	updates based	3	0.37500000	3.28133927
+now receive	personalize	3	0.37500000	2.74584540
+now receive	updates	3	0.37500000	3.61084283
+now receive	updates based	3	0.37500000	3.74437423
+now receive updates	personalize	3	0.37500000	2.92816695
+now receive updates	stream	3	0.37500000	2.98223418
+office	press	10	0.50000000	6.78889667
+offices	start	3	0.37500000	2.89029668
+offices	start following	3	0.37500000	3.00470703
+offices	stream	3	0.37500000	2.51223055
+offices	users	3	0.37500000	3.20537773
+org	registered	10	0.50000000	2.31155985
+org	registered charity	10	0.50000000	2.40687003
+org	riba	10	0.50000000	0.39196701
+org	royal	10	0.50000000	1.94944518
+org	royal charter	10	0.50000000	2.14450577
+org	support	3	0.15000000	1.51760797
+org	support riba	3	0.15000000	1.93686640
+org	w1b 1ad	10	0.50000000	2.00140492
+org registered	riba	10	0.50000000	0.47897839
+org registered	royal	10	0.50000000	2.03645656
+org registered	royal charter	10	0.50000000	2.23151714
+org registered	support	3	0.15000000	1.60461935
+org registered	support riba	3	0.15000000	2.02387778
+org registered	w1b 1ad	10	0.50000000	2.08841630
+org registered charity	riba	10	0.50000000	0.57428857
+org registered charity	royal	10	0.50000000	2.13176674
+org registered charity	royal charter	10	0.50000000	2.32682732
+org registered charity	support	3	0.15000000	1.69992953
+org registered charity	support riba	3	0.15000000	2.11918796
+org registered charity	w1b 1ad	10	0.50000000	2.18372648
+other	riba	10	0.50000000	1.77826137
+other	riba services	10	0.50000000	6.09574948
+other	services	10	0.50000000	4.73477293
+other riba	services	10	0.50000000	5.83338522
+over	riba	3	0.15000000	1.26743575
+over	riba collections	2	0.10000000	4.48631157
+over	search	2	0.10000000	5.40260230
+over	years	2	0.10000000	5.17945875
+page	related	2	0.10000000	4.64491660
+page	related industry	2	0.10000000	4.93259867
+page	related industry visit	2	0.10000000	5.11492023
+page	visit	2	0.10000000	2.81233514
+page	work	2	0.10000000	3.40112230
+part	project	2	0.17500000	5.31489672
+pdf	riba	2	0.10000000	2.18372648
+pension	riba	10	0.50000000	2.87687366
+people	short	2	0.10000000	3.22030338
+people	short survey	2	0.10000000	3.29441135
+people	survey	2	0.10000000	3.18521206
+people	take	2	0.10000000	2.66068759
+people	visit	2	0.10000000	1.94733770
+people	visit architecture	2	0.10000000	3.15131051
+people	visit architecture com	2	0.10000000	3.22030338
+people	want	2	0.10000000	3.55677561
+personalize	receive	3	0.37500000	2.59169472
+personalize	receive updates	3	0.37500000	2.74584540
+personalize	receive updates based	3	0.37500000	2.92816695
+personalize	start	3	0.37500000	2.02529924
+personalize	start following	3	0.37500000	2.13970959
+personalize	stream	3	0.37500000	1.64723311
+personalize	updates	3	0.37500000	2.45816332
+personalize	updates based	3	0.37500000	2.59169472
+picture	save	3	0.37500000	7.48204385
+place	portland	10	0.50000000	2.81233514
+place	visit	10	0.50000000	2.81233514
+place	w1b	10	0.50000000	2.54997087
+place	w1b 1ad	10	0.50000000	2.40687003
+place london	portland	10	0.50000000	2.94586653
+place london	support	3	0.15000000	2.05660447
+place london	support riba	3	0.15000000	2.47586290
+place london	support riba org	3	0.15000000	2.54040142
+place london	w1b	10	0.50000000	2.68350227
+place london	w1b 1ad	10	0.50000000	2.54040142
+place london w1b	portland	10	0.50000000	2.81233514
+place london w1b	riba	10	0.50000000	0.79743212
+place london w1b	riba org	10	0.50000000	2.54997087
+place london w1b	riba org registered	10	0.50000000	2.63001358
+place london w1b	support	3	0.15000000	1.92307308
+place london w1b	support riba	3	0.15000000	2.34233151
+place london w1b	support riba org	3	0.15000000	2.40687003
+policy	privacy	10	0.50000000	5.40260230
+policy	safeguarding	4	0.20000000	5.40260230
+policy	social	4	0.20000000	4.30399002
+policy	social media	4	0.20000000	5.40260230
+portland	visit	10	0.50000000	2.58919159
+portland	w1b	10	0.50000000	2.32682732
+portland	w1b 1ad	10	0.50000000	2.18372648
+portland place	visit	10	0.50000000	2.94586653
+portland place	w1b	10	0.50000000	2.68350227
+portland place	w1b 1ad	10	0.50000000	2.54040142
+portland place london	support	3	0.15000000	2.21075515
+portland place london	support riba	3	0.15000000	2.63001358
+portland place london	support riba org	3	0.15000000	2.69455210
+portland place london	w1b	10	0.50000000	2.83765295
+portland place london	w1b 1ad	10	0.50000000	2.69455210
+practice	professional	2	0.10000000	4.59167209
+practice	professional architect	2	0.10000000	4.84298652
+practice	representative	2	0.10000000	4.99713720
+practice	student	2	0.10000000	4.84298652
+practice	work	2	0.10000000	3.46566082
+practices	riba	2	0.10000000	0.93096351
+practices	voice	2	0.10000000	4.91197939
+president	riba	4	0.20000000	2.87687366
+primary	school	2	0.17500000	6.45242443
+prizes	riba	2	0.10000000	0.79743212
+prizes	riba awards	2	0.10000000	5.11492023
+prizes	years	2	0.10000000	5.11492023
+products	project	2	0.25000000	3.70545881
+products	used	2	0.25000000	4.66863313
+products used	project	2	0.25000000	3.92860236
+professional	representative	2	0.10000000	4.81481564
+professional	student	2	0.10000000	4.66066496
+professional	voice	2	0.10000000	4.66066496
+professional architect	representative	2	0.10000000	5.06613007
+professional architect	student	2	0.10000000	4.91197939
+professional architect	voice	2	0.10000000	4.91197939
+project	used	2	0.25000000	3.70545881
+project	year	3	0.37500000	4.11092392
+projectsbuilt	projectsresidential	2	0.25000000	5.69028438
+projectsbuilt	projectsselected	2	0.25000000	6.09574948
+projectsbuilt	projectsselected projectsresidential	2	0.25000000	6.78889667
+projectsbuilt projectsselected	projectsresidential	2	0.25000000	6.78889667
+projectsresidential	projectsselected	2	0.25000000	6.09574948
+provided	text	2	0.25000000	5.11492023
+provided	text description	2	0.25000000	5.80806741
+publishing	riba	10	0.50000000	2.87687366
+purpose	serve	2	0.17500000	8.24418390
+rc000484	riba	10	0.50000000	1.26743575
+rc000484	royal	10	0.50000000	2.82491392
+rc000484	royal charter	10	0.50000000	3.01997450
+rc000484 riba	royal	10	0.50000000	3.04805747
+rc000484 riba	royal charter	10	0.50000000	3.24311805
+read	riba	3	0.15000000	1.11328507
+receive	updates	3	0.37500000	3.45669215
+receive	updates based	3	0.37500000	3.59022355
+receive updates	stream	3	0.37500000	2.79991262
+receive updates based	stream	3	0.37500000	2.98223418
+registered	riba	10	0.50000000	0.47897839
+registered	riba org	10	0.50000000	2.23151714
+registered	royal	10	0.50000000	2.03645656
+registered	royal charter	10	0.50000000	2.23151714
+registered	support	3	0.15000000	1.60461935
+registered	support riba	3	0.15000000	2.02387778
+registered	support riba org	3	0.15000000	2.08841630
+registered charity	riba	10	0.50000000	0.57428857
+registered charity	riba org	10	0.50000000	2.32682732
+registered charity	royal	10	0.50000000	2.13176674
+registered charity	royal charter	10	0.50000000	2.32682732
+registered charity	support	3	0.15000000	1.69992953
+registered charity	support riba	3	0.15000000	2.11918796
+registered charity	support riba org	3	0.15000000	2.18372648
+related	visit	2	0.10000000	2.81233514
+related	work	2	0.10000000	3.40112230
+related industry	visit	2	0.10000000	3.10001721
+related industry	work	2	0.10000000	3.68880438
+related industry visit	work	2	0.10000000	3.87112593
+representative	student	2	0.10000000	5.06613007
+reputation	world	2	0.10000000	6.21980213
+riba	riba london	2	0.10000000	2.87687366
+riba	rooms	6	0.30000000	1.08511419
+riba	royal	10	0.50000000	0.11686372
+riba	royal charter	10	0.50000000	0.31192430
+riba	services	10	0.50000000	1.51589711
+riba	south	10	0.50000000	0.93096351
+riba	south east	10	0.50000000	1.77826137
+riba	south south	10	0.50000000	2.18372648
+riba	south south east	10	0.50000000	2.87687366
+riba	south west	10	0.50000000	2.18372648
+riba	south west wessex	10	0.50000000	2.87687366
+riba	study	6	0.30000000	1.44975730
+riba	study rooms	6	0.30000000	1.77826137
+riba	support	3	0.15000000	0.00000000
+riba	team	2	0.10000000	1.62411069
+riba	technology	2	0.10000000	2.87687366
+riba	transforming	2	0.10000000	2.87687366
+riba	venue	7	0.35000000	1.01612132
+riba	venue hire	7	0.35000000	1.77826137
+riba	visit	10	0.50000000	0.57428857
+riba	w1b	10	0.50000000	0.31192430
+riba	w1b 1ad	10	0.50000000	0.16882346
+riba	website	3	0.15000000	0.21428583
+riba	website terms	3	0.15000000	0.33789979
+riba	wessex	10	0.50000000	1.08511419
+riba	west	10	0.50000000	0.93096351
+riba	west midlands	10	0.50000000	2.87687366
+riba	west wessex	10	0.50000000	1.77826137
+riba	work	4	0.20000000	0.24678500
+riba	years	2	0.10000000	1.26743575
+riba	yorkshire	10	0.50000000	2.87687366
+riba architecture	rooms	6	0.30000000	4.81481564
+riba architecture	study	6	0.30000000	5.17945875
+riba architecture	study rooms	6	0.30000000	5.50796282
+riba architecture study	rooms	6	0.30000000	5.91342793
+riba awards	years	2	0.10000000	5.58492386
+riba financial	services	4	0.20000000	5.83338522
+riba north	venue	7	0.35000000	3.92262246
+riba north	venue hire	7	0.35000000	4.68476251
+riba north	west	10	0.50000000	3.83746465
+riba org	royal	10	0.50000000	1.86940248
+riba org	royal charter	10	0.50000000	2.06446306
+riba org	support	3	0.15000000	1.43756526
+riba org	w1b	10	0.50000000	2.06446306
+riba org	w1b 1ad	10	0.50000000	1.92136221
+riba org registered	royal	10	0.50000000	1.94944518
+riba org registered	royal charter	10	0.50000000	2.14450577
+riba org registered	support	3	0.15000000	1.51760797
+riba org registered	w1b	10	0.50000000	2.14450577
+riba org registered	w1b 1ad	10	0.50000000	2.00140492
+riba south	south	10	0.50000000	3.45669215
+riba south	south east	10	0.50000000	4.30399002
+riba south	wessex	10	0.50000000	3.61084283
+riba south	west	10	0.50000000	3.45669215
+riba south	west wessex	10	0.50000000	4.30399002
+riba south west	wessex	10	0.50000000	5.40260230
+rooms	study	6	0.30000000	4.48631157
+royal	support riba org	3	0.15000000	1.72630163
+royal	work	2	0.10000000	1.11111599
+royal charter	support riba org	3	0.15000000	1.92136221
+short	survey	2	0.10000000	3.49059371
+short	take	2	0.10000000	2.96606924
+short	visit	2	0.10000000	2.25271935
+short	visit architecture	2	0.10000000	3.45669215
+short	visit architecture com	2	0.10000000	3.52568503
+short survey	take	2	0.10000000	3.04017721
+short survey	visit	2	0.10000000	2.32682732
+short survey	visit architecture	2	0.10000000	3.53080013
+short survey	visit architecture com	2	0.10000000	3.59979300
+size	world	2	0.10000000	4.61036422
+slavery	statement	8	0.40000000	4.66066496
+south	south east	10	0.50000000	4.14983934
+south	wessex	10	0.50000000	3.45669215
+south	west	10	0.50000000	3.30254148
+south	west wessex	10	0.50000000	4.14983934
+south west	wessex	10	0.50000000	4.70945512
+specs	specsless	2	0.25000000	6.09574948
+start	stream	3	0.37500000	2.07936646
+start	users	3	0.37500000	2.77251364
+start following	stream	3	0.37500000	2.19377681
+start following	users	3	0.37500000	2.88692400
+statement	terms	5	0.25000000	2.82011533
+statement	use	5	0.25000000	2.65245093
+statement	website	5	0.25000000	3.20204994
+statement	website terms	5	0.25000000	3.32566389
+states	united	3	0.30000000	7.70518740
+stream	updates	3	0.37500000	2.51223055
+stream	updates based	3	0.37500000	2.64576194
+student	work	2	0.10000000	3.53465370
+support	w1b	3	0.15000000	1.43756526
+support	w1b 1ad	3	0.15000000	1.29446442
+support	work	10	0.50000000	3.49268950
+support riba	w1b	3	0.15000000	1.85682369
+support riba	w1b 1ad	3	0.15000000	1.71372285
+support riba org	w1b	3	0.15000000	1.92136221
+support riba org	w1b 1ad	3	0.15000000	1.77826137
+survey	take	2	0.10000000	2.93097792
+survey	visit	2	0.10000000	2.21762803
+survey	visit architecture	2	0.10000000	3.42160084
+survey	visit architecture com	2	0.10000000	3.49059371
+tags	top	3	0.37500000	6.97121822
+take	there	3	0.37500000	4.50651428
+take	visit	2	0.10000000	1.69310356
+take	visit architecture	2	0.10000000	2.89707637
+take	visit architecture com	2	0.10000000	2.96606924
+terms	use	10	0.50000000	3.34559811
+terms	using	2	0.10000000	3.05122705
+terms	using architecture	2	0.10000000	3.27437060
+terms	using architecture com	2	0.10000000	3.40790199
+terms	website	5	0.25000000	3.20204994
+through	work	2	0.10000000	5.48056385
+use	using	2	0.10000000	2.88356265
+use	using architecture	2	0.10000000	3.10670620
+use	using architecture com	2	0.10000000	3.24023759
+use	website	5	0.25000000	3.03438554
+use	website terms	5	0.25000000	3.15799949
+use	work	2	0.17500000	2.42252769
+use cookies	using	2	0.10000000	4.42177305
+use cookies	using architecture	2	0.10000000	4.64491660
+use cookies	using architecture com	2	0.10000000	4.77844799
+visit	want	2	0.10000000	2.58919159
+visit	work	2	0.10000000	1.56854084
+visit architecture	want	2	0.10000000	3.79316439
+visit architecture com	want	2	0.10000000	3.86215726
+wessex	west	10	0.50000000	3.45669215

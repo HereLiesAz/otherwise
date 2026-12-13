@@ -1,0 +1,3851 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+1880s	artworks	2	0.04444444	6.08329980
+1880s	discover	2	0.04444444	4.29740545
+1880s	discover artworks	2	0.04444444	7.13061879
+1880s	speak	2	0.04444444	6.21432806
+1880s	today	2	0.04444444	4.35803007
+1960s	artists	3	0.06000000	4.10209669
+1960s	black	2	0.04000000	4.52054900
+1960s	black artists	2	0.04000000	6.07282850
+1960s	early	2	0.04000000	5.26189828
+1960s	emerged	3	0.06000000	5.29963861
+1960s	movement	2	0.04000000	4.46339058
+1960s	usa	2	0.04000000	5.15653777
+1970s	art	2	0.04000000	3.37058214
+1970s	movement	2	0.04000000	5.84968495
+1980s	new	2	0.04000000	4.15866705
+1980s	new york	2	0.04000000	4.96042289
+1980s	york	2	0.04000000	4.70758755
+2nd	listen	2	0.04222222	3.65493256
+aata	online	3	0.12000000	6.97361504
+about	all	2	0.04444444	0.78848329
+about	already	2	0.04444444	4.32362864
+about	art	4	0.10222222	0.48021038
+about	conservation	3	0.12000000	2.33119848
+about	conservation institute	3	0.12000000	5.01677582
+about	country	2	0.04222222	3.22501635
+about	department	3	0.12000000	4.15372961
+about	despite	2	0.04222222	1.44354353
+about	education	3	0.12000000	3.63048146
+about	education department	3	0.12000000	5.01677582
+about	find	2	0.04444444	1.95338490
+about	foundation	4	0.16000000	5.01677582
+about	getty	4	0.16000000	2.11261074
+about	getty museum	4	0.16000000	4.32362864
+about	gri	4	0.16000000	3.45863120
+about	institute	3	0.12000000	2.64965221
+about	know	2	0.04444444	3.95206509
+about	learn	2	0.12222222	3.62143163
+about	learn more	2	0.12222222	5.01677582
+about	listen	3	0.06444444	0.00000000
+about	matter	2	0.04444444	2.76548402
+about	more	4	0.16666667	1.40046706
+about	museum	4	0.16000000	1.75494694
+about	news	5	0.10888889	0.63653650
+about	news stories	4	0.08666667	2.71933213
+about	past	2	0.04222222	1.46746096
+about	past year	2	0.04222222	2.86746460
+about	paul	4	0.16000000	3.40733791
+about	paul getty	4	0.16000000	4.10048509
+about	paul getty museum	4	0.16000000	5.01677582
+about	problem	3	0.06666667	2.43403692
+about	really	3	0.06444444	2.14379581
+about	stories	5	0.12666667	2.91994254
+about	talk	3	0.06444444	4.32362864
+about	want	2	0.04444444	5.01677582
+about	why	2	0.04444444	2.64653208
+about	world	3	0.06222222	1.25143148
+about	year	2	0.04222222	1.48424244
+above	accompanying	2	0.04444444	4.26130044
+above	accompanying box	2	0.04444444	4.43565383
+above	image	6	0.13111111	4.43646126
+above	image listen	4	0.08666667	4.96165301
+above	listen	7	0.15111111	2.23253319
+above	question	4	0.08444444	4.11288044
+above	question listen	2	0.04222222	4.18239198
+above	report	2	0.04222222	1.95787360
+above image	accompanying	2	0.04444444	4.78521370
+above image	accompanying box	2	0.04444444	4.95956709
+above image	box	2	0.04444444	4.86859531
+above image	listen	6	0.13111111	2.61447619
+above image	question	3	0.06444444	4.36650337
+above image	question listen	2	0.04222222	4.70630524
+above image listen	listen	4	0.08666667	2.85258608
+above image listen	question	3	0.06444444	5.01858906
+above image listen	question listen	2	0.04222222	5.35839093
+above report	listen	2	0.04222222	3.65493256
+access	any	2	0.20000000	2.47399532
+access	any use	2	0.20000000	2.59158841
+access	available	2	0.20000000	2.51748044
+access	available free	2	0.20000000	2.59158841
+access	charge	2	0.20000000	2.44848756
+access	download	2	0.20000000	2.41928841
+access	download more	2	0.20000000	2.44848756
+access	free	2	0.20000000	2.11732038
+access	images	2	0.20000000	2.18555366
+access	images available	2	0.20000000	2.75864249
+access	images available free	2	0.20000000	2.85395267
+access	more	2	0.20000000	1.72255056
+access	open	2	0.20000000	2.09210896
+access	search share	2	0.20000000	2.95931319
+access	share	2	0.20000000	2.85395267
+access	use	2	0.20000000	2.20047075
+access images	any	2	0.20000000	2.68163469
+access images	any use	2	0.20000000	2.79922777
+access images	available	2	0.20000000	2.72511980
+access images	available free	2	0.20000000	2.79922777
+access images	charge	2	0.20000000	2.65612693
+access images	download	2	0.20000000	2.62692777
+access images	download more	2	0.20000000	2.65612693
+access images	free	2	0.20000000	2.32495974
+access images	more	2	0.20000000	1.93018993
+access images	open	2	0.20000000	2.29974833
+access images	search share	2	0.20000000	3.16695255
+access images	share	2	0.20000000	3.06159204
+access images	use	2	0.20000000	2.40811011
+access images available	any	2	0.20000000	2.84868877
+access images available	any use	2	0.20000000	2.96628186
+access images available	charge	2	0.20000000	2.82318101
+access images available	download	2	0.20000000	2.79398186
+access images available	download more	2	0.20000000	2.82318101
+access images available	free	2	0.20000000	2.49201383
+access images available	more	2	0.20000000	2.09724401
+access images available	open	2	0.20000000	2.46680241
+access images available	search share	2	0.20000000	3.33400664
+access images available	share	2	0.20000000	3.22864612
+access images available	use	2	0.20000000	2.57516420
+accompanying	article	3	0.06666667	3.62907344
+accompanying	box	4	0.08888889	5.15827538
+accompanying	image	2	0.04444444	3.47510224
+accompanying	listen	2	0.04444444	1.12920391
+accompanying	message	2	0.04444444	4.56566943
+accompanying	phone	2	0.04444444	4.32725841
+accompanying	read	2	0.04444444	3.96831332
+accompanying	real	2	0.04444444	5.29803733
+accompanying	see	2	0.04444444	2.93153891
+accompanying box	article	3	0.06666667	3.80342682
+accompanying box	image	2	0.04444444	3.64945563
+accompanying box	listen	2	0.04444444	1.30355730
+accompanying box	message	2	0.04444444	4.74002282
+accompanying box	phone	2	0.04444444	4.50161180
+accompanying box	read	2	0.04444444	4.14266670
+accompanying box	real	2	0.04444444	5.47239071
+accompanying box	see	2	0.04444444	3.10589230
+acquisition	highlights	2	0.20000000	5.77995161
+acquisitions	donations	3	0.12000000	6.64819264
+acquisitions	new	3	0.12000000	4.56413215
+acquisitions donations	new	3	0.12000000	5.25727933
+activities	concerts	2	0.08000000	4.88460405
+activities	family	2	0.20000000	6.49404196
+activities	festivals	2	0.08000000	5.03875473
+activities	garden	2	0.08000000	4.22782451
+activities	garden concerts	2	0.08000000	5.03875473
+activities	interactive	2	0.08000000	3.84035297
+activities festivals	concerts	2	0.08000000	5.51321271
+activities festivals	garden	2	0.08000000	4.85643317
+activities festivals	garden concerts	2	0.08000000	5.66736339
+activities festivals	interactive	2	0.08000000	4.46896163
+admission	always	2	0.20000000	5.56200287
+admission	always free	2	0.20000000	6.25515005
+admission	during	2	0.04444444	3.85725478
+admission	during uniqlo	2	0.04444444	4.46339058
+admission	during uniqlo friday	2	0.04444444	4.86885569
+admission	free	5	0.26666667	3.50361474
+admission	friday	2	0.04444444	3.95256496
+admission	friday nights	2	0.04444444	4.05792548
+admission	nights	2	0.04444444	3.72942141
+admission	uniqlo	2	0.04444444	3.81280302
+admission	uniqlo friday	2	0.04444444	4.30923990
+admission	uniqlo friday nights	2	0.04444444	4.46339058
+admission during	free	2	0.04444444	2.94399895
+admission during	friday	2	0.04444444	5.18470864
+admission during	friday nights	2	0.04444444	5.29006916
+admission during	nights	2	0.04444444	4.96156509
+admission during	uniqlo	2	0.04444444	5.04494670
+admission during	uniqlo friday	2	0.04444444	5.54138359
+admission during	uniqlo friday nights	2	0.04444444	5.69553427
+admission during uniqlo	free	2	0.04444444	3.50361474
+admission during uniqlo	friday	2	0.04444444	5.74432443
+admission during uniqlo	friday nights	2	0.04444444	5.84968495
+admission during uniqlo	nights	2	0.04444444	5.52118088
+adult	learners	3	0.12000000	8.43995211
+affiliate	art	2	0.04444444	1.49877997
+affiliate	boundary	2	0.04444444	4.30330517
+affiliate	boundary breaking	2	0.04444444	4.47035925
+affiliate	boundary breaking ideas	2	0.04444444	4.56566943
+affiliate	breaking	2	0.04444444	4.31880936
+affiliate	breaking ideas	2	0.04444444	4.56566943
+affiliate	contemporary	2	0.04444444	4.43026480
+affiliate	contemporary art	2	0.04444444	4.67102995
+affiliate	experimental	2	0.04444444	4.43026480
+affiliate	experimental art	2	0.04444444	4.56566943
+affiliate	ideas	2	0.04444444	3.63547580
+affiliate	queens	2	0.04444444	3.51835044
+affiliate	visit	2	0.04444444	3.42783643
+african	american	2	0.04222222	6.68795931
+african	art	2	0.04444444	2.99901859
+african	new	2	0.04222222	4.14127530
+against	all	2	0.04444444	3.23083032
+against	article	2	0.04222222	3.72396265
+against	fight	4	0.08444444	6.89201640
+against	part	3	0.06444444	3.05408711
+against	rights	2	0.04222222	6.76597568
+against	world	2	0.04222222	3.30601299
+aids	collection	3	0.12000000	3.50388073
+aids	collection inventories	3	0.12000000	5.54958035
+aids	collection inventories finding	3	0.12000000	6.64819264
+aids	finding	3	0.12000000	5.26189828
+aids	inventories	3	0.12000000	5.26189828
+aids	inventories finding	3	0.12000000	5.95504546
+all	artful	4	0.08888889	3.00768677
+all	artful experiences	4	0.08888889	3.41315188
+all	courses	2	0.08000000	3.50016326
+all	events	4	0.08888889	1.73139331
+all	exhibitions	3	0.12000000	3.53093492
+all	experiences	4	0.08888889	2.80701608
+all	family	2	0.08000000	3.95214838
+all	film	2	0.08000000	2.87492728
+all	food	2	0.08000000	5.20491135
+all	getty	3	0.12000000	2.01306420
+all	getty research	3	0.12000000	3.41315188
+all	getty research institute	3	0.12000000	4.51176417
+all	hand	2	0.04444444	3.95214838
+all	institute	3	0.12000000	2.83778774
+all	institute publications	3	0.12000000	3.41315188
+all	long	4	0.08888889	2.95361955
+all	masks	2	0.04444444	4.10629906
+all	news	2	0.04444444	0.00000000
+all	news page	2	0.04444444	0.84500252
+all	news report	2	0.04444444	0.56100134
+all	other	2	0.04444444	1.96231900
+all	page	2	0.04444444	0.70288192
+all	performances	2	0.08000000	2.61881956
+all	publications	3	0.12000000	2.69260573
+all	report	2	0.04444444	0.42704916
+all	required	2	0.04444444	3.81861699
+all	research	3	0.12000000	1.95971822
+all	research institute	3	0.12000000	3.81861699
+all	research institute publications	3	0.12000000	4.10629906
+all	talks	2	0.08000000	2.79696574
+all	tours	2	0.08000000	1.64639371
+all	view	6	0.13333333	3.51543073
+all	visitors	2	0.04444444	4.51176417
+all	year	4	0.08888889	2.41681844
+all	year long	4	0.08888889	3.41315188
+all events	view	4	0.08888889	6.64511098
+all getty	institute	3	0.12000000	4.28106903
+all getty	institute publications	3	0.12000000	4.85643317
+all getty	publications	3	0.12000000	4.13588702
+all getty	research	3	0.12000000	3.40299951
+all getty	research institute	3	0.12000000	5.26189828
+all getty	research institute publications	3	0.12000000	5.54958035
+all getty research	institute	3	0.12000000	4.97421621
+all getty research	institute publications	3	0.12000000	5.54958035
+all getty research	publications	3	0.12000000	4.82903420
+all visitors	masks	2	0.04444444	7.64144441
+all visitors	required	2	0.04444444	7.35376234
+all year	artful	4	0.08888889	5.15653777
+all year	artful experiences	4	0.08888889	5.56200287
+all year	experiences	4	0.08888889	4.95586707
+all year	long	4	0.08888889	5.10247054
+all year long	artful	4	0.08888889	5.44421984
+all year long	artful experiences	4	0.08888889	5.84968495
+all year long	experiences	4	0.08888889	5.24354914
+already	mighty	2	0.04444444	8.07222733
+always	free	2	0.20000000	4.19676192
+america	january	2	0.06222222	7.44532954
+american	history	2	0.06222222	5.47320737
+american	pre	2	0.12222222	7.80396334
+analysis	collection	3	0.12000000	3.34973005
+analysis	gci	3	0.12000000	3.53221124
+analysis	gci reference	3	0.12000000	5.10774760
+analysis	gci reference collection	3	0.12000000	5.39542967
+analysis	materials	3	0.12000000	4.54813181
+analysis	reference	3	0.12000000	4.88460405
+analysis	reference collection	3	0.12000000	5.10774760
+ancient	greece	2	0.06222222	9.09673165
+andy	warhol	3	0.06444444	9.06164033
+angeles	art	2	0.06222222	3.09186874
+angeles	los	3	0.10222222	7.64944737
+answer	find	2	0.04444444	6.36981296
+answers	article	2	0.04444444	3.95757750
+answers	find	5	0.11111111	5.49434422
+answers	issue	2	0.04444444	6.28046786
+answers	questions	3	0.06666667	5.55370407
+antiquity	drawing	2	0.08000000	7.27564456
+any	available	2	0.20000000	2.60752672
+any	available free	2	0.20000000	2.68163469
+any	charge	2	0.20000000	2.53853384
+any	free	2	0.20000000	2.20736666
+any	hell	2	0.04000000	3.86028968
+any	idea	3	0.06222222	4.40440129
+any	images	3	0.22222222	2.38096046
+any	images available	2	0.20000000	2.84868877
+any	images available free	2	0.20000000	2.94399895
+any	open	2	0.20000000	2.18215524
+any	open access	2	0.20000000	2.47399532
+any	open access images	2	0.20000000	2.68163469
+any	use	2	0.20000000	2.29051703
+any idea	hell	2	0.04000000	8.15227004
+any use	available	2	0.20000000	2.72511980
+any use	available free	2	0.20000000	2.79922777
+any use	charge	2	0.20000000	2.65612693
+any use	free	2	0.20000000	2.32495974
+any use	images	2	0.20000000	2.39319303
+any use	images available	2	0.20000000	2.96628186
+any use	images available free	2	0.20000000	3.06159204
+any use	open	2	0.20000000	2.29974833
+any use	open access	2	0.20000000	2.59158841
+any use	open access images	2	0.20000000	2.79922777
+appointment	make	2	0.20000000	7.92912649
+apr	through	3	0.06666667	5.95813665
+april	through	2	0.14000000	5.95813665
+architecture	art	4	0.14000000	3.06520049
+architecture	art garden	2	0.08000000	6.18866031
+architecture	garden	2	0.08000000	4.68458292
+architecture	tours	2	0.08000000	3.72875496
+architecture tours	art	2	0.08000000	2.96511703
+architecture tours	art garden	2	0.08000000	6.64819264
+architecture tours	garden	2	0.08000000	5.14411525
+archive	photo	3	0.12000000	8.43995211
+archives	gallery	2	0.20000000	5.47582518
+archives	institutional	3	0.12000000	7.45912286
+areas	collecting	3	0.12000000	5.09591314
+areas	core	4	0.16000000	6.01220388
+areas	major	3	0.12000000	4.41769161
+areas	major collecting	3	0.12000000	6.70535106
+areas	work	4	0.16000000	5.07938384
+around	world	2	0.06000000	5.33138731
+arrivals	new	2	0.04444444	5.25727933
+arrive	bit	2	0.04444444	4.59751739
+arrive	gustavo	2	0.04444444	4.71258672
+arrive	http	2	0.04444444	3.94882197
+arrive	http bit	2	0.04444444	7.03986443
+arrive	listen	4	0.08888889	1.95474028
+arrive	note	2	0.04444444	4.74229188
+arrive	part	2	0.04444444	2.26326513
+arrive	plz	2	0.04444444	3.47456604
+arrive	world	2	0.04222222	2.88675456
+arrive	yfrog	2	0.04444444	5.25647321
+arrived	news	2	0.04222222	2.77058217
+arrived	thumbnail	2	0.04222222	4.22919720
+arrived	thumbnail thumbnail	2	0.04222222	5.90097824
+arrived	thumbnail thumbnail thumbnail	2	0.04222222	6.15229267
+art	art history	2	0.04444444	1.57882267
+art	art history new	2	0.04444444	1.66583405
+art	artists	4	0.08444444	1.04845245
+art	arts	2	0.04000000	1.86650475
+art	arts movement	2	0.04000000	2.27196985
+art	before	2	0.12222222	4.06372932
+art	black	3	0.06222222	1.56698822
+art	black arts	2	0.04000000	2.27196985
+art	black arts movement	2	0.04000000	2.45429141
+art	body	2	0.04000000	4.06372932
+art	boundary	2	0.04444444	1.49877997
+art	boundary breaking	2	0.04444444	1.66583405
+art	boundary breaking ideas	2	0.04444444	1.76114423
+art	breaking	3	0.06444444	1.88584771
+art	breaking ideas	2	0.04444444	1.76114423
+art	characterized	2	0.04222222	4.06372932
+art	city	3	0.06444444	1.88584771
+art	city moma	2	0.04444444	1.76114423
+art	collection	4	0.08666667	0.59399501
+art	contemporary	3	0.06444444	1.99730315
+art	cultural	2	0.04222222	0.97748304
+art	day	2	0.04000000	2.91104981
+art	department	2	0.04444444	2.20743133
+art	despite	2	0.04444444	0.54179032
+art	enjoy	3	0.22000000	3.62189657
+art	essay	2	0.04444444	2.67743496
+art	events	2	0.04444444	0.00000000
+art	ever	2	0.12222222	3.75357439
+art	experimental	2	0.04444444	1.62573959
+art	explore	5	0.22444444	3.38053247
+art	films	2	0.04444444	1.16230773
+art	films performances	2	0.04444444	1.98428778
+art	founded	2	0.04000000	4.06372932
+art	french	2	0.04000000	4.06372932
+art	gallery	2	0.20000000	2.08043164
+art	garden	2	0.08000000	1.46103964
+art	get	5	0.11111111	1.16450795
+art	gifts	2	0.20000000	4.06372932
+art	graffiti	2	0.04000000	2.27196985
+art	group	2	0.04000000	3.14743859
+art	haven	2	0.04444444	1.98428778
+art	haven yale	2	0.04444444	2.45429141
+art	haven yale university	2	0.04444444	2.96511703
+art	heilbrunn	2	0.04444444	1.57882267
+art	heilbrunn timeline	2	0.04444444	1.57882267
+art	history	3	0.06666667	1.80196622
+art	history essay	2	0.04444444	3.37058214
+art	history new	2	0.04444444	1.66583405
+art	history new york	2	0.04444444	1.49877997
+art	hours	2	0.12222222	4.06372932
+art	http	2	0.04444444	0.97268687
+art	http www	2	0.04444444	1.23051598
+art	http www metmuseum	2	0.04444444	1.42467199
+art	ideas	6	0.15111111	2.05472602
+art	images	2	0.04000000	0.00000000
+art	inbox	3	0.06666667	2.67743496
+art	included	2	0.04000000	3.37058214
+art	into	2	0.04000000	3.31651492
+art	jean	2	0.04000000	4.06372932
+art	join	3	0.14444444	2.39457218
+art	latest	2	0.04444444	1.98428778
+art	locations	2	0.06000000	4.06372932
+art	los	2	0.06222222	3.09186874
+art	los angeles	2	0.06222222	4.06372932
+art	made	2	0.04000000	2.25362072
+art	making	4	0.10444444	2.58115813
+art	making talks	2	0.04444444	1.98428778
+art	many	2	0.04000000	2.24457088
+art	metmuseum	2	0.04444444	1.66583405
+art	metmuseum org	2	0.04444444	1.86650475
+art	metmuseum org toah	2	0.04444444	1.98428778
+art	metropolitan	3	0.06666667	1.08480417
+art	metropolitan museum	3	0.06666667	1.10189860
+art	modern	5	0.10888889	2.19349824
+art	moma	2	0.04444444	0.00000000
+art	more	7	0.17111111	0.47373787
+art	movement	3	0.06000000	1.47346216
+art	museum	8	0.17555556	0.89468218
+art	music	2	0.12000000	2.16660934
+art	national	2	0.20000000	3.31651492
+art	national gallery	2	0.20000000	4.06372932
+art	new	7	0.15111111	1.11158021
+art	new haven	2	0.04444444	2.11781917
+art	new haven yale	2	0.04444444	2.67743496
+art	new york	6	0.13111111	1.77136578
+art	new york city	2	0.04444444	2.45429141
+art	offers	2	0.04444444	1.86650475
+art	often	2	0.04000000	2.67743496
+art	open	2	0.04444444	0.00000000
+art	org	2	0.04444444	0.59176287
+art	org toah	2	0.04444444	1.66583405
+art	part	2	0.04222222	0.00000000
+art	performances	3	0.14444444	2.06850586
+art	poetry	2	0.04222222	4.06372932
+art	political	2	0.04000000	2.51144982
+art	press	2	0.04444444	1.08819976
+art	production	2	0.04000000	4.06372932
+art	queens	2	0.04444444	0.71382524
+art	radical	3	0.06000000	2.59739225
+art	refers	3	0.06000000	1.27052131
+art	related	2	0.04222222	2.71770886
+art	school	3	0.06000000	4.06372932
+art	some	2	0.04000000	3.31651492
+art	space	2	0.04444444	2.96511703
+art	special	2	0.04444444	1.06300951
+art	special offers	2	0.04444444	1.98428778
+art	study	2	0.04000000	4.06372932
+art	talks	2	0.04444444	1.06799705
+art	tate	6	0.12000000	2.96511703
+art	term	6	0.12000000	2.04882630
+art	term refers	2	0.04000000	1.11929034
+art	term tate	3	0.06000000	4.06372932
+art	text	2	0.04000000	0.30252921
+art	text painted	2	0.04000000	0.88567549
+art	text painted usually	2	0.04000000	1.01920689
+art	timeline	2	0.04444444	1.23051598
+art	toah	2	0.04444444	1.49877997
+art	tours	3	0.10222222	0.75033415
+art	university	2	0.04444444	1.98428778
+art	university press	2	0.04444444	2.11781917
+art	usually	2	0.04000000	0.80563279
+art	visit	2	0.04444444	0.62331123
+art	visual	2	0.04000000	2.96511703
+art	while	3	0.06444444	2.97667786
+art	work	3	0.06222222	1.49330050
+art	works	4	0.18222222	2.82854150
+art	world	2	0.04222222	0.00000000
+art	www	2	0.04444444	0.49843093
+art	www metmuseum	2	0.04444444	1.57882267
+art	www metmuseum org	2	0.04444444	1.76114423
+art	yale	2	0.04444444	2.11781917
+art	yale university	2	0.04444444	2.45429141
+art	yale university press	2	0.04444444	2.67743496
+art	york	6	0.13111111	1.51853044
+art	york city	2	0.04444444	1.92956288
+art	york city moma	2	0.04444444	2.11781917
+art affiliate	boundary	2	0.04444444	4.47035925
+art affiliate	boundary breaking	2	0.04444444	4.63741334
+art affiliate	boundary breaking ideas	2	0.04444444	4.73272352
+art affiliate	breaking	2	0.04444444	4.48586344
+art affiliate	breaking ideas	2	0.04444444	4.73272352
+art affiliate	contemporary	2	0.04444444	4.59731888
+art affiliate	experimental	2	0.04444444	4.59731888
+art affiliate	experimental art	2	0.04444444	4.73272352
+art affiliate	ideas	2	0.04444444	3.80252988
+art affiliate	queens	2	0.04444444	3.68540452
+art affiliate	visit	2	0.04444444	3.59489052
+art events	get	2	0.04444444	3.82593231
+art events	latest	2	0.04444444	5.56200287
+art events	moma	2	0.04444444	3.04632456
+art events	offers	2	0.04444444	5.44421984
+art events	special	2	0.04444444	4.64072460
+art events	special offers	2	0.04444444	5.56200287
+art garden	tours	2	0.08000000	4.18828729
+art history	essay	2	0.04444444	5.56200287
+art history	heilbrunn	2	0.04444444	4.46339058
+art history	heilbrunn timeline	2	0.04444444	4.46339058
+art history	metropolitan	2	0.04444444	3.56390697
+art history	metropolitan museum	2	0.04444444	3.58100140
+art history	more	2	0.04444444	2.01023263
+art history	museum	2	0.04444444	2.40553451
+art history	new	2	0.04444444	2.77237269
+art history	new york	2	0.04444444	3.57412853
+art history	timeline	2	0.04444444	4.11508389
+art history	york	2	0.04444444	3.32129318
+art history essay	timeline	2	0.04444444	6.59999054
+art history new	heilbrunn	2	0.04444444	4.55040196
+art history new	heilbrunn timeline	2	0.04444444	4.55040196
+art history new	http	2	0.04444444	3.94426616
+art history new	http www	2	0.04444444	4.20209527
+art history new	http www metmuseum	2	0.04444444	4.39625128
+art history new	metropolitan	2	0.04444444	3.65091835
+art history new	metropolitan museum	2	0.04444444	3.66801278
+art history new	museum	2	0.04444444	2.49254589
+art history new	timeline	2	0.04444444	4.20209527
+art history new	york	2	0.04444444	3.40830456
+art made	refers	2	0.04000000	5.64674410
+art made	usually	2	0.04000000	5.58732068
+art making	films	2	0.04444444	4.74002282
+art making	films performances	2	0.04444444	5.56200287
+art making	join	2	0.04444444	4.79363227
+art making	more	2	0.04444444	2.70337981
+art making	performances	2	0.04444444	4.46756596
+art making	talks	2	0.04444444	4.64571214
+art making talks	films	2	0.04444444	4.92234438
+art making talks	films performances	2	0.04444444	5.74432443
+art making talks	join	2	0.04444444	4.97595383
+art making talks	more	2	0.04444444	2.88570137
+art making talks	performances	2	0.04444444	4.64988751
+art movement	radical	2	0.04000000	7.66676222
+art new	city	2	0.04444444	4.39885206
+art new	city moma	2	0.04444444	4.64571214
+art new	metropolitan	2	0.04444444	3.56390697
+art new	metropolitan museum	2	0.04444444	3.58100140
+art new	modern	2	0.04444444	4.18197813
+art new	moma	2	0.04444444	2.35317738
+art new	museum	4	0.08888889	3.09868169
+art new	york	4	0.08888889	4.01444036
+art new	york city	2	0.04444444	4.81413079
+art new	york city moma	2	0.04444444	5.00238709
+art new york	city	2	0.04444444	4.80431717
+art new york	city moma	2	0.04444444	5.05117725
+art new york	metropolitan	2	0.04444444	3.96937208
+art new york	metropolitan museum	2	0.04444444	3.98646651
+art new york	modern	2	0.04444444	4.58744323
+art new york	moma	2	0.04444444	2.75864249
+art new york	museum	4	0.08888889	3.50414680
+art space	open	2	0.04444444	4.86469768
+art term	tate	3	0.06000000	7.34133982
+artful	experiences	4	0.08888889	4.14493685
+artful	experiences all	4	0.08888889	5.15653777
+artful	experiences all year	4	0.08888889	5.84968495
+artful	long	4	0.08888889	4.29154033
+artful	year	4	0.08888889	3.75473922
+artful	year long	4	0.08888889	4.75107266
+artful experiences	long	4	0.08888889	4.69700544
+artful experiences	year	4	0.08888889	4.16020433
+artful experiences	year long	4	0.08888889	5.15653777
+artful experiences all	long	4	0.08888889	5.39015262
+artful experiences all	year	4	0.08888889	4.85335151
+artful experiences all	year long	4	0.08888889	5.84968495
+article	background	2	0.04444444	2.05422697
+article	box	3	0.06666667	3.71245504
+article	cup	3	0.06444444	3.69609780
+article	databases	3	0.12000000	3.80342682
+article	english	2	0.04222222	3.00341650
+article	following	3	0.06444444	4.11942053
+article	listen	4	0.08666667	0.63889502
+article	news	5	0.10888889	1.36909765
+article	news page	2	0.04444444	1.38942814
+article	page	2	0.04444444	1.24730754
+article	read	3	0.06666667	3.21564016
+article	reading	3	0.06666667	4.36304261
+article	really	3	0.06444444	2.87635696
+article	research	3	0.12000000	2.50414384
+article	research databases	3	0.12000000	5.74933697
+article	see	5	0.12444444	2.80302006
+article	thumbnail	2	0.04444444	1.93162465
+article	war	2	0.04222222	3.71704221
+article	world	5	0.10666667	2.52298913
+article	world cup	3	0.06444444	3.88552418
+article	world war	2	0.04222222	4.23942865
+article research	databases	3	0.12000000	6.49404196
+artist	friend	2	0.04000000	8.11144804
+artist	into	2	0.04444444	7.46959416
+artist	life	2	0.04222222	5.67139196
+artist	public	2	0.04000000	6.72515368
+artists	arts	2	0.04000000	3.57884855
+artists	associated	3	0.06000000	5.77607313
+artists	black	2	0.04000000	2.83749927
+artists	century	2	0.04000000	4.65911170
+artists	circle	2	0.04000000	5.77607313
+artists	collection	4	0.08444444	2.28036333
+artists	drawing	2	0.04000000	3.51315329
+artists	early	2	0.04000000	3.57884855
+artists	early 1960s	2	0.04000000	3.83016298
+artists	first	3	0.06444444	4.17355566
+artists	group	3	0.06000000	5.26524750
+artists	included	2	0.04000000	5.08292595
+artists	inspired	2	0.12000000	4.92087009
+artists	intellectuals	2	0.04000000	5.77607313
+artists	large	2	0.04222222	4.40302399
+artists	late	2	0.04000000	4.67746084
+artists	made	2	0.04222222	4.02003174
+artists	many	2	0.04000000	3.95691468
+artists	movement	2	0.04000000	2.78034085
+artists	new	2	0.04000000	1.49478806
+artists	new york	2	0.04000000	2.29654390
+artists	other	2	0.04000000	2.42812026
+artists	painted	2	0.04222222	2.60904477
+artists	refers	2	0.04000000	2.57740001
+artists	selected	2	0.04000000	4.38977877
+artists	since	3	0.06222222	4.91862290
+artists	usa	2	0.04000000	3.47348804
+artists	used	4	0.08000000	4.00300579
+artists	visual	2	0.04000000	4.67746084
+artists	visual arts	2	0.04000000	5.77607313
+artists	work	2	0.04000000	2.76381155
+artists	working	2	0.04000000	4.67746084
+artists	york	2	0.04000000	2.04370856
+artists working	late	2	0.04000000	8.43995211
+arts	black	2	0.04000000	4.40276596
+arts	emerged	2	0.04000000	4.77639046
+arts	ideological	2	0.04000000	5.26189828
+arts	ideological movement	2	0.04000000	5.03875473
+arts	movement	2	0.04000000	4.34560755
+arts	radical	2	0.04000000	5.46953765
+arts	visual	2	0.04000000	6.24272753
+arts movement	black	2	0.04000000	4.80823107
+arts movement	emerged	2	0.04000000	5.18185557
+arts movement	ideological	2	0.04000000	5.66736339
+arts movement	ideological movement	2	0.04000000	5.44421984
+arts movement	movement	2	0.04000000	4.75107266
+artworks	collection	3	0.06000000	3.85527862
+artworks	discover	2	0.04444444	4.16637718
+artworks	selected	3	0.06000000	6.71190846
+artworks	speak	2	0.04444444	6.08329980
+asked	frequently	3	0.12000000	6.64819264
+asked	questions	3	0.12000000	6.24685125
+asked questions	frequently	3	0.12000000	7.34133982
+assistance	center	3	0.12000000	4.50161180
+assistance	gci	3	0.12000000	3.53221124
+assistance	gci information	3	0.12000000	5.10774760
+assistance	gci information center	3	0.12000000	5.39542967
+assistance	information	3	0.12000000	3.87367677
+assistance	information center	3	0.12000000	5.10774760
+assistance	research	3	0.12000000	3.24884883
+attorney	california	2	0.08000000	6.36051057
+attorney	general	2	0.08000000	6.36051057
+attorney	report	2	0.08000000	3.55672940
+attorney general	california	2	0.08000000	6.76597568
+attorney general	report	2	0.08000000	3.96219451
+audio	discover	2	0.04444444	2.62969863
+audio	discover moma	2	0.04444444	3.02056494
+audio	discover moma highlights	2	0.04444444	3.11153671
+audio	guided	2	0.04444444	2.80615506
+audio	guided tours	2	0.04444444	3.06501670
+audio	guided tours discover	2	0.04444444	3.21162017
+audio	highlights	2	0.04444444	2.50280687
+audio	highlights use	2	0.04444444	2.93718333
+audio	listen	2	0.04444444	0.37778782
+audio	moma	2	0.04444444	1.56093930
+audio	moma highlights	2	0.04444444	2.97800532
+audio	moma highlights use	2	0.04444444	3.02056494
+audio	self	2	0.04444444	3.06501670
+audio	self guided	2	0.04444444	3.11153671
+audio	self guided tours	2	0.04444444	3.21162017
+audio	take	2	0.04444444	3.16032688
+audio	take self	2	0.04444444	3.16032688
+audio	take self guided	2	0.04444444	3.21162017
+audio	tours	2	0.04444444	2.00975485
+audio	tours discover	2	0.04444444	3.06501670
+audio	tours discover moma	2	0.04444444	3.16032688
+audio	use	2	0.04444444	1.69591474
+audio	video	2	0.20000000	5.11853455
+audio take	discover	2	0.04444444	2.96240438
+audio take	discover moma	2	0.04444444	3.35327069
+audio take	discover moma highlights	2	0.04444444	3.44424247
+audio take	guided	2	0.04444444	3.13886082
+audio take	guided tours	2	0.04444444	3.39772245
+audio take	guided tours discover	2	0.04444444	3.54432593
+audio take	highlights	2	0.04444444	2.83551263
+audio take	highlights use	2	0.04444444	3.26988908
+audio take	listen	2	0.04444444	0.71049358
+audio take	moma	2	0.04444444	1.89364505
+audio take	moma highlights	2	0.04444444	3.31071107
+audio take	moma highlights use	2	0.04444444	3.35327069
+audio take	self	2	0.04444444	3.39772245
+audio take	self guided	2	0.04444444	3.44424247
+audio take	self guided tours	2	0.04444444	3.54432593
+audio take	tours	2	0.04444444	2.34246060
+audio take	tours discover	2	0.04444444	3.39772245
+audio take	tours discover moma	2	0.04444444	3.49303263
+audio take	use	2	0.04444444	2.02862049
+audio take self	discover	2	0.04444444	2.96240438
+audio take self	discover moma	2	0.04444444	3.35327069
+audio take self	discover moma highlights	2	0.04444444	3.44424247
+audio take self	guided	2	0.04444444	3.13886082
+audio take self	guided tours	2	0.04444444	3.39772245
+audio take self	guided tours discover	2	0.04444444	3.54432593
+audio take self	highlights	2	0.04444444	2.83551263
+audio take self	highlights use	2	0.04444444	3.26988908
+audio take self	interactive	2	0.04444444	2.91081701
+audio take self	interactive museum	2	0.04444444	3.35327069
+audio take self	interactive museum map	2	0.04444444	3.39772245
+audio take self	listen	2	0.04444444	0.71049358
+audio take self	moma	2	0.04444444	1.89364505
+audio take self	moma highlights	2	0.04444444	3.31071107
+audio take self	moma highlights use	2	0.04444444	3.35327069
+audio take self	tours	2	0.04444444	2.34246060
+audio take self	tours discover	2	0.04444444	3.39772245
+audio take self	tours discover moma	2	0.04444444	3.49303263
+audio take self	use	2	0.04444444	2.02862049
+auerbach	tauba	2	0.04444444	9.43320388
+aug	through	2	0.04444444	5.95813665
+available	charge	2	0.20000000	2.58201896
+available	download	2	0.20000000	2.55281980
+available	download more	2	0.20000000	2.58201896
+available	free	2	0.20000000	2.25085177
+available	images	2	0.20000000	2.31908505
+available	more	2	0.20000000	1.85608195
+available	open	2	0.20000000	2.22564035
+available	open access	2	0.20000000	2.51748044
+available	open access images	2	0.20000000	2.72511980
+available	use	2	0.20000000	2.33400214
+available free	charge	2	0.20000000	2.65612693
+available free	download	2	0.20000000	2.62692777
+available free	download more	2	0.20000000	2.65612693
+available free	images	2	0.20000000	2.39319303
+available free	more	2	0.20000000	1.93018993
+available free	open	2	0.20000000	2.29974833
+available free	open access	2	0.20000000	2.59158841
+available free	open access images	2	0.20000000	2.79922777
+available free	use	2	0.20000000	2.40811011
+avenue	jackson	5	0.11111111	6.72515368
+avenue	queens	5	0.11111111	5.39015262
+avenue queens	jackson	5	0.11111111	7.41830086
+awarded	grants	4	0.16000000	8.15227004
+aware	problem	2	0.04444444	5.75185270
+aware	yet	2	0.04444444	7.15082150
+bacchus	uncorked	2	0.08000000	8.84541722
+background	background listen	6	0.13333333	3.42555846
+background	background thumbnail	3	0.06666667	3.57860963
+background	background thumbnail image	2	0.04444444	3.72319086
+background	effect	2	0.04444444	5.04494670
+background	find	3	0.06444444	3.04626651
+background	ground	2	0.04444444	2.93170778
+background	ground listen	2	0.04444444	2.84494820
+background	image	3	0.06666667	2.71118599
+background	information	2	0.04444444	2.12447691
+background	internet	2	0.04444444	3.12069805
+background	internet listen	2	0.04444444	3.20043667
+background	listen	7	0.15333333	1.19819678
+background	news	7	0.15333333	1.70014076
+background	news news	2	0.04444444	3.39628807
+background	news page	2	0.04444444	1.37818505
+background	news report	6	0.13111111	2.17598904
+background	page	2	0.04444444	1.23606445
+background	plz	2	0.04444444	2.17279549
+background	radio	2	0.04444444	2.93473350
+background	radio listen	2	0.04444444	2.69357144
+background	report	6	0.13111111	2.04203686
+background	see	3	0.06666667	2.16762266
+background	thumbnail	4	0.08888889	2.61352873
+background	thumbnail effect	2	0.04444444	5.04494670
+background	thumbnail image	3	0.06666667	3.21236524
+background listen	background thumbnail	3	0.06666667	3.86257192
+background listen	background thumbnail image	2	0.04444444	4.00715315
+background listen	ground	2	0.04444444	3.21567007
+background listen	ground listen	2	0.04444444	3.12891049
+background listen	internet	2	0.04444444	3.40466034
+background listen	internet listen	2	0.04444444	3.48439896
+background listen	listen	6	0.13111111	1.32559002
+background listen	news	7	0.15333333	1.98410305
+background listen	news news	2	0.04444444	3.68025037
+background listen	news page	2	0.04444444	1.66214734
+background listen	news report	6	0.13111111	2.45995133
+background listen	page	2	0.04444444	1.52002674
+background listen	radio	2	0.04444444	3.21869579
+background listen	radio listen	2	0.04444444	2.97753373
+background listen	report	6	0.13111111	2.32599915
+background listen	thumbnail	4	0.08888889	2.89749103
+background listen	thumbnail image	3	0.06666667	3.49632753
+background thumbnail	image	3	0.06666667	3.84134664
+background thumbnail	listen	4	0.08888889	1.78313038
+background thumbnail	news	3	0.06666667	1.99739229
+background thumbnail	news report	4	0.08888889	2.91749169
+background thumbnail	report	4	0.08888889	2.78353951
+background thumbnail	thumbnail	2	0.04444444	3.05054220
+background thumbnail image	listen	3	0.06666667	2.04549465
+background thumbnail image	news	2	0.04444444	2.14197351
+background thumbnail image	news report	3	0.06666667	3.17985596
+background thumbnail image	report	3	0.06666667	3.04590378
+bad	news	2	0.04444444	2.80880339
+bad	really	2	0.04222222	4.78929387
+bad	war	2	0.04222222	6.05283597
+bad	world	2	0.04222222	3.93202086
+bands	indie	2	0.08000000	4.56875110
+bands	indie pop	2	0.08000000	4.70228249
+bands	innovative	2	0.08000000	4.70228249
+bands	innovative theater	2	0.08000000	4.70228249
+bands	music	2	0.08000000	4.34560755
+bands	pop	2	0.08000000	4.56875110
+bands	theater	2	0.08000000	4.56875110
+bands	world	2	0.08000000	3.13416273
+bands	world music	2	0.08000000	4.70228249
+bar	bar bar	4	0.08666667	4.14386905
+bar	bar bar bar	4	0.08666667	4.34453974
+bar	bar listen	2	0.04222222	3.83934397
+bar	bar part	3	0.06444444	4.38920051
+bar	command	2	0.04222222	4.89310569
+bar	commanded	2	0.04444444	5.58625288
+bar	download	2	0.04444444	1.34492612
+bar	downloads	3	0.06444444	4.48764059
+bar	failed	6	0.12888889	3.41424787
+bar	image	2	0.04222222	2.10258658
+bar	kbar	3	0.06444444	4.60974328
+bar	like	2	0.04444444	2.03951319
+bar	listen	9	0.19333333	1.27815739
+bar	nef	2	0.04222222	5.58625288
+bar	news	3	0.06444444	0.68148908
+bar	note	3	0.06444444	3.66024388
+bar	page	4	0.08666667	1.75205282
+bar	part	8	0.17333333	2.17063013
+bar	part bar	3	0.06444444	4.04827393
+bar	part part	3	0.06666667	2.24221391
+bar	part part part	2	0.04444444	2.33587838
+bar	pix2	2	0.04444444	5.58625288
+bar	pixbu	2	0.04444444	3.79449341
+bar	plz	4	0.08888889	2.71410166
+bar	plz bar	2	0.04444444	4.48764059
+bar	portion	2	0.04444444	4.19995851
+bar	portion bar	2	0.04444444	4.89310569
+bar	tender	2	0.04444444	3.98686530
+bar	thumbnail	3	0.06444444	2.14010411
+bar	thumbnail image	2	0.04222222	2.60376583
+bar	wives	3	0.06444444	3.22996360
+bar bar	bar bar bar	4	0.08666667	6.08127755
+bar bar	failed	2	0.04222222	4.03498165
+bar bar	part	3	0.06444444	2.91795494
+bar bar	part bar	2	0.04222222	5.36215488
+bar bar	portion	2	0.04444444	5.93669632
+bar bar bar	failed	2	0.04222222	4.23565234
+bar bar bar	part	2	0.04222222	2.69576878
+bar bar bar	part bar	2	0.04222222	5.56282558
+bar downloads	page	2	0.04444444	4.26334508
+bar downloads	wives	2	0.04222222	5.98622839
+bar listen	failed	2	0.04444444	4.50087253
+bar listen	listen	5	0.11111111	2.87560768
+bar listen	plz	2	0.04444444	4.17228988
+bar part	failed	2	0.04222222	4.57657893
+bar part	kbar	2	0.04222222	6.46522152
+bar part	part	3	0.06444444	3.45955222
+bar part bar	failed	2	0.04222222	5.50334096
+bar part bar	part	2	0.04222222	3.96345740
+bearden	romare	2	0.04444444	9.43320388
+become	member	6	0.21111111	6.33086188
+began	drawing	2	0.04222222	7.27564456
+believers	listen	2	0.04444444	3.65493256
+best	get	5	0.11111111	5.02990511
+best	moma	4	0.08888889	4.02715382
+bha	rila	3	0.12000000	8.43995211
+bible	listen	2	0.04222222	2.96178538
+bible	message	2	0.04222222	6.39825090
+bibliographies	guides	3	0.12000000	5.15653777
+bibliographies	project	3	0.12000000	5.73190191
+bibliographies	research	3	0.12000000	3.58532107
+bibliographies	research guides	3	0.12000000	6.83051420
+bibliographies	searchable	3	0.12000000	5.73190191
+bibliographies searchable	project	3	0.12000000	7.34133982
+big	problem	3	0.06666667	5.05870552
+big	same	3	0.06666667	4.68133932
+big	same sex	3	0.06666667	5.15099758
+big	sex	3	0.06666667	4.89203903
+big problem	same	3	0.06666667	4.96902139
+big problem	same sex	3	0.06666667	5.43867966
+big problem	sex	3	0.06666667	5.17972110
+bit	car	2	0.04444444	5.89224456
+bit	get	3	0.06666667	3.58080985
+bit	http	4	0.08888889	4.59296158
+bit	little	4	0.08888889	5.19909738
+bit	more	2	0.04444444	2.05279225
+bit	same	2	0.04444444	3.62528664
+bit	same sex	2	0.04444444	4.09494491
+bit	sex	2	0.04444444	3.83598635
+bit more	get	2	0.04444444	4.00825387
+bit more	little	2	0.04444444	5.33885932
+bit more	same	2	0.04444444	4.45819577
+bit more	same sex	2	0.04444444	4.92785403
+bit more	sex	2	0.04444444	4.66889548
+black	carbon	2	0.04222222	6.59999054
+black	color	2	0.04444444	6.59999054
+black	cultural	2	0.04222222	3.51374426
+black	early	2	0.04000000	4.40276596
+black	early 1960s	2	0.04000000	4.65408039
+black	emerged	2	0.04000000	4.03504118
+black	ideological	2	0.04000000	4.52054900
+black	ideological movement	2	0.04000000	4.29740545
+black	movement	2	0.04000000	3.60425827
+black	radical	2	0.04000000	4.72818836
+black	usa	2	0.04000000	4.29740545
+black	well	2	0.04222222	6.59999054
+black	while	2	0.04222222	5.09008222
+black artists	early	2	0.04000000	5.95504546
+black artists	early 1960s	2	0.04000000	6.20635989
+black artists	usa	2	0.04000000	5.84968495
+black arts	emerged	2	0.04000000	5.18185557
+black arts	ideological	2	0.04000000	5.66736339
+black arts	ideological movement	2	0.04000000	5.44421984
+black arts	movement	2	0.04000000	4.75107266
+black arts	radical	2	0.04000000	5.87500275
+black arts movement	emerged	2	0.04000000	5.36417713
+black arts movement	ideological	2	0.04000000	5.84968495
+black arts movement	ideological movement	2	0.04000000	5.62654139
+black arts movement	movement	2	0.04000000	4.93339421
+board	committees	3	0.12000000	7.74680493
+board	trustees	3	0.12000000	7.74680493
+books	media	2	0.20000000	7.18824790
+books	purchase	3	0.12000000	7.45912286
+boonma	montien	2	0.04444444	9.43320388
+boundary	breaking	2	0.04444444	4.31880936
+boundary	breaking ideas	2	0.04444444	4.56566943
+boundary	contemporary	2	0.04444444	4.43026480
+boundary	contemporary art	2	0.04444444	4.67102995
+boundary	contemporary art affiliate	2	0.04444444	4.56566943
+boundary	experimental	2	0.04444444	4.43026480
+boundary	experimental art	2	0.04444444	4.56566943
+boundary	ideas	2	0.04444444	3.63547580
+boundary	queens	2	0.04444444	3.51835044
+boundary	visit	2	0.04444444	3.42783643
+boundary breaking	contemporary	2	0.04444444	4.59731888
+boundary breaking	contemporary art	2	0.04444444	4.83808403
+boundary breaking	contemporary art affiliate	2	0.04444444	4.73272352
+boundary breaking	experimental	2	0.04444444	4.59731888
+boundary breaking	experimental art	2	0.04444444	4.73272352
+boundary breaking	ideas	2	0.04444444	3.80252988
+boundary breaking	queens	2	0.04444444	3.68540452
+boundary breaking	visit	2	0.04444444	3.59489052
+boundary breaking ideas	contemporary	2	0.04444444	4.69262906
+boundary breaking ideas	contemporary art	2	0.04444444	4.93339421
+boundary breaking ideas	contemporary art affiliate	2	0.04444444	4.82803370
+boundary breaking ideas	experimental	2	0.04444444	4.69262906
+boundary breaking ideas	experimental art	2	0.04444444	4.82803370
+boundary breaking ideas	queens	2	0.04444444	3.78071470
+boundary breaking ideas	visit	2	0.04444444	3.69020070
+box	image	2	0.04444444	3.55848385
+box	listen	2	0.04444444	1.21258552
+box	message	2	0.04444444	4.64905104
+box	phone	2	0.04444444	4.41064002
+box	read	2	0.04444444	4.05169493
+box	real	2	0.04444444	5.38141894
+box	see	2	0.04444444	3.01492052
+breaking	contemporary	2	0.04444444	4.44576898
+breaking	contemporary art	2	0.04444444	4.68653414
+breaking	contemporary art affiliate	2	0.04444444	4.58117362
+breaking	experimental	3	0.06444444	4.81733254
+breaking	experimental art	2	0.04444444	4.58117362
+breaking	ground	2	0.04000000	3.97201210
+breaking	ideas	2	0.04444444	3.65097998
+breaking	queens	2	0.04444444	3.53385463
+breaking ideas	contemporary	2	0.04444444	4.69262906
+breaking ideas	contemporary art	2	0.04444444	4.93339421
+breaking ideas	contemporary art affiliate	2	0.04444444	4.82803370
+breaking ideas	experimental	2	0.04444444	4.69262906
+breaking ideas	experimental art	2	0.04444444	4.82803370
+breaking ideas	queens	2	0.04444444	3.78071470
+browse	gci	3	0.12000000	5.47812139
+btk	listen	2	0.04444444	3.65493256
+building	concourse	2	0.20000000	4.75107266
+building	concourse galleries	2	0.20000000	5.03875473
+building	east	2	0.20000000	4.31281773
+building	floor	2	0.20000000	4.96729577
+building	galleries	2	0.20000000	4.34560755
+building	west	2	0.20000000	4.67102995
+building concourse	east	2	0.20000000	5.41143001
+building concourse	galleries	2	0.20000000	5.44421984
+building concourse galleries	east	2	0.20000000	6.10457720
+buildings	images	2	0.04000000	1.78008855
+buildings	onto	2	0.04000000	3.26946812
+buildings	paint	2	0.04000000	3.24699526
+buildings	painted	2	0.04000000	3.13941499
+buildings	painted usually	2	0.04000000	3.36477830
+buildings	painted usually onto	2	0.04000000	3.52729723
+buildings	refers	2	0.04000000	3.16183745
+buildings	sites	3	0.12000000	4.75107266
+buildings	spray	2	0.04000000	3.41607159
+buildings	spray paint	2	0.04000000	3.47013881
+buildings	term refers	2	0.04000000	3.41607159
+buildings	text	2	0.04000000	2.59931045
+buildings	text painted	2	0.04000000	3.18245674
+buildings	text painted usually	2	0.04000000	3.31598813
+buildings	typically	2	0.04000000	3.41607159
+buildings	typically using	2	0.04000000	3.58792185
+buildings	typically using spray	2	0.04000000	3.72145324
+buildings	using	2	0.04000000	3.26946812
+buildings	using spray	2	0.04000000	3.52729723
+buildings	using spray paint	2	0.04000000	3.58792185
+buildings	usually	2	0.04000000	3.10241403
+buildings	usually onto	2	0.04000000	3.41607159
+buildings typically	images	2	0.04000000	2.06777063
+buildings typically	onto	2	0.04000000	3.55715019
+buildings typically	paint	2	0.04000000	3.53467733
+buildings typically	painted	2	0.04000000	3.42709706
+buildings typically	painted usually	2	0.04000000	3.65246037
+buildings typically	painted usually onto	2	0.04000000	3.81497930
+buildings typically	refers	2	0.04000000	3.44951952
+buildings typically	spray	2	0.04000000	3.70375366
+buildings typically	spray paint	2	0.04000000	3.75782088
+buildings typically	term refers	2	0.04000000	3.70375366
+buildings typically	text	2	0.04000000	2.88699253
+buildings typically	text painted	2	0.04000000	3.47013881
+buildings typically	text painted usually	2	0.04000000	3.60367020
+buildings typically	using	2	0.04000000	3.55715019
+buildings typically	using spray	2	0.04000000	3.81497930
+buildings typically	using spray paint	2	0.04000000	3.87560392
+buildings typically	usually	2	0.04000000	3.39009610
+buildings typically	usually onto	2	0.04000000	3.70375366
+buildings typically using	images	2	0.04000000	2.25009218
+buildings typically using	onto	2	0.04000000	3.73947175
+buildings typically using	paint	2	0.04000000	3.71699889
+buildings typically using	painted	2	0.04000000	3.60941862
+buildings typically using	painted usually	2	0.04000000	3.83478193
+buildings typically using	painted usually onto	2	0.04000000	3.99730085
+buildings typically using	refers	2	0.04000000	3.63184108
+buildings typically using	spray	2	0.04000000	3.88607522
+buildings typically using	spray paint	2	0.04000000	3.94014244
+buildings typically using	term refers	2	0.04000000	3.88607522
+buildings typically using	text	2	0.04000000	3.06931408
+buildings typically using	text painted	2	0.04000000	3.65246037
+buildings typically using	text painted usually	2	0.04000000	3.78599176
+buildings typically using	usually	2	0.04000000	3.57241766
+buildings typically using	usually onto	2	0.04000000	3.88607522
+bulletin	gci	3	0.12000000	5.47812139
+caf	recharge	2	0.04444444	9.43320388
+calendar	complete	2	0.08000000	4.34006737
+calendar	complete event	2	0.08000000	4.59138180
+calendar	event	3	0.12000000	4.80269089
+calendar	events	2	0.08000000	2.95841339
+calendar	see	2	0.08000000	3.14914228
+calendar	see today	2	0.08000000	4.45785040
+calendar	today	2	0.08000000	3.65934271
+calendar	today see	2	0.08000000	4.45785040
+calendar	today see today	2	0.08000000	4.59138180
+calendar	view	2	0.04444444	3.74919904
+california	general	2	0.08000000	6.07282850
+california	report	2	0.08000000	3.26904733
+california attorney	general	2	0.08000000	6.76597568
+california attorney	report	2	0.08000000	3.96219451
+california attorney general	report	2	0.08000000	4.65534169
+came	early	2	0.04000000	7.34133982
+canvas	oil	3	0.08222222	8.81801824
+car	little	2	0.04444444	5.84968495
+car	little bit	2	0.04444444	6.31968857
+catalog	library	3	0.12000000	6.36051057
+catalogs	sales	3	0.12000000	8.43995211
+cause	power	2	0.04222222	8.23928142
+center	gci	3	0.12000000	3.48569122
+center	gci information	3	0.12000000	5.06122759
+center	getty	4	0.16000000	3.54335687
+center	information	3	0.12000000	3.82715675
+center	research	3	0.12000000	3.20232881
+center	research assistance	3	0.12000000	4.65576248
+centuries	during	2	0.04444444	7.03530861
+century	nineteenth	2	0.04222222	8.42160297
+century	twentieth	2	0.04000000	8.42160297
+change	feel	4	0.08000000	4.51322296
+change	hear	4	0.08000000	6.13736702
+change	improve	4	0.08000000	5.15653777
+change	language	4	0.08000000	4.47035925
+change	like	4	0.08000000	4.27702628
+charcoal	graphite	2	0.04222222	9.48449718
+charge	free	2	0.20000000	2.18185890
+charge	images	2	0.20000000	2.25009218
+charge	images available	2	0.20000000	2.82318101
+charge	images available free	2	0.20000000	2.91849119
+charge	open	2	0.20000000	2.15664748
+charge	open access	2	0.20000000	2.44848756
+charge	open access images	2	0.20000000	2.65612693
+charge	use	2	0.20000000	2.26500927
+chart	organizational	3	0.12000000	8.43995211
+chef	culinary	2	0.08000000	3.79556121
+chef	culinary workshops	2	0.08000000	4.08324328
+chef	culinary workshops prix	2	0.08000000	4.48870839
+chef	events	2	0.08000000	2.70158930
+chef	fixe	2	0.08000000	3.97788277
+chef	fixe menus	2	0.08000000	4.08324328
+chef	menus	2	0.08000000	3.79556121
+chef	prix	2	0.08000000	4.08324328
+chef	prix fixe	2	0.08000000	4.33455771
+chef	prix fixe menus	2	0.08000000	4.48870839
+chef	workshops	2	0.08000000	3.97788277
+chef	workshops prix	2	0.08000000	4.33455771
+chef	workshops prix fixe	2	0.08000000	4.67102995
+chef events	culinary	2	0.08000000	3.87560392
+chef events	culinary workshops	2	0.08000000	4.16328599
+chef events	culinary workshops prix	2	0.08000000	4.56875110
+chef events	fixe	2	0.08000000	4.05792548
+chef events	fixe menus	2	0.08000000	4.16328599
+chef events	menus	2	0.08000000	3.87560392
+chef events	prix	2	0.08000000	4.16328599
+chef events	prix fixe	2	0.08000000	4.41460042
+chef events	prix fixe menus	2	0.08000000	4.56875110
+chef events	workshops	2	0.08000000	4.05792548
+chef events	workshops prix	2	0.08000000	4.41460042
+chef events	workshops prix fixe	2	0.08000000	4.75107266
+chess	set	2	0.04444444	9.43320388
+children	films	2	0.20000000	6.34024408
+children	wives	2	0.04222222	4.95844215
+citations	view	2	0.04444444	6.64511098
+city	modern	2	0.04444444	4.11743960
+city	modern art	2	0.04444444	4.44576898
+city	modern art new	2	0.04444444	4.93784856
+city	moma	2	0.04444444	2.28863886
+city	museum	2	0.04444444	2.34099599
+city	new	3	0.06444444	3.07939772
+city	new york	3	0.06444444	3.88115356
+city	york	3	0.06444444	3.62831822
+city moma	modern	2	0.04444444	4.36429968
+city moma	modern art	2	0.04444444	4.69262906
+city moma	modern art new	2	0.04444444	5.18470864
+city moma	museum	2	0.04444444	2.58785607
+city moma	new	2	0.04444444	2.95469424
+city moma	new york	2	0.04444444	3.75645008
+city moma	york	2	0.04444444	3.50361474
+civil	rights	2	0.04222222	8.79135000
+clipboard	copy	2	0.04444444	9.43320388
+clips	news	3	0.06666667	2.54743862
+clips	news page	3	0.06666667	3.46385714
+clips	news report	3	0.06666667	3.17985596
+clips	page	3	0.06666667	3.32173654
+clips	report	3	0.06666667	3.04590378
+closed	today	3	0.06666667	5.96746798
+collecting	major	3	0.12000000	4.54285476
+collecting	provenance	3	0.12000000	6.13736702
+collecting	provenance research	3	0.12000000	6.83051420
+collecting	research	3	0.12000000	3.58532107
+collecting areas	major	3	0.12000000	6.15229267
+collecting provenance	research	3	0.12000000	5.19475898
+collection	conservation	3	0.12000000	2.61006286
+collection	finding	3	0.12000000	3.90934584
+collection	finding aids	3	0.12000000	4.19702791
+collection	gci	3	0.12000000	2.33380948
+collection	gci reference	3	0.12000000	3.90934584
+collection	gri	3	0.12000000	3.44981351
+collection	gri library	3	0.12000000	4.19702791
+collection	inventories	3	0.12000000	3.90934584
+collection	inventories finding	3	0.12000000	4.60249302
+collection	inventories finding aids	3	0.12000000	5.29564020
+collection	library	3	0.12000000	3.21619866
+collection	materials	3	0.12000000	3.34973005
+collection	materials analysis	3	0.12000000	3.50388073
+collection	metropolitan	2	0.04444444	1.91124994
+collection	metropolitan museum	2	0.04444444	1.92834437
+collection	museum	6	0.18444444	2.17598581
+collection	reference	3	0.12000000	3.68620229
+collection	search	2	0.20000000	2.58759000
+collection	selected	3	0.06000000	4.31481095
+collection	selected artists	2	0.04000000	5.29564020
+collection	selected artworks	3	0.06000000	5.29564020
+collection inventories	finding	3	0.12000000	5.95504546
+collection inventories	finding aids	3	0.12000000	6.24272753
+collections	digital	3	0.12000000	5.61329617
+collections	getty	2	0.08000000	2.76319831
+collections	notable	3	0.12000000	4.97421621
+collections	notable works	3	0.12000000	6.36051057
+collections	shows	2	0.08000000	4.97421621
+collections	special	4	0.16000000	4.64072460
+collections	traveling	2	0.08000000	4.97421621
+collections	traveling shows	2	0.08000000	5.26189828
+collections	works	3	0.12000000	4.70758755
+college	faculty	3	0.12000000	7.05365775
+college	students	3	0.12000000	6.36051057
+college faculty	students	3	0.12000000	7.05365775
+com	plz	2	0.04444444	5.20007612
+com	www	2	0.04222222	5.14878282
+command	failed	2	0.04222222	5.50334096
+community	groups	3	0.12000000	8.43995211
+complete	event	2	0.08000000	4.50812648
+complete	event calendar	2	0.08000000	4.70228249
+complete	events	2	0.08000000	3.06931408
+complete	see	2	0.08000000	3.26004298
+complete	see today	2	0.08000000	4.56875110
+complete	today	2	0.08000000	3.77024340
+complete	today see	2	0.08000000	4.56875110
+complete	today see today	2	0.08000000	4.70228249
+complete event	events	2	0.08000000	3.32062851
+complete event	see	2	0.08000000	3.51135740
+complete event	see today	2	0.08000000	4.82006553
+complete event	today	2	0.08000000	4.02155783
+complete event	today see	2	0.08000000	4.82006553
+complete event	today see today	2	0.08000000	4.95359692
+complete event calendar	events	2	0.08000000	3.47477919
+complete event calendar	see	2	0.08000000	3.66550808
+complete event calendar	see today	2	0.08000000	4.97421621
+complete event calendar	today	2	0.08000000	4.17570851
+complete event calendar	today see	2	0.08000000	4.97421621
+complete event calendar	today see today	2	0.08000000	5.10774760
+composed	listen	2	0.04444444	3.65493256
+concepts	related	3	0.06000000	7.03986443
+concepts	related terms	3	0.06000000	8.03448700
+concepts	terms	3	0.06000000	5.87500275
+concerts	festivals	2	0.08000000	5.10774760
+concerts	garden	2	0.08000000	4.29681738
+concerts	interactive	2	0.08000000	3.90934584
+concerts	interactive activities	2	0.08000000	5.51321271
+concerts	interactive activities festivals	2	0.08000000	5.80089478
+concourse	east	2	0.20000000	4.71828283
+concourse	east building	2	0.20000000	5.44421984
+concourse	galleries	2	0.20000000	4.75107266
+concourse galleries	east	2	0.20000000	5.00596491
+concourse galleries	east building	2	0.20000000	5.73190191
+conferences	lectures	3	0.12000000	6.94829723
+conferences	symposia	2	0.08000000	6.83051420
+conservation	gci	3	0.12000000	2.79254404
+conservation	gci newsletter	3	0.12000000	4.65576248
+conservation	gri	3	0.12000000	3.90854808
+conservation	gri library	3	0.12000000	4.65576248
+conservation	institute	4	0.16000000	3.67493322
+conservation	library	3	0.12000000	3.67493322
+conservation	links	3	0.12000000	3.04632456
+conservation	newsletter	3	0.12000000	4.36808040
+conservation	other	3	0.12000000	3.50503419
+conservation	perspectives	3	0.12000000	4.12295795
+conservation	research	4	0.16000000	2.79686371
+conservation	sites	3	0.12000000	4.14493685
+conservation collection	gri	3	0.12000000	5.49551313
+conservation collection	gri library	3	0.12000000	6.24272753
+conservation collection	library	3	0.12000000	5.26189828
+conservation perspectives	gci	3	0.12000000	4.37950910
+conservation perspectives	gci newsletter	3	0.12000000	6.24272753
+conservation perspectives	newsletter	3	0.12000000	5.95504546
+conservation sites	links	3	0.12000000	5.03875473
+conservation sites	other	3	0.12000000	5.49746435
+contact	information	3	0.12000000	5.81958691
+contain	feel	4	0.08000000	4.33090140
+contain	inaccurate	4	0.08000000	5.26189828
+contain	inaccurate information	4	0.08000000	5.26189828
+contain	information	4	0.08000000	4.02782745
+contain	language	4	0.08000000	4.28803770
+contain	text	4	0.08000000	3.98560481
+contain inaccurate	feel	4	0.08000000	4.73636651
+contain inaccurate	information	4	0.08000000	4.43329255
+contain inaccurate	language	4	0.08000000	4.69350281
+contain inaccurate	text	4	0.08000000	4.39106992
+contain inaccurate information	feel	4	0.08000000	4.73636651
+contain inaccurate information	improve	4	0.08000000	5.37968132
+contain inaccurate information	language	4	0.08000000	4.69350281
+contain inaccurate information	text	4	0.08000000	4.39106992
+containing	items	2	0.04444444	7.64144441
+containing	slider	2	0.04444444	8.04690952
+contemporary	ideas	2	0.04444444	3.76243542
+contemporary	queens	2	0.04444444	3.64531007
+contemporary	visit	2	0.04444444	3.55479606
+contemporary art	ideas	2	0.04444444	4.00320058
+contemporary art	queens	2	0.04444444	3.88607522
+contemporary art	visit	2	0.04444444	3.79556121
+contemporary art affiliate	experimental	2	0.04444444	4.69262906
+contemporary art affiliate	experimental art	2	0.04444444	4.82803370
+contemporary art affiliate	ideas	2	0.04444444	3.89784006
+contemporary art affiliate	queens	2	0.04444444	3.78071470
+contemporary art affiliate	visit	2	0.04444444	3.69020070
+content	main	3	0.06666667	8.00608753
+content	skip	2	0.04444444	6.21432806
+continue	through	2	0.12222222	5.95813665
+conversations	lectures	3	0.12000000	7.45912286
+copyist	program	2	0.20000000	6.39584994
+core	work	4	0.16000000	5.83315564
+core areas	work	4	0.16000000	6.52630282
+corporate	giving	2	0.20000000	6.83051420
+corpse	exquisite	2	0.04222222	8.09820282
+corpse	new	2	0.04222222	4.56413215
+country	news	2	0.04222222	2.36511707
+country	past	2	0.04222222	4.14342285
+country	past year	2	0.04222222	5.54342649
+country	violence	2	0.04222222	6.30644335
+country	year	2	0.04222222	4.16020433
+courses	demonstrations	3	0.12000000	7.14066913
+courses	gallery	2	0.08000000	4.24108071
+courses	hands	2	0.08000000	5.75437477
+courses	studio	2	0.08000000	6.04205684
+coverage	part	2	0.04444444	3.55799229
+coverage	post	2	0.04444444	6.94829723
+coverage	special	2	0.04444444	5.33387178
+create	drawings	2	0.04000000	8.42160297
+create	own	2	0.04222222	7.47422165
+create	used	2	0.04000000	5.95538846
+cry	listen	3	0.06444444	2.96178538
+cry	news	3	0.06444444	3.46372935
+culinary	events	2	0.08000000	2.78163201
+culinary	fixe	2	0.08000000	4.05792548
+culinary	fixe menus	2	0.08000000	4.16328599
+culinary	menus	2	0.08000000	3.87560392
+culinary	prix	2	0.08000000	4.16328599
+culinary	prix fixe	2	0.08000000	4.41460042
+culinary	prix fixe menus	2	0.08000000	4.56875110
+culinary	workshops	2	0.08000000	4.05792548
+culinary	workshops prix	2	0.08000000	4.41460042
+culinary	workshops prix fixe	2	0.08000000	4.75107266
+culinary workshops	events	2	0.08000000	3.06931408
+culinary workshops	fixe	2	0.08000000	4.34560755
+culinary workshops	fixe menus	2	0.08000000	4.45096806
+culinary workshops	menus	2	0.08000000	4.16328599
+culinary workshops	prix	2	0.08000000	4.45096806
+culinary workshops	prix fixe	2	0.08000000	4.70228249
+culinary workshops	prix fixe menus	2	0.08000000	4.85643317
+culinary workshops prix	events	2	0.08000000	3.47477919
+culinary workshops prix	fixe	2	0.08000000	4.75107266
+culinary workshops prix	fixe menus	2	0.08000000	4.85643317
+culinary workshops prix	menus	2	0.08000000	4.56875110
+cultural	documents	3	0.12000000	4.20102632
+cultural	heritage	3	0.12000000	4.78881298
+cultural	heritage policy	3	0.12000000	5.29963861
+cultural	heritage policy documents	3	0.12000000	5.70510372
+cultural	links	3	0.12000000	3.69020070
+cultural	policy	3	0.12000000	4.78881298
+cultural	policy documents	3	0.12000000	5.01195654
+cultural heritage	documents	3	0.12000000	4.85643317
+cultural heritage	links	3	0.12000000	4.34560755
+cultural heritage	policy	3	0.12000000	5.44421984
+cultural heritage	policy documents	3	0.12000000	5.66736339
+cultural heritage policy	documents	3	0.12000000	5.54958035
+cultural heritage policy	links	3	0.12000000	5.03875473
+cup	listen	2	0.04222222	1.17883654
+cup	nations	3	0.06666667	5.39896325
+cup	news	4	0.08888889	2.42522099
+cup	news page	2	0.04444444	2.64849233
+cup	page	2	0.04444444	2.50637173
+cup	world	7	0.15111111	4.13036001
+curated	film	2	0.08000000	5.12913879
+curated	film series	2	0.08000000	6.36051057
+curated	series	2	0.08000000	4.59692198
+curated	specially	2	0.08000000	5.66736339
+curated film	series	2	0.08000000	5.29006916
+curated film	specially	2	0.08000000	6.36051057
+curated film series	specially	2	0.08000000	7.05365775
+current	exhibitions	3	0.12000000	5.66736339
+current	initiatives	3	0.12000000	6.64819264
+current	projects	3	0.12000000	5.49551313
+custom	nga	2	0.20000000	5.29006916
+custom	prints	2	0.20000000	5.84968495
+custom prints	nga	2	0.20000000	5.98321634
+daily	except	2	0.08000000	6.76597568
+daily	except mondays	2	0.08000000	7.45912286
+daily	mondays	2	0.08000000	6.36051057
+daily	through	2	0.08000000	4.57184229
+daily except	mondays	2	0.08000000	7.74680493
+databases	research	3	0.12000000	3.24884883
+databases	search	4	0.16000000	3.56284821
+databases	search tools	4	0.16000000	6.49404196
+databases	tools	4	0.16000000	5.80089478
+day	moma	2	0.04444444	3.79076504
+day	past	2	0.04222222	4.83657003
+dealingsd	treasure	2	0.04222222	8.53711586
+debates	issues	3	0.12000000	6.64819264
+debates	series	3	0.12000000	5.29006916
+debates series	issues	3	0.12000000	7.34133982
+department	education	3	0.12000000	6.19061153
+dept	education	3	0.12000000	5.44421984
+dept	field	3	0.12000000	5.73190191
+dept	field projects	3	0.12000000	6.83051420
+dept	projects	3	0.12000000	4.98468751
+dept	science	3	0.12000000	6.83051420
+describe	used	3	0.06222222	7.07234988
+design	moma	4	0.08888889	4.02715382
+design	shop	2	0.04444444	5.98321634
+design	store	3	0.06666667	6.62984350
+design store	moma	3	0.06666667	4.32725841
+design store	shop	2	0.04444444	6.57100300
+designs	outdoor	2	0.04444444	8.74005670
+designs	shop	2	0.04444444	6.79414655
+despite	despite despite	5	0.10666667	4.08873376
+despite	despite despite despite	4	0.08444444	4.41305261
+despite	despite despite part	2	0.04222222	4.30182697
+despite	despite part	2	0.04222222	3.71990543
+despite	doing	3	0.06222222	4.81265260
+despite	interested	2	0.04222222	4.01942196
+despite	message	2	0.04444444	3.56945908
+despite	part	7	0.15111111	2.35844101
+despite	part despite	4	0.08666667	4.08176509
+despite	part despite despite	4	0.08666667	4.72279627
+despite	part part	6	0.12888889	3.22647155
+despite	part part despite	4	0.08666667	4.36534038
+despite	part part part	4	0.08666667	3.32871977
+despite	problem	2	0.04444444	2.92306088
+despite	problems	2	0.04222222	4.52497052
+despite	proving	2	0.04444444	4.52497052
+despite	responsibilities	2	0.04222222	5.91126488
+despite	some	2	0.04444444	5.26941100
+despite	story	2	0.04444444	3.35403757
+despite	why	2	0.04222222	3.48972785
+despite	world	3	0.06222222	2.14592054
+despite despite	despite despite despite	2	0.04000000	4.48977734
+despite despite	despite despite part	2	0.04222222	5.12576611
+despite despite	despite part	2	0.04222222	4.54384456
+despite despite	doing	2	0.04222222	5.24882620
+despite despite	part	5	0.10666667	2.83407345
+despite despite	part despite	3	0.06444444	4.60943841
+despite despite	part part	5	0.10666667	3.86116868
+despite despite	part part despite	2	0.04222222	4.47015685
+despite despite	part part part	3	0.06666667	3.89029464
+despite despite despite	despite despite part	2	0.04222222	5.68369981
+despite despite despite	despite part	2	0.04222222	5.10177826
+despite despite despite	doing	2	0.04222222	5.80675990
+despite despite despite	part	4	0.08444444	3.15839231
+despite despite despite	part part	2	0.04222222	3.49234035
+despite despite part	part	2	0.04222222	3.04716667
+despite despite part	part part	2	0.04222222	4.07426190
+despite part	part	3	0.06222222	2.85301066
+despite part	part despite	2	0.04222222	4.74451526
+despite part	part part	3	0.06222222	3.88010588
+despite part	part part despite	2	0.04222222	5.02809055
+despite part	part part part	2	0.04222222	3.99146993
+development	partnerships	3	0.12000000	7.45912286
+dex	part	2	0.04444444	3.55799229
+dex	part seg	2	0.04444444	6.62984350
+dex	seg	2	0.04444444	6.04712014
+dex part	part	2	0.04444444	3.55799229
+dex part	part seg	2	0.04444444	6.62984350
+dex part	seg	2	0.04444444	6.04712014
+digital	guide	2	0.04444444	6.59412542
+digital	visitor	2	0.04444444	5.82093553
+digital	visitor guide	2	0.04444444	7.69273771
+digital visitor	guide	2	0.04444444	8.33459160
+dining	enrich	2	0.04444444	5.29006916
+dining	experiences	2	0.04444444	4.39625128
+dining	other	2	0.04444444	4.24470138
+dining	other experiences	2	0.04444444	5.40785219
+dining	shopping	2	0.04444444	5.40785219
+dining	tours	2	0.04444444	3.34098943
+dining	visit	2	0.04444444	4.04687564
+dining shopping	enrich	2	0.04444444	5.44421984
+dining shopping	experiences	2	0.04444444	4.55040196
+dining shopping	other	2	0.04444444	4.39885206
+dining shopping	other experiences	2	0.04444444	5.56200287
+dining shopping	tours	2	0.04444444	3.49514011
+dining shopping	visit	2	0.04444444	4.20102632
+directors	officers	3	0.12000000	5.66736339
+directors	program	3	0.12000000	5.00955557
+directors	trust	3	0.12000000	5.26189828
+directors	trust officers	3	0.12000000	5.95504546
+discover	guided	2	0.04444444	2.55693927
+discover	guided tours	2	0.04444444	2.81580091
+discover	highlights	2	0.04444444	2.25359108
+discover	highlights use	2	0.04444444	2.68796753
+discover	interactive	2	0.04444444	2.32889547
+discover	interactive museum	2	0.04444444	2.77134914
+discover	interactive museum map	2	0.04444444	2.81580091
+discover	listen	2	0.04444444	0.12857203
+discover	map	2	0.04444444	2.96240438
+discover	member	6	0.13333333	3.90311364
+discover	moma	2	0.04444444	1.31172351
+discover	moma highlights	2	0.04444444	2.72878953
+discover	moma highlights use	2	0.04444444	2.77134914
+discover	more	6	0.13333333	2.06739105
+discover	museum	2	0.04444444	1.36408063
+discover	museum map	2	0.04444444	2.91111109
+discover	self	2	0.04444444	2.81580091
+discover	self guided	2	0.04444444	2.86232092
+discover	self guided tours	2	0.04444444	2.96240438
+discover	speak	2	0.04444444	4.29740545
+discover	take	2	0.04444444	2.91111109
+discover	take self	2	0.04444444	2.91111109
+discover	take self guided	2	0.04444444	2.96240438
+discover	tours	2	0.04444444	1.76053906
+discover	use	2	0.04444444	1.44669895
+discover artworks	speak	2	0.04444444	7.13061879
+discover moma	guided	2	0.04444444	2.94780558
+discover moma	guided tours	2	0.04444444	3.20666721
+discover moma	highlights	2	0.04444444	2.64445739
+discover moma	highlights use	2	0.04444444	3.07883384
+discover moma	interactive	2	0.04444444	2.71976177
+discover moma	interactive museum	2	0.04444444	3.16221545
+discover moma	interactive museum map	2	0.04444444	3.20666721
+discover moma	listen	2	0.04444444	0.51943834
+discover moma	map	2	0.04444444	3.35327069
+discover moma	more	2	0.04444444	1.35964507
+discover moma	museum	2	0.04444444	1.75494694
+discover moma	museum map	2	0.04444444	3.30197739
+discover moma	self	2	0.04444444	3.20666721
+discover moma	self guided	2	0.04444444	3.25318723
+discover moma	self guided tours	2	0.04444444	3.35327069
+discover moma	take	2	0.04444444	3.30197739
+discover moma	take self	2	0.04444444	3.30197739
+discover moma	take self guided	2	0.04444444	3.35327069
+discover moma	tours	2	0.04444444	2.15140537
+discover moma	use	2	0.04444444	1.83756525
+discover moma highlights	guided	2	0.04444444	3.03877736
+discover moma highlights	guided tours	2	0.04444444	3.29763899
+discover moma highlights	interactive	2	0.04444444	2.81073355
+discover moma highlights	interactive museum	2	0.04444444	3.25318723
+discover moma highlights	interactive museum map	2	0.04444444	3.29763899
+discover moma highlights	listen	2	0.04444444	0.61041012
+discover moma highlights	map	2	0.04444444	3.44424247
+discover moma highlights	more	2	0.04444444	1.45061685
+discover moma highlights	museum	2	0.04444444	1.84591872
+discover moma highlights	museum map	2	0.04444444	3.39294917
+discover moma highlights	self	2	0.04444444	3.29763899
+discover moma highlights	self guided	2	0.04444444	3.34415901
+discover moma highlights	self guided tours	2	0.04444444	3.44424247
+discover moma highlights	take	2	0.04444444	3.39294917
+discover moma highlights	take self	2	0.04444444	3.39294917
+discover moma highlights	take self guided	2	0.04444444	3.44424247
+discover moma highlights	tours	2	0.04444444	2.24237715
+discover moma highlights	use	2	0.04444444	1.92853703
+discover more	member	6	0.13333333	6.33086188
+display	tate	2	0.04000000	7.34133982
+dissemination	education	3	0.12000000	7.05365775
+docents	volunteers	3	0.12000000	8.43995211
+documents	heritage	3	0.12000000	4.63328962
+documents	heritage policy	3	0.12000000	5.14411525
+documents	links	3	0.12000000	3.53467733
+documents	policy	3	0.12000000	4.63328962
+documents	series	3	0.12000000	3.78599176
+documents	texts	3	0.12000000	5.09004802
+documents series	texts	3	0.12000000	7.28727260
+doing	world	2	0.04000000	3.79094227
+donald	life	2	0.04444444	5.43500318
+donald	odili	2	0.04444444	5.87785582
+donald	odita	2	0.04444444	6.21432806
+donald	odita songs	2	0.04444444	6.43747161
+donald	songs	2	0.04444444	5.87785582
+donald odita	life	2	0.04444444	5.94582881
+donald odita	odili	2	0.04444444	6.38868145
+donald odita	songs	2	0.04444444	6.38868145
+donald odita songs	life	2	0.04444444	6.35129391
+donald odita songs	odili	2	0.04444444	6.79414655
+donate	now	2	0.20000000	6.94413922
+donations	new	3	0.12000000	4.15866705
+donations	new acquisitions	3	0.12000000	7.34133982
+down	item	2	0.04444444	6.03200650
+down	key	2	0.04444444	5.84968495
+down	last	2	0.04444444	5.24354914
+down	last item	2	0.04444444	6.03200650
+down	press	2	0.04444444	4.66591485
+down	skip	2	0.04444444	5.33885932
+down key	item	2	0.04444444	6.21432806
+down key	last	2	0.04444444	5.42587070
+down key	last item	2	0.04444444	6.21432806
+down key	press	2	0.04444444	4.84823641
+down key	skip	2	0.04444444	5.52118088
+download	images	2	0.20000000	2.22089303
+download	images available	2	0.20000000	2.79398186
+download	images available free	2	0.20000000	2.88929204
+download	more	2	0.20000000	1.75788993
+download	open	2	0.20000000	2.12744833
+download	open access	2	0.20000000	2.41928841
+download	open access images	2	0.20000000	2.62692777
+download	part	2	0.04444444	0.41527783
+download	search	2	0.20000000	2.48382693
+download	search share	2	0.20000000	2.99465255
+download	share	2	0.20000000	2.88929204
+download more	free	2	0.20000000	2.18185890
+download more	images	2	0.20000000	2.25009218
+download more	images available	2	0.20000000	2.82318101
+download more	images available free	2	0.20000000	2.91849119
+download more	open	2	0.20000000	2.15664748
+download more	open access	2	0.20000000	2.44848756
+download more	open access images	2	0.20000000	2.65612693
+download more	search	2	0.20000000	2.51302609
+download more	search share	2	0.20000000	3.02385171
+download more	share	2	0.20000000	2.91849119
+downloads	page	2	0.04444444	3.46099861
+downloads	wives	2	0.04222222	5.18388192
+downloads	wives bar	2	0.04222222	7.96302804
+drawing	look	2	0.06000000	5.46553596
+drawing	masters	2	0.08000000	7.27564456
+drawing	paintings	2	0.04222222	7.27564456
+drawing	used	2	0.04000000	4.80943005
+drawn	moma	2	0.04444444	4.83808403
+duchamp	marcel	2	0.04222222	9.48449718
+during	free	2	0.04444444	2.49201383
+during	free admission	2	0.04444444	4.83808403
+during	friday	2	0.04444444	4.73272352
+during	friday nights	2	0.04444444	4.83808403
+during	nights	2	0.04444444	4.50957997
+during	through	2	0.04444444	3.56024138
+during	uniqlo	2	0.04444444	4.59296158
+during	uniqlo friday	2	0.04444444	5.08939846
+during	uniqlo friday nights	2	0.04444444	5.24354914
+during uniqlo	free	2	0.04444444	3.09814963
+during uniqlo	free admission	2	0.04444444	5.44421984
+during uniqlo	friday	2	0.04444444	5.33885932
+during uniqlo	friday nights	2	0.04444444	5.44421984
+during uniqlo	nights	2	0.04444444	5.11571577
+during uniqlo friday	free	2	0.04444444	3.50361474
+during uniqlo friday	free admission	2	0.04444444	5.84968495
+during uniqlo friday	nights	2	0.04444444	5.52118088
+each	married	2	0.04444444	6.58249738
+each	other	2	0.04444444	5.49746435
+each other	married	2	0.04444444	7.27564456
+early	emerged	2	0.04000000	4.77639046
+early	ideological movement	2	0.04000000	5.03875473
+early	movement	2	0.04000000	4.34560755
+early	usa	2	0.04000000	5.03875473
+early 1960s	emerged	2	0.04000000	5.02770489
+early 1960s	ideological movement	2	0.04000000	5.29006916
+early 1960s	movement	2	0.04000000	4.59692198
+early 1960s	usa	2	0.04000000	5.29006916
+east	galleries	2	0.20000000	4.31281773
+east	village	2	0.04000000	6.10457720
+east building	galleries	2	0.20000000	5.03875473
+east building concourse	galleries	2	0.20000000	6.13736702
+editions	nga	2	0.20000000	4.88460405
+editions	nga online	2	0.20000000	6.83051420
+editions	online	2	0.20000000	5.87500275
+edu	part	2	0.04444444	4.65660458
+educators	museum	3	0.12000000	4.89044116
+effect	thumbnail	2	0.04444444	4.92234438
+electronic	publications	3	0.12000000	5.92764649
+emerged	ideological	2	0.04000000	4.89417350
+emerged	ideological movement	2	0.04000000	4.67102995
+emerged	movement	3	0.06000000	4.38334788
+emerged	usa	2	0.04000000	4.67102995
+emmanuel	man	2	0.04444444	6.25515005
+emmanuel	man ray	2	0.04444444	6.94829723
+emmanuel	radnitzky	2	0.04444444	6.25515005
+emmanuel	ray	2	0.04444444	6.66061516
+emmanuel radnitzky	man	2	0.04444444	6.54283213
+emmanuel radnitzky	man ray	2	0.04444444	7.23597931
+emmanuel radnitzky	ray	2	0.04444444	6.94829723
+eng	part	3	0.06222222	3.79915435
+eng	part part	2	0.04222222	4.43848405
+eng	part part part	2	0.04222222	4.93761363
+eng part	part	2	0.04222222	3.55799229
+eng part	part part	2	0.04222222	4.58508752
+eng part	part part part	2	0.04222222	5.08421710
+eng part part	part	2	0.04222222	3.55799229
+eng part part	part part	2	0.04222222	4.58508752
+eng part part	part part part	2	0.04222222	5.08421710
+english	image	2	0.04222222	3.25491041
+english	listen	4	0.08444444	1.60215926
+english	news	5	0.10666667	2.33771809
+english	news report	4	0.08444444	2.73652058
+english	report	4	0.08444444	2.60256840
+english	thumbnail	3	0.06444444	3.29242793
+english	thumbnail image	2	0.04222222	3.75608966
+english	video	2	0.04222222	4.14568142
+english	world	3	0.06444444	3.00832368
+english listen	listen	2	0.04222222	2.26863820
+english listen	news	2	0.04222222	2.77058217
+english listen	news report	2	0.04222222	3.40299951
+english listen	report	2	0.04222222	3.26904733
+english thumbnail	image	2	0.04222222	3.90184475
+english thumbnail	listen	3	0.06444444	1.97880327
+english thumbnail	news	3	0.06444444	2.48074725
+english thumbnail	news report	3	0.06444444	3.11316458
+english thumbnail	report	3	0.06444444	2.97921240
+english thumbnail	thumbnail	2	0.04444444	3.56779871
+enjoy	performances	2	0.12222222	5.22970601
+enrich	other	2	0.04444444	3.99338696
+enrich	other experiences	2	0.04444444	5.15653777
+enrich	shopping	2	0.04444444	5.15653777
+enrich	tours	2	0.04444444	3.08967501
+enrich	tours dining	2	0.04444444	5.44421984
+enrich	tours dining shopping	2	0.04444444	5.62654139
+enrich	visit	2	0.04444444	3.79556121
+enter	search	2	0.20000000	4.12246400
+enter	search terms	2	0.20000000	6.83051420
+enter	terms	2	0.20000000	5.87500275
+enthusiastically	enthusiastically enthusiastically	2	0.04444444	7.08182863
+enthusiastically	enthusiastically enthusiastically enthusiastically	2	0.04444444	7.08182863
+enthusiastically	listen	3	0.06666667	2.80763470
+enthusiastically enthusiastically	enthusiastically enthusiastically enthusiastically	2	0.04444444	7.23597931
+enthusiastically enthusiastically	listen	2	0.04444444	2.55632027
+enthusiastically enthusiastically enthusiastically	listen	2	0.04444444	2.55632027
+entire	issue	2	0.04222222	6.55075819
+entire	listen	3	0.06444444	2.55632027
+entire	plac	2	0.04444444	7.96302804
+entire	thing	2	0.04222222	6.45311972
+equal	part	2	0.04444444	3.96345740
+equal	story	2	0.04444444	6.18282939
+erf	part	3	0.06666667	4.65660458
+essay	history	2	0.04444444	5.37968132
+essay	timeline	2	0.04444444	5.21369618
+even	listen	3	0.06444444	2.10957350
+even	same	3	0.06444444	4.52227462
+even	same sex	3	0.06444444	4.99193289
+even	sex	3	0.06444444	4.73297433
+even	teenager	2	0.04444444	6.12998691
+event	events	2	0.08000000	3.12647250
+event	see	2	0.08000000	3.31720139
+event	see today	2	0.08000000	4.62590951
+event	today	2	0.08000000	3.82740182
+event	today see	2	0.08000000	4.62590951
+event	today see today	2	0.08000000	4.75944091
+event calendar	events	2	0.08000000	3.32062851
+event calendar	see	2	0.08000000	3.51135740
+event calendar	see today	2	0.08000000	4.82006553
+event calendar	today	2	0.08000000	4.02155783
+event calendar	today see	2	0.08000000	4.82006553
+event calendar	today see today	2	0.08000000	4.95359692
+events	everyone	2	0.04444444	5.26653866
+events	exhibitions	4	0.16000000	3.88024430
+events	fixe	2	0.08000000	2.96395357
+events	fixe menus	2	0.08000000	3.06931408
+events	get	2	0.04444444	1.45102656
+events	latest	2	0.04444444	3.18709712
+events	latest art	2	0.04444444	3.47477919
+events	menus	2	0.08000000	2.78163201
+events	moma	2	0.04444444	0.67141881
+events	offers	2	0.04444444	3.06931408
+events	past	3	0.12000000	2.76176887
+events	prix	2	0.08000000	3.06931408
+events	prix fixe	2	0.08000000	3.32062851
+events	prix fixe menus	2	0.08000000	3.47477919
+events	see	2	0.08000000	1.87838899
+events	see today	2	0.08000000	3.18709712
+events	special	2	0.04444444	2.26581885
+events	special offers	2	0.04444444	3.18709712
+events	today	2	0.08000000	2.38858942
+events	today see	2	0.08000000	3.18709712
+events	today see today	2	0.08000000	3.32062851
+events	view	4	0.08888889	3.17159293
+events	view all	4	0.08888889	5.26653866
+events	workshops	2	0.08000000	2.96395357
+events	workshops prix	2	0.08000000	3.32062851
+events	workshops prix fixe	2	0.08000000	3.65710075
+ever	more	2	0.04444444	3.17338344
+evolves	getty	2	0.08000000	5.24810496
+except	mondays	2	0.08000000	7.05365775
+exciting	news	5	0.11111111	2.77058217
+exciting	news page	5	0.11111111	3.68700069
+exciting	page	5	0.11111111	3.54488010
+exciting	really	5	0.11111111	4.80236595
+exhibition	inspired	2	0.12222222	6.90073437
+exhibition	liverpool	2	0.04000000	7.04444109
+exhibition	tate	2	0.04000000	5.54036370
+exhibition	tate liverpool	2	0.04000000	7.73758828
+exhibitions	future	3	0.12000000	6.76597568
+exhibitions	past	3	0.12000000	4.26120588
+experience	gallery	3	0.06666667	5.43500318
+experience	members	2	0.04444444	7.41830086
+experiences	long	4	0.08888889	4.09086963
+experiences	other	2	0.04444444	3.09956908
+experiences	shopping	2	0.04444444	4.26271989
+experiences	tours	2	0.04444444	2.19585713
+experiences	tours dining	2	0.04444444	4.55040196
+experiences	tours dining shopping	2	0.04444444	4.73272352
+experiences	visit	2	0.04444444	2.90174334
+experiences	year	4	0.08888889	3.55406852
+experiences	year long	4	0.08888889	4.55040196
+experiences all	long	4	0.08888889	5.10247054
+experiences all	year	4	0.08888889	4.56566943
+experiences all	year long	4	0.08888889	5.56200287
+experiences all year	long	4	0.08888889	5.79561772
+experimental	ideas	2	0.04444444	3.76243542
+experimental	queens	2	0.04444444	3.64531007
+experimental art	ideas	2	0.04444444	3.89784006
+experimental art	queens	2	0.04444444	3.78071470
+explore	first	2	0.04222222	5.10524447
+explore	ideas	2	0.04444444	3.89784006
+explore	magazine	4	0.08888889	7.13061879
+explore	moma	2	0.04444444	2.53549894
+explore art	ideas	2	0.04444444	5.50727797
+explore art	moma	2	0.04444444	4.14493685
+exquisite	new	2	0.04222222	4.56413215
+exquisite corpse	new	2	0.04222222	5.25727933
+faculty	students	3	0.12000000	6.36051057
+failed	get	4	0.08444444	3.02282992
+failed	get rid	3	0.06222222	5.08604139
+failed	heed	2	0.04222222	5.24910682
+failed	listen	5	0.10888889	1.31430484
+failed	nhu	2	0.04444444	6.19648814
+failed	part	4	0.08666667	2.08771821
+failed	part bar	2	0.04222222	4.23565234
+failed	plz	6	0.12888889	3.69590049
+failed	plz part	2	0.04222222	3.77028909
+failed	question	2	0.04222222	2.82919231
+failed	rid	3	0.06222222	4.63834352
+failed part	part	2	0.04444444	4.65660458
+families	kids	3	0.12000000	8.43995211
+famous	most	2	0.04222222	8.40358447
+fathers	listen	2	0.04222222	3.65493256
+favorites	find	2	0.04444444	6.36981296
+february	through	3	0.10222222	5.95813665
+feel	improve	4	0.08000000	4.04321933
+feel	inaccurate	4	0.08000000	4.33090140
+feel	inaccurate information	4	0.08000000	4.33090140
+feel	information	4	0.08000000	3.09683057
+feel	language	4	0.08000000	3.35704082
+feel	like	4	0.08000000	3.16370785
+feel	same	2	0.04444444	2.75709067
+feel	same way	2	0.04444444	6.12266087
+feel	student	2	0.04444444	6.12266087
+feel	text	4	0.08000000	3.05460794
+feel	text contain	4	0.08000000	4.51322296
+feel	text contain inaccurate	4	0.08000000	5.02404858
+feel	way	2	0.04444444	5.42951369
+fellows	interns	2	0.20000000	7.92912649
+fellowships	internships	3	0.12000000	8.43995211
+festivals	garden	2	0.08000000	4.45096806
+festivals	garden concerts	2	0.08000000	5.26189828
+festivals	interactive	2	0.08000000	4.06349652
+festivals	interactive activities	2	0.08000000	5.66736339
+field	projects	3	0.12000000	5.49551313
+field	projects dept	3	0.12000000	7.34133982
+fight	part	3	0.06444444	3.81920779
+fight against	part	3	0.06444444	4.65660458
+file	listen	4	0.10444444	3.06242890
+file	version	2	0.04222222	6.88767261
+file	world	2	0.04222222	3.83317503
+film	live	2	0.12222222	5.77783421
+film	programs	2	0.20000000	5.18043209
+film	series	3	0.18000000	4.46416249
+film	specially	2	0.08000000	4.72367368
+film	specially curated	2	0.08000000	5.41682086
+film series	specially	2	0.08000000	5.95504546
+film series	specially curated	2	0.08000000	6.64819264
+films	join	2	0.04444444	3.68397015
+films	making	2	0.04444444	4.19479577
+films	making talks	2	0.04444444	4.45234075
+films	more	2	0.04444444	1.59371769
+films	performances	5	0.16444444	4.66623665
+films	performances art	2	0.04444444	4.74002282
+films	performances art making	2	0.04444444	5.14548793
+films	talks	2	0.04444444	3.53605002
+films performances	join	2	0.04444444	4.50595020
+films performances	making	2	0.04444444	5.01677582
+films performances	making talks	2	0.04444444	5.27432080
+films performances	more	2	0.04444444	2.41569774
+films performances	talks	2	0.04444444	4.35803007
+films performances art	join	2	0.04444444	4.97595383
+films performances art	making	2	0.04444444	5.48677945
+films performances art	making talks	2	0.04444444	5.74432443
+films performances art	more	2	0.04444444	2.88570137
+films performances art	talks	2	0.04444444	4.82803370
+financial	information	3	0.12000000	5.81958691
+find	hand	2	0.04444444	5.11704999
+find	issue	2	0.04444444	5.00883641
+find	listen	2	0.04444444	0.59154164
+find	more	2	0.04444444	1.43174836
+find	parent	2	0.04444444	6.36981296
+find	problem	2	0.04444444	3.38160895
+find	publication	2	0.04222222	6.36981296
+find	questions	3	0.06666667	4.28207262
+find	similar	2	0.04444444	5.45352223
+find	similar problem	2	0.04444444	6.36981296
+find	single	3	0.06666667	5.85898734
+find	single single	3	0.06666667	5.85898734
+find	teenager	2	0.04444444	4.98351860
+finding	inventories	3	0.12000000	5.66736339
+finding aids	inventories	3	0.12000000	5.95504546
+finished	more	2	0.04000000	4.49513928
+first	game	2	0.04222222	7.45912286
+first	look	2	0.06222222	5.68538189
+first	see	2	0.04444444	3.48318653
+first	time	3	0.06444444	6.08148656
+fixe	menus	2	0.08000000	4.05792548
+fixe	prix	2	0.08000000	4.34560755
+fixe	workshops	2	0.08000000	4.24024703
+fixe	workshops prix	2	0.08000000	4.59692198
+fixe menus	prix	2	0.08000000	4.45096806
+fixe menus	workshops	2	0.08000000	4.34560755
+fixe menus	workshops prix	2	0.08000000	4.70228249
+floor	moma	2	0.04444444	2.16393538
+floor	west	2	0.20000000	5.29271817
+floor	west building	2	0.20000000	6.75905523
+flowers	untitled	2	0.04444444	9.43320388
+following	listen	2	0.04444444	1.65345256
+following	news	2	0.04444444	2.15539654
+following	questions	2	0.04444444	4.93851843
+following	read	2	0.04444444	4.49256196
+following	video	2	0.04222222	4.83882860
+following	year	2	0.04444444	3.95048379
+founder	vision	2	0.08000000	8.84541722
+free	friday	2	0.04444444	2.58732401
+free	friday nights	2	0.04444444	2.69268452
+free	images	2	0.20000000	1.91892500
+free	images available	2	0.20000000	2.49201383
+free	more	2	0.20000000	1.45592190
+free	new	3	0.06666667	1.11944966
+free	new yorkers	3	0.06666667	4.88990910
+free	nights	2	0.04444444	2.36418046
+free	open	3	0.22222222	1.93084081
+free	open access	2	0.20000000	2.11732038
+free	open access images	2	0.20000000	2.32495974
+free	uniqlo	2	0.04444444	2.44756207
+free	uniqlo friday	2	0.04444444	2.94399895
+free	uniqlo friday nights	2	0.04444444	3.09814963
+free	use	2	0.20000000	1.93384208
+free	yorkers	3	0.06666667	4.19676192
+free admission	friday	2	0.04444444	4.93339421
+free admission	friday nights	2	0.04444444	5.03875473
+free admission	nights	2	0.04444444	4.71025066
+free admission	uniqlo	2	0.04444444	4.79363227
+free admission	uniqlo friday	2	0.04444444	5.29006916
+free admission	uniqlo friday nights	2	0.04444444	5.44421984
+free admission during	friday	2	0.04444444	5.33885932
+free admission during	friday nights	2	0.04444444	5.44421984
+free admission during	nights	2	0.04444444	5.11571577
+free admission during	uniqlo	2	0.04444444	5.19909738
+free admission during	uniqlo friday	2	0.04444444	5.69553427
+free admission during	uniqlo friday nights	2	0.04444444	5.84968495
+frequently	questions	3	0.12000000	5.84138614
+frequently asked	questions	3	0.12000000	6.93999843
+friday	nights	2	0.04444444	4.60489015
+friday	uniqlo	2	0.04444444	4.68827176
+friday nights	uniqlo	2	0.04444444	4.79363227
+fuck	see	2	0.04444444	5.45726755
+further	reading	2	0.04444444	7.64144441
+gallery	hands	2	0.08000000	4.55953445
+gallery	members	2	0.04444444	4.84721652
+gallery	national	3	0.22222222	5.30397492
+gallery	shops	2	0.20000000	5.94582881
+gallery	studio	2	0.08000000	4.84721652
+gallery	studio courses	2	0.08000000	5.25268163
+gallery	talks	2	0.20000000	4.45417393
+gallery experience	members	2	0.04444444	8.33459160
+garden	interactive	2	0.08000000	3.25256631
+garden	interactive activities	2	0.08000000	4.85643317
+garden	interactive activities festivals	2	0.08000000	5.14411525
+garden	sculpture	2	0.20000000	6.24272753
+garden	tours	2	0.08000000	2.68420990
+garden concerts	interactive	2	0.08000000	4.06349652
+garden concerts	interactive activities	2	0.08000000	5.66736339
+garden concerts	interactive activities festivals	2	0.08000000	5.95504546
+gci	information	3	0.12000000	2.85775619
+gci	information center	3	0.12000000	4.09182703
+gci	materials	3	0.12000000	3.53221124
+gci	materials analysis	3	0.12000000	3.68636192
+gci	newsletter	3	0.12000000	4.09182703
+gci	perspectives	3	0.12000000	3.84670457
+gci	reference	3	0.12000000	3.86868348
+gci	reference collection	3	0.12000000	4.09182703
+gci	research	3	0.12000000	2.23292826
+gci	research assistance	3	0.12000000	3.68636192
+gci	search	4	0.16000000	2.54692764
+gci information	research	3	0.12000000	3.80846462
+gci information	research assistance	3	0.12000000	5.26189828
+gci information center	research	3	0.12000000	4.09614669
+gci information center	research assistance	3	0.12000000	5.54958035
+gci newsletter	perspectives	3	0.12000000	5.70992300
+gci reference	materials	3	0.12000000	5.10774760
+gci reference	materials analysis	3	0.12000000	5.26189828
+gci reference collection	materials	3	0.12000000	5.39542967
+gci reference collection	materials analysis	3	0.12000000	5.54958035
+general	report	2	0.08000000	3.26904733
+get	ideas	3	0.06666667	2.79037816
+get	inbox	3	0.06666667	4.23139742
+get	latest	2	0.04444444	3.53825024
+get	latest art	2	0.04444444	3.82593231
+get	latest art events	2	0.04444444	4.00825387
+get	listen	4	0.08666667	0.50724982
+get	little	3	0.06666667	3.53825024
+get	little bit	3	0.06666667	4.00825387
+get	little bit more	2	0.04444444	4.23139742
+get	moma	4	0.08888889	1.71571911
+get	more	2	0.04444444	0.67962718
+get	offers	2	0.04444444	3.42046720
+get	part	2	0.04444444	0.84109248
+get	problem	2	0.04222222	2.57819448
+get	question	2	0.04222222	2.25039595
+get	question failed	2	0.04222222	4.23139742
+get	rid	5	0.10666667	4.59854366
+get	same	4	0.08666667	2.91995095
+get	same sex	4	0.08666667	3.38960921
+get	sex	4	0.08666667	3.13065066
+get	special	2	0.04444444	2.61697196
+get	special offers	2	0.04444444	3.53825024
+get	tickets	2	0.04444444	4.51907949
+get	uniqlo	2	0.04444444	3.17534474
+get	uniqlo tickets	2	0.04444444	5.61769178
+get	why	2	0.04222222	3.19615474
+get art	ideas	3	0.06666667	5.50727797
+get art	inbox	3	0.06666667	6.94829723
+get rid	listen	2	0.04222222	2.15672028
+get rid	question	2	0.04222222	4.61898907
+get rid	question failed	2	0.04222222	6.59999054
+get uniqlo	tickets	2	0.04444444	8.33459160
+getting	here	2	0.20000000	7.92912649
+getty	getty360	2	0.08000000	4.55495778
+getty	institute	3	0.12000000	2.88098134
+getty	institute publications	3	0.12000000	3.45634549
+getty	journal	3	0.12000000	4.14949267
+getty	medal	3	0.12000000	4.40080710
+getty	museum	4	0.16000000	1.98627608
+getty	now	2	0.08000000	3.34682696
+getty	paul	4	0.16000000	3.63866705
+getty	portal	3	0.12000000	4.14949267
+getty	publications	3	0.12000000	2.73579933
+getty	research	3	0.12000000	2.00291183
+getty	research institute	3	0.12000000	3.86181060
+getty	research institute publications	3	0.12000000	4.14949267
+getty	research journal	3	0.12000000	5.24810496
+getty	research portal	3	0.12000000	5.24810496
+getty	shows	2	0.08000000	3.86181060
+getty	traveling	2	0.08000000	3.86181060
+getty	traveling shows	2	0.08000000	4.14949267
+getty	villa	4	0.16000000	5.24810496
+getty	vocabularies	3	0.12000000	5.24810496
+getty collections	shows	2	0.08000000	6.36051057
+getty collections	traveling	2	0.08000000	6.36051057
+getty collections	traveling shows	2	0.08000000	6.64819264
+getty medal	paul	2	0.08000000	6.54283213
+getty museum	paul	4	0.16000000	5.84968495
+getty research	institute	3	0.12000000	4.28106903
+getty research	institute publications	3	0.12000000	4.85643317
+getty research	journal	3	0.12000000	5.54958035
+getty research	portal	3	0.12000000	5.54958035
+getty research	publications	3	0.12000000	4.13588702
+getty research institute	publications	3	0.12000000	5.23449931
+getty360	now	2	0.08000000	6.25099204
+girls	wives	2	0.04444444	6.70535106
+giving	major	2	0.20000000	5.05368038
+giving	planned	2	0.20000000	6.83051420
+gogh	van	3	0.08444444	7.64937048
+gogh	vincent	2	0.04444444	6.97361504
+gogh	vincent van	2	0.04444444	8.07222733
+graffiti	images	2	0.04000000	3.16638291
+graffiti	refers	2	0.04000000	4.54813181
+graffiti	term	2	0.04000000	4.63328962
+graffiti	term refers	2	0.04000000	4.80236595
+graffiti	work	2	0.04000000	4.73454336
+graffiti art	images	2	0.04000000	3.01223223
+graffiti art	refers	2	0.04000000	4.39398113
+graffiti art	term	2	0.04000000	4.47913894
+graffiti art	term refers	2	0.04000000	4.64821527
+graffiti art	text	2	0.04000000	3.83145413
+graffiti art	text painted	2	0.04000000	4.41460042
+graffiti art	text painted usually	2	0.04000000	4.54813181
+gri	library	3	0.12000000	4.51468388
+gri	news	3	0.12000000	2.31104984
+ground	listen	5	0.10888889	1.74463448
+ground	news	5	0.10888889	2.24657846
+ground	news page	2	0.04222222	2.21561566
+ground	news report	4	0.08666667	2.65073714
+ground	report	4	0.08666667	2.51678496
+ground	united	3	0.06444444	3.93265669
+ground	united states	3	0.06444444	4.12764556
+ground	united states listen	2	0.04444444	4.12538183
+ground listen	listen	4	0.08666667	1.42961625
+ground listen	news	4	0.08666667	1.93156022
+ground listen	news page	2	0.04222222	2.12885608
+ground listen	news report	4	0.08666667	2.56397756
+ground listen	page	2	0.04222222	1.98673548
+ground listen	report	4	0.08666667	2.43002538
+ground listen	states	3	0.06444444	3.99115197
+ground listen	states listen	2	0.04444444	3.96363644
+ground listen	united	3	0.06444444	3.84589711
+ground listen	united states	3	0.06444444	4.04088597
+ground listen	united states listen	2	0.04444444	4.03862225
+guide	visitor	2	0.04444444	6.46278942
+guided	highlights	2	0.04444444	2.43004752
+guided	highlights use	2	0.04444444	2.86442397
+guided	interactive	2	0.04444444	2.50535190
+guided	interactive museum	2	0.04444444	2.94780558
+guided	interactive museum map	2	0.04444444	2.99225734
+guided	listen	2	0.04444444	0.30502847
+guided	moma	2	0.04444444	1.48817995
+guided	moma highlights	2	0.04444444	2.90524597
+guided	moma highlights use	2	0.04444444	2.94780558
+guided	museum	2	0.04444444	1.54053707
+guided	museum map	2	0.04444444	3.08756752
+guided	self	2	0.04444444	2.99225734
+guided	take	2	0.04444444	3.08756752
+guided	take self	2	0.04444444	3.08756752
+guided	tours	4	0.24444444	3.64174359
+guided	tours discover	2	0.04444444	2.99225734
+guided	tours discover moma	2	0.04444444	3.08756752
+guided	use	2	0.04444444	1.62315538
+guided tours	highlights	2	0.04444444	2.68890915
+guided tours	highlights use	2	0.04444444	3.12328561
+guided tours	interactive	2	0.04444444	2.76421354
+guided tours	interactive museum	2	0.04444444	3.20666721
+guided tours	interactive museum map	2	0.04444444	3.25111898
+guided tours	listen	2	0.04444444	0.56389010
+guided tours	map	2	0.04444444	3.39772245
+guided tours	moma	2	0.04444444	1.74704158
+guided tours	moma highlights	2	0.04444444	3.16410760
+guided tours	moma highlights use	2	0.04444444	3.20666721
+guided tours	museum	2	0.04444444	1.79939870
+guided tours	museum map	2	0.04444444	3.34642916
+guided tours	self	2	0.04444444	3.25111898
+guided tours	take	2	0.04444444	3.34642916
+guided tours	take self	2	0.04444444	3.34642916
+guided tours	use	2	0.04444444	1.88201702
+guided tours discover	highlights	2	0.04444444	2.83551263
+guided tours discover	highlights use	2	0.04444444	3.26988908
+guided tours discover	interactive	2	0.04444444	2.91081701
+guided tours discover	interactive museum	2	0.04444444	3.35327069
+guided tours discover	interactive museum map	2	0.04444444	3.39772245
+guided tours discover	listen	2	0.04444444	0.71049358
+guided tours discover	map	2	0.04444444	3.54432593
+guided tours discover	moma	2	0.04444444	1.89364505
+guided tours discover	moma highlights	2	0.04444444	3.31071107
+guided tours discover	moma highlights use	2	0.04444444	3.35327069
+guided tours discover	museum	2	0.04444444	1.94600218
+guided tours discover	museum map	2	0.04444444	3.49303263
+guided tours discover	self	2	0.04444444	3.39772245
+guided tours discover	take	2	0.04444444	3.49303263
+guided tours discover	take self	2	0.04444444	3.49303263
+guided tours discover	use	2	0.04444444	2.02862049
+guides	maps	2	0.20000000	5.66736339
+guides	research	3	0.12000000	3.52078254
+guides	tours	2	0.20000000	4.12374877
+guides bibliographies	research	3	0.12000000	5.19475898
+guides maps	tours	2	0.20000000	5.28689958
+gustavo	gustavo gustavo	2	0.04222222	6.00731389
+gustavo	listen	3	0.06444444	1.69921841
+gustavo	news	4	0.08666667	2.49742820
+gustavo	news page	4	0.08666667	3.41384672
+gustavo	page	4	0.08666667	3.27172612
+gustavo	reading	2	0.04444444	5.31416671
+gustavo gustavo	listen	2	0.04222222	2.55632027
+gustavo gustavo	news	2	0.04222222	3.05826425
+gustavo gustavo gustavo	listen	2	0.04222222	3.65493256
+hand	right	3	0.06666667	8.18044092
+hands	studio	2	0.08000000	6.36051057
+hands	studio courses	2	0.08000000	6.76597568
+happy	marriage	3	0.06222222	6.32414293
+happy	same	3	0.06222222	4.68133932
+happy	same sex	3	0.06222222	5.15099758
+happy	sex	3	0.06222222	4.89203903
+happy marriage	same	3	0.06222222	4.96902139
+happy marriage	same sex	3	0.06222222	5.43867966
+happy marriage	sex	3	0.06222222	5.17972110
+haven	new	2	0.04444444	3.17783779
+haven	press	2	0.04444444	4.37823278
+haven	university	2	0.04444444	5.27432080
+haven	university press	2	0.04444444	5.40785219
+haven	yale	2	0.04444444	5.40785219
+haven	yale university	2	0.04444444	5.74432443
+haven	yale university press	2	0.04444444	5.96746798
+haven yale	new	2	0.04444444	3.64784142
+haven yale	press	2	0.04444444	4.84823641
+haven yale	university	2	0.04444444	5.74432443
+haven yale	university press	2	0.04444444	5.87785582
+haven yale university	new	2	0.04444444	4.15866705
+haven yale university	press	2	0.04444444	5.35906203
+hear	improve	4	0.08000000	5.66736339
+hear	like	4	0.08000000	4.78785191
+heed	listen	3	0.06666667	3.16430964
+heilbrunn	history	2	0.04444444	4.28106903
+heilbrunn	history new	2	0.04444444	4.55040196
+heilbrunn	history new york	2	0.04444444	4.38334788
+heilbrunn	metropolitan	2	0.04444444	3.56390697
+heilbrunn	metropolitan museum	2	0.04444444	3.58100140
+heilbrunn	new	2	0.04444444	2.77237269
+heilbrunn	new york	2	0.04444444	3.57412853
+heilbrunn	timeline	2	0.04444444	4.11508389
+heilbrunn	york	2	0.04444444	3.32129318
+heilbrunn timeline	history	2	0.04444444	4.28106903
+heilbrunn timeline	history new	2	0.04444444	4.55040196
+heilbrunn timeline	history new york	2	0.04444444	4.38334788
+heilbrunn timeline	metropolitan	2	0.04444444	3.56390697
+heilbrunn timeline	metropolitan museum	2	0.04444444	3.58100140
+heilbrunn timeline	museum	2	0.04444444	2.40553451
+heilbrunn timeline	new	2	0.04444444	2.77237269
+heilbrunn timeline	new york	2	0.04444444	3.57412853
+heilbrunn timeline	york	2	0.04444444	3.32129318
+hell	idea	2	0.04000000	6.86825453
+hell	see	2	0.04000000	4.07097319
+help	news	2	0.04222222	3.43775387
+help	real	2	0.04444444	7.15593660
+henri	matisse	3	0.06444444	9.06164033
+heritage	links	3	0.12000000	4.12246400
+heritage	policy	3	0.12000000	5.22107629
+heritage	policy documents	3	0.12000000	5.44421984
+heritage policy	links	3	0.12000000	4.63328962
+heritage policy documents	links	3	0.12000000	5.03875473
+hhh	listen	2	0.04222222	3.65493256
+hhhh	listen	4	0.08888889	3.65493256
+highlights	interactive	2	0.04444444	2.20200371
+highlights	interactive museum	2	0.04444444	2.64445739
+highlights	interactive museum map	2	0.04444444	2.68890915
+highlights	map	2	0.04444444	2.83551263
+highlights	moma	2	0.04444444	1.18483176
+highlights	more	2	0.04444444	0.84188701
+highlights	museum	2	0.04444444	1.23718888
+highlights	museum map	2	0.04444444	2.78421933
+highlights	past	3	0.12000000	3.27518181
+highlights	past programs	3	0.12000000	5.77995161
+highlights	programs	3	0.12000000	3.93412492
+highlights	self	2	0.04444444	2.68890915
+highlights	self guided	2	0.04444444	2.73542917
+highlights	self guided tours	2	0.04444444	2.83551263
+highlights	take	2	0.04444444	2.78421933
+highlights	take self	2	0.04444444	2.78421933
+highlights	take self guided	2	0.04444444	2.83551263
+highlights	tours	2	0.04444444	1.63364731
+highlights	tours discover	2	0.04444444	2.68890915
+highlights	tours discover moma	2	0.04444444	2.78421933
+highlights	use	2	0.04444444	1.31980719
+highlights use	interactive	2	0.04444444	2.63638017
+highlights use	interactive museum	2	0.04444444	3.07883384
+highlights use	interactive museum map	2	0.04444444	3.12328561
+highlights use	map	2	0.04444444	3.26988908
+highlights use	moma	2	0.04444444	1.61920821
+highlights use	more	2	0.04444444	1.27626346
+highlights use	museum	2	0.04444444	1.67156533
+highlights use	museum map	2	0.04444444	3.21859579
+highlights use	self	2	0.04444444	3.12328561
+highlights use	self guided	2	0.04444444	3.16980562
+highlights use	self guided tours	2	0.04444444	3.26988908
+highlights use	take	2	0.04444444	3.21859579
+highlights use	take self	2	0.04444444	3.21859579
+highlights use	take self guided	2	0.04444444	3.26988908
+highlights use	tours	2	0.04444444	2.06802376
+highlights use	tours discover	2	0.04444444	3.12328561
+highlights use	tours discover moma	2	0.04444444	3.21859579
+him	listen	2	0.04222222	3.65493256
+hip	hop	2	0.06000000	9.13309929
+history	metropolitan	2	0.04444444	3.38158541
+history	metropolitan museum	2	0.04444444	3.39867985
+history	more	2	0.04444444	1.82791108
+history	museum	3	0.06666667	2.62867806
+history	new	2	0.04444444	2.59005113
+history	new york	2	0.04444444	3.39180697
+history	timeline	2	0.04444444	3.93276233
+history	york	2	0.04444444	3.13897163
+history essay	timeline	2	0.04444444	5.90684336
+history new	http	2	0.04444444	3.94426616
+history new	http www	2	0.04444444	4.20209527
+history new	http www metmuseum	2	0.04444444	4.39625128
+history new	metropolitan	2	0.04444444	3.65091835
+history new	metropolitan museum	2	0.04444444	3.66801278
+history new	museum	2	0.04444444	2.49254589
+history new	timeline	2	0.04444444	4.20209527
+history new	york	2	0.04444444	3.40830456
+history new york	http	2	0.04444444	3.77721207
+history new york	http www	2	0.04444444	4.03504118
+history new york	http www metmuseum	2	0.04444444	4.22919720
+history new york	metropolitan	2	0.04444444	3.48386426
+history new york	metropolitan museum	2	0.04444444	3.50095870
+history new york	museum	2	0.04444444	2.32549180
+history new york	timeline	2	0.04444444	4.03504118
+history new york	www	2	0.04444444	3.30295613
+history new york	www metmuseum	2	0.04444444	4.38334788
+history new york	www metmuseum org	2	0.04444444	4.56566943
+hope	house	2	0.04444444	9.43320388
+htm	http www	2	0.04444444	4.20209527
+htm	http www metmuseum	2	0.04444444	4.39625128
+htm	metmuseum	2	0.04444444	4.63741334
+htm	metmuseum org	2	0.04444444	4.83808403
+htm	metmuseum org toah	2	0.04444444	4.95586707
+htm	org	2	0.04444444	3.56334216
+htm	org toah	2	0.04444444	4.63741334
+htm	toah	2	0.04444444	4.47035925
+htm	www	2	0.04444444	3.47001022
+htm	www metmuseum	2	0.04444444	4.55040196
+htm	www metmuseum org	2	0.04444444	4.73272352
+http	metmuseum	2	0.04444444	3.94426616
+http	metmuseum org	2	0.04444444	4.14493685
+http	metmuseum org toah	2	0.04444444	4.26271989
+http	metropolitan	2	0.04444444	2.95777117
+http	metropolitan museum	2	0.04444444	2.97486560
+http	museum	2	0.04444444	1.79939870
+http	new	2	0.04444444	2.16623688
+http	new york	2	0.04444444	2.96799272
+http	org	2	0.04444444	2.87019498
+http	org toah	2	0.04444444	3.94426616
+http	toah	2	0.04444444	3.77721207
+http	www	2	0.04444444	2.77686304
+http	www metmuseum	2	0.04444444	3.85725478
+http	www metmuseum org	2	0.04444444	4.03957634
+http	york	2	0.04444444	2.71515738
+http www	metmuseum	2	0.04444444	4.20209527
+http www	metmuseum org	2	0.04444444	4.40276596
+http www	metmuseum org toah	2	0.04444444	4.52054900
+http www	metropolitan	2	0.04444444	3.21560028
+http www	metropolitan museum	2	0.04444444	3.23269471
+http www	museum	2	0.04444444	2.05722781
+http www	new	2	0.04444444	2.42406599
+http www	new york	2	0.04444444	3.22582183
+http www	org	2	0.04444444	3.12802409
+http www	org toah	2	0.04444444	4.20209527
+http www	toah	2	0.04444444	4.03504118
+http www	york	2	0.04444444	2.97298649
+http www metmuseum	metropolitan	2	0.04444444	3.40975629
+http www metmuseum	metropolitan museum	2	0.04444444	3.42685072
+http www metmuseum	museum	2	0.04444444	2.25138383
+http www metmuseum	new	2	0.04444444	2.61822201
+http www metmuseum	new york	2	0.04444444	3.41997785
+http www metmuseum	org	2	0.04444444	3.32218010
+http www metmuseum	org toah	2	0.04444444	4.39625128
+http www metmuseum	toah	2	0.04444444	4.22919720
+http www metmuseum	york	2	0.04444444	3.16714250
+iconic	works	2	0.04222222	6.78702909
+idea	wrong	2	0.04222222	7.53542622
+ideas	inbox	3	0.06666667	4.81413079
+ideas	moma	2	0.04444444	1.60530530
+ideas	new	2	0.04444444	2.02450060
+ideas	perspectives	2	0.04444444	3.57575656
+ideas	political	3	0.06444444	5.12506973
+ideas	queens	2	0.04444444	2.85052107
+ideological	movement	2	0.04000000	4.46339058
+ideological	usa	2	0.04000000	5.15653777
+ideological movement	movement	2	0.04000000	4.24024703
+ideological movement	usa	2	0.04000000	4.93339421
+image	listen	7	0.15111111	1.44633499
+image	message	2	0.04444444	3.65902508
+image	news	6	0.12666667	1.77182253
+image	news report	6	0.12666667	2.40423986
+image	question	3	0.06444444	3.05639191
+image	question listen	2	0.04222222	3.39619378
+image	report	6	0.12666667	2.27028769
+image	thumbnail	6	0.12666667	3.23043755
+image	web	2	0.04222222	2.61199024
+image listen	listen	5	0.10888889	2.05781513
+image listen	message	2	0.04444444	4.59819263
+image listen	news	2	0.04222222	1.61237779
+image listen	news report	2	0.04222222	2.24479512
+image listen	question	3	0.06444444	3.99555945
+image listen	question listen	2	0.04222222	4.33536133
+image listen	report	2	0.04222222	2.11084294
+image listen	thumbnail	3	0.06444444	3.49384966
+image thumbnail	thumbnail	2	0.04222222	5.61549156
+images	more	2	0.20000000	1.52415518
+images	nga	2	0.20000000	3.01223223
+images	onto	2	0.04000000	1.86709993
+images	onto buildings	2	0.04000000	2.01370340
+images	onto buildings typically	2	0.04000000	2.18555366
+images	open	2	0.20000000	1.89371358
+images	open access	2	0.20000000	2.18555366
+images	painted	2	0.04000000	1.73704680
+images	painted usually	2	0.04000000	1.96241011
+images	painted usually onto	2	0.04000000	2.12492904
+images	refers	2	0.04000000	1.75946927
+images	term	2	0.04000000	1.84462707
+images	term refers	2	0.04000000	2.01370340
+images	text	2	0.04000000	1.19694227
+images	text painted	2	0.04000000	1.78008855
+images	text painted usually	2	0.04000000	1.91361995
+images	typically	2	0.04000000	2.01370340
+images	typically using	2	0.04000000	2.18555366
+images	typically using spray	2	0.04000000	2.31908505
+images	use	2	0.20000000	2.00207537
+images	using	2	0.04000000	1.86709993
+images	using spray	2	0.04000000	2.12492904
+images	using spray paint	2	0.04000000	2.18555366
+images	usually	2	0.04000000	1.70004585
+images	usually onto	2	0.04000000	2.01370340
+images	usually onto buildings	2	0.04000000	2.18555366
+images available	more	2	0.20000000	2.09724401
+images available	open	2	0.20000000	2.46680241
+images available	open access	2	0.20000000	2.75864249
+images available	use	2	0.20000000	2.57516420
+images available free	more	2	0.20000000	2.19255419
+images available free	open	2	0.20000000	2.56211259
+images available free	open access	2	0.20000000	2.85395267
+images available free	use	2	0.20000000	2.67047438
+important	most	2	0.04222222	7.73710553
+important	work	2	0.04000000	5.80575667
+improve	inaccurate information	4	0.08000000	4.97421621
+improve	information	4	0.08000000	3.74014537
+improve	language	4	0.08000000	4.00035562
+improve	like	4	0.08000000	3.80702266
+inaccurate	information	4	0.08000000	4.02782745
+inaccurate	language	4	0.08000000	4.28803770
+inaccurate	text	4	0.08000000	3.98560481
+inaccurate	text contain	4	0.08000000	5.44421984
+inaccurate information	language	4	0.08000000	4.28803770
+inaccurate information	text	4	0.08000000	3.98560481
+inaccurate information	text contain	4	0.08000000	5.44421984
+indenture	trust	3	0.12000000	6.64819264
+indie	innovative	2	0.08000000	4.82006553
+indie	innovative theater	2	0.08000000	4.82006553
+indie	music	2	0.08000000	4.46339058
+indie	pop	2	0.08000000	4.68653414
+indie	theater	2	0.08000000	4.68653414
+indie	world	2	0.08000000	3.25194577
+indie	world music	2	0.08000000	4.82006553
+indie pop	innovative	2	0.08000000	4.95359692
+indie pop	innovative theater	2	0.08000000	4.95359692
+indie pop	music	2	0.08000000	4.59692198
+indie pop	theater	2	0.08000000	4.82006553
+indie pop	world	2	0.08000000	3.38547716
+indie pop	world music	2	0.08000000	4.95359692
+information	language	4	0.08000000	3.05396686
+information	more	2	0.04444444	0.88152231
+information	research	3	0.12000000	2.57439378
+information	research assistance	3	0.12000000	4.02782745
+information	text	4	0.08000000	2.75153398
+information	text contain	4	0.08000000	4.21014900
+information	text contain inaccurate	4	0.08000000	4.72097463
+information center	research	3	0.12000000	3.80846462
+information center	research assistance	3	0.12000000	5.26189828
+initiatives	past	3	0.12000000	5.24203514
+innovative	pop	2	0.08000000	4.82006553
+innovative	theater	2	0.08000000	4.82006553
+innovative	world	2	0.08000000	3.38547716
+innovative	world music	2	0.08000000	4.95359692
+innovative theater	music	2	0.08000000	4.59692198
+innovative theater	pop	2	0.08000000	4.82006553
+innovative theater	world	2	0.08000000	3.38547716
+innovative theater	world music	2	0.08000000	4.95359692
+inspired	movement	2	0.04000000	4.58901680
+installations	special	2	0.20000000	6.43248407
+institute	overview	3	0.12000000	5.37968132
+institute	publications	3	0.12000000	3.56052287
+institute	research	4	0.16000000	3.11531744
+institute publications	research	3	0.12000000	3.40299951
+interactive	map	2	0.04444444	2.91081701
+interactive	moma	2	0.04444444	1.26013614
+interactive	moma highlights	2	0.04444444	2.67720216
+interactive	moma highlights use	2	0.04444444	2.71976177
+interactive	more	2	0.04444444	0.91719139
+interactive	museum	2	0.04444444	1.31249326
+interactive	museum map	2	0.04444444	2.85952372
+interactive	self	2	0.04444444	2.76421354
+interactive	self guided	2	0.04444444	2.81073355
+interactive	self guided tours	2	0.04444444	2.91081701
+interactive	take self	2	0.04444444	2.85952372
+interactive	take self guided	2	0.04444444	2.91081701
+interactive	tours	2	0.04444444	1.70895169
+interactive	tours discover	2	0.04444444	2.76421354
+interactive	tours discover moma	2	0.04444444	2.85952372
+interactive	use	2	0.04444444	1.39511158
+interactive museum	map	2	0.04444444	3.35327069
+interactive museum	moma	2	0.04444444	1.70258982
+interactive museum	moma highlights	2	0.04444444	3.11965584
+interactive museum	moma highlights use	2	0.04444444	3.16221545
+interactive museum	more	2	0.04444444	1.35964507
+interactive museum	self	2	0.04444444	3.20666721
+interactive museum	self guided	2	0.04444444	3.25318723
+interactive museum	self guided tours	2	0.04444444	3.35327069
+interactive museum	take self	2	0.04444444	3.30197739
+interactive museum	take self guided	2	0.04444444	3.35327069
+interactive museum	tours	2	0.04444444	2.15140537
+interactive museum	tours discover	2	0.04444444	3.20666721
+interactive museum	tours discover moma	2	0.04444444	3.30197739
+interactive museum	use	2	0.04444444	1.83756525
+interactive museum map	moma	2	0.04444444	1.74704158
+interactive museum map	moma highlights	2	0.04444444	3.16410760
+interactive museum map	moma highlights use	2	0.04444444	3.20666721
+interactive museum map	more	2	0.04444444	1.40409683
+interactive museum map	self	2	0.04444444	3.25111898
+interactive museum map	self guided	2	0.04444444	3.29763899
+interactive museum map	self guided tours	2	0.04444444	3.39772245
+interactive museum map	take self	2	0.04444444	3.34642916
+interactive museum map	take self guided	2	0.04444444	3.39772245
+interactive museum map	tours	2	0.04444444	2.19585713
+interactive museum map	tours discover	2	0.04444444	3.25111898
+interactive museum map	tours discover moma	2	0.04444444	3.34642916
+interactive museum map	use	2	0.04444444	1.88201702
+interest	world	2	0.04222222	5.33138731
+interested	ministry	2	0.04444444	7.59265425
+interested	problems	2	0.04222222	6.20635989
+interested	why	5	0.10888889	6.11849853
+interested	world	2	0.04222222	3.43954438
+internet	listen	6	0.13111111	2.11934189
+internet	news	6	0.13111111	2.62128587
+internet	news report	4	0.08666667	2.83972741
+internet	report	4	0.08666667	2.70577523
+internet	united	2	0.04222222	3.69879011
+internet	united states	2	0.04222222	3.89377897
+internet listen	listen	4	0.08666667	1.78510471
+internet listen	news	4	0.08666667	2.28704869
+internet listen	news report	4	0.08666667	2.91946603
+internet listen	report	4	0.08666667	2.78551385
+internet listen	states	2	0.04222222	3.92378359
+internet listen	united	2	0.04222222	3.77852873
+internet listen	united states	2	0.04222222	3.97351759
+issue	listen	2	0.04222222	2.24266271
+issues	series	3	0.12000000	4.88460405
+issues debates	series	3	0.12000000	5.98321634
+item	key	2	0.04444444	6.03200650
+item	last	2	0.04444444	5.42587070
+item	skip	2	0.04444444	5.52118088
+items	slider	2	0.04444444	7.64144441
+items	slider containing	2	0.04444444	8.33459160
+jackson	queens	5	0.11111111	4.98468751
+jackson avenue	queens	5	0.11111111	6.08329980
+jan25	news	2	0.04444444	2.54743862
+jan25	news page	2	0.04444444	3.46385714
+jan25	news report	2	0.04444444	3.17985596
+jan25	page	2	0.04444444	3.32173654
+jan25	report	2	0.04444444	3.04590378
+january	through	4	0.26222222	5.74521466
+jazz	programs	2	0.20000000	6.59412542
+jehovah	witnesses	2	0.04444444	9.43320388
+joan	mitchell	2	0.04444444	9.43320388
+join	making	2	0.04444444	4.24840522
+join	making talks	2	0.04444444	4.50595020
+join	performances	2	0.04444444	3.41151328
+join	performances art	2	0.04444444	4.79363227
+join	performances art making	2	0.04444444	5.19909738
+join	talks	2	0.04444444	3.58965947
+join	today	6	0.13333333	4.21826813
+journal	research	3	0.12000000	4.09614669
+jul	through	3	0.06666667	5.95813665
+justlyh	note	2	0.04444444	7.13563133
+kbar	part	3	0.06444444	3.68009499
+key	last	2	0.04444444	5.24354914
+key	last item	2	0.04444444	6.03200650
+key	press	2	0.04444444	4.66591485
+key	skip	2	0.04444444	5.33885932
+know	listen	2	0.04222222	2.53892853
+know	problem	2	0.04222222	5.32899585
+language	listen	3	0.06666667	0.70699095
+language	matter	2	0.04444444	3.82850537
+language	own	3	0.06666667	5.58917425
+language	page	2	0.04444444	1.57776774
+language	same	2	0.04444444	2.71422696
+language	see	2	0.04444444	2.10386084
+language	text	4	0.08000000	3.01174423
+language	text contain	4	0.08000000	4.47035925
+language	text contain inaccurate	4	0.08000000	4.98118488
+large	made	4	0.08222222	7.02188559
+large	scale	2	0.04222222	8.11144804
+last	look	3	0.06666667	5.33056052
+last	look mar	2	0.04444444	5.93669632
+last	mar	2	0.04444444	4.95586707
+last	member	3	0.06666667	4.33843171
+last	press	2	0.04444444	4.05977905
+last	skip	2	0.04444444	4.73272352
+last item	press	2	0.04444444	4.84823641
+last item	skip	2	0.04444444	5.52118088
+last look	mar	2	0.04444444	6.43747161
+last look	member	3	0.06666667	5.82003625
+last look mar	member	2	0.04444444	6.33086188
+late	working	2	0.04000000	7.34133982
+latest	moma	2	0.04444444	2.75864249
+latest	offers	2	0.04444444	5.15653777
+latest	special	2	0.04444444	4.35304253
+latest	special offers	2	0.04444444	5.27432080
+latest art	moma	2	0.04444444	3.04632456
+latest art	offers	2	0.04444444	5.44421984
+latest art	special	2	0.04444444	4.64072460
+latest art	special offers	2	0.04444444	5.56200287
+latest art events	moma	2	0.04444444	3.22864612
+latest art events	offers	2	0.04444444	5.62654139
+latest art events	special	2	0.04444444	4.82304616
+latest art events	special offers	2	0.04444444	5.74432443
+law	listen	3	0.06444444	3.65493256
+laws	listen	2	0.04222222	3.65493256
+learn	more	7	0.24888889	3.81096077
+learn	more about	2	0.12222222	7.02625878
+learning	resources	5	0.32000000	6.12906822
+learning	teaching	3	0.12000000	6.04205684
+learning resources	teaching	3	0.12000000	7.34133982
+lecture	panel	3	0.06666667	9.02773878
+lectures	symposia	2	0.08000000	6.36051057
+lectures conferences	symposia	2	0.08000000	7.74680493
+library	overview	3	0.12000000	5.66736339
+library	using	3	0.12000000	4.36808040
+library	virtual	3	0.12000000	5.80619983
+life	odili	2	0.04444444	5.09853095
+life	odili donald	2	0.04444444	5.65814673
+life	odili donald odita	2	0.04444444	6.35129391
+life	odita	2	0.04444444	5.43500318
+life	odita songs	2	0.04444444	5.65814673
+life	one	2	0.04222222	5.33491972
+life	songs	2	0.04444444	5.09853095
+like	major	7	0.15555556	3.85831595
+like	major partners	7	0.15555556	4.78785191
+like	moma	9	0.20000000	2.79542174
+like	multi	2	0.04444444	4.09470473
+like	multi year	2	0.04444444	4.50016984
+like	multi year partners	2	0.04444444	4.78785191
+like	partners	9	0.20000000	4.39480932
+like	thank	9	0.20000000	4.15186314
+like	world	2	0.04444444	1.78464762
+like	year	2	0.04444444	2.40522411
+like	year partners	2	0.04444444	4.50016984
+link	listen	3	0.06444444	3.65493256
+linking	listen	3	0.06666667	1.75781257
+linking	news	3	0.06666667	2.25975655
+linking	news page	3	0.06666667	3.17617507
+linking	news page linking	2	0.04444444	5.74432443
+linking	org	2	0.04444444	3.65865234
+linking	page	3	0.06666667	3.03405447
+linking	page linking	2	0.04444444	5.74432443
+linking	title	2	0.04444444	7.13061879
+links	other	3	0.12000000	3.48256133
+links	other conservation	3	0.12000000	5.03875473
+links	other conservation sites	3	0.12000000	5.73190191
+links	policy	3	0.12000000	4.12246400
+links	policy documents	3	0.12000000	4.34560755
+links	sites	3	0.12000000	4.12246400
+listen	listen listen	3	0.06666667	3.65493256
+listen	listener	2	0.04444444	3.65493256
+listen	married	4	0.08444444	2.13922712
+listen	mart	3	0.08222222	2.73325098
+listen	matter	3	0.06666667	1.80910587
+listen	message	5	0.10888889	2.20921478
+listen	moma	2	0.04444444	0.00000000
+listen	moma highlights	2	0.04444444	0.47687873
+listen	moma highlights use	2	0.04444444	0.51943834
+listen	more	2	0.04444444	0.00000000
+listen	news	10	0.23333333	0.03683329
+listen	news article	2	0.04444444	2.96178538
+listen	news listen	4	0.08666667	2.39124052
+listen	news news	4	0.08666667	1.98095612
+listen	news news report	3	0.06444444	3.65493256
+listen	news page	9	0.19333333	0.76519957
+listen	news page clips	3	0.06666667	1.98095612
+listen	news page jan25	2	0.04444444	1.86317309
+listen	news page thumbnail	3	0.06222222	2.26863820
+listen	news report	9	0.19333333	0.48119839
+listen	news stories	7	0.15111111	1.91343492
+listen	newspaper	2	0.04444444	2.26863820
+listen	note	5	0.11111111	2.27365074
+listen	org	5	0.10888889	1.07905413
+listen	page	9	0.19333333	0.62307898
+listen	page clips	3	0.06666667	2.11448752
+listen	page jan25	2	0.04444444	2.04549465
+listen	page thumbnail	3	0.06222222	2.26863820
+listen	part	10	0.23333333	0.53656133
+listen	part part	6	0.13111111	0.98723365
+listen	part part part	4	0.08666667	1.07238744
+listen	past	5	0.10666667	1.03237973
+listen	past listen	3	0.06666667	1.98095612
+listen	past world	2	0.04222222	2.26863820
+listen	past year	2	0.04222222	1.50562134
+listen	phone	7	0.17111111	2.42278888
+listen	pix	2	0.04444444	2.96178538
+listen	pix8	2	0.04444444	3.65493256
+listen	pixbu	5	0.11111111	2.77946382
+listen	pixbu listen	2	0.04444444	3.65493256
+listen	pixf	2	0.04444444	3.65493256
+listen	pixk	3	0.06666667	3.14410693
+listen	plcs	2	0.04222222	3.65493256
+listen	plg	6	0.13111111	2.04211055
+listen	plg part	2	0.04222222	2.72817053
+listen	plg plg	3	0.06444444	2.80272068
+listen	plk	2	0.04222222	2.96178538
+listen	pls	6	0.13111111	2.30312437
+listen	pls pls	2	0.04444444	2.55632027
+listen	pls pls pls	2	0.04444444	3.65493256
+listen	plsg	4	0.08444444	3.23207571
+listen	plsg pls	2	0.04444444	3.65493256
+listen	plz	8	0.17111111	1.43770731
+listen	plz bar	2	0.04444444	2.55632027
+listen	plz listen	2	0.04444444	3.65493256
+listen	plz part	4	0.08666667	1.94785618
+listen	plz plg	2	0.04444444	3.65493256
+listen	plz pls	2	0.04444444	2.15085516
+listen	plz plz	2	0.04222222	2.01440406
+listen	pray	2	0.04222222	3.65493256
+listen	program	3	0.06444444	0.98914217
+listen	question	10	0.23333333	1.99715810
+listen	question failed	2	0.04222222	2.26863820
+listen	question listen	6	0.14666667	2.29551121
+listen	radio	5	0.11111111	1.76786291
+listen	radio listen	5	0.11111111	1.52670085
+listen	read	4	0.08888889	1.40891782
+listen	read watch	4	0.08888889	2.96178538
+listen	really	3	0.06444444	0.78195254
+listen	report	9	0.19333333	0.34724621
+listen	report listen	2	0.04222222	3.65493256
+listen	rid	2	0.04222222	1.70902241
+listen	same	3	0.06666667	0.69482746
+listen	same language	2	0.04444444	2.96178538
+listen	see	5	0.12666667	0.72631522
+listen	self	2	0.04444444	0.56389010
+listen	self guided	2	0.04444444	0.61041012
+listen	self guided tours	2	0.04444444	0.71049358
+listen	sex	2	0.04444444	0.50006206
+listen	site	4	0.08888889	1.37766527
+listen	states	6	0.12666667	1.78178176
+listen	states listen	3	0.06444444	1.45007436
+listen	stories	7	0.15111111	1.73455571
+listen	story	2	0.04444444	1.09770525
+listen	take	2	0.04444444	0.65920028
+listen	take self	2	0.04444444	0.65920028
+listen	take self guided	2	0.04444444	0.71049358
+listen	talk	3	0.06444444	2.96178538
+listen	tender	2	0.04222222	2.00425169
+listen	thing	3	0.06444444	2.56788109
+listen	thumbnail	8	0.17111111	1.18529338
+listen	thumbnail effect	2	0.04444444	2.96178538
+listen	thumbnail image	5	0.10666667	1.59920754
+listen	thumbnail thumbnail	2	0.04222222	1.45770798
+listen	thumbnail thumbnail thumbnail	2	0.04222222	1.70902241
+listen	too	2	0.04444444	3.65493256
+listen	tours	2	0.04444444	0.00000000
+listen	tours discover	2	0.04444444	0.56389010
+listen	tours discover moma	2	0.04444444	0.65920028
+listen	united	6	0.12666667	1.63652691
+listen	united states	6	0.12666667	1.83151577
+listen	united states listen	3	0.06444444	1.52506016
+listen	unjustly	6	0.13111111	2.56198601
+listen	unjustly listen	2	0.04222222	2.00425169
+listen	version	2	0.04222222	2.55632027
+listen	video	3	0.06444444	1.48489412
+listen	watch	4	0.08888889	2.55632027
+listen	web	5	0.10888889	1.21347323
+listen	web site	4	0.08888889	1.54471936
+listen	wherever	4	0.08888889	2.26863820
+listen	whh	2	0.04222222	3.65493256
+listen	whole	2	0.04222222	1.92654270
+listen	why	3	0.06444444	1.65625237
+listen	wives	5	0.10666667	1.80254847
+listen	world	4	0.08666667	0.22094535
+listen	world cup	2	0.04222222	1.36826292
+listen	wrong	2	0.04444444	2.98710318
+listen	www	6	0.14888889	1.29859451
+listen	year	3	0.06444444	0.54525602
+listen	yet	2	0.04222222	2.01440406
+listen	yet married	2	0.04222222	3.65493256
+listen	yfrog	4	0.08666667	2.53937071
+little	little bit	2	0.04444444	4.93339421
+little	more	3	0.06666667	2.41569774
+little	same	2	0.04444444	3.58272703
+little	same sex	2	0.04444444	4.05238530
+little	sex	2	0.04444444	3.79342674
+little	two	2	0.04444444	5.84968495
+little bit	more	2	0.04444444	2.48023626
+little bit	same	2	0.04444444	4.05273066
+little bit	same sex	2	0.04444444	4.52238893
+little bit	sex	2	0.04444444	4.26343037
+little bit more	same	2	0.04444444	4.68133932
+little bit more	same sex	2	0.04444444	5.15099758
+little bit more	sex	2	0.04444444	4.89203903
+live	views	2	0.04444444	6.99085685
+live	virtual	2	0.04444444	6.13644152
+live	virtual views	2	0.04444444	7.68400403
+liverpool	tate	2	0.04000000	6.64819264
+long	world	2	0.04444444	2.38694833
+long	year	4	0.08888889	3.70067200
+look	mar	2	0.04444444	5.24354914
+look	member	3	0.06666667	4.62611378
+look	member last	3	0.06666667	6.47569282
+look mar	member	2	0.04444444	5.23224959
+look mar	member last	2	0.04444444	7.08182863
+love	mighty	2	0.04222222	8.07222733
+love	world	2	0.04222222	4.63824013
+made	refers	2	0.04000000	4.52978267
+made	usually	2	0.04000000	4.47035925
+main	skip	2	0.04444444	6.21432806
+main content	skip	2	0.04444444	7.13061879
+major	moma	7	0.15555556	2.80993579
+major	partners	7	0.15555556	4.40932336
+major	thank	7	0.15555556	4.16637718
+major partners	moma	7	0.15555556	3.73947175
+major partners	thank	7	0.15555556	5.09591314
+making	more	2	0.04444444	2.15815276
+making	performances	2	0.04444444	3.92233891
+making	performances art	2	0.04444444	5.30445790
+making	talks	2	0.04444444	4.10048509
+making talks	more	2	0.04444444	2.41569774
+making talks	performances	2	0.04444444	4.17988388
+making talks	performances art	2	0.04444444	5.56200287
+man	radnitzky	2	0.04444444	5.84968495
+man	ray	2	0.04444444	6.25515005
+man	ray emmanuel	2	0.04444444	6.94829723
+man	ray emmanuel radnitzky	2	0.04444444	7.64144441
+man ray	radnitzky	2	0.04444444	6.54283213
+man ray emmanuel	radnitzky	2	0.04444444	7.64144441
+manhattan	street	7	0.15555556	6.79414655
+manhattan	west	7	0.15555556	5.76964224
+many	movement	2	0.04000000	4.72367368
+many	painted	2	0.04000000	4.49831037
+many	reduced	2	0.04444444	7.71940596
+many	while	2	0.04222222	6.20949764
+map	moma	2	0.04444444	1.89364505
+map	moma highlights	2	0.04444444	3.31071107
+map	moma highlights use	2	0.04444444	3.35327069
+map	more	2	0.04444444	1.55070030
+map	museum	2	0.04444444	1.94600218
+map	self guided tours	2	0.04444444	3.54432593
+map	tours	2	0.04444444	2.34246060
+map	tours discover	2	0.04444444	3.39772245
+map	tours discover moma	2	0.04444444	3.49303263
+map	use	2	0.04444444	2.02862049
+maps	tours	2	0.20000000	4.18828729
+maps	tours guides	2	0.20000000	6.83051420
+mar	member	2	0.04444444	4.25142033
+mar	member last	2	0.04444444	6.10099937
+mar	member last look	2	0.04444444	7.35376234
+mar	through	2	0.04444444	3.87869511
+mar	thu	2	0.04444444	7.35376234
+march	through	3	0.16222222	5.95813665
+marriage	same	3	0.06222222	4.68133932
+marriage	same sex	3	0.06222222	5.15099758
+marriage	sex	3	0.06222222	4.89203903
+married	other	2	0.04444444	4.03305221
+married	question	2	0.04000000	3.85428151
+married	sex	2	0.04222222	4.06948077
+married	wives	2	0.04222222	4.49649844
+married	yet	2	0.04222222	5.63511606
+mart	news	2	0.06222222	2.95648155
+mart	www	2	0.06222222	4.66751051
+masks	required	2	0.04444444	6.94829723
+material	often	2	0.04000000	7.45912286
+material	used	2	0.04000000	6.37920270
+materials	reference	3	0.12000000	4.88460405
+materials	reference collection	3	0.12000000	5.10774760
+materials analysis	reference	3	0.12000000	5.03875473
+materials analysis	reference collection	3	0.12000000	5.26189828
+matter	one	2	0.04444444	5.52368401
+matter	part	2	0.04444444	2.40531278
+matter	question	2	0.04444444	3.86590955
+matter	question listen	2	0.04444444	4.62856827
+matter	same	2	0.04444444	3.81634188
+matter	same language	2	0.04444444	6.48876490
+mcf	part	2	0.04444444	4.65660458
+means	word	2	0.04222222	8.79135000
+medal	paul	2	0.08000000	5.29006916
+medal	paul getty	2	0.08000000	5.98321634
+media	social	2	0.06222222	7.65825153
+member	more	6	0.13333333	2.49140956
+member	previews	2	0.04444444	6.33086188
+menus	prix	2	0.08000000	4.16328599
+menus	prix fixe	2	0.08000000	4.41460042
+menus	workshops	2	0.08000000	4.05792548
+menus	workshops prix	2	0.08000000	4.41460042
+menus	workshops prix fixe	2	0.08000000	4.75107266
+meret	oppenheim	3	0.06666667	9.02773878
+message	part	2	0.04444444	2.31479878
+metmuseum	metropolitan	2	0.04444444	3.65091835
+metmuseum	metropolitan museum	2	0.04444444	3.66801278
+metmuseum	museum	2	0.04444444	2.49254589
+metmuseum	org	2	0.04444444	3.56334216
+metmuseum	org toah	2	0.04444444	4.63741334
+metmuseum	toah	2	0.04444444	4.47035925
+metmuseum	www	2	0.04444444	3.47001022
+metmuseum org	metropolitan	2	0.04444444	3.85158904
+metmuseum org	metropolitan museum	2	0.04444444	3.86868348
+metmuseum org	museum	2	0.04444444	2.69321658
+metmuseum org	toah	2	0.04444444	4.67102995
+metmuseum org	www	2	0.04444444	3.67068091
+metmuseum org toah	metropolitan	2	0.04444444	3.96937208
+metmuseum org toah	metropolitan museum	2	0.04444444	3.98646651
+metmuseum org toah	museum	2	0.04444444	2.81099962
+metmuseum org toah	www	2	0.04444444	3.78846395
+metropolitan	museum	3	0.06666667	1.91151600
+metropolitan	new	3	0.06666667	2.27835418
+metropolitan	new york	3	0.06666667	3.08011002
+metropolitan	org	2	0.04444444	2.57684717
+metropolitan	org toah	2	0.04444444	3.65091835
+metropolitan	timeline	2	0.04444444	3.21560028
+metropolitan	www	2	0.04444444	2.48351523
+metropolitan	www metmuseum	2	0.04444444	3.56390697
+metropolitan	www metmuseum org	2	0.04444444	3.74622853
+metropolitan	york	3	0.06666667	2.82727468
+metropolitan museum	new	3	0.06666667	2.29544861
+metropolitan museum	new york	3	0.06666667	3.09720445
+metropolitan museum	org	2	0.04444444	2.59394160
+metropolitan museum	org toah	2	0.04444444	3.66801278
+metropolitan museum	timeline	2	0.04444444	3.23269471
+metropolitan museum	toah	2	0.04444444	3.50095870
+metropolitan museum	www	2	0.04444444	2.50060966
+metropolitan museum	www metmuseum	2	0.04444444	3.58100140
+metropolitan museum	www metmuseum org	2	0.04444444	3.76332296
+metropolitan museum	york	3	0.06666667	2.84436911
+minds	news	2	0.04444444	3.05826425
+minds	news page	2	0.04444444	3.97468277
+minds	page	2	0.04444444	3.83256217
+mission	values	3	0.12000000	8.43995211
+modern	moma	2	0.04444444	2.07176492
+modern	museum	5	0.10888889	3.02021007
+modern	new	2	0.04444444	2.49096023
+modern	new york	2	0.04444444	3.29271607
+modern	new york city	2	0.04444444	5.05744686
+modern	york	2	0.04444444	3.03988072
+modern	york city	2	0.04444444	4.53271833
+modern	york city moma	2	0.04444444	4.72097463
+modern art	moma	2	0.04444444	2.40009430
+modern art	museum	5	0.10888889	3.34853945
+modern art	new	2	0.04444444	2.81928960
+modern art	new york	2	0.04444444	3.62104544
+modern art	new york city	2	0.04444444	5.38577624
+modern art	york	2	0.04444444	3.36821010
+modern art	york city	2	0.04444444	4.86104771
+modern art	york city moma	2	0.04444444	5.04930401
+modern art new	moma	2	0.04444444	2.89217388
+modern art new	museum	2	0.04444444	2.94453101
+modern art new	york	2	0.04444444	3.86028968
+modern art new	york city	2	0.04444444	5.35312729
+modern art new	york city moma	2	0.04444444	5.54138359
+moma	more	2	0.04444444	0.00000000
+moma	multi	2	0.04444444	3.04632456
+moma	multi year	2	0.04444444	3.45178967
+moma	multi year partners	2	0.04444444	3.73947175
+moma	museum	2	0.04444444	0.29532131
+moma	museum map	2	0.04444444	1.84235176
+moma	new	4	0.08888889	1.35530667
+moma	new york	3	0.06666667	1.86938043
+moma	new york city	2	0.04444444	3.22864612
+moma	offers	2	0.04444444	2.64085946
+moma	open	2	0.04444444	0.26957783
+moma	partners	9	0.20000000	3.34642916
+moma	ps1	9	0.20000000	4.32725841
+moma	queens	2	0.04444444	1.48817995
+moma	see	2	0.04444444	0.86214770
+moma	self	2	0.04444444	1.74704158
+moma	self guided	2	0.04444444	1.79356160
+moma	self guided tours	2	0.04444444	1.89364505
+moma	shop	2	0.04444444	2.89217388
+moma	special	2	0.04444444	1.83736422
+moma	special offers	2	0.04444444	2.75864249
+moma	store	3	0.06666667	3.53880105
+moma	summer	2	0.04444444	4.83808403
+moma	take	2	0.04444444	1.84235176
+moma	take self	2	0.04444444	1.84235176
+moma	take self guided	2	0.04444444	1.89364505
+moma	thank	9	0.20000000	3.10348298
+moma	tours	2	0.04444444	0.69177973
+moma	tours discover	2	0.04444444	1.74704158
+moma	use	2	0.04444444	0.37793962
+moma	visit	2	0.04444444	1.39766594
+moma	year	2	0.04444444	1.35684394
+moma	year partners	2	0.04444444	3.45178967
+moma	york	3	0.06666667	1.61654509
+moma	york city	2	0.04444444	2.70391759
+moma design	shop	2	0.04444444	6.57100300
+moma design	store	3	0.06666667	7.21763017
+moma design store	shop	2	0.04444444	7.48729374
+moma highlights	more	2	0.04444444	1.31708545
+moma highlights	museum	2	0.04444444	1.71238733
+moma highlights	museum map	2	0.04444444	3.25941778
+moma highlights	self	2	0.04444444	3.16410760
+moma highlights	self guided	2	0.04444444	3.21062762
+moma highlights	self guided tours	2	0.04444444	3.31071107
+moma highlights	take	2	0.04444444	3.25941778
+moma highlights	take self	2	0.04444444	3.25941778
+moma highlights	take self guided	2	0.04444444	3.31071107
+moma highlights	tours	2	0.04444444	2.10884575
+moma highlights	tours discover	2	0.04444444	3.16410760
+moma highlights	use	2	0.04444444	1.79500564
+moma highlights use	more	2	0.04444444	1.35964507
+moma highlights use	museum	2	0.04444444	1.75494694
+moma highlights use	museum map	2	0.04444444	3.30197739
+moma highlights use	self	2	0.04444444	3.20666721
+moma highlights use	self guided	2	0.04444444	3.25318723
+moma highlights use	self guided tours	2	0.04444444	3.35327069
+moma highlights use	take	2	0.04444444	3.30197739
+moma highlights use	take self	2	0.04444444	3.30197739
+moma highlights use	take self guided	2	0.04444444	3.35327069
+moma highlights use	tours	2	0.04444444	2.15140537
+moma highlights use	tours discover	2	0.04444444	3.20666721
+moma ps1	queens	2	0.04444444	5.39015262
+moma ps1	visit	2	0.04444444	5.29963861
+money	wealth	2	0.04444444	9.43320388
+more	museum	2	0.04444444	0.00000000
+more	museum map	2	0.04444444	1.49940701
+more	open	2	0.20000000	1.43071048
+more	open access	2	0.20000000	1.72255056
+more	open access images	2	0.20000000	1.93018993
+more	performances	2	0.04444444	1.32126082
+more	performances art	2	0.04444444	2.70337981
+more	performances art making	2	0.04444444	3.10884492
+more	problem	2	0.04444444	1.50693528
+more	same sex	2	0.04444444	1.59922734
+more	search	5	0.32000000	2.25709271
+more	search share	2	0.20000000	2.29791471
+more	sex	2	0.04444444	1.34026879
+more	share	2	0.20000000	2.19255419
+more	talks	2	0.04444444	1.49940701
+more	timeline	2	0.04444444	1.66192594
+more	tours discover moma	2	0.04444444	1.49940701
+more	two	2	0.04444444	3.39652699
+more	use	2	0.04444444	0.03499487
+more	ways	4	0.14222222	3.67041574
+more ways	search	3	0.12000000	5.22107629
+most	one	2	0.04000000	6.63999587
+movement	radical	2	0.04000000	4.67102995
+movement	term	2	0.04000000	3.42931682
+movement	usa	2	0.04000000	4.24024703
+much	world	2	0.04000000	5.33138731
+multi	partners	2	0.04444444	4.64571214
+multi	thank	2	0.04444444	4.40276596
+multi	year	2	0.04444444	4.16020433
+multi	year partners	2	0.04444444	6.25515005
+multi year	partners	2	0.04444444	5.05117725
+multi year	thank	2	0.04444444	4.80823107
+multi year partners	thank	2	0.04444444	5.09591314
+multimedia	slideshows	3	0.12000000	6.24272753
+multimedia	videos	3	0.12000000	6.64819264
+multimedia	videos slideshows	3	0.12000000	7.34133982
+multimedia videos	slideshows	3	0.12000000	7.34133982
+museum	new	5	0.11111111	1.63080734
+museum	new york	5	0.11111111	2.43256318
+museum	new york city	2	0.04444444	3.28100325
+museum	now	2	0.04222222	2.35008320
+museum	open	2	0.04444444	0.32193496
+museum	opens	2	0.04444444	4.89044116
+museum	org	2	0.04444444	1.41847471
+museum	org toah	2	0.04444444	2.49254589
+museum	paul	4	0.16000000	3.28100325
+museum	paul getty	4	0.16000000	3.97415043
+museum	self guided	2	0.04444444	1.84591872
+museum	self guided tours	2	0.04444444	1.94600218
+museum	take self guided	2	0.04444444	1.94600218
+museum	timeline	2	0.04444444	2.05722781
+museum	toah	2	0.04444444	2.32549180
+museum	tour	2	0.06222222	4.89044116
+museum	tours	2	0.04444444	0.74413686
+museum	tours discover	2	0.04444444	1.79939870
+museum	tours discover moma	2	0.04444444	1.89470888
+museum	use	2	0.04444444	0.43029674
+museum	www	2	0.04444444	1.32514277
+museum	www metmuseum	2	0.04444444	2.40553451
+museum	www metmuseum org	2	0.04444444	2.58785607
+museum	york	5	0.11111111	2.17972784
+museum	york city	2	0.04444444	2.75627472
+museum	york city moma	2	0.04444444	2.94453101
+museum map	self guided	2	0.04444444	3.39294917
+museum map	self guided tours	2	0.04444444	3.49303263
+museum map	take self guided	2	0.04444444	3.49303263
+museum map	tours	2	0.04444444	2.29116731
+museum map	tours discover	2	0.04444444	3.34642916
+museum map	tours discover moma	2	0.04444444	3.44173934
+museum map	use	2	0.04444444	1.97732720
+music	performances	2	0.12000000	4.36220544
+music	pop	2	0.08000000	4.46339058
+music	theater	2	0.08000000	4.46339058
+music	world	2	0.08000000	3.02880221
+nations	news	2	0.04444444	2.14197351
+nations	news page	2	0.04444444	3.05839203
+nations	page	2	0.04444444	2.91627144
+nations	world	3	0.06666667	3.72194939
+nations	world cup	3	0.06666667	5.58838963
+new	new york	2	0.04444444	1.88311063
+new	notable	3	0.12000000	3.87098497
+new	perspectives	2	0.04444444	2.63261074
+new	press	2	0.04444444	2.28174977
+new	see	3	0.06666667	1.68680811
+new	spring	2	0.04444444	4.56413215
+new	timeline	2	0.04444444	2.42406599
+new	university	2	0.04444444	3.17783779
+new	university press	2	0.04444444	3.31136919
+new	yale	2	0.04444444	3.31136919
+new	yale university	2	0.04444444	3.64784142
+new	yale university press	2	0.04444444	3.87098497
+new	york	9	0.19555556	3.11187983
+new	york city	3	0.06444444	3.49467645
+new	york city moma	2	0.04444444	3.31136919
+new	yorkers	3	0.06666667	4.56413215
+new haven	press	2	0.04444444	4.51176417
+new haven	university	2	0.04444444	5.40785219
+new haven	university press	2	0.04444444	5.54138359
+new haven	yale	2	0.04444444	5.54138359
+new haven	yale university	2	0.04444444	5.87785582
+new haven	yale university press	2	0.04444444	6.10099937
+new haven yale	press	2	0.04444444	5.07137996
+new haven yale	university	2	0.04444444	5.96746798
+new haven yale	university press	2	0.04444444	6.10099937
+new ideas	perspectives	2	0.04444444	6.80853529
+new york	see	2	0.04444444	2.08309884
+new york	timeline	2	0.04444444	3.22582183
+new york	www	2	0.04444444	2.49373678
+new york	www metmuseum	2	0.04444444	3.57412853
+new york	www metmuseum org	2	0.04444444	3.75645008
+news	news article	2	0.04444444	3.46372935
+news	news listen	4	0.08666667	2.89318450
+news	news news	3	0.06666667	2.22053584
+news	news page	9	0.19333333	1.26714355
+news	news page clips	3	0.06666667	2.48290010
+news	news page gustavo	3	0.06666667	3.30957868
+news	news page jan25	2	0.04444444	2.36511707
+news	news page linking	2	0.04444444	2.77058217
+news	news page minds	2	0.04444444	3.05826425
+news	news page thumbnail	3	0.06222222	2.77058217
+news	news report	9	0.19333333	0.98314237
+news	news stories	5	0.10888889	2.08769149
+news	news stories about	2	0.04444444	4.15687654
+news	newspaper	2	0.04444444	2.77058217
+news	org	4	0.08666667	1.35273946
+news	page	9	0.19333333	1.12502295
+news	page clips	3	0.06666667	2.61643149
+news	page gustavo	3	0.06666667	3.30957868
+news	page jan25	2	0.04444444	2.54743862
+news	page linking	2	0.04444444	2.77058217
+news	page minds	2	0.04444444	3.05826425
+news	page thumbnail	3	0.06222222	2.77058217
+news	part	2	0.04222222	0.00000000
+news	past	5	0.10666667	1.53432371
+news	past listen	3	0.06666667	2.48290010
+news	past world	2	0.04222222	2.77058217
+news	past year	3	0.06444444	2.43042216
+news	phone	3	0.06444444	1.94822326
+news	plainly	2	0.04444444	2.36511707
+news	radio	5	0.11111111	2.26980689
+news	radio listen	5	0.11111111	2.02864483
+news	read	2	0.04222222	1.16642132
+news	reading	3	0.06666667	2.77058217
+news	really	5	0.11111111	1.82862370
+news	really exciting	5	0.11111111	2.63082023
+news	report	9	0.19333333	0.84919019
+news	resources	4	0.16000000	2.45212844
+news	see	6	0.13111111	1.26274537
+news	site	5	0.11111111	2.10275280
+news	site plainly	2	0.04444444	2.36511707
+news	states	6	0.12666667	2.28372574
+news	states listen	4	0.08666667	2.24828415
+news	stories	7	0.15111111	2.23649969
+news	stories about	3	0.06666667	4.15687654
+news	story	3	0.06444444	1.97121278
+news	thumbnail	8	0.17111111	1.68723736
+news	thumbnail arrived	2	0.04222222	3.05826425
+news	thumbnail image	6	0.12666667	2.27300178
+news	thumbnail image listen	2	0.04222222	2.75751009
+news	thumbnail listen	2	0.04444444	4.15687654
+news	thumbnail thumbnail	2	0.04222222	1.95965196
+news	thumbnail thumbnail arrived	2	0.04222222	3.05826425
+news	thumbnail thumbnail thumbnail	2	0.04222222	2.21096639
+news	time	2	0.04444444	2.40767668
+news	united	6	0.12666667	2.13847088
+news	united states	6	0.12666667	2.33345975
+news	united states listen	4	0.08666667	2.32326996
+news	unjustly	4	0.08666667	2.64995419
+news	unjustly listen	2	0.04444444	2.55748896
+news	video	2	0.04222222	1.56398125
+news	violence	2	0.04222222	2.77058217
+news	war	2	0.04444444	2.17587507
+news	web	6	0.13111111	1.90113435
+news	web site	5	0.11111111	2.26980689
+news	web site plainly	2	0.04444444	2.54743862
+news	web site www	2	0.04444444	3.05826425
+news	wives	2	0.04222222	1.37773041
+news	world	5	0.10888889	0.95114798
+news	world cup	5	0.10888889	2.81758822
+news	www	6	0.14888889	1.80053849
+news	year	4	0.08666667	1.34346582
+news listen	news report	3	0.06666667	3.26323757
+news listen	report	3	0.06666667	3.12928539
+news news	news report	2	0.04444444	2.44748806
+news news	page	2	0.04444444	2.58936865
+news news	really	2	0.04444444	3.84685451
+news news	report	4	0.08666667	2.98136526
+news page	news page gustavo	2	0.04444444	3.82053209
+news page	news page linking	2	0.04444444	3.68700069
+news page	news page minds	2	0.04444444	3.97468277
+news page	news report	8	0.17333333	1.79036159
+news page	org	3	0.06444444	1.97289216
+news page	page	5	0.10888889	1.46735365
+news page	page gustavo	2	0.04444444	3.82053209
+news page	page linking	2	0.04444444	3.68700069
+news page	page minds	2	0.04444444	3.97468277
+news page	plainly	2	0.04444444	3.28153559
+news page	radio	5	0.11111111	3.18622541
+news page	radio listen	5	0.11111111	2.94506335
+news page	really	5	0.11111111	2.74504221
+news page	really exciting	5	0.11111111	3.54723875
+news page	report	8	0.17333333	1.65640941
+news page	see	2	0.04444444	1.09735872
+news page	site	4	0.08888889	2.79602777
+news page	site plainly	2	0.04444444	3.28153559
+news page	states	3	0.06444444	2.52438882
+news page	states listen	3	0.06444444	2.86843685
+news page	thumbnail	4	0.08444444	1.89743661
+news page	united states	3	0.06444444	2.57412283
+news page	united states listen	3	0.06444444	2.94342266
+news page	unjustly	2	0.04222222	2.84725004
+news page	video	3	0.06444444	2.90325662
+news page	web	5	0.10888889	2.63183572
+news page	web site	4	0.08888889	2.96308185
+news page	web site plainly	2	0.04444444	3.46385714
+news page	world	3	0.06666667	1.37694359
+news page	world cup	3	0.06666667	3.24338382
+news page	www	2	0.04222222	1.45670337
+news page clips	news report	3	0.06666667	3.11531744
+news page clips	radio	2	0.04444444	4.55040196
+news page clips	radio listen	2	0.04444444	4.30923990
+news page clips	report	3	0.06666667	2.98136526
+news page gustavo	page	2	0.04444444	3.67841149
+news page jan25	news report	2	0.04444444	2.99753440
+news page jan25	radio	2	0.04444444	4.83808403
+news page jan25	radio listen	2	0.04444444	4.59692198
+news page jan25	report	2	0.04444444	2.86358222
+news page linking	page	2	0.04444444	3.54488010
+news page minds	page	2	0.04444444	3.83256217
+news page thumbnail	news report	3	0.06222222	3.40299951
+news page thumbnail	report	3	0.06222222	3.26904733
+news report	news stories	3	0.06444444	2.19558436
+news report	newspaper	2	0.04444444	3.40299951
+news report	page	8	0.17333333	1.64824100
+news report	page clips	3	0.06666667	3.24884883
+news report	page jan25	2	0.04444444	3.17985596
+news report	page thumbnail	3	0.06222222	3.40299951
+news report	past	2	0.04444444	1.29127230
+news report	past listen	2	0.04444444	2.70985233
+news report	radio	5	0.11111111	2.90222422
+news report	radio listen	5	0.11111111	2.66106216
+news report	really	4	0.08888889	2.23789748
+news report	really exciting	4	0.08888889	3.04009401
+news report	report	6	0.13111111	1.09323685
+news report	see	2	0.04444444	0.81335754
+news report	site	2	0.04444444	1.81887940
+news report	site plainly	2	0.04444444	2.99753440
+news report	states	6	0.12666667	2.91614308
+news report	states listen	4	0.08666667	2.88070148
+news report	stories	3	0.06444444	2.01670515
+news report	thumbnail	7	0.14888889	2.18054189
+news report	thumbnail image	6	0.12666667	2.90541911
+news report	thumbnail image listen	2	0.04222222	3.38992743
+news report	thumbnail thumbnail	2	0.04222222	2.59206929
+news report	thumbnail thumbnail thumbnail	2	0.04222222	2.84338372
+news report	united	6	0.12666667	2.77088822
+news report	united states	6	0.12666667	2.96587708
+news report	united states listen	4	0.08666667	2.95568729
+news report	unjustly	2	0.04444444	2.61454215
+news report	unjustly listen	2	0.04444444	3.18990629
+news report	web	2	0.04444444	1.45174652
+news report	web site	2	0.04444444	1.98593349
+news report	web site plainly	2	0.04444444	3.17985596
+news report	www	2	0.04444444	1.22399548
+news stories	past	5	0.10666667	3.84537799
+news stories	past listen	3	0.06666667	4.79395438
+news stories	past world	2	0.04222222	5.08163646
+news stories	past year	3	0.06444444	4.74147645
+news stories	report	3	0.06444444	2.06163218
+news stories	world	2	0.04222222	2.31482095
+news stories	year	3	0.06444444	3.35825429
+news story	year	2	0.04222222	5.95196379
+newsletter	perspectives	3	0.12000000	5.42224093
+newspaper	report	2	0.04444444	3.26904733
+next	see	2	0.04222222	4.76412037
+next	time	2	0.04222222	6.99085685
+next time	see	2	0.04222222	5.45726755
+nga	online	2	0.20000000	5.02770489
+nga	online editions	2	0.20000000	5.98321634
+nga	prints	2	0.20000000	4.59692198
+nga custom	prints	2	0.20000000	6.54283213
+night	starry	2	0.04444444	9.43320388
+nights	uniqlo	3	0.06666667	4.87059331
+nights	uniqlo friday	2	0.04444444	4.96156509
+notable	works	3	0.12000000	5.40073473
+notable	works collections	3	0.12000000	7.05365775
+note	part	4	0.08888889	3.05217921
+note	part part	2	0.04444444	3.38612726
+note	pix	2	0.04444444	6.44248415
+now	through	2	0.04444444	3.46907199
+now	view	4	0.08888889	4.84919350
+oct	through	2	0.04444444	5.95813665
+odili	odita	2	0.04444444	5.87785582
+odili	odita songs	2	0.04444444	6.10099937
+odili	songs	2	0.04444444	5.54138359
+odili donald	odita	2	0.04444444	6.43747161
+odili donald	odita songs	2	0.04444444	6.66061516
+odili donald	songs	2	0.04444444	6.10099937
+odili donald odita	songs	2	0.04444444	6.79414655
+odita	songs	2	0.04444444	5.87785582
+offers	special	2	0.04444444	4.23525949
+officers	program	3	0.12000000	5.00955557
+officers	program directors	3	0.12000000	5.95504546
+officers	trust	3	0.12000000	5.26189828
+often	people	2	0.04000000	6.99959053
+often	used	2	0.04000000	5.68605552
+one	time	3	0.06222222	6.36224819
+one	valid	2	0.04444444	7.77497581
+only	two	2	0.04444444	8.33459160
+onto	paint	2	0.04000000	3.33400664
+onto	painted	2	0.04000000	3.22642636
+onto	painted usually	2	0.04000000	3.45178967
+onto	refers	2	0.04000000	3.24884883
+onto	spray	2	0.04000000	3.50308297
+onto	spray paint	2	0.04000000	3.55715019
+onto	term	2	0.04000000	3.33400664
+onto	term refers	2	0.04000000	3.50308297
+onto	text	2	0.04000000	2.68632183
+onto	text painted	2	0.04000000	3.26946812
+onto	text painted usually	2	0.04000000	3.40299951
+onto	typically	2	0.04000000	3.50308297
+onto	typically using	2	0.04000000	3.67493322
+onto	typically using spray	2	0.04000000	3.80846462
+onto	using	2	0.04000000	3.35647949
+onto	using spray	2	0.04000000	3.61430860
+onto	using spray paint	2	0.04000000	3.67493322
+onto	usually	2	0.04000000	3.18942541
+onto buildings	paint	2	0.04000000	3.48061011
+onto buildings	painted	2	0.04000000	3.37302984
+onto buildings	painted usually	2	0.04000000	3.59839315
+onto buildings	refers	2	0.04000000	3.39545230
+onto buildings	spray	2	0.04000000	3.64968644
+onto buildings	spray paint	2	0.04000000	3.70375366
+onto buildings	term	2	0.04000000	3.48061011
+onto buildings	term refers	2	0.04000000	3.64968644
+onto buildings	text	2	0.04000000	2.83292530
+onto buildings	text painted	2	0.04000000	3.41607159
+onto buildings	text painted usually	2	0.04000000	3.54960298
+onto buildings	typically	2	0.04000000	3.64968644
+onto buildings	typically using	2	0.04000000	3.82153670
+onto buildings	typically using spray	2	0.04000000	3.95506809
+onto buildings	using	2	0.04000000	3.50308297
+onto buildings	using spray	2	0.04000000	3.76091208
+onto buildings	using spray paint	2	0.04000000	3.82153670
+onto buildings	usually	2	0.04000000	3.33602888
+onto buildings typically	paint	2	0.04000000	3.65246037
+onto buildings typically	painted	2	0.04000000	3.54488010
+onto buildings typically	painted usually	2	0.04000000	3.77024340
+onto buildings typically	refers	2	0.04000000	3.56730256
+onto buildings typically	spray	2	0.04000000	3.82153670
+onto buildings typically	spray paint	2	0.04000000	3.87560392
+onto buildings typically	term	2	0.04000000	3.65246037
+onto buildings typically	term refers	2	0.04000000	3.82153670
+onto buildings typically	text	2	0.04000000	3.00477556
+onto buildings typically	text painted	2	0.04000000	3.58792185
+onto buildings typically	text painted usually	2	0.04000000	3.72145324
+onto buildings typically	using	2	0.04000000	3.67493322
+onto buildings typically	using spray	2	0.04000000	3.93276233
+onto buildings typically	using spray paint	2	0.04000000	3.99338696
+onto buildings typically	usually	2	0.04000000	3.50787914
+open	program	2	0.06222222	2.16381597
+open	search	2	0.20000000	2.15664748
+open	search share	2	0.20000000	2.66747311
+open	share	2	0.20000000	2.56211259
+open	space	2	0.04444444	3.76608539
+open	stores	2	0.04444444	4.86469768
+open	today	8	0.33333333	3.41386480
+open access	search	2	0.20000000	2.44848756
+open access	search share	2	0.20000000	2.95931319
+open access	share	2	0.20000000	2.85395267
+open access	use	2	0.20000000	2.20047075
+open access images	search	2	0.20000000	2.65612693
+open access images	search share	2	0.20000000	3.16695255
+open access images	share	2	0.20000000	3.06159204
+open access images	use	2	0.20000000	2.40811011
+open art	space	2	0.04444444	8.33459160
+org	page	5	0.10888889	2.35529603
+org	pictures	2	0.04444444	4.08943525
+org	site	3	0.06666667	3.39628807
+org	site www	2	0.04444444	4.86262514
+org	toah	2	0.04444444	3.39628807
+org	web	3	0.06666667	3.02915519
+org	web site	3	0.06666667	3.56334216
+org	web site www	2	0.04444444	4.86262514
+org	wives	2	0.04222222	3.18209131
+org	www	7	0.15333333	3.63431327
+org	www metmuseum	2	0.04444444	3.47633078
+org toah	www	2	0.04444444	3.47001022
+org toah	www metmuseum	2	0.04444444	4.55040196
+other	shopping	2	0.04444444	4.11116999
+other	since	2	0.04222222	4.94539577
+other	sites	3	0.12000000	4.58117362
+other	tours	2	0.04444444	2.04430723
+other	tours dining	2	0.04444444	4.39885206
+other	tours dining shopping	2	0.04444444	4.58117362
+other	used	2	0.04222222	3.77846424
+other	visit	2	0.04444444	2.75019344
+other conservation	sites	3	0.12000000	6.13736702
+other experiences	shopping	2	0.04444444	5.27432080
+other experiences	tours	2	0.04444444	3.20745804
+other experiences	tours dining	2	0.04444444	5.56200287
+other experiences	tours dining shopping	2	0.04444444	5.74432443
+other experiences	visit	2	0.04444444	3.91334425
+page	page gustavo	2	0.04444444	3.67841149
+page	page linking	2	0.04444444	3.54488010
+page	page minds	2	0.04444444	3.83256217
+page	part	6	0.13111111	1.23638033
+page	part part	2	0.04444444	1.18167038
+page	plainly	2	0.04444444	3.13941499
+page	plz	3	0.06444444	1.73743962
+page	plz part	2	0.04222222	2.50497541
+page	radio listen	5	0.11111111	2.80294275
+page	really	5	0.11111111	2.60292162
+page	really exciting	5	0.11111111	3.40511815
+page	report	8	0.17333333	1.51428882
+page	see	2	0.04444444	0.95523813
+page	site	5	0.11111111	2.87705072
+page	site plainly	2	0.04444444	3.13941499
+page	site www	2	0.04444444	3.83256217
+page	states listen	3	0.06444444	2.72631625
+page	tender	2	0.04444444	3.33178688
+page	thumbnail	4	0.08444444	1.75531602
+page	united states listen	3	0.06444444	2.80130206
+page	unjustly	2	0.04222222	2.70512944
+page	video	3	0.06444444	2.76113602
+page	web	6	0.13111111	2.67543227
+page	web site	5	0.11111111	3.04410481
+page	web site plainly	2	0.04444444	3.32173654
+page	web site www	2	0.04444444	3.83256217
+page	world	3	0.06666667	1.23482299
+page	world cup	3	0.06666667	3.10126322
+page	www	3	0.06444444	1.73743962
+page clips	radio listen	2	0.04444444	4.44277130
+page clips	report	3	0.06666667	3.11489665
+page jan25	radio listen	2	0.04444444	4.77924353
+page jan25	report	2	0.04444444	3.04590378
+page thumbnail	report	3	0.06222222	3.26904733
+paint	painted	2	0.04000000	3.20395351
+paint	painted usually	2	0.04000000	3.42931682
+paint	painted usually onto	2	0.04000000	3.59183575
+paint	spray	2	0.04000000	3.48061011
+paint	text	2	0.04000000	2.66384897
+paint	text painted	2	0.04000000	3.24699526
+paint	text painted usually	2	0.04000000	3.38052665
+paint	typically	2	0.04000000	3.48061011
+paint	typically using	2	0.04000000	3.65246037
+paint	typically using spray	2	0.04000000	3.78599176
+paint	used	3	0.06000000	4.36429968
+paint	using	2	0.04000000	3.33400664
+paint	using spray	2	0.04000000	3.59183575
+paint	usually	2	0.04000000	3.16695255
+paint	usually onto	2	0.04000000	3.48061011
+paint	usually onto buildings	2	0.04000000	3.65246037
+painted	refers	2	0.04000000	3.11879570
+painted	spray	2	0.04000000	3.37302984
+painted	spray paint	2	0.04000000	3.42709706
+painted	term	2	0.04000000	3.20395351
+painted	term refers	2	0.04000000	3.37302984
+painted	text	2	0.04000000	2.55626870
+painted	typically	2	0.04000000	3.37302984
+painted	typically using	2	0.04000000	3.54488010
+painted	typically using spray	2	0.04000000	3.67841149
+painted	using	2	0.04000000	3.22642636
+painted	using spray	2	0.04000000	3.48425547
+painted	using spray paint	2	0.04000000	3.54488010
+painted	usually	2	0.04000000	3.05937228
+painted	usually onto	2	0.04000000	3.37302984
+painted	usually onto buildings	2	0.04000000	3.54488010
+painted usually	refers	2	0.04000000	3.34415901
+painted usually	spray	2	0.04000000	3.59839315
+painted usually	spray paint	2	0.04000000	3.65246037
+painted usually	term	2	0.04000000	3.42931682
+painted usually	term refers	2	0.04000000	3.59839315
+painted usually	text	2	0.04000000	2.78163201
+painted usually	typically	2	0.04000000	3.59839315
+painted usually	typically using	2	0.04000000	3.77024340
+painted usually	typically using spray	2	0.04000000	3.90377480
+painted usually	using	2	0.04000000	3.45178967
+painted usually	using spray	2	0.04000000	3.70961878
+painted usually	using spray paint	2	0.04000000	3.77024340
+painted usually onto	refers	2	0.04000000	3.50667794
+painted usually onto	spray	2	0.04000000	3.76091208
+painted usually onto	spray paint	2	0.04000000	3.81497930
+painted usually onto	term	2	0.04000000	3.59183575
+painted usually onto	term refers	2	0.04000000	3.76091208
+painted usually onto	text	2	0.04000000	2.94415094
+painted usually onto	typically	2	0.04000000	3.76091208
+painted usually onto	typically using	2	0.04000000	3.93276233
+painted usually onto	typically using spray	2	0.04000000	4.06629373
+painted usually onto	using	2	0.04000000	3.61430860
+painted usually onto	using spray	2	0.04000000	3.87213771
+painted usually onto	using spray paint	2	0.04000000	3.93276233
+part	part bar	3	0.06444444	3.11862563
+part	part despite	6	0.12888889	3.22398615
+part	part despite despite	4	0.08666667	3.46813596
+part	part dex	2	0.04444444	3.55799229
+part	part dex part	2	0.04444444	3.55799229
+part	part part	9	0.19333333	2.37727635
+part	part part despite	5	0.10666667	3.31831944
+part	part part part	9	0.19333333	2.87640594
+part	part seg	3	0.06666667	3.35732160
+part	pixbu	3	0.06666667	3.27031022
+part	pixbuf	2	0.04444444	4.65660458
+part	pixk	2	0.04444444	3.74031385
+part	pixk listen	2	0.04444444	4.65660458
+part	plg	6	0.13111111	3.04378257
+part	plg part	3	0.06444444	4.15269940
+part	plg plg	2	0.04222222	3.38153586
+part	pls	4	0.08888889	2.91613841
+part	plz	8	0.17333333	2.45228274
+part	plz bar	2	0.04444444	3.55799229
+part	plz part	7	0.15111111	3.50547426
+part	plz pls	2	0.04444444	3.15252719
+part	plz plz	2	0.04444444	3.06736938
+part	portion	2	0.04444444	3.27031022
+part	portion bar	2	0.04444444	3.96345740
+part	post	2	0.04444444	3.27031022
+part	proving	2	0.04444444	3.27031022
+part	question	2	0.04000000	1.23524153
+part	seg	4	0.08666667	3.03696250
+part	seg part	2	0.04222222	3.96345740
+part	special	2	0.04444444	1.65588477
+part	special coverage	2	0.04444444	3.96345740
+part	story	4	0.08888889	2.79252445
+part	story part	3	0.06666667	3.55799229
+part	tender	2	0.04444444	3.05721701
+part	treasure	3	0.06666667	4.16598167
+part	wives	2	0.04222222	1.87745846
+part	work	3	0.06666667	2.15516863
+part	work part	2	0.04444444	3.96345740
+part	yfrog	2	0.04444444	2.87321336
+part bar	portion	2	0.04444444	6.13736702
+part despite	part part	5	0.10888889	4.08245866
+part despite	part part part	3	0.06444444	4.05706378
+part despite	proving	2	0.04444444	5.54958035
+part despite despite	part part	3	0.06666667	4.23286693
+part despite despite	part part part	2	0.04444444	4.32653140
+part dex	part seg	2	0.04444444	6.62984350
+part dex	seg	2	0.04444444	6.04712014
+part dex part	part seg	2	0.04444444	6.62984350
+part dex part	seg	2	0.04444444	6.04712014
+part part	part part despite	3	0.06444444	3.84150949
+part part	part part part	8	0.17111111	3.78139846
+part part	plg	4	0.08888889	3.68221981
+part part	plz	4	0.08888889	2.81154860
+part part	plz part	3	0.06666667	3.71425916
+part part	proving	2	0.04444444	4.29740545
+part part	seg	2	0.04444444	3.39622835
+part part	story	4	0.08888889	3.81961968
+part part	story part	3	0.06666667	4.58508752
+part part despite	part part part	3	0.06444444	4.34063907
+part part part	plg	3	0.06666667	3.89366732
+part part part	plz	2	0.04444444	2.61753100
+part part part	seg	2	0.04444444	3.89535794
+partners	thank	9	0.20000000	4.70287056
+partners	year	2	0.04444444	2.95623152
+partnerships	vital	2	0.20000000	7.45912286
+pass	yfrog	2	0.04444444	7.64981266
+past	programs	3	0.12000000	4.08935563
+past	projects	3	0.12000000	4.08935563
+past	report	2	0.04444444	1.15732012
+past	stories	5	0.10666667	3.66649878
+past	world	2	0.04222222	1.78207245
+past	year	3	0.06444444	2.82550578
+past listen	report	2	0.04444444	2.57590015
+past listen	stories	3	0.06666667	4.61507517
+past world	stories	2	0.04222222	4.90275724
+past year	stories	3	0.06444444	4.56259723
+past year	violence	2	0.04222222	5.94889160
+pdf	publications	3	0.12000000	5.92764649
+people	same	2	0.04222222	4.96902139
+people	yet	2	0.04444444	6.79664968
+performances	talks	2	0.04444444	3.26359315
+performances	works	2	0.12000000	4.60640240
+performances art	talks	2	0.04444444	4.64571214
+performances art making	talks	2	0.04444444	5.05117725
+phone	phone listen	2	0.04444444	6.85298705
+phone	problem	2	0.04444444	3.86478305
+phone	read	2	0.04222222	3.86253184
+phone	see	2	0.04222222	2.82575743
+phone	thumbnail	2	0.04444444	3.03527473
+picture	see	2	0.04222222	5.45726755
+pictures	read	2	0.04444444	4.62223979
+pictures	site	3	0.06666667	4.99645235
+pictures	web	3	0.06666667	4.62931946
+pictures	web site	3	0.06666667	5.16350643
+pixbu	plg	2	0.04444444	4.94681723
+plainly	site	2	0.04444444	4.67102995
+plainly	web	2	0.04444444	4.30389706
+plainly	web site	2	0.04444444	4.83808403
+plan	visit	12	0.32000000	5.99278579
+pld	plg	2	0.04222222	6.73857670
+plg	plg plg	2	0.04444444	5.51480127
+plg	plz	5	0.10888889	4.06936634
+plk	plz	2	0.04222222	5.17475831
+pls	pls pls	2	0.04444444	5.90097824
+pls	pls plz	2	0.04444444	6.30644335
+pls	plsg	2	0.04444444	5.93487979
+pls	plz	3	0.06666667	3.83975724
+pls	plz pls	2	0.04444444	5.49551313
+pls	word	2	0.04222222	6.30644335
+pls pls	plz	2	0.04444444	4.76929320
+pls plz	plz	2	0.04444444	5.17475831
+plz	plz part	2	0.04444444	3.49299974
+plz	plz pls	3	0.06666667	4.76929320
+plz	plz plz	4	0.08666667	4.94649966
+plz	plz plz plz	2	0.04222222	5.86790549
+plz	tender	2	0.04444444	4.26851792
+plz	wives	2	0.04222222	3.08875937
+plz part	plz plz	2	0.04444444	5.46906292
+poetic	political	2	0.04222222	7.98628490
+policies	visitor	2	0.20000000	7.56140171
+political	wing	2	0.04222222	7.98628490
+pop	theater	2	0.08000000	4.68653414
+pop	world	2	0.08000000	3.25194577
+pop	world music	2	0.08000000	4.82006553
+portal	research	3	0.12000000	4.09614669
+post	special	2	0.04444444	5.04618971
+post	special coverage	2	0.04444444	7.35376234
+posters	prints	2	0.20000000	6.54283213
+power	since	2	0.04222222	6.99406565
+power	ways	2	0.06222222	6.58787930
+press	room	4	0.16000000	6.45767432
+press	skip	2	0.04444444	4.15508922
+press	university	2	0.04444444	4.37823278
+press	yale	2	0.04444444	4.51176417
+press	yale university	2	0.04444444	4.84823641
+previously	series	2	0.08000000	5.98321634
+prix	workshops	2	0.08000000	4.34560755
+prix fixe	workshops	2	0.08000000	4.59692198
+prix fixe menus	workshops	2	0.08000000	4.75107266
+problem	question	2	0.04222222	3.07770405
+problem	same	3	0.06666667	3.48489478
+problem	same sex	3	0.06666667	3.95455305
+problem	sex	3	0.06666667	3.69559449
+problem	similar	3	0.06666667	5.93417425
+problem	still	2	0.04444444	4.86602117
+problem	yet	2	0.04444444	4.85576467
+problem	yet aware	2	0.04444444	6.44499988
+problems	why	2	0.04222222	5.67666578
+problems	world	2	0.04222222	3.94509295
+program	scholars	3	0.12000000	5.54855208
+program	trust	3	0.12000000	4.60409047
+program	trust officers	3	0.12000000	5.29723765
+program directors	trust	3	0.12000000	5.54958035
+program directors	trust officers	3	0.12000000	6.24272753
+programs	public	3	0.12000000	6.30644335
+project	searchable	3	0.12000000	6.24272753
+project bibliographies	searchable	3	0.12000000	7.34133982
+projects	research	3	0.12000000	3.34893229
+projects	scholars	4	0.16000000	6.03450963
+provenance	research	3	0.12000000	4.50161180
+ps1	queens	2	0.04444444	4.06839678
+ps1	visit	2	0.04444444	3.97788277
+ps1	visit moma	2	0.04444444	6.72515368
+publications	research	3	0.12000000	2.68245335
+publications	research institute	3	0.12000000	4.54135213
+publications	resources	4	0.16000000	4.22289839
+que	que que	2	0.04444444	8.04690952
+que	que que que	2	0.04444444	8.04690952
+que que	que que que	2	0.04444444	8.04690952
+queens	visit	4	0.08888889	3.33602888
+queens	visit moma	2	0.04444444	5.39015262
+queens	visit moma ps1	2	0.04444444	6.08329980
+question	question listen	5	0.12444444	4.59347695
+question	rid	2	0.04222222	4.17129120
+question	see	2	0.06222222	2.47773725
+question	why	4	0.08666667	4.41478698
+question	wives	2	0.04000000	3.28398800
+question failed	rid	2	0.04222222	6.15229267
+question listen	why	2	0.04444444	4.50961633
+radio	report	5	0.11111111	2.76827204
+radio listen	report	5	0.11111111	2.52710998
+radnitzky	ray	2	0.04444444	6.25515005
+radnitzky	ray emmanuel	2	0.04444444	6.94829723
+read	reading	2	0.04444444	4.70228249
+read	story	2	0.04444444	3.93681465
+read	watch	4	0.08888889	5.39542967
+read	wherever	4	0.08888889	5.10774760
+read	whole	3	0.06666667	5.22241051
+read	whole story	2	0.04444444	6.49404196
+read watch	wherever	4	0.08888889	6.66061516
+real	world	2	0.04444444	3.72194939
+really	really really	2	0.04444444	6.18866031
+really	report	4	0.08888889	2.10394530
+really	same	2	0.04444444	2.82309011
+really	war	2	0.04222222	4.15636555
+really	world	3	0.06444444	2.45840729
+really	world war	2	0.04222222	4.67875200
+really exciting	report	4	0.08888889	2.90614184
+refers	term	3	0.06000000	3.63184108
+refers	text	2	0.04000000	2.57869117
+refers	text painted	2	0.04000000	3.16183745
+refers	text painted usually	2	0.04000000	3.29536884
+refers	usually	3	0.06000000	3.48725985
+refers	usually onto	2	0.04000000	3.39545230
+refers	usually onto buildings	2	0.04000000	3.56730256
+related	terms	3	0.06000000	5.97899247
+report	see	2	0.04444444	0.67940536
+report	site	2	0.04444444	1.68492722
+report	site plainly	2	0.04444444	2.86358222
+report	states	6	0.12666667	2.78219090
+report	states listen	4	0.08666667	2.74674930
+report	stories	3	0.06444444	1.88275297
+report	thumbnail	7	0.14888889	2.04658971
+report	thumbnail image	6	0.12666667	2.77146693
+report	thumbnail image listen	2	0.04222222	3.25597525
+report	thumbnail thumbnail	2	0.04222222	2.45811711
+report	thumbnail thumbnail thumbnail	2	0.04222222	2.70943154
+report	trust	3	0.12000000	2.86358222
+report	united	6	0.12666667	2.63693604
+report	united states	6	0.12666667	2.83192490
+report	united states listen	4	0.08666667	2.82173511
+report	unjustly	2	0.04444444	2.48058997
+report	unjustly listen	2	0.04444444	3.05595411
+report	web	3	0.06666667	1.72325944
+report	web site	2	0.04444444	1.85198131
+report	web site plainly	2	0.04444444	3.04590378
+required	visitors	2	0.04444444	7.35376234
+resources	teaching	3	0.12000000	5.34890966
+resources	teaching learning	3	0.12000000	6.44752195
+sale	winter	2	0.04444444	9.43320388
+same	sex	7	0.15111111	4.13653862
+same	still	2	0.04444444	4.48865498
+same	way	2	0.04444444	5.37448650
+saturdays	thursdays	2	0.08000000	8.84541722
+sea	tea	2	0.08000000	8.84541722
+search	share	2	0.20000000	2.91849119
+search	terms	2	0.20000000	4.26556484
+search	tools	4	0.16000000	4.52792911
+search	tools databases	4	0.16000000	5.22107629
+search	ways	3	0.12000000	4.22645371
+see	thing	2	0.04222222	3.94735924
+see	thumbnail	2	0.04444444	1.63955523
+see	time	2	0.04222222	3.65677440
+see	today	2	0.08000000	2.57931832
+see	view	5	0.11111111	3.58546538
+see	whole	2	0.04222222	3.72887770
+see	whole thing	2	0.04222222	5.45726755
+see	world	2	0.04000000	1.25009046
+see	york	2	0.04444444	1.83026350
+see today	today	2	0.08000000	3.88802644
+seg	seg part	2	0.04222222	6.45258525
+seg	seg seg	2	0.04222222	7.14573243
+self	take	2	0.04444444	3.34642916
+self	tours	2	0.04444444	2.19585713
+self	tours discover	2	0.04444444	3.25111898
+self	tours discover moma	2	0.04444444	3.34642916
+self	use	2	0.04444444	1.88201702
+self guided	take	2	0.04444444	3.39294917
+self guided	tours	2	0.04444444	2.24237715
+self guided	tours discover	2	0.04444444	3.29763899
+self guided	tours discover moma	2	0.04444444	3.39294917
+self guided	use	2	0.04444444	1.92853703
+self guided tours	take	2	0.04444444	3.49303263
+self guided tours	use	2	0.04444444	2.02862049
+senior	staff	3	0.12000000	8.43995211
+sep	through	2	0.04444444	5.95813665
+series	specially	2	0.08000000	4.19145687
+series	specially curated	2	0.08000000	4.88460405
+series	specially curated film	2	0.08000000	5.98321634
+series	texts	4	0.14000000	4.98468751
+series	texts documents	3	0.12000000	5.98321634
+shop	store	2	0.04444444	5.78254564
+shopping	tours	2	0.04444444	3.20745804
+shopping	tours dining	2	0.04444444	5.56200287
+shopping	visit	2	0.04444444	3.91334425
+shows	traveling	2	0.08000000	6.07282850
+single	teenager	2	0.04444444	7.13061879
+single single	teenager	2	0.04444444	7.13061879
+site	web	6	0.13333333	4.22385435
+site	www	3	0.06666667	3.30295613
+site plainly	web	2	0.04444444	4.30389706
+site www	web	2	0.04444444	4.99704424
+slideshows	videos	3	0.12000000	6.64819264
+speak	today	2	0.04444444	4.35803007
+spray	text	2	0.04000000	2.83292530
+spray	text painted	2	0.04000000	3.41607159
+spray	text painted usually	2	0.04000000	3.54960298
+spray	typically	2	0.04000000	3.64968644
+spray	typically using	2	0.04000000	3.82153670
+spray	using	2	0.04000000	3.50308297
+spray	usually	2	0.04000000	3.33602888
+spray	usually onto	2	0.04000000	3.64968644
+spray	usually onto buildings	2	0.04000000	3.82153670
+spray paint	text	2	0.04000000	2.88699253
+spray paint	text painted	2	0.04000000	3.47013881
+spray paint	text painted usually	2	0.04000000	3.60367020
+spray paint	typically	2	0.04000000	3.70375366
+spray paint	typically using	2	0.04000000	3.87560392
+spray paint	using	2	0.04000000	3.55715019
+spray paint	usually	2	0.04000000	3.39009610
+spray paint	usually onto	2	0.04000000	3.70375366
+spray paint	usually onto buildings	2	0.04000000	3.87560392
+spring	through	2	0.04444444	5.26498947
+states	united	7	0.14666667	4.64093192
+states listen	united	4	0.08666667	4.45888685
+still	used	3	0.06666667	5.89883629
+still	world	2	0.06000000	4.05251319
+stories	web	2	0.04444444	2.95150425
+stories	world	2	0.04222222	2.13594173
+stories	year	3	0.06444444	3.17937507
+stories	years	2	0.04222222	6.28905161
+story	story part	3	0.06666667	5.77736428
+story	whole	2	0.04444444	5.19888001
+story	year	2	0.04222222	3.34344319
+street	west	7	0.15555556	5.76964224
+street manhattan	west	7	0.15555556	6.46278942
+students	teachers	3	0.12000000	7.05365775
+take	tours	2	0.04444444	2.29116731
+take	tours discover	2	0.04444444	3.34642916
+take	tours discover moma	2	0.04444444	3.44173934
+take	use	2	0.04444444	1.97732720
+take self	tours	2	0.04444444	2.29116731
+take self	tours discover	2	0.04444444	3.34642916
+take self	tours discover moma	2	0.04444444	3.44173934
+take self	use	2	0.04444444	1.97732720
+take self guided	tours	2	0.04444444	2.34246060
+take self guided	tours discover	2	0.04444444	3.39772245
+take self guided	tours discover moma	2	0.04444444	3.49303263
+take self guided	use	2	0.04444444	2.02862049
+talks	tours	3	0.12000000	3.28441908
+tate	term	3	0.06000000	4.63328962
+term	text	2	0.04000000	2.66384897
+term	text painted	2	0.04000000	3.24699526
+term	text painted usually	2	0.04000000	3.38052665
+term	usually	3	0.06000000	3.57241766
+term	usually onto	2	0.04000000	3.48061011
+term	usually onto buildings	2	0.04000000	3.65246037
+term refers	text	2	0.04000000	2.83292530
+term refers	text painted	2	0.04000000	3.41607159
+term refers	text painted usually	2	0.04000000	3.54960298
+term refers	usually	2	0.04000000	3.33602888
+term refers	usually onto	2	0.04000000	3.64968644
+term refers	usually onto buildings	2	0.04000000	3.82153670
+text	typically	2	0.04000000	2.83292530
+text	typically using	2	0.04000000	3.00477556
+text	typically using spray	2	0.04000000	3.13830695
+text	using	2	0.04000000	2.68632183
+text	using spray	2	0.04000000	2.94415094
+text	using spray paint	2	0.04000000	3.00477556
+text	usually	2	0.04000000	2.51926775
+text	usually onto	2	0.04000000	2.83292530
+text	usually onto buildings	2	0.04000000	3.00477556
+text painted	typically	2	0.04000000	3.41607159
+text painted	typically using	2	0.04000000	3.58792185
+text painted	typically using spray	2	0.04000000	3.72145324
+text painted	using	2	0.04000000	3.26946812
+text painted	using spray	2	0.04000000	3.52729723
+text painted	using spray paint	2	0.04000000	3.58792185
+text painted	usually	2	0.04000000	3.10241403
+text painted	usually onto	2	0.04000000	3.41607159
+text painted	usually onto buildings	2	0.04000000	3.58792185
+text painted usually	typically	2	0.04000000	3.54960298
+text painted usually	typically using	2	0.04000000	3.72145324
+text painted usually	typically using spray	2	0.04000000	3.85498463
+text painted usually	using	2	0.04000000	3.40299951
+text painted usually	using spray	2	0.04000000	3.66082862
+text painted usually	using spray paint	2	0.04000000	3.72145324
+thank	year	2	0.04444444	2.71328534
+thank	year partners	2	0.04444444	4.80823107
+theater	world	2	0.08000000	3.25194577
+theater	world music	2	0.08000000	4.82006553
+thing	whole	2	0.04222222	6.24619901
+through	view	2	0.12222222	4.18164466
+thumbnail	thumbnail arrived	2	0.04222222	4.51687927
+thumbnail	thumbnail image	4	0.08666667	3.35212718
+thumbnail	thumbnail image listen	2	0.04444444	4.26741841
+thumbnail	thumbnail thumbnail	2	0.04222222	3.41826698
+thumbnail	thumbnail thumbnail arrived	2	0.04222222	4.51687927
+thumbnail	thumbnail thumbnail thumbnail	2	0.04222222	3.66958141
+thumbnail	web	3	0.06444444	2.64950776
+thumbnail arrived	thumbnail thumbnail	2	0.04222222	6.18866031
+thumbnail image	web	2	0.04222222	3.11316948
+thumbnail thumbnail	thumbnail thumbnail arrived	2	0.04222222	6.18866031
+thumbnail thumbnail	thumbnail thumbnail thumbnail	2	0.04222222	5.34136245
+tickets	uniqlo	2	0.04444444	5.89224456
+timeline	york	2	0.04444444	2.97298649
+toah	www	2	0.04444444	3.30295613
+toah	www metmuseum	2	0.04444444	4.38334788
+toah	www metmuseum org	2	0.04444444	4.56566943
+today	today see	2	0.08000000	3.88802644
+tours	use	2	0.04444444	0.82675517
+tours	visit	2	0.04444444	1.84648149
+tours dining	visit	2	0.04444444	4.20102632
+tours dining shopping	visit	2	0.04444444	4.38334788
+tours discover	use	2	0.04444444	1.88201702
+tours discover moma	use	2	0.04444444	1.97732720
+typically	using	2	0.04000000	3.50308297
+typically	using spray	2	0.04000000	3.76091208
+typically	using spray paint	2	0.04000000	3.82153670
+typically	usually	2	0.04000000	3.33602888
+typically	usually onto	2	0.04000000	3.64968644
+typically	usually onto buildings	2	0.04000000	3.82153670
+typically using	usually	2	0.04000000	3.50787914
+typically using	usually onto	2	0.04000000	3.82153670
+typically using	usually onto buildings	2	0.04000000	3.99338696
+typically using spray	usually	2	0.04000000	3.64141053
+typically using spray	usually onto	2	0.04000000	3.95506809
+typically using spray	usually onto buildings	2	0.04000000	4.12691835
+university	yale	2	0.04444444	5.40785219
+university press	yale	2	0.04444444	5.54138359
+unjustly listen	yfrog	2	0.04444444	6.05042509
+using	usually	2	0.04000000	3.18942541
+using	usually onto	2	0.04000000	3.50308297
+using	usually onto buildings	2	0.04000000	3.67493322
+using spray	usually	2	0.04000000	3.44725452
+using spray	usually onto	2	0.04000000	3.76091208
+using spray	usually onto buildings	2	0.04000000	3.93276233
+using spray paint	usually	2	0.04000000	3.50787914
+using spray paint	usually onto	2	0.04000000	3.82153670
+using spray paint	usually onto buildings	2	0.04000000	3.99338696
+van	vincent	2	0.04444444	7.26988086
+van gogh	vincent	2	0.04444444	8.33459160
+version	world	2	0.04222222	4.23277502
+video	world	2	0.04444444	2.78978531
+views	virtual	2	0.04444444	7.19249419
+violence	year	2	0.04222222	4.56566943
+war	world	4	0.08666667	4.01821521
+war	world war	3	0.06444444	6.36515095
+watch	wherever	4	0.08888889	6.25515005
+web	www	3	0.06666667	2.93582325
+web site	www	3	0.06666667	3.47001022
+while	works	2	0.04222222	5.27712077
+wives	world	2	0.04444444	2.60353448
+wives	www	2	0.04222222	3.08875937
+work	work part	2	0.04444444	5.83315564
+work	working	2	0.04000000	5.42769054
+world	world war	2	0.04222222	3.82147899
+www	york	2	0.04444444	2.24090144
+www metmuseum	york	2	0.04444444	3.32129318
+www metmuseum org	york	2	0.04444444	3.50361474

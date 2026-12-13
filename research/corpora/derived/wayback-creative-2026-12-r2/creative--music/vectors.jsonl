@@ -1,0 +1,773 @@
+{"term": "about", "context": {"accidentals": 0.04531443, "additional": 0.07100238, "additional types": 0.07620836, "affect": 0.08775153, "affect note": 0.10122689, "affect note duration": 0.10891505, "bass": 0.10349928, "bass clefs": 0.11532499, "cadences": 0.10122689, "chord": 0.00879506, "chord progressions": 0.02879476, "chords used": 0.06611212, "circular": 0.09420815, "circular chord": 0.10891505, "circular chord progressions": 0.11741391, "clefs": 0.10519309, "com": 0.07894301, "complex": 0.11741391, "complex time": 0.1376861, "complex time signatures": 0.1501206, "contain": 0.09961354, "detail": 0.20603306, "diatonic": 0.09420815, "diatonic seventh": 0.12691484, "diatonic seventh chords": 0.1376861, "different": 0.01370151, "different types": 0.01765092, "each": 0.05910985, "five": 0.07044415, "five types": 0.07100238, "flags": 0.07100238, "flags affect": 0.08775153, "flags affect note": 0.10122689, "four": 0.15962153, "four types": 0.1828273, "half": 0.09881881, "half steps": 0.10891505, "half steps whole": 0.12691484, "into": 0.11741391, "key": 0.05585323, "key signatures": 0.09420815, "ledger": 0.10891505, "ledger lines": 0.11741391, "major": 0.04076037, "many": 0.10891505, "many notes": 0.12691484, "many notes each": 0.1376861, "measures": 0.05227763, "minor": 0.03261845, "minor scales": 0.04906695, "more": 0.05645318, "more complex": 0.1501206, "more complex time": 0.1828273, "motion": 0.09420815, "musical": 0.12691484, "musical phrases": 0.1376861, "nonharmonic": 0.1376861, "nonharmonic tones": 0.1501206, "notes each": 0.12691484, "ordering": 0.10122689, "phrases": 0.1070326, "progressions": 0.01765092, "rest": 0.1376861, "root": 0.10891505, "root motion": 0.11741391, "seventh chords": 0.01260774, "seventh chords used": 0.07100238, "signatures": 0.02272208, "special": 0.05300259, "special ordering": 0.10891505, "staff": 0.08177364, "staff treble": 0.11741391, "steps": 0.07100238, "steps whole": 0.10122689, "steps whole steps": 0.10891505, "teoria": 0.05300259, "teoria com": 0.10122689, "three": 0.02272208, "three additional": 0.08775153, "three additional types": 0.09420815, "time": 0.08177364, "time signatures": 0.10122689, "tones": 0.1376861, "treble": 0.10339459, "triads": 0.01203265, "used": 0.00853641, "video": 0.29465221, "whole": 0.08775153, "whole steps": 0.08775153}}
+{"term": "about five", "context": {"affect": 0.33586799, "affect note": 0.35344103, "affect note duration": 0.36346706, "flags": 0.31402564, "flags affect": 0.33586799, "flags affect note": 0.35344103, "learn": 0.05883535, "note": 0.29843798, "note duration": 0.36346706, "notes": 0.20005334, "types": 0.17078457}}
+{"term": "about five types", "context": {"affect": 0.32478013, "affect note": 0.34177304, "affect note duration": 0.35146808, "duration": 0.30365885, "flags": 0.30365885, "flags affect": 0.32478013, "flags affect note": 0.34177304, "learn": 0.05689304, "note": 0.28858578, "note duration": 0.35146808, "notes": 0.19344907}}
+{"term": "about half", "context": {"different": 0.28465293, "different types": 0.29028278, "learn": 0.08738724, "steps": 0.36633495, "steps whole": 0.40941979, "steps whole steps": 0.42037922, "types": 0.20975859, "whole": 0.39021076, "whole steps": 0.39021076}}
+{"term": "about half steps", "context": {"accidentals": 0.37690156, "different": 0.32742106, "different types": 0.33360267, "learn": 0.11082243, "steps": 0.41710831, "types": 0.24518673, "whole": 0.44332406, "whole steps": 0.44332406}}
+{"term": "about key", "context": {"accidentals": 0.40722037, "learn": 0.14500653, "ordering": 0.49346318, "signatures": 0.37237256, "special": 0.41907906, "special ordering": 0.50532187}}
+{"term": "about key signatures", "context": {"accidentals": 0.44031072, "learn": 0.17175019, "ordering": 0.52864097, "special": 0.45245644, "special ordering": 0.54078668}}
+{"term": "about measures", "context": {"contain": 0.38080111, "each": 0.32853463, "learn": 0.09136648, "many": 0.3928039, "many notes": 0.41603106, "many notes each": 0.42993043, "notes": 0.23110369, "notes each": 0.41603106}}
+{"term": "about more", "context": {"complex": 0.42258192, "complex time": 0.44904903, "complex time signatures": 0.46528336, "learn": 0.10650372, "signatures": 0.29895345, "time": 0.37605042, "time signatures": 0.40144834}}
+{"term": "about more complex", "context": {"learn": 0.22174777, "signatures": 0.47969882, "time": 0.58303618, "time signatures": 0.61707842}}
+{"term": "about musical", "context": {"cadences": 0.5335726, "different": 0.38759473, "different types": 0.39418169, "learn": 0.15679287, "phrases": 0.54325557, "types": 0.29996797}}
+{"term": "about musical phrases", "context": {"cadences": 0.62600749, "different": 0.46226796, "different types": 0.46965638, "learn": 0.20338361, "types": 0.36397934}}
+{"term": "about root", "context": {"chord": 0.28864197, "chord progressions": 0.31690076, "circular": 0.40932727, "circular chord": 0.43010753, "circular chord progressions": 0.44211609, "learn": 0.10004333, "motion": 0.40932727, "progressions": 0.30115495}}
+{"term": "about root motion", "context": {"chord": 0.31963713, "chord progressions": 0.34936305, "circular": 0.44658814, "circular chord": 0.46844727, "circular chord progressions": 0.48107929, "learn": 0.12124687, "progressions": 0.33279975}}
+{"term": "about teoria", "context": {"com": 1.0}}
+{"term": "about teoria com", "context": {}}
+{"term": "about three", "context": {"additional": 0.3492075, "additional types": 0.35698381, "chords": 0.21078318, "chords used": 0.34190277, "learn": 0.05690715, "popular": 0.34190277, "popular music": 0.3492075, "seventh": 0.23846839, "seventh chords": 0.26198173, "seventh chords used": 0.3492075, "types": 0.18513616, "used": 0.25590027}}
+{"term": "about three additional", "context": {"chords": 0.23526522, "chords used": 0.37467977, "learn": 0.07165459, "music": 0.29788474, "popular": 0.37467977, "popular music": 0.38244662, "seventh": 0.26470187, "seventh chords": 0.28970272, "seventh chords used": 0.38244662, "types": 0.2079957, "used": 0.28323653}}
+{"term": "above", "context": {"below": 1.0}}
+{"term": "accidentals", "context": {"about": 0.04885732, "about half steps": 0.25962806, "about key": 0.28464816, "about key signatures": 0.30050491, "different": 0.13756318, "different types": 0.14182137, "half steps": 0.24022096, "half steps whole": 0.25962806, "key": 0.18301051, "key signatures": 0.2243642, "learn about": 0.0520738, "learn about key": 0.30050491, "ordering": 0.2319317, "signatures": 0.14728903, "special": 0.179937, "special ordering": 0.24022096, "steps": 0.1993441, "steps whole": 0.2319317, "steps whole steps": 0.24022096, "types": 0.08091619, "whole": 0.21740278, "whole steps": 0.21740278}}
+{"term": "according", "context": {}}
+{"term": "across", "context": {"notes": 1.0}}
+{"term": "additional", "context": {"about": 0.1075879, "about three": 0.3542438, "chords": 0.17866007, "chords used": 0.31167068, "learn": 0.02256483, "learn about": 0.11210831, "learn about three": 0.36487909, "music": 0.23840319, "popular": 0.31167068, "popular music": 0.31908075, "seventh": 0.20674456, "seventh chords": 0.230597, "seventh chords used": 0.31908075, "three": 0.24592299, "types": 0.15264316, "used": 0.22442784}}
+{"term": "additional types", "context": {"about": 0.11358368, "about three": 0.35619682, "chords": 0.18349096, "chords used": 0.31432149, "learn": 0.02995416, "learn about": 0.11803, "learn about three": 0.36665781, "music": 0.24225488, "popular": 0.31432149, "popular music": 0.32161011, "seventh": 0.21111514, "seventh chords": 0.23457663, "seventh chords used": 0.32161011, "three": 0.24965142, "used": 0.22850858}}
+{"term": "affect", "context": {"about": 0.11567067, "about five": 0.33949276, "about five types": 0.33949276, "duration": 0.29965199, "five": 0.29891614, "five types": 0.29965199, "flags": 0.29965199, "learn about": 0.11960306, "learn about five": 0.349627, "note": 0.2838961, "note duration": 0.349627, "notes": 0.18444967, "types": 0.15486503}}
+{"term": "affect note", "context": {"about": 0.14063988, "about five": 0.37655023, "about five types": 0.37655023, "duration": 0.33455772, "five": 0.33378214, "five types": 0.33455772, "flags": 0.33455772, "learn about": 0.14478465, "learn about five": 0.3872318, "notes": 0.21313352, "types": 0.18195106}}
+{"term": "affect note duration", "context": {"about": 0.15529045, "about five": 0.3973885, "about five types": 0.3973885, "five": 0.35349864, "five types": 0.35429457, "flags": 0.35429457, "learn about": 0.15954394, "learn about five": 0.40835023, "notes": 0.22968554, "types": 0.19768519}}
+{"term": "after", "context": {}}
+{"term": "agree", "context": {"com": 0.25479366, "com uses": 0.3032473, "com uses cookies": 0.31964805, "cookies": 0.20135658, "cookies read": 0.23890156, "privacy": 0.23890156, "privacy policy": 0.24529677, "read": 0.23301853, "site": 0.18398233, "teoria com": 0.2750979, "teoria com uses": 0.31964805, "use": 0.23280943, "uses": 0.27851706, "uses cookies": 0.28984692, "using": 0.21047428}}
+{"term": "all", "context": {"main": 1.0}}
+{"term": "almost", "context": {"always": 0.74253342, "followed": 0.66980902}}
+{"term": "almost always", "context": {"followed": 1.0}}
+{"term": "along", "context": {}}
+{"term": "alvira", "context": {"guez": 0.38527992, "jos": 0.3501485, "jos rodr": 0.40092543, "jos rodr guez": 0.48140495, "rodr": 0.38251523, "rodr guez": 0.43605685}}
+{"term": "always", "context": {"almost": 0.73420675, "followed": 0.67892595}}
+{"term": "analysis", "context": {"auld": 0.23375841, "auld lang": 0.2689718, "auld lang syne": 0.29692224, "beethoven": 0.19584137, "canada": 0.29692224, "chords": 0.0743834, "identified": 0.16789093, "lang": 0.23375841, "lang syne": 0.24914065, "measures": 0.13757569, "moonlight": 0.22119021, "moonlight sonata": 0.24914065, "moonlight sonata measures": 0.2689718, "numeral": 0.1852909, "roman": 0.16842324, "roman numeral": 0.19247805, "seventh": 0.0983417, "seventh chords": 0.10367464, "sonata": 0.20840957, "sonata measures": 0.24914065, "syne": 0.21056394, "triads": 0.10318318, "watch": 0.15802638}}
+{"term": "analysis auld", "context": {"lang": 0.58085701, "lang syne": 0.60464976, "syne": 0.54498055}}
+{"term": "analysis auld lang", "context": {"syne": 1.0}}
+{"term": "analysis moonlight", "context": {"sonata": 1.0}}
+{"term": "analysis moonlight sonata", "context": {}}
+{"term": "analysis seventh", "context": {"chords": 0.35664895, "numeral": 0.54493379, "roman": 0.51429132, "roman numeral": 0.55799026}}
+{"term": "analysis seventh chords", "context": {"numeral": 0.58293968, "roman": 0.55219279, "roman numeral": 0.59604065}}
+{"term": "analysis triads", "context": {"numeral": 0.58293968, "roman": 0.55219279, "roman numeral": 0.59604065}}
+{"term": "animated", "context": {"enhanced": 0.36674603, "enhanced offline": 0.4004042, "enhanced offline versions": 0.42428505, "lessons": 0.29068358, "offline": 0.38188077, "offline versions": 0.4004042, "versions": 0.36674603}}
+{"term": "animated lessons", "context": {"enhanced": 0.3841049, "enhanced offline": 0.41816769, "enhanced offline versions": 0.44233562, "offline": 0.39942159, "offline versions": 0.41816769, "versions": 0.3841049}}
+{"term": "any", "context": {"common": 1.0}}
+{"term": "appear", "context": {"once": 0.67812933, "tends": 0.73494259}}
+{"term": "appears", "context": {"major": 1.0}}
+{"term": "apps", "context": {"help": 0.42493168, "please": 0.42493168, "please purchase": 0.44487505, "purchase": 0.42493168, "site": 0.30561644, "support": 0.40863675}}
+{"term": "arrange", "context": {"chords": 0.41088102, "composers": 0.77662672, "learn": 0.22663622, "notes": 0.42031386}}
+{"term": "articles", "context": {}}
+{"term": "attribution", "context": {"commons": 0.34064507, "creative": 0.32636444, "creative commons": 0.3488976, "international": 0.32009497, "international license": 0.32636444, "license": 0.32009497, "noderivatives": 0.32636444, "noncommercial": 0.34064507, "noncommercial noderivatives": 0.3488976}}
+{"term": "attribution noncommercial", "context": {"commons": 0.38949656, "creative": 0.37405998, "creative commons": 0.39841709, "international": 0.36728303, "international license": 0.37405998, "license": 0.36728303, "noderivatives": 0.37405998}}
+{"term": "attribution noncommercial noderivatives", "context": {"commons": 0.41960085, "creative": 0.40351035, "creative commons": 0.42889927, "international": 0.3964463, "international license": 0.40351035, "license": 0.3964463}}
+{"term": "audio", "context": {}}
+{"term": "augmented", "context": {"chord": 0.30809534, "major": 0.34594539, "sixth": 0.60020496, "sixth chord": 0.65203762}}
+{"term": "augmented sixth", "context": {"chord": 0.67229728, "major": 0.74028128}}
+{"term": "augmented sixth chord", "context": {"chord": 0.28216794, "dominant": 0.65780051, "dominant chord": 0.62233169, "major": 0.31683277}}
+{"term": "auld", "context": {"analysis": 0.34186374, "lang": 0.49770084, "lang syne": 0.52019684, "syne": 0.46377972, "watch": 0.38694531}}
+{"term": "auld lang", "context": {"analysis": 0.50262865, "syne": 0.65840995, "watch": 0.56023279}}
+{"term": "auld lang syne", "context": {"analysis": 0.67139607, "watch": 0.74109872}}
+{"term": "avoid", "context": {}}
+{"term": "award", "context": {"classic": 0.57747892, "merlot": 0.44441999, "merlot classic": 0.61427179, "music": 0.30278563}}
+{"term": "bar", "context": {"each": 0.26147798, "end": 0.59737577, "form": 0.32852991, "line": 0.54474886, "note": 0.26142113, "two": 0.31897842}}
+{"term": "based", "context": {}}
+{"term": "basic", "context": {"classified": 0.31132026, "idea": 0.31132026, "learn": 0.07562106, "melodic": 0.2470217, "phrase": 0.29177905, "presentation": 0.30164389, "repeated": 0.39093136, "repetition": 0.40210191, "same": 0.24440535, "signatures": 0.20804222, "time": 0.26109124, "time signatures": 0.27856709}}
+{"term": "basic idea", "context": {"melodic": 0.44538046, "phrase": 0.46275064, "presentation": 0.50708979, "repeated": 0.57476781}}
+{"term": "basic time", "context": {"classified": 0.77795754, "learn": 0.28289043, "signatures": 0.56103036}}
+{"term": "basic time signatures", "context": {"classified": 0.92512055, "learn": 0.37967349}}
+{"term": "basics", "context": {}}
+{"term": "bass", "context": {"about": 0.128355, "clefs": 0.36505495, "learn": 0.05876902, "learn about": 0.13205467, "ledger": 0.34846598, "ledger lines": 0.35900588, "lines": 0.37078849, "simple": 0.2862513, "staff": 0.31480647, "staff treble": 0.35900588, "treble": 0.36282453}}
+{"term": "bass clefs", "context": {"about": 0.15439152, "learn": 0.07927313, "learn about": 0.15838534, "ledger": 0.39200237, "ledger lines": 0.40338024, "lines": 0.41609962, "staff": 0.35566677, "staff treble": 0.40338024, "treble": 0.40750249}}
+{"term": "beat", "context": {"last": 0.7256043, "sixth": 0.6881122}}
+{"term": "because", "context": {"must": 0.56088537, "occurs": 0.56088537, "same": 0.36636521, "set": 0.48640697}}
+{"term": "beethoven", "context": {"analysis": 0.23435729, "example": 0.32310035, "major": 0.11092107, "measures": 0.24677277, "moonlight": 0.34683167, "moonlight sonata": 0.3802791, "moonlight sonata measures": 0.40401042, "sonata": 0.34809111, "sonata measures": 0.3802791, "watch": 0.27124547}}
+{"term": "before", "context": {}}
+{"term": "begin", "context": {}}
+{"term": "beginning", "context": {"phrase": 0.72107252, "same": 0.6928596}}
+{"term": "begins", "context": {"contains": 0.52575885, "following": 0.43329746, "form": 0.34104416, "however": 0.55642417, "two": 0.33152973}}
+{"term": "belong", "context": {"same": 1.0}}
+{"term": "below", "context": {"above": 1.0}}
+{"term": "best", "context": {}}
+{"term": "between", "context": {"other": 0.81139368, "two": 0.58450004}}
+{"term": "both", "context": {}}
+{"term": "build", "context": {"chord": 0.4434707, "learn": 0.21597356, "neapolitan": 0.58389407, "neapolitan chord": 0.64479212}}
+{"term": "building", "context": {"chords": 0.37240865, "neapolitan": 0.53856564, "neapolitan chords": 0.75581668}}
+{"term": "building neapolitan", "context": {"chords": 1.0}}
+{"term": "building neapolitan chords", "context": {}}
+{"term": "cadence", "context": {"continuation": 0.50906426, "following": 0.48876707, "half": 0.38756664, "tonic": 0.59308721}}
+{"term": "cadences", "context": {"about": 0.1216351, "about musical": 0.38441782, "about musical phrases": 0.40208976, "different": 0.22049546, "different types": 0.2252411, "learn about": 0.12521978, "learn about musical": 0.40208976, "musical": 0.35653357, "musical phrases": 0.36947641, "phrases": 0.33264291, "types": 0.15736387}}
+{"term": "cadential", "context": {}}
+{"term": "calculating", "context": {"key": 0.40167629, "key signatures": 0.45779178, "learn": 0.13754186, "mathematically": 0.50564357, "method": 0.47930883, "signatures": 0.3532035}}
+{"term": "calculating key", "context": {"learn": 0.20998811, "mathematically": 0.62692248, "method": 0.59709415, "signatures": 0.4542596}}
+{"term": "calculating key signatures", "context": {"learn": 0.2606724, "mathematically": 0.6981291, "method": 0.66683256}}
+{"term": "calculation", "context": {"key": 0.41362577, "key signature": 0.7125242, "signature": 0.56676537}}
+{"term": "called", "context": {"same": 1.0}}
+{"term": "canada", "context": {"analysis": 0.67139607, "watch": 0.74109872}}
+{"term": "care", "context": {}}
+{"term": "caribbean", "context": {"island": 0.44644987, "made": 0.43199198, "puerto": 0.44644987, "puerto rico": 0.46414489, "rico": 0.44644987}}
+{"term": "caribbean island", "context": {"made": 0.48343687, "puerto": 0.49897985, "puerto rico": 0.51800291, "rico": 0.49897985}}
+{"term": "category", "context": {"dictation": 0.31206715, "dominants": 0.42967137, "exercises": 0.27723874, "new exercises": 0.42967137, "notes": 0.14572642, "secondary": 0.37792005, "secondary dominants": 0.48981318, "using": 0.22921844}}
+{"term": "category using", "context": {"dictation": 0.86228516, "notes": 0.50642305}}
+{"term": "change", "context": {}}
+{"term": "characteristic", "context": {}}
+{"term": "chopin", "context": {"ric": 1.0}}
+{"term": "chord", "context": {"about": 0.00697828, "about root": 0.16208375, "about root motion": 0.17063002, "augmented": 0.20644651, "augmented sixth": 0.25080927, "augmented sixth chord": 0.20644651, "build": 0.20644651, "circular": 0.1361332, "common": 0.15071181, "common pattern": 0.16208375, "commonly": 0.11772099, "commonly used": 0.12185158, "dominant": 0.25080927, "dominant chord": 0.22485872, "first": 0.12402135, "first inversion": 0.14780213, "first inversion triads": 0.17063002, "follow": 0.14251535, "inversion": 0.11683819, "inversion triads": 0.15454541, "learn about": 0.00934528, "learn about root": 0.17063002, "major": 0.00134223, "motion": 0.1361332, "neapolitan": 0.14047749, "pattern": 0.16208375, "progressions": 0.07539021, "progressions tend": 0.18049596, "root": 0.14780213, "root motion": 0.15454541, "second": 0.14780213, "second inversion": 0.16208375, "second inversion triads": 0.17063002, "seventh": 0.07246559, "sixth": 0.17171482, "sixth chord": 0.20644651, "tend": 0.16033017, "tonic": 0.22612613, "triads": 0.07093249, "used": 0.07569681}}
+{"term": "chord inversion", "context": {"seventh": 1.0}}
+{"term": "chord progressions", "context": {"about": 0.02892044, "about root": 0.22526033, "about root motion": 0.2360786, "circular": 0.19241089, "common": 0.21086519, "common pattern": 0.22526033, "commonly": 0.16910384, "commonly used": 0.17433254, "first": 0.17707913, "first inversion": 0.20718198, "first inversion triads": 0.2360786, "follow": 0.20048971, "inversion": 0.16798635, "inversion triads": 0.21571794, "learn about": 0.0319167, "learn about root": 0.2360786, "motion": 0.19241089, "pattern": 0.22526033, "root": 0.20718198, "root motion": 0.21571794, "second": 0.20718198, "second inversion": 0.22526033, "second inversion triads": 0.2360786, "tend": 0.22304056, "triads": 0.10987673, "used": 0.10636523}}
+{"term": "chord progressions tend", "context": {"common": 0.48742522, "common pattern": 0.50761723, "follow": 0.47287158, "learn": 0.15316213, "pattern": 0.50761723}}
+{"term": "chords", "context": {"about three": 0.11182971, "about three additional": 0.11739198, "additional": 0.0934394, "additional types": 0.09756508, "analysis": 0.06897902, "analysis seventh": 0.18205938, "arrange": 0.18205938, "building": 0.20044969, "building neapolitan": 0.27067936, "composers": 0.18205938, "composers arrange": 0.20044969, "diatonic": 0.11182971, "diatonic seventh": 0.13774939, "five": 0.09299701, "five types": 0.0934394, "identified": 0.10671291, "introduction": 0.27067936, "invert": 0.1561397, "invert seventh": 0.22636937, "jazz": 0.13686764, "learn about three": 0.11739198, "major": 0.06947295, "minor": 0.06302057, "minor scales": 0.07605582, "more": 0.07517407, "more seventh": 0.27067936, "music": 0.05798021, "neapolitan": 0.11616883, "notes": 0.02417889, "numeral": 0.11611342, "numeral analysis": 0.14527877, "numeral analysis seventh": 0.22636937, "popular": 0.08956392, "popular music": 0.0934394, "roman": 0.1004713, "roman numeral": 0.12277839, "roman numeral analysis": 0.1561397, "scales": 0.06751972, "seventh": 0.04221683, "three": 0.05517782, "three additional": 0.10671291, "three additional types": 0.11182971, "types": 0.00639237, "used": 0.04393583, "using": 0.10549524, "using neapolitan": 0.27067936, "voicing": 0.27067936}}
+{"term": "chords used", "context": {"about": 0.0866808, "about three": 0.30010458, "about three additional": 0.30930698, "additional": 0.26967908, "additional types": 0.27650473, "jazz": 0.32907129, "learn": 0.01311294, "learn about": 0.09059217, "learn about three": 0.30930698, "music": 0.19987126, "popular": 0.26326737, "popular music": 0.26967908, "seventh": 0.17247802, "three": 0.20637791, "three additional": 0.2916392, "three additional types": 0.30010458, "types": 0.12566573}}
+{"term": "circle", "context": {"progressions": 1.0}}
+{"term": "circle progressions", "context": {}}
+{"term": "circular", "context": {"about": 0.12148869, "about root": 0.37358386, "about root motion": 0.38747423, "chord": 0.22125927, "chord progressions": 0.24705044, "learn": 0.04912951, "learn about": 0.1253358, "learn about root": 0.38747423, "motion": 0.33140605, "progressions": 0.23267959, "root": 0.35037173, "root motion": 0.36133168}}
+{"term": "circular chord", "context": {"about": 0.14068026, "about root": 0.39318087, "about root motion": 0.40709359, "learn": 0.06820471, "learn about": 0.14453356, "learn about root": 0.40709359, "motion": 0.35093523, "progressions": 0.25204999, "root": 0.36993142, "root motion": 0.38090899}}
+{"term": "circular chord progressions", "context": {"about": 0.15196112, "about root": 0.4049667, "about root motion": 0.41890723, "learn": 0.07934063, "learn about": 0.15582213, "learn about root": 0.41890723, "motion": 0.36263657, "root": 0.38167075, "root motion": 0.39267027}}
+{"term": "class", "context": {"content": 0.57857935, "row": 0.44182084, "same": 0.41248009, "type": 0.54763167}}
+{"term": "classes", "context": {"each": 0.36496384, "pitch": 0.65833175, "set": 0.65833175}}
+{"term": "classic", "context": {"award": 0.7091935, "merlot": 0.57784488, "music": 0.40390577}}
+{"term": "classic award", "context": {"merlot": 0.81121983, "music": 0.58474129}}
+{"term": "classical", "context": {}}
+{"term": "classified", "context": {"basic": 0.40708321, "basic time": 0.48431255, "basic time signatures": 0.52273265, "learn": 0.09582541, "signatures": 0.26897967, "time": 0.33834672, "time signatures": 0.36119818}}
+{"term": "clearly", "context": {}}
+{"term": "clefs", "context": {"about": 0.13539806, "bass": 0.37888553, "learn": 0.06317573, "learn about": 0.1392379, "ledger": 0.36384823, "ledger lines": 0.37478745, "lines": 0.38701645, "staff": 0.32891348, "staff treble": 0.37478745, "treble": 0.37875077}}
+{"term": "click", "context": {"image": 1.0}}
+{"term": "climax", "context": {}}
+{"term": "close", "context": {"cookies": 0.29053771, "cookies read": 0.33619766, "information": 0.37244, "more": 0.25922937, "more information": 0.37244, "policy": 0.34397514, "privacy": 0.33619766, "privacy policy": 0.34397514, "read": 0.32904307}}
+{"term": "com", "context": {"about": 0.07043253, "about teoria": 0.44438385, "agree": 0.24948942, "cookies": 0.22878536, "search": 0.35422432, "search teoria": 0.44438385, "site": 0.2117728, "teoria": 0.25796609, "uses": 0.30433953, "uses cookies": 0.31543353, "using": 0.23771325}}
+{"term": "com uses", "context": {"agree": 0.46586429, "cookies": 0.43338142, "site": 0.40669019, "teoria": 0.47916346, "using": 0.4473885}}
+{"term": "com uses cookies", "context": {"agree": 0.51608266, "site": 0.45389325, "teoria": 0.5300595, "using": 0.49666541}}
+{"term": "combination", "context": {"some": 1.0}}
+{"term": "combine", "context": {"harmonic": 0.37228328, "harmonic minor": 0.44880346, "harmonic minor scales": 0.50012866, "learn": 0.08819278, "minor": 0.28412528, "minor scales": 0.30461336, "natural": 0.3791595, "scales": 0.29119679}}
+{"term": "combines", "context": {}}
+{"term": "common", "context": {"any": 0.4902619, "chord": 0.19572004, "chord progressions": 0.21632736, "chord progressions tend": 0.35649295, "follow": 0.29201618, "learn": 0.05818715, "pattern": 0.31742845, "progressions": 0.20484495, "progressions tend": 0.34133924, "rock": 0.30763888, "tend": 0.32390825}}
+{"term": "common chord", "context": {"progressions": 1.0}}
+{"term": "common chord progressions", "context": {}}
+{"term": "common pattern", "context": {"chord": 0.26756341, "chord progressions": 0.29375856, "chord progressions tend": 0.47193105, "follow": 0.38997095, "learn": 0.0927375, "progressions": 0.27916261, "progressions tend": 0.4526683, "tend": 0.41937916}}
+{"term": "commonly", "context": {"chord": 0.17127468, "chord progressions": 0.19436197, "first": 0.25225216, "first inversion": 0.28685131, "first inversion triads": 0.32006407, "inversion": 0.24180124, "inversion triads": 0.29666224, "learn": 0.01719059, "neapolitan": 0.2663836, "neapolitan chord": 0.30762993, "progressions": 0.18149772, "second": 0.28685131, "second inversion": 0.30762993, "second inversion triads": 0.32006407, "triads": 0.1750121, "used": 0.17097611}}
+{"term": "commonly used", "context": {"chord": 0.17597944, "chord progressions": 0.19889678, "first": 0.25636087, "first inversion": 0.29070534, "first inversion triads": 0.32367364, "inversion": 0.24598687, "inversion triads": 0.30044406, "learn": 0.0230295, "neapolitan": 0.27038829, "neapolitan chord": 0.31133102, "progressions": 0.18612723, "second": 0.29070534, "second inversion": 0.31133102, "second inversion triads": 0.32367364, "triads": 0.17968934}}
+{"term": "commons", "context": {"attribution": 0.32344812, "attribution noncommercial": 0.34213897, "attribution noncommercial noderivatives": 0.35360353, "creative": 0.30205251, "international": 0.29609954, "international license": 0.30205251, "license": 0.29609954, "noderivatives": 0.30205251, "noncommercial": 0.3156122, "noncommercial noderivatives": 0.32344812}}
+{"term": "commons attribution", "context": {"creative": 0.37405998, "international": 0.36728303, "international license": 0.37405998, "license": 0.36728303, "noderivatives": 0.37405998, "noncommercial": 0.38949656, "noncommercial noderivatives": 0.39841709}}
+{"term": "commons attribution noncommercial", "context": {"creative": 0.45023006, "international": 0.44265037, "international license": 0.45023006, "license": 0.44265037, "noderivatives": 0.45023006}}
+{"term": "complete", "context": {}}
+{"term": "complex", "context": {"about": 0.16567705, "about more": 0.45671756, "learn": 0.08650187, "learn about": 0.16988655, "learn about more": 0.47426329, "more": 0.33010142, "signatures": 0.29449745, "time": 0.37782222, "time signatures": 0.40527175}}
+{"term": "complex time", "context": {"about": 0.21561971, "about more": 0.53862455, "learn": 0.1277489, "learn about": 0.22029153, "learn about more": 0.55809728, "more": 0.39810244, "signatures": 0.35858816}}
+{"term": "complex time signatures", "context": {"about": 0.24071145, "about more": 0.5714365, "learn": 0.15074042, "learn about": 0.24549493, "learn about more": 0.59137466, "more": 0.42755574}}
+{"term": "composers", "context": {"arrange": 0.77662672, "chords": 0.41088102, "learn": 0.22663622, "notes": 0.42031386}}
+{"term": "composers arrange", "context": {"chords": 0.64637832, "learn": 0.38312515, "notes": 0.65985618}}
+{"term": "composing", "context": {"minor": 0.56368274, "minor scales": 0.59386188, "scales": 0.57409915}}
+{"term": "composition", "context": {}}
+{"term": "compositional", "context": {}}
+{"term": "compound", "context": {"meter": 0.70750049, "simple": 0.70671285}}
+{"term": "compound meter", "context": {"simple": 1.0}}
+{"term": "configuration", "context": {}}
+{"term": "considered", "context": {"major": 1.0}}
+{"term": "construct", "context": {"different": 0.20926306, "different types": 0.21412391, "learn": 0.03894278, "major": 0.24256654, "major scale": 0.48623543, "minor": 0.23254563, "minor scales": 0.2527901, "scale": 0.26507636, "scales": 0.23953306, "three": 0.2203654, "three different": 0.37716483, "three different types": 0.39526578, "types": 0.14459888}}
+{"term": "construction", "context": {"functions": 0.47449877, "harmonic": 0.29771401, "harmonic functions": 0.4959485, "identification": 0.44426706, "secondary": 0.45075468, "seventh": 0.19924702}}
+{"term": "contain", "context": {"about": 0.12078805, "about measures": 0.35782864, "each": 0.27561059, "learn about": 0.12440542, "learn about measures": 0.37088951, "many": 0.3360027, "many notes": 0.35782864, "many notes each": 0.37088951, "measures": 0.26732607, "note": 0.12842169, "notes": 0.18405733, "notes each": 0.35782864}}
+{"term": "contains", "context": {"begins": 0.70795774, "major": 0.39814891, "melodic": 0.58332948}}
+{"term": "content", "context": {"class": 0.76003425, "row": 0.64988302}}
+{"term": "continuation", "context": {"cadence": 0.37569154, "ends": 0.46975418, "following": 0.32591151, "fragmentation": 0.37001711, "harmonic": 0.22961377, "harmonic rhythm": 0.40167304, "melodic": 0.2941796, "phrase": 0.30732808}}
+{"term": "continuation phrase", "context": {"phrase": 1.0}}
+{"term": "contrasting", "context": {"theme": 1.0}}
+{"term": "cookies", "context": {"agree": 0.19424074, "close": 0.23045889, "com": 0.22539237, "com uses": 0.27213368, "information": 0.23880985, "information close": 0.24827739, "more": 0.14900947, "more information": 0.23880985, "more information close": 0.24827739, "policy": 0.2162311, "privacy": 0.21006188, "privacy policy": 0.2162311, "read": 0.20438676, "site": 0.15708348, "teoria": 0.2025917, "teoria com": 0.24497907, "teoria com uses": 0.28795483, "use": 0.20418505, "uses": 0.24827739, "using": 0.18263921}}
+{"term": "cookies read", "context": {"agree": 0.26523404, "close": 0.30691734, "information": 0.31652842, "information close": 0.32742456, "more": 0.21317759, "more information": 0.31652842, "more information close": 0.32742456, "policy": 0.29054264, "privacy": 0.28344252, "privacy policy": 0.29054264, "site": 0.22246992, "use": 0.2766789}}
+{"term": "correctly", "context": {"intervals": 0.29462273, "learn": 0.0605958, "process": 0.33841486, "spell": 0.33841486, "spell intervals": 0.34931769, "step": 0.34931769, "step process": 0.3616783, "three": 0.22975078, "three step": 0.34931769, "three step process": 0.3616783}}
+{"term": "correctly spell", "context": {"intervals": 0.33923338, "learn": 0.08742506, "process": 0.38635284, "step": 0.39808408, "step process": 0.41138385, "three": 0.26943246, "three step": 0.39808408, "three step process": 0.41138385}}
+{"term": "correctly spell intervals", "context": {"learn": 0.10339642, "process": 0.41025287, "step": 0.42229526, "step process": 0.43594779, "three": 0.29023133, "three step": 0.42229526, "three step process": 0.43594779}}
+{"term": "course", "context": {"key": 1.0}}
+{"term": "create", "context": {}}
+{"term": "creative", "context": {"attribution": 0.28806698, "attribution noncommercial": 0.30544168, "attribution noncommercial noderivatives": 0.31609894, "commons": 0.28078285, "commons attribution": 0.30544168, "commons attribution noncommercial": 0.32870379, "international": 0.26264422, "international license": 0.26817799, "license": 0.26264422, "noderivatives": 0.26817799, "noncommercial": 0.28078285, "noncommercial noderivatives": 0.28806698}}
+{"term": "creative commons", "context": {"attribution": 0.33916752, "attribution noncommercial": 0.35830315, "attribution noncommercial noderivatives": 0.37004053, "international": 0.31116814, "international license": 0.31726277, "license": 0.31116814, "noderivatives": 0.31726277, "noncommercial": 0.33114513, "noncommercial noderivatives": 0.33916752}}
+{"term": "creative commons attribution", "context": {"international": 0.3964463, "international license": 0.40351035, "license": 0.3964463, "noderivatives": 0.40351035, "noncommercial": 0.41960085, "noncommercial noderivatives": 0.42889927}}
+{"term": "cycle", "context": {"song": 1.0}}
+{"term": "degree", "context": {}}
+{"term": "degrees", "context": {"scale": 1.0}}
+{"term": "derived", "context": {"row": 0.70237667, "tone": 0.71180546}}
+{"term": "detail", "context": {"about": 0.27548789, "following": 0.67302836, "into": 0.68639584}}
+{"term": "detail about", "context": {"following": 0.70054409, "into": 0.71360912}}
+{"term": "details", "context": {}}
+{"term": "determine", "context": {"pitch": 1.0}}
+{"term": "diatonic", "context": {"about": 0.15829872, "chords": 0.23711175, "identified": 0.42097015, "learn": 0.06401533, "learn about": 0.16331148, "major": 0.34201052, "minor": 0.32832958, "minor scales": 0.35596813, "scales": 0.33786909, "seventh": 0.26825507, "seventh chords": 0.29470542, "triads": 0.29373909}}
+{"term": "diatonic chords", "context": {}}
+{"term": "diatonic seventh", "context": {"about": 0.23546703, "chords": 0.32248858, "learn": 0.13136386, "learn about": 0.24100188, "major": 0.43831273, "minor": 0.4232069, "minor scales": 0.45372406, "scales": 0.43373997}}
+{"term": "diatonic seventh chords", "context": {"about": 0.25635065, "learn": 0.15188089, "learn about": 0.26190499, "major": 0.45991065, "minor": 0.44475162, "minor scales": 0.47537624, "scales": 0.45532179}}
+{"term": "diatonic triads", "context": {"identified": 0.90770381, "learn": 0.41961148}}
+{"term": "dictation", "context": {"category": 0.28386755, "category using": 0.3666363, "exercises": 0.23886359, "keys": 0.2895166, "major": 0.13733039, "major keys": 0.3666363, "melodic": 0.24589583, "minor": 0.13130404, "minor keys": 0.3666363, "new": 0.31293261, "new exercises": 0.37752182, "notes": 0.09502692, "using": 0.17097427}}
+{"term": "different", "context": {"about": 0.01252566, "about half": 0.1825503, "about half steps": 0.19123586, "about musical": 0.21245013, "about musical phrases": 0.2258949, "accidentals": 0.11663832, "cadences": 0.16775243, "construct": 0.15543351, "half": 0.16555101, "half steps": 0.1747808, "half steps whole": 0.19123586, "just": 0.34457818, "learn about": 0.01525288, "learn about half": 0.19123586, "learn about musical": 0.2258949, "minor": 0.10503189, "minor scales": 0.1200688, "musical": 0.19123586, "musical phrases": 0.20108274, "nonharmonic": 0.20108274, "nonharmonic tones": 0.21245013, "phrases": 0.1730599, "rest": 0.20108274, "same": 0.13298871, "scales": 0.11022192, "steps": 0.14012176, "steps whole": 0.16775243, "steps whole steps": 0.1747808, "three": 0.09598483, "tones": 0.20108274, "types": 0.04747753, "whole": 0.15543351, "whole steps": 0.15543351}}
+{"term": "different types", "context": {"about": 0.01704096, "about half": 0.19659962, "about half steps": 0.20577222, "about musical": 0.22817607, "about musical phrases": 0.24237474, "accidentals": 0.12699167, "cadences": 0.18097196, "construct": 0.16796227, "half": 0.1786471, "half steps": 0.18839444, "half steps whole": 0.20577222, "learn about": 0.0199211, "learn about half": 0.20577222, "learn about musical": 0.24237474, "minor": 0.11473442, "minor scales": 0.13061451, "musical": 0.20577222, "musical phrases": 0.21617126, "nonharmonic": 0.21617126, "nonharmonic tones": 0.22817607, "phrases": 0.18657705, "rest": 0.21617126, "scales": 0.12021547, "steps": 0.15179192, "steps whole": 0.18097196, "steps whole steps": 0.18839444, "three": 0.10518004, "tones": 0.21617126, "whole": 0.16796227, "whole steps": 0.16796227}}
+{"term": "dissonance", "context": {}}
+{"term": "dominant", "context": {"augmented sixth chord": 0.88680478, "chord": 0.46214422}}
+{"term": "dominant chord", "context": {"augmented sixth chord": 0.66757521, "chord": 0.32967661, "sixth chord": 0.66757521}}
+{"term": "dominants", "context": {"category": 0.6662884, "secondary": 0.74569415}}
+{"term": "dots", "context": {"duration": 0.37744529, "learn": 0.12248603, "modify": 0.49969067, "notes": 0.26357618, "ties": 0.49969067, "ties modify": 0.52314271}}
+{"term": "down", "context": {}}
+{"term": "downbeat", "context": {}}
+{"term": "duration", "context": {"about five types": 0.25654201, "affect": 0.24218578, "affect note": 0.25654201, "dots": 0.30863186, "five types": 0.22434176, "flags": 0.22434176, "flags affect": 0.24218578, "flags affect note": 0.25654201, "learn": 0.01586506, "modify": 0.32430013, "note": 0.21160748, "notes": 0.13123254, "rest": 0.29538452, "ties": 0.32430013, "ties modify": 0.34347655, "types": 0.10732153}}
+{"term": "dyads", "context": {}}
+{"term": "each", "context": {"about": 0.04763146, "about measures": 0.20515706, "bar": 0.22385656, "classes": 0.26891151, "contain": 0.18315733, "key": 0.05406948, "learn": 0.0024167, "learn about": 0.05003539, "learn about measures": 0.21383668, "major": 0.06697575, "major key": 0.25021202, "many": 0.1906526, "many notes": 0.20515706, "measures": 0.14501347, "minor": 0.03534661, "minor key": 0.2090977, "names": 0.22385656, "note": 0.15731878, "notes": 0.10272084, "other": 0.23570756, "pitch": 0.26891151, "pitch classes": 0.34032193, "prelude": 0.26891151, "same": 0.15381462, "scale": 0.15731878, "special": 0.14559765, "special names": 0.23570756, "two": 0.10198036}}
+{"term": "each major", "context": {"key": 0.47849473, "minor": 0.44485138, "minor key": 0.75706674}}
+{"term": "each major key", "context": {"key": 0.47849473, "minor": 0.44485138, "minor key": 0.75706674}}
+{"term": "each note", "context": {"learn": 0.15610107, "names": 0.55067765, "scale": 0.41991301, "special": 0.41123061, "special names": 0.57179457}}
+{"term": "each other", "context": {}}
+{"term": "ear", "context": {"exercises": 0.41811134, "music": 0.27165983, "music theory": 0.39771446, "theory": 0.36155263, "training": 0.47368165, "training exercises": 0.48796767}}
+{"term": "ear training", "context": {"exercises": 0.5643173, "music": 0.38295395, "music theory": 0.53905811, "theory": 0.49427584}}
+{"term": "ear training exercises", "context": {"music": 0.47149644, "music theory": 0.64843812, "theory": 0.5976781}}
+{"term": "easy", "context": {}}
+{"term": "eight", "context": {"first": 0.73191961, "measures": 0.68139099}}
+{"term": "eight measures", "context": {"first": 1.0}}
+{"term": "either", "context": {}}
+{"term": "end", "context": {"bar": 1.0}}
+{"term": "ending", "context": {}}
+{"term": "ends", "context": {"continuation": 1.0}}
+{"term": "enhanced", "context": {"animated": 0.39986438, "animated lessons": 0.41381617, "lessons": 0.33088503, "offline": 0.43031763, "offline versions": 0.45051378, "versions": 0.41381617}}
+{"term": "enhanced offline", "context": {"animated": 0.51038812, "animated lessons": 0.52669926, "lessons": 0.42974381, "versions": 0.52669926}}
+{"term": "enhanced offline versions", "context": {"animated": 0.59919589, "animated lessons": 0.61726737, "lessons": 0.50984829}}
+{"term": "entire", "context": {}}
+{"term": "entirely", "context": {}}
+{"term": "espa", "context": {}}
+{"term": "etc", "context": {}}
+{"term": "even", "context": {}}
+{"term": "everett", "context": {}}
+{"term": "example", "context": {"beethoven": 0.27277814, "first": 0.23693505, "following": 0.36626775, "major": 0.20396921, "prime": 0.47964857, "row": 0.35486395, "same": 0.32809212, "there": 0.47964857}}
+{"term": "examples", "context": {}}
+{"term": "exercise", "context": {"more": 0.46035507, "new": 0.71794711, "using": 0.52213518}}
+{"term": "exercises", "context": {"category": 0.25411623, "dictation": 0.24069149, "ear": 0.27142374, "ear training": 0.2958173, "music": 0.13100401, "music theory": 0.21283441, "music theory ear": 0.31312481, "new": 0.2834037, "reading": 0.2958173, "secondary": 0.27665851, "seventh": 0.07372033, "theory": 0.18935937, "theory ear": 0.2958173, "theory ear training": 0.33751837, "training": 0.26214974}}
+{"term": "exhibit", "context": {}}
+{"term": "expresses", "context": {"function": 1.0}}
+{"term": "extended", "context": {}}
+{"term": "fact", "context": {}}
+{"term": "features", "context": {}}
+{"term": "fifths", "context": {"keys": 0.55606944, "major": 0.31823266, "relative": 0.59642906, "use": 0.3935093, "used": 0.28095828}}
+{"term": "figure", "context": {}}
+{"term": "final", "context": {}}
+{"term": "find", "context": {}}
+{"term": "first", "context": {"chord": 0.12944859, "chord progressions": 0.14601141, "commonly": 0.1809658, "commonly used": 0.18527714, "eight": 0.31987809, "eight measures": 0.36618218, "example": 0.22726989, "intervals": 0.08732188, "inversion": 0.19344971, "inversion triads": 0.21940167, "last": 0.2586674, "learn": 0.0189086, "measures": 0.06903231, "neapolitan": 0.19767976, "neapolitan chord": 0.22726989, "phrase": 0.19513963, "progressions": 0.1367826, "row": 0.20018373, "sharp": 0.36618218, "triads": 0.13212981, "type": 0.29279193, "used": 0.12923439}}
+{"term": "first eight", "context": {"measures": 1.0}}
+{"term": "first eight measures", "context": {}}
+{"term": "first inversion", "context": {"chord": 0.26898821, "chord progressions": 0.29786747, "commonly": 0.35881461, "commonly used": 0.36633196, "learn": 0.07624855, "neapolitan": 0.3879574, "neapolitan chord": 0.43955133, "progressions": 0.28177594, "triads": 0.27366324, "used": 0.26861473}}
+{"term": "first inversion triads", "context": {"chord": 0.35788306, "chord progressions": 0.39116582, "commonly": 0.46140614, "commonly used": 0.47006973, "learn": 0.13575457, "progressions": 0.37262065, "used": 0.35745264}}
+{"term": "five", "context": {"about": 0.09795365, "affect": 0.31532366, "affect note": 0.33406134, "affect note duration": 0.34475185, "chords": 0.16317426, "flags": 0.29203371, "flags affect": 0.31532366, "flags affect note": 0.33406134, "learn": 0.01993077, "learn about": 0.10210189, "note": 0.27541299, "note duration": 0.34475185, "notes": 0.17050794, "seventh": 0.18894647, "seventh chords": 0.21083507, "types": 0.15111719}}
+{"term": "five types", "context": {"about": 0.09551909, "affect": 0.30582002, "affect note": 0.32394834, "affect note duration": 0.33429117, "chords": 0.15861866, "duration": 0.28328748, "flags": 0.28328748, "flags affect": 0.30582002, "flags affect note": 0.32394834, "learn": 0.02003359, "learn about": 0.09953243, "note": 0.26720728, "note duration": 0.33429117, "notes": 0.16571385, "seventh": 0.18355274, "seventh chords": 0.2047295}}
+{"term": "flags", "context": {"about": 0.09023313, "about five": 0.30602124, "about five types": 0.30602124, "affect": 0.28889613, "affect note": 0.30602124, "affect note duration": 0.31579171, "duration": 0.26761053, "five": 0.2669011, "five types": 0.26761053, "learn": 0.01892495, "learn about": 0.09402437, "learn about five": 0.31579171, "note": 0.2524202, "note duration": 0.31579171, "notes": 0.15654335, "types": 0.12802063}}
+{"term": "flags affect", "context": {"about": 0.12112622, "about five": 0.35550477, "about five types": 0.35550477, "duration": 0.31378493, "five": 0.31301438, "five types": 0.31378493, "learn": 0.04367474, "learn about": 0.12524408, "learn about five": 0.36611698, "note": 0.29728592, "note duration": 0.36611698, "notes": 0.19314915, "types": 0.16216916}}
+{"term": "flags affect note", "context": {"about": 0.14891073, "about five": 0.39869468, "about five types": 0.39869468, "duration": 0.35423265, "five": 0.35341145, "five types": 0.35423265, "learn": 0.06636847, "learn about": 0.15329925, "learn about five": 0.41000442, "notes": 0.22566764, "types": 0.19265137}}
+{"term": "flat", "context": {"major": 1.0}}
+{"term": "follow", "context": {"chord": 0.18336856, "chord progressions": 0.20378579, "chord progressions tend": 0.34265841, "common": 0.28932246, "common pattern": 0.30395426, "learn": 0.04710435, "pattern": 0.30395426, "progressions": 0.1924093, "progressions tend": 0.32764448, "tend": 0.31037429, "teoriaeng": 0.38472419, "tweet": 0.38472419}}
+{"term": "follow teoriaeng", "context": {"tweet": 1.0}}
+{"term": "followed", "context": {"almost": 0.44657014, "almost always": 0.48919531, "always": 0.45778203, "however": 0.44657014, "last": 0.39022273}}
+{"term": "following", "context": {"begins": 0.31209605, "cadence": 0.31708416, "continuation": 0.28649266, "detail": 0.33992321, "detail about": 0.36201086, "example": 0.28649266, "follows": 0.39976996, "into": 0.28007645, "prelude": 0.33992321, "use": 0.19362674}}
+{"term": "following example", "context": {}}
+{"term": "follows", "context": {"following": 1.0}}
+{"term": "form", "context": {"bar": 0.29955884, "begins": 0.31218083, "last": 0.31218083, "learn": 0.06371294, "main": 0.32655554, "main form": 0.42360101, "notes": 0.15665021, "same": 0.22496024, "scale": 0.22869237, "some": 0.3475449, "special": 0.2162087, "special triads": 0.31218083, "triads": 0.18104684}}
+{"term": "form special", "context": {"learn": 0.26025846, "notes": 0.48266881, "scale": 0.63761906, "triads": 0.54105295}}
+{"term": "form special triads", "context": {"learn": 0.33483916, "notes": 0.57669324, "scale": 0.74518967}}
+{"term": "formed", "context": {}}
+{"term": "forms", "context": {"one": 0.53506541, "piece": 0.57564515, "row": 0.48382087, "two": 0.385039}}
+{"term": "forward", "context": {}}
+{"term": "four", "context": {"about": 0.36910564, "learn": 0.23935621, "learn about": 0.37600402, "note": 0.38366311, "triads": 0.55549384, "types": 0.45751483}}
+{"term": "four types", "context": {"about": 0.46679009, "learn": 0.32352947, "learn about": 0.47440682, "triads": 0.67258744}}
+{"term": "fragmentation", "context": {"continuation": 0.4647554, "harmonic": 0.32498711, "harmonic rhythm": 0.54110001, "melodic": 0.40608421, "rhythm": 0.46977887}}
+{"term": "free", "context": {"lessons": 0.37430438, "online": 0.5226342, "provided": 0.5226342, "provided online": 0.56000287}}
+{"term": "full", "context": {}}
+{"term": "function", "context": {"expresses": 1.0}}
+{"term": "functional", "context": {}}
+{"term": "functions", "context": {"construction": 0.60728108, "harmonic": 0.41971707, "identification": 0.60728108, "seventh": 0.29369536}}
+{"term": "generic", "context": {"intervals": 1.0}}
+{"term": "generic intervals", "context": {}}
+{"term": "get", "context": {}}
+{"term": "give", "context": {"note": 1.0}}
+{"term": "goes", "context": {}}
+{"term": "greater", "context": {}}
+{"term": "guez", "context": {"alvira": 0.47858404, "jos": 0.4718405, "jos rodr": 0.5349142, "rodr": 0.51204556}}
+{"term": "guez alvira", "context": {"jos": 0.5395448, "jos rodr": 0.60755498, "rodr": 0.58289652}}
+{"term": "half", "context": {"about": 0.12979401, "cadence": 0.48901367, "different": 0.23785631, "different types": 0.24304368, "learn": 0.05609506, "learn about": 0.13371236, "steps": 0.3131184, "steps whole": 0.35281691, "steps whole steps": 0.36291496, "types": 0.16884842, "whole": 0.33511765, "whole steps": 0.33511765}}
+{"term": "half cadence", "context": {}}
+{"term": "half steps", "context": {"about": 0.17830563, "accidentals": 0.36474968, "different": 0.31299594, "different types": 0.31946154, "learn": 0.08644627, "learn about": 0.18318951, "steps": 0.40680361, "types": 0.22698357, "whole": 0.43422377, "whole steps": 0.43422377}}
+{"term": "half steps whole", "context": {"about": 0.2395379, "accidentals": 0.45448579, "different": 0.39481986, "different types": 0.40227394, "learn": 0.13363494, "learn about": 0.24516844, "steps": 0.502969, "types": 0.2956578}}
+{"term": "hand", "context": {}}
+{"term": "harmonic", "context": {"combine": 0.2350135, "construction": 0.25326044, "continuation": 0.2350135, "fragmentation": 0.26482463, "functions": 0.27897805, "identification": 0.25326044, "learn": 0.03717976, "melodic": 0.18720367, "minor": 0.16086725, "minor scales": 0.17380088, "minor scales combine": 0.29722499, "natural": 0.22086007, "presentation": 0.2350135, "revised": 0.36690717, "rhythm": 0.23910701, "same": 0.18491363, "scales": 0.16533132, "scales combine": 0.26482463, "seventh": 0.07054352}}
+{"term": "harmonic functions", "context": {"construction": 0.66578071, "identification": 0.66578071, "seventh": 0.3368562}}
+{"term": "harmonic minor", "context": {"combine": 0.51409097, "learn": 0.15511544, "natural": 0.48840914, "scales": 0.38765047, "scales combine": 0.56818421}}
+{"term": "harmonic minor scales", "context": {"combine": 0.6981291, "learn": 0.2606724, "natural": 0.66683256}}
+{"term": "harmonic rhythm", "context": {"continuation": 0.58408442, "fragmentation": 0.62643765, "melodic": 0.51616012}}
+{"term": "harmony", "context": {}}
+{"term": "haydn", "context": {"hob": 0.64138676, "major": 0.31870255, "major hob": 0.6978909}}
+{"term": "help", "context": {"apps": 0.43297903, "please": 0.44958254, "please purchase": 0.4699036, "purchase": 0.44958254, "support": 0.43297903}}
+{"term": "here", "context": {}}
+{"term": "history", "context": {"music": 0.33444197, "revision": 0.71514523, "today": 0.61377184}}
+{"term": "hob", "context": {"haydn": 0.87679677, "major": 0.48086113}}
+{"term": "however", "context": {"begins": 0.71170169, "followed": 0.70248181}}
+{"term": "hybrid", "context": {}}
+{"term": "idea", "context": {"basic": 0.31520437, "melodic": 0.35808967, "more": 0.23122106, "one": 0.42862768, "phrase": 0.37365675, "presentation": 0.41339333, "repeated": 0.47404611}}
+{"term": "identification", "context": {"construction": 0.44426706, "functions": 0.47449877, "harmonic": 0.29771401, "harmonic functions": 0.4959485, "secondary": 0.45075468, "seventh": 0.19924702}}
+{"term": "identified", "context": {"analysis": 0.23030323, "chords": 0.15785152, "diatonic": 0.29368868, "diatonic triads": 0.46311766, "learn": 0.03709127, "numeral": 0.30002522, "numeral analysis": 0.34316708, "roman": 0.27688713, "roman numeral": 0.30988415, "roman numeral analysis": 0.35923276, "seventh": 0.17957858, "seventh chords": 0.19803159, "triads": 0.19735743}}
+{"term": "ii6", "context": {}}
+{"term": "iii", "context": {"major": 0.61827359, "sonata": 0.78596296}}
+{"term": "image", "context": {"click": 1.0}}
+{"term": "immediately", "context": {}}
+{"term": "important", "context": {}}
+{"term": "imslp", "context": {}}
+{"term": "increased", "context": {}}
+{"term": "index", "context": {}}
+{"term": "information", "context": {"close": 0.39059237, "cookies": 0.31573936, "cookies read": 0.36362473, "more": 0.28290507, "policy": 0.37178127, "privacy": 0.36362473, "privacy policy": 0.37178127, "read": 0.35612143}}
+{"term": "information close", "context": {"cookies": 0.34424691, "cookies read": 0.39446488, "more": 0.30981318, "policy": 0.40301875, "privacy": 0.39446488, "privacy policy": 0.40301875, "read": 0.38659609}}
+{"term": "instrumental", "context": {}}
+{"term": "instruments", "context": {"reading": 1.0}}
+{"term": "international", "context": {"attribution": 0.27284224, "attribution noncommercial": 0.28962098, "attribution noncommercial noderivatives": 0.29991269, "commons": 0.26580796, "commons attribution": 0.28962098, "commons attribution noncommercial": 0.3120852, "creative": 0.25363545, "creative commons": 0.27284224, "creative commons attribution": 0.29991269, "license": 0.24829148, "noderivatives": 0.25363545, "noncommercial": 0.26580796, "noncommercial noderivatives": 0.27284224}}
+{"term": "international license", "context": {"attribution": 0.28180481, "attribution noncommercial": 0.29880181, "attribution noncommercial noderivatives": 0.30922739, "commons": 0.27467902, "commons attribution": 0.29880181, "commons attribution noncommercial": 0.32155823, "creative": 0.26234818, "creative commons": 0.28180481, "creative commons attribution": 0.30922739, "noderivatives": 0.26234818, "noncommercial": 0.27467902, "noncommercial noderivatives": 0.28180481}}
+{"term": "interval", "context": {"inversion": 0.68679349, "row": 0.7268526}}
+{"term": "interval inversion", "context": {}}
+{"term": "intervals", "context": {"correctly": 0.22035539, "correctly spell": 0.23580432, "first": 0.09049888, "generic": 0.37977059, "invert": 0.25572145, "learn": 0.01986231, "process": 0.22764983, "same": 0.18111867, "specific": 0.37977059, "spell": 0.22764983, "step": 0.23580432, "step process": 0.24504912, "three": 0.14637737, "three step": 0.23580432, "three step process": 0.24504912, "writing": 0.37977059}}
+{"term": "into", "context": {"about": 0.08727581, "detail": 0.38157802, "detail about": 0.40588948, "following": 0.30827468, "last": 0.35094921, "more": 0.17389172, "note": 0.18213893, "pac": 0.44745018, "tension": 0.44745018}}
+{"term": "introduction", "context": {"chords": 1.0}}
+{"term": "inversion", "context": {"chord": 0.14800897, "chord progressions": 0.16811085, "commonly": 0.2105341, "commonly used": 0.21576668, "first": 0.23478503, "interval": 0.41905683, "learn": 0.01384937, "neapolitan": 0.23081942, "neapolitan chord": 0.26673222, "progressions": 0.15691007, "second": 0.24864046, "seventh": 0.13601934, "seventh chord": 0.43532655, "triad": 0.40551263, "triads": 0.1512631, "used": 0.147749}}
+{"term": "inversion triads", "context": {"chord": 0.28747705, "chord progressions": 0.31699462, "commonly": 0.37928886, "commonly used": 0.38697236, "first": 0.39100844, "learn": 0.09047732, "progressions": 0.30054742, "second": 0.43524418, "used": 0.28709532}}
+{"term": "invert", "context": {"chords": 0.36610072, "intervals": 0.5536261, "learn": 0.17468418, "seventh": 0.40054017, "seventh chords": 0.42978996, "triads": 0.42872136}}
+{"term": "invert intervals", "context": {"learn": 1.0}}
+{"term": "invert seventh", "context": {"chords": 0.84251634, "learn": 0.53867079}}
+{"term": "invert seventh chords", "context": {"learn": 1.0}}
+{"term": "invert triads", "context": {"learn": 1.0}}
+{"term": "inverted", "context": {"transposed": 1.0}}
+{"term": "island", "context": {"caribbean": 0.44644987, "made": 0.43199198, "puerto": 0.44644987, "puerto rico": 0.46414489, "rico": 0.44644987}}
+{"term": "itself", "context": {}}
+{"term": "jazz", "context": {"chords": 0.26118048, "chords used": 0.37956063, "music": 0.30643767, "popular": 0.37956063, "popular music": 0.38695609, "seventh": 0.27484149, "seventh chords": 0.29864688, "seventh chords used": 0.38695609, "used": 0.29248989}}
+{"term": "jos", "context": {"alvira": 0.35116365, "guez": 0.38095236, "guez alvira": 0.40399616, "rodr": 0.37817965, "rodr guez": 0.4318765, "rodr guez alvira": 0.48868122}}
+{"term": "jos rodr", "context": {"alvira": 0.53965712, "guez": 0.57963767, "guez alvira": 0.61056561}}
+{"term": "jos rodr guez", "context": {"alvira": 1.0}}
+{"term": "just", "context": {"different": 1.0}}
+{"term": "keep", "context": {}}
+{"term": "key", "context": {"about": 0.04196088, "accidentals": 0.12752028, "calculating": 0.20625808, "calculation": 0.24826346, "course": 0.31484042, "each": 0.05040976, "each major": 0.24826346, "each major key": 0.24826346, "learn about": 0.0442021, "major": 0.07862971, "major key": 0.23082965, "mathematically": 0.18882427, "mathematically calculating": 0.21730694, "method": 0.17530155, "minor": 0.05625587, "minor key": 0.19249818, "ordering": 0.16952567, "reading": 0.23082965, "relative": 0.21730694, "scales": 0.12224731, "signature": 0.24019971, "signature calculation": 0.31484042, "signatures": 0.11693227, "special": 0.13329617, "special ordering": 0.17530155, "without": 0.27283504}}
+{"term": "key signature", "context": {"calculation": 1.0}}
+{"term": "key signature calculation", "context": {}}
+{"term": "key signatures", "context": {"about": 0.11626542, "accidentals": 0.25681625, "calculating": 0.38616105, "learn": 0.04701724, "learn about": 0.11994713, "mathematically": 0.35752204, "mathematically calculating": 0.40431133, "method": 0.3353079, "ordering": 0.32581968, "scales": 0.24815419, "special": 0.26630447, "special ordering": 0.3353079}}
+{"term": "keys", "context": {"dictation": 0.5043968, "fifths": 0.61990358, "major": 0.40506816, "minor": 0.37315664, "notes": 0.24078482}}
+{"term": "kind", "context": {"other": 1.0}}
+{"term": "label", "context": {}}
+{"term": "labeled", "context": {}}
+{"term": "lang", "context": {"analysis": 0.33668249, "analysis auld": 0.54087564, "auld": 0.49015775, "syne": 0.45675073, "watch": 0.38108082}}
+{"term": "lang syne", "context": {"analysis": 0.38453052, "analysis auld": 0.603344, "auld": 0.54899469, "watch": 0.43210778}}
+{"term": "last", "context": {"beat": 0.5745326, "first": 0.30237821, "followed": 0.49553536, "form": 0.3521432, "into": 0.45707722}}
+{"term": "last beat", "context": {}}
+{"term": "learn", "context": {"about five": 0.04005647, "about five types": 0.04005647, "about half": 0.05442816, "about half steps": 0.06286359, "about key": 0.08346689, "about key signatures": 0.09652445, "about measures": 0.06286359, "about more": 0.07242688, "about more complex": 0.11250562, "about musical": 0.08346689, "about musical phrases": 0.09652445, "about root": 0.06286359, "about root motion": 0.07242688, "about three": 0.03382486, "about three additional": 0.04005647, "additional": 0.01322155, "additional types": 0.01784369, "arrange": 0.11250562, "basic": 0.07473735, "basic time": 0.13310892, "basic time signatures": 0.16214765, "bass": 0.04207402, "bass clefs": 0.05257351, "build": 0.11250562, "calculating": 0.08346689, "calculating key": 0.11250562, "calculating key signatures": 0.13310892, "chord progressions tend": 0.09652445, "chords used": 0.00887972, "circular": 0.03382486, "circular chord": 0.04688242, "circular chord progressions": 0.05442816, "classified": 0.07242688, "clefs": 0.04357787, "combine": 0.06286359, "common": 0.05013836, "common pattern": 0.06286359, "commonly": 0.01322155, "commonly used": 0.01784369, "complex": 0.05442816, "complex time": 0.07242688, "complex time signatures": 0.08346689, "composers": 0.11250562, "composers arrange": 0.13310892, "construct": 0.02809234, "correctly": 0.04688242, "correctly spell": 0.06286359, "correctly spell intervals": 0.07242688, "diatonic": 0.03382486, "diatonic seventh": 0.06286359, "diatonic seventh chords": 0.07242688, "diatonic triads": 0.16214765, "dots": 0.08346689, "duration": 0.01322155, "each": 0.00266274, "each note": 0.09652445, "first": 0.02027167, "first inversion": 0.04688242, "first inversion triads": 0.07242688, "five": 0.01272592, "five types": 0.01322155, "flags": 0.01322155, "flags affect": 0.02809234, "flags affect note": 0.04005647, "follow": 0.0409665, "form": 0.06591163, "form special": 0.11250562, "form special triads": 0.13310892, "four": 0.09190231, "four types": 0.11250562, "half": 0.03791845, "half steps": 0.04688242, "half steps whole": 0.06286359, "harmonic": 0.04198107, "harmonic minor": 0.09652445, "harmonic minor scales": 0.13310892, "identified": 0.02809234, "intervals": 0.02054659, "inversion": 0.0122337, "inversion triads": 0.05442816, "invert": 0.08346689, "invert intervals": 0.21178968, "invert seventh": 0.16214765, "invert seventh chords": 0.21178968, "invert triads": 0.21178968, "key signatures": 0.03382486, "major scale": 0.16214765, "many": 0.04688242, "many notes": 0.06286359, "many notes each": 0.07242688, "mathematically": 0.06286359, "mathematically calculating": 0.09652445, "mathematically calculating key": 0.13310892, "measured": 0.08346689, "method": 0.04688242, "minor scales combine": 0.13310892, "modify": 0.09652445, "more complex": 0.08346689, "more complex time": 0.11250562, "motion": 0.03382486, "musical": 0.06286359, "musical phrases": 0.07242688, "names": 0.08346689, "natural": 0.04688242, "neapolitan": 0.03114038, "neapolitan chord": 0.06286359, "nonharmonic": 0.07242688, "nonharmonic tones": 0.08346689, "note": 0.00260912, "notes each": 0.06286359, "notes form": 0.09652445, "notes form special": 0.13310892, "numeral": 0.03862405, "numeral analysis": 0.07129901, "ordering": 0.04005647, "phrases": 0.04521109, "progressions tend": 0.08346689, "rest": 0.07242688, "roman": 0.02109963, "roman numeral": 0.04609105, "roman numeral analysis": 0.08346689, "root": 0.04688242, "root motion": 0.05442816, "scale": 0.00260912, "scales combine": 0.09652445, "second": 0.04688242, "second inversion": 0.06286359, "second inversion triads": 0.07242688, "seventh chords used": 0.01322155, "special names": 0.09652445, "special ordering": 0.04688242, "special triads": 0.09652445, "specifically": 0.09652445, "specifically measured": 0.11250562, "spell": 0.05442816, "spell intervals": 0.06286359, "staff": 0.02278485, "staff treble": 0.05442816, "steps": 0.01322155, "steps whole": 0.04005647, "steps whole steps": 0.04688242, "tend": 0.06090132, "three additional": 0.02809234, "three additional types": 0.03382486, "three different": 0.08346689, "three different types": 0.09652445, "three step": 0.06286359, "three step process": 0.07242688, "ties": 0.09652445, "ties modify": 0.11250562, "time": 0.02278485, "time signatures": 0.04005647, "tones": 0.07242688, "treble": 0.04198107, "two": 0.05690188, "two notes": 0.09652445, "whole": 0.02809234, "whole steps": 0.02809234}}
+{"term": "learn about", "context": {"accidentals": 0.05139964, "additional": 0.07873743, "additional types": 0.08427776, "affect": 0.09656231, "affect note": 0.11090314, "affect note duration": 0.11908508, "bass": 0.11332148, "bass clefs": 0.12590672, "cadences": 0.11090314, "chord": 0.01253477, "chord progressions": 0.03381898, "chords used": 0.07353308, "circular": 0.10343361, "circular chord": 0.11908508, "circular chord progressions": 0.1281298, "clefs": 0.11512408, "complex": 0.1281298, "complex time": 0.14970399, "complex time signatures": 0.16293711, "contain": 0.10918618, "diatonic": 0.10343361, "diatonic seventh": 0.13824093, "diatonic seventh chords": 0.14970399, "different": 0.01775635, "different types": 0.02195941, "each": 0.06608109, "five": 0.07814334, "five types": 0.07873743, "flags": 0.07873743, "flags affect": 0.09656231, "flags affect note": 0.11090314, "four": 0.17304825, "four types": 0.19774443, "half": 0.1083404, "half steps": 0.11908508, "half steps whole": 0.13824093, "key": 0.0626153, "key signatures": 0.10343361, "ledger": 0.11908508, "ledger lines": 0.1281298, "major": 0.04655309, "many": 0.11908508, "many notes": 0.13824093, "many notes each": 0.14970399, "measures": 0.05881007, "minor": 0.03788825, "minor scales": 0.05539317, "more": 0.05420908, "more complex": 0.16293711, "more complex time": 0.19774443, "motion": 0.10343361, "musical": 0.13824093, "musical phrases": 0.14970399, "nonharmonic": 0.14970399, "nonharmonic tones": 0.16293711, "notes each": 0.13824093, "ordering": 0.11090314, "phrases": 0.11708173, "progressions": 0.02195941, "rest": 0.14970399, "root": 0.11908508, "root motion": 0.1281298, "seventh chords": 0.01659232, "seventh chords used": 0.07873743, "signatures": 0.02735628, "special": 0.05958158, "special ordering": 0.11908508, "staff": 0.09020049, "staff treble": 0.1281298, "steps": 0.07873743, "steps whole": 0.11090314, "steps whole steps": 0.11908508, "three": 0.02735628, "three additional": 0.09656231, "three additional types": 0.10343361, "time": 0.09020049, "time signatures": 0.11090314, "tones": 0.14970399, "treble": 0.11321007, "triads": 0.0159803, "used": 0.01225951, "whole": 0.09656231, "whole steps": 0.09656231}}
+{"term": "learn about five", "context": {"affect": 0.33604417, "affect note": 0.35311679, "affect note duration": 0.36285732, "flags": 0.31482381, "flags affect": 0.33604417, "flags affect note": 0.35311679, "note": 0.29968004, "note duration": 0.36285732, "notes": 0.20409705, "types": 0.17566175}}
+{"term": "learn about half", "context": {"different": 0.28846279, "different types": 0.29390888, "steps": 0.36747857, "steps whole": 0.40915705, "steps whole steps": 0.41975874, "types": 0.21601313, "whole": 0.39057504, "whole steps": 0.39057504}}
+{"term": "learn about key", "context": {"accidentals": 0.41343843, "ordering": 0.49637786, "signatures": 0.3799254, "special": 0.4248429, "special ordering": 0.50778232}}
+{"term": "learn about measures", "context": {"contain": 0.3824393, "each": 0.33179646, "many": 0.39406922, "many notes": 0.41657484, "many notes each": 0.43004244, "notes": 0.23739216, "notes each": 0.41657484}}
+{"term": "learn about more", "context": {"complex": 0.42449806, "complex time": 0.45010157, "complex time signatures": 0.4658062, "signatures": 0.30490348, "time": 0.37948485, "time signatures": 0.40405405}}
+{"term": "learn about musical", "context": {"cadences": 0.53596281, "different": 0.39577551, "different types": 0.40210118, "phrases": 0.54526168, "types": 0.31162469}}
+{"term": "learn about root", "context": {"chord": 0.29366059, "chord progressions": 0.32097072, "circular": 0.41029444, "circular chord": 0.4303771, "circular chord progressions": 0.44198253, "motion": 0.41029444, "progressions": 0.3057535}}
+{"term": "learn about three", "context": {"additional": 0.34839154, "additional types": 0.35592355, "chords": 0.21431596, "chords used": 0.3413163, "popular": 0.3413163, "popular music": 0.34839154, "seventh": 0.24113141, "seventh chords": 0.26390605, "seventh chords used": 0.34839154, "types": 0.18947465, "used": 0.25801564}}
+{"term": "least", "context": {"two": 1.0}}
+{"term": "ledger", "context": {"about": 0.12645674, "bass": 0.32624136, "bass clefs": 0.3399717, "clefs": 0.32820797, "learn about": 0.12992045, "lines": 0.35342819, "staff": 0.30101662, "staff clefs": 0.44528907, "staff treble": 0.34239706, "treble": 0.3261198}}
+{"term": "ledger lines", "context": {"about": 0.1414705, "bass": 0.34879675, "bass clefs": 0.3630454, "clefs": 0.3508376, "learn about": 0.14506497, "staff": 0.32261981, "staff clefs": 0.47233838, "staff treble": 0.36556232, "treble": 0.34867061}}
+{"term": "lessons", "context": {"animated": 0.21606495, "enhanced": 0.22557639, "enhanced offline": 0.25059449, "enhanced offline versions": 0.26834511, "free": 0.25059449, "musictheory": 0.26834511, "musictheory net": 0.33613193, "net": 0.29336321, "offline": 0.23682603, "offline versions": 0.25059449, "online": 0.26834511, "provided": 0.26834511, "provided online": 0.29336321, "theory": 0.18417968, "versions": 0.22557639}}
+{"term": "level", "context": {}}
+{"term": "license", "context": {"attribution": 0.27284224, "attribution noncommercial": 0.28962098, "attribution noncommercial noderivatives": 0.29991269, "commons": 0.26580796, "commons attribution": 0.28962098, "commons attribution noncommercial": 0.3120852, "creative": 0.25363545, "creative commons": 0.27284224, "creative commons attribution": 0.29991269, "international": 0.24829148, "noderivatives": 0.25363545, "noncommercial": 0.26580796, "noncommercial noderivatives": 0.27284224}}
+{"term": "like", "context": {"presentation": 1.0}}
+{"term": "likewise", "context": {}}
+{"term": "line", "context": {"bar": 0.62477819, "order": 0.78080229}}
+{"term": "lines", "context": {"bass": 0.335454, "bass clefs": 0.34872213, "clefs": 0.33735441, "ledger": 0.34153034, "staff": 0.31107843, "staff clefs": 0.45049408, "staff treble": 0.35106584, "treble": 0.33533654}}
+{"term": "listen", "context": {}}
+{"term": "lower", "context": {}}
+{"term": "made", "context": {"caribbean": 0.40267617, "caribbean island": 0.41917037, "island": 0.40267617, "puerto": 0.40267617, "puerto rico": 0.41917037, "rico": 0.40267617}}
+{"term": "main", "context": {"all": 0.59616356, "form": 0.34053302, "other": 0.47997429, "section": 0.54612357}}
+{"term": "main form", "context": {"form": 1.0}}
+{"term": "major", "context": {"about": 0.02370022, "appears": 0.23489772, "augmented": 0.16987685, "augmented sixth": 0.20238728, "augmented sixth chord": 0.16987685, "beethoven": 0.063067, "chord": 0.00098363, "chords": 0.05097261, "considered": 0.23489772, "construct": 0.11459481, "contains": 0.1833699, "diatonic": 0.11834903, "diatonic seventh": 0.13736641, "diatonic seventh chords": 0.14362939, "dictation": 0.10788301, "each": 0.04832788, "example": 0.13736641, "fifths": 0.15996589, "flat": 0.23489772, "haydn": 0.1833699, "hob": 0.20238728, "iii": 0.20238728, "key": 0.06085615, "keys": 0.1826483, "learn about": 0.02543483, "measures": 0.02626668, "minor": 0.10067822, "minor key": 0.16013801, "minor scales": 0.09210157, "piano": 0.20238728, "piano sonata": 0.23489772, "prelude": 0.1833699, "relative": 0.15941083, "relative minor": 0.23489772, "scale": 0.10284761, "scales": 0.0858386, "seventh": 0.06174942, "seventh chords": 0.07090227, "simple": 0.11866276, "sixth": 0.14442437, "sixth chord": 0.16987685, "sonata": 0.09063574, "triad": 0.14710525, "without": 0.20238728}}
+{"term": "major hob", "context": {"haydn": 1.0}}
+{"term": "major key", "context": {"each": 0.43013313, "key": 0.42562188, "minor": 0.39343587, "minor key": 0.69212695}}
+{"term": "major keys", "context": {"dictation": 0.86228516, "notes": 0.50642305}}
+{"term": "major scale", "context": {"construct": 0.90770381, "learn": 0.41961148}}
+{"term": "make", "context": {}}
+{"term": "many", "context": {"about": 0.15055638, "about measures": 0.42078319, "contain": 0.38304382, "each": 0.32705442, "learn": 0.07299286, "learn about": 0.15468019, "learn about measures": 0.43567261, "measures": 0.31761005, "notes": 0.22268351, "notes each": 0.42078319}}
+{"term": "many notes", "context": {"about": 0.18587096, "about measures": 0.47216763, "contain": 0.43218398, "each": 0.372865, "learn": 0.10369489, "learn about": 0.19024001, "learn about measures": 0.4879425, "measures": 0.36285899}}
+{"term": "many notes each", "context": {"about": 0.20873527, "about measures": 0.50509752, "contain": 0.46370813, "learn": 0.12367005, "learn about": 0.21325792, "learn about measures": 0.52142699, "measures": 0.39194581}}
+{"term": "mark", "context": {}}
+{"term": "material", "context": {}}
+{"term": "mathematically", "context": {"calculating": 0.40839046, "calculating key": 0.44703866, "calculating key signatures": 0.47446, "key": 0.29699842, "key signatures": 0.34232092, "learn": 0.08366636, "method": 0.35969948, "signatures": 0.25784866}}
+{"term": "mathematically calculating", "context": {"key": 0.46581571, "key signatures": 0.52758293, "learn": 0.1750787, "method": 0.55126709, "signatures": 0.41246093}}
+{"term": "mathematically calculating key", "context": {"learn": 0.29517777, "method": 0.7551016, "signatures": 0.58539871}}
+{"term": "measure", "context": {"phrase": 1.0}}
+{"term": "measure phrase", "context": {}}
+{"term": "measured", "context": {"learn": 0.12687064, "notes": 0.27301136, "specifically": 0.517578, "staff": 0.40549294, "two": 0.45735123, "two notes": 0.517578}}
+{"term": "measures", "context": {"about": 0.04559134, "analysis": 0.14039644, "beethoven": 0.21044451, "contain": 0.19226586, "each": 0.15694258, "eight": 0.31359787, "first": 0.07269558, "first eight": 0.36235914, "learn about": 0.04819302, "major": 0.03939648, "many": 0.2003777, "many notes": 0.21607532, "many notes each": 0.22546894, "moonlight": 0.23631308, "moonlight sonata": 0.2648366, "notes": 0.09938154, "notes each": 0.21607532, "signature": 0.26080207, "sonata": 0.23068227, "time": 0.17670767, "time signature": 0.36235914, "watch": 0.17185419}}
+{"term": "melodic", "context": {"basic": 0.17329308, "basic idea": 0.27656391, "contains": 0.29118865, "continuation": 0.24132676, "dictation": 0.20937052, "fragmentation": 0.26522008, "harmonic": 0.15004186, "harmonic rhythm": 0.29118865, "idea": 0.24811502, "melodies": 0.34703821, "new": 0.23083735, "phrase": 0.21379387, "presentation": 0.24132676, "rhythm": 0.24460767, "skills": 0.31032743, "two": 0.18332068}}
+{"term": "melodic dictation", "context": {"new": 1.0}}
+{"term": "melodies", "context": {"melodic": 1.0}}
+{"term": "melody", "context": {"phrase": 0.58455912, "same": 0.59837799, "simple": 0.54793652}}
+{"term": "members", "context": {}}
+{"term": "merlot", "context": {"award": 0.2904799, "classic": 0.30754251, "classic award": 0.33159091, "music": 0.12799865, "peer": 0.25728872, "peer reviewed": 0.2904799, "peer reviewed web": 0.33159091, "reviewed": 0.27724511, "reviewed web": 0.30754251, "reviewed web site": 0.33159091, "site": 0.15695431, "web": 0.20919192, "web site": 0.2904799}}
+{"term": "merlot classic", "context": {"award": 0.85926491, "music": 0.51153085}}
+{"term": "merlot classic award", "context": {"music": 1.0}}
+{"term": "meter", "context": {"compound": 0.49335699, "odd": 0.54989148, "rhythm": 0.5082275, "simple": 0.44263196}}
+{"term": "method", "context": {"calculating": 0.34299178, "calculating key": 0.37723436, "calculating key signatures": 0.40152986, "key": 0.24429765, "key signatures": 0.2844537, "learn": 0.05528394, "mathematically": 0.31869628, "mathematically calculating": 0.35838931, "mathematically calculating key": 0.40152986, "signatures": 0.20961068}}
+{"term": "minor", "context": {"about": 0.02965012, "chords": 0.0722857, "combine": 0.20734718, "composing": 0.27926552, "construct": 0.1717478, "diatonic": 0.17761685, "diatonic seventh": 0.20734718, "diatonic seventh chords": 0.21713824, "dictation": 0.16125507, "different": 0.10443645, "different types": 0.10802646, "each": 0.03987281, "each major": 0.27926552, "each major key": 0.27926552, "harmonic": 0.18596731, "key": 0.06806668, "keys": 0.26304354, "learn about": 0.03236187, "major": 0.15739266, "major key": 0.25817152, "natural": 0.1909854, "relative": 0.24180973, "scales": 0.12679252, "scales combine": 0.24180973, "seventh": 0.08913334, "seventh chords": 0.10344221, "three": 0.11263614, "three different": 0.22844119, "three different types": 0.24180973, "types": 0.05667838}}
+{"term": "minor key", "context": {"each": 0.23329048, "each major": 0.47006207, "each major key": 0.47006207, "key": 0.23036262, "major": 0.24760649, "major key": 0.44919902, "relative": 0.43301639}}
+{"term": "minor keys", "context": {"dictation": 0.86228516, "notes": 0.50642305}}
+{"term": "minor scales", "context": {"about": 0.05631131, "chords": 0.11014023, "combine": 0.28066009, "composing": 0.37145952, "construct": 0.23571462, "diatonic": 0.24312451, "diatonic seventh": 0.28066009, "diatonic seventh chords": 0.29302165, "different": 0.15073168, "different types": 0.15526419, "harmonic": 0.25366726, "learn about": 0.059735, "major": 0.18178557, "natural": 0.26000277, "seventh": 0.13141097, "seventh chords": 0.14947642, "three": 0.16108407, "three different": 0.30729201, "three different types": 0.32417027, "types": 0.09043544}}
+{"term": "minor scales combine", "context": {"harmonic": 0.67624246, "learn": 0.26821153, "natural": 0.68611858}}
+{"term": "mixes", "context": {}}
+{"term": "model", "context": {}}
+{"term": "modify", "context": {"dots": 0.56717135, "duration": 0.45016677, "learn": 0.16077656, "notes": 0.32092021, "ties": 0.58892076}}
+{"term": "moonlight", "context": {"analysis": 0.32639509, "beethoven": 0.42768344, "measures": 0.34170481, "sonata": 0.44622947, "sonata measures": 0.50633351, "watch": 0.37188248}}
+{"term": "moonlight sonata", "context": {"analysis": 0.44834885, "beethoven": 0.57187339, "measures": 0.46701957, "watch": 0.50382224}}
+{"term": "moonlight sonata measures", "context": {"analysis": 0.51178756, "beethoven": 0.64239406, "watch": 0.57044138}}
+{"term": "more", "context": {"about": 0.04690234, "chords": 0.07880996, "close": 0.1943617, "complex": 0.1943617, "complex time": 0.21120421, "complex time signatures": 0.22153502, "cookies": 0.14084759, "cookies read": 0.17508193, "exercise": 0.2654102, "idea": 0.21120421, "information": 0.20225525, "information close": 0.21120421, "into": 0.1943617, "learn about": 0.04231986, "once": 0.29516144, "one": 0.21617075, "original": 0.34161454, "policy": 0.18091322, "privacy": 0.17508193, "privacy policy": 0.18091322, "read": 0.16971765, "row": 0.17508193, "seventh": 0.09420859, "seventh chords": 0.10728681, "signatures": 0.11568999, "time": 0.16475111, "time signatures": 0.18091322, "use": 0.1787855}}
+{"term": "more complex", "context": {"about": 0.27150355, "learn": 0.17002331, "learn about": 0.27689894, "signatures": 0.43661494, "time": 0.54341379, "time signatures": 0.57859634}}
+{"term": "more complex time", "context": {"about": 0.4582859, "learn": 0.31763526, "learn about": 0.46576387, "signatures": 0.68712873}}
+{"term": "more information", "context": {"close": 0.38179826, "cookies": 0.30863055, "cookies read": 0.35543779, "policy": 0.36341069, "privacy": 0.35543779, "privacy policy": 0.36341069, "read": 0.34810343, "use": 0.34784275}}
+{"term": "more information close", "context": {"cookies": 0.33543088, "cookies read": 0.3843628, "policy": 0.3926976, "privacy": 0.3843628, "privacy policy": 0.3926976, "read": 0.37669552, "use": 0.376423}}
+{"term": "more seventh", "context": {"chords": 1.0}}
+{"term": "more seventh chords", "context": {}}
+{"term": "most", "context": {}}
+{"term": "mostly", "context": {}}
+{"term": "motion", "context": {"about": 0.12318656, "about root": 0.3788049, "chord": 0.22435149, "chord progressions": 0.25050311, "circular": 0.33603764, "circular chord": 0.35526838, "circular chord progressions": 0.3663815, "learn": 0.04981612, "learn about": 0.12708744, "learn about root": 0.3928894, "progressions": 0.23593142, "root": 0.35526838}}
+{"term": "move", "context": {"new": 1.0}}
+{"term": "mozart", "context": {}}
+{"term": "multiple", "context": {}}
+{"term": "music", "context": {"about three additional": 0.11556986, "additional": 0.09694608, "additional types": 0.1001539, "award": 0.16585053, "chords": 0.04508119, "chords used": 0.09393279, "classic": 0.18014949, "classic award": 0.20030275, "ear": 0.14569727, "ear training": 0.16585053, "ear training exercises": 0.18014949, "exercises": 0.10823175, "history": 0.18014949, "jazz": 0.12485842, "merlot": 0.1072666, "merlot classic": 0.20030275, "merlot classic award": 0.23475498, "music theory": 0.07713919, "open": 0.16448869, "open music": 0.13572312, "open music theory": 0.16187208, "pop": 0.12554401, "pop rock": 0.13803535, "popular": 0.09393279, "reference": 0.18014949, "rock": 0.12554401, "seventh": 0.05126484, "seventh chords": 0.06096438, "seventh chords used": 0.09694608, "teor": 0.11788209, "teoria": 0.08585494, "theory": 0.13648198, "theory ear": 0.16585053, "theory ear training": 0.20030275, "theory reference": 0.23475498, "theory tutorials": 0.23475498, "theory web": 0.16585053, "three additional": 0.1072666, "three additional types": 0.11124504, "today": 0.18014949, "tone": 0.11556986, "tone music": 0.14569727, "training": 0.13803535, "training exercises": 0.14569727, "tutorials": 0.18014949, "types": 0.02926464, "used": 0.06369255, "web": 0.09772883}}
+{"term": "music history", "context": {"today": 1.0}}
+{"term": "music theory", "context": {"ear": 0.24730616, "ear training": 0.27067208, "ear training exercises": 0.28725046, "exercises": 0.20386821, "music": 0.08943605, "open": 0.26909315, "pop": 0.22394024, "pop rock": 0.23842285, "reference": 0.28725046, "rock": 0.22394024, "teor": 0.21505693, "teoria": 0.17792428, "tone": 0.2123761, "tone music": 0.24730616, "training": 0.23842285, "training exercises": 0.24730616, "tutorials": 0.28725046, "web": 0.19169101}}
+{"term": "music theory ear", "context": {"exercises": 0.5304228, "training": 0.59153154, "training exercises": 0.60724138}}
+{"term": "music theory reference", "context": {}}
+{"term": "music theory tutorials", "context": {}}
+{"term": "music theory web", "context": {"teor": 0.74737302, "teoria": 0.66440467}}
+{"term": "musical", "context": {"about": 0.22050409, "cadences": 0.51551539, "different": 0.36344726, "different types": 0.37030902, "learn": 0.12301624, "learn about": 0.22568722, "phrases": 0.52560235, "types": 0.27216467}}
+{"term": "musical phrases", "context": {"about": 0.26671453, "cadences": 0.59563507, "different": 0.4260879, "different types": 0.43373837, "learn": 0.15802122, "learn about": 0.27249342, "types": 0.32431309}}
+{"term": "musictheory", "context": {"lessons": 0.41614936, "net": 0.60895091, "net lessons": 0.67527661}}
+{"term": "musictheory net", "context": {"lessons": 1.0}}
+{"term": "musictheory net lessons", "context": {}}
+{"term": "musopen", "context": {}}
+{"term": "must", "context": {"because": 1.0}}
+{"term": "named", "context": {}}
+{"term": "names", "context": {"each": 0.40906445, "each note": 0.5647339, "learn": 0.13842967, "note": 0.40897551, "scale": 0.40897551, "special": 0.40007148}}
+{"term": "natural", "context": {"combine": 0.33116315, "harmonic": 0.30557513, "harmonic minor": 0.37240891, "harmonic minor scales": 0.41723705, "learn": 0.05744655, "minor": 0.22857671, "minor scales": 0.24647128, "minor scales combine": 0.41723705, "scales": 0.23475306, "scales combine": 0.37240891}}
+{"term": "navigation", "context": {"teor": 0.65748743, "toggle": 0.75346551}}
+{"term": "navigation teor", "context": {"toggle": 1.0}}
+{"term": "neapolitan", "context": {"build": 0.38935744, "building": 0.41573155, "chord": 0.20122343, "chords": 0.16660127, "commonly": 0.26226482, "commonly used": 0.26818158, "first": 0.2712896, "first inversion": 0.30535379, "inversion": 0.26100028, "learn": 0.03986252, "sixth": 0.33960692, "used": 0.19127023, "using": 0.27955447}}
+{"term": "neapolitan chord", "context": {"build": 0.49977937, "commonly": 0.35205079, "commonly used": 0.35892825, "first": 0.36254092, "first inversion": 0.40213609, "inversion": 0.35058092, "learn": 0.09353715, "used": 0.26952885}}
+{"term": "neapolitan chords", "context": {"building": 0.79363445, "using": 0.6083949}}
+{"term": "nearly", "context": {}}
+{"term": "need", "context": {}}
+{"term": "neighbor", "context": {"thus": 1.0}}
+{"term": "net", "context": {"lessons": 0.59851225, "musictheory": 0.80111365}}
+{"term": "net lessons", "context": {"musictheory": 1.0}}
+{"term": "new", "context": {"dictation": 0.32040106, "exercise": 0.37755652, "exercises": 0.28796378, "melodic": 0.27757786, "melodic dictation": 0.44357198, "move": 0.44357198, "section": 0.40119993, "using": 0.20086823}}
+{"term": "new exercises", "context": {"category": 0.71925927, "dictation": 0.69474175}}
+{"term": "noderivatives", "context": {"attribution": 0.28806698, "attribution noncommercial": 0.30544168, "commons": 0.28078285, "commons attribution": 0.30544168, "commons attribution noncommercial": 0.32870379, "creative": 0.26817799, "creative commons": 0.28806698, "creative commons attribution": 0.31609894, "international": 0.26264422, "international license": 0.26817799, "license": 0.26264422, "noncommercial": 0.28078285}}
+{"term": "non", "context": {}}
+{"term": "noncommercial", "context": {"attribution": 0.32344812, "commons": 0.3156122, "commons attribution": 0.34213897, "creative": 0.30205251, "creative commons": 0.32344812, "creative commons attribution": 0.35360353, "international": 0.29609954, "international license": 0.30205251, "license": 0.29609954, "noderivatives": 0.30205251}}
+{"term": "noncommercial noderivatives", "context": {"attribution": 0.33916752, "commons": 0.33114513, "commons attribution": 0.35830315, "creative": 0.31726277, "creative commons": 0.33916752, "creative commons attribution": 0.37004053, "international": 0.31116814, "international license": 0.31726277, "license": 0.31116814}}
+{"term": "nonharmonic", "context": {"about": 0.25556908, "different": 0.40828256, "different types": 0.41561334, "learn": 0.15141783, "learn about": 0.26110648, "tones": 0.63841928, "types": 0.31076071}}
+{"term": "nonharmonic tones", "context": {"about": 0.3382024, "different": 0.52355365, "different types": 0.53245116, "learn": 0.21179205, "learn about": 0.34492325, "types": 0.40518953}}
+{"term": "note", "context": {"about five": 0.22105318, "about five types": 0.22105318, "affect": 0.20803682, "bar": 0.26828149, "contain": 0.10230153, "duration": 0.19185818, "each": 0.18858011, "five": 0.19131896, "five types": 0.19185818, "flags": 0.19185818, "flags affect": 0.20803682, "four": 0.16026554, "give": 0.40789008, "into": 0.23668885, "learn": 0.00283858, "learn about five": 0.22847947, "names": 0.26828149, "notes": 0.11564821, "scale": 0.18031239, "special": 0.17447149, "special names": 0.28248745, "two": 0.12218687, "types": 0.08575944}}
+{"term": "note duration", "context": {"about five": 0.35737533, "about five types": 0.35737533, "affect": 0.34009682, "five": 0.31790476, "five types": 0.31862055, "flags": 0.31862055, "flags affect": 0.34009682, "learn about five": 0.36723333, "notes": 0.20655843, "types": 0.17778021}}
+{"term": "notes", "context": {"about five": 0.11386592, "about five types": 0.11386592, "about measures": 0.132933, "across": 0.25743732, "affect": 0.10386374, "affect note": 0.11386592, "affect note duration": 0.11957252, "arrange": 0.17443444, "category": 0.132933, "category using": 0.21593588, "chords": 0.02264633, "composers": 0.17443444, "composers arrange": 0.19165909, "contain": 0.1126684, "dictation": 0.09529573, "dots": 0.15015765, "duration": 0.09143156, "each": 0.09461918, "five": 0.0910172, "five types": 0.09143156, "flags": 0.09143156, "flags affect": 0.10386374, "flags affect note": 0.11386592, "form": 0.13548121, "form special": 0.17443444, "form special triads": 0.19165909, "keys": 0.13859803, "learn about five": 0.11957252, "learn about measures": 0.14092805, "major keys": 0.21593588, "many": 0.11957252, "measured": 0.15015765, "measures": 0.0845851, "minor keys": 0.21593588, "modify": 0.16107396, "note": 0.08886775, "note duration": 0.11957252, "scale": 0.08255941, "simple": 0.08596558, "sixteenth": 0.25743732, "special": 0.07807108, "special triads": 0.16107396, "specifically": 0.16107396, "specifically measured": 0.17443444, "staff": 0.0994266, "ties": 0.16107396, "ties modify": 0.17443444, "triads": 0.05471296, "two": 0.12794893, "types": 0.00990192, "using": 0.01972037}}
+{"term": "notes each", "context": {"about": 0.18055811, "about measures": 0.45867141, "contain": 0.41983064, "learn": 0.10073092, "learn about": 0.18480228, "learn about measures": 0.47399538, "many": 0.43306362, "measures": 0.3524872}}
+{"term": "notes form", "context": {"learn": 0.1722858, "scale": 0.46345005, "special": 0.45386745, "special triads": 0.63107886, "triads": 0.38894148}}
+{"term": "notes form special", "context": {"learn": 0.32260904, "scale": 0.71797135, "triads": 0.61679862}}
+{"term": "notice", "context": {}}
+{"term": "numeral", "context": {"analysis": 0.25963491, "analysis seventh": 0.42032366, "analysis seventh chords": 0.44811164, "analysis triads": 0.44811164, "chords": 0.17544881, "identified": 0.30647423, "learn": 0.05209283, "roman": 0.30722012, "seventh": 0.19764288, "seventh chords": 0.21649254, "triads": 0.21580389}}
+{"term": "numeral analysis", "context": {"chords": 0.31120206, "identified": 0.49695167, "learn": 0.13632513, "roman": 0.49800909, "seventh": 0.34266573, "seventh chords": 0.36938815, "triads": 0.36841188}}
+{"term": "numeral analysis seventh", "context": {"chords": 0.59366753, "roman": 0.80471042}}
+{"term": "numeral analysis triads", "context": {"roman": 1.0}}
+{"term": "occurs", "context": {"because": 1.0}}
+{"term": "odd", "context": {"meter": 1.0}}
+{"term": "odd meter", "context": {}}
+{"term": "offline", "context": {"animated": 0.45172972, "animated lessons": 0.46686649, "enhanced": 0.46686649, "lessons": 0.37689163, "versions": 0.46686649}}
+{"term": "offline versions", "context": {"animated": 0.51038812, "animated lessons": 0.52669926, "enhanced": 0.52669926, "lessons": 0.42974381}}
+{"term": "often", "context": {}}
+{"term": "once", "context": {"appear": 0.88271987, "more": 0.4698996}}
+{"term": "one", "context": {"forms": 0.48149533, "idea": 0.43940443, "more": 0.24260847, "other": 0.46471182, "presentation": 0.42936101, "two": 0.34046905}}
+{"term": "online", "context": {"free": 0.60946173, "lessons": 0.46740753, "provided": 0.64038004}}
+{"term": "only", "context": {"there": 1.0}}
+{"term": "open", "context": {"music": 0.26264954, "music theory": 0.37060022, "pop": 0.36069922, "pop rock": 0.38064495, "rock": 0.36069922, "theory": 0.33963194, "tone": 0.34477287, "tone music": 0.39287921}}
+{"term": "open music", "context": {"music": 0.21346674, "pop": 0.39592967, "pop rock": 0.41557619, "rock": 0.39592967, "theory": 0.37517842, "tone": 0.38024222, "tone music": 0.42762692}}
+{"term": "open music theory", "context": {"music": 0.24813758, "pop": 0.42597324, "pop rock": 0.44512152, "rock": 0.42597324, "tone": 0.41068363, "tone music": 0.45686665}}
+{"term": "opening", "context": {"same": 1.0}}
+{"term": "order", "context": {"line": 1.0}}
+{"term": "ordering", "context": {"about": 0.1303539, "about key": 0.41197287, "about key signatures": 0.43091153, "accidentals": 0.27700978, "key": 0.29058101, "key signatures": 0.33997217, "learn": 0.05809782, "learn about": 0.13419553, "learn about key": 0.43091153, "signatures": 0.24791671, "special": 0.28691013}}
+{"term": "original", "context": {"more": 1.0}}
+{"term": "other", "context": {"between": 0.50238381, "each": 0.24761679, "kind": 0.54971519, "main": 0.45399374, "one": 0.42189966}}
+{"term": "out", "context": {}}
+{"term": "over", "context": {}}
+{"term": "own", "context": {}}
+{"term": "pac", "context": {"into": 1.0}}
+{"term": "page", "context": {}}
+{"term": "part", "context": {}}
+{"term": "pattern", "context": {"chord": 0.24904838, "chord progressions": 0.27343085, "chord progressions tend": 0.43927404, "common": 0.37557967, "follow": 0.36298547, "progressions": 0.25984493, "progressions tend": 0.42134425, "tend": 0.39035867}}
+{"term": "patterns", "context": {}}
+{"term": "peer", "context": {"merlot": 0.32571646, "reviewed": 0.39746079, "reviewed web": 0.435816, "reviewed web site": 0.46626024, "site": 0.24517781, "web": 0.31130837, "web site": 0.41421546}}
+{"term": "peer reviewed", "context": {"merlot": 0.49553847, "site": 0.38700924, "web": 0.47612296, "web site": 0.6147946}}
+{"term": "peer reviewed web", "context": {"merlot": 0.77777067, "site": 0.62854816}}
+{"term": "period", "context": {}}
+{"term": "phrase", "context": {"basic": 0.2038694, "basic idea": 0.28619576, "beginning": 0.32129136, "continuation": 0.25110017, "continuation phrase": 0.35638695, "first": 0.14790357, "idea": 0.25786116, "measure": 0.35638695, "melodic": 0.21293502, "melody": 0.29424957, "presentation": 0.25110017, "same": 0.2141765, "structure": 0.35638695}}
+{"term": "phrases", "context": {"about": 0.14560447, "about musical": 0.44310819, "cadences": 0.3765944, "different": 0.25752707, "different types": 0.26289975, "learn": 0.06927278, "learn about": 0.1496628, "learn about musical": 0.46311509, "musical": 0.41153965, "two": 0.24400904, "types": 0.18605402}}
+{"term": "piano", "context": {"major": 0.61827359, "sonata": 0.78596296}}
+{"term": "piano sonata", "context": {"major": 1.0}}
+{"term": "piece", "context": {"forms": 0.4998054, "row": 0.42007873, "row forms": 0.55010732, "type": 0.52068258}}
+{"term": "pitch", "context": {"classes": 0.6173969, "determine": 0.70828806, "each": 0.3422705}}
+{"term": "pitch classes", "context": {"each": 1.0}}
+{"term": "place", "context": {}}
+{"term": "please", "context": {"apps": 0.45978945, "help": 0.47742106, "purchase": 0.47742106, "site": 0.34831823, "support": 0.45978945}}
+{"term": "please purchase", "context": {"apps": 0.52234597, "help": 0.5414785, "site": 0.40138561, "support": 0.52234597}}
+{"term": "policy", "context": {"close": 0.31844804, "cookies": 0.25237057, "cookies read": 0.294642, "information": 0.32819472, "information close": 0.3392446, "more": 0.22338568, "more information": 0.32819472, "more information close": 0.3392446, "privacy": 0.294642, "read": 0.28801837, "use": 0.28778295}}
+{"term": "pop", "context": {"music": 0.1659728, "music theory": 0.25534979, "open": 0.29863833, "open music": 0.33279944, "open music theory": 0.36736912, "rock": 0.34598555, "rock songs": 0.49036561, "songs": 0.39927194, "theory": 0.22970983}}
+{"term": "pop rock", "context": {"music": 0.21666006, "music theory": 0.32277422, "open": 0.37416917, "open music": 0.41472747, "open music theory": 0.45577083, "songs": 0.49364792, "theory": 0.2923328}}
+{"term": "pop rock songs", "context": {}}
+{"term": "popular", "context": {"about three": 0.28896056, "about three additional": 0.29782124, "additional": 0.25966488, "additional types": 0.26623706, "chords": 0.14267499, "chords used": 0.25349126, "jazz": 0.31685163, "learn about three": 0.29782124, "music": 0.19244928, "seventh": 0.16607326, "seventh chords": 0.18594565, "seventh chords used": 0.25966488, "three": 0.19871432, "three additional": 0.28080953, "three additional types": 0.28896056, "types": 0.12099929, "used": 0.18080588}}
+{"term": "popular music", "context": {"about three": 0.29358804, "about three additional": 0.3024023, "additional": 0.26444583, "additional types": 0.27098359, "chords": 0.14806882, "chords used": 0.25830455, "jazz": 0.32133299, "learn about three": 0.3024023, "seventh": 0.17134451, "seventh chords": 0.1911128, "seventh chords used": 0.26444583, "three": 0.20381457, "three additional": 0.28547971, "three additional types": 0.29358804, "types": 0.12650668, "used": 0.18599996}}
+{"term": "possible", "context": {}}
+{"term": "practice", "context": {}}
+{"term": "prelude", "context": {"each": 0.48981549, "following": 0.73879658, "major": 0.46288272}}
+{"term": "preparation", "context": {}}
+{"term": "present", "context": {}}
+{"term": "presentation", "context": {"basic": 0.26962498, "basic idea": 0.40120719, "harmonic": 0.23999951, "idea": 0.36495913, "like": 0.49100179, "melodic": 0.30748573, "one": 0.36975933, "phrase": 0.32122894}}
+{"term": "previous", "context": {}}
+{"term": "primary", "context": {}}
+{"term": "prime", "context": {"example": 0.74873762, "same": 0.66286648}}
+{"term": "privacy", "context": {"agree": 0.26507248, "close": 0.30673039, "cookies": 0.24161196, "cookies read": 0.28326987, "information": 0.31633562, "information close": 0.32722512, "more": 0.21304774, "more information": 0.31633562, "more information close": 0.32722512, "policy": 0.29036566, "read": 0.27674237, "use": 0.27651037}}
+{"term": "privacy policy", "context": {"agree": 0.27764372, "close": 0.3201397, "cookies": 0.25371122, "cookies read": 0.29620721, "information": 0.32993817, "information close": 0.34104675, "more": 0.22457236, "more information": 0.32993817, "more information close": 0.34104675, "read": 0.28954839, "use": 0.28931172}}
+{"term": "process", "context": {"correctly": 0.33193246, "correctly spell": 0.35219255, "correctly spell intervals": 0.36431639, "intervals": 0.29854528, "spell": 0.34149856, "spell intervals": 0.35219255, "step": 0.35219255, "three": 0.23491596, "three step": 0.35219255}}
+{"term": "progress", "context": {}}
+{"term": "progression", "context": {}}
+{"term": "progressions", "context": {"about": 0.01595795, "about root": 0.19269469, "about root motion": 0.20243283, "chord": 0.08590426, "circle": 0.34434368, "circular": 0.16312503, "circular chord": 0.17642133, "common": 0.1797368, "common chord": 0.34434368, "common pattern": 0.19269469, "commonly": 0.14214502, "commonly used": 0.14685167, "first": 0.14932404, "first inversion": 0.17642133, "first inversion triads": 0.20243283, "follow": 0.17039724, "inversion": 0.14113911, "inversion triads": 0.18410503, "learn about": 0.01865505, "learn about root": 0.20243283, "motion": 0.16312503, "pattern": 0.19269469, "root": 0.17642133, "root motion": 0.18410503, "second": 0.17642133, "second inversion": 0.19269469, "second inversion triads": 0.20243283, "tend": 0.19069654, "triads": 0.08883132, "used": 0.08567042}}
+{"term": "progressions tend", "context": {"chord": 0.3178535, "common": 0.4628686, "common pattern": 0.48289459, "follow": 0.44843462, "learn": 0.13135383, "pattern": 0.48289459}}
+{"term": "properly", "context": {}}
+{"term": "provided", "context": {"free": 0.60946173, "lessons": 0.46740753, "online": 0.64038004}}
+{"term": "provided online", "context": {"free": 0.78755726, "lessons": 0.61624149}}
+{"term": "published", "context": {}}
+{"term": "puerto", "context": {"caribbean": 0.44644987, "caribbean island": 0.46414489, "island": 0.44644987, "made": 0.43199198, "rico": 0.44644987}}
+{"term": "puerto rico", "context": {"caribbean": 0.49897985, "caribbean island": 0.51800291, "island": 0.49897985, "made": 0.48343687}}
+{"term": "purchase", "context": {"apps": 0.45978945, "help": 0.47742106, "please": 0.47742106, "site": 0.34831823, "support": 0.45978945}}
+{"term": "quartet", "context": {"string": 1.0}}
+{"term": "read", "context": {"agree": 0.25729797, "close": 0.29875496, "cookies": 0.23395061, "information": 0.30831386, "information close": 0.31915084, "more": 0.20552416, "more information": 0.30831386, "more information close": 0.31915084, "policy": 0.28246916, "privacy": 0.27540759, "privacy policy": 0.28246916, "site": 0.21476604, "use": 0.26868069}}
+{"term": "reading", "context": {"exercises": 0.38714052, "instruments": 0.64213724, "key": 0.29990166, "skills": 0.58978046}}
+{"term": "reading skills", "context": {}}
+{"term": "recording", "context": {}}
+{"term": "reference", "context": {"music": 0.47149644, "music theory": 0.64843812, "theory": 0.5976781}}
+{"term": "related", "context": {}}
+{"term": "relative", "context": {"fifths": 0.60454751, "key": 0.33914107, "major": 0.32144509, "minor": 0.3118989, "minor key": 0.56471034}}
+{"term": "relative minor", "context": {"major": 1.0}}
+{"term": "remaining", "context": {}}
+{"term": "remains", "context": {}}
+{"term": "repeated", "context": {"basic": 0.49218478, "basic idea": 0.64052832, "idea": 0.58947232}}
+{"term": "repeats", "context": {}}
+{"term": "repetition", "context": {"basic": 0.52622649, "varied": 0.85034445}}
+{"term": "resembles", "context": {"strongly": 1.0}}
+{"term": "rest", "context": {"about": 0.27602439, "different": 0.44096079, "different types": 0.44887831, "duration": 0.55583395, "learn": 0.16353706, "learn about": 0.28200499, "types": 0.33563346}}
+{"term": "rest duration", "context": {}}
+{"term": "return", "context": {}}
+{"term": "reviewed", "context": {"merlot": 0.4317902, "peer": 0.48897225, "site": 0.3327083, "web": 0.41406479, "web site": 0.54066523}}
+{"term": "reviewed web", "context": {"merlot": 0.58904211, "peer": 0.65936425, "site": 0.46719181}}
+{"term": "reviewed web site", "context": {"merlot": 0.66909296, "peer": 0.74317872}}
+{"term": "revised", "context": {"harmonic": 1.0}}
+{"term": "revised harmonic", "context": {}}
+{"term": "revision", "context": {"history": 1.0}}
+{"term": "revision history", "context": {}}
+{"term": "rhythm", "context": {"fragmentation": 0.56872978, "harmonic": 0.35523239, "melodic": 0.45341122, "meter": 0.58717515}}
+{"term": "rhythmically", "context": {}}
+{"term": "ric", "context": {"chopin": 1.0}}
+{"term": "ric chopin", "context": {}}
+{"term": "rico", "context": {"caribbean": 0.44644987, "caribbean island": 0.46414489, "island": 0.44644987, "made": 0.43199198, "puerto": 0.44644987}}
+{"term": "right", "context": {}}
+{"term": "rock", "context": {"common": 0.26880145, "music": 0.18343223, "music theory": 0.28221119, "open": 0.33005344, "open music": 0.36780812, "open music theory": 0.40601434, "pop": 0.38238134, "songs": 0.44127315, "theory": 0.25387405}}
+{"term": "rock songs", "context": {"pop": 1.0}}
+{"term": "rodr", "context": {"alvira": 0.4752456, "guez": 0.51214878, "guez alvira": 0.54069615, "jos": 0.46850071}}
+{"term": "rodr guez", "context": {"alvira": 0.71152207, "jos": 0.70266375}}
+{"term": "rodr guez alvira", "context": {"jos": 1.0}}
+{"term": "roman", "context": {"analysis": 0.19295309, "analysis seventh": 0.32433217, "analysis seventh chords": 0.34705162, "analysis triads": 0.34705162, "chords": 0.12412256, "identified": 0.23124891, "learn": 0.02326675, "numeral": 0.25118308, "numeral analysis": 0.28721404, "numeral analysis seventh": 0.37907288, "numeral analysis triads": 0.43381358, "seventh": 0.14226843, "seventh chords": 0.1576799, "triads": 0.15711686}}
+{"term": "roman numeral", "context": {"analysis": 0.27500658, "analysis seventh": 0.43885352, "analysis seventh chords": 0.46718765, "analysis triads": 0.46718765, "chords": 0.18916588, "identified": 0.32276648, "learn": 0.06338545, "seventh": 0.21179615, "seventh chords": 0.23101628, "triads": 0.2303141}}
+{"term": "roman numeral analysis", "context": {"chords": 0.36289682, "identified": 0.56443504, "learn": 0.17315545, "seventh": 0.39703488, "seventh chords": 0.42602869, "triads": 0.42496944}}
+{"term": "root", "context": {"about": 0.16073807, "chord": 0.27491701, "chord progressions": 0.3044328, "circular": 0.40097062, "circular chord": 0.42267523, "circular chord progressions": 0.43521795, "learn": 0.07792915, "learn about": 0.16514076, "motion": 0.40097062, "progressions": 0.28798659}}
+{"term": "root motion", "context": {"about": 0.18223888, "chord": 0.30232051, "chord progressions": 0.33336219, "circular": 0.43489071, "circular chord": 0.45771738, "circular chord progressions": 0.47090853, "learn": 0.09514899, "learn about": 0.18686918, "progressions": 0.31606575}}
+{"term": "row", "context": {"class": 0.31053264, "content": 0.34771708, "derived": 0.34771708, "example": 0.27334821, "first": 0.16075724, "forms": 0.31053264, "interval": 0.29344894, "more": 0.14014829, "piece": 0.31053264, "row forms": 0.34771708, "set": 0.32596558, "two": 0.18819516}}
+{"term": "row forms", "context": {"piece": 0.76003425, "row": 0.64988302}}
+{"term": "rows", "context": {"tone": 1.0}}
+{"term": "same", "context": {"basic": 0.1610062, "because": 0.25798201, "beginning": 0.29107124, "belong": 0.32416046, "called": 0.32416046, "class": 0.25798201, "different": 0.08609156, "each": 0.1129644, "example": 0.22489279, "form": 0.15512336, "harmonic": 0.13917229, "intervals": 0.124885, "melody": 0.28398601, "opening": 0.32416046, "phrase": 0.20193229, "prime": 0.29107124, "though": 0.32416046}}
+{"term": "same basic", "context": {}}
+{"term": "same melody", "context": {}}
+{"term": "scale", "context": {"construct": 0.19618445, "degrees": 0.38465158, "each": 0.17783624, "each note": 0.26639344, "form": 0.24272741, "form special": 0.28278956, "form special triads": 0.30392784, "learn": 0.00267686, "major": 0.16112158, "names": 0.25299683, "note": 0.17003955, "notes": 0.10131778, "notes form": 0.26639344, "notes form special": 0.30392784, "special": 0.16453142, "special names": 0.26639344, "special triads": 0.26639344, "triads": 0.13495331}}
+{"term": "scale degrees", "context": {}}
+{"term": "scales", "context": {"chords": 0.09195377, "combine": 0.25231536, "composing": 0.33770564, "construct": 0.21004739, "diatonic": 0.21701586, "diatonic seventh": 0.25231536, "diatonic seventh chords": 0.2639405, "different": 0.13012709, "different types": 0.13438959, "harmonic": 0.22693055, "harmonic minor": 0.29323353, "key": 0.17562036, "key signatures": 0.21701586, "major": 0.15933103, "minor": 0.15054366, "natural": 0.23288864, "seventh": 0.11195735, "seventh chords": 0.12894661, "signatures": 0.13986277, "three": 0.13986277, "three different": 0.27736075, "three different types": 0.29323353, "types": 0.07342284}}
+{"term": "scales combine", "context": {"harmonic": 0.49033748, "harmonic minor": 0.57977751, "learn": 0.15828043, "minor": 0.38729466, "natural": 0.4983747}}
+{"term": "score", "context": {}}
+{"term": "search", "context": {"com": 0.43149916, "teoria": 0.40330636, "teoria com": 0.45571792, "write": 0.66593815}}
+{"term": "search teoria", "context": {"com": 1.0}}
+{"term": "search teoria com", "context": {}}
+{"term": "search write", "context": {}}
+{"term": "second", "context": {"chord": 0.2737924, "chord progressions": 0.30318745, "commonly": 0.36522312, "commonly used": 0.37287473, "inversion": 0.3635878, "inversion triads": 0.4334376, "learn": 0.07761036, "progressions": 0.28680851, "triads": 0.27855092, "used": 0.27341225}}
+{"term": "second inversion", "context": {"chord": 0.33493384, "chord progressions": 0.36772473, "commonly": 0.436927, "commonly used": 0.44546255, "learn": 0.1160881, "progressions": 0.34945363, "triads": 0.34024209, "used": 0.33450978}}
+{"term": "second inversion triads", "context": {"chord": 0.35788306, "chord progressions": 0.39116582, "commonly": 0.46140614, "commonly used": 0.47006973, "learn": 0.13575457, "progressions": 0.37262065, "used": 0.35745264}}
+{"term": "secondary", "context": {"category": 0.42788985, "construction": 0.44926889, "dominants": 0.54446122, "exercises": 0.3417414, "identification": 0.44926889}}
+{"term": "secondary dominants", "context": {"category": 1.0}}
+{"term": "section", "context": {"main": 0.75534892, "new": 0.65532283}}
+{"term": "see", "context": {}}
+{"term": "set", "context": {"because": 0.59772043, "classes": 0.62168651, "row": 0.50619777}}
+{"term": "seventh", "context": {"about three": 0.15579375, "about three additional": 0.16264311, "additional": 0.13314799, "additional types": 0.13822833, "analysis": 0.1122992, "chord": 0.08912774, "chord inversion": 0.35140068, "chords": 0.05198567, "chords used": 0.12837574, "construction": 0.21035692, "diatonic": 0.15579375, "exercises": 0.09645833, "five": 0.13260322, "five types": 0.13314799, "functions": 0.24227433, "harmonic": 0.08754957, "harmonic functions": 0.26492009, "identification": 0.21035692, "identified": 0.14949295, "inversion": 0.1320622, "invert": 0.21035692, "jazz": 0.17735373, "learn about three": 0.16264311, "major": 0.10363578, "minor": 0.09569034, "minor scales": 0.1117419, "more": 0.11065612, "music": 0.08118988, "numeral": 0.1610687, "numeral analysis": 0.19698281, "popular": 0.12837574, "popular music": 0.13314799, "roman": 0.14180704, "roman numeral": 0.16927592, "roman numeral analysis": 0.21035692, "scales": 0.10123058, "three": 0.0860328, "three additional": 0.14949295, "three additional types": 0.15579375, "types": 0.02595856, "used": 0.07218946}}
+{"term": "seventh chord", "context": {"inversion": 1.0}}
+{"term": "seventh chord inversion", "context": {}}
+{"term": "seventh chords", "context": {"about": 0.01442525, "about three": 0.2006714, "about three additional": 0.20870195, "additional": 0.17412032, "additional types": 0.18007678, "analysis": 0.13880554, "diatonic": 0.2006714, "five": 0.17348161, "five types": 0.17412032, "identified": 0.193284, "invert": 0.26464413, "jazz": 0.22594945, "learn about": 0.01783855, "learn about three": 0.20870195, "major": 0.13951865, "minor": 0.130203, "minor scales": 0.1490227, "more": 0.14774967, "music": 0.11320191, "numeral": 0.20685603, "numeral analysis": 0.24896361, "popular": 0.16852508, "popular music": 0.17412032, "roman": 0.18427264, "roman numeral": 0.2164786, "roman numeral analysis": 0.26464413, "scales": 0.13669867, "three": 0.11887999, "three additional": 0.193284, "three additional types": 0.2006714, "types": 0.0484458, "used": 0.10264933}}
+{"term": "seventh chords used", "context": {"about": 0.09228401, "about three": 0.30385423, "about three additional": 0.3129767, "additional": 0.27369297, "additional types": 0.28045934, "jazz": 0.33256936, "learn": 0.01935509, "learn about": 0.09616142, "learn about three": 0.3129767, "music": 0.20449142, "popular": 0.26733694, "popular music": 0.27369297, "three": 0.21094156, "three additional": 0.29546237, "three additional types": 0.30385423, "types": 0.13093037}}
+{"term": "several", "context": {}}
+{"term": "share", "context": {}}
+{"term": "sharp", "context": {"first": 1.0}}
+{"term": "sign", "context": {}}
+{"term": "signature", "context": {"calculation": 0.63741917, "key": 0.45007933, "measures": 0.42097622, "time": 0.46249802}}
+{"term": "signature calculation", "context": {"key": 1.0}}
+{"term": "signatures", "context": {"about": 0.01980024, "about key": 0.21037093, "about more": 0.19953538, "about more complex": 0.23887186, "accidentals": 0.11904182, "basic": 0.20180306, "basic time": 0.25909358, "calculating": 0.21037093, "calculating key": 0.23887186, "classified": 0.19953538, "complex": 0.18187001, "complex time": 0.19953538, "key": 0.13563143, "learn about": 0.02239986, "learn about key": 0.22318666, "learn about more": 0.21037093, "mathematically": 0.1901492, "mathematically calculating": 0.22318666, "mathematically calculating key": 0.25909358, "method": 0.17446401, "more": 0.12134225, "more complex": 0.21037093, "more complex time": 0.23887186, "ordering": 0.16776448, "scales": 0.11292563, "special": 0.12574136, "special ordering": 0.17446401, "time": 0.15081273}}
+{"term": "simple", "context": {"bass": 0.22790065, "compound": 0.48122282, "compound meter": 0.53642829, "major": 0.20149943, "melody": 0.43385757, "meter": 0.43222656, "notes": 0.11435194}}
+{"term": "simplest", "context": {}}
+{"term": "simply", "context": {}}
+{"term": "since", "context": {}}
+{"term": "single", "context": {}}
+{"term": "site", "context": {"agree": 0.14929346, "apps": 0.20394182, "com": 0.17549766, "com uses": 0.21481563, "com uses cookies": 0.22812411, "cookies": 0.13213585, "cookies read": 0.16260193, "merlot": 0.15782812, "peer": 0.19474814, "peer reviewed": 0.22812411, "peer reviewed web": 0.26946399, "please": 0.21481563, "please purchase": 0.22812411, "purchase": 0.21481563, "read": 0.15782812, "reviewed": 0.21481563, "reviewed web": 0.24528171, "support": 0.20394182, "teoria": 0.15631814, "teoria com": 0.19197365, "teoria com uses": 0.22812411, "use": 0.15765844, "uses": 0.19474814, "uses cookies": 0.20394182, "using": 0.13953446, "web": 0.14638357}}
+{"term": "sixteenth", "context": {"notes": 1.0}}
+{"term": "sixteenth notes", "context": {}}
+{"term": "sixth", "context": {"augmented": 0.5071174, "beat": 0.56305516, "chord": 0.21651815, "major": 0.24849792, "neapolitan": 0.29894496, "tone": 0.42548007, "used": 0.21625939}}
+{"term": "sixth chord", "context": {"augmented": 0.62127134, "chord": 0.29355792, "dominant chord": 0.6474527, "major": 0.32962202}}
+{"term": "skills", "context": {"melodic": 0.63172744, "reading": 0.77519058}}
+{"term": "small", "context": {}}
+{"term": "sol", "context": {}}
+{"term": "some", "context": {"combination": 0.69907501, "form": 0.40993247, "songs": 0.58587499}}
+{"term": "sometimes", "context": {}}
+{"term": "sonata", "context": {"analysis": 0.23114752, "analysis moonlight": 0.47238079, "beethoven": 0.3226194, "iii": 0.41938611, "major": 0.14774369, "measures": 0.25070985, "moonlight": 0.33539154, "piano": 0.41938611, "watch": 0.2653364}}
+{"term": "sonata measures", "context": {"analysis": 0.4157107, "beethoven": 0.53024311, "moonlight": 0.57253963, "watch": 0.46714583}}
+{"term": "song", "context": {"cycle": 1.0}}
+{"term": "songs", "context": {"pop": 0.47252261, "pop rock": 0.49206618, "rock": 0.47252261, "some": 0.55795666}}
+{"term": "sound", "context": {}}
+{"term": "special", "context": {"about": 0.0575464, "about key": 0.29498695, "about key signatures": 0.31095464, "accidentals": 0.18119593, "each": 0.19617401, "each note": 0.31095464, "form": 0.27351916, "key": 0.1926382, "key signatures": 0.23428122, "learn about": 0.06078539, "learn about key": 0.31095464, "names": 0.29498695, "note": 0.19610843, "notes": 0.11419752, "notes form": 0.31095464, "ordering": 0.24190166, "scale": 0.19610843, "signatures": 0.15666678, "triads": 0.14506096}}
+{"term": "special names", "context": {"each": 0.44762707, "each note": 0.60940688, "learn": 0.16636931, "note": 0.44753464, "scale": 0.44753464}}
+{"term": "special ordering", "context": {"about": 0.14217575, "about key": 0.42765293, "about key signatures": 0.44685105, "accidentals": 0.29084083, "key": 0.30459798, "key signatures": 0.35466581, "learn": 0.06892975, "learn about": 0.14607001, "learn about key": 0.44685105, "signatures": 0.26134919}}
+{"term": "special triads", "context": {"form": 0.55130073, "learn": 0.1647727, "notes": 0.32889676, "notes form": 0.60355854, "scale": 0.44323975}}
+{"term": "specific", "context": {"intervals": 1.0}}
+{"term": "specific intervals", "context": {}}
+{"term": "specifically", "context": {"learn": 0.1553706, "measured": 0.54810076, "notes": 0.31012957, "two": 0.50534039, "two notes": 0.56911886}}
+{"term": "specifically measured", "context": {"learn": 0.20485764, "notes": 0.37992384, "two": 0.60074991, "two notes": 0.67289729}}
+{"term": "spell", "context": {"correctly": 0.3519647, "intervals": 0.31656259, "learn": 0.07316542, "process": 0.36210811, "step": 0.37344749, "step process": 0.38630301, "three": 0.24909322, "three step": 0.37344749, "three step process": 0.38630301}}
+{"term": "spell intervals", "context": {"correctly": 0.37103153, "learn": 0.08630221, "process": 0.38139069, "step": 0.39297125, "step process": 0.40610021, "three": 0.26597198, "three step": 0.39297125, "three step process": 0.40610021}}
+{"term": "staff", "context": {"about": 0.09284266, "bass": 0.28820561, "bass clefs": 0.30163208, "clefs": 0.2901287, "learn": 0.02913664, "learn about": 0.09622971, "ledger": 0.29435447, "ledger lines": 0.30400376, "lines": 0.31479074, "measured": 0.34113768, "notes": 0.15208355, "treble": 0.28808675, "two": 0.30716708, "two notes": 0.35783533}}
+{"term": "staff clefs", "context": {"ledger": 0.56425355, "ledger lines": 0.57675751, "lines": 0.59073574}}
+{"term": "staff treble", "context": {"about": 0.15574561, "bass": 0.38399216, "bass clefs": 0.39967858, "clefs": 0.38623894, "learn": 0.08131656, "learn about": 0.15970278, "ledger": 0.391176, "ledger lines": 0.40244946, "lines": 0.41505211}}
+{"term": "starting", "context": {}}
+{"term": "step", "context": {"correctly": 0.356163, "correctly spell": 0.37722352, "correctly spell intervals": 0.38982635, "intervals": 0.32145674, "process": 0.36610703, "spell": 0.36610703, "spell intervals": 0.37722352, "three": 0.25531355}}
+{"term": "step process", "context": {"correctly": 0.38266756, "correctly spell": 0.40452202, "correctly spell intervals": 0.41759996, "intervals": 0.34665295, "spell": 0.39298646, "spell intervals": 0.40452202, "three": 0.27801629}}
+{"term": "steps", "context": {"about": 0.08724658, "about half": 0.31578286, "about half steps": 0.32745744, "accidentals": 0.22718817, "different": 0.18834273, "different types": 0.1931957, "half": 0.29293349, "half steps": 0.30533959, "half steps whole": 0.32745744, "learn": 0.01829857, "learn about": 0.09091233, "learn about half": 0.32745744, "steps whole": 0.2958925, "types": 0.12378338, "whole": 0.2793342, "whole steps": 0.2793342}}
+{"term": "steps whole", "context": {"about": 0.14989639, "about half": 0.42530337, "accidentals": 0.31853873, "different": 0.27172644, "different types": 0.27757471, "half": 0.39776781, "learn": 0.06680777, "learn about": 0.15431395, "learn about half": 0.4393723, "steps": 0.35657734, "types": 0.19392655}}
+{"term": "steps whole steps", "context": {"about": 0.16674674, "about half": 0.45148717, "accidentals": 0.34110431, "different": 0.29270557, "different types": 0.29875203, "half": 0.42301844, "learn": 0.08084228, "learn about": 0.17131402, "learn about half": 0.46603289, "types": 0.21226907}}
+{"term": "strict", "context": {"tone": 1.0}}
+{"term": "string", "context": {"quartet": 1.0}}
+{"term": "string quartet", "context": {}}
+{"term": "strong", "context": {}}
+{"term": "strongly", "context": {"resembles": 1.0}}
+{"term": "strongly resembles", "context": {}}
+{"term": "structure", "context": {"phrase": 1.0}}
+{"term": "subsequent", "context": {}}
+{"term": "support", "context": {"apps": 0.40863675, "help": 0.42493168, "please": 0.42493168, "please purchase": 0.44487505, "purchase": 0.42493168, "site": 0.30561644}}
+{"term": "syne", "context": {"analysis": 0.24556334, "analysis auld": 0.41089933, "analysis auld lang": 0.49921935, "auld": 0.36983286, "auld lang": 0.41089933, "lang": 0.36983286, "watch": 0.28151284}}
+{"term": "take", "context": {}}
+{"term": "taken", "context": {}}
+{"term": "tend", "context": {"chord": 0.27610087, "chord progressions": 0.3034275, "common": 0.42952312, "common pattern": 0.43749403, "follow": 0.41540817, "learn": 0.09372344, "pattern": 0.43749403, "progressions": 0.28820109}}
+{"term": "tends", "context": {"appear": 1.0}}
+{"term": "tension", "context": {"into": 1.0}}
+{"term": "tension into", "context": {}}
+{"term": "teor", "context": {"music": 0.16382548, "music theory": 0.25778016, "music theory web": 0.40093772, "navigation": 0.40093772, "theory": 0.23082698, "theory web": 0.35305808, "toggle": 0.37292992, "toggle navigation": 0.44881736, "web": 0.25838662}}
+{"term": "teoria", "context": {"about": 0.04599933, "com": 0.25093281, "com uses": 0.2970842, "com uses cookies": 0.31270567, "cookies": 0.20003477, "music": 0.12092358, "music theory": 0.21614409, "music theory web": 0.36123039, "search": 0.32205372, "site": 0.18348605, "theory": 0.18882777, "theory web": 0.31270567, "uses": 0.273529, "uses cookies": 0.28432053, "using": 0.20871925, "web": 0.21675873}}
+{"term": "teoria com", "context": {"about": 0.1146914, "agree": 0.34207882, "cookies": 0.31578638, "search": 0.47508347, "site": 0.29418184, "uses": 0.41173392, "uses cookies": 0.42582238, "using": 0.32712406}}
+{"term": "teoria com uses", "context": {"agree": 0.52912564, "cookies": 0.49412478, "site": 0.46536452, "using": 0.50921766}}
+{"term": "teoria music", "context": {"theory": 0.49387373, "theory web": 0.68408755, "web": 0.53676155}}
+{"term": "teoria music theory", "context": {"web": 1.0}}
+{"term": "teoriaeng", "context": {"follow": 0.4027069, "tweet": 0.59815214, "tweet follow": 0.69285004}}
+{"term": "texture", "context": {}}
+{"term": "theme", "context": {"contrasting": 1.0}}
+{"term": "theory", "context": {"ear": 0.22273394, "ear training": 0.24588305, "ear training exercises": 0.2623076, "exercises": 0.17969906, "lessons": 0.17042042, "music": 0.15677045, "open": 0.24431877, "open music": 0.27399987, "pop": 0.19958484, "pop rock": 0.21393306, "reference": 0.2623076, "rock": 0.19958484, "teor": 0.19078396, "teoria": 0.15399586, "teoria music": 0.2623076, "tone": 0.188128, "tone music": 0.22273394, "training": 0.21393306, "training exercises": 0.22273394, "tutorials": 0.2623076, "web": 0.16763485}}
+{"term": "theory ear", "context": {"exercises": 0.49694186, "music": 0.33723199, "training": 0.55754298, "training exercises": 0.57312232}}
+{"term": "theory ear training", "context": {"exercises": 0.81217993, "music": 0.58340703}}
+{"term": "theory lessons", "context": {}}
+{"term": "theory reference", "context": {"music": 1.0}}
+{"term": "theory tutorials", "context": {"music": 1.0}}
+{"term": "theory web", "context": {"music": 0.33756313, "teor": 0.5170716, "teoria": 0.45188527, "teoria music": 0.64380727}}
+{"term": "there", "context": {"example": 0.60914272, "only": 0.79306062}}
+{"term": "third", "context": {}}
+{"term": "though", "context": {"same": 1.0}}
+{"term": "three", "context": {"about": 0.02704817, "additional": 0.19319611, "additional types": 0.19939325, "chords": 0.08288219, "chords used": 0.18737478, "construct": 0.21313415, "correctly": 0.23832702, "correctly spell": 0.25975381, "correctly spell intervals": 0.27257583, "different": 0.12498565, "different types": 0.12968699, "intervals": 0.20301717, "learn about": 0.03059939, "minor": 0.14750421, "minor scales": 0.16708436, "popular": 0.18737478, "popular music": 0.19319611, "process": 0.24844399, "scales": 0.15426234, "seventh": 0.10494525, "seventh chords": 0.12368363, "seventh chords used": 0.19319611, "spell": 0.24844399, "spell intervals": 0.25975381, "step": 0.25975381, "step process": 0.27257583, "types": 0.07256038, "used": 0.11883716}}
+{"term": "three additional", "context": {"about": 0.14611732, "chords": 0.22421823, "chords used": 0.37038301, "learn": 0.05268584, "learn about": 0.15108478, "music": 0.28986968, "popular": 0.37038301, "popular music": 0.37852591, "seventh": 0.25508015, "seventh chords": 0.2812915, "seventh chords used": 0.37852591, "types": 0.19562835, "used": 0.27451223}}
+{"term": "three additional types", "context": {"about": 0.15446688, "chords": 0.23137213, "chords used": 0.37529926, "learn": 0.06246575, "learn about": 0.15935829, "music": 0.29601852, "popular": 0.37529926, "popular music": 0.3833175, "seventh": 0.26176158, "seventh chords": 0.28757166, "seventh chords used": 0.3833175, "used": 0.28089618}}
+{"term": "three different", "context": {"construct": 0.52867502, "learn": 0.16218511, "minor": 0.43355981, "minor scales": 0.46193665, "scales": 0.44335414, "types": 0.31028412}}
+{"term": "three different types", "context": {"construct": 0.55131425, "learn": 0.18663217, "minor": 0.45666822, "minor scales": 0.48490508, "scales": 0.46641424}}
+{"term": "three step", "context": {"correctly": 0.36702662, "correctly spell": 0.38872953, "correctly spell intervals": 0.40171677, "intervals": 0.33126176, "learn": 0.08537066, "process": 0.37727397, "spell": 0.37727397, "spell intervals": 0.38872953}}
+{"term": "three step process", "context": {"correctly": 0.39627193, "correctly spell": 0.41890335, "correctly spell intervals": 0.43244622, "intervals": 0.35897695, "learn": 0.10256594, "spell": 0.40695769, "spell intervals": 0.41890335}}
+{"term": "through", "context": {}}
+{"term": "throughout", "context": {}}
+{"term": "thus", "context": {"neighbor": 0.80669641, "tone": 0.59096608}}
+{"term": "ties", "context": {"dots": 0.56717135, "duration": 0.45016677, "learn": 0.16077656, "modify": 0.58892076, "notes": 0.32092021}}
+{"term": "ties modify", "context": {"dots": 0.6922287, "duration": 0.55582717, "learn": 0.21846203, "notes": 0.4051542}}
+{"term": "time", "context": {"about": 0.08888152, "about more": 0.31306768, "about more complex": 0.36213261, "basic": 0.31589618, "classified": 0.31306768, "complex": 0.2910334, "learn": 0.02789352, "learn about": 0.09212406, "learn about more": 0.32658301, "measures": 0.22023539, "more": 0.21553628, "more complex": 0.32658301, "signature": 0.35710427, "signatures": 0.18811083}}
+{"term": "time signature", "context": {"measures": 1.0}}
+{"term": "time signatures", "context": {"about": 0.11555857, "about more": 0.35101846, "about more complex": 0.40255074, "basic": 0.35398921, "classified": 0.35101846, "complex": 0.32787615, "learn": 0.05150365, "learn about": 0.11896417, "learn about more": 0.36521345, "more": 0.24858247, "more complex": 0.36521345}}
+{"term": "times", "context": {}}
+{"term": "today", "context": {"history": 0.61377184, "music": 0.33444197, "music history": 0.71514523}}
+{"term": "toggle", "context": {"navigation": 0.58945356, "navigation teor": 0.65087891, "teor": 0.47843615}}
+{"term": "toggle navigation", "context": {"teor": 1.0}}
+{"term": "toggle navigation teor", "context": {}}
+{"term": "tone", "context": {"derived": 0.36663555, "music": 0.12977941, "music theory": 0.20569763, "open": 0.24246759, "open music": 0.27148458, "open music theory": 0.30084861, "rows": 0.40532375, "sixth": 0.29427451, "strict": 0.40532375, "theory": 0.18391864, "thus": 0.36663555}}
+{"term": "tone music", "context": {"music": 0.25454832, "music theory": 0.37266293, "open": 0.42987014, "open music": 0.47501517, "open music theory": 0.52070013, "theory": 0.33877888}}
+{"term": "tones", "context": {"about": 0.25556908, "different": 0.40828256, "different types": 0.41561334, "learn": 0.15141783, "learn about": 0.26110648, "nonharmonic": 0.63841928, "types": 0.31076071}}
+{"term": "tonic", "context": {"cadence": 0.6841808, "chord": 0.34224219, "triad": 0.644024}}
+{"term": "tonic triad", "context": {}}
+{"term": "too", "context": {}}
+{"term": "towards", "context": {}}
+{"term": "training", "context": {"ear": 0.41998657, "exercises": 0.35804894, "music": 0.22819871, "music theory": 0.33996419, "music theory ear": 0.47694265, "theory": 0.30790154, "theory ear": 0.45330374}}
+{"term": "training exercises", "context": {"ear": 0.4488425, "music": 0.24987819, "music theory": 0.36582578, "music theory ear": 0.50792981, "theory": 0.3325634, "theory ear": 0.48340636}}
+{"term": "transposed", "context": {"inverted": 1.0}}
+{"term": "transposed inverted", "context": {}}
+{"term": "treble", "context": {"about": 0.13288227, "bass": 0.37600223, "bass clefs": 0.39120058, "clefs": 0.3781791, "learn": 0.06076895, "learn about": 0.13671631, "ledger": 0.36098763, "ledger lines": 0.37191033, "lines": 0.38412088, "staff": 0.32610561}}
+{"term": "triad", "context": {"inversion": 0.56252374, "major": 0.35274722, "tonic": 0.74775427}}
+{"term": "triad inversion", "context": {}}
+{"term": "triads", "context": {"about": 0.01203416, "analysis": 0.12075681, "chord": 0.08941081, "chord progressions": 0.10941304, "commonly": 0.15162597, "commonly used": 0.15683261, "diatonic": 0.17483467, "first": 0.15956761, "first inversion": 0.18954342, "form": 0.21097897, "form special": 0.26346499, "four": 0.24025629, "four types": 0.26346499, "identified": 0.16837724, "inversion": 0.1505132, "invert": 0.23075417, "learn about": 0.01501778, "notes": 0.07372086, "notes form": 0.24546293, "notes form special": 0.28667368, "numeral": 0.18024074, "numeral analysis": 0.2170476, "progressions": 0.09826779, "roman": 0.16050027, "roman numeral": 0.18865198, "roman numeral analysis": 0.23075417, "scale": 0.14817148, "second": 0.18954342, "second inversion": 0.20754548, "special": 0.13362391, "types": 0.04177203, "used": 0.08915213}}
+{"term": "tricky", "context": {}}
+{"term": "try", "context": {}}
+{"term": "tutorials", "context": {"music": 0.47149644, "music theory": 0.64843812, "theory": 0.5976781}}
+{"term": "tweet", "context": {"follow": 0.4027069, "follow teoriaeng": 0.69285004, "teoriaeng": 0.59815214}}
+{"term": "tweet follow", "context": {"teoriaeng": 1.0}}
+{"term": "tweet follow teoriaeng", "context": {}}
+{"term": "twelve", "context": {}}
+{"term": "twice", "context": {"use": 1.0}}
+{"term": "two", "context": {"bar": 0.26449952, "begins": 0.275978, "between": 0.33366518, "each": 0.09877464, "forms": 0.29002651, "learn": 0.05002056, "least": 0.37730384, "measured": 0.26449952, "melodic": 0.22702944, "note": 0.09872749, "notes": 0.134538, "one": 0.28498724, "phrases": 0.13999424, "row": 0.22086086, "specifically": 0.275978, "specifically measured": 0.29002651, "staff": 0.21115595}}
+{"term": "two notes", "context": {"learn": 0.14152872, "measured": 0.49927077, "specifically": 0.51841639, "specifically measured": 0.54184873, "staff": 0.41029589}}
+{"term": "two phrases", "context": {}}
+{"term": "type", "context": {"class": 0.64913632, "first": 0.39654013, "piece": 0.64913632}}
+{"term": "types", "context": {"about five": 0.13599489, "about half": 0.15280411, "about half steps": 0.16267024, "about musical": 0.18676799, "about musical phrases": 0.20204019, "about three": 0.12870636, "about three additional": 0.13599489, "accidentals": 0.07793327, "additional": 0.10460861, "affect": 0.12200157, "affect note": 0.13599489, "affect note duration": 0.14397857, "cadences": 0.13599489, "chords": 0.00837625, "chords used": 0.09953038, "construct": 0.12200157, "different": 0.05393076, "duration": 0.10460861, "five": 0.11285447, "flags": 0.10460861, "flags affect": 0.12200157, "flags affect note": 0.13599489, "four": 0.20545966, "half": 0.13349425, "half steps": 0.14397857, "half steps whole": 0.16267024, "learn about five": 0.14397857, "learn about half": 0.16267024, "learn about musical": 0.20204019, "learn about three": 0.13599489, "minor": 0.06474928, "minor scales": 0.08183002, "music": 0.04931909, "musical": 0.16267024, "musical phrases": 0.17385552, "nonharmonic": 0.17385552, "nonharmonic tones": 0.18676799, "note": 0.09219624, "note duration": 0.14397857, "notes": 0.01385305, "phrases": 0.14202377, "popular": 0.09953038, "popular music": 0.10460861, "rest": 0.17385552, "scales": 0.07064474, "seventh": 0.02762296, "seventh chords": 0.04396939, "seventh chords used": 0.10460861, "steps": 0.10460861, "steps whole": 0.13599489, "steps whole steps": 0.14397857, "three": 0.06329806, "three additional": 0.12200157, "three different": 0.18676799, "tones": 0.17385552, "triads": 0.0433722, "used": 0.03974157, "whole": 0.12200157, "whole steps": 0.12200157}}
+{"term": "typical", "context": {}}
+{"term": "typically", "context": {}}
+{"term": "under", "context": {}}
+{"term": "use", "context": {"agree": 0.22718578, "cookies": 0.2065523, "cookies read": 0.24319036, "fifths": 0.30248241, "following": 0.25493469, "more": 0.19133871, "more information": 0.27227162, "more information close": 0.28184892, "policy": 0.24943109, "privacy": 0.24319036, "privacy policy": 0.24943109, "read": 0.23744944, "site": 0.18959774, "twice": 0.42141586, "using": 0.21544976}}
+{"term": "used", "context": {"about": 0.00933929, "about three": 0.18742925, "about three additional": 0.19510813, "additional": 0.16204091, "additional types": 0.16773652, "chord": 0.1043773, "chord progressions": 0.11586353, "chords": 0.06065467, "commonly": 0.16204091, "fifths": 0.265735, "first": 0.17072838, "first inversion": 0.20351939, "first inversion triads": 0.23499645, "inversion": 0.16082363, "inversion triads": 0.2128176, "jazz": 0.21160032, "learn about": 0.01260311, "learn about three": 0.19510813, "music": 0.11308848, "neapolitan": 0.18412132, "neapolitan chord": 0.22321212, "popular": 0.1566907, "popular music": 0.16204091, "progressions": 0.10367157, "second": 0.20351939, "second inversion": 0.22321212, "second inversion triads": 0.23499645, "seventh": 0.08093217, "seventh chords": 0.09815406, "sixth": 0.23649227, "three": 0.1092197, "three additional": 0.18036537, "three additional types": 0.18742925, "triads": 0.09752488, "types": 0.04187}}
+{"term": "uses", "context": {"agree": 0.37180672, "com": 0.4149161, "cookies": 0.3435802, "site": 0.32038642, "teoria": 0.38336325, "teoria com": 0.44202127, "using": 0.35575188}}
+{"term": "uses cookies", "context": {"agree": 0.39645295, "com": 0.44062314, "site": 0.34376732, "teoria": 0.40829385, "teoria com": 0.4683953, "using": 0.38000304}}
+{"term": "using", "context": {"agree": 0.18989466, "category": 0.23157903, "chords": 0.10943333, "com": 0.21903, "com uses": 0.26274597, "com uses cookies": 0.27754309, "cookies": 0.17081785, "dictation": 0.18989466, "exercise": 0.29785942, "neapolitan": 0.2022062, "neapolitan chords": 0.32350715, "new": 0.21789643, "notes": 0.02184088, "site": 0.15514241, "teoria": 0.1977051, "teoria com": 0.23734894, "teoria com uses": 0.27754309, "use": 0.19919533, "uses": 0.24043378, "uses cookies": 0.25065584}}
+{"term": "using neapolitan", "context": {"chords": 1.0}}
+{"term": "using neapolitan chords", "context": {}}
+{"term": "varied", "context": {"repetition": 1.0}}
+{"term": "varied repetition", "context": {}}
+{"term": "verse", "context": {}}
+{"term": "versions", "context": {"animated": 0.39986438, "animated lessons": 0.41381617, "enhanced": 0.41381617, "enhanced offline": 0.45051378, "lessons": 0.33088503, "offline": 0.43031763}}
+{"term": "very", "context": {}}
+{"term": "video", "context": {"about": 1.0}}
+{"term": "vii", "context": {}}
+{"term": "vimeo", "context": {}}
+{"term": "voice", "context": {}}
+{"term": "voicing", "context": {"chords": 1.0}}
+{"term": "voicing chords", "context": {}}
+{"term": "watch", "context": {"analysis": 0.15396365, "auld": 0.25778189, "auld lang": 0.29208998, "auld lang syne": 0.31932183, "beethoven": 0.22083967, "canada": 0.31932183, "lang": 0.25778189, "lang syne": 0.27276867, "measures": 0.16407195, "moonlight": 0.24553681, "moonlight sonata": 0.27276867, "moonlight sonata measures": 0.29208998, "sonata": 0.23308475, "sonata measures": 0.27276867, "syne": 0.23518374}}
+{"term": "way", "context": {}}
+{"term": "web", "context": {"merlot": 0.20902212, "music": 0.11652282, "music theory": 0.19712987, "peer": 0.24570794, "peer reviewed": 0.27887218, "reviewed": 0.26564813, "site": 0.14545497, "teor": 0.22167906, "teoria": 0.18349284, "teoria music": 0.29592094, "teoria music theory": 0.36102747, "theory": 0.17400578, "wide": 0.30107745, "world": 0.28269689, "world wide": 0.32786323, "years": 0.2548433}}
+{"term": "web site", "context": {"merlot": 0.43700783, "peer": 0.49224406, "peer reviewed": 0.542178, "reviewed": 0.52226713}}
+{"term": "well", "context": {}}
+{"term": "while", "context": {}}
+{"term": "whole", "context": {"about": 0.11799462, "about half": 0.36807934, "about half steps": 0.38085471, "accidentals": 0.27113116, "different": 0.22862302, "different types": 0.23393357, "half": 0.34307553, "half steps": 0.35665138, "learn": 0.04254557, "learn about": 0.12200601, "learn about half": 0.38085471, "steps": 0.30567232, "types": 0.15797644}}
+{"term": "whole steps", "context": {"about": 0.11799462, "about half": 0.36807934, "about half steps": 0.38085471, "accidentals": 0.27113116, "different": 0.22862302, "different types": 0.23393357, "half": 0.34307553, "half steps": 0.35665138, "learn": 0.04254557, "learn about": 0.12200601, "learn about half": 0.38085471, "steps": 0.30567232, "types": 0.15797644}}
+{"term": "wide", "context": {"web": 0.49624588, "world": 0.6364227, "years": 0.59051348}}
+{"term": "wide web", "context": {"world": 0.73134346, "years": 0.68200935}}
+{"term": "without", "context": {"key": 0.72194946, "major": 0.69194579}}
+{"term": "work", "context": {}}
+{"term": "world", "context": {"web": 0.39391733, "wide": 0.53803563, "wide web": 0.57535964, "years": 0.47361174}}
+{"term": "world wide", "context": {"web": 0.64829716, "years": 0.76138742}}
+{"term": "world wide web", "context": {"years": 1.0}}
+{"term": "write", "context": {"search": 1.0}}
+{"term": "writing", "context": {"intervals": 1.0}}
+{"term": "writing intervals", "context": {}}
+{"term": "written", "context": {}}
+{"term": "years", "context": {"web": 0.28584963, "wide": 0.40186073, "wide web": 0.43190548, "world": 0.38124384, "world wide": 0.43190548, "world wide web": 0.48822781}}
