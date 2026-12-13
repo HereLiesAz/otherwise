@@ -12,6 +12,11 @@ is at least `--min-df`, with both endpoints kept, are written. Output layout and
 graph-manifest.json adds `sources`, `weighting`, `limitations`, and merged-sources.json records each source manifest's
 sha256 so the merge is reproducible.
 
+`--global DIR` additionally writes ONE graph (nodes.tsv, edges.tsv, vectors.jsonl, graph-manifest.json directly in DIR)
+with one vector per term across all fields. Every source field graph is a contributor: df is summed, rates are
+averaged over contributors, PPMI and vectors are recomputed the same way. benchmark--* fields are left out unless
+`--global-include-benchmark`. The single vector blends a term's senses across fields.
+
 Known limitations (also recorded under `limitations` in the manifest):
 - Each source applied its own min_df before saving. A term or edge that fell below min_df in every source, but whose
   sum would pass, is absent, so summed document_frequency values are lower bounds for such terms.
@@ -36,6 +41,12 @@ LIMITATIONS = [
     "sum are absent, so summed document_frequency values are lower bounds for such terms.",
     "A document counted in two sources (e.g. the same page in Wayback and Common Crawl) is counted twice.",
     "balanced_rate is the mean over the sources that contain the term or edge; absence is not treated as zero.",
+]
+GLOBAL_LIMITATIONS = [
+    "A term's single global vector blends its senses across fields; the per-field vectors remain the sense-specific ones.",
+    "Global rates are the mean over contributing source field graphs (document counts weight them under "
+    "--weighting documents); the same min_df and double-counting caveats apply, and benchmark fields are excluded "
+    "unless --global-include-benchmark is given.",
 ]
 VECTOR_METHOD = "L2-normalized sparse positive-PMI weighted context adjacency"
 NODE_HEADER = ["term", "document_frequency", "balanced_rate"]
@@ -102,8 +113,8 @@ def read_tsv(path, header):
         yield from reader
 
 
-def merge_field(key, sources, weighting, min_df):
-    """Merge one field across sources; returns (nodes, edges, vectors, documents, used_sources)."""
+def accumulate_field(key, sources, weighting):
+    """Read one field from every source; returns raw sums (nd, nr, nw, ed, er, ew), documents, used source names."""
     nd, nr, nw = defaultdict(int), defaultdict(float), defaultdict(float)
     ed, er, ew = defaultdict(int), defaultdict(float), defaultdict(float)
     documents, used = 0, []
@@ -129,6 +140,12 @@ def merge_field(key, sources, weighting, min_df):
             ed[edge] += int(df)
             er[edge] += weight * float(rate)
             ew[edge] += weight
+    return (nd, nr, nw, ed, er, ew), documents, used
+
+
+def finalize(raw, min_df):
+    """Apply min_df, then recompute rates, PPMI and vectors as render_graph does: (nodes, edges, vectors)."""
+    nd, nr, nw, ed, er, ew = raw
     vocab = {t for t, n in nd.items() if n >= min_df}
     kept = {e: n for e, n in ed.items() if n >= min_df and e[0] in vocab and e[1] in vocab}
     rate = {e: er[e] / ew[e] for e in kept}
@@ -147,11 +164,24 @@ def merge_field(key, sources, weighting, min_df):
             ppmi[a, b] = pmi
     nodes = {t: (nd[t], nr[t] / nw[t]) for t in vocab}
     edges = {e: (kept[e], rate[e], ppmi.get(e, 0.0)) for e in kept}
-    return nodes, edges, vectors, documents, used
+    return nodes, edges, vectors
+
+
+def merge_field(key, sources, weighting, min_df):
+    """Merge one field across sources; returns (nodes, edges, vectors, documents, used_sources)."""
+    raw, documents, used = accumulate_field(key, sources, weighting)
+    return (*finalize(raw, min_df), documents, used)
+
+
+def add_raw(total, raw):
+    """Add one field's raw sums into the global accumulator (all sums are additive)."""
+    for target, part in zip(total, raw):
+        for k, v in part.items():
+            target[k] += v
 
 
 def write_field(directory, nodes, edges, vectors, max_bytes):
-    directory.mkdir()
+    directory.mkdir(exist_ok=True)
     with (directory / "nodes.tsv").open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(NODE_HEADER)
@@ -175,7 +205,8 @@ def write_field(directory, nodes, edges, vectors, max_bytes):
     return largest
 
 
-def merge(derived, output, includes=None, superseded=(), min_df=2, weighting="equal", max_mib=95):
+def merge(derived, output, includes=None, superseded=(), min_df=2, weighting="equal", max_mib=95,
+          global_output=None, global_include_benchmark=False):
     if min_df < 1:
         raise ValueError("min_df must be positive")
     if weighting not in ("equal", "documents"):
@@ -183,6 +214,9 @@ def merge(derived, output, includes=None, superseded=(), min_df=2, weighting="eq
     output = Path(output)
     if output.exists():
         raise ValueError(f"Output {output} already exists")
+    global_output = Path(global_output) if global_output else None
+    if global_output and (global_output.exists() or global_output.resolve() == output.resolve()):
+        raise ValueError(f"Global output {global_output} already exists")
     names = select_sources(derived, includes, superseded)
     if not names:
         raise ValueError("No sources selected")
@@ -193,9 +227,18 @@ def merge(derived, output, includes=None, superseded=(), min_df=2, weighting="eq
     max_bytes = int(max_mib * 1024 * 1024)
     output.mkdir(parents=True)
     summaries, largest = [], 0
+    total = tuple(defaultdict(int if i in (0, 3) else float) for i in range(6))
+    global_fields = []
+    if global_output:
+        global_output.mkdir(parents=True)
     try:
         for key in keys:
-            nodes, edges, vectors, documents, used = merge_field(key, sources, weighting, min_df)
+            raw, documents, used = accumulate_field(key, sources, weighting)
+            if global_output and (global_include_benchmark or not key.startswith("benchmark--")):
+                add_raw(total, raw)
+                global_fields.append(key)
+            nodes, edges, vectors = finalize(raw, min_df)
+            del raw
             largest = max(largest, write_field(output / key, nodes, edges, vectors, max_bytes))
             sector, _, field = key.partition("--")
             summaries.append({"sector": sector, "field": field, "documents": documents, "nodes": len(nodes),
@@ -214,11 +257,28 @@ def merge(derived, output, includes=None, superseded=(), min_df=2, weighting="eq
             "limitations": LIMITATIONS,
         }
         (output / "graph-manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+        if global_output:
+            nodes, edges, vectors = finalize(total, min_df)
+            del total
+            largest = max(largest, write_field(global_output, nodes, edges, vectors, max_bytes))
+            excluded = [] if global_include_benchmark else [k for k in keys if k.startswith("benchmark--")]
+            gm = {"documents": sum(f["documents"] for f in summaries if f"{f['sector']}--{f['field']}" in global_fields),
+                  "nodes": len(nodes), "edges": len(edges), "nonempty_vectors": sum(bool(v) for v in vectors.values()),
+                  "min_df": min_df, "weighting": weighting, "vector_method": VECTOR_METHOD,
+                  "raw_text_retained": False,
+                  "method": "merge_derived.py --global: one vector per term, every source field graph a contributor",
+                  "contributing_fields": global_fields, "excluded_fields": excluded,
+                  "benchmark_excluded": bool(excluded), "sources": sorted(manifest["sources"]),
+                  "limitations": LIMITATIONS + GLOBAL_LIMITATIONS}
+            (global_output / "graph-manifest.json").write_text(json.dumps(gm, indent=2) + "\n", encoding="utf-8")
+            manifest["global"] = {k: gm[k] for k in ("nodes", "edges", "contributing_fields", "excluded_fields")}
         provenance = {"sources": {s["name"]: {"graph_manifest_sha256": s["sha256"]} for s in sources},
                       "min_df": min_df, "weighting": weighting}
         (output / "merged-sources.json").write_text(json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
     except BaseException:
         shutil.rmtree(output, ignore_errors=True)
+        if global_output:
+            shutil.rmtree(global_output, ignore_errors=True)
         raise
     manifest["largest_file_bytes"] = largest
     return manifest
@@ -233,16 +293,20 @@ def main():
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--min-df", type=int, default=2)
     p.add_argument("--weighting", choices=["equal", "documents"], default="equal")
+    p.add_argument("--global", dest="global_output", type=Path, help="also write one all-fields graph here (new dir)")
+    p.add_argument("--global-include-benchmark", action="store_true", help="keep benchmark--* fields in the global graph")
     p.add_argument("--max-mib", type=float, default=95)
     args = p.parse_args()
     superseded = read_superseded(args.superseded) if args.superseded.is_file() else []
     start = time.time()
     try:
-        m = merge(args.derived, args.output, args.include, superseded, args.min_df, args.weighting, args.max_mib)
+        m = merge(args.derived, args.output, args.include, superseded, args.min_df, args.weighting, args.max_mib,
+                  args.global_output, args.global_include_benchmark)
     except ValueError as exc:
         raise SystemExit(f"merge_derived: {exc}")
     print(f"merged {len(m['sources'])} sources into {len(m['fields'])} field graphs, "
           f"{sum(f['nodes'] for f in m['fields'])} nodes, {sum(f['edges'] for f in m['fields'])} edges, "
+          f"{'global graph %d nodes, %d edges, ' % (m['global']['nodes'], m['global']['edges']) if 'global' in m else ''}"
           f"largest file {m['largest_file_bytes']} bytes, {time.time() - start:.1f}s", file=sys.stdout)
 
 

@@ -203,6 +203,68 @@ class MergeDerivedTests(unittest.TestCase):
             md.merge(self.derived, self.out(), min_df=1, max_mib=0.00001)
         self.assertFalse(self.out().exists())
 
+    def global_sources(self):
+        write_source(self.derived, "a", "science--physics", {"bank": (3, .2), "flux": (2, .1)},
+                     {("bank", "flux"): (2, 0.3)}, 10)
+        write_source(self.derived, "b", "creative--music", {"bank": (4, .4), "song": (2, .1)},
+                     {("bank", "song"): (3, 0.5)}, 30)
+        write_source(self.derived, "c", "benchmark--crossbee", {"bank": (2, .1), "bee": (2, .1)},
+                     {("bank", "bee"): (2, 0.2)}, 5)
+
+    def test_global_sum_and_blended_vector(self):
+        self.global_sources()
+        g = self.root / "g"
+        m = md.merge(self.derived, self.out(), min_df=1, global_output=g)
+        _, nodes = tsv(g / "nodes.tsv")
+        n = {r[0]: r for r in nodes}
+        self.assertEqual(n["bank"][1], "7")
+        self.assertAlmostEqual(float(n["bank"][2]), 0.3)
+        self.assertNotIn("bee", n)
+        vec = {json.loads(l)["term"]: json.loads(l)["context"] for l in (g / "vectors.jsonl").read_text().splitlines()}
+        self.assertIn("flux", vec["bank"])
+        self.assertIn("song", vec["bank"])
+        self.assertAlmostEqual(sum(v * v for v in vec["bank"].values()), 1.0, places=6)
+        gm = json.loads((g / "graph-manifest.json").read_text())
+        self.assertEqual(gm["contributing_fields"], ["creative--music", "science--physics"])
+        self.assertEqual(gm["excluded_fields"], ["benchmark--crossbee"])
+        self.assertFalse(gm["raw_text_retained"])
+        self.assertEqual(gm["vector_method"], md.VECTOR_METHOD)
+        self.assertTrue(any("blends" in x for x in gm["limitations"]))
+        self.assertTrue((self.out() / "benchmark--crossbee").is_dir())  # per-field output unchanged
+
+    def test_global_documents_weighting(self):
+        self.global_sources()
+        g = self.root / "g"
+        md.merge(self.derived, self.out(), min_df=1, weighting="documents", global_output=g)
+        _, nodes = tsv(g / "nodes.tsv")
+        n = {r[0]: r for r in nodes}
+        self.assertAlmostEqual(float(n["bank"][2]), (10 * 0.2 + 30 * 0.4) / 40)
+
+    def test_global_benchmark_flag(self):
+        self.global_sources()
+        g = self.root / "g"
+        md.merge(self.derived, self.out(), min_df=1, global_output=g, global_include_benchmark=True)
+        _, nodes = tsv(g / "nodes.tsv")
+        n = {r[0]: r for r in nodes}
+        self.assertEqual(n["bank"][1], "9")
+        self.assertIn("bee", n)
+        gm = json.loads((g / "graph-manifest.json").read_text())
+        self.assertEqual(gm["excluded_fields"], [])
+
+    def test_global_refuses_existing_and_cap_and_deterministic(self):
+        self.global_sources()
+        (self.root / "g").mkdir()
+        with self.assertRaises(ValueError):
+            md.merge(self.derived, self.out(), min_df=1, global_output=self.root / "g")
+        self.assertFalse(self.out().exists())
+        md.merge(self.derived, self.out("o1"), min_df=1, global_output=self.root / "g1")
+        md.merge(self.derived, self.out("o2"), min_df=1, global_output=self.root / "g2")
+        for name in ("nodes.tsv", "edges.tsv", "vectors.jsonl", "graph-manifest.json"):
+            self.assertEqual((self.root / "g1" / name).read_bytes(), (self.root / "g2" / name).read_bytes())
+        with self.assertRaises(ValueError):
+            md.merge(self.derived, self.out("o3"), min_df=1, max_mib=0.00001, global_output=self.root / "g3")
+        self.assertFalse((self.root / "g3").exists())
+
     def test_cli(self):
         self.two_sources()
         r = subprocess.run([sys.executable, str(HERE / "merge_derived.py"), "--derived", str(self.derived),

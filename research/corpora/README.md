@@ -199,7 +199,11 @@ Regenerate the full-text graphs with `python3 research/corpora/stm_fulltext.py -
 
 ## Merging graphs across sources
 
-`merge_derived.py` merges the per-field graphs of every run under `derived/` into one graph and one vector file per field (`science--physics` and so on). It reads graphs only; no text exists in its path. Document frequencies are summed, each source's weighted edge rate is averaged (`--weighting equal`, the default, so a large source does not dominate; `documents` weights by document count), and PPMI and the L2-normalized vectors are recomputed as `corpus_graph.render_graph` does. Vectors stay per field: there is no single global vector space.
+`merge_derived.py` merges the per-field graphs of every run under `derived/` into one graph and one vector file per field (`science--physics` and so on). It reads graphs only; no text exists in its path. Document frequencies are summed, each source's weighted edge rate is averaged (`--weighting equal`, the default, so a large source does not dominate; `documents` weights by document count), and PPMI and the L2-normalized vectors are recomputed as `corpus_graph.render_graph` does. Per-field vectors are the sense-specific ones. `--global DIR` (a new directory) also writes one graph with one vector per term across all fields: `nodes.tsv`, `edges.tsv`, `vectors.jsonl` and `graph-manifest.json` directly in `DIR`, in the same format. Every source field graph is a contributor: frequencies are summed, rates averaged over contributors (weighted by field document counts under `--weighting documents`), and PPMI and vectors recomputed with the same `--min-df`. `benchmark--*` fields (`crossbee`) are left out unless `--global-include-benchmark` is given; the manifest lists contributing and excluded fields. A global vector blends a term's senses across fields (a word in physics and in music gets one vector with neighbours from both), so use it for cross-field coverage and the per-field vectors for sense.
+
+~~~
+python3 research/corpora/merge_derived.py --derived research/corpora/derived --output /path/to/merged --global /path/to/merged-global
+~~~
 
 ~~~
 python3 research/corpora/merge_derived.py --derived research/corpora/derived --output /path/to/new-merged-dir
