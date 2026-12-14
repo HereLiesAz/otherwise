@@ -1,0 +1,2496 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+1ad	info	7	0.35000000	1.51092524
+1ad	info riba	7	0.35000000	1.68277550
+1ad	info riba org	7	0.35000000	1.74731402
+1ad	london	10	0.50000000	2.05974426
+1ad	london w1b	10	0.50000000	2.15277913
+1ad	org	10	0.50000000	1.94983828
+1ad	org registered	10	0.50000000	2.05746895
+1ad	org registered charity	10	0.50000000	2.15277913
+1ad	place	10	0.50000000	2.35275562
+1ad	place london	10	0.50000000	2.50945407
+1ad	place london w1b	10	0.50000000	2.37592268
+1ad	portland	10	0.50000000	2.15277913
+1ad	portland place	10	0.50000000	2.50945407
+1ad	portland place london	10	0.50000000	2.66360475
+1ad	riba	10	0.50000000	0.13787611
+1ad	riba org	10	0.50000000	1.89041486
+1ad	riba org registered	10	0.50000000	1.97045757
+1ad	support	3	0.15000000	1.26351707
+1ad	support riba	3	0.15000000	1.68277550
+1ad	support riba org	3	0.15000000	1.74731402
+1ad	w1b	10	0.50000000	1.89041486
+about	architecture	3	0.16250000	0.83060671
+about	architecture com	2	0.10000000	2.03684966
+about	architecture com take	2	0.10000000	2.56294276
+about	breaking	3	0.09375000	2.22647052
+about	breaking news	3	0.09375000	2.35530339
+about	com	2	0.10000000	0.95158361
+about	com take	2	0.10000000	2.41984191
+about	competitions	3	0.09375000	2.15236255
+about	dezeen	4	0.12500000	1.37838804
+about	dezeen dezeen	3	0.09375000	1.83205525
+about	dezeen dezeen weekly	3	0.09375000	1.83205525
+about	dezeen weekly	3	0.09375000	1.58211350
+about	dezeen weekly subscribers	3	0.09375000	1.79568760
+about	events	3	0.09375000	1.86468048
+about	events competitions	3	0.09375000	2.23752036
+about	here	2	0.06250000	5.12789211
+about	learn	2	0.10000000	2.56294276
+about	learn more	2	0.10000000	2.64298546
+about	more	3	0.15000000	1.66868791
+about	news	6	0.18750000	2.07231984
+about	occasional	4	0.12500000	2.26569123
+about	occasional updates	4	0.12500000	2.41984191
+about	office	2	0.12500000	3.51845420
+about	people	2	0.10000000	2.07448073
+about	project	2	0.06250000	1.76405052
+about	receive	3	0.09375000	1.19215258
+about	receive occasional	3	0.09375000	1.99239790
+about	receive occasional updates	3	0.09375000	2.13215984
+about	riba	10	0.50000000	0.81040400
+about	stories	2	0.06250000	2.10746723
+about	subscribers	3	0.09375000	1.69390491
+about	take	2	0.10000000	2.09534587
+about	update	2	0.08125000	5.12789211
+about	updates	4	0.12500000	1.73842999
+about	visit	2	0.10000000	1.19729272
+about	visit architecture	2	0.10000000	2.41984191
+about	visit architecture com	2	0.10000000	2.48883478
+about	want	2	0.10000000	2.76468240
+about	weekly	3	0.09375000	1.49911658
+about	weekly subscribers	3	0.09375000	1.76059628
+about	year	2	0.09375000	2.21192481
+about events	breaking	3	0.09375000	3.22791906
+about events	breaking news	3	0.09375000	3.35675193
+about events	competitions	3	0.09375000	3.15381109
+about events	dezeen	3	0.09375000	2.09215451
+about events	dezeen dezeen	3	0.09375000	2.83350379
+about events	dezeen dezeen weekly	3	0.09375000	2.83350379
+about events	dezeen weekly	3	0.09375000	2.58356204
+about events	dezeen weekly subscribers	3	0.09375000	2.79713614
+about events	news	3	0.09375000	2.38062120
+about events	occasional	3	0.09375000	2.97945770
+about events	occasional updates	3	0.09375000	3.13360838
+about events	receive	3	0.09375000	2.19360112
+about events	receive occasional	3	0.09375000	2.99384644
+about events	receive occasional updates	3	0.09375000	3.13360838
+about events	subscribers	3	0.09375000	2.69535345
+about events	updates	3	0.09375000	2.45219646
+about events	weekly	3	0.09375000	2.50056512
+about events	weekly subscribers	3	0.09375000	2.76204482
+about events competitions	breaking	3	0.09375000	3.28507747
+about events competitions	breaking news	3	0.09375000	3.41391035
+about events competitions	dezeen	3	0.09375000	2.14931292
+about events competitions	dezeen dezeen	3	0.09375000	2.89066220
+about events competitions	dezeen dezeen weekly	3	0.09375000	2.89066220
+about events competitions	dezeen weekly	3	0.09375000	2.64072046
+about events competitions	dezeen weekly subscribers	3	0.09375000	2.85429456
+about events competitions	news	3	0.09375000	2.43777961
+about events competitions	occasional	3	0.09375000	3.03661611
+about events competitions	occasional updates	3	0.09375000	3.19076679
+about events competitions	receive	3	0.09375000	2.25075954
+about events competitions	receive occasional	3	0.09375000	3.05100485
+about events competitions	receive occasional updates	3	0.09375000	3.19076679
+about events competitions	subscribers	3	0.09375000	2.75251186
+about events competitions	updates	3	0.09375000	2.50935487
+about events competitions	weekly	3	0.09375000	2.55772354
+about events competitions	weekly subscribers	3	0.09375000	2.81920324
+above	architects	2	0.06250000	4.08523848
+above	listen	2	0.06250000	4.74304629
+above	report	2	0.06250000	5.33083296
+above report	listen	2	0.06250000	5.84165858
+accessed	apr	3	0.18750000	3.27386427
+accessed	archdaily	3	0.18750000	2.91491918
+accessed	archdaily com	3	0.18750000	3.32038429
+accessed	com	3	0.18750000	2.41174178
+accessed	house	2	0.12500000	2.66917580
+accessed	https	3	0.18750000	3.36917445
+accessed	https www	3	0.18750000	3.65685652
+accessed	https www archdaily	3	0.18750000	3.76221704
+accessed	www	3	0.18750000	3.34448184
+accessed	www archdaily	3	0.18750000	3.50270584
+accessed	www archdaily com	3	0.18750000	3.62406670
+accessed https	apr	3	0.18750000	3.60410596
+accessed https	archdaily	3	0.18750000	3.24516087
+accessed https	archdaily com	3	0.18750000	3.65062597
+accessed https	com	3	0.18750000	2.74198346
+accessed https	house	2	0.12500000	2.99941748
+accessed https	www	3	0.18750000	3.67472353
+accessed https	www archdaily	3	0.18750000	3.83294753
+accessed https	www archdaily com	3	0.18750000	3.95430839
+accessed https www	apr	3	0.18750000	3.96701145
+accessed https www	archdaily	3	0.18750000	3.60806636
+accessed https www	archdaily com	3	0.18750000	4.01353147
+accessed https www	com	3	0.18750000	3.10488896
+accessed https www	house	2	0.12500000	3.36232298
+accessed https www	issn	2	0.12500000	4.35000371
+account	first	3	0.18750000	5.09444418
+account	following	3	0.18750000	4.05920151
+account	started	3	0.18750000	5.55397651
+account	started following	3	0.18750000	5.84165858
+achieve	breaking	2	0.08125000	6.11829082
+achieving	building	2	0.08125000	5.76675727
+achieving	housing	2	0.08125000	6.60379863
+address	email	4	0.12500000	3.57125239
+address	newsletters	4	0.12500000	4.38822492
+address	only	4	0.12500000	4.92982220
+address	only use	4	0.12500000	5.17668228
+address	requested	4	0.12500000	4.38822492
+address	send	4	0.12500000	4.70667865
+address	use	4	0.12500000	3.16578728
+advice	cookie	3	0.15000000	3.29569168
+advice	cookie statement	3	0.15000000	3.56762539
+advice	covid	3	0.15000000	3.77526476
+advice	information	3	0.15000000	3.27216118
+advice	information website	3	0.15000000	3.70115678
+advice	information website terms	3	0.15000000	3.81448547
+advice	latest	3	0.15000000	2.92044035
+advice	latest covid	2	0.10000000	3.63216391
+advice	read	3	0.15000000	3.89244701
+advice	riba	3	0.15000000	0.41328809
+advice	terms	3	0.15000000	2.89022657
+advice	use	3	0.15000000	2.49673765
+advice	website	3	0.15000000	3.27216118
+advice	website terms	3	0.15000000	3.39577513
+affairs	director	2	0.08125000	8.46966608
+affordable	development	2	0.10000000	5.92262764
+affordable	high	2	0.10000000	5.70673926
+affordable	high quality	2	0.10000000	7.56887953
+affordable	quality	2	0.10000000	6.47026724
+after	long	2	0.09375000	9.01971241
+agree	architecture	2	0.10000000	1.86979558
+agree	architecture com	2	0.10000000	3.56154634
+agree	com	2	0.10000000	2.47628030
+agree	experience	2	0.10000000	4.19943085
+agree	improve	2	0.10000000	3.56154634
+agree	terms	2	0.10000000	3.20260125
+agree	use	2	0.10000000	2.80911234
+agree	using	2	0.10000000	4.35000371
+agree	using architecture	2	0.10000000	4.57314726
+agree	using architecture com	2	0.10000000	4.70667865
+air	contemporary	2	0.06250000	8.03888316
+all	architects	2	0.08125000	1.74244697
+all	architecture	2	0.10000000	0.93861623
+all	contains	3	0.09375000	3.15646010
+all	creation	2	0.09375000	5.72140945
+all	daily	3	0.09375000	3.26467368
+all	day	4	0.14375000	3.62046171
+all	development	2	0.08125000	3.86751820
+all	dezeen	3	0.09375000	1.68422331
+all	dezeen daily	3	0.09375000	3.32351418
+all	events	3	0.15000000	2.92820144
+all	every	3	0.09375000	1.96799148
+all	every day	3	0.09375000	3.41882436
+all	large	2	0.08125000	5.02826227
+all	latest	4	0.14375000	2.66454118
+all	latest stories	3	0.09375000	3.38603454
+all	news	2	0.08125000	1.82958916
+all	one	4	0.16250000	4.18371545
+all	over	2	0.06250000	2.99355663
+all	people	2	0.06250000	2.19799444
+all	riba	2	0.10000000	0.00000000
+all	roof	2	0.10000000	5.06001097
+all	sent	3	0.09375000	2.26614485
+all	sent every	3	0.09375000	2.38920494
+all	sent every day	3	0.09375000	3.52418488
+all	series	2	0.06250000	4.33511509
+all	stories	3	0.09375000	3.10644968
+all over	people	2	0.06250000	5.90176251
+allshow	less	3	0.18750000	6.35248421
+allshow	see	3	0.18750000	5.36473451
+allshow less	see	3	0.18750000	6.05788169
+anti	bribery	6	0.30000000	5.08397288
+anti	corruption	6	0.30000000	5.08397288
+anti	corruption policy	6	0.30000000	5.37165495
+anti	policy	6	0.30000000	4.16768215
+anti bribery	corruption	6	0.30000000	5.37165495
+anti bribery	corruption policy	6	0.30000000	5.65933703
+anti bribery	policy	6	0.30000000	4.45536422
+any	anyone else	4	0.12500000	3.80477665
+any	anyone else without	4	0.12500000	3.80477665
+any	bottom	4	0.12500000	3.54241239
+any	clicking	4	0.12500000	3.70946647
+any	consent	4	0.12500000	3.46830442
+any	else	4	0.12500000	3.80477665
+any	else without	4	0.12500000	3.80477665
+any	idea	2	0.06250000	5.00874946
+any	link	4	0.12500000	3.70946647
+any	riba	2	0.10000000	0.18043572
+any	time	4	0.12500000	3.58966528
+any	unsubscribe	4	0.12500000	3.27414840
+any	unsubscribe link	4	0.12500000	3.91013717
+any	without	5	0.18750000	3.98709821
+any time	anyone else	4	0.12500000	4.03154997
+any time	anyone else without	4	0.12500000	4.03154997
+any time	bottom	4	0.12500000	3.76918571
+any time	clicking	4	0.12500000	3.93623979
+any time	consent	4	0.12500000	3.69507774
+any time	else	4	0.12500000	4.03154997
+any time	else without	4	0.12500000	4.03154997
+any time	link	4	0.12500000	3.93623979
+any time	unsubscribe	4	0.12500000	3.50092172
+any time	unsubscribe link	4	0.12500000	4.13691049
+any time	without	4	0.12500000	3.80840642
+anyone	consent	4	0.12500000	3.79038792
+anyone	details	4	0.12500000	3.53907349
+anyone	else	4	0.12500000	4.12686015
+anyone	else without	4	0.12500000	4.12686015
+anyone	give	4	0.12500000	4.03154997
+anyone	never	4	0.12500000	4.12686015
+anyone	never give	4	0.12500000	4.12686015
+anyone	requested	4	0.12500000	4.03154997
+anyone	unsubscribe	4	0.12500000	3.59623190
+anyone	without	4	0.12500000	3.90371660
+anyone else	consent	4	0.12500000	3.79038792
+anyone else	details	4	0.12500000	3.53907349
+anyone else	give	4	0.12500000	4.03154997
+anyone else	never	4	0.12500000	4.12686015
+anyone else	never give	4	0.12500000	4.12686015
+anyone else	requested	4	0.12500000	4.03154997
+anyone else	unsubscribe	4	0.12500000	3.59623190
+anyone else	without	4	0.12500000	3.90371660
+anyone else without	consent	4	0.12500000	3.79038792
+anyone else without	details	4	0.12500000	3.53907349
+anyone else without	give	4	0.12500000	4.03154997
+anyone else without	never	4	0.12500000	4.12686015
+anyone else without	never give	4	0.12500000	4.12686015
+anyone else without	requested	4	0.12500000	4.03154997
+anyone else without	time	4	0.12500000	3.91174877
+anyone else without	unsubscribe	4	0.12500000	3.59623190
+appointments	riba	4	0.20000000	3.02824787
+apr	archdaily	3	0.18750000	2.59646545
+apr	archdaily accessed	3	0.18750000	3.27386427
+apr	archdaily accessed https	3	0.18750000	3.60410596
+apr	archdaily com	3	0.18750000	3.00193056
+apr	com	3	0.18750000	2.09328805
+apr	house	2	0.12500000	2.35072207
+apr	https	3	0.18750000	3.05072072
+apr	https www	3	0.18750000	3.33840279
+apr	https www archdaily	3	0.18750000	3.44376331
+apr	www	3	0.18750000	3.02602811
+apr	www archdaily	3	0.18750000	3.18425211
+apr	www archdaily com	3	0.18750000	3.30561297
+april	published	3	0.18750000	8.32656523
+archdaily	archdaily accessed	3	0.18750000	2.91491918
+archdaily	archdaily accessed https	3	0.18750000	3.24516087
+archdaily	archdaily com	3	0.18750000	2.64298546
+archdaily	architecture	2	0.12500000	0.72239312
+archdaily	arquitetura	2	0.12500000	2.97945770
+archdaily	com	4	0.25000000	2.02202503
+archdaily	house	3	0.18750000	2.39724208
+archdaily	https	4	0.25000000	2.97945770
+archdaily	https www	4	0.25000000	3.26713977
+archdaily	https www archdaily	3	0.18750000	3.08481822
+archdaily	issn	2	0.12500000	2.97945770
+archdaily	new	2	0.12500000	1.81163034
+archdaily	take	3	0.18750000	2.87810521
+archdaily	there	3	0.18750000	4.18343051
+archdaily	www	4	0.25000000	2.95476509
+archdaily	www archdaily	3	0.18750000	2.82530702
+archdaily	www archdaily com	3	0.18750000	2.94666788
+archdaily accessed	archdaily com	3	0.18750000	3.32038429
+archdaily accessed	com	3	0.18750000	2.41174178
+archdaily accessed	house	2	0.12500000	2.66917580
+archdaily accessed	https	3	0.18750000	3.36917445
+archdaily accessed	https www	3	0.18750000	3.65685652
+archdaily accessed	https www archdaily	3	0.18750000	3.76221704
+archdaily accessed	www	3	0.18750000	3.34448184
+archdaily accessed	www archdaily	3	0.18750000	3.50270584
+archdaily accessed	www archdaily com	3	0.18750000	3.62406670
+archdaily accessed https	archdaily com	3	0.18750000	3.65062597
+archdaily accessed https	com	3	0.18750000	2.74198346
+archdaily accessed https	house	2	0.12500000	2.99941748
+archdaily accessed https	www	3	0.18750000	3.67472353
+archdaily accessed https	www archdaily	3	0.18750000	3.83294753
+archdaily accessed https	www archdaily com	3	0.18750000	3.95430839
+archdaily com	architecture	2	0.12500000	1.12785823
+archdaily com	arquitetura	2	0.12500000	3.38492281
+archdaily com	house	3	0.18750000	2.80270719
+archdaily com	https	4	0.25000000	3.38492281
+archdaily com	https www	4	0.25000000	3.67260488
+archdaily com	issn	2	0.12500000	3.38492281
+archdaily com	www	4	0.25000000	3.36023020
+archdaily take	there	3	0.18750000	7.22795294
+architect	architecture	2	0.10000000	1.60743131
+architect	collective voice	2	0.10000000	4.44431438
+architect	designed	2	0.08125000	5.37165495
+architect	find	2	0.10000000	4.08763944
+architect	house	2	0.08125000	2.66917580
+architect	new	2	0.08125000	2.48902917
+architect	new house	2	0.08125000	6.39022453
+architect	practice	2	0.10000000	4.23555957
+architect	professional	2	0.10000000	4.19299996
+architect	project	3	0.17500000	4.05600236
+architect	representative	2	0.10000000	4.59846506
+architect	student	2	0.10000000	4.44431438
+architect	voice	2	0.10000000	4.44431438
+architects	architecture	5	0.21250000	1.15482935
+architects	award	2	0.08125000	2.81432619
+architects	british	4	0.20000000	3.31204859
+architects	city	2	0.09375000	3.53519214
+architects	clients	2	0.11250000	5.18385077
+architects	collaboration	2	0.08125000	5.18385077
+architects	description	2	0.12500000	4.08523848
+architects	description provided	2	0.12500000	4.49070359
+architects	design	2	0.08125000	1.26722300
+architects	housing	2	0.10000000	3.52562269
+architects	including	2	0.06250000	3.40889842
+architects	institute	4	0.20000000	3.59334087
+architects	lead	2	0.11250000	5.18385077
+architects	london	2	0.08125000	0.97115353
+architects	must	2	0.11250000	5.18385077
+architects	new	5	0.22500000	2.30122498
+architects	new york	3	0.12500000	5.18385077
+architects	one	3	0.12500000	3.38379250
+architects	paul	2	0.09375000	5.18385077
+architects	primary	2	0.11250000	4.08523848
+architects	primary school	2	0.11250000	5.18385077
+architects	provided	2	0.12500000	3.79755641
+architects	riba	3	0.15000000	0.00000000
+architects	royal	4	0.20000000	1.50755010
+architects	royal institute	4	0.20000000	4.08523848
+architects	school	2	0.11250000	4.18240223
+architects	sector	2	0.10000000	5.18385077
+architects	some	2	0.09375000	5.18385077
+architects	text	2	0.12500000	3.79755641
+architects	text description	2	0.12500000	4.49070359
+architects	text description provided	2	0.12500000	5.18385077
+architects	winners	2	0.06250000	5.18385077
+architects	winning	2	0.08125000	3.72344843
+architects	york	3	0.12500000	4.17224986
+architects new	york	2	0.06250000	7.72042943
+architectural	design	2	0.11250000	3.38296705
+architectural	education	3	0.15000000	6.54130834
+architectural	exports	2	0.10000000	6.97417242
+architectural	high	2	0.10000000	5.11203216
+architectural	profession	3	0.16250000	6.97417242
+architectural	recognition	2	0.10000000	6.97417242
+architecture	area	3	0.17500000	3.28507747
+architecture	around	2	0.10000000	1.53332334
+architecture	art	2	0.06250000	2.38062120
+architecture	become	3	0.14375000	4.17238067
+architecture	best	4	0.21250000	2.35640694
+architecture	both	4	0.17500000	4.17238067
+architecture	brands	2	0.12500000	2.38062120
+architecture	british	2	0.10000000	1.60743131
+architecture	building	2	0.06250000	1.20710760
+architecture	built	2	0.08125000	2.69427876
+architecture	celebrated	2	0.10000000	2.09293913
+architecture	championed	2	0.10000000	2.09293913
+architecture	collective	2	0.10000000	2.22647052
+architecture	collective voice	2	0.10000000	2.22647052
+architecture	com	6	0.32500000	1.17472717
+architecture	com take	2	0.10000000	1.46433047
+architecture	competition	2	0.09375000	2.70604360
+architecture	completion	2	0.12500000	2.78608631
+architecture	completion year	2	0.12500000	3.07376838
+architecture	cookies	2	0.10000000	1.86979558
+architecture	decades	2	0.09375000	4.17238067
+architecture	design	8	0.35000000	1.71615523
+architecture	dezeen	2	0.06250000	0.00000000
+architecture	directly	2	0.08125000	4.17238067
+architecture	engineering	2	0.06250000	3.47923349
+architecture	excellence	2	0.10000000	3.57767356
+architecture	experience	2	0.10000000	1.71922272
+architecture	global	3	0.15000000	4.17238067
+architecture	help	4	0.21250000	2.06038652
+architecture	house	2	0.12500000	0.88211485
+architecture	https www archdaily	2	0.12500000	1.56969098
+architecture	images	2	0.09375000	1.27831205
+architecture	improve	2	0.10000000	1.08133822
+architecture	including	2	0.06250000	2.39742832
+architecture	industry	2	0.10000000	2.11665565
+architecture	industry visit	2	0.10000000	2.38062120
+architecture	institute	2	0.08125000	1.68108422
+architecture	international	2	0.08125000	2.00113158
+architecture	jobs	2	0.08125000	2.43326493
+architecture	latest	2	0.08125000	0.54496754
+architecture	learn	2	0.10000000	1.60743131
+architecture	learn more	2	0.10000000	1.68747402
+architecture	learn more about	2	0.10000000	1.77448540
+architecture	london	2	0.08125000	0.00000000
+architecture	magazine	2	0.06250000	4.17238067
+architecture	more	2	0.10000000	0.30771136
+architecture	more about	2	0.10000000	1.68747402
+architecture	most	2	0.11250000	2.95187856
+architecture	museum	2	0.06250000	0.77452219
+architecture	music	2	0.09375000	3.47923349
+architecture	news	3	0.14375000	0.85110523
+architecture	people	2	0.10000000	1.11896928
+architecture	practice	4	0.18125000	2.61242281
+architecture	practices	2	0.10000000	2.22647052
+architecture	products	2	0.12500000	2.56294276
+architecture	products used	2	0.12500000	2.78608631
+architecture	professional	4	0.20000000	2.66830327
+architecture	professional architect	2	0.10000000	2.22647052
+architecture	project	2	0.12500000	1.50168625
+architecture	related	2	0.10000000	1.98212476
+architecture	related industry	2	0.10000000	2.38062120
+architecture	related industry visit	2	0.10000000	2.56294276
+architecture	representative	2	0.10000000	2.38062120
+architecture	riba	8	0.40000000	0.00000000
+architecture	rooms	6	0.30000000	2.36340907
+architecture	short	2	0.10000000	1.53332334
+architecture	short survey	2	0.10000000	1.60743131
+architecture	student	2	0.10000000	2.22647052
+architecture	students	2	0.10000000	4.17238067
+architecture	study	7	0.35000000	2.87472238
+architecture	study rooms	6	0.30000000	3.07376838
+architecture	survey	2	0.10000000	1.49823202
+architecture	take	2	0.10000000	1.13983442
+architecture	terms	2	0.10000000	0.72239312
+architecture	through	2	0.06250000	1.53332334
+architecture	use	2	0.10000000	0.32890421
+architecture	use cookies	2	0.10000000	2.09293913
+architecture	used	2	0.12500000	2.56294276
+architecture	using	2	0.10000000	1.86979558
+architecture	visit	2	0.10000000	0.24178128
+architecture	voice	2	0.10000000	2.22647052
+architecture	way	2	0.11250000	4.17238067
+architecture	winning	2	0.09375000	2.85507918
+architecture	work	2	0.10000000	0.85365951
+architecture	world	3	0.16250000	1.62835883
+architecture	worldwide	2	0.11250000	4.17238067
+architecture	www archdaily	2	0.12500000	1.31017979
+architecture	www archdaily com	2	0.12500000	1.43154065
+architecture	year	3	0.18750000	1.94956054
+architecture com	cookies	2	0.10000000	3.56154634
+architecture com	experience	2	0.10000000	3.41097349
+architecture com	help	2	0.10000000	2.99836549
+architecture com	improve	4	0.20000000	3.46623617
+architecture com	learn	2	0.10000000	3.29918208
+architecture com	learn more	2	0.10000000	3.37922479
+architecture com	learn more about	2	0.10000000	3.46623617
+architecture com	more	2	0.10000000	1.99946213
+architecture com	more about	2	0.10000000	3.37922479
+architecture com	people	2	0.10000000	2.81072005
+architecture com	short	2	0.10000000	3.22507411
+architecture com	short survey	2	0.10000000	3.29918208
+architecture com	survey	2	0.10000000	3.18998279
+architecture com	take	2	0.10000000	2.83158519
+architecture com	terms	2	0.10000000	2.41414389
+architecture com	use	2	0.10000000	2.02065497
+architecture com	use cookies	2	0.10000000	3.78468990
+architecture com	using	2	0.10000000	3.56154634
+architecture com	visit	2	0.10000000	1.93353205
+architecture com take	help	2	0.10000000	3.52445859
+architecture com take	improve	2	0.10000000	3.29918208
+architecture com take	learn	2	0.10000000	3.82527518
+architecture com take	learn more	2	0.10000000	3.90531788
+architecture com take	learn more about	2	0.10000000	3.99232926
+architecture com take	more	2	0.10000000	2.52555522
+architecture com take	more about	2	0.10000000	3.90531788
+architecture com take	people	2	0.10000000	3.33681315
+architecture com take	short	2	0.10000000	3.75116720
+architecture com take	short survey	2	0.10000000	3.82527518
+architecture com take	survey	2	0.10000000	3.71607588
+architecture com take	visit	2	0.10000000	2.45962514
+architecture project	area	2	0.12500000	5.42881337
+architecture project	brands	2	0.12500000	4.86082933
+architecture project	completion	2	0.12500000	5.26629444
+architecture project	completion year	2	0.12500000	5.55397651
+architecture project	products	2	0.12500000	5.04315089
+architecture project	products used	2	0.12500000	5.26629444
+architecture project	used	2	0.12500000	5.04315089
+architecture project	year	2	0.12500000	4.02430357
+architecture study	riba	6	0.30000000	2.33510068
+architecture study	rooms	6	0.30000000	5.35444282
+architecture study rooms	riba	6	0.30000000	3.02824787
+area	project	2	0.12500000	4.83756049
+around	best	2	0.10000000	3.74637103
+around	best architecture	2	0.10000000	4.70667865
+around	celebrated	2	0.10000000	4.23667502
+around	central	2	0.08125000	5.24347976
+around	core	2	0.08125000	5.51377009
+around	corner	2	0.09375000	6.31611656
+around	form	3	0.15000000	4.64998331
+around	form size	2	0.10000000	4.92982220
+around	matter	2	0.10000000	4.52435709
+around	new	2	0.08125000	2.41492119
+around	size	2	0.10000000	4.53482839
+around	world	5	0.21250000	4.04035871
+arquitetura	com	2	0.12500000	2.47628030
+arquitetura	house	2	0.12500000	3.13917943
+arquitetura	https	2	0.12500000	3.43371297
+arquitetura	https www	2	0.12500000	3.72139505
+arquitetura	https www archdaily	2	0.12500000	3.82675556
+arquitetura	www	2	0.12500000	3.40902036
+arquitetura	www archdaily	2	0.12500000	3.56724437
+arquitetura	www archdaily com	2	0.12500000	3.68860522
+arrangement	road	2	0.08125000	9.16281326
+arrow	keyboard	8	0.40000000	5.77712006
+arrow	right	8	0.40000000	5.69707735
+arrow right	keyboard	8	0.40000000	6.47026724
+art	contemporary	2	0.06250000	6.24712369
+art	contemporary art	2	0.06250000	6.53480576
+art	design	2	0.06250000	3.45442601
+art	museum	2	0.06250000	4.23555957
+art	new	2	0.06250000	3.46985842
+article	listen	2	0.06250000	4.58889561
+article	report	2	0.06250000	5.17668228
+article	world	2	0.09375000	5.07834638
+article listen	report	2	0.06250000	6.42944525
+arts	fine	2	0.06250000	8.32656523
+arts	house	2	0.06250000	4.34315223
+arts	museum	2	0.06250000	4.92870675
+associates	courtesy	2	0.12500000	8.73203034
+attract	retain	2	0.10000000	8.95517389
+attractive	new	2	0.08125000	5.26161789
+australia	new	2	0.10000000	4.16300560
+australia	new zealand	2	0.10000000	7.85656160
+australia	zealand	2	0.10000000	7.16341442
+authors	favorite	3	0.18750000	3.70159242
+authors	follow personalize	3	0.18750000	3.23896890
+authors	following	3	0.18750000	3.24827129
+authors	offices	3	0.18750000	4.04989911
+authors	personalize	3	0.18750000	3.18490168
+authors	start	3	0.18750000	3.61703503
+authors	start following	3	0.18750000	3.73144538
+authors	stream	3	0.18750000	3.23896890
+authors	users	3	0.18750000	3.93211608
+authors offices	favorite	3	0.18750000	3.81937545
+authors offices	follow personalize	3	0.18750000	3.35675193
+authors offices	following	3	0.18750000	3.36605432
+authors offices	personalize	3	0.18750000	3.30268471
+authors offices	start	3	0.18750000	3.73481807
+authors offices	start following	3	0.18750000	3.84922842
+authors offices	stream	3	0.18750000	3.35675193
+authors offices	users	3	0.18750000	4.04989911
+available	collections	2	0.10000000	3.80913396
+available	download	2	0.10000000	4.07237197
+available	download purchase	2	0.10000000	4.39082570
+available	image	2	0.10000000	3.94453860
+available	image library	2	0.10000000	4.27304266
+available	image library images	2	0.10000000	4.27304266
+available	images	2	0.10000000	3.64073714
+available	library	2	0.10000000	3.61883846
+available	library images	2	0.10000000	4.27304266
+available	license	2	0.10000000	4.27304266
+available	purchase	2	0.10000000	4.27304266
+available	riba collections	2	0.10000000	4.16768215
+award	building	2	0.08125000	4.09037988
+award	engineering	2	0.06250000	6.10014150
+award	national	2	0.10000000	5.39149013
+award	riba	3	0.15000000	1.27182776
+award	riba national	2	0.10000000	6.79328868
+award	winner	2	0.10000000	6.79328868
+award	winning	3	0.11250000	5.65830875
+award	year	2	0.08125000	3.73422053
+awards	building	2	0.08125000	3.92498738
+awards	celebrated	2	0.10000000	4.54845464
+awards	championed	2	0.10000000	4.54845464
+awards	competitions	3	0.15000000	4.12237025
+awards	enter	2	0.10000000	5.52928390
+awards	including	2	0.06250000	4.85294383
+awards	prizes	2	0.10000000	4.54845464
+awards	riba	3	0.15000000	1.10643527
+awards	work	2	0.08125000	3.10153566
+awards	years	2	0.10000000	5.01845827
+background	listen	2	0.06250000	4.45536422
+background	news	2	0.06250000	3.88469860
+background	news report	2	0.06250000	5.20566982
+background	report	2	0.06250000	5.04315089
+background listen	listen	2	0.06250000	4.45536422
+background listen	news	2	0.06250000	3.88469860
+background listen	news report	2	0.06250000	5.20566982
+background listen	report	2	0.06250000	5.04315089
+bar	failed	2	0.06250000	6.15181351
+bar	listen	2	0.06250000	3.66690686
+bar	news	2	0.06250000	3.09624124
+bar	riba	6	0.30000000	2.42211206
+bar	wives	2	0.06250000	5.86413144
+based	follow	3	0.18750000	3.19076679
+based	follow personalize	3	0.18750000	3.13360838
+based	now	3	0.18750000	3.71475050
+based	now receive	3	0.18750000	4.23222067
+based	now receive updates	3	0.18750000	4.41454223
+based	personalize	3	0.18750000	3.07954116
+based	receive	3	0.18750000	2.78138779
+based	receive updates	3	0.18750000	4.23222067
+based	stream	3	0.18750000	3.13360838
+based	updates	3	0.18750000	3.03998312
+below	ground	2	0.08125000	8.39555810
+below	whole	2	0.09375000	8.39555810
+benefits	riba	2	0.10000000	3.02824787
+best	buildings	2	0.10000000	4.82728374
+best	celebrated	2	0.10000000	4.30598682
+best	championed	2	0.10000000	4.30598682
+best	discover	2	0.10000000	4.43951821
+best	new	4	0.18125000	3.28657947
+best	prizes	2	0.10000000	4.30598682
+best	selection	2	0.08125000	6.38542836
+best	world	3	0.15000000	3.76136382
+best	year	2	0.08125000	3.32636021
+best architecture	celebrated	2	0.10000000	5.26629444
+best architecture	championed	2	0.10000000	5.26629444
+best architecture	prizes	2	0.10000000	5.26629444
+best architecture	world	2	0.10000000	4.31620633
+better	deliver	2	0.10000000	7.56887953
+better	sustainable	2	0.10000000	7.56887953
+bistro	caf	2	0.10000000	6.06480213
+bistro	riba	2	0.10000000	1.92963558
+bistro	riba caf	2	0.10000000	7.85656160
+block	site	2	0.08125000	7.79593698
+body	membership	2	0.10000000	6.75794931
+books	riba	6	0.30000000	3.02824787
+bookshop	riba	10	0.50000000	3.02824787
+bookshops	riba	4	0.20000000	3.02824787
+bottom	clicking	4	0.12500000	3.76918571
+bottom	email	4	0.12500000	2.95221318
+bottom	emailing	4	0.12500000	4.02701482
+bottom	every	4	0.12500000	2.70134508
+bottom	every email	4	0.12500000	3.91578918
+bottom	every newsletter	4	0.12500000	5.06846869
+bottom	link	4	0.12500000	3.76918571
+bottom	newsletter	4	0.12500000	3.30488010
+bottom	time	4	0.12500000	3.64938451
+bottom	unsubscribe	4	0.12500000	3.33386764
+bottom	unsubscribe link	4	0.12500000	3.96985641
+boutique	design	2	0.06250000	5.24618548
+brands	products	2	0.12500000	5.33083296
+brands	products used	2	0.12500000	5.55397651
+brands	project	2	0.12500000	4.26957646
+brands	used	2	0.12500000	5.33083296
+breaking	competitions	3	0.09375000	3.14276125
+breaking	events	3	0.09375000	2.85507918
+breaking	events competitions	3	0.09375000	3.22791906
+breaking	news	4	0.12500000	2.65725344
+breaking	occasional	4	0.12500000	3.25608994
+breaking	occasional updates	4	0.12500000	3.41024062
+breaking	occasional updates about	3	0.09375000	3.41024062
+breaking	receive	3	0.09375000	2.18255129
+breaking	receive occasional	3	0.09375000	2.98279660
+breaking	receive occasional updates	3	0.09375000	3.12255854
+breaking	updates	4	0.12500000	2.72882869
+breaking	updates about	3	0.09375000	3.28507747
+breaking	updates about events	3	0.09375000	3.41024062
+breaking news	competitions	3	0.09375000	3.27159412
+breaking news	events	3	0.09375000	2.98391205
+breaking news	events competitions	3	0.09375000	3.35675193
+breaking news	occasional	4	0.12500000	3.38492281
+breaking news	occasional updates	4	0.12500000	3.53907349
+breaking news	occasional updates about	3	0.09375000	3.53907349
+breaking news	receive	3	0.09375000	2.31138416
+breaking news	receive occasional	3	0.09375000	3.11162947
+breaking news	receive occasional updates	3	0.09375000	3.25139142
+breaking news	updates	4	0.12500000	2.85766156
+breaking news	updates about	3	0.09375000	3.41391035
+breaking news	updates about events	3	0.09375000	3.53907349
+bribery	corruption	6	0.30000000	5.08397288
+bribery	corruption policy	6	0.30000000	5.37165495
+bribery	policy	6	0.30000000	4.16768215
+british	institute	4	0.20000000	4.79971463
+british	new	2	0.10000000	2.69666853
+british	riba	3	0.15000000	0.86876362
+british	royal	4	0.20000000	2.71392386
+british	royal institute	4	0.20000000	5.29161225
+british	work	3	0.15000000	3.47696848
+british architects	institute	4	0.20000000	5.57290452
+british architects	royal	4	0.20000000	3.48711375
+british architects	royal institute	4	0.20000000	6.06480213
+budget	form	2	0.10000000	5.27413761
+budget	form size	2	0.10000000	5.95944162
+budget	matter	2	0.10000000	5.55397651
+budget	size	2	0.10000000	5.56444781
+budget	world	2	0.10000000	4.31620633
+building	create	2	0.06250000	5.76675727
+building	design	3	0.11250000	2.86869908
+building	excellence	2	0.08125000	5.65755798
+building	form	2	0.06250000	3.91830246
+building	home	2	0.08125000	5.31128175
+building	housing	2	0.08125000	4.59403701
+building	metre	2	0.06250000	5.76675727
+building	more	2	0.06250000	2.12523152
+building	most	2	0.11250000	5.23940235
+building	projects	2	0.09375000	5.29675364
+building	work	2	0.09375000	3.07664477
+buildings	exhibitions	2	0.10000000	6.70388209
+buildings	riba	2	0.10000000	1.47010325
+buildings	spaces	2	0.09375000	5.61644310
+buildings	world	2	0.08125000	4.15986026
+built	environment	2	0.10000000	6.99156417
+built	more	2	0.08125000	3.61240267
+built	natural	2	0.09375000	6.99156417
+business	riba	6	0.30000000	3.02824787
+caf	riba	10	0.50000000	2.84592631
+campaigns	policy	10	0.50000000	5.55397651
+celebrated	championed	2	0.10000000	4.79629081
+celebrated	prizes	2	0.10000000	4.79629081
+celebrated	riba awards	2	0.10000000	5.26629444
+center	founded	2	0.12500000	8.03888316
+central	courtyard	2	0.06250000	6.07527343
+central	design	2	0.09375000	4.31664953
+championed	prizes	2	0.10000000	4.79629081
+championed	riba	2	0.10000000	0.94880632
+championed	riba awards	2	0.10000000	5.26629444
+chapters	nations	10	0.50000000	5.14851140
+chapters	nations regions	10	0.50000000	6.24712369
+chapters	regions	10	0.50000000	5.55397651
+charity	charter	10	0.50000000	2.38289135
+charity	incorporated	10	0.50000000	1.94757328
+charity	info	7	0.35000000	1.83634764
+charity	info riba	7	0.35000000	2.00819790
+charity	info riba org	7	0.35000000	2.07273642
+charity	org	10	0.50000000	2.27526068
+charity	org registered	10	0.50000000	2.38289135
+charity	registered	10	0.50000000	2.38289135
+charity	riba	10	0.50000000	0.46329851
+charity	riba org	10	0.50000000	2.21583726
+charity	riba org registered	10	0.50000000	2.29587997
+charity	royal	10	0.50000000	2.02077668
+charity	royal charter	10	0.50000000	2.21583726
+charity	support	3	0.15000000	1.58893947
+charity	support riba	3	0.15000000	2.00819790
+charity	support riba org	3	0.15000000	2.07273642
+charter	incorporated	10	0.50000000	2.11462736
+charter	org registered	10	0.50000000	2.54994543
+charter	org registered charity	10	0.50000000	2.64525561
+charter	rc000484	10	0.50000000	3.33840279
+charter	rc000484 riba	10	0.50000000	3.56154634
+charter	registered	10	0.50000000	2.54994543
+charter	registered charity	10	0.50000000	2.64525561
+charter	riba	10	0.50000000	0.63035259
+charter	riba org registered	10	0.50000000	2.46293406
+charter	royal	10	0.50000000	2.18783077
+chartered	practices	2	0.10000000	6.31611656
+chartered	riba	2	0.10000000	2.33510068
+chartered practices	riba	2	0.10000000	3.02824787
+check	email	4	0.12500000	3.38893083
+check	inbox	4	0.12500000	4.52435709
+check	please	5	0.17500000	4.20590336
+check	receive	4	0.12500000	2.95574117
+check	shortly	4	0.12500000	4.65788848
+check	shortly receive	4	0.12500000	4.65788848
+check	welcome	4	0.12500000	4.52435709
+check	welcome email	4	0.12500000	4.65788848
+chief	operations	2	0.08125000	8.46966608
+circulation	integrating	2	0.09375000	9.01971241
+cite	house	2	0.12500000	5.44176452
+city	climate	2	0.09375000	7.37105379
+city	island	2	0.06250000	7.37105379
+city	new	2	0.12500000	3.90064134
+city	public	2	0.11250000	6.76491798
+class	world	3	0.13125000	5.92564424
+clicking	consent	4	0.12500000	3.69507774
+clicking	every	4	0.12500000	2.86839916
+clicking	every newsletter	4	0.12500000	5.23552278
+clicking	link	4	0.12500000	3.93623979
+clicking	newsletter	4	0.12500000	3.47193419
+clicking	time	4	0.12500000	3.81643859
+clicking	unsubscribe	4	0.12500000	3.50092172
+clicking	unsubscribe link	4	0.12500000	4.13691049
+collections	discover	2	0.10000000	4.34813046
+collections	discover over	2	0.10000000	4.68460270
+collections	image	2	0.10000000	3.76831197
+collections	image library	2	0.10000000	4.09681603
+collections	image library images	2	0.10000000	4.09681603
+collections	images	2	0.10000000	3.46451051
+collections	library	7	0.35000000	4.69537479
+collections	library images	2	0.10000000	4.09681603
+collections	over	2	0.10000000	4.03619141
+collections	riba	2	0.10000000	0.36711458
+collections	through	2	0.08125000	3.91734754
+collective	members	2	0.10000000	5.39982583
+collective	practices	2	0.10000000	5.06335359
+collective	professional	2	0.10000000	4.81203916
+collective	professional architect	2	0.10000000	5.06335359
+collective	riba	2	0.10000000	1.08233772
+collective	voice	2	0.10000000	5.06335359
+collective voice	members	2	0.10000000	5.39982583
+collective voice	practices	2	0.10000000	5.06335359
+collective voice	professional	2	0.10000000	4.81203916
+collective voice	professional architect	2	0.10000000	5.06335359
+collective voice	riba	2	0.10000000	1.08233772
+com	cookies	2	0.10000000	2.47628030
+com	dezeen	3	0.09375000	0.74167924
+com	email	3	0.09375000	1.27631552
+com	emailing	3	0.09375000	2.35111716
+com	every email	3	0.09375000	2.23989152
+com	experience	2	0.10000000	2.32570744
+com	help	2	0.10000000	1.91309944
+com	house	3	0.18750000	1.89406468
+com	https	4	0.25000000	2.47628030
+com	https www	4	0.25000000	2.76396237
+com	https www archdaily	4	0.25000000	2.86932289
+com	improve	4	0.20000000	2.38097012
+com	issn	2	0.12500000	2.47628030
+com	learn	2	0.10000000	2.21391603
+com	learn more	2	0.10000000	2.29395874
+com	learn more about	2	0.10000000	2.38097012
+com	more	2	0.10000000	0.91419608
+com	more about	2	0.10000000	2.29395874
+com	part	2	0.06250000	2.68700133
+com	people	2	0.10000000	1.72545401
+com	privacy	3	0.09375000	1.53367226
+com	privacy dezeen	3	0.09375000	3.16942748
+com	ribaj	2	0.10000000	4.77886539
+com	short	2	0.10000000	2.13980806
+com	short survey	2	0.10000000	2.21391603
+com	survey	2	0.10000000	2.10471674
+com	take	2	0.10000000	1.74631914
+com	terms	2	0.10000000	1.32887785
+com	use	2	0.10000000	0.93538893
+com	use cookies	2	0.10000000	2.69942385
+com	using	2	0.10000000	2.47628030
+com	using architecture	2	0.10000000	2.69942385
+com	visit	2	0.10000000	0.84826600
+com	visit architecture	2	0.10000000	2.07081519
+com	www	4	0.25000000	2.45158769
+com	www archdaily	4	0.25000000	2.60981169
+com take	help	2	0.10000000	3.38135774
+com take	improve	2	0.10000000	3.15608124
+com take	learn	2	0.10000000	3.68217433
+com take	learn more	2	0.10000000	3.76221704
+com take	learn more about	2	0.10000000	3.84922842
+com take	more	2	0.10000000	2.38245438
+com take	more about	2	0.10000000	3.76221704
+com take	people	2	0.10000000	3.19371230
+com take	short	2	0.10000000	3.60806636
+com take	short survey	2	0.10000000	3.68217433
+com take	survey	2	0.10000000	3.57297504
+com take	visit	2	0.10000000	2.31652430
+com take	visit architecture	2	0.10000000	3.53907349
+commercial	impressive	2	0.08125000	9.16281326
+community	spaces	2	0.08125000	7.23912624
+competition	design	3	0.12500000	4.06753049
+competition	museum	2	0.09375000	4.56098197
+competition	year	2	0.09375000	4.63740804
+competitions	dezeen weekly subscribers	3	0.09375000	2.71197834
+competitions	events	3	0.09375000	2.78097121
+competitions	news	3	0.09375000	2.29546339
+competitions	occasional	3	0.09375000	2.89429989
+competitions	occasional updates	3	0.09375000	3.04845057
+competitions	occasional updates about	3	0.09375000	3.33613264
+competitions	receive	3	0.09375000	2.10844331
+competitions	receive occasional	3	0.09375000	2.90868863
+competitions	receive occasional updates	3	0.09375000	3.04845057
+competitions	subscribers	3	0.09375000	2.61019564
+competitions	updates	3	0.09375000	2.36703865
+competitions	updates about	3	0.09375000	3.21096950
+competitions	updates about events	3	0.09375000	3.33613264
+competitions	weekly subscribers	3	0.09375000	2.67688702
+complete	today	2	0.08125000	9.16281326
+completely	courtyard	2	0.09375000	7.41027450
+completion	project	2	0.12500000	4.67504156
+completion	year	2	0.12500000	4.71745075
+completion year	project	2	0.12500000	4.96272364
+complex	design	2	0.08125000	4.44383901
+complex	schemes	2	0.10000000	8.36046678
+concert	hall	2	0.06250000	9.42517752
+consent	details	4	0.12500000	3.20260125
+consent	else	4	0.12500000	3.79038792
+consent	else without	4	0.12500000	3.79038792
+consent	give	4	0.12500000	3.69507774
+consent	never give	4	0.12500000	3.79038792
+consent	time	4	0.12500000	3.57527654
+consent	unsubscribe	4	0.12500000	3.25975967
+consent	without	4	0.12500000	3.56724437
+constant	country	2	0.06250000	7.22795294
+constant	despite	2	0.06250000	6.71712732
+constant	opposition	2	0.06250000	7.22795294
+constant opposition	country	2	0.06250000	7.63341805
+constant opposition	despite	2	0.06250000	7.12259243
+construction	design	2	0.08125000	4.47893033
+construction	firm	2	0.09375000	7.41472885
+contact	riba	10	0.50000000	2.33510068
+contact	visit	10	0.50000000	4.33142732
+containing	curated	3	0.09375000	3.25139142
+containing	curated newsletter	3	0.09375000	3.31592994
+containing	dezeen	4	0.12500000	2.27447606
+containing	dezeen dezeen	3	0.09375000	2.72814327
+containing	dezeen dezeen weekly	3	0.09375000	2.72814327
+containing	dezeen weekly	3	0.09375000	2.47820153
+containing	dezeen weekly subscribers	3	0.09375000	2.69177563
+containing	every	4	0.12500000	2.55824424
+containing	every thursday	3	0.09375000	3.21056942
+containing	highlights	4	0.12500000	3.14759462
+containing	newsletter	4	0.12500000	3.16177926
+containing	sent	4	0.12500000	2.85639761
+containing	sent every	4	0.12500000	2.97945770
+containing	sent every thursday	3	0.09375000	3.29395103
+containing	subscribers	3	0.09375000	2.58999293
+containing	thursday	3	0.09375000	3.06214942
+containing	weekly	3	0.09375000	2.39520461
+containing	weekly subscribers	3	0.09375000	2.65668431
+containing highlights	curated	3	0.09375000	3.25139142
+containing highlights	curated newsletter	3	0.09375000	3.31592994
+containing highlights	dezeen	3	0.09375000	1.98679399
+containing highlights	dezeen dezeen	3	0.09375000	2.72814327
+containing highlights	dezeen dezeen weekly	3	0.09375000	2.72814327
+containing highlights	dezeen weekly	3	0.09375000	2.47820153
+containing highlights	dezeen weekly subscribers	3	0.09375000	2.69177563
+containing highlights	every	3	0.09375000	2.27056216
+containing highlights	every thursday	3	0.09375000	3.21056942
+containing highlights	newsletter	3	0.09375000	2.87409719
+containing highlights	receive	3	0.09375000	2.08824061
+containing highlights	receive occasional	3	0.09375000	2.88848592
+containing highlights	receive occasional updates	3	0.09375000	3.02824787
+containing highlights	sent	3	0.09375000	2.56871554
+containing highlights	sent every	3	0.09375000	2.69177563
+containing highlights	sent every thursday	3	0.09375000	3.29395103
+containing highlights	subscribers	3	0.09375000	2.58999293
+containing highlights	thursday	3	0.09375000	3.06214942
+containing highlights	weekly	3	0.09375000	2.39520461
+containing highlights	weekly subscribers	3	0.09375000	2.65668431
+contains	daily	3	0.09375000	3.99802728
+contains	day	3	0.09375000	3.92637129
+contains	dezeen	3	0.09375000	2.41757691
+contains	dezeen daily	3	0.09375000	4.05686778
+contains	every	3	0.09375000	2.70134508
+contains	every day	3	0.09375000	4.15217796
+contains	latest	3	0.09375000	2.97045077
+contains	latest stories	3	0.09375000	4.11938814
+contains	sent	3	0.09375000	2.99949845
+contains	sent every	3	0.09375000	3.12255854
+contains	sent every day	3	0.09375000	4.25753848
+contains	stories	3	0.09375000	3.83980328
+contains all	daily	3	0.09375000	4.07806999
+contains all	day	3	0.09375000	4.00641400
+contains all	dezeen	3	0.09375000	2.49761961
+contains all	dezeen daily	3	0.09375000	4.13691049
+contains all	every	3	0.09375000	2.78138779
+contains all	every day	3	0.09375000	4.23222067
+contains all	latest	3	0.09375000	3.05049347
+contains all	latest stories	3	0.09375000	4.19943085
+contains all	sent	3	0.09375000	3.07954116
+contains all	sent every	3	0.09375000	3.20260125
+contains all	sent every day	3	0.09375000	4.33758119
+contains all	stories	3	0.09375000	3.91984598
+contemporary	museum	2	0.06250000	4.64102468
+contemporary	new	2	0.06250000	3.87532353
+contemporary art	museum	2	0.06250000	4.92870675
+contemporary art	new	2	0.06250000	4.16300560
+content	help	2	0.10000000	4.47997003
+content	improve	2	0.10000000	4.25469353
+content	short	2	0.10000000	4.70667865
+content	short survey	2	0.10000000	4.78078662
+content	survey	2	0.10000000	4.67158733
+contracts	riba	10	0.50000000	3.02824787
+cookie	information	3	0.15000000	3.24806363
+cookie	information website	3	0.15000000	3.67705923
+cookie	information website terms	3	0.15000000	3.79038792
+cookie	statement	10	0.50000000	4.07010182
+cookie	terms	5	0.25000000	3.37695464
+cookie	use	5	0.25000000	2.98346572
+cookie	website	5	0.25000000	3.75888925
+cookie	website terms	5	0.25000000	3.88250321
+cookie statement	information	3	0.15000000	3.51999734
+cookie statement	information website	3	0.15000000	3.94899295
+cookie statement	information website terms	3	0.15000000	4.06232163
+cookie statement	terms	5	0.25000000	3.64888836
+cookie statement	use	5	0.25000000	3.25539944
+cookie statement	website	5	0.25000000	4.03082297
+cookie statement	website terms	5	0.25000000	4.15443692
+cookies	experience	2	0.10000000	4.19943085
+cookies	improve	2	0.10000000	3.56154634
+cookies	terms	2	0.10000000	3.20260125
+cookies	use	2	0.10000000	2.80911234
+cookies	using	2	0.10000000	4.35000371
+cookies	using architecture	2	0.10000000	4.57314726
+cookies	using architecture com	2	0.10000000	4.70667865
+core	high	2	0.10000000	6.49832652
+corruption	policy	6	0.30000000	4.16768215
+council	development	2	0.08125000	7.30892201
+country	opposition	2	0.06250000	7.22795294
+courtyard	into	2	0.09375000	5.58572521
+courtyard	more	2	0.06250000	3.07560156
+courtyard	series	2	0.09375000	6.42944525
+courtyard	view	2	0.06250000	7.41027450
+covid	information	2	0.10000000	3.32217160
+covid	information website	2	0.10000000	3.75116720
+covid	information website terms	2	0.10000000	3.86449589
+covid	latest	3	0.15000000	3.37591587
+covid	read	3	0.15000000	4.34792254
+covid	riba	3	0.15000000	0.86876362
+covid	terms	2	0.10000000	2.94023699
+covid	use	2	0.10000000	2.54674807
+covid	website	2	0.10000000	3.32217160
+covid	website terms	2	0.10000000	3.44578555
+create	experience	2	0.06250000	5.80886876
+created	firm	2	0.09375000	8.03888316
+cultural	events	2	0.08125000	4.08734363
+cultural	museum	2	0.09375000	4.50126274
+cultural	new	2	0.08125000	3.59246074
+cultural	one	2	0.09375000	5.40591576
+cultural	programmes	2	0.08125000	7.49365611
+culture	held	2	0.11250000	8.83739086
+curated	dezeen	3	0.09375000	2.20993754
+curated	dezeen weekly	3	0.09375000	2.70134508
+curated	every	3	0.09375000	2.49370571
+curated	every thursday	3	0.09375000	3.43371297
+curated	every thursday containing	3	0.09375000	3.68217433
+curated	highlights	3	0.09375000	3.08305610
+curated	newsletter	3	0.09375000	3.09724074
+curated	sent	3	0.09375000	2.79185909
+curated	sent every	3	0.09375000	2.91491918
+curated	sent every thursday	3	0.09375000	3.51709458
+curated	thursday	3	0.09375000	3.28529297
+curated	thursday containing	3	0.09375000	3.53907349
+curated	thursday containing highlights	3	0.09375000	3.41391035
+curated	weekly	3	0.09375000	2.61834816
+curated newsletter	dezeen	3	0.09375000	2.27447606
+curated newsletter	dezeen weekly	3	0.09375000	2.76588360
+curated newsletter	every	3	0.09375000	2.55824424
+curated newsletter	every thursday	3	0.09375000	3.49825149
+curated newsletter	every thursday containing	3	0.09375000	3.74671285
+curated newsletter	highlights	3	0.09375000	3.14759462
+curated newsletter	sent	3	0.09375000	2.85639761
+curated newsletter	sent every	3	0.09375000	2.97945770
+curated newsletter	sent every thursday	3	0.09375000	3.58163310
+curated newsletter	thursday	3	0.09375000	3.34983149
+curated newsletter	thursday containing	3	0.09375000	3.60361201
+curated newsletter	thursday containing highlights	3	0.09375000	3.47844887
+curated newsletter	weekly	3	0.09375000	2.68288668
+daily	day	3	0.09375000	4.03458488
+daily	dezeen	4	0.12500000	2.81347256
+daily	dezeen weekly	2	0.06250000	2.61173292
+daily	every	3	0.09375000	2.80955866
+daily	every day	3	0.09375000	4.26039155
+daily	sent	3	0.09375000	3.10771204
+daily	sent every	3	0.09375000	3.23077213
+daily	sent every day	3	0.09375000	4.36575206
+daily	weekly	2	0.06250000	2.52873600
+daily dezeen	dezeen	2	0.06250000	4.28937908
+daily dezeen	weekly	2	0.06250000	4.69778970
+daily dezeen weekly	dezeen	2	0.06250000	4.98252626
+day	dezeen	3	0.09375000	2.45413450
+day	dezeen daily	3	0.09375000	4.09342538
+day	every	3	0.09375000	2.73790268
+day	latest	3	0.09375000	3.00700836
+day	latest stories	3	0.09375000	4.15594573
+day	sent	3	0.09375000	3.03605605
+day	sent every	3	0.09375000	3.15911614
+day	stories	3	0.09375000	3.87636087
+deliver	quality	2	0.10000000	7.16341442
+description	provided	2	0.12500000	6.24712369
+description	text	2	0.12500000	6.24712369
+description provided	text	2	0.12500000	6.65258880
+design	dezeen	3	0.09375000	1.20899934
+design	events	2	0.08125000	1.83987300
+design	firm	2	0.06250000	3.85989112
+design	first	3	0.15625000	3.21803724
+design	gehry	2	0.06250000	5.24618548
+design	goal	2	0.09375000	5.24618548
+design	high	2	0.10000000	3.38404522
+design	home	2	0.11250000	4.42298518
+design	house	2	0.11250000	1.85055915
+design	jobs	2	0.08125000	3.50706975
+design	leading	2	0.08125000	4.14757320
+design	llp	2	0.08125000	5.24618548
+design	london	2	0.08125000	1.03348825
+design	made	2	0.06250000	4.14757320
+design	major	2	0.06250000	5.24618548
+design	museum	4	0.15625000	2.76461774
+design	only	2	0.08125000	2.95910458
+design	place	2	0.09375000	1.46960045
+design	planning	2	0.08125000	5.24618548
+design	project	2	0.11250000	2.47013055
+design	review	2	0.11250000	4.64004968
+design	roof	2	0.09375000	4.52024848
+design	team	2	0.12500000	4.65839882
+design	through	2	0.08125000	2.86949242
+design	urban	2	0.08125000	3.44168699
+design	use	2	0.08125000	1.19506966
+design	well	2	0.11250000	5.24618548
+design	white	2	0.09375000	5.24618548
+design	winning	2	0.06250000	3.52341889
+design	work	2	0.11250000	2.04524736
+design	worked	3	0.11250000	5.24618548
+designed	house	2	0.08125000	4.42319494
+designed	museum	2	0.06250000	4.74638519
+designer	range	2	0.06250000	9.42517752
+designs	exhibition	2	0.06250000	7.34573598
+designs	presented	2	0.06250000	8.73203034
+despite	opposition	2	0.06250000	6.71712732
+despite	part	2	0.06250000	5.72387555
+despite	part part	2	0.06250000	6.71712732
+details	else	4	0.12500000	3.53907349
+details	else without	4	0.12500000	3.53907349
+details	give	4	0.12500000	3.44376331
+details	more	4	0.12500000	2.20013282
+details	never	4	0.12500000	3.53907349
+details	never give	4	0.12500000	3.53907349
+details	notice	4	0.12500000	3.53907349
+details	please	4	0.12500000	3.10729107
+details	please see	4	0.12500000	4.04989911
+details	privacy	4	0.12500000	2.88414752
+details	privacy notice	4	0.12500000	3.64443400
+details	requested	4	0.12500000	3.44376331
+details	see	4	0.12500000	3.16750993
+details	without	4	0.12500000	3.31592994
+details please	more	4	0.12500000	3.48106667
+details please	notice	4	0.12500000	4.82000733
+details please	privacy	4	0.12500000	4.16508137
+details please	privacy notice	4	0.12500000	4.92536785
+details please	see	4	0.12500000	4.44844378
+details please see	more	4	0.12500000	3.70421022
+details please see	notice	4	0.12500000	5.04315089
+details please see	privacy	4	0.12500000	4.38822492
+details please see	privacy notice	4	0.12500000	5.14851140
+development	executive	2	0.08125000	7.30892201
+development	owned	2	0.08125000	7.30892201
+development	urban	2	0.09375000	5.64752435
+dezeen	dezeen daily	2	0.06250000	2.17916588
+dezeen	dezeen weekly	3	0.09375000	1.43674765
+dezeen	dezeen weekly subscribers	3	0.09375000	1.65032175
+dezeen	email	3	0.09375000	1.47997639
+dezeen	emailing	3	0.09375000	2.55477803
+dezeen	every	4	0.12500000	1.51679036
+dezeen	every day	3	0.09375000	2.67994117
+dezeen	every email	3	0.09375000	2.44355239
+dezeen	every thursday	4	0.12500000	2.45679762
+dezeen	every thursday containing	3	0.09375000	2.41757691
+dezeen	highlights	4	0.12500000	2.10614075
+dezeen	latest	4	0.12500000	1.78589605
+dezeen	latest stories	4	0.12500000	2.93483342
+dezeen	newsletter	4	0.12500000	2.12032538
+dezeen	occasional	4	0.12500000	2.12032538
+dezeen	occasional updates	4	0.12500000	2.27447606
+dezeen	occasional updates about	3	0.09375000	2.27447606
+dezeen	privacy	3	0.09375000	1.73733313
+dezeen	receive	3	0.09375000	1.04678673
+dezeen	receive occasional	3	0.09375000	1.84703205
+dezeen	receive occasional updates	3	0.09375000	1.98679399
+dezeen	sent	4	0.12500000	1.81494373
+dezeen	sent every	4	0.12500000	1.93800383
+dezeen	sent every day	3	0.09375000	2.78530169
+dezeen	sent every thursday	4	0.12500000	2.54017923
+dezeen	stories	4	0.12500000	2.65524856
+dezeen	subscribers	3	0.09375000	1.54853906
+dezeen	thursday	4	0.12500000	2.30837761
+dezeen	thursday containing	3	0.09375000	2.27447606
+dezeen	thursday containing highlights	3	0.09375000	2.14931292
+dezeen	updates	4	0.12500000	1.59306414
+dezeen	updates about	3	0.09375000	2.14931292
+dezeen	updates about events	3	0.09375000	2.27447606
+dezeen	weekly	4	0.12500000	1.64143281
+dezeen	weekly subscribers	3	0.09375000	1.61523043
+dezeen com	email	3	0.09375000	3.90772462
+dezeen com	emailing	3	0.09375000	4.98252626
+dezeen com	every	3	0.09375000	3.65685652
+dezeen com	every email	3	0.09375000	4.87130063
+dezeen com	privacy	3	0.09375000	4.16508137
+dezeen daily	dezeen weekly	2	0.06250000	2.67057342
+dezeen daily	every	3	0.09375000	2.86839916
+dezeen daily	every day	3	0.09375000	4.31923205
+dezeen daily	sent	3	0.09375000	3.16655254
+dezeen daily	sent every	3	0.09375000	3.28961263
+dezeen daily	sent every day	3	0.09375000	4.42459256
+dezeen daily	weekly	2	0.06250000	2.58757650
+dezeen daily dezeen	weekly	2	0.06250000	5.39093688
+dezeen dezeen	every	3	0.09375000	1.97045757
+dezeen dezeen	every thursday	3	0.09375000	2.91046483
+dezeen dezeen	every thursday containing	3	0.09375000	3.15892619
+dezeen dezeen	highlights	3	0.09375000	2.55980796
+dezeen dezeen	occasional	3	0.09375000	2.57399259
+dezeen dezeen	occasional updates	3	0.09375000	2.72814327
+dezeen dezeen	occasional updates about	3	0.09375000	3.01582535
+dezeen dezeen	receive	3	0.09375000	1.78813601
+dezeen dezeen	receive occasional	3	0.09375000	2.58838133
+dezeen dezeen	receive occasional updates	3	0.09375000	2.72814327
+dezeen dezeen	sent	3	0.09375000	2.26861094
+dezeen dezeen	sent every	3	0.09375000	2.39167104
+dezeen dezeen	sent every thursday	3	0.09375000	2.99384644
+dezeen dezeen	subscribers	3	0.09375000	2.28988834
+dezeen dezeen	thursday	3	0.09375000	2.76204482
+dezeen dezeen	thursday containing	3	0.09375000	3.01582535
+dezeen dezeen	thursday containing highlights	3	0.09375000	2.89066220
+dezeen dezeen	updates	3	0.09375000	2.04673135
+dezeen dezeen	updates about	3	0.09375000	2.89066220
+dezeen dezeen	updates about events	3	0.09375000	3.01582535
+dezeen dezeen	weekly	3	0.09375000	2.09510002
+dezeen dezeen	weekly subscribers	3	0.09375000	2.35657972
+dezeen dezeen weekly	events	3	0.09375000	2.46066391
+dezeen dezeen weekly	events competitions	3	0.09375000	2.83350379
+dezeen dezeen weekly	every	3	0.09375000	1.97045757
+dezeen dezeen weekly	every thursday	3	0.09375000	2.91046483
+dezeen dezeen weekly	every thursday containing	3	0.09375000	3.15892619
+dezeen dezeen weekly	highlights	3	0.09375000	2.55980796
+dezeen dezeen weekly	occasional	3	0.09375000	2.57399259
+dezeen dezeen weekly	occasional updates	3	0.09375000	2.72814327
+dezeen dezeen weekly	occasional updates about	3	0.09375000	3.01582535
+dezeen dezeen weekly	receive	3	0.09375000	1.78813601
+dezeen dezeen weekly	receive occasional	3	0.09375000	2.58838133
+dezeen dezeen weekly	receive occasional updates	3	0.09375000	2.72814327
+dezeen dezeen weekly	sent	3	0.09375000	2.26861094
+dezeen dezeen weekly	sent every	3	0.09375000	2.39167104
+dezeen dezeen weekly	sent every thursday	3	0.09375000	2.99384644
+dezeen dezeen weekly	subscribers	3	0.09375000	2.28988834
+dezeen dezeen weekly	thursday	3	0.09375000	2.76204482
+dezeen dezeen weekly	thursday containing	3	0.09375000	3.01582535
+dezeen dezeen weekly	thursday containing highlights	3	0.09375000	2.89066220
+dezeen dezeen weekly	updates	3	0.09375000	2.04673135
+dezeen dezeen weekly	updates about	3	0.09375000	2.89066220
+dezeen dezeen weekly	updates about events	3	0.09375000	3.01582535
+dezeen weekly	events	3	0.09375000	2.21072216
+dezeen weekly	events competitions	3	0.09375000	2.58356204
+dezeen weekly	every	4	0.12500000	2.00819790
+dezeen weekly	every thursday	4	0.12500000	2.94820516
+dezeen weekly	every thursday containing	3	0.09375000	2.90898444
+dezeen weekly	highlights	3	0.09375000	2.30986621
+dezeen weekly	newsletter	4	0.12500000	2.61173292
+dezeen weekly	occasional	3	0.09375000	2.32405085
+dezeen weekly	occasional updates	3	0.09375000	2.47820153
+dezeen weekly	occasional updates about	3	0.09375000	2.76588360
+dezeen weekly	receive	3	0.09375000	1.53819427
+dezeen weekly	receive occasional	3	0.09375000	2.33843959
+dezeen weekly	receive occasional updates	3	0.09375000	2.47820153
+dezeen weekly	sent	4	0.12500000	2.30635127
+dezeen weekly	sent every	4	0.12500000	2.42941136
+dezeen weekly	sent every thursday	4	0.12500000	3.03158677
+dezeen weekly	subscribers	3	0.09375000	2.03994660
+dezeen weekly	thursday	4	0.12500000	2.79978515
+dezeen weekly	thursday containing	3	0.09375000	2.76588360
+dezeen weekly	thursday containing highlights	3	0.09375000	2.64072046
+dezeen weekly	updates	3	0.09375000	1.79678960
+dezeen weekly	updates about	3	0.09375000	2.64072046
+dezeen weekly	updates about events	3	0.09375000	2.76588360
+dezeen weekly subscribers	events	3	0.09375000	2.42429626
+dezeen weekly subscribers	events competitions	3	0.09375000	2.79713614
+dezeen weekly subscribers	every	3	0.09375000	1.93408993
+dezeen weekly subscribers	every thursday	3	0.09375000	2.87409719
+dezeen weekly subscribers	every thursday containing	3	0.09375000	3.12255854
+dezeen weekly subscribers	highlights	3	0.09375000	2.52344031
+dezeen weekly subscribers	occasional	3	0.09375000	2.53762495
+dezeen weekly subscribers	occasional updates	3	0.09375000	2.69177563
+dezeen weekly subscribers	occasional updates about	3	0.09375000	2.97945770
+dezeen weekly subscribers	receive	3	0.09375000	1.75176837
+dezeen weekly subscribers	receive occasional	3	0.09375000	2.55201369
+dezeen weekly subscribers	receive occasional updates	3	0.09375000	2.69177563
+dezeen weekly subscribers	sent	3	0.09375000	2.23224330
+dezeen weekly subscribers	sent every	3	0.09375000	2.35530339
+dezeen weekly subscribers	sent every thursday	3	0.09375000	2.95747879
+dezeen weekly subscribers	thursday	3	0.09375000	2.72567718
+dezeen weekly subscribers	thursday containing	3	0.09375000	2.97945770
+dezeen weekly subscribers	thursday containing highlights	3	0.09375000	2.85429456
+dezeen weekly subscribers	updates	3	0.09375000	2.01036370
+dezeen weekly subscribers	updates about	3	0.09375000	2.85429456
+dezeen weekly subscribers	updates about events	3	0.09375000	2.97945770
+director	operations	2	0.08125000	7.77651889
+discover	images	2	0.10000000	4.17973364
+discover	over	2	0.10000000	4.75141454
+discover	riba	2	0.10000000	1.08233772
+discover	riba collections	2	0.10000000	4.70667865
+discover	search	2	0.10000000	5.47778737
+discover over	images	2	0.10000000	4.51620588
+discover over	riba	2	0.10000000	1.41880995
+discover over	riba collections	2	0.10000000	5.04315089
+discover over	search	2	0.10000000	5.81425961
+diversity	equality	6	0.30000000	5.55397651
+diversity	equity	4	0.20000000	5.95944162
+diversity	inclusion	10	0.50000000	5.55397651
+diversity inclusion	equality	6	0.30000000	6.75794931
+down	more	2	0.08125000	5.09050458
+download	image	2	0.10000000	4.03154997
+download	image library	2	0.10000000	4.36005404
+download	image library images	2	0.10000000	4.36005404
+download	images	2	0.10000000	3.72774852
+download	library	2	0.10000000	3.70584983
+download	library images	2	0.10000000	4.36005404
+download	license	2	0.10000000	4.36005404
+download	online	2	0.10000000	6.55727862
+download	pdf	2	0.10000000	5.86413144
+download	purchase	2	0.10000000	4.36005404
+download purchase	image	2	0.10000000	4.35000371
+download purchase	image library	2	0.10000000	4.67850777
+download purchase	image library images	2	0.10000000	4.67850777
+download purchase	images	2	0.10000000	4.04620225
+download purchase	library	2	0.10000000	4.02430357
+download purchase	library images	2	0.10000000	4.67850777
+download purchase	license	2	0.10000000	4.67850777
+earlier	year	2	0.09375000	6.10374511
+east	midlands	10	0.50000000	3.65685652
+east	north	10	0.50000000	3.39449226
+east	riba	10	0.50000000	0.94880632
+east	riba north	10	0.50000000	3.85530746
+east	riba south	10	0.50000000	3.47453497
+east	riba south south	10	0.50000000	5.26629444
+east	south	10	0.50000000	3.32038429
+east	south south	10	0.50000000	4.57314726
+east midlands	riba	10	0.50000000	3.02824787
+education	library	2	0.08125000	5.05777655
+educational	elements	2	0.08125000	9.16281326
+else	give	4	0.12500000	4.03154997
+else	never	4	0.12500000	4.12686015
+else	never give	4	0.12500000	4.12686015
+else	unsubscribe	4	0.12500000	3.59623190
+else	without	4	0.12500000	3.90371660
+else without	give	4	0.12500000	4.03154997
+else without	never	4	0.12500000	4.12686015
+else without	never give	4	0.12500000	4.12686015
+else without	time	4	0.12500000	3.91174877
+else without	unsubscribe	4	0.12500000	3.59623190
+email	emailing	4	0.12500000	3.37709637
+email	every	4	0.12500000	2.05142663
+email	inbox	4	0.12500000	3.43772099
+email	link	4	0.12500000	3.11926726
+email	newsletters	4	0.12500000	3.11926726
+email	only	4	0.12500000	3.66086455
+email	only use	4	0.12500000	3.90772462
+email	please	4	0.12500000	2.78279503
+email	please check	4	0.12500000	3.57125239
+email	privacy	3	0.09375000	2.27196940
+email	privacy dezeen	3	0.09375000	3.90772462
+email	privacy dezeen com	3	0.09375000	4.13086818
+email	receive	5	0.17500000	2.20557731
+email	send	4	0.12500000	3.43772099
+email	shortly	4	0.12500000	3.57125239
+email	shortly receive	4	0.12500000	3.57125239
+email	unsubscribe	4	0.12500000	2.68394919
+email	unsubscribe link	4	0.12500000	3.31993796
+email	use	4	0.12500000	1.89682962
+email	welcome	4	0.12500000	3.43772099
+email address	newsletters	4	0.12500000	4.54237560
+email address	only	4	0.12500000	5.08397288
+email address	only use	4	0.12500000	5.33083296
+email address	requested	4	0.12500000	4.54237560
+email address	send	4	0.12500000	4.86082933
+email address	use	4	0.12500000	3.31993796
+emailing	every	4	0.12500000	3.12622827
+emailing	every email	4	0.12500000	4.34067238
+emailing	privacy	3	0.09375000	3.34677104
+emailing	privacy dezeen	3	0.09375000	4.98252626
+emailing	privacy dezeen com	3	0.09375000	5.20566982
+england	london	2	0.10000000	4.95011602
+english	news	2	0.06250000	5.27099296
+enhance	spaces	2	0.08125000	7.23912624
+enter	riba	2	0.10000000	1.92963558
+enter	riba awards	2	0.10000000	6.24712369
+environment	sustainable	2	0.10000000	7.56887953
+equality	inclusion	6	0.30000000	5.14851140
+equality diversity	inclusion	6	0.30000000	6.24712369
+equity	inclusion	4	0.20000000	5.55397651
+equity diversity	inclusion	4	0.20000000	6.24712369
+events	leading	2	0.08125000	4.65788848
+events	news	5	0.17500000	2.63193563
+events	occasional	4	0.12500000	2.89429989
+events	occasional updates	4	0.12500000	3.04845057
+events	occasional updates about	3	0.09375000	3.04845057
+events	receive	3	0.09375000	1.82076124
+events	receive occasional	3	0.09375000	2.62100656
+events	receive occasional updates	3	0.09375000	2.76076850
+events	riba	2	0.10000000	0.00000000
+events	subscribers	3	0.09375000	2.32251357
+events	updates	4	0.12500000	2.36703865
+events	updates about	3	0.09375000	2.92328743
+events	weekly	3	0.09375000	2.12772524
+events	weekly subscribers	3	0.09375000	2.38920494
+events competitions	news	3	0.09375000	2.38062120
+events competitions	occasional	3	0.09375000	2.97945770
+events competitions	occasional updates	3	0.09375000	3.13360838
+events competitions	occasional updates about	3	0.09375000	3.42129045
+events competitions	receive	3	0.09375000	2.19360112
+events competitions	receive occasional	3	0.09375000	2.99384644
+events competitions	receive occasional updates	3	0.09375000	3.13360838
+events competitions	subscribers	3	0.09375000	2.69535345
+events competitions	updates	3	0.09375000	2.45219646
+events competitions	updates about	3	0.09375000	3.29612731
+events competitions	weekly	3	0.09375000	2.50056512
+events competitions	weekly subscribers	3	0.09375000	2.76204482
+every	highlights	3	0.09375000	2.10222685
+every	latest	3	0.09375000	1.78198215
+every	latest stories	3	0.09375000	2.93091952
+every	link	4	0.12500000	2.86839916
+every	newsletter	4	0.12500000	2.40409356
+every	privacy	3	0.09375000	2.02110130
+every	privacy dezeen	3	0.09375000	3.65685652
+every	privacy dezeen com	3	0.09375000	3.88000008
+every	sent	4	0.12500000	2.09871191
+every	stories	3	0.09375000	2.65133466
+every	subscribers	3	0.09375000	1.83230723
+every	thursday	4	0.12500000	2.59214579
+every	thursday containing	3	0.09375000	2.55824424
+every	thursday containing highlights	3	0.09375000	2.43308109
+every	unsubscribe	4	0.12500000	2.43308109
+every	unsubscribe link	4	0.12500000	3.06906986
+every	weekly	4	0.12500000	1.92520098
+every	weekly subscribers	3	0.09375000	1.89899861
+every day	latest	3	0.09375000	3.23281503
+every day	latest stories	3	0.09375000	4.38175240
+every day	sent	3	0.09375000	3.26186272
+every day	stories	3	0.09375000	4.10216754
+every email	link	4	0.12500000	4.08284327
+every email	privacy	3	0.09375000	3.23554541
+every email	privacy dezeen	3	0.09375000	4.87130063
+every email	privacy dezeen com	3	0.09375000	5.09444418
+every email	unsubscribe	4	0.12500000	3.64752520
+every email	unsubscribe link	4	0.12500000	4.28351396
+every newsletter	link	4	0.12500000	5.23552278
+every thursday	highlights	3	0.09375000	3.04223411
+every thursday	newsletter	4	0.12500000	3.34410081
+every thursday	sent	4	0.12500000	3.03871917
+every thursday	subscribers	3	0.09375000	2.77231449
+every thursday	weekly	4	0.12500000	2.86520824
+every thursday	weekly subscribers	3	0.09375000	2.83900587
+every thursday containing	highlights	3	0.09375000	3.29069547
+every thursday containing	newsletter	3	0.09375000	3.30488010
+every thursday containing	sent	3	0.09375000	2.99949845
+every thursday containing	subscribers	3	0.09375000	3.02077585
+every thursday containing	weekly	3	0.09375000	2.82598752
+every thursday containing	weekly subscribers	3	0.09375000	3.08746722
+exciting	news	2	0.06250000	4.57784578
+exciting	really	2	0.06250000	7.12259243
+exhibition	guide	2	0.09375000	7.34573598
+exhibition	through	2	0.09375000	5.80529094
+exhibitions	riba	2	0.10000000	2.33510068
+existing	new	2	0.10000000	4.14238631
+existing	urban	2	0.11250000	6.35686622
+existing	within	2	0.09375000	6.63196951
+experience	improve	2	0.10000000	3.41097349
+experience	use	2	0.10000000	2.65853948
+experience	use cookies	2	0.10000000	4.42257440
+experience	using	2	0.10000000	4.19943085
+experience	using architecture	2	0.10000000	4.42257440
+experience	using architecture com	2	0.10000000	4.55610579
+explore	riba	2	0.10000000	3.02824787
+failed	listen	2	0.06250000	4.74304629
+failed	wives	2	0.06250000	6.94027087
+favorite	follow	3	0.18750000	3.06560365
+favorite	follow personalize	3	0.18750000	3.00844524
+favorite	following	3	0.18750000	3.01774763
+favorite	offices	3	0.18750000	3.81937545
+favorite	personalize	3	0.18750000	2.95437802
+favorite	start	4	0.25000000	3.67419344
+favorite	start following	3	0.18750000	3.50092172
+favorite	stream	3	0.18750000	3.00844524
+favorite	users	3	0.18750000	3.70159242
+favorite authors	follow	3	0.18750000	3.29612731
+favorite authors	follow personalize	3	0.18750000	3.23896890
+favorite authors	following	3	0.18750000	3.24827129
+favorite authors	offices	3	0.18750000	4.04989911
+favorite authors	personalize	3	0.18750000	3.18490168
+favorite authors	start	3	0.18750000	3.61703503
+favorite authors	start following	3	0.18750000	3.73144538
+favorite authors	stream	3	0.18750000	3.23896890
+favorite authors	users	3	0.18750000	3.93211608
+favorite authors offices	follow	3	0.18750000	3.41391035
+favorite authors offices	follow personalize	3	0.18750000	3.35675193
+favorite authors offices	following	3	0.18750000	3.36605432
+favorite authors offices	personalize	3	0.18750000	3.30268471
+favorite authors offices	start	3	0.18750000	3.73481807
+favorite authors offices	start following	3	0.18750000	3.84922842
+favorite authors offices	stream	3	0.18750000	3.35675193
+favorite authors offices	users	3	0.18750000	4.04989911
+financial	riba	4	0.20000000	2.21731765
+financial	services	5	0.25000000	5.39697276
+financial services	riba	4	0.20000000	3.02824787
+find	idea	2	0.06250000	5.55397651
+find	more	3	0.15000000	3.19338460
+find	out	6	0.31250000	6.19516395
+find	out more	3	0.15000000	6.65258880
+find	riba	2	0.10000000	0.72566277
+find	wrong	2	0.06250000	5.95944162
+find	wrong idea	2	0.06250000	6.65258880
+find out	more	3	0.15000000	5.09050458
+first	following	4	0.21875000	3.75381986
+first	one	2	0.09375000	4.39299820
+first	started	3	0.18750000	5.09444418
+first	started following	3	0.18750000	5.38212625
+first	time	2	0.06250000	3.26989489
+first	united	2	0.09375000	4.83207992
+first account	following	3	0.18750000	4.34688358
+first account	started	3	0.18750000	5.84165858
+first account	started following	3	0.18750000	6.12934065
+focal	point	2	0.12500000	8.73203034
+follow	following	3	0.18750000	2.61228252
+follow	now	3	0.18750000	3.18412225
+follow	now receive	3	0.18750000	3.70159242
+follow	now receive updates	3	0.18750000	3.88391398
+follow	personalize	3	0.18750000	2.54891291
+follow	receive	3	0.18750000	2.25075954
+follow	receive updates	3	0.18750000	3.70159242
+follow	receive updates based	3	0.18750000	3.88391398
+follow	start	3	0.18750000	2.98104626
+follow	start following	3	0.18750000	3.09545661
+follow	stream	3	0.18750000	2.60298013
+follow	updates	3	0.18750000	2.50935487
+follow	updates based	3	0.18750000	3.54744174
+follow personalize	following	3	0.18750000	2.55512411
+follow personalize	now	3	0.18750000	3.12696384
+follow personalize	now receive	3	0.18750000	3.64443400
+follow personalize	now receive updates	3	0.18750000	3.82675556
+follow personalize	receive	3	0.18750000	2.19360112
+follow personalize	receive updates	3	0.18750000	3.64443400
+follow personalize	receive updates based	3	0.18750000	3.82675556
+follow personalize	start	3	0.18750000	2.92388785
+follow personalize	start following	3	0.18750000	3.03829820
+follow personalize	stream	3	0.18750000	2.54582172
+follow personalize	updates	3	0.18750000	2.45219646
+follow personalize	updates based	3	0.18750000	3.49028332
+following	listen	2	0.06250000	1.86197693
+following	news	2	0.06250000	1.29131130
+following	news report	2	0.06250000	2.61228252
+following	offices	3	0.18750000	3.36605432
+following	personalize	3	0.18750000	2.50105689
+following	read	2	0.06250000	2.52772513
+following	report	2	0.06250000	2.44976359
+following	start	3	0.18750000	2.93319024
+following	started	3	0.18750000	4.05920151
+following	stream	3	0.18750000	2.55512411
+following	users	3	0.18750000	3.24827129
+form	matter	2	0.10000000	5.09181606
+form	new	2	0.08125000	2.98238016
+form	riba	2	0.10000000	0.95664950
+form	size	2	0.10000000	5.10228736
+form	world	2	0.10000000	3.85404587
+form size	matter	2	0.10000000	5.77712006
+form size	world	2	0.10000000	4.53934988
+founded	since	2	0.12500000	8.03888316
+free	government	2	0.10000000	7.99009300
+gallery	project	2	0.12500000	6.06133593
+generous	spaces	2	0.08125000	7.23912624
+get	listen	2	0.06250000	5.84165858
+give	never	4	0.12500000	4.03154997
+give	newsletters	4	0.12500000	3.93623979
+give	requested	4	0.12500000	3.93623979
+give	without	4	0.12500000	3.80840642
+gold	medal	2	0.10000000	8.95517389
+government	into	2	0.06250000	5.76007859
+government	support	2	0.10000000	4.39278073
+group	work	2	0.11250000	5.63645273
+guide	through	2	0.09375000	6.09297301
+heed	listen	2	0.06250000	5.84165858
+help	improve	2	0.10000000	2.99836549
+help	little	2	0.06250000	6.08940794
+help	short	2	0.10000000	3.45035061
+help	short survey	2	0.10000000	3.52445859
+help	support	2	0.10000000	2.49209568
+help	survey	3	0.15000000	3.82072440
+help	take	2	0.10000000	3.05686170
+help	visit	3	0.13125000	2.43074227
+help	visit architecture	2	0.10000000	3.38135774
+help	visit architecture com	2	0.10000000	3.45035061
+high	housing	2	0.08125000	5.22716618
+high	metre	2	0.06250000	6.39988644
+high	quality	2	0.10000000	5.99442134
+highlights	newsletter	3	0.09375000	2.70576187
+highlights	receive	3	0.09375000	1.91990529
+highlights	receive occasional	3	0.09375000	2.72015061
+highlights	receive occasional updates	3	0.09375000	2.85991255
+highlights	sent	3	0.09375000	2.40038022
+highlights	sent every	3	0.09375000	2.52344031
+highlights	sent every thursday	3	0.09375000	3.12561572
+highlights	subscribers	3	0.09375000	2.42165762
+highlights	thursday	3	0.09375000	2.89381410
+highlights	thursday containing	3	0.09375000	3.14759462
+highlights	weekly	3	0.09375000	2.22686929
+highlights	weekly subscribers	3	0.09375000	2.48834899
+hire	north	7	0.35000000	3.98585675
+hire	riba	7	0.35000000	1.54017081
+hire	riba north	7	0.35000000	4.44667195
+hire	venue	10	0.50000000	4.71025647
+hire riba	north	7	0.35000000	4.78078662
+hire riba	venue	7	0.35000000	5.14851140
+hire riba north	venue	7	0.35000000	5.84165858
+home	more	2	0.06250000	3.67951761
+homes	new	2	0.08125000	5.26161789
+host	year	2	0.08125000	6.10374511
+house	https	3	0.18750000	2.85149735
+house	https www	3	0.18750000	3.13917943
+house	https www archdaily	3	0.18750000	3.24453994
+house	issn	2	0.12500000	3.13917943
+house	new	2	0.08125000	1.54056915
+house	www	3	0.18750000	2.82680474
+house	www archdaily	3	0.18750000	2.98502875
+house	www archdaily com	3	0.18750000	3.10638960
+housing	much	2	0.10000000	7.29694581
+housing	site	2	0.08125000	5.93006954
+https	new	2	0.12500000	2.26588562
+https	www	4	0.25000000	3.40902036
+https	www archdaily	4	0.25000000	3.56724437
+https	www archdaily com	4	0.25000000	3.68860522
+https www	issn	2	0.12500000	3.72139505
+https www	new	2	0.12500000	2.55356769
+https www archdaily	issn	2	0.12500000	3.82675556
+https www archdaily	new	2	0.12500000	2.65892820
+idea	wrong	2	0.06250000	7.63341805
+image	images	2	0.10000000	3.59991515
+image	library	2	0.10000000	3.57801646
+image	library images	2	0.10000000	4.23222067
+image	news	2	0.06250000	2.27526068
+image	news report	2	0.06250000	3.59623190
+image	purchase	2	0.10000000	4.23222067
+image	report	2	0.06250000	3.43371297
+image	riba	2	0.10000000	0.50251922
+image	riba collections	2	0.10000000	4.12686015
+image	thumbnail	2	0.06250000	4.82000733
+image library	images	2	0.10000000	3.92841922
+image library	license	2	0.10000000	4.56072474
+image library	purchase	2	0.10000000	4.56072474
+image library	riba	2	0.10000000	0.83102329
+image library	riba collections	2	0.10000000	4.45536422
+image library images	images	2	0.10000000	3.92841922
+image library images	license	2	0.10000000	4.56072474
+image library images	purchase	2	0.10000000	4.56072474
+image library images	riba	2	0.10000000	0.83102329
+image library images	riba collections	2	0.10000000	4.45536422
+images	library	2	0.10000000	3.27421501
+images	license	2	0.10000000	3.92841922
+images	over	2	0.10000000	3.86779459
+images	purchase	2	0.10000000	3.92841922
+images	riba	2	0.10000000	0.19871777
+images	riba collections	2	0.10000000	3.82305870
+images	search	2	0.10000000	4.59416742
+important	information	2	0.10000000	5.40161314
+important	most	2	0.06250000	6.66137730
+improve	short	2	0.10000000	3.22507411
+improve	short survey	2	0.10000000	3.29918208
+improve	survey	2	0.10000000	3.18998279
+improve	take	2	0.10000000	2.83158519
+improve	use	2	0.10000000	2.02065497
+improve	use cookies	2	0.10000000	3.78468990
+improve	using	2	0.10000000	3.56154634
+improve	using architecture	2	0.10000000	3.78468990
+improve	using architecture com	2	0.10000000	3.91822129
+improve	visit architecture com	2	0.10000000	3.22507411
+inbox	please	4	0.12500000	3.91822129
+inbox	please check	4	0.12500000	4.70667865
+inbox	receive	4	0.12500000	3.00453134
+inbox	shortly receive	4	0.12500000	4.70667865
+inbox	welcome	4	0.12500000	4.57314726
+inbox	welcome email	4	0.12500000	4.70667865
+included	new	3	0.14375000	4.50529181
+included	world	2	0.08125000	4.59877330
+included	world class	2	0.08125000	7.83594232
+including	news	2	0.08125000	3.75840487
+including	riba	2	0.10000000	1.72329914
+incorporated	info	7	0.35000000	1.56808366
+incorporated	info riba	7	0.35000000	1.73993391
+incorporated	info riba org	7	0.35000000	1.80447243
+incorporated	org	10	0.50000000	2.00699670
+incorporated	org registered	10	0.50000000	2.11462736
+incorporated	org registered charity	10	0.50000000	2.20993754
+incorporated	rc000484	10	0.50000000	2.90308472
+incorporated	rc000484 riba	10	0.50000000	3.12622827
+incorporated	registered	10	0.50000000	2.11462736
+incorporated	registered charity	10	0.50000000	2.20993754
+incorporated	riba	10	0.50000000	0.19503452
+incorporated	riba org	10	0.50000000	1.94757328
+incorporated	riba org registered	10	0.50000000	2.02761598
+incorporated	royal	10	0.50000000	1.75251269
+incorporated	royal charter	10	0.50000000	1.94757328
+incorporated	support	3	0.15000000	1.32067548
+incorporated	support riba	3	0.15000000	1.73993391
+incorporated	support riba org	3	0.15000000	1.80447243
+industry	membership	2	0.10000000	4.70222430
+industry	membership page	2	0.10000000	4.95353873
+industry	page	2	0.10000000	4.43559564
+industry	related	2	0.10000000	4.70919297
+industry	research	2	0.08125000	6.20630170
+industry	visit	2	0.10000000	2.96884949
+industry	work	2	0.10000000	3.58072772
+industry visit	membership	2	0.10000000	4.96618984
+industry visit	membership page	2	0.10000000	5.21750427
+industry visit	page	2	0.10000000	4.69956118
+industry visit	related	2	0.10000000	4.97315851
+industry visit	work	2	0.10000000	3.84469326
+info	london	7	0.35000000	2.00567704
+info	london w1b	7	0.35000000	2.09871191
+info	london w1b 1ad	7	0.35000000	1.91639035
+info	org	7	0.35000000	1.89577106
+info	org registered	7	0.35000000	2.00340173
+info	org registered charity	7	0.35000000	2.09871191
+info	place london	7	0.35000000	2.45538685
+info	place london w1b	7	0.35000000	2.32185546
+info	portland place london	7	0.35000000	2.60953753
+info	registered	7	0.35000000	2.00340173
+info	registered charity	7	0.35000000	2.09871191
+info	riba	7	0.35000000	0.08380889
+info	riba org	7	0.35000000	1.83634764
+info	riba org registered	7	0.35000000	1.91639035
+info	w1b	7	0.35000000	1.83634764
+info	w1b 1ad	7	0.35000000	1.69324680
+info riba	london	7	0.35000000	2.17752730
+info riba	london w1b	7	0.35000000	2.27056216
+info riba	london w1b 1ad	7	0.35000000	2.08824061
+info riba	org	7	0.35000000	2.06762132
+info riba	org registered	7	0.35000000	2.17525198
+info riba	org registered charity	7	0.35000000	2.27056216
+info riba	place london	7	0.35000000	2.62723711
+info riba	place london w1b	7	0.35000000	2.49370571
+info riba	portland place london	7	0.35000000	2.78138779
+info riba	registered	7	0.35000000	2.17525198
+info riba	registered charity	7	0.35000000	2.27056216
+info riba	w1b	7	0.35000000	2.00819790
+info riba	w1b 1ad	7	0.35000000	1.86509706
+info riba org	london	7	0.35000000	2.24206582
+info riba org	london w1b	7	0.35000000	2.33510068
+info riba org	london w1b 1ad	7	0.35000000	2.15277913
+info riba org	place london	7	0.35000000	2.69177563
+info riba org	place london w1b	7	0.35000000	2.55824424
+info riba org	portland place london	7	0.35000000	2.84592631
+info riba org	registered	7	0.35000000	2.23979050
+info riba org	registered charity	7	0.35000000	2.33510068
+info riba org	royal	7	0.35000000	1.87767584
+info riba org	royal charter	7	0.35000000	2.07273642
+info riba org	w1b	7	0.35000000	2.07273642
+info riba org	w1b 1ad	7	0.35000000	1.92963558
+information	latest	4	0.20000000	3.16049437
+information	latest covid	2	0.10000000	3.58453586
+information	riba	4	0.20000000	0.65334211
+information	right	2	0.10000000	3.32217160
+information	statement	3	0.15000000	2.84259852
+information	terms	4	0.20000000	3.13028059
+information	use	3	0.15000000	2.44910960
+information	website	4	0.20000000	3.51221520
+information	website terms	4	0.20000000	3.63582916
+information website	latest	3	0.15000000	3.30180790
+information website	latest covid	2	0.10000000	4.01353147
+information website	riba	3	0.15000000	0.79465564
+information website	statement	3	0.15000000	3.27159412
+information website	terms	3	0.15000000	3.27159412
+information website	use	3	0.15000000	2.87810521
+information website terms	latest	3	0.15000000	3.41513659
+information website terms	latest covid	2	0.10000000	4.12686015
+information website terms	riba	3	0.15000000	0.90798433
+information website terms	statement	3	0.15000000	3.38492281
+information website terms	use	3	0.15000000	2.99143389
+institute	new	2	0.10000000	2.97796081
+institute	royal	4	0.20000000	2.99521614
+insurance	riba	10	0.50000000	3.02824787
+international	new	3	0.13125000	3.56994188
+international	riba	10	0.50000000	2.67407605
+internet	listen	2	0.06250000	4.45536422
+internet	news	2	0.06250000	3.88469860
+internet	news report	2	0.06250000	5.20566982
+internet	report	2	0.06250000	5.04315089
+internet listen	listen	2	0.06250000	4.45536422
+internet listen	news	2	0.06250000	3.88469860
+internet listen	news report	2	0.06250000	5.20566982
+internet listen	report	2	0.06250000	5.04315089
+into	lower	2	0.09375000	7.19516312
+into	new	3	0.11250000	3.61939015
+into	partners	2	0.06250000	7.19516312
+into	patterns	2	0.06250000	6.50201594
+into	space	2	0.09375000	6.21433387
+issn	www	2	0.12500000	3.40902036
+issn	www archdaily	2	0.12500000	3.56724437
+issn	www archdaily com	2	0.12500000	3.68860522
+japan	museum	2	0.09375000	6.02731904
+jean	museum	2	0.08125000	5.33417186
+jean	nouvel	2	0.08125000	7.77651889
+jean nouvel	museum	2	0.08125000	6.02731904
+jobs	riba	6	0.30000000	2.59538378
+join	riba	10	0.50000000	3.02824787
+journal	riba	10	0.50000000	3.02824787
+keyboard	right	8	0.40000000	5.29161225
+keyboard arrow	right	8	0.40000000	6.39022453
+landscape	natural	2	0.09375000	8.32656523
+large	scale	2	0.08125000	8.46966608
+last	year	2	0.06250000	6.10374511
+latest	read	3	0.15000000	3.49309813
+latest	riba	5	0.25000000	0.52476483
+latest	sent	3	0.09375000	2.08013552
+latest	sent every	3	0.09375000	2.20319561
+latest	sent every day	3	0.09375000	3.33817555
+latest	stories	4	0.12500000	3.20812242
+latest	terms	3	0.15000000	2.49087769
+latest	updates	2	0.08125000	1.71515508
+latest	website	4	0.20000000	3.16049437
+latest	website terms	4	0.20000000	3.28410833
+latest covid	read	2	0.10000000	4.20482170
+latest covid	riba	2	0.10000000	0.72566277
+latest covid	terms	2	0.10000000	3.20260125
+latest covid	use	2	0.10000000	2.80911234
+latest covid	website	2	0.10000000	3.58453586
+latest covid	website terms	2	0.10000000	3.70814982
+latest stories	sent	3	0.09375000	3.22907289
+latest stories	sent every	3	0.09375000	3.35213299
+latest stories	sent every day	3	0.09375000	4.48711292
+leading	world	2	0.08125000	4.82703195
+learn	more	2	0.10000000	2.52555522
+learn	more about	2	0.10000000	3.90531788
+learn	people	2	0.10000000	3.33681315
+learn	visit	2	0.10000000	2.45962514
+learn	visit architecture	2	0.10000000	3.68217433
+learn	visit architecture com	2	0.10000000	3.75116720
+learn	want	2	0.10000000	4.02701482
+learn more	people	2	0.10000000	3.41685586
+learn more	take	2	0.10000000	3.43772099
+learn more	visit	2	0.10000000	2.53966785
+learn more	visit architecture	2	0.10000000	3.76221704
+learn more	visit architecture com	2	0.10000000	3.83120991
+learn more	want	2	0.10000000	4.10705753
+learn more about	people	2	0.10000000	3.50386723
+learn more about	take	2	0.10000000	3.52473237
+learn more about	visit	2	0.10000000	2.62667923
+learn more about	visit architecture	2	0.10000000	3.84922842
+learn more about	visit architecture com	2	0.10000000	3.91822129
+learn more about	want	2	0.10000000	4.19406890
+less	projects	2	0.11250000	6.06480213
+less	see	3	0.18750000	4.77694784
+less	see allshow	3	0.18750000	7.04563139
+library	license	2	0.10000000	3.90652053
+library	purchase	2	0.10000000	3.90652053
+library	riba	10	0.50000000	1.78625699
+library	riba collections	2	0.10000000	3.80116001
+library images	license	2	0.10000000	4.56072474
+library images	purchase	2	0.10000000	4.56072474
+library images	riba	2	0.10000000	0.83102329
+library images	riba collections	2	0.10000000	4.45536422
+license	purchase	2	0.10000000	4.56072474
+light	through	2	0.09375000	6.78612019
+like	more	2	0.06250000	3.48106667
+like	new	2	0.09375000	4.05764508
+like	site	2	0.06250000	6.18649907
+like	through	2	0.09375000	5.58214739
+link	newsletter	4	0.12500000	3.47193419
+link	time	4	0.12500000	3.81643859
+link	unsubscribe	4	0.12500000	3.50092172
+listen	listen listen	2	0.06250000	5.84165858
+listen	mighty	2	0.06250000	5.84165858
+listen	news	2	0.06250000	1.68747402
+listen	news news	2	0.06250000	5.84165858
+listen	news page	2	0.06250000	4.04989911
+listen	news report	2	0.06250000	3.00844524
+listen	news stories	2	0.06250000	5.84165858
+listen	note	2	0.06250000	5.84165858
+listen	page	2	0.06250000	2.90780171
+listen	phone	2	0.06250000	5.84165858
+listen	radio	2	0.06250000	4.23222067
+listen	radio listen	2	0.06250000	4.04989911
+listen	really	2	0.06250000	4.23222067
+listen	report	2	0.06250000	2.84592631
+listen	response	2	0.06250000	5.84165858
+listen	see	2	0.06250000	2.47436275
+listen	stories	2	0.06250000	2.82123370
+listen	thumbnail	2	0.06250000	4.23222067
+listen	thumbnail image	2	0.06250000	4.45536422
+listen	web	2	0.06250000	5.14851140
+listen	wives	2	0.06250000	4.45536422
+listen	word	2	0.06250000	5.84165858
+listen	world	2	0.06250000	2.34212530
+listen	www	2	0.06250000	2.12808652
+local	riba	10	0.50000000	3.02824787
+london	more	2	0.06250000	0.61544308
+london	new	2	0.08125000	1.04892065
+london	place	10	0.50000000	2.84750742
+london	portland	10	0.50000000	2.64753093
+london	portland place	10	0.50000000	3.00420587
+london	riba	10	0.50000000	0.63262791
+london	support	3	0.15000000	1.75826887
+london	support riba	3	0.15000000	2.17752730
+london	support riba org	3	0.15000000	2.24206582
+london	w1b	10	0.50000000	2.38516666
+london	w1b 1ad	10	0.50000000	2.24206582
+london w1b	place	10	0.50000000	2.94054228
+london w1b	portland	10	0.50000000	2.74056579
+london w1b	portland place	10	0.50000000	3.09724074
+london w1b	riba	10	0.50000000	0.72566277
+london w1b	riba org	10	0.50000000	2.47820153
+london w1b	riba org registered	10	0.50000000	2.55824424
+london w1b	support	3	0.15000000	1.85130373
+london w1b	support riba	3	0.15000000	2.27056216
+london w1b	support riba org	3	0.15000000	2.33510068
+london w1b 1ad	org	10	0.50000000	2.35530339
+london w1b 1ad	org registered	10	0.50000000	2.46293406
+london w1b 1ad	org registered charity	10	0.50000000	2.55824424
+london w1b 1ad	place	10	0.50000000	2.75822073
+london w1b 1ad	portland	10	0.50000000	2.55824424
+london w1b 1ad	portland place	10	0.50000000	2.91491918
+london w1b 1ad	riba	10	0.50000000	0.54334122
+london w1b 1ad	riba org	10	0.50000000	2.29587997
+london w1b 1ad	riba org registered	10	0.50000000	2.37592268
+london w1b 1ad	support	3	0.15000000	1.66898218
+london w1b 1ad	support riba	3	0.15000000	2.08824061
+london w1b 1ad	support riba org	3	0.15000000	2.15277913
+made	more	2	0.06250000	3.99189229
+made	patterns	2	0.06250000	7.63341805
+markets	open	2	0.10000000	8.26202671
+materials	tags	2	0.12500000	7.81573961
+matter	size	2	0.10000000	5.38212625
+matter	world	2	0.10000000	4.13388477
+media	policy	4	0.20000000	4.86082933
+media	social	4	0.20000000	6.47026724
+media policy	social	4	0.20000000	7.16341442
+members	practices	2	0.10000000	5.39982583
+members	riba	2	0.10000000	1.41880995
+members	voice	2	0.10000000	5.39982583
+membership	page	2	0.10000000	4.29409607
+membership	related	2	0.10000000	4.56769341
+membership	related industry	2	0.10000000	4.96618984
+membership	related industry visit	2	0.10000000	5.14851140
+membership	visit	2	0.10000000	2.82734992
+membership	work	2	0.10000000	3.43922815
+membership page	related	2	0.10000000	4.81900783
+membership page	related industry	2	0.10000000	5.21750427
+membership page	related industry visit	2	0.10000000	5.39982583
+membership page	visit	2	0.10000000	3.07866435
+membership page	work	2	0.10000000	3.69054258
+midlands	riba	10	0.50000000	1.41880995
+midlands	riba east	10	0.50000000	5.73629807
+midlands	riba west	10	0.50000000	5.73629807
+midlands	west	10	0.50000000	3.79038792
+mixed	use	2	0.08125000	5.11169743
+modern	slavery	8	0.40000000	5.77712006
+modern	slavery statement	8	0.40000000	6.47026724
+modern	statement	8	0.40000000	4.40657406
+modern slavery	statement	8	0.40000000	5.50518635
+more	new	2	0.06250000	0.92694495
+more	notice	4	0.12500000	2.78791949
+more	out	4	0.18125000	4.08835256
+more	people	3	0.13125000	2.30902691
+more	please	4	0.12500000	2.35613707
+more	please see	4	0.12500000	3.29874511
+more	privacy	4	0.12500000	2.13299352
+more	privacy notice	4	0.12500000	2.89328000
+more	read	7	0.26875000	3.63134887
+more	residence	2	0.09375000	5.09050458
+more	riba	2	0.10000000	0.00000000
+more	see	4	0.12500000	2.41635593
+more	space	2	0.06250000	3.70421022
+more	spaces	2	0.06250000	2.90445331
+more	span	2	0.06250000	5.09050458
+more	specs	2	0.12500000	3.99189229
+more	specsless	2	0.12500000	4.39735740
+more	specsless specs	2	0.12500000	5.09050458
+more	take	2	0.10000000	2.05795834
+more	visit	3	0.13125000	1.43183891
+more	visit architecture	2	0.10000000	2.38245438
+more	visit architecture com	2	0.10000000	2.45144725
+more	want	3	0.13125000	2.99922858
+more	within	2	0.09375000	3.88653178
+more about	people	2	0.10000000	3.41685586
+more about	take	2	0.10000000	3.43772099
+more about	visit	2	0.10000000	2.53966785
+more about	visit architecture	2	0.10000000	3.76221704
+more about	visit architecture com	2	0.10000000	3.83120991
+more about	want	2	0.10000000	4.10705753
+more details	notice	4	0.12500000	4.63768578
+more details	please	4	0.12500000	4.20590336
+more details	please see	4	0.12500000	5.14851140
+more details	privacy	4	0.12500000	3.98275981
+more details	privacy notice	4	0.12500000	4.74304629
+more details	see	4	0.12500000	4.26612222
+more details please	notice	4	0.12500000	5.04315089
+more details please	privacy	4	0.12500000	4.38822492
+more details please	privacy notice	4	0.12500000	5.14851140
+more details please	see	4	0.12500000	4.67158733
+more specsless	specs	2	0.12500000	7.63341805
+most	projects	2	0.09375000	6.45373794
+multi	new	2	0.11250000	5.26161789
+museum	national	2	0.09375000	4.56098197
+museum	new	2	0.09375000	2.26922452
+museum	nouvel	2	0.08125000	5.33417186
+museum	one	2	0.09375000	3.93957870
+museum	public	2	0.09375000	5.23886168
+museum	space	2	0.09375000	5.04648979
+museum	spaces	2	0.09375000	4.24673287
+museum	within	2	0.06250000	4.41788113
+museum	world	2	0.09375000	2.93325087
+museum	year	2	0.09375000	3.11135173
+music	videos	2	0.09375000	8.32656523
+national	riba	2	0.10000000	1.62644932
+national	studio	2	0.11250000	7.55337534
+national award	riba	2	0.10000000	3.02824787
+nations	regions	10	0.50000000	5.55397651
+nations	regions chapters	10	0.50000000	6.24712369
+need	support	2	0.10000000	5.35786163
+never	newsletters	4	0.12500000	4.03154997
+never	requested	4	0.12500000	4.03154997
+never	without	4	0.12500000	3.90371660
+never give	newsletters	4	0.12500000	4.03154997
+never give	requested	4	0.12500000	4.03154997
+never give	without	4	0.12500000	3.90371660
+new	primary	2	0.11250000	4.16300560
+new	research	2	0.08125000	4.56847071
+new	school	2	0.08125000	3.93474695
+new	science	2	0.08125000	5.26161789
+new	system	2	0.11250000	5.26161789
+new	through	2	0.08125000	2.88492482
+new	urban	2	0.11250000	3.78254179
+new	year	2	0.08125000	2.20254974
+new	york	4	0.15625000	4.47316053
+new	zealand	2	0.10000000	4.56847071
+news	news page	2	0.06250000	3.47923349
+news	news report	2	0.06250000	2.43777961
+news	occasional	4	0.12500000	2.40879208
+news	occasional updates	4	0.12500000	2.56294276
+news	occasional updates about	3	0.09375000	2.56294276
+news	page	2	0.06250000	2.33713609
+news	radio	2	0.06250000	3.66155505
+news	radio listen	2	0.06250000	3.47923349
+news	read	2	0.06250000	2.35322223
+news	really	2	0.06250000	3.66155505
+news	really exciting	2	0.06250000	4.17238067
+news	receive	3	0.09375000	1.33525343
+news	receive occasional	3	0.09375000	2.13549874
+news	receive occasional updates	3	0.09375000	2.27526068
+news	report	2	0.06250000	2.27526068
+news	stories	2	0.06250000	2.25056807
+news	thumbnail	2	0.06250000	3.66155505
+news	thumbnail image	2	0.06250000	3.88469860
+news	time	2	0.06250000	2.06014930
+news	united	2	0.06250000	3.21686922
+news	united states	2	0.06250000	5.27099296
+news	updates	4	0.12500000	1.88153083
+news	updates about	3	0.09375000	2.43777961
+news	updates about events	3	0.09375000	2.56294276
+news	war	2	0.06250000	4.57784578
+news	world	2	0.06250000	1.77145968
+news	world war	2	0.06250000	5.27099296
+news	www	2	0.06250000	1.55742089
+news	year	2	0.06250000	1.94956054
+news page	news report	2	0.06250000	4.80020471
+news page	radio	2	0.06250000	6.02398014
+news page	radio listen	2	0.06250000	5.84165858
+news page	report	2	0.06250000	4.63768578
+news report	page	2	0.06250000	3.65810731
+news report	radio	2	0.06250000	4.98252626
+news report	radio listen	2	0.06250000	4.80020471
+news report	really	2	0.06250000	4.98252626
+news report	really exciting	2	0.06250000	5.49335189
+news report	report	2	0.06250000	3.59623190
+news report	thumbnail	2	0.06250000	4.98252626
+news report	thumbnail image	2	0.06250000	5.20566982
+newsletter	sent	4	0.12500000	2.70224693
+newsletter	sent every	4	0.12500000	2.82530702
+newsletter	sent every thursday	4	0.12500000	3.42748242
+newsletter	thursday	4	0.12500000	3.19568081
+newsletter	thursday containing	3	0.09375000	3.16177926
+newsletter	thursday containing highlights	3	0.09375000	3.03661611
+newsletter	weekly	4	0.12500000	2.52873600
+newsletters	only use	4	0.12500000	4.72469715
+newsletters	requested	4	0.12500000	3.93623979
+newsletters	send	4	0.12500000	4.25469353
+newsletters	subscribe	4	0.12500000	6.33413507
+newsletters	use	4	0.12500000	2.71380216
+north	riba	10	0.50000000	1.15644569
+north	venue	7	0.35000000	3.61318146
+north	venue hire	7	0.35000000	4.37532151
+north	venue hire riba	7	0.35000000	5.47393380
+north	west	10	0.50000000	3.52802365
+north east	riba	10	0.50000000	3.02824787
+north west	riba	10	0.50000000	3.02824787
+notice	please	4	0.12500000	3.69507774
+notice	please see	4	0.12500000	4.63768578
+notice	privacy	4	0.12500000	3.47193419
+notice	see	4	0.12500000	3.75529660
+now	open	2	0.10000000	5.32418842
+now	personalize	3	0.18750000	3.07289662
+now	receive	3	0.18750000	2.77474324
+now	receive updates	3	0.18750000	4.22557613
+now	receive updates based	3	0.18750000	4.40789768
+now	riba	2	0.10000000	0.09040957
+now	updates	3	0.18750000	3.03333858
+now	updates based	3	0.18750000	4.07142545
+now receive	personalize	3	0.18750000	3.59036678
+now receive	updates	3	0.18750000	3.55080875
+now receive	updates based	3	0.18750000	4.58889561
+now receive updates	personalize	3	0.18750000	3.77268834
+now receive updates	stream	3	0.18750000	3.82675556
+occasional	receive	3	0.09375000	1.93408993
+occasional	subscribers	3	0.09375000	2.43584225
+occasional	updates	4	0.12500000	2.48036733
+occasional	updates about	3	0.09375000	3.03661611
+occasional	updates about events	3	0.09375000	3.16177926
+occasional	weekly	3	0.09375000	2.24105393
+occasional	weekly subscribers	3	0.09375000	2.50253363
+occasional updates	receive	3	0.09375000	2.08824061
+occasional updates	subscribers	3	0.09375000	2.58999293
+occasional updates	weekly	3	0.09375000	2.39520461
+occasional updates	weekly subscribers	3	0.09375000	2.65668431
+occasional updates about	receive	3	0.09375000	2.37592268
+occasional updates about	subscribers	3	0.09375000	2.87767501
+occasional updates about	weekly	3	0.09375000	2.68288668
+occasional updates about	weekly subscribers	3	0.09375000	2.94436638
+office	press	10	0.50000000	7.00480939
+offices	start	3	0.18750000	3.73481807
+offices	start following	3	0.18750000	3.84922842
+offices	stream	3	0.18750000	3.35675193
+offices	users	3	0.18750000	4.04989911
+one	series	2	0.09375000	5.95114281
+one	urban	2	0.09375000	5.27057442
+only	send	4	0.12500000	4.79629081
+only	size	2	0.09375000	5.02990566
+only	use	4	0.12500000	3.25539944
+only use	send	4	0.12500000	5.04315089
+org	registered	10	0.50000000	2.44231477
+org	registered charity	10	0.50000000	2.53762495
+org	riba	10	0.50000000	0.52272193
+org	royal	10	0.50000000	2.08020010
+org	royal charter	10	0.50000000	2.27526068
+org	support	3	0.15000000	1.64836289
+org	support riba	3	0.15000000	2.06762132
+org	w1b 1ad	10	0.50000000	2.13215984
+org	web	2	0.06250000	4.14706286
+org	www	2	0.06250000	1.12663798
+org registered	riba	10	0.50000000	0.63035259
+org registered	royal	10	0.50000000	2.18783077
+org registered	royal charter	10	0.50000000	2.38289135
+org registered	support	3	0.15000000	1.75599355
+org registered	support riba	3	0.15000000	2.17525198
+org registered	w1b 1ad	10	0.50000000	2.23979050
+org registered charity	riba	10	0.50000000	0.72566277
+org registered charity	royal	10	0.50000000	2.28314095
+org registered charity	royal charter	10	0.50000000	2.47820153
+org registered charity	support	3	0.15000000	1.85130373
+org registered charity	support riba	3	0.15000000	2.27056216
+org registered charity	w1b 1ad	10	0.50000000	2.33510068
+other	riba	10	0.50000000	1.92963558
+other	riba services	10	0.50000000	6.24712369
+other	services	10	0.50000000	4.88614714
+other riba	services	10	0.50000000	5.98475943
+over	people	2	0.06250000	3.17390968
+over	practice	2	0.08125000	4.33502036
+over	riba	3	0.15000000	1.17586377
+over	riba collections	2	0.10000000	4.39473960
+over	search	2	0.10000000	5.16584832
+over	years	2	0.10000000	5.08788678
+page	radio listen	2	0.06250000	4.69956118
+page	read	2	0.06250000	3.57354992
+page	related	2	0.10000000	4.30106474
+page	related industry	2	0.10000000	4.69956118
+page	related industry visit	2	0.10000000	4.88188274
+page	report	2	0.06250000	3.49558838
+page	visit	2	0.10000000	2.56072126
+page	work	2	0.10000000	3.17259949
+part	part part	2	0.06250000	6.23470117
+part	part part part	2	0.06250000	6.64016628
+part	project	2	0.11250000	4.55725853
+part	time	2	0.08125000	4.38483407
+part	wives	2	0.06250000	5.94701910
+part part	part part part	2	0.06250000	7.63341805
+pdf	riba	2	0.10000000	2.33510068
+pension	riba	10	0.50000000	3.02824787
+people	short	2	0.10000000	3.26270518
+people	short survey	2	0.10000000	3.33681315
+people	survey	2	0.10000000	3.22761386
+people	take	2	0.10000000	2.86921626
+people	visit	2	0.10000000	1.97116312
+people	visit architecture	2	0.10000000	3.19371230
+people	visit architecture com	2	0.10000000	3.26270518
+people	want	2	0.10000000	3.53855279
+personalize	receive	3	0.18750000	2.13953390
+personalize	receive updates	3	0.18750000	3.59036678
+personalize	receive updates based	3	0.18750000	3.77268834
+personalize	start	3	0.18750000	2.86982063
+personalize	start following	3	0.18750000	2.98423098
+personalize	stream	3	0.18750000	2.49175449
+personalize	updates	3	0.18750000	2.39812924
+personalize	updates based	3	0.18750000	3.43621610
+picture	save	3	0.18750000	8.32656523
+place	portland	10	0.50000000	2.94054228
+place	visit	10	0.50000000	2.92196590
+place	w1b	10	0.50000000	2.67817802
+place	w1b 1ad	10	0.50000000	2.53507718
+place london	portland	10	0.50000000	3.09724074
+place london	support	3	0.15000000	2.20797868
+place london	support riba	3	0.15000000	2.62723711
+place london	support riba org	3	0.15000000	2.69177563
+place london	w1b	10	0.50000000	2.83487647
+place london	w1b 1ad	10	0.50000000	2.69177563
+place london w1b	portland	10	0.50000000	2.96370934
+place london w1b	riba	10	0.50000000	0.94880632
+place london w1b	riba org	10	0.50000000	2.70134508
+place london w1b	riba org registered	10	0.50000000	2.78138779
+place london w1b	support	3	0.15000000	2.07444728
+place london w1b	support riba	3	0.15000000	2.49370571
+place london w1b	support riba org	3	0.15000000	2.55824424
+please	privacy	4	0.12500000	3.04015177
+please	privacy notice	4	0.12500000	3.80043825
+please	receive	4	0.12500000	2.34960537
+please	see	4	0.12500000	3.32351418
+please	shortly	4	0.12500000	4.05175268
+please	shortly receive	4	0.12500000	4.05175268
+please	welcome	4	0.12500000	3.91822129
+please	welcome email	4	0.12500000	4.05175268
+please check	receive	4	0.12500000	3.13806273
+please check	shortly	4	0.12500000	4.84021004
+please check	shortly receive	4	0.12500000	4.84021004
+please check	welcome	4	0.12500000	4.70667865
+please check	welcome email	4	0.12500000	4.84021004
+please see	privacy	4	0.12500000	3.98275981
+please see	privacy notice	4	0.12500000	4.74304629
+policy	privacy	10	0.50000000	3.98275981
+policy	safeguarding	4	0.20000000	5.55397651
+policy	social	4	0.20000000	4.45536422
+policy	social media	4	0.20000000	5.55397651
+portland	visit	10	0.50000000	2.72198941
+portland	w1b	10	0.50000000	2.47820153
+portland	w1b 1ad	10	0.50000000	2.33510068
+portland place	visit	10	0.50000000	3.07866435
+portland place	w1b	10	0.50000000	2.83487647
+portland place	w1b 1ad	10	0.50000000	2.69177563
+portland place london	support	3	0.15000000	2.36212936
+portland place london	support riba	3	0.15000000	2.78138779
+portland place london	support riba org	3	0.15000000	2.84592631
+portland place london	w1b	10	0.50000000	2.98902715
+portland place london	w1b 1ad	10	0.50000000	2.84592631
+practice	professional	2	0.10000000	4.60328435
+practice	professional architect	2	0.10000000	4.85459878
+practice	representative	2	0.10000000	5.00874946
+practice	student	2	0.10000000	4.85459878
+practice	work	2	0.10000000	3.48178777
+practices	riba	2	0.10000000	1.08233772
+practices	voice	2	0.10000000	5.06335359
+president	riba	4	0.20000000	2.75631415
+president	united	2	0.06250000	5.93596926
+press	release	2	0.06250000	7.22795294
+primary	school	2	0.11250000	6.73733003
+privacy	see	4	0.12500000	3.10037063
+privacy notice	see	4	0.12500000	3.86065711
+prizes	riba	2	0.10000000	0.94880632
+prizes	riba awards	2	0.10000000	5.26629444
+prizes	years	2	0.10000000	5.26629444
+products	project	2	0.12500000	4.45189801
+products	used	2	0.12500000	5.51315452
+products used	project	2	0.12500000	4.67504156
+professional	representative	2	0.10000000	4.96618984
+professional	student	2	0.10000000	4.81203916
+professional	voice	2	0.10000000	4.81203916
+professional architect	representative	2	0.10000000	5.21750427
+professional architect	student	2	0.10000000	5.06335359
+professional architect	voice	2	0.10000000	5.06335359
+project	used	2	0.12500000	4.45189801
+project	year	4	0.21875000	3.99266648
+projectsbuilt	projectsresidential	2	0.12500000	6.53480576
+projectsbuilt	projectsselected	2	0.12500000	6.94027087
+projectsbuilt	projectsselected projectsresidential	2	0.12500000	7.63341805
+projectsbuilt projectsselected	projectsresidential	2	0.12500000	7.63341805
+projectsresidential	projectsselected	2	0.12500000	6.94027087
+provided	text	2	0.12500000	5.95944162
+provided	text description	2	0.12500000	6.65258880
+publishing	riba	10	0.50000000	3.02824787
+purpose	serve	2	0.11250000	8.83739086
+radio	report	2	0.06250000	4.82000733
+radio listen	report	2	0.06250000	4.63768578
+rc000484	riba	10	0.50000000	1.41880995
+rc000484	royal	10	0.50000000	2.97628813
+rc000484	royal charter	10	0.50000000	3.17134871
+rc000484 riba	royal	10	0.50000000	3.19943168
+rc000484 riba	royal charter	10	0.50000000	3.39449226
+read	riba	3	0.15000000	0.98594587
+really	report	2	0.06250000	4.82000733
+really exciting	report	2	0.06250000	5.33083296
+receive	shortly	4	0.12500000	3.13806273
+receive	subscribers	3	0.09375000	1.64998568
+receive	thursday containing highlights	3	0.09375000	2.25075954
+receive	updates	6	0.28125000	2.50544097
+receive	updates about	3	0.09375000	2.25075954
+receive	updates about events	3	0.09375000	2.37592268
+receive	updates based	3	0.18750000	3.13806273
+receive	weekly	3	0.09375000	1.45519735
+receive	weekly subscribers	3	0.09375000	1.71667705
+receive	welcome	4	0.12500000	3.00453134
+receive	welcome email	4	0.12500000	3.13806273
+receive occasional	subscribers	3	0.09375000	2.45023099
+receive occasional	thursday containing highlights	3	0.09375000	3.05100485
+receive occasional	updates	3	0.09375000	2.20707400
+receive occasional	updates about	3	0.09375000	3.05100485
+receive occasional	updates about events	3	0.09375000	3.17616800
+receive occasional	weekly	3	0.09375000	2.25544267
+receive occasional	weekly subscribers	3	0.09375000	2.51692237
+receive occasional updates	subscribers	3	0.09375000	2.58999293
+receive occasional updates	thursday containing highlights	3	0.09375000	3.19076679
+receive occasional updates	weekly	3	0.09375000	2.39520461
+receive occasional updates	weekly subscribers	3	0.09375000	2.65668431
+receive updates	stream	3	0.18750000	3.64443400
+receive updates based	stream	3	0.18750000	3.82675556
+registered	riba	10	0.50000000	0.63035259
+registered	riba org	10	0.50000000	2.38289135
+registered	royal	10	0.50000000	2.18783077
+registered	royal charter	10	0.50000000	2.38289135
+registered	support	3	0.15000000	1.75599355
+registered	support riba	3	0.15000000	2.17525198
+registered	support riba org	3	0.15000000	2.23979050
+registered charity	riba	10	0.50000000	0.72566277
+registered charity	riba org	10	0.50000000	2.47820153
+registered charity	royal	10	0.50000000	2.28314095
+registered charity	royal charter	10	0.50000000	2.47820153
+registered charity	support	3	0.15000000	1.85130373
+registered charity	support riba	3	0.15000000	2.27056216
+registered charity	support riba org	3	0.15000000	2.33510068
+related	visit	2	0.10000000	2.83431859
+related	work	2	0.10000000	3.44619682
+related	world	2	0.09375000	3.67084981
+related industry	visit	2	0.10000000	3.23281503
+related industry	work	2	0.10000000	3.84469326
+related industry visit	work	2	0.10000000	4.02701482
+report	thumbnail	2	0.06250000	4.82000733
+report	thumbnail image	2	0.06250000	5.04315089
+representative	student	2	0.10000000	5.21750427
+reputation	world	2	0.10000000	5.92564424
+requested	send	4	0.12500000	4.25469353
+results	search	2	0.06250000	7.42369752
+review	year	2	0.09375000	5.31528775
+riba	riba london	2	0.10000000	3.02824787
+riba	rooms	6	0.30000000	1.21927627
+riba	royal	10	0.50000000	0.26823793
+riba	royal charter	10	0.50000000	0.46329851
+riba	services	10	0.50000000	1.66727131
+riba	south	10	0.50000000	1.08233772
+riba	south east	10	0.50000000	1.92963558
+riba	south south	10	0.50000000	2.33510068
+riba	south south east	10	0.50000000	3.02824787
+riba	south west	10	0.50000000	2.33510068
+riba	south west wessex	10	0.50000000	3.02824787
+riba	study	6	0.30000000	1.57643890
+riba	study rooms	6	0.30000000	1.92963558
+riba	support	3	0.15000000	0.00000000
+riba	team	2	0.10000000	2.21731765
+riba	technology	2	0.10000000	3.02824787
+riba	transforming	2	0.10000000	3.02824787
+riba	venue	7	0.35000000	1.16749552
+riba	venue hire	7	0.35000000	1.92963558
+riba	visit	10	0.50000000	0.70708639
+riba	w1b	10	0.50000000	0.46329851
+riba	w1b 1ad	10	0.50000000	0.32019766
+riba	website	3	0.15000000	0.36566004
+riba	website terms	3	0.15000000	0.48927399
+riba	wessex	10	0.50000000	1.23648840
+riba	west	10	0.50000000	1.08233772
+riba	west midlands	10	0.50000000	3.02824787
+riba	west wessex	10	0.50000000	1.92963558
+riba	work	4	0.20000000	0.40267389
+riba	years	2	0.10000000	1.41880995
+riba	yorkshire	10	0.50000000	3.02824787
+riba architecture	rooms	6	0.30000000	4.94897772
+riba architecture	study	6	0.30000000	5.30614035
+riba architecture	study rooms	6	0.30000000	5.65933703
+riba architecture study	rooms	6	0.30000000	6.04759000
+riba awards	years	2	0.10000000	5.73629807
+riba financial	services	4	0.20000000	5.98475943
+riba north	venue	7	0.35000000	4.07399666
+riba north	venue hire	7	0.35000000	4.83613672
+riba north	west	10	0.50000000	3.98883886
+riba org	royal	10	0.50000000	2.02077668
+riba org	royal charter	10	0.50000000	2.21583726
+riba org	support	3	0.15000000	1.58893947
+riba org	w1b	10	0.50000000	2.21583726
+riba org	w1b 1ad	10	0.50000000	2.07273642
+riba org registered	royal	10	0.50000000	2.10081939
+riba org registered	royal charter	10	0.50000000	2.29587997
+riba org registered	support	3	0.15000000	1.66898218
+riba org registered	w1b	10	0.50000000	2.29587997
+riba org registered	w1b 1ad	10	0.50000000	2.15277913
+riba south	south	10	0.50000000	3.60806636
+riba south	south east	10	0.50000000	4.45536422
+riba south	wessex	10	0.50000000	3.76221704
+riba south	west	10	0.50000000	3.60806636
+riba south	west wessex	10	0.50000000	4.45536422
+riba south west	wessex	10	0.50000000	5.55397651
+rooms	study	7	0.33125000	4.69487194
+royal	support riba org	3	0.15000000	1.87767584
+royal	work	2	0.10000000	1.26700488
+royal charter	support riba org	3	0.15000000	2.07273642
+same	sex	2	0.06250000	9.42517752
+see	year	2	0.06250000	2.73644928
+send	use	4	0.12500000	3.03225589
+sent	stories	3	0.09375000	2.94948803
+sent	thursday	4	0.12500000	2.89029916
+sent	thursday containing	3	0.09375000	2.85639761
+sent	thursday containing highlights	3	0.09375000	2.73123447
+sent	weekly	4	0.12500000	2.22335435
+sent	weekly subscribers	3	0.09375000	2.19715198
+sent every	stories	3	0.09375000	3.07254812
+sent every	subscribers	3	0.09375000	2.25352070
+sent every	thursday	4	0.12500000	3.01335925
+sent every	thursday containing	3	0.09375000	2.97945770
+sent every	thursday containing highlights	3	0.09375000	2.85429456
+sent every	weekly	4	0.12500000	2.34641444
+sent every	weekly subscribers	3	0.09375000	2.32021207
+sent every day	stories	3	0.09375000	4.20752806
+sent every thursday	subscribers	3	0.09375000	2.85569610
+sent every thursday	weekly	4	0.12500000	2.94858985
+sent every thursday	weekly subscribers	3	0.09375000	2.92238747
+short	survey	2	0.10000000	3.64196791
+short	take	2	0.10000000	3.28357031
+short	visit	2	0.10000000	2.38551717
+short	visit architecture	2	0.10000000	3.60806636
+short	visit architecture com	2	0.10000000	3.67705923
+short survey	take	2	0.10000000	3.35767829
+short survey	visit	2	0.10000000	2.45962514
+short survey	visit architecture	2	0.10000000	3.68217433
+short survey	visit architecture com	2	0.10000000	3.75116720
+shortly	welcome	4	0.12500000	4.70667865
+shortly	welcome email	4	0.12500000	4.84021004
+shortly receive	welcome	4	0.12500000	4.70667865
+shortly receive	welcome email	4	0.12500000	4.84021004
+site	trees	2	0.09375000	7.79593698
+size	world	2	0.10000000	4.14435607
+skyline	views	2	0.06250000	9.42517752
+slavery	statement	8	0.40000000	4.81203916
+south	south east	10	0.50000000	4.30121354
+south	wessex	10	0.50000000	3.60806636
+south	west	10	0.50000000	3.45391568
+south	west wessex	10	0.50000000	4.30121354
+south west	wessex	10	0.50000000	4.86082933
+spaces	within	2	0.06250000	5.62968833
+specs	specsless	2	0.12500000	6.94027087
+start	stream	3	0.18750000	2.92388785
+start	users	3	0.18750000	3.61703503
+start following	stream	3	0.18750000	3.03829820
+start following	users	3	0.18750000	3.73144538
+statement	terms	5	0.25000000	2.97148953
+statement	use	5	0.25000000	2.57800061
+statement	website	5	0.25000000	3.35342414
+statement	website terms	5	0.25000000	3.47703810
+states	united	6	0.26875000	7.37105379
+stream	updates	3	0.18750000	2.45219646
+stream	updates based	3	0.18750000	3.49028332
+student	work	2	0.10000000	3.69054258
+subscribers	thursday	3	0.09375000	2.62389449
+subscribers	thursday containing	3	0.09375000	2.87767501
+subscribers	thursday containing highlights	3	0.09375000	2.75251186
+subscribers	updates	3	0.09375000	1.90858101
+subscribers	updates about	3	0.09375000	2.75251186
+subscribers	updates about events	3	0.09375000	2.87767501
+subscribers	weekly	3	0.09375000	1.95694968
+support	w1b	3	0.15000000	1.58893947
+support	w1b 1ad	3	0.15000000	1.44583863
+support	work	10	0.50000000	3.64857838
+support riba	w1b	3	0.15000000	2.00819790
+support riba	w1b 1ad	3	0.15000000	1.86509706
+support riba org	w1b	3	0.15000000	2.07273642
+support riba org	w1b 1ad	3	0.15000000	1.92963558
+survey	take	2	0.10000000	3.24847900
+survey	visit	2	0.10000000	2.35042585
+survey	visit architecture	2	0.10000000	3.57297504
+survey	visit architecture com	2	0.10000000	3.64196791
+tags	top	3	0.18750000	7.81573961
+take	there	3	0.18750000	4.82401536
+take	visit	2	0.10000000	1.99202825
+take	visit architecture	2	0.10000000	3.21457744
+take	visit architecture com	2	0.10000000	3.28357031
+terms	use	10	0.50000000	3.27114779
+terms	using	2	0.10000000	3.20260125
+terms	using architecture	2	0.10000000	3.42574480
+terms	using architecture com	2	0.10000000	3.55927620
+terms	website	5	0.25000000	3.35342414
+through	use	2	0.09375000	2.87810521
+through	work	2	0.10000000	3.46739903
+thursday	weekly	4	0.12500000	2.71678823
+thursday	weekly subscribers	3	0.09375000	2.69058586
+thursday containing	weekly	3	0.09375000	2.68288668
+thursday containing	weekly subscribers	3	0.09375000	2.94436638
+thursday containing highlights	weekly	3	0.09375000	2.55772354
+thursday containing highlights	weekly subscribers	3	0.09375000	2.81920324
+time	unsubscribe	4	0.12500000	3.38112052
+time	unsubscribe link	4	0.12500000	4.01710929
+time	without	4	0.12500000	3.68860522
+time	year	2	0.09375000	3.29836656
+unsubscribe	unsubscribe link	4	0.12500000	3.70159242
+unsubscribe	without	4	0.12500000	3.37308835
+updates	weekly	4	0.12500000	2.00147476
+updates	weekly subscribers	3	0.09375000	1.97527238
+updates about	weekly	3	0.09375000	2.55772354
+updates about	weekly subscribers	3	0.09375000	2.81920324
+updates about events	weekly	3	0.09375000	2.68288668
+updates about events	weekly subscribers	3	0.09375000	2.94436638
+use	using	2	0.10000000	2.80911234
+use	using architecture	2	0.10000000	3.03225589
+use	using architecture com	2	0.10000000	3.16578728
+use	website	5	0.25000000	2.95993523
+use	website terms	5	0.25000000	3.08354918
+use	work	2	0.11250000	1.91075930
+use cookies	using	2	0.10000000	4.57314726
+use cookies	using architecture	2	0.10000000	4.79629081
+use cookies	using architecture com	2	0.10000000	4.92982220
+visit	want	3	0.13125000	2.93329850
+visit	work	2	0.10000000	1.70585334
+visit architecture	want	2	0.10000000	3.88391398
+visit architecture com	want	2	0.10000000	3.95290685
+war	world	2	0.06250000	5.23249706
+wessex	west	10	0.50000000	3.60806636
