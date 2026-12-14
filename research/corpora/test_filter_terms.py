@@ -74,15 +74,15 @@ class FilterTests(unittest.TestCase):
             ranked(["both"]) | {"real": 2.0, "nav": 0.0005},
             edges={("anchor", "nav"): (3, 0.5, 1.0), ("anchor", "real"): (3, 0.5, 1.0), ("nav", "real"): (3, 0.5, 1.0)},
             vectors={"nav": {"anchor": 1.0}, "real": {"nav": 0.6, "anchor": 0.8}})})
-        self.params = dict(ft.DEFAULTS, min_runs=3, min_sectors=3, min_web_runs=3, web_decile=0.9, scholarly_max=0.5)
+        self.params = dict(ft.DEFAULTS, min_runs=3, min_sectors=3, min_web_runs=3, min_web_sectors=3, web_decile=0.9, scholarly_max=0.5)
 
     def out(self, name="out"):
         return self.root / name
 
     def go(self, name="out", **kw):
         args = dict(includes=None, superseded=(), params=self.params, web_prefixes=ft.WEB_PREFIXES,
-                    scholarly=ft.SCHOLARLY, stop=set(), drop_empty=False, min_context=0, min_field_terms=0,
-                    degenerate_below=50, max_mib=95)
+                    scholarly=(), stop=set(), drop_empty=False, min_context=0, min_field_terms=0,
+                    degenerate_below=50, max_mib=95, scope="all")
         args.update(kw)
         return ft.run_derived(self.derived, self.out(name), **args)
 
@@ -92,14 +92,14 @@ class FilterTests(unittest.TestCase):
 
     def test_threshold_logic(self):
         names = md.select_sources(self.derived)
-        feats = ft.collect_features(self.derived, names, self.params, ft.WEB_PREFIXES, ft.SCHOLARLY)
+        feats = ft.collect_features(self.derived, names, self.params, ft.WEB_PREFIXES, ())
         b = ft.flag_boilerplate(feats, self.params)
         self.assertIn("nav", b)
         self.assertNotIn("both", b)  # also in the top decile of a scholarly run
         self.assertNotIn("twosect", b)  # web-high in only two runs
         self.assertNotIn("real", b)
         self.assertIn("runs=4", b["nav"])
-        loose = ft.flag_boilerplate(feats, dict(self.params, min_web_runs=2, min_runs=2, min_sectors=2))
+        loose = ft.flag_boilerplate(feats, dict(self.params, min_web_runs=2, min_runs=2, min_sectors=2, min_web_sectors=2))
         self.assertIn("twosect", loose)
         strict = ft.flag_boilerplate(feats, dict(self.params, min_runs=5))
         self.assertEqual(strict, {})
@@ -118,7 +118,40 @@ class FilterTests(unittest.TestCase):
         rep = json.loads((self.out() / "filter-report.json").read_text())
         self.assertFalse(rep["raw_text_retained"])
         self.assertTrue(rep["borderline_kept"])
-        self.assertEqual(rep["sources"]["arxiv"]["scholarly"], True)
+        self.assertEqual(rep["sources"]["arxiv"]["reference"], True)
+        self.assertEqual(rep["removed_by_scope_total"], {"non_web_runs": 1, "web_runs": 3})
+
+    def test_scope_web_leaves_other_runs_untouched(self):
+        r = self.go("w", scope="web")
+        self.assertEqual({t[1] for t in self.terms("w")}, {"wayback-a", "wayback-b", "commoncrawl-c"})
+        self.assertFalse((self.out("w") / "arxiv").exists())
+        self.assertEqual(r["untouched_runs"], ["arxiv"])
+        self.assertEqual(r["removed_by_scope_total"], {"web_runs": 3})
+        self.assertEqual(r["params"]["scope"], "web")
+        r = self.go("a", scope="all")
+        self.assertIn("arxiv", {t[1] for t in self.terms("a")})
+        self.assertTrue((self.out("a") / "arxiv" / "science--physics" / "nodes.tsv").is_file())
+
+    def test_web_sector_breadth(self):
+        d = self.root / "d2"
+        d.mkdir()
+        runs = [("wayback-s", "science--physics"), ("wayback-b", "business--finance"),
+                ("wayback-c", "creative--music"), ("wayback-o", "society--politics")]
+        for i, (run, key) in enumerate(runs):
+            nodes = ranked(["furniture"] + (["topical"] if i < 2 else []))
+            if i >= 2:
+                nodes["topical"] = 0.002  # present but low outside its own sectors
+            make_run(d, run, {key: spec(nodes)})
+        make_run(d, "arxiv", {"science--physics": spec(ranked())})
+        names = md.select_sources(d)
+        feats = ft.collect_features(d, names, self.params, ft.WEB_PREFIXES, ())
+        p = dict(self.params, min_web_runs=2, min_web_sectors=3, min_runs=3, min_sectors=3)
+        flagged = ft.flag_boilerplate(feats, p)
+        self.assertIn("furniture", flagged)  # top decile in all four web sectors
+        self.assertIn("web_top_sectors=4", flagged["furniture"])
+        self.assertNotIn("topical", flagged)  # top decile in only two sectors, though in 4 runs and 4 sectors
+        self.assertIn("web_top_sectors=2", ft.evidence(feats["topical"]))
+        self.assertIn("topical", ft.flag_boilerplate(feats, dict(p, min_web_sectors=2)))
 
     def test_edges_dropped_and_vectors_renormalized(self):
         self.go()
@@ -186,7 +219,7 @@ class FilterTests(unittest.TestCase):
             (d / "vector-sources.jsonl").write_text("".join(json.dumps({"term": t, "sources": [
                 {"source": s, "weight": 1.0, "norm_in_source": 1.0, "context_size": 1} for s in
                 (sources if t == "nav" else ["arxiv"])], "n_sources": 1}) + "\n" for t in ("nav", "real")))
-        r = ft.run_merged(m, self.out("mo"), dict(self.params, min_web_runs=3), ft.WEB_PREFIXES, ft.SCHOLARLY, set(), False, 0, 95)
+        r = ft.run_merged(m, self.out("mo"), dict(self.params, min_web_runs=3), ft.WEB_PREFIXES, (), set(), False, 0, 95)
         # nav: 3 web runs, 3 sectors, no scholarly run in physics key; business/music see fewer runs but it is per-term overall
         self.assertEqual(r["boilerplate_terms"], 1)
         v = (self.out("mo") / "science--physics" / "vectors.jsonl").read_text().splitlines()
