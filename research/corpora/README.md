@@ -221,3 +221,20 @@ These collectors live in the crawler repository, `azcamehere/otherwise-crawler` 
 - Text used in memory, graphs only: `wikipedia_fulltext.py`, `doaj_fulltext.py` (abstract plus the full-text page where fetchable, falling back to the abstract) and `europepmc_fulltext.py` (CC-licensed open-access full text). No article text is written.
 
 Save a finished run here with the crawler repository's Save graphs workflow. The runner accepts at most 64 arguments, so split long `--scope` lists for `cdx_rows.py` into batches of 30.
+
+## Filtering afterward
+
+Collectors keep everything and source graphs under `derived/` are never edited. Noise is removed afterwards by `filter_terms.py`, which reads graphs or vectors and writes a new filtered copy plus an audit trail.
+
+~~~
+python3 research/corpora/filter_terms.py --derived research/corpora/derived --output /path/to/filtered
+python3 research/corpora/filter_terms.py --merged /path/to/merged --output /path/to/filtered-merged
+~~~
+
+`--derived` selects runs like `merge_derived.py` (`--include`, `derived-superseded.txt`) and writes `OUT/<run>/<field>/` with filtered `nodes.tsv`, `edges.tsv` and `vectors.jsonl` and an updated `graph-manifest.json`. `--merged` filters a `merge_derived.py` output using its `vector-sources.jsonl` audit trail.
+
+The main mechanism is data-driven boilerplate detection, not a word list. A term is flagged when it appears in at least `--min-runs` (B, default 3) source runs and `--min-sectors` (S, default 3) sectors, is in the top decile (`--web-decile`, default 0.9, the share of that field's terms with a strictly lower balanced rate) of some field in at least `--min-web-runs` (W, default 3) web-crawled runs (`wayback-*`, `commoncrawl-*`), and is absent from scholarly runs (`arxiv`, `stm`, `scienceverse`, `crossbee`) or below `--scholarly-max` (P, default 0.5) there. A flagged term is removed from every field. On the real data most terms occur in one run only, and the number flagged is nearly flat in B and S but falls sharply with W, which is why W is the knob that matters; the report includes the threshold grid and the kept terms that failed exactly one criterion, so thresholds can be tuned by re-running. In `--merged` mode no rates exist, so the rule becomes: contributed by at least W web runs, none scholarly.
+
+Other options: `--stoplist FILE` (extra terms; `boilerplate-seed.txt` is a small SEED for it and for tests, not the mechanism), `--drop-empty-vectors`, `--min-context-size N` (terms whose vector has fewer than N context entries once removed terms are taken out of contexts; evaluated once, no cascade), `--min-field-terms N` (omit tiny fields; fields under `--degenerate-below` terms are always listed in the report).
+
+Nothing is removed silently. Edges touching a removed term are dropped (their rates and PPMI are not recomputed); vectors lose removed terms and removed context entries and are re-L2-normalized. `filtered-terms.tsv` lists every removal (term, run, field, reason, evidence) and `filter-report.json` holds parameters, source manifest sha256s, per-field and per-reason counts, the top removed terms and the borderline kept terms. The output directory must not exist, output is deterministic, and files are capped by `--max-mib` (default 95). `provenance.jsonl` is not copied. The heuristic also removes generic web-register words ("business", "stories"); review `filtered-terms.tsv` before relying on a filtered copy.
