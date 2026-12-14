@@ -1,0 +1,1519 @@
+{"term": "11am", "context": {"4pm": 0.47156762, "friday": 0.51226491, "monday": 0.47156762, "monday friday": 0.5411401}}
+{"term": "11am 4pm", "context": {"friday": 0.58076651, "monday": 0.53708906, "monday friday": 0.61175616}}
+{"term": "4pm", "context": {"11am": 0.37918261, "friday": 0.37918261, "friday 11am": 0.43512511, "monday": 0.34645834, "monday friday": 0.40240085, "monday friday 11am": 0.49106762}}
+{"term": "aber", "context": {"aria": 1.0}}
+{"term": "about", "context": {"black": 0.13021026, "brooks": 0.20004856, "calls": 0.13021026, "days": 0.12717856, "early": 0.13675711, "early days": 0.13675711, "egg": 0.1333975, "egg shortage": 0.13675711, "eight": 0.13675711, "eight poets": 0.14808613, "essays": 0.31635782, "home": 0.18157807, "love": 0.23021684, "magazine": 0.17099322, "pandemic": 0.12717856, "pandemic eight": 0.13675711, "pandemic eight poets": 0.14808613, "people": 0.31635782, "poems": 0.08264594, "poet": 0.08028301, "poetic": 0.17646799, "poetics": 0.27328733, "poets": 0.02343973, "read": 0.19724488, "shortage": 0.1333975, "stranded": 0.15697807, "stranded abroad": 0.16195173, "talk": 0.2911632, "talks": 0.27328733, "zoom": 0.1333975, "zoom calls": 0.13675711}}
+{"term": "about brooks", "context": {}}
+{"term": "about zoom", "context": {"abroad": 0.29917722, "calls": 0.24339221, "days": 0.2068334, "early": 0.2518717, "early days": 0.2518717, "egg": 0.24752033, "egg shortage": 0.2518717, "eight": 0.2518717, "eight poets": 0.26654508, "pandemic": 0.23946554, "pandemic eight": 0.2518717, "pandemic eight poets": 0.26654508, "poets": 0.10510274, "shortage": 0.24752033, "stranded": 0.27806194, "stranded abroad": 0.28450384}}
+{"term": "about zoom calls", "context": {"abroad": 0.307523, "days": 0.21422299, "early": 0.25972765, "early days": 0.25972765, "egg": 0.25533122, "egg shortage": 0.25972765, "eight": 0.25972765, "eight poets": 0.27455296, "pandemic": 0.24719302, "pandemic eight": 0.25972765, "pandemic eight poets": 0.27455296, "poets": 0.11143894, "shortage": 0.25533122, "stranded": 0.28618908, "stranded abroad": 0.29269768}}
+{"term": "abroad", "context": {"about zoom": 0.3202145, "about zoom calls": 0.32577384, "calls": 0.30099293, "egg": 0.30541133, "egg shortage": 0.31006867, "poets about zoom": 0.33810054, "shortage": 0.30541133, "stranded": 0.33810054, "zoom": 0.30541133, "zoom calls": 0.31006867}}
+{"term": "academy", "context": {"american": 0.09888537, "american poets": 0.12309357, "american poets educator": 0.26922403, "american poets newsletter": 0.32025619, "american poets prize": 0.23347909, "arthur": 0.11846504, "black": 0.0996989, "educator": 0.2017632, "educator newsletter": 0.21819188, "lane": 0.15848809, "lane suite": 0.16715973, "maiden": 0.15073105, "maiden lane": 0.16715973, "maiden lane suite": 0.17699082, "newsletter": 0.16818945, "org": 0.18244694, "poets": 0.08392757, "poets educator": 0.23937214, "poets educator newsletter": 0.26922403, "poets newsletter": 0.26922403, "poets org": 0.21819188, "poets prize": 0.22802298, "poets prize academy": 0.21819188, "prize": 0.15732864, "prize academy": 0.18058294, "suite": 0.15073105}}
+{"term": "across", "context": {}}
+{"term": "act", "context": {"writing": 1.0}}
+{"term": "activism", "context": {"day": 0.20592264, "hershey": 0.25067408, "hershey lip": 0.25727026, "hershey lip reading": 0.264562, "late": 0.22474249, "late laura": 0.23911269, "late laura hershey": 0.25727026, "laura": 0.24182706, "laura hershey": 0.264562, "laura hershey lip": 0.27271347, "lip": 0.23911269, "lip reading": 0.24465224, "meg": 0.3405942, "meg day": 0.30524124, "poetry": 0.03007665, "reading": 0.23398386}}
+{"term": "activist", "context": {"poet": 1.0}}
+{"term": "adam", "context": {}}
+{"term": "add", "context": {}}
+{"term": "address", "context": {"email": 1.0}}
+{"term": "adrian", "context": {"matejka": 1.0}}
+{"term": "adrian matejka", "context": {}}
+{"term": "adulthood", "context": {}}
+{"term": "adults", "context": {}}
+{"term": "advertise", "context": {}}
+{"term": "advertiserspress", "context": {"centercreditsprivacy": 0.47609303, "contactabout": 0.47609303, "contactabout usfor": 0.53486991, "usfor": 0.5104753}}
+{"term": "advertiserspress centercreditsprivacy", "context": {"contactabout": 0.54306259, "contactabout usfor": 0.60683943, "usfor": 0.58036965}}
+{"term": "african", "context": {"american": 1.0}}
+{"term": "african american", "context": {}}
+{"term": "after", "context": {"finishing": 0.22273052, "institute": 0.24400532, "institute university": 0.25271566, "just": 0.24131584, "just started": 0.24131584, "just started working": 0.24679631, "mfa": 0.21493884, "naropa": 0.22916522, "naropa institute": 0.24131584, "naropa institute university": 0.24679631, "poetry": 0.02342841, "poetry project": 0.24131584, "project": 0.19697237, "started": 0.24131584, "started working": 0.24679631, "university": 0.10412059, "working": 0.23621365, "years": 0.38522071}}
+{"term": "after finishing", "context": {"institute": 0.27199121, "institute university": 0.28136592, "just": 0.26909659, "just started": 0.26909659, "just started working": 0.27499508, "mfa": 0.24070773, "naropa": 0.2560192, "naropa institute": 0.26909659, "naropa institute university": 0.27499508, "poetry": 0.0345901, "poetry project": 0.26909659, "project": 0.22137089, "started": 0.26909659, "started working": 0.27499508, "university": 0.12143696, "working": 0.26360524}}
+{"term": "afterlife", "context": {}}
+{"term": "again", "context": {"make": 0.6435765, "time": 0.76538179}}
+{"term": "against", "context": {}}
+{"term": "age", "context": {}}
+{"term": "agendaangle", "context": {"downangle": 0.25654065, "downangle leftanglerightarrow": 0.29148142, "downangle leftanglerightarrow downarrowrightbarscalendarcaret": 0.34630279, "downarrowrightbarscalendarcaret": 0.26686203, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.29148142, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.30658241, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.25654065, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.26686203, "leftanglerightarrow": 0.26686203, "leftanglerightarrow downarrowrightbarscalendarcaret": 0.30658241, "leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.34630279, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.23867997}}
+{"term": "agendaangle downangle", "context": {"downarrowrightbarscalendarcaret": 0.31451921, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.34076366, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.35686143, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.30351654, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.31451921, "leftanglerightarrow": 0.31451921, "leftanglerightarrow downarrowrightbarscalendarcaret": 0.35686143, "leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.39920365, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.28447692}}
+{"term": "agendaangle downangle leftanglerightarrow", "context": {"downarrowrightbarscalendarcaret": 0.40219783, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.43177644, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.4499193, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.38979736, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.40219783, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.36833891}}
+{"term": "ago", "context": {"long": 1.0}}
+{"term": "air", "context": {}}
+{"term": "alan", "context": {}}
+{"term": "alfred", "context": {}}
+{"term": "alice", "context": {"new": 1.0}}
+{"term": "alive", "context": {}}
+{"term": "all", "context": {"articles": 0.29065408, "browse": 0.18063267, "create": 0.33226807, "events": 0.24904009, "guides": 0.21544283, "now": 0.21130075, "past": 0.29065408, "past events": 0.33226807, "podcasts": 0.24904009, "poem": 0.15122652, "poem guides": 0.26631146, "poems": 0.13080217, "poets": 0.09086948, "posts": 0.33226807, "video": 0.26631146, "videos": 0.24904009}}
+{"term": "all articles", "context": {}}
+{"term": "all past", "context": {"events": 1.0}}
+{"term": "all past events", "context": {}}
+{"term": "all podcasts", "context": {}}
+{"term": "all poem", "context": {"browse": 0.66641216, "guides": 0.74558355}}
+{"term": "all poem guides", "context": {"browse": 1.0}}
+{"term": "all poems", "context": {}}
+{"term": "all poets", "context": {}}
+{"term": "all posts", "context": {}}
+{"term": "all video", "context": {}}
+{"term": "all videos", "context": {}}
+{"term": "allen", "context": {}}
+{"term": "allison", "context": {}}
+{"term": "alone", "context": {}}
+{"term": "along", "context": {}}
+{"term": "alphabet", "context": {"before": 0.60790557, "house": 0.56882846, "there": 0.55397203}}
+{"term": "alphabet there", "context": {"before": 0.72877277, "house": 0.68475561}}
+{"term": "always", "context": {"there": 1.0}}
+{"term": "alyssa", "context": {"froehling": 1.0}}
+{"term": "alyssa froehling", "context": {}}
+{"term": "amanda", "context": {}}
+{"term": "amber", "context": {}}
+{"term": "ambition", "context": {}}
+{"term": "ambroggio", "context": {"prize": 1.0}}
+{"term": "ambroggio prize", "context": {}}
+{"term": "america", "context": {"one": 1.0}}
+{"term": "american", "context": {"academy": 0.08781965, "african": 0.27995829, "american poets": 0.03302629, "american poets prize": 0.18408185, "asian": 0.27995829, "contemporary": 0.20812553, "educator": 0.1747252, "educator newsletter": 0.18931544, "lane": 0.13629277, "lane suite": 0.14399401, "maiden": 0.12940377, "maiden lane": 0.14399401, "maiden lane suite": 0.15272496, "many": 0.27995829, "month": 0.08573775, "more": 0.02962259, "native": 0.27995829, "new": 0.10227267, "new york": 0.12847631, "newsletter": 0.1449085, "org": 0.15757051, "poem": 0.02287589, "poets": 0.07007591, "poets educator": 0.20812553, "poets educator newsletter": 0.23463686, "poets newsletter": 0.23463686, "poets org": 0.18931544, "poets prize": 0.19804639, "poets prize academy": 0.18931544, "prize": 0.12518392, "prize academy": 0.18931544, "suite": 0.12940377, "york": 0.12232823}}
+{"term": "american poetry", "context": {"contemporary": 1.0}}
+{"term": "american poets", "context": {"academy": 0.13996354, "american": 0.04228435, "american poets prize": 0.26321034, "educator": 0.2512308, "educator newsletter": 0.26991103, "lane": 0.20202484, "lane suite": 0.21188493, "maiden": 0.19320469, "maiden lane": 0.21188493, "maiden lane suite": 0.22306337, "new": 0.15846809, "new york": 0.19201724, "newsletter": 0.21305577, "org": 0.22926724, "poets": 0.06803984, "poets org": 0.26991103, "poets prize": 0.25700647, "poets prize academy": 0.26991103, "prize": 0.18780192, "prize academy": 0.26991103, "suite": 0.19320469, "york": 0.1841457}}
+{"term": "american poets educator", "context": {"academy": 0.62813024, "newsletter": 0.77810822}}
+{"term": "american poets newsletter", "context": {"academy": 1.0}}
+{"term": "american poets prize", "context": {"academy": 0.53841004, "american": 0.47798739, "american poets": 0.53381226, "poets": 0.44349426}}
+{"term": "amiri", "context": {"baraka": 1.0}}
+{"term": "amiri baraka", "context": {}}
+{"term": "among", "context": {}}
+{"term": "andrea", "context": {}}
+{"term": "andrew", "context": {}}
+{"term": "ange", "context": {"mlinko": 1.0}}
+{"term": "ange mlinko", "context": {}}
+{"term": "angela", "context": {}}
+{"term": "angeles", "context": {"california": 0.49424802, "california los": 0.59848756, "los": 0.56827174, "poetry": 0.13429879, "university": 0.23782892}}
+{"term": "animal", "context": {}}
+{"term": "animals", "context": {}}
+{"term": "ann", "context": {"canadian": 0.2368894, "canadian emigrant": 0.24849098, "canadian emigrant eric": 0.2572929, "emigrant": 0.24849098, "emigrant eric": 0.2572929, "emigrant eric trethewey": 0.26209047, "eric": 0.2572929, "eric trethewey": 0.26209047, "gwendolyn": 0.2698806, "social": 0.24643539, "social worker": 0.26719778, "social worker gwendolyn": 0.27852217, "trethewey": 0.2300037, "worker": 0.26719778, "worker gwendolyn": 0.27852217}}
+{"term": "anniversary", "context": {}}
+{"term": "another", "context": {}}
+{"term": "anthology", "context": {}}
+{"term": "anxiety", "context": {}}
+{"term": "anything", "context": {"poem": 1.0}}
+{"term": "apocalypse", "context": {}}
+{"term": "app", "context": {"mobile": 0.64506759, "poetry": 0.24225964, "poetry mobile": 0.72470551}}
+{"term": "appears", "context": {}}
+{"term": "apple", "context": {}}
+{"term": "archive", "context": {"magazine": 0.64774404, "poetry": 0.36045535, "poetry magazine": 0.67119267}}
+{"term": "aria", "context": {"aber": 1.0}}
+{"term": "aria aber", "context": {}}
+{"term": "arizona", "context": {"university": 1.0}}
+{"term": "arkansas", "context": {}}
+{"term": "around", "context": {}}
+{"term": "art", "context": {"make": 1.0}}
+{"term": "arthur", "context": {"academy": 0.09594743, "hinners": 0.22355861, "hinners louise": 0.24482698, "hinners louise hinners": 0.27819661, "hinners sipfle": 0.26489066, "hinners sipfle prize": 0.27819661, "louise": 0.24482698, "louise hinners": 0.26489066, "louise hinners sipfle": 0.29535097, "prize": 0.17837815, "prize academy": 0.22355861, "rense": 0.31952867, "rense prize": 0.36086072, "sipfle": 0.24482698, "sipfle prize": 0.25401891}}
+{"term": "arthur rense", "context": {"prize": 1.0}}
+{"term": "arthur rense prize", "context": {}}
+{"term": "articles", "context": {"all": 0.72913654, "home": 0.68436826}}
+{"term": "articles home", "context": {}}
+{"term": "arts", "context": {"black": 0.61499038, "movement": 0.78853461}}
+{"term": "arts movement", "context": {"black": 1.0}}
+{"term": "asian", "context": {"american": 1.0}}
+{"term": "asked", "context": {"darnielle": 0.26679513, "episode": 0.26679513, "holbert": 0.26235386, "jackson": 0.30802553, "jackson holbert": 0.32536404, "john": 0.27150573, "john darnielle": 0.27150573, "learned": 0.30802553, "poet": 0.16022967, "poet jackson": 0.32536404, "poet jackson holbert": 0.34771725, "speak": 0.30547773}}
+{"term": "asks", "context": {}}
+{"term": "audio", "context": {"day": 0.59652235, "poem": 0.46862945, "poems": 0.65157312}}
+{"term": "audio poem", "context": {"day": 1.0}}
+{"term": "audio poems", "context": {}}
+{"term": "austin", "context": {"texas": 0.88904196, "university": 0.45782573}}
+{"term": "author", "context": {"books": 0.24185898, "chapbooks": 0.40348111, "collections": 0.34704997, "four": 0.40348111, "poetry": 0.11697964, "poetry collections": 0.48645054, "press": 0.24643747, "two": 0.40348111, "university": 0.14703653}}
+{"term": "avery", "context": {}}
+{"term": "award", "context": {"book": 0.26742, "first": 0.19843974, "first book": 0.38633136, "james": 0.30478232, "james laughlin": 0.38633136, "laughlin": 0.33881434, "poetry": 0.00343962, "prize": 0.14874627, "walt": 0.31101866, "walt whitman": 0.38633136, "whitman": 0.33881434}}
+{"term": "awarded", "context": {}}
+{"term": "awards", "context": {"foundation": 0.53142404, "grants": 0.84710595}}
+{"term": "awards grants", "context": {}}
+{"term": "babur", "context": {"gardens": 0.68693431, "kabul": 0.72671952}}
+{"term": "babur kabul", "context": {"gardens": 1.0}}
+{"term": "baby", "context": {"self": 1.0}}
+{"term": "back", "context": {"college": 0.19642477, "college poetry": 0.24266711, "college poetry prizes": 0.26775984, "days": 0.09714919, "early": 0.13178174, "early days": 0.13178174, "eight": 0.13178174, "eight poets": 0.14306495, "eight poets about": 0.14733466, "issues": 0.15352845, "little": 0.31065616, "look": 0.211054, "pandemic": 0.12224192, "pandemic eight": 0.13178174, "pandemic eight poets": 0.14306495, "poetry": 0.03298705, "poetry prizes": 0.22486353, "prizes": 0.19023098, "rolled": 0.31065616, "sunday": 0.31065616, "university": 0.1005134, "university college": 0.22486353, "university college poetry": 0.26775984, "way": 0.31065616}}
+{"term": "back issues", "context": {}}
+{"term": "bang", "context": {"hug": 0.27294672, "naomi": 0.27799112, "naomi shihab": 0.28926182, "naomi shihab nye": 0.28926182, "season": 0.4089953, "shihab": 0.28340951, "shihab nye": 0.28340951, "smile": 0.30259223, "whisper": 0.35327157, "wraps": 0.36958667}}
+{"term": "baraka", "context": {"amiri": 1.0}}
+{"term": "beachy", "context": {"dan": 0.70710678, "quick": 0.70710678}}
+{"term": "beachy quick", "context": {"dan": 1.0}}
+{"term": "beauty", "context": {}}
+{"term": "because", "context": {}}
+{"term": "become", "context": {"member": 0.82535804, "one": 0.56460969}}
+{"term": "bed", "context": {}}
+{"term": "before", "context": {"alphabet": 0.52168471, "alphabet there": 0.55521941, "house": 0.46435675, "there": 0.45160745}}
+{"term": "beginning", "context": {}}
+{"term": "behind", "context": {}}
+{"term": "believe", "context": {}}
+{"term": "belin", "context": {"din": 0.38126354, "din poet": 0.39010369, "esther": 0.41118993, "poet": 0.22166944, "speaks": 0.39010369, "week": 0.39010369, "week esther": 0.42412376}}
+{"term": "belin speaks", "context": {"din": 0.41409456, "din poet": 0.42338092, "esther": 0.44553149, "poet": 0.24644492, "week": 0.42338092, "week esther": 0.45911816}}
+{"term": "beloved", "context": {}}
+{"term": "bequest", "context": {"make": 1.0}}
+{"term": "best", "context": {"friend": 1.0}}
+{"term": "best friend", "context": {}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {"there": 1.0}}
+{"term": "biespiel", "context": {"david": 1.0}}
+{"term": "big", "context": {}}
+{"term": "biling", "context": {"bilingual": 0.39063297, "bilingual press": 0.41696862, "bilingual press editorial": 0.49564883, "editorial": 0.39636545, "press": 0.26804355, "press editorial": 0.44600714}}
+{"term": "bilingual", "context": {"biling": 0.39063297, "editorial": 0.39636545, "editorial biling": 0.41696862, "press": 0.26804355, "press editorial": 0.44600714, "press editorial biling": 0.49564883}}
+{"term": "bilingual press", "context": {"biling": 0.53783859, "editorial": 0.58268895, "editorial biling": 0.60926451}}
+{"term": "bilingual press editorial", "context": {"biling": 1.0}}
+{"term": "biographies", "context": {"featured": 1.0}}
+{"term": "bird", "context": {}}
+{"term": "birds", "context": {}}
+{"term": "black", "context": {"about": 0.12862033, "academy": 0.08311716, "arts": 0.32444811, "arts movement": 0.355802, "day": 0.16893271, "february": 0.22816826, "first": 0.18757238, "girl": 0.355802, "history": 0.25701655, "history month": 0.33091502, "love": 0.27071284, "month": 0.21602595, "movement": 0.28837044, "poetry": 0.01297813, "self": 0.20077567, "woman": 0.28837044}}
+{"term": "black arts", "context": {"movement": 1.0}}
+{"term": "black arts movement", "context": {}}
+{"term": "black history", "context": {"february": 0.71967186, "month": 0.69431435}}
+{"term": "black history month", "context": {"february": 1.0}}
+{"term": "black woman", "context": {"poetry": 1.0}}
+{"term": "blake", "context": {}}
+{"term": "block", "context": {"page": 0.45370538, "page submenu": 0.65913011, "submenu": 0.59974905}}
+{"term": "blog", "context": {"harriet": 1.0}}
+{"term": "blogger", "context": {"featured": 1.0}}
+{"term": "blood", "context": {}}
+{"term": "blue", "context": {}}
+{"term": "bob", "context": {}}
+{"term": "bodies", "context": {"like": 1.0}}
+{"term": "bond", "context": {}}
+{"term": "book", "context": {"award": 0.32858896, "first": 0.36364344, "latest": 0.46781979, "poetry": 0.08988592, "review": 0.56035931, "reviews": 0.46781979}}
+{"term": "book award", "context": {"first": 1.0}}
+{"term": "book review", "context": {}}
+{"term": "book reviews", "context": {"latest": 1.0}}
+{"term": "books", "context": {"author": 0.26393252, "city": 0.31722406, "harriet": 0.37688557, "library": 0.31005305, "library texts": 0.36717852, "more": 0.24543018, "new": 0.1305101, "new york": 0.16353852, "noted": 0.45772025, "poetry": 0.03081994, "texts": 0.34346931, "york": 0.15578916}}
+{"term": "books more", "context": {"library": 0.53433842, "library texts": 0.61399902, "texts": 0.58093688}}
+{"term": "books noted", "context": {}}
+{"term": "born", "context": {"daughter": 0.26058874, "gulfport": 0.2911277, "gulfport mississippi": 0.27951732, "mississippi": 0.27432089, "natasha": 0.3433344, "natasha trethewey": 0.35706656, "poet": 0.19213522, "poet professor": 0.25265316, "professor": 0.24897836, "raised": 0.47828676, "trethewey": 0.238921}}
+{"term": "boston", "context": {}}
+{"term": "both", "context": {}}
+{"term": "bound", "context": {}}
+{"term": "boy", "context": {}}
+{"term": "boys", "context": {}}
+{"term": "breaks", "context": {}}
+{"term": "brenda", "context": {"coultas": 1.0}}
+{"term": "brenda coultas", "context": {}}
+{"term": "bridge", "context": {}}
+{"term": "bring", "context": {}}
+{"term": "brings", "context": {"conversation": 0.28366753, "fistful": 0.27792797, "hug": 0.27258456, "legendary": 0.28986674, "legendary poet": 0.29660565, "naomi": 0.27792797, "naomi shihab": 0.28986674, "naomi shihab nye": 0.28986674, "nye": 0.27792797, "poet": 0.15667156, "shihab": 0.28366753, "shihab nye": 0.28366753, "sunshine": 0.29660565}}
+{"term": "brooklyn", "context": {}}
+{"term": "brooks", "context": {"about": 0.26332256, "gwendolyn": 0.38049825, "hannah": 0.47619987, "motl": 0.47619987, "name": 0.56605677, "poetry": 0.10922188}}
+{"term": "brooks motl", "context": {"hannah": 1.0}}
+{"term": "brothers", "context": {}}
+{"term": "brought", "context": {}}
+{"term": "brown", "context": {}}
+{"term": "browne", "context": {}}
+{"term": "browse", "context": {"all": 0.23710625, "all poem": 0.38461593, "all poem guides": 0.43924025, "guides": 0.2858904, "issues": 0.31644874, "more": 0.26435318, "more issues": 0.43924025, "poem": 0.18401219, "poem guides": 0.35266275}}
+{"term": "browse all", "context": {"guides": 0.58548159, "poem": 0.43574667, "poem guides": 0.68361988}}
+{"term": "browse all poem", "context": {"guides": 1.0}}
+{"term": "browse more", "context": {"issues": 1.0}}
+{"term": "browse more issues", "context": {}}
+{"term": "build", "context": {}}
+{"term": "building", "context": {}}
+{"term": "burned", "context": {}}
+{"term": "button", "context": {}}
+{"term": "california", "context": {"angeles": 0.42426326, "college": 0.33038023, "irvine": 0.51374264, "los": 0.43135013, "los angeles": 0.46816325, "university": 0.20415271}}
+{"term": "california irvine", "context": {"university": 1.0}}
+{"term": "california los", "context": {"angeles": 0.86819592, "university": 0.49622157}}
+{"term": "california los angeles", "context": {"university": 1.0}}
+{"term": "call", "context": {}}
+{"term": "called", "context": {}}
+{"term": "calls", "context": {"about": 0.16115419, "about zoom": 0.23257626, "abroad": 0.26872157, "days": 0.18048136, "early days": 0.22351824, "egg": 0.21936023, "egg shortage": 0.22351824, "eight": 0.22351824, "eight poets": 0.23753955, "eight poets about": 0.2428454, "pandemic": 0.21166338, "pandemic eight": 0.22351824, "pandemic eight poets": 0.23753955, "poets": 0.08327145, "poets about": 0.2428454, "poets about zoom": 0.24854463, "shortage": 0.21936023, "stranded": 0.24854463, "stranded abroad": 0.25470026, "zoom": 0.21936023}}
+{"term": "canadian", "context": {"ann": 0.22028265, "daughter": 0.20686597, "emigrant": 0.20288727, "emigrant eric": 0.21107214, "emigrant eric trethewey": 0.21553339, "eric": 0.21107214, "eric trethewey": 0.21553339, "gulfport": 0.23670335, "gulfport mississippi": 0.22535971, "gwendolyn": 0.2227774, "gwendolyn ann": 0.23670335, "mississippi": 0.22028265, "poet": 0.11014766, "poet professor": 0.19911269, "professor": 0.19552232, "social": 0.20097578, "social worker": 0.22028265, "social worker gwendolyn": 0.23081317, "trethewey": 0.185696, "worker": 0.22028265, "worker gwendolyn": 0.23081317, "worker gwendolyn ann": 0.23670335}}
+{"term": "canadian emigrant", "context": {"ann": 0.23621653, "daughter": 0.22250107, "eric": 0.22680092, "eric trethewey": 0.23136151, "gulfport": 0.25300289, "gulfport mississippi": 0.24140664, "gwendolyn": 0.23876683, "gwendolyn ann": 0.25300289, "mississippi": 0.23621653, "poet": 0.12362899, "poet professor": 0.21457514, "professor": 0.21090482, "social": 0.21647972, "social worker": 0.23621653, "social worker gwendolyn": 0.24698154, "trethewey": 0.20085969, "worker": 0.23621653, "worker gwendolyn": 0.24698154, "worker gwendolyn ann": 0.25300289}}
+{"term": "canadian emigrant eric", "context": {"ann": 0.2495058, "daughter": 0.23551432, "gulfport": 0.26662998, "gulfport mississippi": 0.25480036, "gwendolyn": 0.25210743, "gwendolyn ann": 0.26662998, "mississippi": 0.2495058, "poet": 0.13465249, "poet professor": 0.22742889, "professor": 0.2236847, "social": 0.2293718, "social worker": 0.2495058, "social worker gwendolyn": 0.26048745, "trethewey": 0.21343742, "worker": 0.2495058, "worker gwendolyn": 0.26048745, "worker gwendolyn ann": 0.26662998}}
+{"term": "cannot", "context": {}}
+{"term": "canyon", "context": {"copper": 0.81808864, "press": 0.57509214}}
+{"term": "canyon press", "context": {"copper": 1.0}}
+{"term": "carbondale", "context": {"illinois": 0.41607487, "illinois university": 0.44465819, "southern": 0.39579468, "southern illinois": 0.44465819, "southern illinois university": 0.4935217, "university": 0.17669971}}
+{"term": "career", "context": {"poetry": 1.0}}
+{"term": "carolina", "context": {"north": 0.88904196, "university": 0.45782573}}
+{"term": "carried", "context": {}}
+{"term": "catch", "context": {}}
+{"term": "cats", "context": {}}
+{"term": "celebrate", "context": {"celebrates": 0.21931317, "celebrates self": 0.23662222, "celebrates self discovery": 0.24759202, "clifton": 0.22454841, "clifton celebrates": 0.23662222, "clifton celebrates self": 0.26101797, "clifton won": 0.30272277, "discovery": 0.20015266, "lucille": 0.21003833, "lucille clifton": 0.23336914, "lucille clifton celebrates": 0.24759202, "lucille clifton won": 0.34442757, "poets": 0.06079739, "self": 0.19246127, "self discovery": 0.21931317, "ways": 0.34442757, "won": 0.20588722}}
+{"term": "celebrates", "context": {"celebrate": 0.30580038, "clifton": 0.36202298, "discovery": 0.36202298, "lucille": 0.34179079, "lucille clifton": 0.37432221, "self": 0.35129845, "self discovery": 0.38873952, "won": 0.33600266}}
+{"term": "celebrates self", "context": {"celebrate": 0.36226849, "clifton": 0.42400081, "discovery": 0.42400081, "lucille": 0.4017859, "lucille clifton": 0.43750536, "won": 0.39543054}}
+{"term": "celebrates self discovery", "context": {"celebrate": 0.40191514, "clifton": 0.46736901, "lucille": 0.44381487, "lucille clifton": 0.48168768, "won": 0.43707638}}
+{"term": "center", "context": {"press": 1.0}}
+{"term": "centercreditsprivacy", "context": {"advertiserspress": 0.3839675, "contactabout": 0.35623831, "contactabout usfor": 0.40364167, "contactabout usfor advertiserspress": 0.47877423, "usfor": 0.3839675, "usfor advertiserspress": 0.43137086}}
+{"term": "central", "context": {}}
+{"term": "chance", "context": {}}
+{"term": "chancellors", "context": {}}
+{"term": "changes", "context": {}}
+{"term": "chapbooks", "context": {"author": 0.73122545, "poetry": 0.28859468, "press": 0.61807966}}
+{"term": "chicago", "context": {"dream": 1.0}}
+{"term": "childhood", "context": {}}
+{"term": "children", "context": {"foundation": 0.56594765, "poems": 0.4839169, "poetry": 0.28373126, "poetry foundation": 0.60417238}}
+{"term": "chin", "context": {}}
+{"term": "choices", "context": {}}
+{"term": "christian", "context": {}}
+{"term": "christmas", "context": {}}
+{"term": "chronic", "context": {}}
+{"term": "cincinnati", "context": {}}
+{"term": "circle", "context": {}}
+{"term": "cities", "context": {}}
+{"term": "city", "context": {"books": 0.47159557, "new": 0.43163579, "new york": 0.43105922, "press": 0.47902331, "york": 0.41953877}}
+{"term": "civil", "context": {"poetry": 1.0}}
+{"term": "claimed", "context": {}}
+{"term": "claire", "context": {"schwartz": 1.0}}
+{"term": "claire schwartz", "context": {}}
+{"term": "classic", "context": {}}
+{"term": "classroom", "context": {}}
+{"term": "claudia", "context": {}}
+{"term": "clean", "context": {}}
+{"term": "clear", "context": {}}
+{"term": "clifton", "context": {"celebrate": 0.29181774, "celebrates": 0.33741511, "celebrates self": 0.35990955, "celebrates self discovery": 0.37416564, "discovery": 0.31251458, "lucille": 0.32536176, "self": 0.33422316, "self discovery": 0.33741511, "won": 0.31996707}}
+{"term": "clifton celebrates", "context": {"celebrate": 0.36150018, "discovery": 0.42310158, "lucille": 0.40093378, "self": 0.41135104, "self discovery": 0.45237409, "won": 0.39459191}}
+{"term": "clifton celebrates self", "context": {"celebrate": 0.46061779, "discovery": 0.53177319, "lucille": 0.5061673, "won": 0.49884184}}
+{"term": "clifton won", "context": {"celebrate": 0.67762761, "lucille": 0.73540521}}
+{"term": "close", "context": {}}
+{"term": "closer", "context": {}}
+{"term": "coast", "context": {}}
+{"term": "cold", "context": {"garden": 0.37483279, "garden surrounded": 0.39080344, "marble": 0.35075107, "surrounded": 0.36178382, "walled": 0.36178382, "walled garden": 0.39080344, "walled garden surrounded": 0.41139319}}
+{"term": "cold marble", "context": {"garden": 0.4004977, "garden surrounded": 0.41707396, "surrounded": 0.3869539, "walled": 0.3869539, "walled garden": 0.41707396, "walled garden surrounded": 0.43844448}}
+{"term": "collection", "context": {}}
+{"term": "collections", "context": {"author": 0.39710969, "more": 0.23441235, "numerous": 0.47032944, "poetry": 0.14250197, "press": 0.29063326, "published": 0.41794985, "published numerous": 0.50536794, "university": 0.17689438}}
+{"term": "college", "context": {"back": 0.2898799, "california": 0.37046905, "graduate": 0.47080598, "poetry": 0.13841149, "poetry prizes": 0.40750042, "prizes": 0.35639037, "school": 0.4337746, "university": 0.23806558}}
+{"term": "college graduate", "context": {}}
+{"term": "college poetry", "context": {"back": 0.57056343, "prizes": 0.67652813, "university": 0.46558249}}
+{"term": "college poetry prizes", "context": {"back": 0.76825366, "university": 0.64014555}}
+{"term": "colorado", "context": {}}
+{"term": "columbia", "context": {}}
+{"term": "come", "context": {}}
+{"term": "comes", "context": {}}
+{"term": "community", "context": {"workshops": 1.0}}
+{"term": "complex", "context": {}}
+{"term": "concrete", "context": {}}
+{"term": "connecticut", "context": {}}
+{"term": "connection", "context": {"joy": 0.53279134, "masked": 0.49046331, "masked world": 0.49766573, "world": 0.47739706}}
+{"term": "construction", "context": {}}
+{"term": "contact", "context": {}}
+{"term": "contactabout", "context": {"advertiserspress": 0.3839675, "advertiserspress centercreditsprivacy": 0.40364167, "centercreditsprivacy": 0.35623831, "usfor": 0.3839675, "usfor advertiserspress": 0.43137086, "usfor advertiserspress centercreditsprivacy": 0.47877423}}
+{"term": "contactabout usfor", "context": {"advertiserspress": 0.58036965, "advertiserspress centercreditsprivacy": 0.60683943, "centercreditsprivacy": 0.54306259}}
+{"term": "contactabout usfor advertiserspress", "context": {"centercreditsprivacy": 1.0}}
+{"term": "contemporary", "context": {"american": 0.37058987, "american poetry": 0.89576674, "poetry": 0.24548948}}
+{"term": "content", "context": {"main": 0.68740449, "skip": 0.72627479}}
+{"term": "continue", "context": {"poetry": 1.0}}
+{"term": "contributions", "context": {}}
+{"term": "conversation", "context": {"brings": 0.28179524, "darnielle": 0.26115567, "fistful": 0.27609355, "holbert": 0.25675805, "jackson": 0.30198089, "jackson holbert": 0.319149, "john": 0.26581998, "john darnielle": 0.26581998, "legendary poet": 0.29464796, "legendary poet brings": 0.30198089, "poet": 0.15563747, "poet brings": 0.29464796, "sunshine": 0.29464796}}
+{"term": "conversations", "context": {}}
+{"term": "copper", "context": {"canyon": 0.61734082, "canyon press": 0.67846364, "press": 0.39821779}}
+{"term": "copper canyon", "context": {"press": 1.0}}
+{"term": "copper canyon press", "context": {}}
+{"term": "corner", "context": {}}
+{"term": "cosmic", "context": {}}
+{"term": "cost", "context": {}}
+{"term": "coultas", "context": {"brenda": 1.0}}
+{"term": "country", "context": {}}
+{"term": "county", "context": {}}
+{"term": "course", "context": {}}
+{"term": "cow", "context": {}}
+{"term": "create", "context": {"all": 1.0}}
+{"term": "created", "context": {}}
+{"term": "creates", "context": {}}
+{"term": "creation", "context": {}}
+{"term": "creative", "context": {"mind": 0.73010974, "poetry": 0.27990166, "university": 0.25990807, "writing": 0.56660623}}
+{"term": "creative mind", "context": {"poetry": 1.0}}
+{"term": "creative writing", "context": {"university": 1.0}}
+{"term": "cross", "context": {}}
+{"term": "crown", "context": {}}
+{"term": "cultural", "context": {}}
+{"term": "culture", "context": {}}
+{"term": "current", "context": {"issue": 1.0}}
+{"term": "current issue", "context": {}}
+{"term": "dale", "context": {}}
+{"term": "dan", "context": {"beachy": 0.56838893, "beachy quick": 0.62466504, "quick": 0.53546952}}
+{"term": "dan beachy", "context": {"quick": 1.0}}
+{"term": "dan beachy quick", "context": {}}
+{"term": "dangling", "context": {}}
+{"term": "dark", "context": {}}
+{"term": "darnielle", "context": {"asked": 0.23396209, "conversation": 0.23128964, "episode": 0.21301044, "holbert": 0.20911573, "holbert asked": 0.25634598, "jackson": 0.24916684, "jackson holbert": 0.26437158, "jackson holbert asked": 0.27347026, "john": 0.21714133, "made": 0.24584233, "much": 0.26437158, "much sense": 0.26437158, "poet": 0.11955941, "poet jackson": 0.26437158, "poet jackson holbert": 0.28397391, "sense": 0.26437158, "speak": 0.21930465}}
+{"term": "daughter", "context": {"born": 0.25789427, "canadian": 0.2095408, "canadian emigrant": 0.22046856, "canadian emigrant eric": 0.22875927, "emigrant": 0.22046856, "emigrant eric": 0.22875927, "emigrant eric trethewey": 0.2332782, "eric": 0.22875927, "eric trethewey": 0.2332782, "gulfport": 0.25472189, "gulfport mississippi": 0.24323157, "mississippi": 0.23808887, "natasha": 0.30638878, "natasha trethewey": 0.31997895, "poet": 0.1265298, "poet professor": 0.21664518, "professor": 0.21300838, "trethewey": 0.20305501}}
+{"term": "daughters", "context": {}}
+{"term": "david", "context": {"biespiel": 1.0}}
+{"term": "david biespiel", "context": {}}
+{"term": "day", "context": {"activism": 0.21373692, "audio": 0.29729042, "audio poem": 0.41290239, "black": 0.19770768, "every": 0.36311102, "late": 0.21373692, "late laura": 0.22865244, "late laura hershey": 0.24749905, "meg": 0.33398494, "poem": 0.28829948, "poetry": 0.01168397, "valentine": 0.41290239}}
+{"term": "days", "context": {"about": 0.14665091, "about zoom": 0.18414241, "about zoom calls": 0.1887667, "back": 0.11247859, "calls": 0.16815385, "early": 0.17570308, "eight": 0.17570308, "eight poets": 0.1887667, "eight poets about": 0.19371014, "fire": 0.25442029, "long": 0.24868511, "long nights": 0.2674839, "look": 0.23843172, "look back": 0.22536811, "nights": 0.25442029, "pandemic": 0.16465796, "pandemic eight": 0.17570308, "pandemic eight poets": 0.1887667, "perfect": 0.25442029, "poets": 0.04503565, "poets about": 0.19371014, "poets about zoom": 0.19902008, "snowy": 0.25442029, "zoom": 0.17182909, "zoom calls": 0.17570308}}
+{"term": "dear", "context": {"poet": 0.40695809, "poet project": 0.75124798, "project": 0.5196264}}
+{"term": "dear poet", "context": {"project": 1.0}}
+{"term": "dear poet project", "context": {}}
+{"term": "death", "context": {}}
+{"term": "december", "context": {"issue": 1.0}}
+{"term": "deep", "context": {"well": 1.0}}
+{"term": "deer", "context": {}}
+{"term": "demanding", "context": {}}
+{"term": "department", "context": {}}
+{"term": "describe", "context": {}}
+{"term": "desire", "context": {}}
+{"term": "dickinson", "context": {}}
+{"term": "didn", "context": {"see": 1.0}}
+{"term": "din", "context": {"belin": 0.31858873, "belin speaks": 0.3293964, "esther": 0.31858873, "esther belin": 0.34217917, "esther belin speaks": 0.35782402, "poet": 0.16022297, "speaks": 0.30096879, "week": 0.30096879, "week esther": 0.3293964, "week esther belin": 0.35782402}}
+{"term": "din poet", "context": {"belin": 0.3230036, "belin speaks": 0.33371273, "esther": 0.3230036, "esther belin": 0.34637896, "esther belin speaks": 0.36188116, "speaks": 0.30554431, "week": 0.30554431, "week esther": 0.33371273, "week esther belin": 0.36188116}}
+{"term": "dinner", "context": {}}
+{"term": "discovery", "context": {"celebrate": 0.23770641, "celebrates": 0.30834886, "celebrates self": 0.32890554, "clifton": 0.28559336, "clifton celebrates": 0.32890554, "clifton celebrates self": 0.35787855, "lucille": 0.26836082, "lucille clifton": 0.29606909, "lucille clifton celebrates": 0.34193355, "self": 0.27645887, "won": 0.26343085}}
+{"term": "discuss", "context": {"editors": 0.7504521, "poem": 0.66092484}}
+{"term": "discusses", "context": {}}
+{"term": "discussion", "context": {}}
+{"term": "dissect", "context": {"fetal": 0.51058607, "fetal pigs": 0.54340733, "learning": 0.45447774, "pigs": 0.48729901}}
+{"term": "dissect fetal", "context": {"learning": 0.68475561, "pigs": 0.72877277}}
+{"term": "dissect fetal pigs", "context": {"learning": 1.0}}
+{"term": "distinct", "context": {}}
+{"term": "diverse", "context": {}}
+{"term": "divorce", "context": {}}
+{"term": "document", "context": {}}
+{"term": "documentary", "context": {}}
+{"term": "don", "context": {}}
+{"term": "donate", "context": {"now": 1.0}}
+{"term": "donate now", "context": {}}
+{"term": "door", "context": {"open": 1.0}}
+{"term": "down", "context": {}}
+{"term": "downangle", "context": {"agendaangle": 0.27209194, "downarrowrightbarscalendarcaret": 0.30198237, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.32809417, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.34411057, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.29103532, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.30198237, "leftanglerightarrow": 0.30198237, "leftanglerightarrow downarrowrightbarscalendarcaret": 0.34411057, "leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.38623877, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.27209194}}
+{"term": "downangle leftanglerightarrow", "context": {"agendaangle": 0.34407077, "downarrowrightbarscalendarcaret": 0.37733747, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.40639871, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.42422423, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.36515389, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.37733747, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.34407077}}
+{"term": "downangle leftanglerightarrow downarrowrightbarscalendarcaret", "context": {"agendaangle": 0.48363992, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.5085838, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.52299845, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.48363992}}
+{"term": "downarrowrightbarscalendarcaret", "context": {"agendaangle": 0.30216761, "agendaangle downangle": 0.33407812, "agendaangle downangle leftanglerightarrow": 0.37905347, "downangle": 0.32239123, "downangle leftanglerightarrow": 0.36195463, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.32239123, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.33407812, "leftanglerightarrow": 0.33407812, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.30216761}}
+{"term": "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry", "context": {"agendaangle": 0.34407077, "agendaangle downangle": 0.37733747, "agendaangle downangle leftanglerightarrow": 0.42422423, "downangle": 0.36515389, "downangle leftanglerightarrow": 0.40639871, "leftanglerightarrow": 0.37733747, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.34407077}}
+{"term": "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash", "context": {"agendaangle": 0.36833891, "agendaangle downangle": 0.40219783, "agendaangle downangle leftanglerightarrow": 0.4499193, "downangle": 0.38979736, "downangle leftanglerightarrow": 0.43177644, "leftanglerightarrow": 0.40219783}}
+{"term": "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry", "context": {"agendaangle": 0.27209194, "agendaangle downangle": 0.30198237, "agendaangle downangle leftanglerightarrow": 0.34411057, "downangle": 0.29103532, "downangle leftanglerightarrow": 0.32809417, "downangle leftanglerightarrow downarrowrightbarscalendarcaret": 0.38623877, "downarrowrightbarscalendarcaret": 0.30198237, "leftanglerightarrow": 0.30198237, "leftanglerightarrow downarrowrightbarscalendarcaret": 0.34411057, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.27209194}}
+{"term": "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash", "context": {"agendaangle": 0.28447692, "agendaangle downangle": 0.31451921, "agendaangle downangle leftanglerightarrow": 0.35686143, "downangle": 0.30351654, "downangle leftanglerightarrow": 0.34076366, "downangle leftanglerightarrow downarrowrightbarscalendarcaret": 0.39920365, "downarrowrightbarscalendarcaret": 0.31451921, "leftanglerightarrow": 0.31451921, "leftanglerightarrow downarrowrightbarscalendarcaret": 0.35686143}}
+{"term": "dream", "context": {"chicago": 1.0}}
+{"term": "drew", "context": {}}
+{"term": "duke", "context": {"university": 1.0}}
+{"term": "duke university", "context": {}}
+{"term": "during", "context": {}}
+{"term": "each", "context": {"other": 1.0}}
+{"term": "each other", "context": {}}
+{"term": "early", "context": {"about": 0.17259631, "about zoom": 0.24542753, "about zoom calls": 0.25048875, "back": 0.16699238, "days": 0.1923048, "eight": 0.23619079, "eight poets": 0.25048875, "eight poets about": 0.25589928, "look": 0.30484649, "look back": 0.29054853, "pandemic": 0.22410204, "pandemic eight": 0.23619079, "pandemic eight poets": 0.25048875, "poets": 0.09317693, "poets about": 0.25589928, "poets about zoom": 0.26171095, "zoom": 0.23195075, "zoom calls": 0.23619079}}
+{"term": "early days", "context": {"about": 0.17131874, "about zoom": 0.24361086, "about zoom calls": 0.24863461, "back": 0.16575629, "calls": 0.2262411, "eight": 0.23444249, "eight poets": 0.24863461, "eight poets about": 0.2540051, "look": 0.30258999, "look back": 0.28839787, "pandemic": 0.22244322, "pandemic eight": 0.23444249, "pandemic eight poets": 0.24863461, "poets": 0.09248723, "poets about": 0.2540051, "poets about zoom": 0.25977375, "zoom": 0.23023383, "zoom calls": 0.23444249}}
+{"term": "earth", "context": {}}
+{"term": "easy", "context": {}}
+{"term": "editor", "context": {"guest": 0.70710678, "note": 0.70710678}}
+{"term": "editorial", "context": {"biling": 0.50750374, "bilingual": 0.50750374, "bilingual press": 0.57840447, "press": 0.38772179}}
+{"term": "editorial biling", "context": {"bilingual": 0.5887593, "bilingual press": 0.66694758, "press": 0.45666553}}
+{"term": "editors", "context": {"discuss": 0.49345529, "letters": 0.37889404, "magazine": 0.3340694, "poem": 0.15573192, "poetry": 0.14014534, "poetry magazine": 0.34889509, "submit": 0.42117519, "submit poetry": 0.3979062}}
+{"term": "editors discuss", "context": {"poem": 1.0}}
+{"term": "educator", "context": {"academy": 0.41883402, "american": 0.40840951, "american poets": 0.45866258, "newsletter": 0.55227573, "poets": 0.37735909}}
+{"term": "educator newsletter", "context": {"academy": 0.5023067, "american": 0.49074596, "american poets": 0.54647647, "poets": 0.45631114}}
+{"term": "educators", "context": {}}
+{"term": "edward", "context": {}}
+{"term": "egg", "context": {"about": 0.16461718, "about zoom": 0.23583086, "about zoom calls": 0.24077967, "abroad": 0.27187072, "calls": 0.21872023, "eight": 0.22679927, "eight poets": 0.24077967, "eight poets about": 0.24607004, "pandemic": 0.214979, "pandemic eight": 0.22679927, "pandemic eight poets": 0.24077967, "poets": 0.08696166, "poets about": 0.24607004, "poets about zoom": 0.25175264, "shortage": 0.22265339, "stranded": 0.25175264, "stranded abroad": 0.25789031, "zoom": 0.22265339, "zoom calls": 0.22679927}}
+{"term": "egg shortage", "context": {"about": 0.17008654, "about zoom": 0.2418587, "about zoom calls": 0.24684632, "abroad": 0.27818119, "calls": 0.22461387, "eight": 0.23275627, "eight poets": 0.24684632, "eight poets about": 0.25217818, "pandemic": 0.22084331, "pandemic eight": 0.23275627, "pandemic eight poets": 0.24684632, "poets": 0.09182202, "poets about": 0.25217818, "poets about zoom": 0.25790534, "stranded": 0.25790534, "stranded abroad": 0.26409114, "zoom": 0.22857789, "zoom calls": 0.23275627}}
+{"term": "eight", "context": {"about": 0.17883615, "about zoom": 0.25430042, "about zoom calls": 0.25954462, "back": 0.17302962, "calls": 0.23616849, "days": 0.19925716, "early": 0.24472975, "early days": 0.24472975, "egg": 0.24033642, "egg shortage": 0.24472975, "look back": 0.30105268, "pandemic": 0.23220396, "poets": 0.09654554, "poets about": 0.26515076, "poets about zoom": 0.27117254, "shortage": 0.24033642, "zoom": 0.24033642, "zoom calls": 0.24472975}}
+{"term": "eight poets", "context": {"about": 0.19817624, "about zoom": 0.27540396, "about zoom calls": 0.2807707, "back": 0.19223403, "calls": 0.25684832, "days": 0.21907445, "early": 0.26560964, "early days": 0.26560964, "egg": 0.26111365, "egg shortage": 0.26560964, "look back": 0.32324872, "pandemic": 0.25279115, "shortage": 0.26111365, "zoom": 0.26111365, "zoom calls": 0.26560964}}
+{"term": "eight poets about", "context": {"back": 0.19563671, "calls": 0.25948908, "days": 0.22216063, "early": 0.26814709, "early days": 0.26814709, "egg": 0.26370411, "egg shortage": 0.26814709, "look back": 0.32510649, "pandemic": 0.25547975, "shortage": 0.26370411, "stranded": 0.29488869, "stranded abroad": 0.3014662, "zoom": 0.26370411, "zoom calls": 0.26814709}}
+{"term": "ekiss", "context": {"robin": 1.0}}
+{"term": "elegy", "context": {}}
+{"term": "elizabeth", "context": {}}
+{"term": "email", "context": {"address": 1.0}}
+{"term": "email address", "context": {}}
+{"term": "emigrant", "context": {"ann": 0.23873578, "canadian": 0.20961724, "daughter": 0.22487404, "eric": 0.22921974, "eric trethewey": 0.23382897, "gulfport mississippi": 0.24398124, "gwendolyn": 0.24131328, "gwendolyn ann": 0.25570116, "mississippi": 0.23873578, "poet": 0.12494749, "poet professor": 0.21686358, "professor": 0.21315411, "social": 0.21878847, "social worker": 0.23873578, "social worker gwendolyn": 0.24961559, "trethewey": 0.20300185, "worker": 0.23873578, "worker gwendolyn": 0.24961559, "worker gwendolyn ann": 0.25570116}}
+{"term": "emigrant eric", "context": {"ann": 0.25237922, "canadian": 0.22264967, "daughter": 0.23822662, "gulfport mississippi": 0.25773475, "gwendolyn": 0.25501081, "gwendolyn ann": 0.26970061, "mississippi": 0.25237922, "poet": 0.13620321, "poet professor": 0.23004807, "professor": 0.22626076, "social": 0.23201335, "social worker": 0.25237922, "social worker gwendolyn": 0.26348734, "trethewey": 0.21589546, "worker": 0.25237922, "worker gwendolyn": 0.26348734, "worker gwendolyn ann": 0.26970061}}
+{"term": "emigrant eric trethewey", "context": {"ann": 0.2583535, "canadian": 0.22847727, "daughter": 0.24413107, "gulfport mississippi": 0.26373545, "gwendolyn": 0.26099807, "gwendolyn ann": 0.27576034, "mississippi": 0.2583535, "poet": 0.14160433, "poet professor": 0.23591217, "professor": 0.23210618, "social": 0.23788715, "social worker": 0.2583535, "social worker gwendolyn": 0.26951642, "worker": 0.2583535, "worker gwendolyn": 0.26951642, "worker gwendolyn ann": 0.27576034}}
+{"term": "emily", "context": {}}
+{"term": "empty", "context": {}}
+{"term": "encounter", "context": {}}
+{"term": "end", "context": {}}
+{"term": "ending", "context": {}}
+{"term": "enemies", "context": {}}
+{"term": "engaged", "context": {}}
+{"term": "england", "context": {}}
+{"term": "english", "context": {}}
+{"term": "entire", "context": {}}
+{"term": "episode", "context": {"asked": 0.23508161, "darnielle": 0.2140297, "holbert": 0.21011636, "holbert asked": 0.25757261, "jackson holbert asked": 0.27477883, "john": 0.21818036, "john darnielle": 0.21818036, "made": 0.2470187, "mini": 0.36054913, "much": 0.26563662, "much sense": 0.26563662, "play": 0.40800538, "sense": 0.26563662, "speak": 0.22035403}}
+{"term": "equality", "context": {"justice": 0.5321739, "poetry": 0.16418098, "racial": 0.56873294, "racial justice": 0.60529198}}
+{"term": "erasure", "context": {}}
+{"term": "eric", "context": {"ann": 0.25501734, "canadian": 0.22497702, "canadian emigrant": 0.23647599, "daughter": 0.2407168, "emigrant": 0.23647599, "gwendolyn": 0.25767644, "gwendolyn ann": 0.27251979, "poet": 0.13762694, "poet professor": 0.23245276, "professor": 0.22862586, "social": 0.23443858, "social worker": 0.25501734, "social worker gwendolyn": 0.26624157, "trethewey": 0.21815221, "worker": 0.25501734, "worker gwendolyn": 0.26624157, "worker gwendolyn ann": 0.27251979}}
+{"term": "eric trethewey", "context": {"ann": 0.26113451, "canadian": 0.23093668, "canadian emigrant": 0.24249594, "daughter": 0.24675898, "emigrant": 0.24249594, "gwendolyn": 0.26380755, "gwendolyn ann": 0.27872873, "poet": 0.14312861, "poet professor": 0.23845161, "professor": 0.23460465, "social": 0.24044785, "social worker": 0.26113451, "social worker gwendolyn": 0.27241759, "worker": 0.26113451, "worker gwendolyn": 0.27241759, "worker gwendolyn ann": 0.27872873}}
+{"term": "especially", "context": {}}
+{"term": "essay", "context": {}}
+{"term": "essays", "context": {"about": 1.0}}
+{"term": "esther", "context": {"belin": 0.41118993, "belin speaks": 0.42412376, "din": 0.38126354, "din poet": 0.39010369, "poet": 0.22166944, "speaks": 0.39010369, "week": 0.39010369}}
+{"term": "esther belin", "context": {"din": 0.47122914, "din poet": 0.481402, "poet": 0.28757509, "speaks": 0.481402, "week": 0.481402}}
+{"term": "esther belin speaks", "context": {"din": 0.536292, "din poet": 0.54736325, "poet": 0.33641916, "week": 0.54736325}}
+{"term": "eve", "context": {}}
+{"term": "even", "context": {}}
+{"term": "evening", "context": {}}
+{"term": "events", "context": {"all": 0.33317125, "all past": 0.56228851, "past": 0.50661641, "upcoming": 0.56228851}}
+{"term": "ever", "context": {"one": 1.0}}
+{"term": "every", "context": {"day": 0.56372963, "time": 0.82595938}}
+{"term": "every day", "context": {}}
+{"term": "every time", "context": {}}
+{"term": "everyday", "context": {}}
+{"term": "everything", "context": {}}
+{"term": "evolution", "context": {}}
+{"term": "examples", "context": {}}
+{"term": "excellence", "context": {}}
+{"term": "exhibitions", "context": {}}
+{"term": "experience", "context": {}}
+{"term": "explore", "context": {}}
+{"term": "eye", "context": {}}
+{"term": "face", "context": {}}
+{"term": "facebook", "context": {"find": 1.0}}
+{"term": "faith", "context": {}}
+{"term": "fall", "context": {}}
+{"term": "family", "context": {}}
+{"term": "father", "context": {}}
+{"term": "fathers", "context": {}}
+{"term": "fear", "context": {}}
+{"term": "featured", "context": {"biographies": 0.47082013, "blogger": 0.47082013, "podcasts": 0.36666919, "podcasts videos": 0.47082013, "poems": 0.25708487, "videos": 0.36666919}}
+{"term": "featured biographies", "context": {}}
+{"term": "featured blogger", "context": {}}
+{"term": "featured podcasts", "context": {"videos": 1.0}}
+{"term": "featured podcasts videos", "context": {}}
+{"term": "featured poems", "context": {}}
+{"term": "featuring", "context": {"filreis": 0.70710678, "hosted": 0.70710678}}
+{"term": "february", "context": {"black": 0.26414772, "black history": 0.39895247, "black history month": 0.47701719, "history": 0.31340108, "history month": 0.39895247, "issue": 0.28000376, "january": 0.3701411, "month": 0.26594674}}
+{"term": "feel", "context": {}}
+{"term": "feeling", "context": {}}
+{"term": "feet", "context": {}}
+{"term": "fellowship", "context": {"winner": 1.0}}
+{"term": "fellowship winner", "context": {}}
+{"term": "festival", "context": {"poetry": 0.41792173, "writing": 0.90848303}}
+{"term": "fetal", "context": {"dissect": 0.58970947, "learning": 0.55180203, "pigs": 0.58970947}}
+{"term": "fetal pigs", "context": {"dissect": 0.72877277, "learning": 0.68475561}}
+{"term": "fiddle", "context": {}}
+{"term": "figure", "context": {}}
+{"term": "filreis", "context": {"featuring": 0.70710678, "hosted": 0.70710678}}
+{"term": "find", "context": {"facebook": 0.53225475, "instagram": 0.53225475, "poems": 0.3141946, "poets": 0.22670774, "twitter": 0.53225475}}
+{"term": "find poems", "context": {}}
+{"term": "find poets", "context": {}}
+{"term": "finishing", "context": {"after": 0.22578173, "institute": 0.24734797, "institute university": 0.25617765, "just": 0.24462165, "just started": 0.24462165, "just started working": 0.2501772, "mfa": 0.21788332, "naropa": 0.23230458, "naropa institute": 0.24462165, "naropa institute university": 0.2501772, "poetry project": 0.24462165, "project": 0.19967072, "started": 0.24462165, "started working": 0.2501772, "started working after": 0.25617765, "university": 0.10554695, "working": 0.23944956, "working after": 0.24462165}}
+{"term": "fire", "context": {"days": 0.32796704, "long": 0.40971289, "long nights": 0.43394596, "nights": 0.41710597, "snowy": 0.41710597, "snowy days": 0.43394596}}
+{"term": "fires", "context": {}}
+{"term": "first", "context": {"award": 0.16748934, "black": 0.1768204, "book": 0.24979009, "book award": 0.35015499, "lewis": 0.22302246, "memory": 0.35015499, "met": 0.26994329, "met lewis": 0.28658872, "mini": 0.31004914, "office": 0.20174572, "other": 0.29713794, "poet": 0.10686934, "there": 0.23756364, "through": 0.29713794, "upstairs": 0.21692625}}
+{"term": "first black", "context": {}}
+{"term": "first book", "context": {"award": 1.0}}
+{"term": "first book award", "context": {}}
+{"term": "first met", "context": {"lewis": 0.59415399, "office": 0.55440566, "upstairs": 0.5827653}}
+{"term": "first met lewis", "context": {"office": 0.69054935, "upstairs": 0.72328528}}
+{"term": "fish", "context": {}}
+{"term": "fistful", "context": {"brings": 0.26932888, "conversation": 0.26932888, "legendary": 0.27533628, "legendary poet": 0.2818667, "legendary poet brings": 0.28901996, "naomi": 0.2637669, "naomi shihab": 0.27533628, "naomi shihab nye": 0.27533628, "nye": 0.2637669, "poet": 0.14626216, "poet brings": 0.2818667, "shihab": 0.26932888, "shihab nye": 0.26932888, "sunshine": 0.2818667}}
+{"term": "five", "context": {"forty": 1.0}}
+{"term": "flame", "context": {"keeper": 0.39178579, "keeper lewis": 0.44015437, "keeper lewis warsh": 0.48852295, "lewis": 0.33519817, "lewis warsh": 0.41186056, "warsh": 0.36349198}}
+{"term": "flame keeper", "context": {"lewis": 0.52758495, "lewis warsh": 0.63303184, "warsh": 0.56650226}}
+{"term": "flame keeper lewis", "context": {"warsh": 1.0}}
+{"term": "floating", "context": {}}
+{"term": "flowers", "context": {}}
+{"term": "follow", "context": {}}
+{"term": "food", "context": {}}
+{"term": "forgotten", "context": {}}
+{"term": "form", "context": {}}
+{"term": "forms", "context": {"more": 1.0}}
+{"term": "forty", "context": {"five": 1.0}}
+{"term": "forward", "context": {}}
+{"term": "foster", "context": {}}
+{"term": "found", "context": {}}
+{"term": "foundation", "context": {"awards": 0.41253856, "children": 0.33992187, "know": 0.2684124, "know subscribe": 0.28149331, "logo": 0.35672461, "news": 0.45427002, "newsletters": 0.28149331, "poetry": 0.10124797, "stay": 0.25917919, "subscribe": 0.26963711}}
+{"term": "foundation awards", "context": {}}
+{"term": "foundation children", "context": {"poetry": 1.0}}
+{"term": "foundation logo", "context": {"poetry": 1.0}}
+{"term": "foundation news", "context": {}}
+{"term": "foundation newsletters", "context": {"know": 0.48604757, "know subscribe": 0.50601712, "poetry": 0.21656995, "stay": 0.47195198, "subscribe": 0.48791722}}
+{"term": "four", "context": {"author": 0.77169917, "more": 0.55831746, "poetry": 0.30456855}}
+{"term": "fourth", "context": {}}
+{"term": "francisco", "context": {"san": 0.56615386, "state": 0.52854879, "state university": 0.55981698, "university": 0.29446719}}
+{"term": "francisco state", "context": {"san": 0.8603204, "university": 0.50975368}}
+{"term": "francisco state university", "context": {"san": 1.0}}
+{"term": "frank", "context": {}}
+{"term": "fred", "context": {}}
+{"term": "free", "context": {}}
+{"term": "french", "context": {}}
+{"term": "friday", "context": {"11am": 0.51226491, "11am 4pm": 0.5411401, "4pm": 0.47156762, "monday": 0.47156762}}
+{"term": "friday 11am", "context": {"4pm": 0.70710678, "monday": 0.70710678}}
+{"term": "friday 11am 4pm", "context": {"monday": 1.0}}
+{"term": "friend", "context": {"best": 1.0}}
+{"term": "friends", "context": {}}
+{"term": "froehling", "context": {"alyssa": 1.0}}
+{"term": "frogs", "context": {}}
+{"term": "frost", "context": {"robert": 1.0}}
+{"term": "full", "context": {}}
+{"term": "fund", "context": {}}
+{"term": "future", "context": {}}
+{"term": "gabriel", "context": {}}
+{"term": "garden", "context": {"cold": 0.43940863, "cold marble": 0.45234209, "marble": 0.43940863, "surrounded": 0.45234209, "walled": 0.45234209}}
+{"term": "garden surrounded", "context": {"cold": 0.49299275, "cold marble": 0.5069104, "marble": 0.49299275, "walled": 0.5069104}}
+{"term": "gardens", "context": {"babur": 0.55833496, "babur kabul": 0.61361563, "kabul": 0.55833496}}
+{"term": "gave", "context": {"herself": 1.0}}
+{"term": "gender", "context": {}}
+{"term": "generations", "context": {}}
+{"term": "george", "context": {}}
+{"term": "get", "context": {"involved": 0.62894335, "practicing": 0.53145686, "proud": 0.56743622}}
+{"term": "get involved", "context": {}}
+{"term": "get proud", "context": {"practicing": 1.0}}
+{"term": "gets", "context": {}}
+{"term": "ghazal", "context": {}}
+{"term": "ghost", "context": {}}
+{"term": "ghosts", "context": {}}
+{"term": "gift", "context": {}}
+{"term": "giovanni", "context": {"nikki": 1.0}}
+{"term": "girl", "context": {"black": 1.0}}
+{"term": "give", "context": {}}
+{"term": "glitter", "context": {}}
+{"term": "glossary", "context": {"poetic": 0.55260459, "poetic terms": 0.64109351, "terms": 0.53256669}}
+{"term": "god", "context": {}}
+{"term": "going", "context": {"keep": 1.0}}
+{"term": "gone", "context": {}}
+{"term": "good", "context": {}}
+{"term": "gospel", "context": {}}
+{"term": "got", "context": {}}
+{"term": "grace", "context": {}}
+{"term": "grade", "context": {}}
+{"term": "graduate", "context": {"college": 0.81947909, "university": 0.57310908}}
+{"term": "graham", "context": {}}
+{"term": "grants", "context": {"awards": 1.0}}
+{"term": "gratitude", "context": {}}
+{"term": "graveyards", "context": {}}
+{"term": "gray", "context": {}}
+{"term": "great", "context": {}}
+{"term": "green", "context": {}}
+{"term": "gregory", "context": {}}
+{"term": "grew", "context": {}}
+{"term": "grief", "context": {}}
+{"term": "grip", "context": {}}
+{"term": "ground", "context": {"mirrors": 1.0}}
+{"term": "guest", "context": {"editor": 1.0}}
+{"term": "guest editor", "context": {}}
+{"term": "guide", "context": {"poem": 1.0}}
+{"term": "guides", "context": {"all": 0.31200199, "all poem": 0.47474381, "browse": 0.31541199, "browse all": 0.43949108, "browse all poem": 0.53500874, "poem": 0.31369027}}
+{"term": "gulfport", "context": {"born": 0.31392567, "canadian": 0.26124092, "canadian emigrant": 0.27314753, "canadian emigrant eric": 0.28218089, "daughter": 0.27753868, "mississippi": 0.29234619, "natasha": 0.36676409, "natasha trethewey": 0.3815716, "poet": 0.17079419, "poet professor": 0.26898167, "professor": 0.26501911, "trethewey": 0.25417416}}
+{"term": "gulfport mississippi", "context": {"born": 0.29354268, "canadian": 0.24223243, "canadian emigrant": 0.25382842, "canadian emigrant eric": 0.2626261, "daughter": 0.258105, "emigrant": 0.25382842, "emigrant eric": 0.2626261, "emigrant eric trethewey": 0.26742136, "natasha": 0.3450026, "natasha trethewey": 0.3594238, "poet": 0.15414538, "poet professor": 0.24977124, "professor": 0.24591205, "trethewey": 0.23535004}}
+{"term": "gwendolyn", "context": {"ann": 0.27031573, "brooks": 0.36873803, "canadian": 0.23995849, "canadian emigrant": 0.25157877, "canadian emigrant eric": 0.26039488, "emigrant": 0.25157877, "emigrant eric": 0.26039488, "emigrant eric trethewey": 0.26520019, "eric": 0.26039488, "eric trethewey": 0.26520019, "social": 0.24951986, "social worker": 0.27031573, "trethewey": 0.23306168, "worker": 0.27031573}}
+{"term": "gwendolyn ann", "context": {"canadian": 0.27086496, "canadian emigrant": 0.28321021, "canadian emigrant eric": 0.29257635, "emigrant": 0.28321021, "emigrant eric": 0.29257635, "emigrant eric trethewey": 0.29768146, "eric": 0.29257635, "eric trethewey": 0.29768146, "social": 0.28102286, "social worker": 0.30311615, "trethewey": 0.26353787, "worker": 0.30311615}}
+{"term": "gwendolyn brooks", "context": {}}
+{"term": "hadn", "context": {}}
+{"term": "haiku", "context": {}}
+{"term": "hair", "context": {"like": 1.0}}
+{"term": "half", "context": {"life": 1.0}}
+{"term": "hand", "context": {}}
+{"term": "hands", "context": {}}
+{"term": "hannah", "context": {"brooks": 0.49816047, "brooks motl": 0.65831785, "motl": 0.56431707}}
+{"term": "hannah brooks", "context": {"motl": 1.0}}
+{"term": "hannah brooks motl", "context": {}}
+{"term": "happens", "context": {}}
+{"term": "hardy", "context": {}}
+{"term": "harlem", "context": {"renaissance": 1.0}}
+{"term": "harlem renaissance", "context": {}}
+{"term": "harriet", "context": {"blog": 0.85087041, "books": 0.52537563}}
+{"term": "harriet blog", "context": {}}
+{"term": "harriet books", "context": {}}
+{"term": "harris", "context": {}}
+{"term": "harvard", "context": {"university": 1.0}}
+{"term": "harvard university", "context": {}}
+{"term": "having", "context": {}}
+{"term": "hayden", "context": {"robert": 1.0}}
+{"term": "hayes", "context": {}}
+{"term": "head", "context": {}}
+{"term": "healing", "context": {}}
+{"term": "hear", "context": {}}
+{"term": "heart", "context": {"read": 1.0}}
+{"term": "heat", "context": {}}
+{"term": "heavy", "context": {}}
+{"term": "helen", "context": {}}
+{"term": "help", "context": {}}
+{"term": "here", "context": {"listen": 1.0}}
+{"term": "heritage", "context": {}}
+{"term": "herself", "context": {"gave": 1.0}}
+{"term": "hershey", "context": {"activism": 0.30507019, "late": 0.30507019, "late laura": 0.32255872, "laura": 0.3258621, "lip": 0.32255872, "lip reading": 0.32930035, "masked": 0.31050598, "masked world": 0.31631694, "poetry": 0.068162, "reading": 0.31631694, "world": 0.29996406}}
+{"term": "hershey lip", "context": {"activism": 0.32060072, "joy": 0.36113563, "late": 0.32060072, "late laura": 0.33850833, "laura": 0.34189088, "masked": 0.32616677, "masked world": 0.33211698, "poetry": 0.07801533, "reading": 0.33211698, "world": 0.31537222}}
+{"term": "hershey lip reading", "context": {"activism": 0.34002221, "joy": 0.38182778, "late": 0.34002221, "late laura": 0.35849118, "laura": 0.36197975, "masked": 0.34576274, "masked world": 0.35189947, "poetry": 0.08983243, "world": 0.33462981}}
+{"term": "high", "context": {}}
+{"term": "hill", "context": {}}
+{"term": "him", "context": {}}
+{"term": "himself", "context": {}}
+{"term": "hinners", "context": {"arthur": 0.25873048, "hinners louise": 0.31358931, "hinners sipfle": 0.33680957, "hinners sipfle prize": 0.35220891, "louise": 0.31358931, "louise hinners": 0.33680957, "louise hinners sipfle": 0.37206211, "prize": 0.20870476, "sipfle": 0.31358931, "sipfle prize": 0.32422739}}
+{"term": "hinners louise", "context": {"arthur": 0.32899167, "hinners": 0.3641084, "hinners sipfle": 0.41964926, "hinners sipfle prize": 0.43752943, "prize": 0.27090683, "sipfle": 0.39268824, "sipfle prize": 0.4050401}}
+{"term": "hinners louise hinners", "context": {"arthur": 0.46976644, "prize": 0.39677578, "sipfle": 0.54980892, "sipfle prize": 0.56533054}}
+{"term": "hinners sipfle", "context": {"arthur": 0.4193272, "hinners": 0.46069617, "hinners louise": 0.49436442, "louise": 0.49436442, "prize": 0.35090082}}
+{"term": "hinners sipfle prize", "context": {"arthur": 0.45008925, "hinners": 0.49236927, "hinners louise": 0.52677897, "louise": 0.52677897}}
+{"term": "historical", "context": {}}
+{"term": "history", "context": {"black": 0.33200394, "february": 0.34969628, "house": 0.37250568, "lecture": 0.45961114, "mission": 0.51456856, "month": 0.33401131, "poem": 0.20282666}}
+{"term": "history month", "context": {"black": 0.69262785, "february": 0.72129513}}
+{"term": "holbert", "context": {"asked": 0.23843624, "conversation": 0.23566657, "darnielle": 0.21672245, "episode": 0.21672245, "jackson": 0.25419406, "john": 0.22100361, "john darnielle": 0.22100361, "learned": 0.25419406, "made": 0.25074863, "magazine": 0.15369778, "much": 0.26995189, "much sense": 0.26995189, "poems": 0.15119039, "poet": 0.11987208, "poet jackson": 0.26995189, "sense": 0.26995189, "simple": 0.31890018, "speak": 0.22324562}}
+{"term": "holbert asked", "context": {"darnielle": 0.32336708, "episode": 0.32336708, "jackson": 0.36897649, "john": 0.32857798, "john darnielle": 0.32857798, "learned": 0.36897649, "poet": 0.20548348, "poet jackson": 0.38815649, "speak": 0.3313069}}
+{"term": "holes", "context": {}}
+{"term": "holly", "context": {"poetry": 1.0}}
+{"term": "home", "context": {"about": 0.23143581, "articles": 0.35988607, "learn": 0.41478286, "magazine": 0.22950402, "podcasts": 0.30498928, "poems": 0.22669191, "poetry": 0.08221854, "poetry magazine": 0.24076414, "poets": 0.07354783, "prose": 0.31333376, "video": 0.3277735, "visit": 0.41478286}}
+{"term": "hope", "context": {"naomi": 0.40120853, "naomi shihab": 0.41538789, "naomi shihab nye": 0.41538789, "nye": 0.40120853, "shihab": 0.40802526, "shihab nye": 0.40802526}}
+{"term": "horn", "context": {}}
+{"term": "hosted", "context": {"featuring": 0.70710678, "filreis": 0.70710678}}
+{"term": "hours", "context": {}}
+{"term": "house", "context": {"alphabet": 0.4242375, "alphabet there": 0.45338157, "before": 0.40355945, "history": 0.33769819, "lecture": 0.45338157, "there": 0.36333531}}
+{"term": "houston", "context": {}}
+{"term": "hug", "context": {"bang": 0.26867512, "brings": 0.25330407, "legendary": 0.25906479, "legendary poet": 0.26532705, "legendary poet brings": 0.27218658, "naomi": 0.24797047, "naomi shihab": 0.25906479, "naomi shihab nye": 0.25906479, "nye": 0.24797047, "poet": 0.13529079, "poet brings": 0.26532705, "shihab": 0.25330407, "shihab nye": 0.25330407, "smile": 0.27218658, "whisper": 0.32207278}}
+{"term": "hughes", "context": {}}
+{"term": "idea", "context": {}}
+{"term": "illinois", "context": {"carbondale": 0.64070842, "southern": 0.68472352, "university": 0.34734194}}
+{"term": "illinois university", "context": {"carbondale": 0.68475561, "southern": 0.72877277}}
+{"term": "illness", "context": {}}
+{"term": "imagination", "context": {}}
+{"term": "imagine", "context": {}}
+{"term": "important", "context": {}}
+{"term": "index", "context": {}}
+{"term": "indiana", "context": {"university": 1.0}}
+{"term": "indiana university", "context": {}}
+{"term": "influence", "context": {}}
+{"term": "ink", "context": {}}
+{"term": "inside", "context": {}}
+{"term": "inspired", "context": {}}
+{"term": "instagram", "context": {"find": 1.0}}
+{"term": "instead", "context": {}}
+{"term": "institute", "context": {"after": 0.26465842, "after finishing": 0.27410603, "finishing": 0.26465842, "just started working": 0.29076119, "mfa": 0.25620725, "naropa": 0.27163778, "said": 0.34041554, "started working": 0.29076119, "started working after": 0.29718158, "university": 0.16853227, "working": 0.27928279, "working after": 0.28481685, "working after finishing": 0.29076119}}
+{"term": "institute university", "context": {"after": 0.26917018, "after finishing": 0.27844766, "finishing": 0.26917018, "just started working": 0.29480291, "mfa": 0.26087118, "naropa": 0.27602385, "said": 0.34356313, "started working": 0.29480291, "started working after": 0.30110768, "working": 0.2835312, "working after": 0.28896561, "working after finishing": 0.29480291}}
+{"term": "interactive", "context": {}}
+{"term": "interest", "context": {}}
+{"term": "interview", "context": {}}
+{"term": "interviews", "context": {}}
+{"term": "into", "context": {"like": 1.0}}
+{"term": "introduction", "context": {}}
+{"term": "involved", "context": {"get": 1.0}}
+{"term": "iowa", "context": {}}
+{"term": "irvine", "context": {"california": 0.86819592, "university": 0.49622157}}
+{"term": "issue", "context": {"current": 0.47768142, "december": 0.47768142, "february": 0.31267859, "january": 0.43104079, "poem": 0.16569267, "poetry": 0.06665776, "view": 0.47768142}}
+{"term": "issue december", "context": {}}
+{"term": "issue january", "context": {}}
+{"term": "issues", "context": {"back": 0.24424743, "browse": 0.39534699, "browse more": 0.57577292, "more": 0.34690909, "poetry": 0.02586758, "recent": 0.57577292}}
+{"term": "jack", "context": {}}
+{"term": "jackson", "context": {"asked": 0.33464761, "conversation": 0.33133673, "darnielle": 0.30869077, "holbert": 0.30386565, "holbert asked": 0.36237883, "john": 0.3138085, "john darnielle": 0.3138085, "learned": 0.35348464, "poet": 0.19291505, "speak": 0.31648862}}
+{"term": "jackson holbert", "context": {"asked": 0.37852759, "conversation": 0.37498215, "darnielle": 0.35073182, "john": 0.35621212, "john darnielle": 0.35621212, "learned": 0.39869916, "poet": 0.22675386, "speak": 0.35908211}}
+{"term": "jackson holbert asked", "context": {"darnielle": 0.38284469, "episode": 0.38284469, "john": 0.38862774, "john darnielle": 0.38862774, "learned": 0.43346185, "poet": 0.25201793, "speak": 0.39165628}}
+{"term": "jake", "context": {}}
+{"term": "james", "context": {"award": 0.46182302, "laughlin": 0.58762458, "laughlin award": 0.659625, "poetry": 0.07944627}}
+{"term": "james laughlin", "context": {"award": 1.0}}
+{"term": "james laughlin award", "context": {}}
+{"term": "jane", "context": {}}
+{"term": "january", "context": {"february": 0.63210809, "issue": 0.65918623, "poem": 0.40732405}}
+{"term": "january february", "context": {}}
+{"term": "jeffrey", "context": {}}
+{"term": "jersey", "context": {"new": 1.0}}
+{"term": "jess", "context": {}}
+{"term": "jobs", "context": {"poets": 1.0}}
+{"term": "john", "context": {"asked": 0.24299703, "conversation": 0.24026953, "darnielle": 0.22161383, "episode": 0.22161383, "holbert": 0.2176389, "holbert asked": 0.26584196, "jackson": 0.25851495, "jackson holbert": 0.27403287, "jackson holbert asked": 0.28331895, "made": 0.25512197, "much": 0.27403287, "much sense": 0.27403287, "poet": 0.12623797, "poet jackson": 0.27403287, "poet jackson holbert": 0.29403895, "speak": 0.22803768}}
+{"term": "john darnielle", "context": {"asked": 0.23990054, "conversation": 0.2372078, "episode": 0.21878983, "holbert": 0.21486555, "holbert asked": 0.26245437, "jackson": 0.25522072, "jackson holbert": 0.2705409, "jackson holbert asked": 0.27970865, "made": 0.25187098, "much": 0.2705409, "much sense": 0.2705409, "poet": 0.12462934, "poet jackson": 0.2705409, "poet jackson holbert": 0.29029204, "sense": 0.2705409, "speak": 0.22513182}}
+{"term": "join", "context": {}}
+{"term": "joy", "context": {"connection": 0.39115551, "hershey lip": 0.32092915, "hershey lip reading": 0.32900419, "laura hershey lip": 0.33803132, "lip": 0.30082103, "lip reading": 0.30695566, "masked": 0.28985349, "masked world": 0.29514125, "reading": 0.29514125, "world": 0.28026074}}
+{"term": "julien", "context": {}}
+{"term": "july", "context": {}}
+{"term": "june", "context": {}}
+{"term": "just", "context": {"after": 0.26421116, "after finishing": 0.27374792, "finishing": 0.26421116, "mfa": 0.25568024, "office": 0.29056024, "poetry": 0.04599987, "poetry project": 0.2845598, "project": 0.23600916, "started": 0.2845598, "started working": 0.29056024, "started working after": 0.29704121, "working": 0.27897353, "working after": 0.2845598, "working after finishing": 0.29056024}}
+{"term": "just started", "context": {"after": 0.2661685, "after finishing": 0.27577591, "finishing": 0.2661685, "mfa": 0.25757438, "naropa": 0.2732659, "naropa institute": 0.28666789, "naropa institute university": 0.29271278, "office": 0.29271278, "poetry": 0.04634065, "poetry project": 0.28666789, "project": 0.23775758, "working": 0.28104023, "working after": 0.28666789, "working after finishing": 0.29271278}}
+{"term": "just started working", "context": {"after": 0.2767024, "after finishing": 0.28646824, "finishing": 0.2767024, "institute": 0.30055522, "institute university": 0.31032106, "mfa": 0.26796655, "naropa": 0.28391684, "naropa institute": 0.29753984, "naropa institute university": 0.30368441, "office": 0.30368441, "poetry": 0.05324942, "poetry project": 0.29753984, "project": 0.24782295}}
+{"term": "justice", "context": {"equality": 0.59511103, "poetry": 0.17172176, "racial": 0.62411774, "social": 0.47626836}}
+{"term": "kabul", "context": {"babur": 0.72671952, "gardens": 0.68693431}}
+{"term": "kate", "context": {}}
+{"term": "katherine", "context": {"robinson": 1.0}}
+{"term": "katherine robinson", "context": {}}
+{"term": "kathryn", "context": {}}
+{"term": "keep", "context": {"going": 1.0}}
+{"term": "keep going", "context": {}}
+{"term": "keeper", "context": {"flame": 0.49248924, "lewis": 0.45692287, "lewis warsh": 0.55329034, "warsh": 0.49248924}}
+{"term": "keeper lewis", "context": {"flame": 0.70710678, "warsh": 0.70710678}}
+{"term": "keeper lewis warsh", "context": {"flame": 1.0}}
+{"term": "keeps", "context": {}}
+{"term": "kids", "context": {"poems": 1.0}}
+{"term": "kim", "context": {}}
+{"term": "kind", "context": {}}
+{"term": "king", "context": {"luther": 0.56838893, "martin": 0.53546952, "martin luther": 0.62466504}}
+{"term": "kitchen", "context": {}}
+{"term": "know", "context": {"foundation": 0.34225708, "foundation newsletters": 0.40597404, "newsletters": 0.36787961, "poetry": 0.1380458, "poetry foundation": 0.37153209, "poetry foundation newsletters": 0.43123772, "stay": 0.3394265, "subscribe": 0.35276156}}
+{"term": "know subscribe", "context": {"foundation": 0.36750804, "foundation newsletters": 0.43274654, "newsletters": 0.39374243, "poetry": 0.14620681, "poetry foundation": 0.39748213, "poetry foundation newsletters": 0.45861351, "stay": 0.36460987}}
+{"term": "knowing", "context": {}}
+{"term": "knowledge", "context": {}}
+{"term": "known", "context": {}}
+{"term": "land", "context": {}}
+{"term": "landscape", "context": {}}
+{"term": "lane", "context": {"academy": 0.27457359, "american": 0.26587362, "american poets": 0.30781326, "maiden": 0.38774913, "new": 0.33482303, "new york": 0.38593988, "poets": 0.23995991, "suite": 0.38774913, "york": 0.37394648}}
+{"term": "lane suite", "context": {"academy": 0.30050866, "american": 0.29148089, "american poets": 0.33500079, "maiden": 0.4179486, "new": 0.36302827, "new york": 0.41607118, "poets": 0.26459077, "york": 0.40362588}}
+{"term": "language", "context": {"some": 1.0}}
+{"term": "languages", "context": {}}
+{"term": "last", "context": {}}
+{"term": "late", "context": {"activism": 0.23474968, "day": 0.21509183, "hershey": 0.26183594, "hershey lip": 0.26872583, "hershey lip reading": 0.27634225, "laura": 0.25259498, "laura hershey": 0.27634225, "laura hershey lip": 0.28485668, "lip": 0.24975975, "lip reading": 0.25554596, "masked": 0.23941511, "masked world": 0.24440255, "meg day": 0.31883283, "poetry": 0.03141589, "reading": 0.24440255, "world": 0.23036718}}
+{"term": "late laura", "context": {"activism": 0.26718694, "day": 0.24615745, "hershey": 0.29616317, "hershey lip": 0.30353381, "hershey lip reading": 0.31168167, "lip": 0.28324435, "lip reading": 0.28943431, "masked": 0.27217791, "masked world": 0.27751335, "meg day": 0.35713707, "poetry": 0.04966536, "reading": 0.27751335, "world": 0.26249865}}
+{"term": "late laura hershey", "context": {"activism": 0.31518163, "day": 0.29212545, "lip": 0.33278656, "lip reading": 0.33957306, "masked": 0.3206536, "masked world": 0.32650323, "meg day": 0.4138006, "poetry": 0.07669664, "reading": 0.32650323, "world": 0.31004151}}
+{"term": "later", "context": {}}
+{"term": "latest", "context": {"book": 0.5022444, "book reviews": 0.65910682, "reviews": 0.55975776}}
+{"term": "latest book", "context": {"reviews": 1.0}}
+{"term": "latest book reviews", "context": {}}
+{"term": "laughlin", "context": {"award": 0.65793733, "james": 0.75307268}}
+{"term": "laughlin award", "context": {"james": 1.0}}
+{"term": "launch", "context": {}}
+{"term": "laura", "context": {"activism": 0.28376652, "hershey": 0.31419536, "hershey lip": 0.3219355, "hershey lip reading": 0.33049182, "late": 0.28376652, "lip": 0.3006289, "lip reading": 0.30712917, "masked": 0.28900769, "masked world": 0.2946106, "poetry": 0.08826808, "reading": 0.2946106, "world": 0.27884319}}
+{"term": "laura hershey", "context": {"activism": 0.34335473, "late": 0.34335473, "lip": 0.36200471, "lip reading": 0.36919407, "masked": 0.34915152, "masked world": 0.3553484, "poetry": 0.09071287, "reading": 0.3553484, "world": 0.33790948}}
+{"term": "laura hershey lip", "context": {"activism": 0.36575812, "joy": 0.40938375, "late": 0.36575812, "masked": 0.37174857, "masked world": 0.37815247, "poetry": 0.104676, "reading": 0.37815247, "world": 0.36013095}}
+{"term": "laureate", "context": {"poet": 1.0}}
+{"term": "layla", "context": {}}
+{"term": "learn", "context": {"home": 1.0}}
+{"term": "learn home", "context": {}}
+{"term": "learned", "context": {"asked": 0.30811215, "holbert": 0.279771, "holbert asked": 0.33364445, "jackson": 0.32545552, "jackson holbert": 0.3427989, "jackson holbert asked": 0.35317735, "poet": 0.1776181, "poet jackson": 0.3427989, "poet jackson holbert": 0.3651584, "speak": 0.29139305}}
+{"term": "learning", "context": {"dissect": 0.3730874, "dissect fetal": 0.41914755, "dissect fetal pigs": 0.46520769, "fetal": 0.39220409, "fetal pigs": 0.41914755, "pigs": 0.3730874}}
+{"term": "leave", "context": {}}
+{"term": "lecture", "context": {"history": 0.67666357, "house": 0.73629234}}
+{"term": "lee", "context": {}}
+{"term": "left", "context": {}}
+{"term": "leftanglerightarrow", "context": {"agendaangle": 0.30216761, "agendaangle downangle": 0.33407812, "downangle": 0.32239123, "downarrowrightbarscalendarcaret": 0.33407812, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.36195463, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.37905347, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.32239123, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.33407812, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.30216761}}
+{"term": "leftanglerightarrow downarrowrightbarscalendarcaret", "context": {"agendaangle": 0.38853164, "agendaangle downangle": 0.42424674, "downangle": 0.41116647, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.41116647, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.42424674, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.38853164}}
+{"term": "leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry", "context": {"agendaangle": 0.48363992, "agendaangle downangle": 0.52299845, "downangle": 0.5085838, "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash": 0.48363992}}
+{"term": "legendary", "context": {"brings": 0.29627765, "fistful": 0.29041114, "hug": 0.28494955, "naomi": 0.29041114, "naomi shihab": 0.30261396, "naomi shihab nye": 0.30261396, "nye": 0.29041114, "poet": 0.16647293, "poet brings": 0.30950192, "shihab": 0.29627765, "shihab nye": 0.29627765, "sunshine": 0.30950192}}
+{"term": "legendary poet", "context": {"brings": 0.30171298, "conversation": 0.30171298, "fistful": 0.29587458, "hug": 0.29043917, "naomi": 0.29587458, "naomi shihab": 0.30801893, "naomi shihab nye": 0.30801893, "nye": 0.29587458, "shihab": 0.30171298, "shihab nye": 0.30171298, "sunshine": 0.31487389}}
+{"term": "legendary poet brings", "context": {"conversation": 0.31645675, "fistful": 0.31048175, "hug": 0.30491916, "naomi": 0.31048175, "naomi shihab": 0.32291024, "naomi shihab nye": 0.32291024, "nye": 0.31048175, "shihab": 0.31645675, "shihab nye": 0.31645675, "sunshine": 0.32992559}}
+{"term": "legs", "context": {}}
+{"term": "length", "context": {}}
+{"term": "lessons", "context": {}}
+{"term": "let", "context": {}}
+{"term": "letters", "context": {"editors": 0.43548134, "magazine": 0.39252669, "poetry": 0.16964034, "poetry magazine": 0.40956658, "submit": 0.49264161, "submit poetry": 0.46589743}}
+{"term": "lewis", "context": {"first": 0.26574896, "first met": 0.37897299, "flame": 0.33118369, "flame keeper": 0.37897299, "keeper": 0.35913864, "met": 0.35913864, "office": 0.27787582, "upstairs": 0.29596462, "warsh": 0.33118369}}
+{"term": "lewis warsh", "context": {"flame": 0.54306259, "flame keeper": 0.60683943, "keeper": 0.58036965}}
+{"term": "lgbtq", "context": {}}
+{"term": "library", "context": {"books": 0.33860017, "books more": 0.41845984, "more": 0.28550192, "texts": 0.39256768, "texts books": 0.45495279, "texts books more": 0.5173379}}
+{"term": "library texts", "context": {"books": 0.55983307, "books more": 0.67132865, "more": 0.48570028}}
+{"term": "library texts books", "context": {"more": 1.0}}
+{"term": "life", "context": {"half": 0.88456157, "more": 0.46642344}}
+{"term": "light", "context": {}}
+{"term": "lights", "context": {}}
+{"term": "like", "context": {"bodies": 0.4221035, "hair": 0.4221035, "into": 0.4221035, "looks": 0.4221035, "mouths": 0.4221035, "woman": 0.33036827}}
+{"term": "lily", "context": {}}
+{"term": "limbs", "context": {}}
+{"term": "linda", "context": {}}
+{"term": "line", "context": {}}
+{"term": "lineage", "context": {}}
+{"term": "lines", "context": {"poem": 1.0}}
+{"term": "lip", "context": {"activism": 0.27079025, "hershey": 0.30015725, "joy": 0.30762729, "late": 0.27079025, "late laura": 0.28706421, "late laura hershey": 0.30762729, "laura": 0.29013818, "laura hershey": 0.31588504, "masked": 0.27584853, "masked world": 0.28125592, "poetry": 0.05033516, "reading": 0.28125592, "world": 0.26603873}}
+{"term": "lip reading", "context": {"activism": 0.28251031, "hershey": 0.31245462, "joy": 0.3200715, "late": 0.28251031, "late laura": 0.29910419, "late laura hershey": 0.3200715, "laura": 0.30223858, "laura hershey": 0.32849158, "masked": 0.28766802, "masked world": 0.29318171, "poetry": 0.05772142, "world": 0.27766538}}
+{"term": "lisa", "context": {}}
+{"term": "listen", "context": {"here": 1.0}}
+{"term": "listen here", "context": {}}
+{"term": "literary", "context": {}}
+{"term": "literature", "context": {}}
+{"term": "little", "context": {"back": 1.0}}
+{"term": "live", "context": {}}
+{"term": "lives", "context": {"poetry": 0.59619808, "poets": 0.80283737}}
+{"term": "living", "context": {}}
+{"term": "logic", "context": {}}
+{"term": "logo", "context": {"foundation": 0.64438331, "poetry": 0.33818958, "poetry foundation": 0.68585564}}
+{"term": "long", "context": {"ago": 0.50702442, "days": 0.28257434, "fire": 0.36114707, "nights": 0.36114707, "perfect": 0.36114707, "snowy": 0.36114707, "snowy days": 0.37599091}}
+{"term": "long ago", "context": {}}
+{"term": "long nights", "context": {"days": 0.36610669, "fire": 0.46075196, "perfect": 0.46075196, "snowy": 0.46075196, "snowy days": 0.4786322}}
+{"term": "look", "context": {"back": 0.34356207, "days": 0.33523163, "early": 0.39160787, "early days": 0.39160787, "pandemic": 0.37607858, "pandemic eight": 0.39160787, "pandemic eight poets": 0.40997512}}
+{"term": "look back", "context": {"days": 0.28328106, "early": 0.33368219, "early days": 0.33368219, "eight": 0.33368219, "eight poets": 0.35010276, "eight poets about": 0.35631652, "pandemic": 0.31979879, "pandemic eight": 0.33368219, "pandemic eight poets": 0.35010276}}
+{"term": "looks", "context": {"like": 1.0}}
+{"term": "los", "context": {"angeles": 0.69078998, "california": 0.61084275, "poetry": 0.17328918, "university": 0.34590634}}
+{"term": "los angeles", "context": {"california": 0.82308887, "poetry": 0.27986212, "university": 0.49416789}}
+{"term": "lost", "context": {"poets": 1.0}}
+{"term": "loud", "context": {"out": 0.62626389, "poetry": 0.24716922, "poetry out": 0.73939226}}
+{"term": "louis", "context": {}}
+{"term": "louise", "context": {"arthur": 0.32899167, "hinners": 0.3641084, "hinners sipfle": 0.41964926, "hinners sipfle prize": 0.43752943, "prize": 0.27090683, "sipfle": 0.39268824, "sipfle prize": 0.4050401}}
+{"term": "louise hinners", "context": {"arthur": 0.41629948, "hinners": 0.45736975, "prize": 0.34836717, "sipfle": 0.4907949, "sipfle prize": 0.50524086}}
+{"term": "louise hinners sipfle", "context": {"arthur": 0.58585759, "hinners": 0.63769485, "prize": 0.50011614}}
+{"term": "louisiana", "context": {"new": 1.0}}
+{"term": "love", "context": {"about": 0.36807685, "black": 0.43817324, "poems": 0.36212613, "work": 0.73579094}}
+{"term": "love poems", "context": {}}
+{"term": "loved", "context": {}}
+{"term": "lucille", "context": {"celebrate": 0.23581973, "celebrates": 0.27521279, "celebrates self": 0.29464647, "celebrates self discovery": 0.30696277, "clifton": 0.28109064, "clifton celebrates": 0.29464647, "clifton celebrates self": 0.3220367, "clifton won": 0.36886061, "discovery": 0.25370041, "self": 0.27245516, "self discovery": 0.27521279, "won": 0.26013886}}
+{"term": "lucille clifton", "context": {"celebrate": 0.31012567, "celebrates": 0.35675212, "celebrates self": 0.37975423, "celebrates self discovery": 0.39433206, "discovery": 0.33128961, "self": 0.35348813, "self discovery": 0.35675212, "won": 0.3389103}}
+{"term": "lucille clifton celebrates", "context": {"celebrate": 0.39671285, "discovery": 0.4613195, "self": 0.44899571, "self discovery": 0.49202008, "won": 0.43141897}}
+{"term": "lucille clifton won", "context": {"celebrate": 1.0}}
+{"term": "luczak", "context": {"raymond": 1.0}}
+{"term": "lullaby", "context": {}}
+{"term": "luna", "context": {}}
+{"term": "luther", "context": {"king": 0.70710678, "martin": 0.70710678}}
+{"term": "luther king", "context": {"martin": 1.0}}
+{"term": "lyric", "context": {}}
+{"term": "machine", "context": {}}
+{"term": "macklin", "context": {"nicole": 0.72671952, "ren": 0.68693431}}
+{"term": "made", "context": {"darnielle": 0.29875401, "episode": 0.29875401, "holbert": 0.29402106, "john": 0.30377398, "john darnielle": 0.30377398, "much": 0.36116942, "much sense": 0.36116942, "poems": 0.25548707, "sense": 0.36116942, "speak": 0.3064029}}
+{"term": "magazine", "context": {"about": 0.21451646, "archive": 0.30615661, "editors": 0.24973504, "holbert": 0.16966476, "home": 0.22589409, "letters": 0.25530552, "much sense": 0.23287967, "podcast": 0.32355145, "podcastdecember": 0.30933883, "podcastjanuary": 0.30933883, "poems": 0.10178057, "poetry": 0.07682788, "prose": 0.27773137, "sense": 0.23287967, "simple": 0.28691298, "submit poetry": 0.26951814}}
+{"term": "magazine archive", "context": {"poetry": 1.0}}
+{"term": "magazine home", "context": {"poetry": 1.0}}
+{"term": "magazine podcast", "context": {"poetry": 1.0}}
+{"term": "magazine podcastdecember", "context": {"poetry": 1.0}}
+{"term": "magazine podcastjanuary", "context": {"poetry": 1.0}}
+{"term": "magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash", "context": {"agendaangle": 0.23867997, "agendaangle downangle": 0.26686203, "agendaangle downangle leftanglerightarrow": 0.30658241, "downangle": 0.25654065, "downangle leftanglerightarrow": 0.29148142, "downangle leftanglerightarrow downarrowrightbarscalendarcaret": 0.34630279, "downarrowrightbarscalendarcaret": 0.26686203, "downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.29148142, "downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.25654065, "leftanglerightarrow": 0.26686203, "leftanglerightarrow downarrowrightbarscalendarcaret": 0.30658241, "leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry": 0.34630279}}
+{"term": "magic", "context": {}}
+{"term": "maiden", "context": {"academy": 0.24959833, "american": 0.24128272, "american poets": 0.28136953, "lane": 0.37061899, "lane suite": 0.38497852, "new": 0.30718605, "new york": 0.35604463, "poets": 0.21651383, "suite": 0.35777396, "york": 0.34458109}}
+{"term": "maiden lane", "context": {"academy": 0.30050866, "american": 0.29148089, "american poets": 0.33500079, "new": 0.36302827, "new york": 0.41607118, "poets": 0.26459077, "suite": 0.4179486, "york": 0.40362588}}
+{"term": "maiden lane suite", "context": {"academy": 0.33328379, "american": 0.32382754, "american poets": 0.36941297, "new": 0.39877068, "new york": 0.45433108, "poets": 0.29566117, "york": 0.44129511}}
+{"term": "main", "context": {"content": 0.71579929, "skip": 0.69830608}}
+{"term": "main content", "context": {"skip": 1.0}}
+{"term": "make", "context": {"again": 0.46102145, "art": 0.51233427, "bequest": 0.51233427, "room": 0.51233427}}
+{"term": "make room", "context": {}}
+{"term": "mammal", "context": {}}
+{"term": "man", "context": {}}
+{"term": "many", "context": {"american": 1.0}}
+{"term": "marble", "context": {"cold": 0.35075107, "garden": 0.37483279, "garden surrounded": 0.39080344, "surrounded": 0.36178382, "walled": 0.36178382, "walled garden": 0.39080344, "walled garden surrounded": 0.41139319}}
+{"term": "margaret", "context": {}}
+{"term": "marilyn", "context": {"nelson": 1.0}}
+{"term": "marilyn nelson", "context": {}}
+{"term": "martin", "context": {"king": 0.53546952, "luther": 0.56838893, "luther king": 0.62466504}}
+{"term": "martin luther", "context": {"king": 1.0}}
+{"term": "martin luther king", "context": {}}
+{"term": "mary", "context": {"oppen": 1.0}}
+{"term": "mary oppen", "context": {}}
+{"term": "maryland", "context": {}}
+{"term": "masked", "context": {"connection": 0.32526019, "hershey": 0.25522632, "hershey lip": 0.26182471, "hershey lip reading": 0.2691189, "joy": 0.26182471, "late": 0.22928601, "late laura": 0.24366104, "late laura hershey": 0.26182471, "laura": 0.24637632, "laura hershey": 0.2691189, "laura hershey lip": 0.2772731, "lip": 0.24366104, "lip reading": 0.24920246, "reading": 0.23853049, "world": 0.22508893}}
+{"term": "masked world", "context": {"connection": 0.33264951, "hershey": 0.26206118, "hershey lip": 0.26871181, "hershey lip reading": 0.27606374, "joy": 0.26871181, "late": 0.23591551, "late laura": 0.25040434, "late laura hershey": 0.26871181, "laura": 0.25314111, "laura hershey": 0.27606374, "laura hershey lip": 0.28428251, "lip": 0.25040434, "lip reading": 0.25598962, "reading": 0.24523317}}
+{"term": "massachusetts", "context": {"university": 1.0}}
+{"term": "master", "context": {}}
+{"term": "matejka", "context": {"adrian": 1.0}}
+{"term": "materials", "context": {"teachers": 1.0}}
+{"term": "maya", "context": {}}
+{"term": "maybe", "context": {}}
+{"term": "meanings", "context": {}}
+{"term": "meant", "context": {}}
+{"term": "media", "context": {"partnerships": 1.0}}
+{"term": "media partnerships", "context": {}}
+{"term": "meet", "context": {"two": 1.0}}
+{"term": "meg", "context": {"activism": 0.69402407, "day": 0.65567513, "poetry": 0.2973562}}
+{"term": "meg day", "context": {"activism": 0.47393439, "late": 0.47393439, "late laura": 0.49624635, "late laura hershey": 0.5244388, "poetry": 0.17168547}}
+{"term": "mellon", "context": {}}
+{"term": "member", "context": {"become": 1.0}}
+{"term": "memorial", "context": {}}
+{"term": "memory", "context": {"first": 1.0}}
+{"term": "memory first", "context": {}}
+{"term": "men", "context": {}}
+{"term": "menu", "context": {"show": 1.0}}
+{"term": "merwin", "context": {}}
+{"term": "met", "context": {"first": 0.47035321, "lewis": 0.52515889, "office": 0.48808598, "upstairs": 0.51453676}}
+{"term": "met lewis", "context": {"first": 0.55409746, "office": 0.57377415, "upstairs": 0.60312455}}
+{"term": "mexico", "context": {"new": 0.75328216, "university": 0.65769748}}
+{"term": "meyer", "context": {}}
+{"term": "mfa", "context": {"after": 0.21246562, "after finishing": 0.22107574, "finishing": 0.21246562, "institute": 0.23349562, "institute university": 0.24210574, "just": 0.23083709, "just started": 0.23083709, "just started working": 0.2362545, "naropa": 0.21882629, "naropa institute": 0.23083709, "naropa institute university": 0.2362545, "said": 0.28150721, "started": 0.23083709, "started working": 0.2362545, "started working after": 0.24210574, "university": 0.14589062, "working": 0.22579361, "working after": 0.23083709, "working after finishing": 0.2362545}}
+{"term": "michael", "context": {"one": 1.0}}
+{"term": "michigan", "context": {"university": 1.0}}
+{"term": "mid", "context": {}}
+{"term": "miller", "context": {}}
+{"term": "mind", "context": {"creative": 0.92001624, "poetry": 0.39188022}}
+{"term": "mini", "context": {"episode": 0.70093259, "first": 0.71322753}}
+{"term": "minute", "context": {}}
+{"term": "mirrors", "context": {"ground": 1.0}}
+{"term": "miss", "context": {}}
+{"term": "mission", "context": {"history": 1.0}}
+{"term": "mission history", "context": {}}
+{"term": "mississippi", "context": {"born": 0.28231802, "canadian": 0.232035, "canadian emigrant": 0.24339883, "canadian emigrant eric": 0.25202038, "daughter": 0.2475898, "emigrant": 0.24339883, "emigrant eric": 0.25202038, "emigrant eric trethewey": 0.25671964, "gulfport": 0.27901905, "natasha": 0.3327477, "natasha trethewey": 0.34688018, "poet": 0.14571146, "poet professor": 0.23942288, "professor": 0.23564096, "trethewey": 0.2252904}}
+{"term": "mlinko", "context": {"ange": 1.0}}
+{"term": "mobile", "context": {"app": 0.91268004, "poetry": 0.40867487}}
+{"term": "mobile app", "context": {"poetry": 1.0}}
+{"term": "molly", "context": {}}
+{"term": "mom", "context": {}}
+{"term": "moment", "context": {}}
+{"term": "monday", "context": {"11am": 0.37918261, "11am 4pm": 0.40240085, "4pm": 0.34645834, "friday": 0.37918261, "friday 11am": 0.43512511, "friday 11am 4pm": 0.49106762}}
+{"term": "monday friday", "context": {"11am": 0.58076651, "11am 4pm": 0.61175616, "4pm": 0.53708906}}
+{"term": "monday friday 11am", "context": {"4pm": 1.0}}
+{"term": "month", "context": {"american": 0.10982238, "black": 0.29477049, "black history": 0.45365869, "february": 0.31345928, "history": 0.35282317, "national": 0.395606, "national poetry": 0.48761733, "poetry": 0.12475108, "read": 0.25032914}}
+{"term": "months", "context": {}}
+{"term": "monument", "context": {}}
+{"term": "moon", "context": {}}
+{"term": "moore", "context": {}}
+{"term": "more", "context": {"american": 0.03002772, "books": 0.19737906, "browse": 0.2223317, "collections": 0.17979012, "forms": 0.329004, "four": 0.25618883, "issues": 0.23353795, "library": 0.21024757, "library texts": 0.25618883, "library texts books": 0.329004, "life": 0.28306274, "poem": 0.06840564, "press": 0.14523896, "read": 0.24789311, "small": 0.329004, "texts": 0.23712148, "texts books": 0.28306274, "world": 0.14122081}}
+{"term": "more issues", "context": {"browse": 1.0}}
+{"term": "morning", "context": {}}
+{"term": "most", "context": {"one": 0.69426146, "simple": 0.71972288}}
+{"term": "mother", "context": {}}
+{"term": "mothers", "context": {}}
+{"term": "motl", "context": {"brooks": 0.49816047, "hannah": 0.56431707, "hannah brooks": 0.65831785}}
+{"term": "mountain", "context": {}}
+{"term": "mourning", "context": {}}
+{"term": "mouths", "context": {"like": 1.0}}
+{"term": "movement", "context": {"arts": 0.60093101, "black": 0.4165601, "black arts": 0.68217271}}
+{"term": "movements", "context": {}}
+{"term": "moving", "context": {}}
+{"term": "much", "context": {"darnielle": 0.34704887, "episode": 0.34704887, "holbert": 0.34193617, "john": 0.35247163, "john darnielle": 0.35247163, "made": 0.39014833, "poems": 0.2640423, "sense": 0.41447226}}
+{"term": "much sense", "context": {"darnielle": 0.36589922, "episode": 0.36589922, "holbert": 0.36050881, "john": 0.37161652, "john darnielle": 0.37161652, "made": 0.41133968, "magazine": 0.28173256, "poems": 0.27838405}}
+{"term": "music", "context": {}}
+{"term": "myself", "context": {}}
+{"term": "nails", "context": {}}
+{"term": "name", "context": {"brooks": 1.0}}
+{"term": "named", "context": {}}
+{"term": "naomi", "context": {"bang": 0.28043937, "brings": 0.26468641, "fistful": 0.2592203, "hope": 0.32171592, "hug": 0.25413147, "legendary": 0.27059026, "legendary poet": 0.27700811, "legendary poet brings": 0.28403807, "nye": 0.2592203, "poet": 0.14374101, "poet brings": 0.27700811, "shihab": 0.26468641, "shihab nye": 0.26468641, "smile": 0.28403807}}
+{"term": "naomi shihab", "context": {"bang": 0.30199983, "brings": 0.28569675, "fistful": 0.28003976, "hope": 0.34471784, "hug": 0.27477322, "legendary": 0.29180677, "legendary poet": 0.29844875, "legendary poet brings": 0.3057242, "nye": 0.28003976, "poet": 0.16052772, "poet brings": 0.29844875, "smile": 0.3057242}}
+{"term": "naomi shihab nye", "context": {"bang": 0.3004045, "brings": 0.28418755, "fistful": 0.27856043, "hope": 0.34289685, "hug": 0.27332172, "legendary": 0.29026529, "legendary poet": 0.29687218, "legendary poet brings": 0.3041092, "poet": 0.15967973, "poet brings": 0.29687218, "smile": 0.3041092, "sunshine": 0.29687218}}
+{"term": "naropa", "context": {"after": 0.23484451, "after finishing": 0.24377073, "finishing": 0.23484451, "institute": 0.25664656, "institute university": 0.26557277, "just started": 0.25389043, "just started working": 0.25950672, "mfa": 0.22685975, "said": 0.30642073, "started": 0.25389043, "started working": 0.25950672, "started working after": 0.26557277, "university": 0.14402339, "working": 0.24866179, "working after": 0.25389043, "working after finishing": 0.25950672}}
+{"term": "naropa institute", "context": {"after": 0.25467416, "after finishing": 0.26386668, "finishing": 0.25467416, "just started": 0.27428829, "just started working": 0.28007214, "mfa": 0.24645117, "said": 0.3283858, "started": 0.27428829, "started working": 0.28007214, "started working after": 0.28631917, "university": 0.12949844, "working": 0.26890366, "working after": 0.27428829, "working after finishing": 0.28007214}}
+{"term": "naropa institute university", "context": {"after": 0.25727218, "after finishing": 0.26635226, "finishing": 0.25727218, "just started": 0.2766464, "just started working": 0.2823595, "mfa": 0.24914977, "said": 0.3300822, "started": 0.2766464, "started working": 0.2823595, "started working after": 0.28853012, "working": 0.27132763, "working after": 0.2766464, "working after finishing": 0.2823595}}
+{"term": "natasha", "context": {"born": 0.43436643, "daughter": 0.3916749, "gulfport": 0.43031099, "gulfport mississippi": 0.41562223, "mississippi": 0.40904801, "trethewey": 0.36426215}}
+{"term": "natasha trethewey", "context": {"born": 0.46565398, "daughter": 0.42164747, "gulfport": 0.46147363, "gulfport mississippi": 0.44633243, "mississippi": 0.43955572}}
+{"term": "nation", "context": {}}
+{"term": "national", "context": {"month": 0.57177616, "poetry": 0.25523876, "poetry month": 0.77969558}}
+{"term": "national poetry", "context": {"month": 1.0}}
+{"term": "national poetry month", "context": {}}
+{"term": "native", "context": {"american": 1.0}}
+{"term": "nature", "context": {}}
+{"term": "near", "context": {"poetry": 1.0}}
+{"term": "nebraska", "context": {"university": 1.0}}
+{"term": "nelson", "context": {"marilyn": 1.0}}
+{"term": "nevada", "context": {}}
+{"term": "never", "context": {}}
+{"term": "new", "context": {"alice": 0.29408323, "american": 0.09538967, "american poets": 0.11544196, "books": 0.09657387, "city": 0.21484704, "jersey": 0.29408323, "lane": 0.16008647, "lane suite": 0.16726942, "louisiana": 0.29408323, "maiden": 0.15366111, "maiden lane": 0.16726942, "maiden lane suite": 0.17541277, "mexico": 0.25181196, "orleans": 0.29408323, "poems": 0.08943523, "poets": 0.08299974, "press": 0.10027104, "state": 0.19011993, "state university": 0.20954069, "suite": 0.15366111, "university": 0.04473121, "year": 0.22708485, "york": 0.14706175, "york city": 0.29408323, "york university": 0.29408323}}
+{"term": "new jersey", "context": {}}
+{"term": "new mexico", "context": {"university": 1.0}}
+{"term": "new orleans", "context": {}}
+{"term": "new year", "context": {"poems": 1.0}}
+{"term": "new york", "context": {"american": 0.19379726, "american poets": 0.22622726, "books": 0.19571244, "city": 0.34700178, "lane": 0.29842953, "lane suite": 0.3100463, "maiden": 0.28803798, "maiden lane": 0.3100463, "maiden lane suite": 0.32321631, "poets": 0.17375938, "school": 0.40678408, "suite": 0.28803798, "university": 0.07187835}}
+{"term": "new york city", "context": {}}
+{"term": "new york university", "context": {}}
+{"term": "news", "context": {"foundation": 1.0}}
+{"term": "newsletter", "context": {"academy": 0.23014402, "american": 0.22327244, "american poets": 0.25639803, "american poets educator": 0.45635737, "educator": 0.36404654, "poets": 0.20280477, "poets educator": 0.41550918, "sign": 0.52618781}}
+{"term": "newsletter sign", "context": {}}
+{"term": "newsletters", "context": {"foundation": 0.39013606, "know": 0.39985623, "know subscribe": 0.41798574, "poetry": 0.15520898, "poetry foundation": 0.4219557, "stay": 0.38705945, "subscribe": 0.40155361}}
+{"term": "next", "context": {}}
+{"term": "nicole", "context": {"macklin": 0.72671952, "ren": 0.68693431}}
+{"term": "nicole macklin", "context": {"ren": 1.0}}
+{"term": "night", "context": {}}
+{"term": "nights", "context": {"days": 0.33034277, "fire": 0.42012741, "long": 0.41268077, "perfect": 0.42012741, "snowy": 0.42012741, "snowy days": 0.43708938}}
+{"term": "nikki", "context": {"giovanni": 1.0}}
+{"term": "nikki giovanni", "context": {}}
+{"term": "nor", "context": {}}
+{"term": "normal", "context": {}}
+{"term": "north", "context": {"carolina": 0.6906556, "texas": 0.65065487, "university": 0.31566292}}
+{"term": "north carolina", "context": {}}
+{"term": "north texas", "context": {"university": 1.0}}
+{"term": "nostalgia", "context": {}}
+{"term": "note", "context": {"editor": 1.0}}
+{"term": "noted", "context": {"books": 1.0}}
+{"term": "nothing", "context": {}}
+{"term": "now", "context": {"all": 0.27010517, "donate": 0.52014529, "out": 0.3396908, "over": 0.52014529, "think": 0.52014529}}
+{"term": "numerous", "context": {"collections": 0.65080505, "poetry": 0.2521317, "published": 0.71615808}}
+{"term": "numerous collections", "context": {"poetry": 0.36588467, "published": 0.9306602}}
+{"term": "nye", "context": {"brings": 0.26452147, "fistful": 0.25905877, "hope": 0.32151545, "hug": 0.25397311, "legendary": 0.27042164, "legendary poet": 0.2768355, "legendary poet brings": 0.28386107, "naomi": 0.25905877, "naomi shihab": 0.27042164, "poet": 0.14365144, "poet brings": 0.2768355, "shihab": 0.26452147, "smile": 0.28386107, "sunshine": 0.2768355}}
+{"term": "ode", "context": {}}
+{"term": "off", "context": {"poetry": 0.24453521, "shelf": 0.55982215, "shelfdecember": 0.55982215, "shelfjanuary": 0.55982215}}
+{"term": "offer", "context": {}}
+{"term": "office", "context": {"first": 0.23953798, "first met": 0.35235787, "first met lewis": 0.38021304, "just": 0.24653038, "just started": 0.24653038, "just started working": 0.25162154, "lewis": 0.27688398, "met": 0.33259431, "met lewis": 0.35235787, "poetry": 0.04412048, "poetry project": 0.24653038, "project": 0.20533683, "upstairs": 0.26964578}}
+{"term": "often", "context": {}}
+{"term": "ohio", "context": {}}
+{"term": "oklahoma", "context": {"university": 1.0}}
+{"term": "old", "context": {"years": 1.0}}
+{"term": "once", "context": {}}
+{"term": "one", "context": {"america": 0.45595691, "become": 0.35028692, "ever": 0.45595691, "michael": 0.45595691, "most": 0.42747068, "poem": 0.20821003, "poetry": 0.06355261, "poets": 0.15325611}}
+{"term": "only", "context": {}}
+{"term": "open", "context": {"door": 1.0}}
+{"term": "open door", "context": {}}
+{"term": "oppen", "context": {"mary": 1.0}}
+{"term": "order", "context": {}}
+{"term": "org", "context": {"academy": 0.44211538, "american": 0.4299464, "american poets": 0.48860904, "poets": 0.61720441}}
+{"term": "orleans", "context": {"new": 1.0}}
+{"term": "other", "context": {"each": 0.83767248, "first": 0.54617289}}
+{"term": "ourselves", "context": {}}
+{"term": "out", "context": {"loud": 0.60462072, "now": 0.50092359, "poetry": 0.26706865, "woman": 0.558734}}
+{"term": "out loud", "context": {"poetry": 1.0}}
+{"term": "outside", "context": {}}
+{"term": "over", "context": {"now": 1.0}}
+{"term": "own", "context": {}}
+{"term": "pace", "context": {}}
+{"term": "pacific", "context": {}}
+{"term": "page", "context": {"block": 0.41213148, "problem": 0.44368428, "see": 0.43451855, "submenu": 0.44368428, "submenu block": 0.49762414}}
+{"term": "page submenu", "context": {"block": 1.0}}
+{"term": "page submenu block", "context": {}}
+{"term": "pandemic", "context": {"about": 0.15708237, "about zoom": 0.22835939, "about zoom calls": 0.2333126, "back": 0.15159803, "calls": 0.21123354, "days": 0.17637029, "early": 0.21931976, "early days": 0.21931976, "egg": 0.2151702, "egg shortage": 0.21931976, "eight": 0.21931976, "eight poets": 0.2333126, "eight poets about": 0.23860768, "look": 0.28651036, "look back": 0.27251752, "poets": 0.07935778, "poets about": 0.23860768, "poets about zoom": 0.24429533, "shortage": 0.2151702, "zoom": 0.2151702, "zoom calls": 0.21931976}}
+{"term": "pandemic eight", "context": {"about": 0.17487183, "about zoom": 0.24866326, "about zoom calls": 0.25379121, "back": 0.16919402, "calls": 0.23093327, "days": 0.19484016, "early": 0.23930475, "early days": 0.23930475, "egg": 0.23500881, "egg shortage": 0.23930475, "look": 0.30886561, "look back": 0.29437915, "poets": 0.09440539, "poets about": 0.25927308, "poets about zoom": 0.26516137, "shortage": 0.23500881, "zoom": 0.23500881, "zoom calls": 0.23930475}}
+{"term": "pandemic eight poets", "context": {"about": 0.19334334, "about zoom": 0.26868771, "about zoom calls": 0.27392357, "back": 0.18754604, "calls": 0.25058459, "days": 0.2137319, "early": 0.25913225, "early days": 0.25913225, "egg": 0.2547459, "egg shortage": 0.25913225, "look": 0.33015701, "look back": 0.31536568, "shortage": 0.2547459, "zoom": 0.2547459, "zoom calls": 0.25913225}}
+{"term": "park", "context": {}}
+{"term": "part", "context": {}}
+{"term": "partnerships", "context": {"media": 1.0}}
+{"term": "parts", "context": {}}
+{"term": "party", "context": {}}
+{"term": "passion", "context": {}}
+{"term": "past", "context": {"all": 0.60886284, "events": 0.79327551}}
+{"term": "past events", "context": {"all": 1.0}}
+{"term": "pastoral", "context": {}}
+{"term": "patricia", "context": {}}
+{"term": "patrick", "context": {}}
+{"term": "paul", "context": {}}
+{"term": "pearl", "context": {}}
+{"term": "pennsylvania", "context": {}}
+{"term": "people", "context": {"about": 1.0}}
+{"term": "perfect", "context": {"days": 0.32796704, "long": 0.40971289, "long nights": 0.43394596, "nights": 0.41710597, "snowy": 0.41710597, "snowy days": 0.43394596}}
+{"term": "pigs", "context": {"dissect": 0.48729901, "dissect fetal": 0.54340733, "fetal": 0.51058607, "learning": 0.45447774}}
+{"term": "pit", "context": {}}
+{"term": "pittsburgh", "context": {"press": 0.77852555, "university": 0.62761291}}
+{"term": "pittsburgh press", "context": {"university": 1.0}}
+{"term": "place", "context": {}}
+{"term": "play", "context": {"episode": 1.0}}
+{"term": "play episode", "context": {}}
+{"term": "playing", "context": {}}
+{"term": "plays", "context": {}}
+{"term": "plus", "context": {}}
+{"term": "podcast", "context": {"magazine": 0.6972795, "poetry": 0.38486006, "poetry magazine": 0.60471814}}
+{"term": "podcastdecember", "context": {"magazine": 0.65159614, "poetry": 0.34623163, "poetry magazine": 0.67494157}}
+{"term": "podcastjanuary", "context": {"magazine": 0.65159614, "poetry": 0.34623163, "poetry magazine": 0.67494157}}
+{"term": "podcasts", "context": {"all": 0.44376424, "featured": 0.52211194, "home": 0.41196469, "videos": 0.60063094}}
+{"term": "podcasts home", "context": {}}
+{"term": "podcasts videos", "context": {"featured": 1.0}}
+{"term": "poem", "context": {"all": 0.13044963, "american": 0.01811877, "anything": 0.25172698, "audio": 0.16837747, "browse": 0.12092464, "browse all": 0.19483209, "day": 0.20784715, "discuss": 0.2158303, "editors": 0.0773416, "editors discuss": 0.25172698, "guide": 0.25172698, "guides": 0.18684894, "history": 0.13248079, "issue": 0.10814026, "january": 0.17383388, "lines": 0.25172698, "more": 0.05344945, "one": 0.153479, "poet": 0.03397453, "poets": 0.00759726, "published": 0.16344155, "read": 0.10500064, "reads": 0.25172698, "sampler": 0.25172698, "say": 0.25172698, "talk": 0.19483209, "talkjanuary": 0.25172698, "teach": 0.25172698, "two": 0.19483209}}
+{"term": "poem guide", "context": {}}
+{"term": "poem guides", "context": {"all": 0.51378976, "browse": 0.51833257, "browse all": 0.68363106}}
+{"term": "poem sampler", "context": {}}
+{"term": "poem talk", "context": {}}
+{"term": "poem talkjanuary", "context": {}}
+{"term": "poems", "context": {"about": 0.0814056, "all": 0.13334851, "audio": 0.27667881, "children": 0.20035416, "featured": 0.20943821, "find": 0.20943821, "holbert": 0.13103861, "home": 0.17518691, "kids": 0.30794391, "love": 0.22309572, "made": 0.18884442, "magazine": 0.07991272, "much": 0.18067162, "much sense": 0.18067162, "new": 0.08975857, "new year": 0.30794391, "poets": 0.08666248, "press": 0.11343102, "read": 0.134537, "sense": 0.18067162, "simple": 0.22309572, "teens": 0.30794391, "winter": 0.30794391, "year": 0.24070331}}
+{"term": "poems home", "context": {}}
+{"term": "poems poets", "context": {}}
+{"term": "poet", "context": {"about": 0.07010085, "activist": 0.24892235, "asked": 0.11188445, "belin": 0.14334353, "belin speaks": 0.15170725, "born": 0.1384077, "brings": 0.10975646, "canadian": 0.08121234, "canadian emigrant": 0.08916657, "canadian emigrant eric": 0.09520132, "conversation": 0.10975646, "darnielle": 0.09520132, "daughter": 0.09210008, "dear": 0.18931519, "din": 0.1239915, "emigrant": 0.08916657, "emigrant eric": 0.09520132, "emigrant eric trethewey": 0.09849061, "eric": 0.09520132, "eric trethewey": 0.09849061, "esther": 0.14334353, "esther belin": 0.16159943, "esther belin speaks": 0.17370648, "first": 0.1002132, "fistful": 0.1057356, "gulfport": 0.11409932, "gulfport mississippi": 0.1057356, "holbert": 0.09210008, "holbert asked": 0.12970802, "hug": 0.10199227, "jackson": 0.1239915, "jackson holbert": 0.13609855, "jackson holbert asked": 0.14334353, "john": 0.09849061, "john darnielle": 0.09849061, "laureate": 0.24892235, "learned": 0.1239915, "legendary": 0.11409932, "mississippi": 0.10199227, "naomi": 0.1057356, "naomi shihab": 0.11409932, "naomi shihab nye": 0.11409932, "nye": 0.1057356, "poem": 0.03559415, "professor": 0.08373637, "project": 0.14117297, "read": 0.09520132, "shihab": 0.10975646, "shihab nye": 0.10975646, "social": 0.08775723, "social worker": 0.10199227, "social worker gwendolyn": 0.10975646, "speak": 0.1002132, "speaks": 0.12970802, "sunshine": 0.11882027, "talks": 0.21131442, "talks about": 0.24892235, "trethewey": 0.07649138, "week": 0.12970802, "week esther": 0.15170725, "week esther belin": 0.17370648}}
+{"term": "poet brings", "context": {"conversation": 0.30113461, "fistful": 0.29530741, "hug": 0.28988241, "legendary": 0.30742848, "naomi": 0.29530741, "naomi shihab": 0.30742848, "naomi shihab nye": 0.30742848, "nye": 0.29530741, "shihab": 0.30113461, "shihab nye": 0.30113461, "sunshine": 0.31427029}}
+{"term": "poet jackson", "context": {"asked": 0.36189487, "darnielle": 0.33532046, "holbert": 0.33038053, "holbert asked": 0.39028588, "john": 0.34055995, "john darnielle": 0.34055995, "learned": 0.38118008, "speak": 0.34330383}}
+{"term": "poet jackson holbert", "context": {"asked": 0.42028983, "darnielle": 0.39141141, "john": 0.39710517, "john darnielle": 0.39710517, "learned": 0.44124707, "speak": 0.40008695}}
+{"term": "poet laureate", "context": {}}
+{"term": "poet professor", "context": {"born": 0.24715999, "canadian": 0.19936361, "canadian emigrant": 0.21016547, "canadian emigrant eric": 0.21836066, "daughter": 0.21414918, "emigrant": 0.21016547, "emigrant eric": 0.21836066, "emigrant eric trethewey": 0.22282753, "eric": 0.21836066, "eric trethewey": 0.22282753, "gulfport": 0.24402417, "gulfport mississippi": 0.23266622, "mississippi": 0.22758278, "social": 0.20825157, "social worker": 0.22758278, "social worker gwendolyn": 0.23812656, "trethewey": 0.19295254, "worker": 0.22758278, "worker gwendolyn": 0.23812656, "worker gwendolyn ann": 0.24402417}}
+{"term": "poet project", "context": {"dear": 1.0}}
+{"term": "poetic", "context": {"about": 0.34623394, "glossary": 0.6585647, "terms": 0.66814264}}
+{"term": "poetic terms", "context": {"glossary": 1.0}}
+{"term": "poetica", "context": {}}
+{"term": "poetics", "context": {"about": 0.4771993, "talk about": 0.8787951}}
+{"term": "poetry", "context": {"activism": 0.01962946, "after": 0.01430942, "after finishing": 0.01962946, "angeles": 0.06393166, "app": 0.09523981, "archive": 0.098716, "author": 0.06996303, "award": 0.00226631, "back": 0.02407581, "black": 0.00955049, "black woman": 0.14486206, "book": 0.04819931, "books": 0.01689116, "brooks": 0.06031629, "career": 0.14486206, "chapbooks": 0.09523981, "children": 0.08669211, "civil": 0.14486206, "collections": 0.07448361, "college": 0.06845225, "contemporary": 0.09523981, "continue": 0.14486206, "creative": 0.10220251, "creative mind": 0.14486206, "day": 0.00734673, "editors": 0.060704, "equality": 0.08224576, "festival": 0.12178903, "foundation": 0.05150577, "foundation children": 0.14486206, "foundation logo": 0.14486206, "foundation newsletters": 0.07216679, "four": 0.09523981, "hershey": 0.03655365, "hershey lip": 0.04085864, "hershey lip reading": 0.04561757, "holly": 0.14486206, "home": 0.04689, "issue": 0.03794355, "issues": 0.01186731, "james": 0.03454585, "just": 0.02566082, "just started": 0.02566082, "just started working": 0.02900814, "justice": 0.07692572, "know": 0.05507353, "know subscribe": 0.05696897, "late": 0.01962946, "late laura": 0.02900814, "late laura hershey": 0.04085864, "laura": 0.04909376, "laura hershey": 0.04561757, "laura hershey lip": 0.05093761, "letters": 0.06393166, "lip": 0.02900814, "lip reading": 0.03262351, "lives": 0.11355391, "logo": 0.09523981, "los": 0.0678618, "los angeles": 0.08827712, "loud": 0.09523981, "magazine": 0.04451586, "magazine archive": 0.14486206, "magazine home": 0.14486206, "magazine podcast": 0.14486206, "magazine podcastdecember": 0.14486206, "magazine podcastjanuary": 0.14486206, "meg": 0.09523981, "meg day": 0.07216679, "mind": 0.11355391, "mobile": 0.11355391, "mobile app": 0.14486206, "month": 0.06727898, "national": 0.09523981, "near": 0.14486206, "newsletters": 0.05696897, "numerous": 0.09523981, "numerous collections": 0.11355391, "off": 0.10448999, "office": 0.02900814, "one": 0.04085864, "out": 0.10659121, "out loud": 0.14486206, "podcast": 0.10347494, "podcastdecember": 0.09523981, "podcastjanuary": 0.09523981, "poetry magazine": 0.05093761, "press": 0.00131537, "prizes": 0.05696897, "promise": 0.14486206, "prose": 0.08700469, "published": 0.0861759, "published numerous": 0.11355391, "published numerous collections": 0.14486206, "racial": 0.09523981, "racial justice": 0.11355391, "read": 0.03520525, "ruth": 0.14486206, "shelf": 0.09523981, "shelfdecember": 0.09523981, "shelfjanuary": 0.09523981, "started": 0.02566082, "started working": 0.02900814, "started working after": 0.03262351, "stay": 0.04561757, "stuart": 0.14486206, "students": 0.14486206, "submit": 0.08224576, "submit poetry": 0.07216679, "subscribe": 0.05093761, "teachers": 0.0678618, "through": 0.12178903, "university": 0.00448208, "university college": 0.08224576, "upstairs": 0.04085864, "voice": 0.14486206, "weaver": 0.14486206, "woman": 0.07692572, "working": 0.02254454, "working after": 0.02566082, "working after finishing": 0.02900814, "world": 0.01689116, "writer": 0.14486206, "writing": 0.07216679, "year": 0.09523981}}
+{"term": "poetry collections", "context": {"author": 1.0}}
+{"term": "poetry festival", "context": {}}
+{"term": "poetry foundation", "context": {"children": 0.4302557, "know": 0.34546924, "know subscribe": 0.36097886, "logo": 0.45017815, "newsletters": 0.36097886, "stay": 0.33452172, "subscribe": 0.34692134}}
+{"term": "poetry foundation children", "context": {}}
+{"term": "poetry foundation logo", "context": {}}
+{"term": "poetry foundation newsletters", "context": {"know": 0.49799639, "know subscribe": 0.51725821, "stay": 0.48440036, "subscribe": 0.49979979}}
+{"term": "poetry magazine", "context": {"archive": 0.34643676, "editors": 0.28482243, "home": 0.25878728, "letters": 0.29090559, "podcast": 0.30642627, "podcastdecember": 0.34991185, "podcastjanuary": 0.34991185, "poetry": 0.09600177, "prose": 0.3153954, "submit": 0.32542204, "submit poetry": 0.30642627}}
+{"term": "poetry magazine archive", "context": {}}
+{"term": "poetry magazine home", "context": {}}
+{"term": "poetry magazine podcast", "context": {}}
+{"term": "poetry magazine podcastdecember", "context": {}}
+{"term": "poetry magazine podcastjanuary", "context": {}}
+{"term": "poetry mobile", "context": {"app": 1.0}}
+{"term": "poetry mobile app", "context": {}}
+{"term": "poetry month", "context": {"national": 1.0}}
+{"term": "poetry near", "context": {}}
+{"term": "poetry off", "context": {"shelf": 0.57735027, "shelfdecember": 0.57735027, "shelfjanuary": 0.57735027}}
+{"term": "poetry out", "context": {"loud": 1.0}}
+{"term": "poetry out loud", "context": {}}
+{"term": "poetry prizes", "context": {"back": 0.44789877, "college": 0.55000554, "university": 0.35896262, "university college": 0.60665183}}
+{"term": "poetry project", "context": {"after": 0.24751806, "after finishing": 0.25645228, "finishing": 0.24751806, "just": 0.26658106, "just started": 0.26658106, "just started working": 0.27220238, "office": 0.27220238, "started": 0.26658106, "started working": 0.27220238, "started working after": 0.27827388, "upstairs": 0.29210354, "working": 0.26134773, "working after": 0.26658106, "working after finishing": 0.27220238}}
+{"term": "poets", "context": {"about": 0.02654743, "about zoom": 0.09190651, "about zoom calls": 0.09644847, "academy": 0.08022515, "all": 0.10651933, "american": 0.07542493, "american poets": 0.05719915, "american poets prize": 0.18383521, "calls": 0.07620257, "celebrate": 0.07111293, "days": 0.04423392, "early": 0.08361742, "early days": 0.08361742, "educator": 0.17376435, "educator newsletter": 0.18946829, "egg": 0.07981238, "egg shortage": 0.08361742, "eight": 0.08361742, "find": 0.17376435, "home": 0.06535407, "jobs": 0.28703008, "lane": 0.13239831, "lane suite": 0.1406874, "lives": 0.23824919, "lost": 0.28703008, "maiden": 0.12498346, "maiden lane": 0.1406874, "maiden lane suite": 0.1500848, "new": 0.09578139, "new york": 0.1239852, "newsletter": 0.1416717, "one": 0.15351845, "org": 0.24346461, "pandemic": 0.07276892, "pandemic eight": 0.08361742, "poem": 0.01032411, "poems": 0.09964793, "poets org": 0.18946829, "poets prize": 0.17861979, "poets prize academy": 0.18946829, "prize": 0.1204415, "prize academy": 0.18946829, "shop": 0.28703008, "shortage": 0.07981238, "suite": 0.12498346, "writing": 0.14522936, "york": 0.11736783, "zoom": 0.07981238, "zoom calls": 0.08361742}}
+{"term": "poets about", "context": {"calls": 0.25951013, "days": 0.22217865, "early": 0.26816884, "early days": 0.26816884, "egg": 0.2637255, "egg shortage": 0.26816884, "eight": 0.26816884, "pandemic": 0.25550047, "pandemic eight": 0.26816884, "shortage": 0.2637255, "stranded": 0.29491261, "stranded abroad": 0.30149066, "zoom": 0.2637255, "zoom calls": 0.26816884}}
+{"term": "poets about zoom", "context": {"abroad": 0.32223784, "calls": 0.2653315, "days": 0.22803783, "early": 0.27398144, "early days": 0.27398144, "egg": 0.2695426, "egg shortage": 0.27398144, "eight": 0.27398144, "pandemic": 0.2613259, "pandemic eight": 0.27398144, "shortage": 0.2695426, "stranded": 0.30069813, "stranded abroad": 0.30726951}}
+{"term": "poets educator", "context": {"academy": 0.52942741, "american": 0.51832063, "newsletter": 0.67160281}}
+{"term": "poets educator newsletter", "context": {"academy": 0.71373196, "american": 0.70041894}}
+{"term": "poets home", "context": {}}
+{"term": "poets newsletter", "context": {"academy": 0.71373196, "american": 0.70041894}}
+{"term": "poets org", "context": {"academy": 0.5023067, "american": 0.49074596, "american poets": 0.54647647, "poets": 0.45631114}}
+{"term": "poets prize", "context": {"academy": 0.52627234, "american": 0.51468224, "american poets": 0.52167069, "poets": 0.43127637}}
+{"term": "poets prize academy", "context": {"academy": 0.5023067, "american": 0.49074596, "american poets": 0.54647647, "poets": 0.45631114}}
+{"term": "poets shop", "context": {}}
+{"term": "point", "context": {}}
+{"term": "policies", "context": {}}
+{"term": "policy", "context": {"privacy": 1.0}}
+{"term": "politics", "context": {}}
+{"term": "possibility", "context": {}}
+{"term": "possible", "context": {}}
+{"term": "post", "context": {}}
+{"term": "poster", "context": {}}
+{"term": "posts", "context": {"all": 1.0}}
+{"term": "power", "context": {}}
+{"term": "practice", "context": {}}
+{"term": "practices", "context": {}}
+{"term": "practicing", "context": {"get": 0.49896377, "get proud": 0.6409876, "proud": 0.58324099}}
+{"term": "pratt", "context": {}}
+{"term": "present", "context": {}}
+{"term": "press", "context": {"author": 0.18922624, "biling": 0.21703638, "bilingual": 0.21703638, "canyon": 0.28538582, "center": 0.32558097, "chapbooks": 0.26187316, "city": 0.22672373, "collections": 0.19503002, "copper": 0.26187316, "copper canyon": 0.32558097, "editorial": 0.24519066, "editorial biling": 0.26187316, "more": 0.1270732, "new": 0.09534632, "pittsburgh": 0.27244587, "poems": 0.10747141, "poetry": 0.00168874, "releases": 0.32558097, "university": 0.06496299}}
+{"term": "press center", "context": {}}
+{"term": "press editorial", "context": {"biling": 0.70710678, "bilingual": 0.70710678}}
+{"term": "press editorial biling", "context": {"bilingual": 1.0}}
+{"term": "press releases", "context": {}}
+{"term": "price", "context": {}}
+{"term": "pride", "context": {}}
+{"term": "privacy", "context": {"policy": 1.0}}
+{"term": "privacy policy", "context": {}}
+{"term": "prize", "context": {"academy": 0.13445539, "ambroggio": 0.33516323, "american": 0.12046457, "american poets": 0.14115326, "arthur": 0.18822139, "arthur rense": 0.33516323, "award": 0.1365247, "hinners": 0.19028453, "hinners louise": 0.21272653, "hinners louise hinners": 0.24793756, "hinners sipfle": 0.23389737, "louise": 0.21272653, "louise hinners": 0.23389737, "louise hinners sipfle": 0.26603852, "poets": 0.10768141, "pulitzer": 0.2915504, "rense": 0.2915504, "sipfle": 0.21272653, "university": 0.05238564, "winner": 0.26603852}}
+{"term": "prize academy", "context": {"academy": 0.361254, "american": 0.42644427, "american poets": 0.4748725, "arthur": 0.55218451, "poets": 0.39652139}}
+{"term": "prizes", "context": {"back": 0.31051803, "college": 0.39419372, "college poetry": 0.46967606, "poetry": 0.12741089, "university": 0.23763557, "university college": 0.4406149, "university college poetry": 0.51063546}}
+{"term": "problem", "context": {"page": 0.6947744, "see": 0.71922773}}
+{"term": "process", "context": {}}
+{"term": "professor", "context": {"born": 0.24589946, "canadian": 0.19764499, "canadian emigrant": 0.20855038, "canadian emigrant eric": 0.21682411, "daughter": 0.21257227, "emigrant": 0.20855038, "emigrant eric": 0.21682411, "emigrant eric trethewey": 0.22133379, "eric": 0.21682411, "eric trethewey": 0.22133379, "gulfport": 0.24273358, "gulfport mississippi": 0.23126679, "mississippi": 0.22613462, "poet": 0.11480395, "social": 0.20661814, "social worker": 0.22613462, "social worker gwendolyn": 0.23677945, "trethewey": 0.19117248, "worker": 0.22613462, "worker gwendolyn": 0.23677945, "worker gwendolyn ann": 0.24273358}}
+{"term": "profiles", "context": {}}
+{"term": "program", "context": {"university": 0.50975368, "writing": 0.8603204}}
+{"term": "programs", "context": {}}
+{"term": "project", "context": {"after": 0.20009002, "after finishing": 0.20893823, "dear": 0.33469233, "dear poet": 0.41722337, "finishing": 0.20009002, "just": 0.21896951, "just started": 0.21896951, "just started working": 0.22453672, "office": 0.22453672, "poet": 0.19546561, "started": 0.21896951, "started working": 0.22453672, "started working after": 0.23054977, "upstairs": 0.24424631, "working": 0.21378656, "working after": 0.21896951, "working after finishing": 0.22453672}}
+{"term": "promise", "context": {"poetry": 1.0}}
+{"term": "prose", "context": {"home": 0.5847036, "magazine": 0.5265492, "poetry": 0.28468254, "poetry magazine": 0.54756141}}
+{"term": "prose home", "context": {}}
+{"term": "proud", "context": {"get": 0.67442054, "practicing": 0.73834744}}
+{"term": "psalm", "context": {}}
+{"term": "public", "context": {}}
+{"term": "published", "context": {"collections": 0.45347006, "numerous": 0.56154503, "numerous collections": 0.59956135, "poem": 0.29590359, "poetry": 0.17888356}}
+{"term": "published numerous", "context": {"collections": 0.91870677, "poetry": 0.39494033}}
+{"term": "published numerous collections", "context": {"poetry": 1.0}}
+{"term": "pulitzer", "context": {"prize": 0.57487191, "winner": 0.81824341}}
+{"term": "pulitzer prize", "context": {"winner": 1.0}}
+{"term": "put", "context": {}}
+{"term": "queer", "context": {}}
+{"term": "question", "context": {}}
+{"term": "quick", "context": {"beachy": 0.56838893, "dan": 0.53546952, "dan beachy": 0.62466504}}
+{"term": "rabbit", "context": {}}
+{"term": "race", "context": {}}
+{"term": "racial", "context": {"equality": 0.6942519, "justice": 0.68128809, "poetry": 0.23207939}}
+{"term": "racial justice", "context": {"equality": 0.93648444, "poetry": 0.35070913}}
+{"term": "rain", "context": {}}
+{"term": "raised", "context": {"born": 1.0}}
+{"term": "raymond", "context": {"luczak": 1.0}}
+{"term": "raymond luczak", "context": {}}
+{"term": "read", "context": {"about": 0.29390028, "heart": 0.55175528, "month": 0.27673441, "more": 0.34628655, "poem": 0.18772052, "poems": 0.20351817, "poet": 0.16245667, "poetry": 0.07216459, "stanza": 0.55175528}}
+{"term": "read about", "context": {}}
+{"term": "read more", "context": {}}
+{"term": "read stanza", "context": {}}
+{"term": "reader", "context": {}}
+{"term": "reading", "context": {"activism": 0.24666536, "hershey": 0.2740024, "hershey lip": 0.28095608, "joy": 0.28095608, "late": 0.24666536, "late laura": 0.2618144, "late laura hershey": 0.28095608, "laura": 0.26467588, "laura hershey": 0.28864301, "laura hershey lip": 0.29723628, "lip": 0.2618144, "masked": 0.25137399, "masked world": 0.2564076, "world": 0.24224228}}
+{"term": "reads", "context": {"poem": 1.0}}
+{"term": "ready", "context": {}}
+{"term": "reality", "context": {}}
+{"term": "rebellious", "context": {}}
+{"term": "receive", "context": {}}
+{"term": "recent", "context": {"issues": 1.0}}
+{"term": "recent issues", "context": {}}
+{"term": "recently", "context": {}}
+{"term": "red", "context": {}}
+{"term": "reflected", "context": {}}
+{"term": "releases", "context": {"press": 1.0}}
+{"term": "remember", "context": {}}
+{"term": "remembering", "context": {}}
+{"term": "remind", "context": {}}
+{"term": "reminded", "context": {}}
+{"term": "ren", "context": {"macklin": 0.55833496, "nicole": 0.55833496, "nicole macklin": 0.61361563}}
+{"term": "renaissance", "context": {"harlem": 1.0}}
+{"term": "renee", "context": {}}
+{"term": "rense", "context": {"arthur": 0.75641666, "prize": 0.65409009}}
+{"term": "rense prize", "context": {"arthur": 1.0}}
+{"term": "resistance", "context": {}}
+{"term": "resources", "context": {}}
+{"term": "review", "context": {"book": 1.0}}
+{"term": "reviewed", "context": {}}
+{"term": "reviews", "context": {"book": 0.5022444, "latest": 0.55975776, "latest book": 0.65910682}}
+{"term": "revolution", "context": {}}
+{"term": "ricardo", "context": {}}
+{"term": "right", "context": {}}
+{"term": "rises", "context": {}}
+{"term": "road", "context": {}}
+{"term": "robert", "context": {"frost": 0.70710678, "hayden": 0.70710678}}
+{"term": "robert frost", "context": {}}
+{"term": "robert hayden", "context": {}}
+{"term": "robin", "context": {"ekiss": 1.0}}
+{"term": "robin ekiss", "context": {}}
+{"term": "robinson", "context": {"katherine": 1.0}}
+{"term": "rolled", "context": {"back": 1.0}}
+{"term": "rollins", "context": {}}
+{"term": "room", "context": {"make": 1.0}}
+{"term": "rose", "context": {}}
+{"term": "ruth", "context": {"poetry": 1.0}}
+{"term": "ryan", "context": {}}
+{"term": "sad", "context": {}}
+{"term": "sadness", "context": {}}
+{"term": "said", "context": {"institute": 0.40504294, "institute university": 0.41628416, "mfa": 0.36753092, "naropa": 0.38589091, "naropa institute": 0.40157201, "naropa institute university": 0.40864488, "university": 0.22451334}}
+{"term": "sam", "context": {}}
+{"term": "same", "context": {}}
+{"term": "sampler", "context": {"poem": 1.0}}
+{"term": "san", "context": {"francisco": 0.43189727, "francisco state": 0.45575058, "francisco state university": 0.50766976, "state": 0.37997809, "state university": 0.4038314, "university": 0.20140613}}
+{"term": "san francisco", "context": {"state": 0.63732812, "state university": 0.67211101, "university": 0.37693456}}
+{"term": "san francisco state", "context": {"university": 1.0}}
+{"term": "sarah", "context": {}}
+{"term": "saw", "context": {}}
+{"term": "say", "context": {"poem": 1.0}}
+{"term": "says", "context": {}}
+{"term": "school", "context": {"college": 0.63574431, "new york": 0.55207237, "york": 0.53948612}}
+{"term": "schools", "context": {}}
+{"term": "schwartz", "context": {"claire": 1.0}}
+{"term": "science", "context": {}}
+{"term": "search", "context": {}}
+{"term": "season", "context": {"bang": 0.54766714, "whisper": 0.58060937, "wraps": 0.60245619}}
+{"term": "second", "context": {}}
+{"term": "see", "context": {"didn": 0.63023913, "page": 0.5335721, "problem": 0.56400305}}
+{"term": "selections", "context": {}}
+{"term": "selena", "context": {}}
+{"term": "self", "context": {"baby": 0.4418377, "black": 0.23062575, "celebrate": 0.22552684, "celebrates": 0.29522817, "clifton": 0.30136284, "clifton celebrates": 0.31551099, "discovery": 0.27277582, "lucille": 0.28435989, "lucille clifton": 0.31169902, "lucille clifton celebrates": 0.32836544, "won": 0.25090857}}
+{"term": "self discovery", "context": {"celebrate": 0.29165887, "celebrates": 0.37076255, "clifton": 0.34528149, "clifton celebrates": 0.39378141, "lucille": 0.32598493, "lucille clifton": 0.35701196, "lucille clifton celebrates": 0.40836986, "won": 0.32046446}}
+{"term": "sense", "context": {"darnielle": 0.35659629, "episode": 0.35659629, "holbert": 0.35134293, "john darnielle": 0.36216822, "made": 0.40088143, "magazine": 0.27456956, "much": 0.42587451, "poems": 0.27130618}}
+{"term": "series", "context": {}}
+{"term": "serious", "context": {}}
+{"term": "serving", "context": {}}
+{"term": "sestina", "context": {}}
+{"term": "seven", "context": {}}
+{"term": "shape", "context": {}}
+{"term": "share", "context": {}}
+{"term": "sharon", "context": {}}
+{"term": "shelf", "context": {"off": 0.6499735, "poetry": 0.25878007, "poetry off": 0.71453994}}
+{"term": "shelfdecember", "context": {"off": 0.6499735, "poetry": 0.25878007, "poetry off": 0.71453994}}
+{"term": "shelfjanuary", "context": {"off": 0.6499735, "poetry": 0.25878007, "poetry off": 0.71453994}}
+{"term": "shihab", "context": {"bang": 0.29104131, "brings": 0.27500538, "fistful": 0.26944108, "hope": 0.33305933, "hug": 0.26426084, "legendary": 0.28101528, "legendary poet": 0.28754841, "legendary poet brings": 0.29470466, "naomi": 0.26944108, "nye": 0.26944108, "poet": 0.15188739, "poet brings": 0.28754841, "smile": 0.29470466}}
+{"term": "shihab nye", "context": {"bang": 0.28958466, "brings": 0.27362898, "fistful": 0.26809253, "hope": 0.33139238, "hug": 0.26293822, "legendary": 0.2796088, "legendary poet": 0.28610924, "legendary poet brings": 0.29322967, "naomi": 0.26809253, "poet": 0.15112719, "poet brings": 0.28610924, "smile": 0.29322967, "sunshine": 0.28610924}}
+{"term": "shimmering", "context": {}}
+{"term": "shop", "context": {"poets": 1.0}}
+{"term": "short", "context": {}}
+{"term": "shortage", "context": {"about": 0.16461718, "about zoom": 0.23583086, "about zoom calls": 0.24077967, "abroad": 0.27187072, "calls": 0.21872023, "egg": 0.22265339, "eight": 0.22679927, "eight poets": 0.24077967, "eight poets about": 0.24607004, "pandemic": 0.214979, "pandemic eight": 0.22679927, "pandemic eight poets": 0.24077967, "poets": 0.08696166, "poets about": 0.24607004, "poets about zoom": 0.25175264, "stranded": 0.25175264, "stranded abroad": 0.25789031, "zoom": 0.22265339, "zoom calls": 0.22679927}}
+{"term": "show", "context": {"menu": 1.0}}
+{"term": "show menu", "context": {}}
+{"term": "shower", "context": {}}
+{"term": "shows", "context": {}}
+{"term": "side", "context": {}}
+{"term": "sidewalk", "context": {}}
+{"term": "sign", "context": {"newsletter": 1.0}}
+{"term": "silence", "context": {}}
+{"term": "silver", "context": {}}
+{"term": "simple", "context": {"holbert": 0.48411868, "magazine": 0.39456924, "most": 0.67620163, "poems": 0.3907628}}
+{"term": "sing", "context": {}}
+{"term": "sipfle", "context": {"arthur": 0.3306246, "hinners": 0.36591562, "hinners louise": 0.39463732, "hinners louise hinners": 0.43970107, "louise": 0.39463732, "louise hinners": 0.42173216, "prize": 0.27225146}}
+{"term": "sipfle prize", "context": {"arthur": 0.34562631, "hinners": 0.38118364, "hinners louise": 0.41012206, "hinners louise hinners": 0.45552587, "louise": 0.41012206, "louise hinners": 0.43742137}}
+{"term": "sitting", "context": {}}
+{"term": "six", "context": {}}
+{"term": "skip", "context": {"content": 0.58640812, "main": 0.54145944, "main content": 0.60245099}}
+{"term": "sleep", "context": {}}
+{"term": "small", "context": {"more": 1.0}}
+{"term": "smile", "context": {"bang": 0.31388167, "hug": 0.28683049, "naomi": 0.29206309, "naomi shihab": 0.30375429, "naomi shihab nye": 0.30375429, "nye": 0.29206309, "shihab": 0.29768364, "shihab nye": 0.29768364, "whisper": 0.37015218, "wraps": 0.38707598}}
+{"term": "smith", "context": {}}
+{"term": "smoke", "context": {}}
+{"term": "snow", "context": {}}
+{"term": "snowy", "context": {"days": 0.33034277, "fire": 0.42012741, "long": 0.41268077, "long nights": 0.43708938, "nights": 0.42012741, "perfect": 0.42012741}}
+{"term": "snowy days", "context": {"fire": 0.4451998, "long": 0.43761499, "long nights": 0.46247651, "nights": 0.4451998, "perfect": 0.4451998}}
+{"term": "social", "context": {"ann": 0.23260661, "canadian": 0.203999, "canadian emigrant": 0.21494955, "canadian emigrant eric": 0.22325755, "emigrant": 0.21494955, "emigrant eric": 0.22325755, "emigrant eric trethewey": 0.2277859, "eric": 0.22325755, "eric trethewey": 0.2277859, "gwendolyn": 0.23513888, "gwendolyn ann": 0.24927432, "justice": 0.35282359, "poet": 0.12081489, "poet professor": 0.21111819, "professor": 0.20747381, "trethewey": 0.19749968, "worker": 0.23260661, "worker gwendolyn": 0.24329553, "worker gwendolyn ann": 0.24927432}}
+{"term": "social justice", "context": {}}
+{"term": "social worker", "context": {"ann": 0.27653356, "canadian": 0.24516623, "canadian emigrant": 0.25717315, "canadian emigrant eric": 0.26628261, "emigrant": 0.25717315, "emigrant eric": 0.26628261, "emigrant eric trethewey": 0.27124781, "eric": 0.26628261, "eric trethewey": 0.27124781, "gwendolyn": 0.27931012, "gwendolyn ann": 0.29480917, "poet": 0.1539575, "poet professor": 0.2529722, "professor": 0.24897625, "trethewey": 0.23803993}}
+{"term": "social worker gwendolyn", "context": {"ann": 0.30158594, "canadian": 0.2687678, "canadian emigrant": 0.28133007, "canadian emigrant eric": 0.29086086, "emigrant": 0.28133007, "emigrant eric": 0.29086086, "emigrant eric trethewey": 0.29605571, "eric": 0.29086086, "eric trethewey": 0.29605571, "poet": 0.17334048, "poet professor": 0.27693481, "professor": 0.27275404, "trethewey": 0.2613119}}
+{"term": "society", "context": {}}
+{"term": "some", "context": {"language": 1.0}}
+{"term": "something", "context": {}}
+{"term": "sometimes", "context": {}}
+{"term": "somewhere", "context": {}}
+{"term": "song", "context": {}}
+{"term": "sonnet", "context": {}}
+{"term": "sons", "context": {}}
+{"term": "soul", "context": {}}
+{"term": "sound", "context": {}}
+{"term": "south", "context": {}}
+{"term": "southern", "context": {"carbondale": 0.50246812, "illinois": 0.56450118, "illinois university": 0.6007882, "university": 0.26061032}}
+{"term": "southern illinois", "context": {"carbondale": 0.86819592, "university": 0.49622157}}
+{"term": "southern illinois university", "context": {"carbondale": 1.0}}
+{"term": "space", "context": {}}
+{"term": "spain", "context": {}}
+{"term": "speak", "context": {"asked": 0.28203723, "darnielle": 0.23089106, "episode": 0.23089106, "holbert": 0.22679059, "holbert asked": 0.27651613, "jackson": 0.2689577, "jackson holbert": 0.28496575, "jackson holbert asked": 0.29454513, "john": 0.2352402, "john darnielle": 0.2352402, "learned": 0.2689577, "made": 0.26545755, "poet": 0.13250278, "poet jackson": 0.28496575, "poet jackson holbert": 0.30560371}}
+{"term": "speaking", "context": {}}
+{"term": "speaks", "context": {"belin": 0.34546354, "din": 0.31896167, "din poet": 0.32679023, "esther": 0.34546354, "esther belin": 0.37046429, "poet": 0.17763016, "week": 0.32679023, "week esther": 0.35691733, "week esther belin": 0.38704444}}
+{"term": "spent", "context": {}}
+{"term": "spirit", "context": {}}
+{"term": "splintering", "context": {}}
+{"term": "spoken", "context": {}}
+{"term": "sponsorship", "context": {}}
+{"term": "spring", "context": {}}
+{"term": "staff", "context": {}}
+{"term": "stand", "context": {}}
+{"term": "stanza", "context": {"read": 1.0}}
+{"term": "starbuck", "context": {}}
+{"term": "stars", "context": {}}
+{"term": "started", "context": {"after": 0.26663583, "after finishing": 0.27626011, "finishing": 0.26663583, "just": 0.28717121, "mfa": 0.25802662, "naropa": 0.27374569, "naropa institute": 0.28717121, "naropa institute university": 0.29322672, "poetry": 0.04642201, "poetry project": 0.28717121, "project": 0.23817502, "working": 0.28153367, "working after": 0.28717121, "working after finishing": 0.29322672}}
+{"term": "started working", "context": {"after": 0.27721492, "after finishing": 0.28699885, "finishing": 0.27721492, "institute": 0.30111193, "institute university": 0.31089586, "just": 0.29809096, "mfa": 0.2684629, "naropa": 0.28444273, "naropa institute": 0.29809096, "naropa institute university": 0.30424692, "poetry": 0.05334805, "poetry project": 0.29809096, "project": 0.24828199}}
+{"term": "started working after", "context": {"finishing": 0.29870698, "institute": 0.32385355, "institute university": 0.33414908, "just": 0.32067462, "mfa": 0.28949732, "naropa": 0.30631273, "naropa institute": 0.32067462, "naropa institute university": 0.32715247, "poetry": 0.06313421, "poetry project": 0.32067462, "project": 0.26826116, "university": 0.15851143}}
+{"term": "state", "context": {"francisco": 0.51925474, "new": 0.30071811, "san": 0.48933689, "san francisco": 0.56285368, "university": 0.28928926}}
+{"term": "state university", "context": {"francisco": 0.54056645, "new": 0.32576763, "san": 0.5111603, "san francisco": 0.58341967}}
+{"term": "states", "context": {"united": 1.0}}
+{"term": "stay", "context": {"foundation": 0.319764, "foundation newsletters": 0.38141422, "know": 0.32841677, "know subscribe": 0.34455543, "newsletters": 0.34455543, "poetry": 0.11063488, "poetry foundation": 0.34808944, "poetry foundation newsletters": 0.40585844, "subscribe": 0.32992775}}
+{"term": "stetson", "context": {}}
+{"term": "steve", "context": {}}
+{"term": "steven", "context": {}}
+{"term": "still", "context": {}}
+{"term": "stop", "context": {}}
+{"term": "stories", "context": {}}
+{"term": "stranded", "context": {"about": 0.20603859, "about zoom": 0.28178213, "about zoom calls": 0.28704573, "abroad": 0.32011445, "calls": 0.2635831, "egg": 0.26776645, "egg shortage": 0.27217604, "eight poets about": 0.29267261, "poets about": 0.29267261, "poets about zoom": 0.29871668, "shortage": 0.26776645, "zoom": 0.26776645, "zoom calls": 0.27217604}}
+{"term": "stranded abroad", "context": {"about": 0.21916024, "about zoom": 0.29725326, "about zoom calls": 0.30268013, "calls": 0.27848971, "egg": 0.28280283, "egg shortage": 0.2873492, "eight poets about": 0.30848155, "poets about": 0.30848155, "poets about zoom": 0.3147131, "shortage": 0.28280283, "zoom": 0.28280283, "zoom calls": 0.2873492}}
+{"term": "street", "context": {"superior": 0.5658724, "west": 0.52500648, "west superior": 0.63573314}}
+{"term": "stuart", "context": {"poetry": 1.0}}
+{"term": "students", "context": {"poetry": 1.0}}
+{"term": "stumbling", "context": {}}
+{"term": "submenu", "context": {"block": 0.77538902, "page": 0.63148387}}
+{"term": "submenu block", "context": {"page": 1.0}}
+{"term": "submit", "context": {"editors": 0.56480573, "letters": 0.57479851, "poetry": 0.25463094, "poetry magazine": 0.53456922}}
+{"term": "submit poetry", "context": {"editors": 0.50482001, "letters": 0.51427379, "magazine": 0.45740517, "poetry": 0.21137546, "poetry magazine": 0.47621439}}
+{"term": "subscribe", "context": {"foundation": 0.34307963, "foundation newsletters": 0.40665962, "know": 0.35200325, "newsletters": 0.36864708, "poetry": 0.12740436, "poetry foundation": 0.37229171, "poetry foundation newsletters": 0.43186899, "stay": 0.34025514}}
+{"term": "subscriptions", "context": {}}
+{"term": "sugar", "context": {}}
+{"term": "suite", "context": {"academy": 0.24959833, "american": 0.24128272, "american poets": 0.28136953, "lane": 0.37061899, "maiden": 0.35777396, "maiden lane": 0.38497852, "new": 0.30718605, "new york": 0.35604463, "poets": 0.21651383, "york": 0.34458109}}
+{"term": "summer", "context": {}}
+{"term": "sun", "context": {}}
+{"term": "sunday", "context": {"back": 1.0}}
+{"term": "sundays", "context": {}}
+{"term": "sunshine", "context": {"brings": 0.30635648, "conversation": 0.30635648, "fistful": 0.30042822, "legendary": 0.31275948, "legendary poet": 0.31971993, "legendary poet brings": 0.32734425, "naomi shihab nye": 0.31275948, "nye": 0.30042822, "poet": 0.17518555, "poet brings": 0.31971993, "shihab nye": 0.30635648}}
+{"term": "superior", "context": {"street": 0.70710678, "west": 0.70710678}}
+{"term": "superior street", "context": {"west": 1.0}}
+{"term": "support", "context": {}}
+{"term": "surrealism", "context": {}}
+{"term": "surrounded", "context": {"cold": 0.39238103, "cold marble": 0.40434685, "garden": 0.41849942, "marble": 0.39238103, "walled": 0.40434685, "walled garden": 0.43582076}}
+{"term": "survival", "context": {}}
+{"term": "suspect", "context": {}}
+{"term": "sweet", "context": {}}
+{"term": "take", "context": {}}
+{"term": "taken", "context": {}}
+{"term": "talk", "context": {"about": 0.77977289, "poem": 0.62606249}}
+{"term": "talk about", "context": {"poetics": 1.0}}
+{"term": "talking", "context": {}}
+{"term": "talkjanuary", "context": {"poem": 1.0}}
+{"term": "talks", "context": {"about": 0.74865159, "poet": 0.66296364}}
+{"term": "talks about", "context": {"poet": 1.0}}
+{"term": "tall", "context": {}}
+{"term": "tanka", "context": {}}
+{"term": "taylor", "context": {}}
+{"term": "teach", "context": {"poem": 1.0}}
+{"term": "teachers", "context": {"materials": 0.97826341, "poetry": 0.20736608}}
+{"term": "teaching", "context": {}}
+{"term": "teens", "context": {"poems": 1.0}}
+{"term": "telling", "context": {}}
+{"term": "tennessee", "context": {}}
+{"term": "terms", "context": {"glossary": 0.53155275, "poetic": 0.55957409, "use": 0.63586832}}
+{"term": "tests", "context": {}}
+{"term": "texas", "context": {"austin": 0.6906556, "north": 0.65065487, "university": 0.31566292}}
+{"term": "texts", "context": {"books": 0.48205198, "books more": 0.58468386, "library": 0.50450946, "more": 0.41381261}}
+{"term": "texts books", "context": {"library": 0.76386633, "more": 0.64537448}}
+{"term": "texts books more", "context": {"library": 1.0}}
+{"term": "theft", "context": {}}
+{"term": "themes", "context": {}}
+{"term": "themselves", "context": {}}
+{"term": "there", "context": {"alphabet": 0.36655981, "always": 0.43661987, "before": 0.34821392, "between": 0.43661987, "first": 0.26183263, "house": 0.32235683, "within": 0.43661987}}
+{"term": "thing", "context": {}}
+{"term": "things", "context": {}}
+{"term": "think", "context": {"now": 1.0}}
+{"term": "thomas", "context": {}}
+{"term": "though", "context": {}}
+{"term": "thought", "context": {}}
+{"term": "threads", "context": {}}
+{"term": "three", "context": {}}
+{"term": "through", "context": {"first": 0.88537982, "poetry": 0.46486834}}
+{"term": "through poetry", "context": {}}
+{"term": "time", "context": {"again": 0.70710678, "every": 0.70710678}}
+{"term": "timeless", "context": {}}
+{"term": "times", "context": {}}
+{"term": "today", "context": {}}
+{"term": "together", "context": {}}
+{"term": "told", "context": {}}
+{"term": "tonya", "context": {}}
+{"term": "too", "context": {}}
+{"term": "touch", "context": {}}
+{"term": "toward", "context": {}}
+{"term": "towel", "context": {}}
+{"term": "town", "context": {}}
+{"term": "translated", "context": {}}
+{"term": "translation", "context": {}}
+{"term": "travel", "context": {}}
+{"term": "tree", "context": {}}
+{"term": "trees", "context": {}}
+{"term": "trethewey", "context": {"ann": 0.20673911, "born": 0.22563891, "canadian": 0.17949639, "canadian emigrant": 0.18992448, "canadian emigrant eric": 0.1978361, "daughter": 0.19377035, "emigrant": 0.18992448, "emigrant eric": 0.1978361, "eric": 0.1978361, "gulfport": 0.22261159, "gulfport mississippi": 0.21164666, "gwendolyn": 0.20915057, "gwendolyn ann": 0.22261159, "mississippi": 0.20673911, "natasha": 0.27191602, "poet": 0.10028106, "poet professor": 0.18627593, "professor": 0.18280542, "social": 0.18807681, "social worker": 0.20673911, "social worker gwendolyn": 0.21691805, "worker": 0.20673911, "worker gwendolyn": 0.21691805, "worker gwendolyn ann": 0.22261159}}
+{"term": "true", "context": {}}
+{"term": "trust", "context": {}}
+{"term": "truth", "context": {}}
+{"term": "try", "context": {}}
+{"term": "trying", "context": {}}
+{"term": "tumblr", "context": {}}
+{"term": "turn", "context": {}}
+{"term": "turned", "context": {}}
+{"term": "twitter", "context": {"find": 1.0}}
+{"term": "two", "context": {"author": 0.52926983, "meet": 0.76221274, "poem": 0.37269987}}
+{"term": "uncle", "context": {}}
+{"term": "under", "context": {}}
+{"term": "understanding", "context": {}}
+{"term": "underwood", "context": {}}
+{"term": "underworld", "context": {}}
+{"term": "united", "context": {"states": 1.0}}
+{"term": "united states", "context": {}}
+{"term": "university", "context": {"after": 0.05386117, "after finishing": 0.05836699, "angeles": 0.09588893, "arizona": 0.16443326, "austin": 0.13791669, "author": 0.07448065, "back": 0.06213285, "california": 0.09588893, "california irvine": 0.16443326, "california los": 0.13791669, "california los angeles": 0.16443326, "carbondale": 0.09588893, "carolina": 0.13791669, "collections": 0.07830937, "college": 0.09971765, "college poetry": 0.1224055, "college poetry prizes": 0.13791669, "creative": 0.08037773, "creative writing": 0.16443326, "duke": 0.16443326, "finishing": 0.05386117, "francisco": 0.11472878, "francisco state": 0.13791669, "graduate": 0.13791669, "harvard": 0.16443326, "illinois": 0.1224055, "indiana": 0.16443326, "institute": 0.08037773, "irvine": 0.13791669, "los": 0.11472878, "los angeles": 0.13201961, "massachusetts": 0.16443326, "mexico": 0.13791669, "mfa": 0.07634713, "michigan": 0.16443326, "naropa": 0.07270101, "naropa institute": 0.06347528, "nebraska": 0.16443326, "new": 0.02805967, "new mexico": 0.16443326, "new york": 0.02787965, "north": 0.1224055, "north texas": 0.16443326, "oklahoma": 0.16443326, "pittsburgh": 0.14489146, "pittsburgh press": 0.16443326, "poetry": 0.00379612, "poetry prizes": 0.11140013, "press": 0.0428558, "prize": 0.03185043, "prizes": 0.08999185, "program": 0.13791669, "said": 0.08999185, "san": 0.1028637, "san francisco": 0.13201961, "san francisco state": 0.16443326, "southern": 0.11140013, "southern illinois": 0.13791669, "started working after": 0.06937236, "state": 0.11472878, "texas": 0.1224055, "utah": 0.16443326, "washington": 0.16443326, "wesleyan": 0.16443326, "working after": 0.06347528, "working after finishing": 0.0663103, "writing": 0.0873525, "york": 0.02428254}}
+{"term": "university college", "context": {"back": 0.47001415, "poetry": 0.23554181, "poetry prizes": 0.63660577, "prizes": 0.56421614}}
+{"term": "university college poetry", "context": {"back": 0.65026161, "prizes": 0.75971037}}
+{"term": "university press", "context": {}}
+{"term": "until", "context": {}}
+{"term": "upcoming", "context": {"events": 1.0}}
+{"term": "upcoming events", "context": {}}
+{"term": "upstairs", "context": {"first": 0.27064601, "first met": 0.38919699, "first met lewis": 0.41846716, "lewis": 0.30988913, "met": 0.36842947, "met lewis": 0.38919699, "office": 0.2833434, "poetry": 0.06530158, "poetry project": 0.27799361, "project": 0.23470749}}
+{"term": "use", "context": {"terms": 1.0}}
+{"term": "used", "context": {}}
+{"term": "usfor", "context": {"advertiserspress": 0.5104753, "advertiserspress centercreditsprivacy": 0.53486991, "centercreditsprivacy": 0.47609303, "contactabout": 0.47609303}}
+{"term": "usfor advertiserspress", "context": {"centercreditsprivacy": 0.70710678, "contactabout": 0.70710678}}
+{"term": "usfor advertiserspress centercreditsprivacy", "context": {"contactabout": 1.0}}
+{"term": "utah", "context": {"university": 1.0}}
+{"term": "valentine", "context": {"day": 1.0}}
+{"term": "various", "context": {}}
+{"term": "vera", "context": {}}
+{"term": "very", "context": {}}
+{"term": "video", "context": {"all": 0.4677699, "home": 0.43642402, "watch": 0.76858662}}
+{"term": "video home", "context": {}}
+{"term": "videos", "context": {"all": 0.37623512, "featured": 0.44266038, "featured podcasts": 0.63496681, "podcasts": 0.50923087}}
+{"term": "view", "context": {"issue": 1.0}}
+{"term": "view issue", "context": {}}
+{"term": "violence", "context": {}}
+{"term": "violent", "context": {}}
+{"term": "virginia", "context": {}}
+{"term": "vision", "context": {}}
+{"term": "visit", "context": {"home": 1.0}}
+{"term": "visit home", "context": {}}
+{"term": "visual", "context": {}}
+{"term": "voice", "context": {"poetry": 1.0}}
+{"term": "voices", "context": {}}
+{"term": "vsdecember", "context": {}}
+{"term": "walk", "context": {}}
+{"term": "walled", "context": {"cold": 0.39238103, "cold marble": 0.40434685, "garden": 0.41849942, "garden surrounded": 0.43582076, "marble": 0.39238103, "surrounded": 0.40434685}}
+{"term": "walled garden", "context": {"cold": 0.49299275, "cold marble": 0.5069104, "marble": 0.49299275, "surrounded": 0.5069104}}
+{"term": "walled garden surrounded", "context": {"cold": 0.57218995, "cold marble": 0.58753495, "marble": 0.57218995}}
+{"term": "walt", "context": {"award": 0.44586735, "whitman": 0.59795402, "whitman award": 0.66607304}}
+{"term": "walt whitman", "context": {"award": 1.0}}
+{"term": "walt whitman award", "context": {}}
+{"term": "want", "context": {}}
+{"term": "wanted", "context": {}}
+{"term": "wants", "context": {}}
+{"term": "war", "context": {}}
+{"term": "warm", "context": {}}
+{"term": "warsh", "context": {"flame": 0.36349198, "flame keeper": 0.41186056, "flame keeper lewis": 0.48852295, "keeper": 0.39178579, "keeper lewis": 0.44015437, "lewis": 0.33519817}}
+{"term": "washington", "context": {"university": 1.0}}
+{"term": "watch", "context": {"video": 1.0}}
+{"term": "water", "context": {}}
+{"term": "wave", "context": {}}
+{"term": "waves", "context": {}}
+{"term": "way", "context": {"back": 1.0}}
+{"term": "wayne", "context": {}}
+{"term": "ways", "context": {"celebrate": 1.0}}
+{"term": "weaver", "context": {"poetry": 1.0}}
+{"term": "week", "context": {"belin": 0.34546354, "belin speaks": 0.35691733, "din": 0.31896167, "din poet": 0.32679023, "esther": 0.34546354, "esther belin": 0.37046429, "esther belin speaks": 0.38704444, "poet": 0.17763016, "speaks": 0.32679023}}
+{"term": "week esther", "context": {"belin": 0.44553149, "belin speaks": 0.45911816, "din": 0.41409456, "din poet": 0.42338092, "poet": 0.24644492, "speaks": 0.42338092}}
+{"term": "week esther belin", "context": {"din": 0.536292, "din poet": 0.54736325, "poet": 0.33641916, "speaks": 0.54736325}}
+{"term": "well", "context": {"deep": 1.0}}
+{"term": "went", "context": {}}
+{"term": "wesleyan", "context": {"university": 1.0}}
+{"term": "wesleyan university", "context": {}}
+{"term": "west", "context": {"street": 0.52500648, "superior": 0.5658724, "superior street": 0.63573314}}
+{"term": "west superior", "context": {"street": 1.0}}
+{"term": "west superior street", "context": {}}
+{"term": "wheel", "context": {}}
+{"term": "while", "context": {}}
+{"term": "whisper", "context": {"bang": 0.41437356, "hug": 0.38378483, "season": 0.50859142, "smile": 0.41855784, "wraps": 0.49713967}}
+{"term": "white", "context": {}}
+{"term": "whitman", "context": {"award": 0.63049628, "walt": 0.77619227}}
+{"term": "whitman award", "context": {"walt": 1.0}}
+{"term": "why", "context": {}}
+{"term": "wild", "context": {}}
+{"term": "william", "context": {}}
+{"term": "willis", "context": {}}
+{"term": "wind", "context": {}}
+{"term": "window", "context": {}}
+{"term": "winner", "context": {"fellowship": 0.56295546, "prize": 0.32658272, "pulitzer": 0.50941735, "pulitzer prize": 0.56295546}}
+{"term": "winter", "context": {"poems": 1.0}}
+{"term": "winter poems", "context": {}}
+{"term": "within", "context": {"there": 1.0}}
+{"term": "without", "context": {}}
+{"term": "woke", "context": {}}
+{"term": "woman", "context": {"black": 0.52963319, "like": 0.61062644, "out": 0.5565637, "poetry": 0.19199188}}
+{"term": "women", "context": {}}
+{"term": "won", "context": {"celebrate": 0.23145979, "celebrates": 0.2709041, "celebrates self": 0.29036305, "celebrates self discovery": 0.30269538, "clifton": 0.27678959, "clifton celebrates": 0.29036305, "clifton celebrates self": 0.31778892, "discovery": 0.24936373, "lucille": 0.26047727, "lucille clifton": 0.28670592, "lucille clifton celebrates": 0.30269538, "self": 0.24071702, "self discovery": 0.2709041}}
+{"term": "wonder", "context": {}}
+{"term": "woods", "context": {}}
+{"term": "word", "context": {}}
+{"term": "words", "context": {}}
+{"term": "work", "context": {"love": 1.0}}
+{"term": "worker", "context": {"ann": 0.27098824, "canadian": 0.24024991, "canadian emigrant": 0.25201606, "canadian emigrant eric": 0.26094285, "emigrant": 0.25201606, "emigrant eric": 0.26094285, "emigrant eric trethewey": 0.26580848, "eric": 0.26094285, "eric trethewey": 0.26580848, "gwendolyn": 0.27370912, "gwendolyn ann": 0.28889737, "poet professor": 0.24789935, "professor": 0.24398353, "social": 0.24993131, "trethewey": 0.23326652}}
+{"term": "worker gwendolyn", "context": {"ann": 0.29461921, "canadian": 0.26255918, "canadian emigrant": 0.27483126, "canadian emigrant eric": 0.28414188, "emigrant": 0.27483126, "emigrant eric": 0.28414188, "emigrant eric trethewey": 0.28921673, "eric": 0.28414188, "eric trethewey": 0.28921673, "poet professor": 0.27053753, "professor": 0.26645334, "social": 0.27265687, "trethewey": 0.25527551}}
+{"term": "worker gwendolyn ann", "context": {"canadian": 0.27508883, "canadian emigrant": 0.28762659, "canadian emigrant eric": 0.29713879, "emigrant": 0.28762659, "emigrant eric": 0.29713879, "emigrant eric trethewey": 0.3023235, "eric": 0.29713879, "eric trethewey": 0.3023235, "poet professor": 0.28323991, "professor": 0.27906729, "social": 0.28540513, "trethewey": 0.26764747}}
+{"term": "working", "context": {"after": 0.2550406, "after finishing": 0.26444519, "finishing": 0.2550406, "institute": 0.27801107, "institute university": 0.28741566, "just": 0.27510724, "just started": 0.27510724, "mfa": 0.24662791, "naropa": 0.26198818, "naropa institute": 0.27510724, "naropa institute university": 0.28102452, "poetry": 0.03985351, "poetry project": 0.27510724, "project": 0.22722946, "started": 0.27510724}}
+{"term": "working after", "context": {"finishing": 0.27181778, "institute": 0.29578169, "institute university": 0.30559301, "just": 0.29275226, "just started": 0.29275226, "mfa": 0.26304126, "naropa": 0.27906583, "naropa institute": 0.29275226, "naropa institute university": 0.29892546, "poetry": 0.04732421, "poetry project": 0.29275226, "project": 0.24280385, "started": 0.29275226, "university": 0.13821575}}
+{"term": "working after finishing", "context": {"institute": 0.30694022, "institute university": 0.31691353, "just": 0.30386078, "just started": 0.30386078, "mfa": 0.27365924, "naropa": 0.28994838, "naropa institute": 0.30386078, "naropa institute university": 0.3101359, "poetry": 0.05438065, "poetry project": 0.30386078, "project": 0.25308771, "started": 0.30386078, "university": 0.14677284}}
+{"term": "workshops", "context": {"community": 1.0}}
+{"term": "world", "context": {"connection": 0.32303369, "hershey": 0.25157553, "hershey lip": 0.25830812, "hershey lip reading": 0.26575065, "joy": 0.25830812, "late": 0.22510768, "late laura": 0.23977505, "late laura hershey": 0.25830812, "laura": 0.24254555, "laura hershey": 0.26575065, "laura hershey lip": 0.27407069, "lip": 0.23977505, "lip reading": 0.24542916, "masked": 0.22966659, "more": 0.1505095, "poetry": 0.02641619, "reading": 0.23454016}}
+{"term": "wraps", "context": {"bang": 0.45565758, "season": 0.55468881, "smile": 0.46005563, "whisper": 0.52253738}}
+{"term": "write", "context": {}}
+{"term": "writer", "context": {"poetry": 1.0}}
+{"term": "writers", "context": {}}
+{"term": "writing", "context": {"act": 0.55280569, "creative": 0.3735933, "festival": 0.4780702, "poetry": 0.13031638, "poets": 0.16831535, "program": 0.49627048, "university": 0.18624177}}
+{"term": "written", "context": {}}
+{"term": "year", "context": {"new": 0.64069507, "poems": 0.67667167, "poetry": 0.36280199}}
+{"term": "years", "context": {"after": 0.54092452, "old": 0.84107114}}
+{"term": "years old", "context": {}}
+{"term": "york", "context": {"american": 0.18507838, "american poets": 0.21760592, "books": 0.18699932, "city": 0.33874374, "lane": 0.29002539, "lane suite": 0.3016771, "maiden": 0.27960258, "maiden lane": 0.3016771, "maiden lane suite": 0.31488673, "new": 0.23855416, "poets": 0.16498022, "school": 0.39870587, "suite": 0.27960258, "university": 0.06279273}}
+{"term": "york city", "context": {"new": 1.0}}
+{"term": "york university", "context": {"new": 1.0}}
+{"term": "young", "context": {}}
+{"term": "younger", "context": {}}
+{"term": "youth", "context": {}}
+{"term": "youtube", "context": {}}
+{"term": "zoom", "context": {"about": 0.1680362, "abroad": 0.27751734, "calls": 0.22326294, "days": 0.18770722, "early": 0.23150978, "early days": 0.23150978, "egg": 0.2272778, "egg shortage": 0.23150978, "eight": 0.23150978, "eight poets": 0.24578055, "eight poets about": 0.2511808, "pandemic": 0.21944401, "pandemic eight": 0.23150978, "pandemic eight poets": 0.24578055, "poets": 0.08876781, "poets about": 0.2511808, "shortage": 0.2272778, "stranded": 0.25698142, "stranded abroad": 0.26324657}}
+{"term": "zoom calls", "context": {"about": 0.17358327, "abroad": 0.28390019, "days": 0.19340446, "early": 0.2375414, "early days": 0.2375414, "egg": 0.23327712, "egg shortage": 0.2375414, "eight": 0.2375414, "eight poets": 0.25192112, "eight poets about": 0.25736259, "pandemic": 0.22538353, "pandemic eight": 0.2375414, "pandemic eight poets": 0.25192112, "poets": 0.09370975, "poets about": 0.25736259, "shortage": 0.23327712, "stranded": 0.2632075, "stranded abroad": 0.26952047}}

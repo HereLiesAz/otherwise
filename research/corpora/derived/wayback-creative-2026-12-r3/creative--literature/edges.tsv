@@ -1,0 +1,2105 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+11am	4pm	5	0.27777778	4.69820505
+11am	friday	5	0.27777778	5.10367016
+11am	monday	5	0.27777778	4.69820505
+11am	monday friday	5	0.27777778	5.39135223
+11am 4pm	friday	5	0.27777778	5.39135223
+11am 4pm	monday	5	0.27777778	4.98588712
+11am 4pm	monday friday	5	0.27777778	5.67903430
+4pm	friday	5	0.27777778	4.69820505
+4pm	friday 11am	5	0.27777778	5.39135223
+4pm	monday	5	0.27777778	4.29273994
+4pm	monday friday	5	0.27777778	4.98588712
+4pm	monday friday 11am	5	0.27777778	6.08449941
+aber	aria	2	0.11111111	8.79254961
+about	black	2	0.11111111	2.09551537
+about	brooks	2	0.11111111	3.21944546
+about	calls	2	0.11111111	2.09551537
+about	days	3	0.16666667	2.04672520
+about	early	2	0.11111111	2.20087588
+about	early days	2	0.11111111	2.20087588
+about	egg	2	0.11111111	2.14680866
+about	egg shortage	2	0.11111111	2.20087588
+about	eight	2	0.11111111	2.20087588
+about	eight poets	2	0.11111111	2.38319744
+about	essays	2	0.11111111	5.09124764
+about	home	8	0.44444444	2.92219394
+about	love	2	0.11111111	3.70495328
+about	magazine	8	0.44444444	2.75184857
+about	pandemic	2	0.11111111	2.04672520
+about	pandemic eight	2	0.11111111	2.20087588
+about	pandemic eight poets	2	0.11111111	2.38319744
+about	people	2	0.11111111	5.09124764
+about	poems	2	0.11111111	1.33004752
+about	poet	3	0.16666667	1.29202013
+about	poetic	2	0.11111111	2.83995584
+about	poetics	2	0.11111111	4.39810046
+about	poets	2	0.11111111	0.37722305
+about	read	5	0.27777778	3.17432503
+about	shortage	2	0.11111111	2.14680866
+about	stranded	2	0.11111111	2.52629828
+about	stranded abroad	2	0.11111111	2.60634099
+about	talk	4	0.22222222	4.68578253
+about	talks	2	0.11111111	4.39810046
+about	zoom	2	0.11111111	2.14680866
+about	zoom calls	2	0.11111111	2.20087588
+about zoom	abroad	2	0.11111111	3.71737580
+about zoom	calls	2	0.11111111	3.02422862
+about zoom	days	2	0.11111111	2.56997335
+about zoom	early	2	0.11111111	3.12958913
+about zoom	early days	2	0.11111111	3.12958913
+about zoom	egg	2	0.11111111	3.07552191
+about zoom	egg shortage	2	0.11111111	3.12958913
+about zoom	eight	2	0.11111111	3.12958913
+about zoom	eight poets	2	0.11111111	3.31191069
+about zoom	pandemic	2	0.11111111	2.97543845
+about zoom	pandemic eight	2	0.11111111	3.12958913
+about zoom	pandemic eight poets	2	0.11111111	3.31191069
+about zoom	poets	2	0.11111111	1.30593630
+about zoom	shortage	2	0.11111111	3.07552191
+about zoom	stranded	2	0.11111111	3.45501153
+about zoom	stranded abroad	2	0.11111111	3.53505424
+about zoom calls	abroad	2	0.11111111	3.78191432
+about zoom calls	days	2	0.11111111	2.63451187
+about zoom calls	early	2	0.11111111	3.19412766
+about zoom calls	early days	2	0.11111111	3.19412766
+about zoom calls	egg	2	0.11111111	3.14006043
+about zoom calls	egg shortage	2	0.11111111	3.19412766
+about zoom calls	eight	2	0.11111111	3.19412766
+about zoom calls	eight poets	2	0.11111111	3.37644921
+about zoom calls	pandemic	2	0.11111111	3.03997698
+about zoom calls	pandemic eight	2	0.11111111	3.19412766
+about zoom calls	pandemic eight poets	2	0.11111111	3.37644921
+about zoom calls	poets	2	0.11111111	1.37047482
+about zoom calls	shortage	2	0.11111111	3.14006043
+about zoom calls	stranded	2	0.11111111	3.51955006
+about zoom calls	stranded abroad	2	0.11111111	3.59959276
+abroad	calls	2	0.11111111	3.49423225
+abroad	egg	2	0.11111111	3.54552554
+abroad	egg shortage	2	0.11111111	3.59959276
+abroad	poets about zoom	2	0.11111111	3.92501516
+abroad	shortage	2	0.11111111	3.54552554
+abroad	stranded	2	0.11111111	3.92501516
+abroad	zoom	2	0.11111111	3.54552554
+abroad	zoom calls	2	0.11111111	3.59959276
+academy	american	9	0.50000000	1.34311625
+academy	american poets	9	0.50000000	1.67192561
+academy	american poets educator	9	0.50000000	3.65675118
+academy	american poets newsletter	9	0.50000000	4.34989836
+academy	american poets prize	4	0.22222222	3.17124336
+academy	arthur	2	0.11111111	1.60905833
+academy	black	2	0.11111111	1.35416608
+academy	educator	9	0.50000000	2.74046045
+academy	educator newsletter	9	0.50000000	2.96360400
+academy	lane	7	0.38888889	2.15267378
+academy	lane suite	7	0.38888889	2.27045682
+academy	maiden	7	0.38888889	2.04731326
+academy	maiden lane	7	0.38888889	2.27045682
+academy	maiden lane suite	7	0.38888889	2.40398821
+academy	newsletter	9	0.50000000	2.28444306
+academy	org	2	0.11111111	2.47809618
+academy	poets	9	0.50000000	1.13995116
+academy	poets educator	9	0.50000000	3.25128607
+academy	poets educator newsletter	9	0.50000000	3.65675118
+academy	poets newsletter	9	0.50000000	3.65675118
+academy	poets org	2	0.11111111	2.96360400
+academy	poets prize	4	0.22222222	3.09713539
+academy	poets prize academy	3	0.16666667	2.96360400
+academy	prize	7	0.38888889	2.13692542
+academy	prize academy	3	0.16666667	2.45277837
+academy	suite	7	0.38888889	2.04731326
+act	writing	2	0.11111111	6.77764659
+activism	day	2	0.11111111	2.97543845
+activism	hershey	2	0.11111111	3.62206562
+activism	hershey lip	2	0.11111111	3.71737580
+activism	hershey lip reading	2	0.11111111	3.82273631
+activism	late	2	0.11111111	3.24737217
+activism	late laura	2	0.11111111	3.45501153
+activism	late laura hershey	2	0.11111111	3.71737580
+activism	laura	2	0.11111111	3.49423225
+activism	laura hershey	2	0.11111111	3.82273631
+activism	laura hershey lip	2	0.11111111	3.94051935
+activism	lip	2	0.11111111	3.45501153
+activism	lip reading	2	0.11111111	3.53505424
+activism	meg	2	0.11111111	4.92134860
+activism	meg day	2	0.11111111	4.41052298
+activism	poetry	2	0.11111111	0.43458665
+activism	reading	2	0.11111111	3.38090356
+activist	poet	2	0.11111111	4.58785699
+address	email	2	0.11111111	8.79254961
+adrian	matejka	2	0.11111111	8.79254961
+advertiserspress	centercreditsprivacy	2	0.11111111	5.61449578
+advertiserspress	contactabout	2	0.11111111	5.61449578
+advertiserspress	contactabout usfor	2	0.11111111	6.30764296
+advertiserspress	usfor	2	0.11111111	6.01996089
+advertiserspress centercreditsprivacy	contactabout	2	0.11111111	5.90217786
+advertiserspress centercreditsprivacy	contactabout usfor	2	0.11111111	6.59532504
+advertiserspress centercreditsprivacy	usfor	2	0.11111111	6.30764296
+african	american	2	0.11111111	4.28169011
+after	finishing	2	0.11111111	3.01180610
+after	institute	2	0.11111111	3.29948817
+after	institute university	2	0.11111111	3.41727121
+after	just	2	0.11111111	3.26312053
+after	just started	2	0.11111111	3.26312053
+after	just started working	2	0.11111111	3.33722850
+after	mfa	2	0.11111111	2.90644558
+after	naropa	2	0.11111111	3.09881748
+after	naropa institute	2	0.11111111	3.26312053
+after	naropa institute university	2	0.11111111	3.33722850
+after	poetry	2	0.11111111	0.31680361
+after	poetry project	2	0.11111111	3.26312053
+after	project	2	0.11111111	2.66349940
+after	started	2	0.11111111	3.26312053
+after	started working	2	0.11111111	3.33722850
+after	university	2	0.11111111	1.40793923
+after	working	2	0.11111111	3.19412766
+after	years	2	0.11111111	5.20903068
+after finishing	institute	2	0.11111111	3.41727121
+after finishing	institute university	2	0.11111111	3.53505424
+after finishing	just	2	0.11111111	3.38090356
+after finishing	just started	2	0.11111111	3.38090356
+after finishing	just started working	2	0.11111111	3.45501153
+after finishing	mfa	2	0.11111111	3.02422862
+after finishing	naropa	2	0.11111111	3.21660051
+after finishing	naropa institute	2	0.11111111	3.38090356
+after finishing	naropa institute university	2	0.11111111	3.45501153
+after finishing	poetry	2	0.11111111	0.43458665
+after finishing	poetry project	2	0.11111111	3.38090356
+after finishing	project	2	0.11111111	2.78128244
+after finishing	started	2	0.11111111	3.38090356
+after finishing	started working	2	0.11111111	3.45501153
+after finishing	university	2	0.11111111	1.52572227
+after finishing	working	2	0.11111111	3.31191069
+again	make	2	0.11111111	6.22760026
+again	time	2	0.11111111	7.40625525
+agendaangle	downangle	8	0.44444444	2.61876351
+agendaangle	downangle leftanglerightarrow	8	0.44444444	2.97543845
+agendaangle	downangle leftanglerightarrow downarrowrightbarscalendarcaret	8	0.44444444	3.53505424
+agendaangle	downarrowrightbarscalendarcaret	8	0.44444444	2.72412403
+agendaangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	2.97543845
+agendaangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.12958913
+agendaangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	2.61876351
+agendaangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.72412403
+agendaangle	leftanglerightarrow	8	0.44444444	2.72412403
+agendaangle	leftanglerightarrow downarrowrightbarscalendarcaret	8	0.44444444	3.12958913
+agendaangle	leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.53505424
+agendaangle	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.43644195
+agendaangle downangle	downarrowrightbarscalendarcaret	8	0.44444444	3.01180610
+agendaangle downangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.26312053
+agendaangle downangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.41727121
+agendaangle downangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	2.90644558
+agendaangle downangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.01180610
+agendaangle downangle	leftanglerightarrow	8	0.44444444	3.01180610
+agendaangle downangle	leftanglerightarrow downarrowrightbarscalendarcaret	8	0.44444444	3.41727121
+agendaangle downangle	leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.82273631
+agendaangle downangle	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.72412403
+agendaangle downangle leftanglerightarrow	downarrowrightbarscalendarcaret	8	0.44444444	3.41727121
+agendaangle downangle leftanglerightarrow	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.66858563
+agendaangle downangle leftanglerightarrow	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.82273631
+agendaangle downangle leftanglerightarrow	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.31191069
+agendaangle downangle leftanglerightarrow	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.41727121
+agendaangle downangle leftanglerightarrow	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.12958913
+ago	long	2	0.11111111	6.22760026
+alice	new	2	0.11111111	4.82225770
+all	articles	3	0.16666667	4.84130590
+all	browse	4	0.22222222	3.00872443
+all	create	2	0.11111111	5.53445308
+all	events	3	0.16666667	4.14815872
+all	guides	4	0.22222222	3.58854293
+all	now	2	0.11111111	3.51955006
+all	past	3	0.16666667	4.84130590
+all	past events	3	0.16666667	5.53445308
+all	podcasts	3	0.16666667	4.14815872
+all	poem	5	0.27777778	2.51891818
+all	poem guides	4	0.22222222	4.43584079
+all	poems	3	0.16666667	2.17871807
+all	poets	4	0.22222222	1.51357567
+all	posts	3	0.16666667	5.53445308
+all	video	3	0.16666667	4.43584079
+all	videos	3	0.16666667	4.14815872
+all past	events	3	0.16666667	7.00079014
+all poem	browse	4	0.22222222	4.88052661
+all poem	guides	4	0.22222222	5.46034510
+all poem guides	browse	4	0.22222222	5.57367379
+alphabet	before	2	0.11111111	6.30764296
+alphabet	house	2	0.11111111	5.90217786
+alphabet	there	2	0.11111111	5.74802718
+alphabet there	before	2	0.11111111	6.71310807
+alphabet there	house	2	0.11111111	6.30764296
+always	there	2	0.11111111	6.84663947
+alyssa	froehling	2	0.11111111	8.79254961
+ambroggio	prize	7	0.38888889	5.32681371
+america	one	2	0.11111111	6.48996452
+american	american poets	3	0.16666667	0.50510507
+american	american poets prize	3	0.16666667	2.81535304
+american	asian	2	0.11111111	4.28169011
+american	contemporary	2	0.11111111	3.18307782
+american	educator	9	0.50000000	2.67225220
+american	educator newsletter	9	0.50000000	2.89539575
+american	lane	7	0.38888889	2.08446553
+american	lane suite	7	0.38888889	2.20224857
+american	maiden	7	0.38888889	1.97910501
+american	maiden lane	7	0.38888889	2.20224857
+american	maiden lane suite	7	0.38888889	2.33577996
+american	many	2	0.11111111	4.28169011
+american	month	2	0.11111111	1.31127564
+american	more	2	0.11111111	0.45304871
+american	native	2	0.11111111	4.28169011
+american	new	7	0.38888889	1.56416116
+american	new york	7	0.38888889	1.96492038
+american	newsletter	9	0.50000000	2.21623481
+american	org	2	0.11111111	2.40988793
+american	poem	2	0.11111111	0.34986447
+american	poetry	3	0.16666667	0.00000000
+american	poets	9	0.50000000	1.07174291
+american	poets educator	9	0.50000000	3.18307782
+american	poets educator newsletter	9	0.50000000	3.58854293
+american	poets newsletter	9	0.50000000	3.58854293
+american	poets org	2	0.11111111	2.89539575
+american	poets prize	4	0.22222222	3.02892714
+american	poets prize academy	3	0.16666667	2.89539575
+american	prize	6	0.33333333	1.91456649
+american	prize academy	5	0.27777778	2.89539575
+american	suite	7	0.38888889	1.97910501
+american	york	7	0.38888889	1.87089143
+american poetry	contemporary	2	0.11111111	7.69393733
+american poets	american poets prize	3	0.16666667	3.14416240
+american poets	educator	9	0.50000000	3.00106156
+american poets	educator newsletter	9	0.50000000	3.22420511
+american poets	lane	7	0.38888889	2.41327489
+american poets	lane suite	7	0.38888889	2.53105793
+american poets	maiden	7	0.38888889	2.30791438
+american poets	maiden lane	7	0.38888889	2.53105793
+american poets	maiden lane suite	7	0.38888889	2.66458932
+american poets	new	7	0.38888889	1.89297053
+american poets	new york	7	0.38888889	2.29372974
+american poets	newsletter	9	0.50000000	2.54504417
+american poets	org	2	0.11111111	2.73869729
+american poets	poets	5	0.27777778	0.81276561
+american poets	poets org	2	0.11111111	3.22420511
+american poets	poets prize	3	0.16666667	3.07005443
+american poets	poets prize academy	3	0.16666667	3.22420511
+american poets	prize	6	0.33333333	2.24337586
+american poets	prize academy	5	0.27777778	3.22420511
+american poets	suite	7	0.38888889	2.30791438
+american poets	york	7	0.38888889	2.19970079
+american poets educator	newsletter	9	0.50000000	4.52986974
+american poets prize	poets	3	0.16666667	2.61218795
+amiri	baraka	2	0.11111111	8.79254961
+ange	mlinko	2	0.11111111	8.79254961
+angeles	california	2	0.11111111	5.20903068
+angeles	california los	2	0.11111111	6.30764296
+angeles	los	4	0.22222222	5.98918923
+angeles	poetry	2	0.11111111	1.41541590
+angeles	university	2	0.11111111	2.50655152
+ann	canadian	2	0.11111111	2.99345696
+ann	canadian emigrant	2	0.11111111	3.14006043
+ann	canadian emigrant eric	2	0.11111111	3.25128607
+ann	emigrant	2	0.11111111	3.14006043
+ann	emigrant eric	2	0.11111111	3.25128607
+ann	emigrant eric trethewey	2	0.11111111	3.31191069
+ann	eric	2	0.11111111	3.25128607
+ann	eric trethewey	2	0.11111111	3.31191069
+ann	gwendolyn	2	0.11111111	3.41035076
+ann	social	2	0.11111111	3.11408495
+ann	social worker	2	0.11111111	3.37644921
+ann	social worker gwendolyn	2	0.11111111	3.51955006
+ann	trethewey	2	0.11111111	2.90644558
+ann	worker	2	0.11111111	3.37644921
+ann	worker gwendolyn	2	0.11111111	3.51955006
+anything	poem	2	0.11111111	4.86072398
+app	mobile	8	0.44444444	5.61449578
+app	poetry	8	0.44444444	2.10856308
+app	poetry mobile	8	0.44444444	6.30764296
+archive	magazine	8	0.44444444	3.92742190
+archive	poetry	9	0.50000000	2.18552412
+archive	poetry magazine	8	0.44444444	4.06959639
+arizona	university	2	0.11111111	4.29831099
+art	make	2	0.11111111	6.92074744
+arthur	hinners	2	0.11111111	3.74912450
+arthur	hinners louise	2	0.11111111	4.10579944
+arthur	hinners louise hinners	2	0.11111111	4.66541523
+arthur	hinners sipfle	2	0.11111111	4.44227168
+arthur	hinners sipfle prize	2	0.11111111	4.66541523
+arthur	louise	2	0.11111111	4.10579944
+arthur	louise hinners	2	0.11111111	4.44227168
+arthur	louise hinners sipfle	2	0.11111111	4.95309730
+arthur	prize	3	0.16666667	2.99143880
+arthur	prize academy	2	0.11111111	3.74912450
+arthur	rense	2	0.11111111	5.35856241
+arthur	rense prize	2	0.11111111	6.05170959
+arthur	sipfle	2	0.11111111	4.10579944
+arthur	sipfle prize	2	0.11111111	4.25995012
+arthur rense	prize	2	0.11111111	5.32681371
+articles	home	3	0.16666667	4.54405437
+arts	black	3	0.16666667	5.28599172
+arts	movement	2	0.11111111	6.77764659
+arts movement	black	2	0.11111111	5.79681734
+asked	darnielle	2	0.11111111	3.43360763
+asked	episode	2	0.11111111	3.43360763
+asked	holbert	2	0.11111111	3.37644921
+asked	jackson	2	0.11111111	3.96423588
+asked	jackson holbert	2	0.11111111	4.18737943
+asked	john	2	0.11111111	3.49423225
+asked	john darnielle	2	0.11111111	3.49423225
+asked	learned	2	0.11111111	3.96423588
+asked	poet	2	0.11111111	2.06212835
+asked	poet jackson	2	0.11111111	4.18737943
+asked	poet jackson holbert	2	0.11111111	4.47506150
+asked	speak	3	0.16666667	3.93144605
+audio	day	3	0.16666667	4.13858926
+audio	poem	3	0.16666667	3.25128607
+audio	poems	9	0.50000000	4.52052387
+audio poem	day	3	0.16666667	5.74802718
+austin	texas	2	0.11111111	7.00079014
+austin	university	2	0.11111111	3.60516381
+author	books	2	0.11111111	3.20249590
+author	chapbooks	2	0.11111111	5.34256207
+author	collections	3	0.16666667	4.59534767
+author	four	2	0.11111111	5.34256207
+author	poetry	4	0.22222222	1.54894729
+author	poetry collections	2	0.11111111	6.44117436
+author	press	2	0.11111111	3.26312053
+author	two	2	0.11111111	5.34256207
+author	university	2	0.11111111	1.94693573
+award	book	3	0.16666667	3.90094814
+award	first	2	0.11111111	2.89470917
+award	first book	2	0.11111111	5.63554919
+award	james	7	0.38888889	4.44596513
+award	james laughlin	7	0.38888889	5.63554919
+award	laughlin	7	0.38888889	4.94240201
+award	poetry	2	0.11111111	0.05017495
+award	prize	2	0.11111111	2.16981329
+award	walt	5	0.27777778	4.53693690
+award	walt whitman	5	0.27777778	5.63554919
+award	whitman	5	0.27777778	4.94240201
+awards	foundation	5	0.27777778	4.64624531
+awards	grants	3	0.16666667	7.40625525
+babur	gardens	2	0.11111111	7.00079014
+babur	kabul	2	0.11111111	7.40625525
+babur kabul	gardens	2	0.11111111	7.69393733
+baby	self	2	0.11111111	6.26682097
+back	college	6	0.33333333	3.17396199
+back	college poetry	6	0.33333333	3.92117639
+back	college poetry prizes	6	0.33333333	4.32664150
+back	days	2	0.11111111	1.56980113
+back	early	2	0.11111111	2.12941692
+back	early days	2	0.11111111	2.12941692
+back	eight	2	0.11111111	2.12941692
+back	eight poets	2	0.11111111	2.31173847
+back	eight poets about	2	0.11111111	2.38073135
+back	issues	3	0.16666667	2.48081481
+back	little	2	0.11111111	5.01978868
+back	look	3	0.16666667	3.41035076
+back	pandemic	2	0.11111111	1.97526624
+back	pandemic eight	2	0.11111111	2.12941692
+back	pandemic eight poets	2	0.11111111	2.31173847
+back	poetry	6	0.33333333	0.53302672
+back	poetry prizes	6	0.33333333	3.63349431
+back	prizes	6	0.33333333	3.07387853
+back	rolled	2	0.11111111	5.01978868
+back	sunday	2	0.11111111	5.01978868
+back	university	6	0.33333333	1.62416234
+back	university college	6	0.33333333	3.63349431
+back	university college poetry	6	0.33333333	4.32664150
+back	way	3	0.16666667	5.01978868
+bang	hug	2	0.11111111	3.73312416
+bang	naomi	2	0.11111111	3.80211703
+bang	naomi shihab	2	0.11111111	3.95626771
+bang	naomi shihab nye	2	0.11111111	3.95626771
+bang	season	3	0.16666667	5.59387650
+bang	shihab	2	0.11111111	3.87622500
+bang	shihab nye	2	0.11111111	3.87622500
+bang	smile	2	0.11111111	4.13858926
+bang	whisper	2	0.11111111	4.83173644
+bang	wraps	2	0.11111111	5.05488000
+beachy	dan	2	0.11111111	7.00079014
+beachy	quick	2	0.11111111	7.00079014
+beachy quick	dan	2	0.11111111	7.69393733
+become	member	7	0.38888889	7.28847222
+become	one	2	0.11111111	4.98588712
+before	house	2	0.11111111	5.61449578
+before	there	2	0.11111111	5.46034510
+belin	din	2	0.11111111	4.54405437
+belin	din poet	2	0.11111111	4.64941489
+belin	esther	2	0.11111111	4.90072932
+belin	poet	2	0.11111111	2.64194685
+belin	speaks	2	0.11111111	4.64941489
+belin	week	2	0.11111111	4.64941489
+belin	week esther	2	0.11111111	5.05488000
+belin speaks	din	2	0.11111111	4.69820505
+belin speaks	din poet	2	0.11111111	4.80356557
+belin speaks	esther	2	0.11111111	5.05488000
+belin speaks	poet	2	0.11111111	2.79609753
+belin speaks	week	2	0.11111111	4.80356557
+belin speaks	week esther	2	0.11111111	5.20903068
+bequest	make	7	0.38888889	6.92074744
+best	friend	2	0.11111111	8.79254961
+between	there	2	0.11111111	6.84663947
+biespiel	david	2	0.11111111	8.79254961
+biling	bilingual	3	0.16666667	5.45441037
+biling	bilingual press	2	0.11111111	5.82213515
+biling	bilingual press editorial	2	0.11111111	6.92074744
+biling	editorial	2	0.11111111	5.53445308
+biling	press	2	0.11111111	3.74269361
+biling	press editorial	2	0.11111111	6.22760026
+bilingual	editorial	2	0.11111111	5.53445308
+bilingual	editorial biling	2	0.11111111	5.82213515
+bilingual	press	2	0.11111111	3.74269361
+bilingual	press editorial	2	0.11111111	6.22760026
+bilingual	press editorial biling	2	0.11111111	6.92074744
+bilingual press	editorial	2	0.11111111	6.30764296
+bilingual press	editorial biling	2	0.11111111	6.59532504
+biographies	featured	5	0.27777778	6.26682097
+black	day	2	0.11111111	2.75229490
+black	february	2	0.11111111	3.71737580
+black	first	2	0.11111111	3.05597732
+black	girl	2	0.11111111	5.79681734
+black	history	4	0.22222222	4.18737943
+black	history month	4	0.22222222	5.39135223
+black	love	2	0.11111111	4.41052298
+black	month	4	0.22222222	3.51955006
+black	movement	2	0.11111111	4.69820505
+black	poetry	2	0.11111111	0.21144310
+black	self	2	0.11111111	3.27108870
+black	woman	3	0.16666667	4.69820505
+black arts	movement	2	0.11111111	7.69393733
+black history	february	2	0.11111111	5.61449578
+black history	month	4	0.22222222	5.41667004
+black history month	february	2	0.11111111	6.71310807
+black woman	poetry	2	0.11111111	3.20717537
+block	page	2	0.11111111	5.29604205
+block	page submenu	2	0.11111111	7.69393733
+block	submenu	2	0.11111111	7.00079014
+blog	harriet	5	0.27777778	7.40625525
+blogger	featured	6	0.33333333	6.26682097
+bodies	like	2	0.11111111	6.92074744
+book	first	3	0.16666667	4.31710853
+book	latest	3	0.16666667	5.55387116
+book	poetry	2	0.11111111	1.06710921
+book	review	3	0.16666667	6.65248345
+book	reviews	3	0.16666667	5.55387116
+book award	first	2	0.11111111	6.05170959
+book reviews	latest	3	0.16666667	7.28847222
+books	city	2	0.11111111	3.84912307
+books	harriet	3	0.16666667	4.57304191
+books	library	7	0.38888889	3.76211169
+books	library texts	7	0.38888889	4.45525887
+books	more	7	0.38888889	2.97799273
+books	new	2	0.11111111	1.58357925
+books	new york	2	0.11111111	1.98433847
+books	noted	7	0.38888889	5.55387116
+books	poetry	3	0.16666667	0.37396203
+books	texts	7	0.38888889	4.16757680
+books	york	2	0.11111111	1.89030952
+books more	library	7	0.38888889	4.64941489
+books more	library texts	7	0.38888889	5.34256207
+books more	texts	7	0.38888889	5.05488000
+born	daughter	2	0.11111111	3.45983082
+born	gulfport	2	0.11111111	3.86529593
+born	gulfport mississippi	2	0.11111111	3.71114525
+born	mississippi	2	0.11111111	3.64215238
+born	natasha	2	0.11111111	4.55844311
+born	natasha trethewey	2	0.11111111	4.74076467
+born	poet	3	0.16666667	2.55097507
+born	poet professor	2	0.11111111	3.35447031
+born	professor	2	0.11111111	3.30568014
+born	raised	2	0.11111111	6.35020258
+born	trethewey	2	0.11111111	3.17214875
+brenda	coultas	3	0.16666667	8.38708451
+brings	conversation	2	0.11111111	3.66265090
+brings	fistful	2	0.11111111	3.58854293
+brings	hug	2	0.11111111	3.51955006
+brings	legendary	2	0.11111111	3.74269361
+brings	legendary poet	2	0.11111111	3.82970498
+brings	naomi	2	0.11111111	3.58854293
+brings	naomi shihab	2	0.11111111	3.74269361
+brings	naomi shihab nye	2	0.11111111	3.74269361
+brings	nye	2	0.11111111	3.58854293
+brings	poet	2	0.11111111	2.02290764
+brings	shihab	2	0.11111111	3.66265090
+brings	shihab nye	2	0.11111111	3.66265090
+brings	sunshine	2	0.11111111	3.82970498
+brooks	gwendolyn	3	0.16666667	4.65206390
+brooks	hannah	2	0.11111111	5.82213515
+brooks	motl	2	0.11111111	5.82213515
+brooks	name	2	0.11111111	6.92074744
+brooks	poetry	2	0.11111111	1.33537319
+brooks motl	hannah	2	0.11111111	7.69393733
+browse	guides	4	0.22222222	3.62776364
+browse	issues	8	0.44444444	4.01552917
+browse	more	10	0.55555556	3.35447031
+browse	more issues	8	0.44444444	5.57367379
+browse	poem	4	0.22222222	2.33499534
+browse	poem guides	4	0.22222222	4.47506150
+browse all	guides	4	0.22222222	5.05488000
+browse all	poem	4	0.22222222	3.76211169
+browse all	poem guides	4	0.22222222	5.90217786
+browse all poem	guides	4	0.22222222	6.15349228
+browse more	issues	8	0.44444444	5.84811064
+california	college	2	0.11111111	4.05635117
+california	irvine	2	0.11111111	6.30764296
+california	los	2	0.11111111	5.29604205
+california	los angeles	2	0.11111111	5.74802718
+california	university	2	0.11111111	2.50655152
+california irvine	university	2	0.11111111	4.29831099
+california los	university	2	0.11111111	3.60516381
+california los angeles	university	2	0.11111111	4.29831099
+calls	days	2	0.11111111	2.34682979
+calls	early days	2	0.11111111	2.90644558
+calls	egg	2	0.11111111	2.85237836
+calls	egg shortage	2	0.11111111	2.90644558
+calls	eight	2	0.11111111	2.90644558
+calls	eight poets	2	0.11111111	3.08876714
+calls	eight poets about	2	0.11111111	3.15776001
+calls	pandemic	2	0.11111111	2.75229490
+calls	pandemic eight	2	0.11111111	2.90644558
+calls	pandemic eight poets	2	0.11111111	3.08876714
+calls	poets	2	0.11111111	1.08279275
+calls	poets about	2	0.11111111	3.15776001
+calls	poets about zoom	2	0.11111111	3.23186798
+calls	shortage	2	0.11111111	2.85237836
+calls	stranded	2	0.11111111	3.23186798
+calls	stranded abroad	2	0.11111111	3.31191069
+calls	zoom	2	0.11111111	2.85237836
+canadian	daughter	2	0.11111111	2.81113540
+canadian	emigrant	2	0.11111111	2.75706818
+canadian	emigrant eric	2	0.11111111	2.86829382
+canadian	emigrant eric trethewey	2	0.11111111	2.92891844
+canadian	eric	2	0.11111111	2.86829382
+canadian	eric trethewey	2	0.11111111	2.92891844
+canadian	gulfport	2	0.11111111	3.21660051
+canadian	gulfport mississippi	2	0.11111111	3.06244983
+canadian	gwendolyn	2	0.11111111	3.02735851
+canadian	gwendolyn ann	2	0.11111111	3.21660051
+canadian	mississippi	2	0.11111111	2.99345696
+canadian	poet	2	0.11111111	1.49681454
+canadian	poet professor	2	0.11111111	2.70577489
+canadian	professor	2	0.11111111	2.65698472
+canadian	social	2	0.11111111	2.73109270
+canadian	social worker	2	0.11111111	2.99345696
+canadian	social worker gwendolyn	2	0.11111111	3.13655780
+canadian	trethewey	2	0.11111111	2.52345333
+canadian	worker	2	0.11111111	2.99345696
+canadian	worker gwendolyn	2	0.11111111	3.13655780
+canadian	worker gwendolyn ann	2	0.11111111	3.21660051
+canadian emigrant	daughter	2	0.11111111	2.95773888
+canadian emigrant	eric	2	0.11111111	3.01489729
+canadian emigrant	eric trethewey	2	0.11111111	3.07552191
+canadian emigrant	gulfport	2	0.11111111	3.36320399
+canadian emigrant	gulfport mississippi	2	0.11111111	3.20905331
+canadian emigrant	gwendolyn	2	0.11111111	3.17396199
+canadian emigrant	gwendolyn ann	2	0.11111111	3.36320399
+canadian emigrant	mississippi	2	0.11111111	3.14006043
+canadian emigrant	poet	2	0.11111111	1.64341802
+canadian emigrant	poet professor	2	0.11111111	2.85237836
+canadian emigrant	professor	2	0.11111111	2.80358820
+canadian emigrant	social	2	0.11111111	2.87769617
+canadian emigrant	social worker	2	0.11111111	3.14006043
+canadian emigrant	social worker gwendolyn	2	0.11111111	3.28316128
+canadian emigrant	trethewey	2	0.11111111	2.67005680
+canadian emigrant	worker	2	0.11111111	3.14006043
+canadian emigrant	worker gwendolyn	2	0.11111111	3.28316128
+canadian emigrant	worker gwendolyn ann	2	0.11111111	3.36320399
+canadian emigrant eric	daughter	2	0.11111111	3.06896451
+canadian emigrant eric	gulfport	2	0.11111111	3.47442962
+canadian emigrant eric	gulfport mississippi	2	0.11111111	3.32027894
+canadian emigrant eric	gwendolyn	2	0.11111111	3.28518762
+canadian emigrant eric	gwendolyn ann	2	0.11111111	3.47442962
+canadian emigrant eric	mississippi	2	0.11111111	3.25128607
+canadian emigrant eric	poet	2	0.11111111	1.75464365
+canadian emigrant eric	poet professor	2	0.11111111	2.96360400
+canadian emigrant eric	professor	2	0.11111111	2.91481383
+canadian emigrant eric	social	2	0.11111111	2.98892180
+canadian emigrant eric	social worker	2	0.11111111	3.25128607
+canadian emigrant eric	social worker gwendolyn	2	0.11111111	3.39438691
+canadian emigrant eric	trethewey	2	0.11111111	2.78128244
+canadian emigrant eric	worker	2	0.11111111	3.25128607
+canadian emigrant eric	worker gwendolyn	2	0.11111111	3.39438691
+canadian emigrant eric	worker gwendolyn ann	2	0.11111111	3.47442962
+canyon	copper	2	0.11111111	7.00079014
+canyon	press	2	0.11111111	4.92134860
+canyon press	copper	2	0.11111111	7.69393733
+carbondale	illinois	2	0.11111111	5.90217786
+carbondale	illinois university	2	0.11111111	6.30764296
+carbondale	southern	2	0.11111111	5.61449578
+carbondale	southern illinois	2	0.11111111	6.30764296
+carbondale	southern illinois university	2	0.11111111	7.00079014
+carbondale	university	2	0.11111111	2.50655152
+career	poetry	2	0.11111111	3.20717537
+carolina	north	2	0.11111111	7.00079014
+carolina	university	2	0.11111111	3.60516381
+celebrate	celebrates	2	0.11111111	3.64505514
+celebrate	celebrates self	2	0.11111111	3.93273721
+celebrate	celebrates self discovery	2	0.11111111	4.11505877
+celebrate	clifton	3	0.16666667	3.73206651
+celebrate	clifton celebrates	2	0.11111111	3.93273721
+celebrate	clifton celebrates self	2	0.11111111	4.33820232
+celebrate	clifton won	2	0.11111111	5.03134950
+celebrate	discovery	2	0.11111111	3.32660141
+celebrate	lucille	3	0.16666667	3.49090446
+celebrate	lucille clifton	3	0.16666667	3.87866999
+celebrate	lucille clifton celebrates	2	0.11111111	4.11505877
+celebrate	lucille clifton won	2	0.11111111	5.72449668
+celebrate	poets	2	0.11111111	1.01047209
+celebrate	self	2	0.11111111	3.19876803
+celebrate	self discovery	2	0.11111111	3.64505514
+celebrate	ways	7	0.38888889	5.72449668
+celebrate	won	3	0.16666667	3.42191159
+celebrates	clifton	2	0.11111111	4.31521280
+celebrates	discovery	2	0.11111111	4.31521280
+celebrates	lucille	2	0.11111111	4.07405074
+celebrates	lucille clifton	2	0.11111111	4.46181627
+celebrates	self	2	0.11111111	4.18737943
+celebrates	self discovery	2	0.11111111	4.63366653
+celebrates	won	2	0.11111111	4.00505787
+celebrates self	clifton	2	0.11111111	4.60289487
+celebrates self	discovery	2	0.11111111	4.60289487
+celebrates self	lucille	2	0.11111111	4.36173282
+celebrates self	lucille clifton	2	0.11111111	4.74949835
+celebrates self	won	2	0.11111111	4.29273994
+celebrates self discovery	clifton	2	0.11111111	4.78521643
+celebrates self discovery	lucille	2	0.11111111	4.54405437
+celebrates self discovery	lucille clifton	2	0.11111111	4.93181990
+celebrates self discovery	won	2	0.11111111	4.47506150
+center	press	5	0.27777778	5.61449578
+centercreditsprivacy	contactabout	2	0.11111111	5.20903068
+centercreditsprivacy	contactabout usfor	2	0.11111111	5.90217786
+centercreditsprivacy	contactabout usfor advertiserspress	2	0.11111111	7.00079014
+centercreditsprivacy	usfor	2	0.11111111	5.61449578
+centercreditsprivacy	usfor advertiserspress	2	0.11111111	6.30764296
+chapbooks	poetry	2	0.11111111	2.10856308
+chapbooks	press	2	0.11111111	4.51588350
+chicago	dream	2	0.11111111	8.79254961
+children	foundation	8	0.44444444	3.82839465
+children	poems	5	0.27777778	3.27349158
+children	poetry	8	0.44444444	1.91932108
+children	poetry foundation	8	0.44444444	4.08696864
+city	new	3	0.16666667	3.52297472
+city	new york	2	0.11111111	3.51826883
+city	press	2	0.11111111	3.90974769
+city	york	2	0.11111111	3.42423988
+civil	poetry	2	0.11111111	3.20717537
+claire	schwartz	2	0.11111111	8.79254961
+clifton	discovery	2	0.11111111	3.99675907
+clifton	lucille	3	0.16666667	4.16106212
+clifton	self	3	0.16666667	4.27439081
+clifton	self discovery	2	0.11111111	4.31521280
+clifton	won	3	0.16666667	4.09206925
+clifton celebrates	discovery	2	0.11111111	4.60289487
+clifton celebrates	lucille	2	0.11111111	4.36173282
+clifton celebrates	self	2	0.11111111	4.47506150
+clifton celebrates	self discovery	2	0.11111111	4.92134860
+clifton celebrates	won	2	0.11111111	4.29273994
+clifton celebrates self	discovery	2	0.11111111	5.00835998
+clifton celebrates self	lucille	2	0.11111111	4.76719792
+clifton celebrates self	won	2	0.11111111	4.69820505
+clifton won	lucille	2	0.11111111	5.46034510
+cold	garden	2	0.11111111	5.23720155
+cold	garden surrounded	2	0.11111111	5.46034510
+cold	marble	2	0.11111111	4.90072932
+cold	surrounded	2	0.11111111	5.05488000
+cold	walled	2	0.11111111	5.05488000
+cold	walled garden	2	0.11111111	5.46034510
+cold	walled garden surrounded	2	0.11111111	5.74802718
+cold marble	garden	2	0.11111111	5.39135223
+cold marble	garden surrounded	2	0.11111111	5.61449578
+cold marble	surrounded	2	0.11111111	5.20903068
+cold marble	walled	2	0.11111111	5.20903068
+cold marble	walled garden	2	0.11111111	5.61449578
+cold marble	walled garden surrounded	2	0.11111111	5.90217786
+collections	more	2	0.11111111	2.71261642
+collections	numerous	2	0.11111111	5.44264553
+collections	poetry	4	0.22222222	1.64903075
+collections	press	2	0.11111111	3.36320399
+collections	published	2	0.11111111	4.83650972
+collections	published numerous	2	0.11111111	5.84811064
+collections	university	2	0.11111111	2.04701919
+college	graduate	2	0.11111111	5.15496345
+college	poetry	7	0.38888889	1.51549936
+college	poetry prizes	6	0.33333333	4.46181627
+college	prizes	6	0.33333333	3.90220049
+college	school	2	0.11111111	4.74949835
+college	university	7	0.38888889	2.60663498
+college poetry	prizes	6	0.33333333	4.64941489
+college poetry	university	6	0.33333333	3.19969870
+college poetry prizes	university	6	0.33333333	3.60516381
+community	workshops	2	0.11111111	8.79254961
+connection	joy	2	0.11111111	5.10367016
+connection	masked	2	0.11111111	4.69820505
+connection	masked world	2	0.11111111	4.76719792
+connection	world	2	0.11111111	4.57304191
+contactabout	usfor	2	0.11111111	5.61449578
+contactabout	usfor advertiserspress	2	0.11111111	6.30764296
+contactabout	usfor advertiserspress centercreditsprivacy	2	0.11111111	7.00079014
+contemporary	poetry	2	0.11111111	2.10856308
+content	main	2	0.11111111	6.30764296
+content	skip	10	0.55555556	6.66431791
+continue	poetry	2	0.11111111	3.20717537
+conversation	darnielle	2	0.11111111	3.39438691
+conversation	fistful	2	0.11111111	3.58854293
+conversation	holbert	2	0.11111111	3.33722850
+conversation	jackson	2	0.11111111	3.92501516
+conversation	jackson holbert	2	0.11111111	4.14815872
+conversation	john	2	0.11111111	3.45501153
+conversation	john darnielle	2	0.11111111	3.45501153
+conversation	legendary poet	2	0.11111111	3.82970498
+conversation	legendary poet brings	2	0.11111111	3.92501516
+conversation	poet	2	0.11111111	2.02290764
+conversation	poet brings	2	0.11111111	3.82970498
+conversation	sunshine	2	0.11111111	3.82970498
+copper	press	2	0.11111111	4.51588350
+copper canyon	press	2	0.11111111	5.61449578
+creative	mind	7	0.38888889	5.90217786
+creative	poetry	7	0.38888889	2.26271376
+creative	university	2	0.11111111	2.10108641
+creative	writing	2	0.11111111	4.58042202
+creative mind	poetry	7	0.38888889	3.20717537
+creative writing	university	2	0.11111111	4.29831099
+current	issue	9	0.50000000	6.01996089
+dan	quick	2	0.11111111	6.59532504
+dan beachy	quick	2	0.11111111	7.69393733
+darnielle	episode	2	0.11111111	3.12612293
+darnielle	holbert	2	0.11111111	3.06896451
+darnielle	holbert asked	2	0.11111111	3.76211169
+darnielle	jackson	2	0.11111111	3.65675118
+darnielle	jackson holbert	2	0.11111111	3.87989473
+darnielle	jackson holbert asked	2	0.11111111	4.01342612
+darnielle	john	2	0.11111111	3.18674755
+darnielle	made	2	0.11111111	3.60796101
+darnielle	much	2	0.11111111	3.87989473
+darnielle	much sense	2	0.11111111	3.87989473
+darnielle	poet	2	0.11111111	1.75464365
+darnielle	poet jackson	2	0.11111111	3.87989473
+darnielle	poet jackson holbert	2	0.11111111	4.16757680
+darnielle	sense	2	0.11111111	3.87989473
+darnielle	speak	2	0.11111111	3.21849625
+daughter	emigrant	2	0.11111111	2.95773888
+daughter	emigrant eric	2	0.11111111	3.06896451
+daughter	emigrant eric trethewey	2	0.11111111	3.12958913
+daughter	eric	2	0.11111111	3.06896451
+daughter	eric trethewey	2	0.11111111	3.12958913
+daughter	gulfport	2	0.11111111	3.41727121
+daughter	gulfport mississippi	2	0.11111111	3.26312053
+daughter	mississippi	2	0.11111111	3.19412766
+daughter	natasha	2	0.11111111	4.11041839
+daughter	natasha trethewey	2	0.11111111	4.29273994
+daughter	poet	2	0.11111111	1.69748524
+daughter	poet professor	2	0.11111111	2.90644558
+daughter	professor	2	0.11111111	2.85765542
+daughter	trethewey	2	0.11111111	2.72412403
+day	every	2	0.11111111	5.05488000
+day	late	2	0.11111111	2.97543845
+day	late laura	2	0.11111111	3.18307782
+day	late laura hershey	2	0.11111111	3.44544208
+day	meg	2	0.11111111	4.64941489
+day	poem	18	1.00000000	4.01342612
+day	poetry	2	0.11111111	0.16265293
+day	valentine	2	0.11111111	5.74802718
+days	early	2	0.11111111	2.45219031
+days	eight	2	0.11111111	2.45219031
+days	eight poets	2	0.11111111	2.63451187
+days	eight poets about	2	0.11111111	2.70350474
+days	fire	4	0.22222222	3.55080260
+days	long	4	0.22222222	3.47075989
+days	long nights	4	0.22222222	3.73312416
+days	look	2	0.11111111	3.32765905
+days	look back	2	0.11111111	3.14533749
+days	nights	4	0.22222222	3.55080260
+days	pandemic	2	0.11111111	2.29803963
+days	pandemic eight	2	0.11111111	2.45219031
+days	pandemic eight poets	2	0.11111111	2.63451187
+days	perfect	4	0.22222222	3.55080260
+days	poets	2	0.11111111	0.62853748
+days	poets about	2	0.11111111	2.70350474
+days	poets about zoom	2	0.11111111	2.77761271
+days	snowy	4	0.22222222	3.55080260
+days	zoom	2	0.11111111	2.39812309
+days	zoom calls	2	0.11111111	2.45219031
+dear	poet	7	0.38888889	3.48924471
+dear	poet project	7	0.38888889	6.44117436
+dear	project	7	0.38888889	4.45525887
+dear poet	project	7	0.38888889	5.55387116
+december	issue	2	0.11111111	6.01996089
+deep	well	2	0.11111111	8.79254961
+didn	see	2	0.11111111	6.59532504
+din	esther	2	0.11111111	4.54405437
+din	esther belin	2	0.11111111	4.88052661
+din	esther belin speaks	2	0.11111111	5.10367016
+din	poet	2	0.11111111	2.28527190
+din	speaks	2	0.11111111	4.29273994
+din	week	2	0.11111111	4.29273994
+din	week esther	2	0.11111111	4.69820505
+din	week esther belin	2	0.11111111	5.10367016
+din poet	esther	2	0.11111111	4.64941489
+din poet	esther belin	2	0.11111111	4.98588712
+din poet	esther belin speaks	2	0.11111111	5.20903068
+din poet	speaks	2	0.11111111	4.39810046
+din poet	week	2	0.11111111	4.39810046
+din poet	week esther	2	0.11111111	4.80356557
+din poet	week esther belin	2	0.11111111	5.20903068
+discovery	lucille	2	0.11111111	3.75559701
+discovery	lucille clifton	2	0.11111111	4.14336254
+discovery	lucille clifton celebrates	2	0.11111111	4.78521643
+discovery	self	2	0.11111111	3.86892570
+discovery	won	2	0.11111111	3.68660414
+discuss	editors	2	0.11111111	4.73210660
+discuss	poem	2	0.11111111	4.16757680
+dissect	fetal	2	0.11111111	6.30764296
+dissect	fetal pigs	2	0.11111111	6.71310807
+dissect	learning	2	0.11111111	5.61449578
+dissect	pigs	2	0.11111111	6.01996089
+dissect fetal	learning	2	0.11111111	6.30764296
+dissect fetal	pigs	2	0.11111111	6.71310807
+dissect fetal pigs	learning	2	0.11111111	7.00079014
+donate	now	7	0.38888889	6.77764659
+door	open	2	0.11111111	8.79254961
+downangle	downarrowrightbarscalendarcaret	8	0.44444444	2.90644558
+downangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.15776001
+downangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.31191069
+downangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	2.80108507
+downangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.90644558
+downangle	leftanglerightarrow	8	0.44444444	2.90644558
+downangle	leftanglerightarrow downarrowrightbarscalendarcaret	8	0.44444444	3.31191069
+downangle	leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.71737580
+downangle	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.61876351
+downangle leftanglerightarrow	downarrowrightbarscalendarcaret	8	0.44444444	3.26312053
+downangle leftanglerightarrow	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.51443495
+downangle leftanglerightarrow	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.66858563
+downangle leftanglerightarrow	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.15776001
+downangle leftanglerightarrow	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.26312053
+downangle leftanglerightarrow	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.97543845
+downangle leftanglerightarrow downarrowrightbarscalendarcaret	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	3.71737580
+downangle leftanglerightarrow downarrowrightbarscalendarcaret	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.82273631
+downangle leftanglerightarrow downarrowrightbarscalendarcaret	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.53505424
+downarrowrightbarscalendarcaret	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	8	0.44444444	2.90644558
+downarrowrightbarscalendarcaret	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.01180610
+downarrowrightbarscalendarcaret	leftanglerightarrow	8	0.44444444	3.01180610
+downarrowrightbarscalendarcaret	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.72412403
+downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	leftanglerightarrow	8	0.44444444	3.26312053
+downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.97543845
+downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	leftanglerightarrow	8	0.44444444	3.41727121
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	leftanglerightarrow	8	0.44444444	2.90644558
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	leftanglerightarrow downarrowrightbarscalendarcaret	8	0.44444444	3.31191069
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.61876351
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	leftanglerightarrow	8	0.44444444	3.01180610
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	leftanglerightarrow downarrowrightbarscalendarcaret	8	0.44444444	3.41727121
+duke	university	2	0.11111111	4.29831099
+each	other	3	0.16666667	7.87625888
+early	eight	2	0.11111111	3.01180610
+early	eight poets	2	0.11111111	3.19412766
+early	eight poets about	2	0.11111111	3.26312053
+early	look	2	0.11111111	3.88727484
+early	look back	2	0.11111111	3.70495328
+early	pandemic	2	0.11111111	2.85765542
+early	pandemic eight	2	0.11111111	3.01180610
+early	pandemic eight poets	2	0.11111111	3.19412766
+early	poets	2	0.11111111	1.18815327
+early	poets about	2	0.11111111	3.26312053
+early	poets about zoom	2	0.11111111	3.33722850
+early	zoom	2	0.11111111	2.95773888
+early	zoom calls	2	0.11111111	3.01180610
+early days	eight	2	0.11111111	3.01180610
+early days	eight poets	2	0.11111111	3.19412766
+early days	eight poets about	2	0.11111111	3.26312053
+early days	look	2	0.11111111	3.88727484
+early days	look back	2	0.11111111	3.70495328
+early days	pandemic	2	0.11111111	2.85765542
+early days	pandemic eight	2	0.11111111	3.01180610
+early days	pandemic eight poets	2	0.11111111	3.19412766
+early days	poets	2	0.11111111	1.18815327
+early days	poets about	2	0.11111111	3.26312053
+early days	poets about zoom	2	0.11111111	3.33722850
+early days	zoom	2	0.11111111	2.95773888
+early days	zoom calls	2	0.11111111	3.01180610
+editor	guest	2	0.11111111	8.09940243
+editor	note	2	0.11111111	8.09940243
+editorial	press	2	0.11111111	4.22820142
+editorial biling	press	2	0.11111111	4.51588350
+editors	letters	9	0.50000000	3.63349431
+editors	magazine	9	0.50000000	3.20363775
+editors	poem	2	0.11111111	1.49342815
+editors	poetry	9	0.50000000	1.34395694
+editors	poetry magazine	9	0.50000000	3.34581224
+editors	submit	9	0.50000000	4.03895942
+editors	submit poetry	9	0.50000000	3.81581587
+editors discuss	poem	2	0.11111111	4.86072398
+educator	newsletter	9	0.50000000	3.61357901
+educator	poets	9	0.50000000	2.46908711
+educator newsletter	poets	9	0.50000000	2.69223066
+egg	eight	2	0.11111111	2.95773888
+egg	eight poets	2	0.11111111	3.14006043
+egg	eight poets about	2	0.11111111	3.20905331
+egg	pandemic	2	0.11111111	2.80358820
+egg	pandemic eight	2	0.11111111	2.95773888
+egg	pandemic eight poets	2	0.11111111	3.14006043
+egg	poets	2	0.11111111	1.13408604
+egg	poets about	2	0.11111111	3.20905331
+egg	poets about zoom	2	0.11111111	3.28316128
+egg	shortage	2	0.11111111	2.90367166
+egg	stranded	2	0.11111111	3.28316128
+egg	stranded abroad	2	0.11111111	3.36320399
+egg	zoom	2	0.11111111	2.90367166
+egg	zoom calls	2	0.11111111	2.95773888
+egg shortage	eight	2	0.11111111	3.01180610
+egg shortage	eight poets	2	0.11111111	3.19412766
+egg shortage	eight poets about	2	0.11111111	3.26312053
+egg shortage	pandemic	2	0.11111111	2.85765542
+egg shortage	pandemic eight	2	0.11111111	3.01180610
+egg shortage	pandemic eight poets	2	0.11111111	3.19412766
+egg shortage	poets	2	0.11111111	1.18815327
+egg shortage	poets about	2	0.11111111	3.26312053
+egg shortage	poets about zoom	2	0.11111111	3.33722850
+egg shortage	stranded	2	0.11111111	3.33722850
+egg shortage	stranded abroad	2	0.11111111	3.41727121
+egg shortage	zoom	2	0.11111111	2.95773888
+egg shortage	zoom calls	2	0.11111111	3.01180610
+eight	look back	2	0.11111111	3.70495328
+eight	pandemic	2	0.11111111	2.85765542
+eight	poets	2	0.11111111	1.18815327
+eight	poets about	2	0.11111111	3.26312053
+eight	poets about zoom	2	0.11111111	3.33722850
+eight	shortage	2	0.11111111	2.95773888
+eight	zoom	2	0.11111111	2.95773888
+eight	zoom calls	2	0.11111111	3.01180610
+eight poets	look back	2	0.11111111	3.88727484
+eight poets	pandemic	2	0.11111111	3.03997698
+eight poets	shortage	2	0.11111111	3.14006043
+eight poets	zoom	2	0.11111111	3.14006043
+eight poets	zoom calls	2	0.11111111	3.19412766
+eight poets about	look back	2	0.11111111	3.95626771
+eight poets about	pandemic	2	0.11111111	3.10896985
+eight poets about	shortage	2	0.11111111	3.20905331
+eight poets about	stranded	2	0.11111111	3.58854293
+eight poets about	stranded abroad	2	0.11111111	3.66858563
+eight poets about	zoom	2	0.11111111	3.20905331
+eight poets about	zoom calls	2	0.11111111	3.26312053
+ekiss	robin	3	0.16666667	8.38708451
+emigrant	eric	2	0.11111111	3.01489729
+emigrant	eric trethewey	2	0.11111111	3.07552191
+emigrant	gulfport mississippi	2	0.11111111	3.20905331
+emigrant	gwendolyn	2	0.11111111	3.17396199
+emigrant	gwendolyn ann	2	0.11111111	3.36320399
+emigrant	mississippi	2	0.11111111	3.14006043
+emigrant	poet	2	0.11111111	1.64341802
+emigrant	poet professor	2	0.11111111	2.85237836
+emigrant	professor	2	0.11111111	2.80358820
+emigrant	social	2	0.11111111	2.87769617
+emigrant	social worker	2	0.11111111	3.14006043
+emigrant	social worker gwendolyn	2	0.11111111	3.28316128
+emigrant	trethewey	2	0.11111111	2.67005680
+emigrant	worker	2	0.11111111	3.14006043
+emigrant	worker gwendolyn	2	0.11111111	3.28316128
+emigrant	worker gwendolyn ann	2	0.11111111	3.36320399
+emigrant eric	gulfport mississippi	2	0.11111111	3.32027894
+emigrant eric	gwendolyn	2	0.11111111	3.28518762
+emigrant eric	gwendolyn ann	2	0.11111111	3.47442962
+emigrant eric	mississippi	2	0.11111111	3.25128607
+emigrant eric	poet	2	0.11111111	1.75464365
+emigrant eric	poet professor	2	0.11111111	2.96360400
+emigrant eric	professor	2	0.11111111	2.91481383
+emigrant eric	social	2	0.11111111	2.98892180
+emigrant eric	social worker	2	0.11111111	3.25128607
+emigrant eric	social worker gwendolyn	2	0.11111111	3.39438691
+emigrant eric	trethewey	2	0.11111111	2.78128244
+emigrant eric	worker	2	0.11111111	3.25128607
+emigrant eric	worker gwendolyn	2	0.11111111	3.39438691
+emigrant eric	worker gwendolyn ann	2	0.11111111	3.47442962
+emigrant eric trethewey	gulfport mississippi	2	0.11111111	3.38090356
+emigrant eric trethewey	gwendolyn	2	0.11111111	3.34581224
+emigrant eric trethewey	gwendolyn ann	2	0.11111111	3.53505424
+emigrant eric trethewey	mississippi	2	0.11111111	3.31191069
+emigrant eric trethewey	poet	2	0.11111111	1.81526827
+emigrant eric trethewey	poet professor	2	0.11111111	3.02422862
+emigrant eric trethewey	professor	2	0.11111111	2.97543845
+emigrant eric trethewey	social	2	0.11111111	3.04954643
+emigrant eric trethewey	social worker	2	0.11111111	3.31191069
+emigrant eric trethewey	social worker gwendolyn	2	0.11111111	3.45501153
+emigrant eric trethewey	worker	2	0.11111111	3.31191069
+emigrant eric trethewey	worker gwendolyn	2	0.11111111	3.45501153
+emigrant eric trethewey	worker gwendolyn ann	2	0.11111111	3.53505424
+episode	holbert	2	0.11111111	3.06896451
+episode	holbert asked	2	0.11111111	3.76211169
+episode	jackson holbert asked	2	0.11111111	4.01342612
+episode	john	2	0.11111111	3.18674755
+episode	john darnielle	2	0.11111111	3.18674755
+episode	made	2	0.11111111	3.60796101
+episode	mini	2	0.11111111	5.26618909
+episode	much	2	0.11111111	3.87989473
+episode	much sense	2	0.11111111	3.87989473
+episode	play	8	0.44444444	5.95933627
+episode	sense	2	0.11111111	3.87989473
+episode	speak	2	0.11111111	3.21849625
+equality	justice	2	0.11111111	5.90217786
+equality	poetry	2	0.11111111	1.82088101
+equality	racial	2	0.11111111	6.30764296
+equality	racial justice	2	0.11111111	6.71310807
+eric	gwendolyn	2	0.11111111	3.28518762
+eric	gwendolyn ann	2	0.11111111	3.47442962
+eric	poet	2	0.11111111	1.75464365
+eric	poet professor	2	0.11111111	2.96360400
+eric	professor	2	0.11111111	2.91481383
+eric	social	2	0.11111111	2.98892180
+eric	social worker	2	0.11111111	3.25128607
+eric	social worker gwendolyn	2	0.11111111	3.39438691
+eric	trethewey	2	0.11111111	2.78128244
+eric	worker	2	0.11111111	3.25128607
+eric	worker gwendolyn	2	0.11111111	3.39438691
+eric	worker gwendolyn ann	2	0.11111111	3.47442962
+eric trethewey	gwendolyn	2	0.11111111	3.34581224
+eric trethewey	gwendolyn ann	2	0.11111111	3.53505424
+eric trethewey	poet	2	0.11111111	1.81526827
+eric trethewey	poet professor	2	0.11111111	3.02422862
+eric trethewey	professor	2	0.11111111	2.97543845
+eric trethewey	social	2	0.11111111	3.04954643
+eric trethewey	social worker	2	0.11111111	3.31191069
+eric trethewey	social worker gwendolyn	2	0.11111111	3.45501153
+eric trethewey	worker	2	0.11111111	3.31191069
+eric trethewey	worker gwendolyn	2	0.11111111	3.45501153
+eric trethewey	worker gwendolyn ann	2	0.11111111	3.53505424
+esther	poet	2	0.11111111	2.64194685
+esther	speaks	2	0.11111111	4.64941489
+esther	week	2	0.11111111	4.64941489
+esther belin	poet	2	0.11111111	2.97841908
+esther belin	speaks	2	0.11111111	4.98588712
+esther belin	week	2	0.11111111	4.98588712
+esther belin speaks	poet	2	0.11111111	3.20156263
+esther belin speaks	week	2	0.11111111	5.20903068
+events	past	3	0.16666667	6.30764296
+events	upcoming	3	0.16666667	7.00079014
+ever	one	2	0.11111111	6.48996452
+every	time	2	0.11111111	7.40625525
+facebook	find	8	0.44444444	5.79681734
+featured	podcasts	3	0.16666667	4.88052661
+featured	podcasts videos	3	0.16666667	6.26682097
+featured	poems	5	0.27777778	3.42191159
+featured	videos	3	0.16666667	4.88052661
+featured podcasts	videos	3	0.16666667	7.00079014
+featuring	filreis	5	0.27777778	6.48996452
+featuring	hosted	5	0.27777778	6.48996452
+february	history	2	0.11111111	4.41052298
+february	history month	2	0.11111111	5.61449578
+february	issue	2	0.11111111	3.94051935
+february	january	2	0.11111111	5.20903068
+february	month	2	0.11111111	3.74269361
+fellowship	winner	2	0.11111111	7.28847222
+festival	poetry	3	0.16666667	2.69634975
+festival	writing	2	0.11111111	5.86135586
+fetal	learning	2	0.11111111	5.90217786
+fetal	pigs	2	0.11111111	6.30764296
+fetal pigs	learning	2	0.11111111	6.30764296
+filreis	hosted	5	0.27777778	6.48996452
+find	instagram	8	0.44444444	5.79681734
+find	poems	8	0.44444444	3.42191159
+find	poets	8	0.44444444	2.46908711
+find	twitter	8	0.44444444	5.79681734
+finishing	institute	2	0.11111111	3.29948817
+finishing	institute university	2	0.11111111	3.41727121
+finishing	just	2	0.11111111	3.26312053
+finishing	just started	2	0.11111111	3.26312053
+finishing	just started working	2	0.11111111	3.33722850
+finishing	mfa	2	0.11111111	2.90644558
+finishing	naropa	2	0.11111111	3.09881748
+finishing	naropa institute	2	0.11111111	3.26312053
+finishing	naropa institute university	2	0.11111111	3.33722850
+finishing	poetry project	2	0.11111111	3.26312053
+finishing	project	2	0.11111111	2.66349940
+finishing	started	2	0.11111111	3.26312053
+finishing	started working	2	0.11111111	3.33722850
+finishing	started working after	2	0.11111111	3.41727121
+finishing	university	2	0.11111111	1.40793923
+finishing	working	2	0.11111111	3.19412766
+finishing	working after	2	0.11111111	3.26312053
+fire	long	4	0.22222222	4.43584079
+fire	long nights	4	0.22222222	4.69820505
+fire	nights	4	0.22222222	4.51588350
+fire	snowy	4	0.22222222	4.51588350
+fire	snowy days	4	0.22222222	4.69820505
+first	lewis	2	0.11111111	3.85448501
+first	memory	2	0.11111111	6.05170959
+first	met	2	0.11111111	4.66541523
+first	met lewis	2	0.11111111	4.95309730
+first	mini	2	0.11111111	5.35856241
+first	office	2	0.11111111	3.48676023
+first	other	2	0.11111111	5.13541886
+first	poet	2	0.11111111	1.84701697
+first	there	2	0.11111111	4.10579944
+first	through	2	0.11111111	5.13541886
+first	upstairs	2	0.11111111	3.74912450
+first met	lewis	2	0.11111111	5.49671275
+first met	office	2	0.11111111	5.12898797
+first met	upstairs	2	0.11111111	5.39135223
+first met lewis	office	2	0.11111111	5.53445308
+first met lewis	upstairs	2	0.11111111	5.79681734
+fistful	legendary	2	0.11111111	3.66858563
+fistful	legendary poet	2	0.11111111	3.75559701
+fistful	legendary poet brings	2	0.11111111	3.85090719
+fistful	naomi	2	0.11111111	3.51443495
+fistful	naomi shihab	2	0.11111111	3.66858563
+fistful	naomi shihab nye	2	0.11111111	3.66858563
+fistful	nye	2	0.11111111	3.51443495
+fistful	poet	2	0.11111111	1.94879967
+fistful	poet brings	2	0.11111111	3.75559701
+fistful	shihab	2	0.11111111	3.58854293
+fistful	shihab nye	2	0.11111111	3.58854293
+fistful	sunshine	2	0.11111111	3.75559701
+five	forty	2	0.11111111	8.79254961
+flame	keeper	2	0.11111111	5.61449578
+flame	keeper lewis	2	0.11111111	6.30764296
+flame	keeper lewis warsh	2	0.11111111	7.00079014
+flame	lewis	2	0.11111111	4.80356557
+flame	lewis warsh	2	0.11111111	5.90217786
+flame	warsh	2	0.11111111	5.20903068
+flame keeper	lewis	2	0.11111111	5.49671275
+flame keeper	lewis warsh	2	0.11111111	6.59532504
+flame keeper	warsh	2	0.11111111	5.90217786
+flame keeper lewis	warsh	2	0.11111111	7.00079014
+forms	more	2	0.11111111	4.96390822
+foundation	know	9	0.50000000	3.02301408
+foundation	know subscribe	9	0.50000000	3.17033879
+foundation	logo	8	0.44444444	4.01763665
+foundation	news	3	0.16666667	5.11624894
+foundation	newsletters	9	0.50000000	3.17033879
+foundation	poetry	10	0.55555556	1.14031261
+foundation	stay	9	0.50000000	2.91902436
+foundation	subscribe	9	0.50000000	3.03680740
+foundation children	poetry	8	0.44444444	3.20717537
+foundation logo	poetry	8	0.44444444	3.20717537
+foundation newsletters	know	9	0.50000000	3.58579944
+foundation newsletters	know subscribe	9	0.50000000	3.73312416
+foundation newsletters	poetry	9	0.50000000	1.59773746
+foundation newsletters	stay	9	0.50000000	3.48180973
+foundation newsletters	subscribe	9	0.50000000	3.59959276
+four	more	2	0.11111111	3.86529593
+four	poetry	2	0.11111111	2.10856308
+francisco	san	4	0.22222222	5.76604568
+francisco	state	2	0.11111111	5.38305343
+francisco	state university	2	0.11111111	5.70150716
+francisco	university	3	0.16666667	2.99902800
+francisco state	san	2	0.11111111	6.08449941
+francisco state	university	2	0.11111111	3.60516381
+francisco state university	san	2	0.11111111	6.77764659
+friday	monday	5	0.27777778	4.69820505
+friday 11am	monday	5	0.27777778	5.39135223
+friday 11am 4pm	monday	5	0.27777778	6.08449941
+frost	robert	3	0.16666667	7.69393733
+garden	marble	2	0.11111111	5.23720155
+garden	surrounded	2	0.11111111	5.39135223
+garden	walled	2	0.11111111	5.39135223
+garden surrounded	marble	2	0.11111111	5.46034510
+garden surrounded	walled	2	0.11111111	5.61449578
+gardens	kabul	2	0.11111111	7.00079014
+gave	herself	2	0.11111111	8.79254961
+get	involved	7	0.38888889	7.08780152
+get	practicing	2	0.11111111	5.98918923
+get	proud	2	0.11111111	6.39465434
+get proud	practicing	2	0.11111111	7.69393733
+giovanni	nikki	3	0.16666667	8.38708451
+glossary	poetic	8	0.44444444	5.40182353
+glossary	poetic terms	8	0.44444444	6.26682097
+glossary	terms	9	0.50000000	5.20594901
+going	keep	2	0.11111111	8.79254961
+graduate	university	2	0.11111111	3.60516381
+ground	mirrors	2	0.11111111	8.79254961
+guide	poem	5	0.27777778	4.86072398
+guides	poem	8	0.44444444	3.60796101
+gulfport	mississippi	2	0.11111111	3.59959276
+gulfport	natasha	2	0.11111111	4.51588350
+gulfport	natasha trethewey	2	0.11111111	4.69820505
+gulfport	poet	2	0.11111111	2.10295034
+gulfport	poet professor	2	0.11111111	3.31191069
+gulfport	professor	2	0.11111111	3.26312053
+gulfport	trethewey	2	0.11111111	3.12958913
+gulfport mississippi	natasha	2	0.11111111	4.36173282
+gulfport mississippi	natasha trethewey	2	0.11111111	4.54405437
+gulfport mississippi	poet	2	0.11111111	1.94879967
+gulfport mississippi	poet professor	2	0.11111111	3.15776001
+gulfport mississippi	professor	2	0.11111111	3.10896985
+gulfport mississippi	trethewey	2	0.11111111	2.97543845
+gwendolyn	social	2	0.11111111	3.14798650
+gwendolyn	social worker	2	0.11111111	3.41035076
+gwendolyn	trethewey	2	0.11111111	2.94034713
+gwendolyn	worker	2	0.11111111	3.41035076
+gwendolyn ann	social	2	0.11111111	3.33722850
+gwendolyn ann	social worker	2	0.11111111	3.59959276
+gwendolyn ann	trethewey	2	0.11111111	3.12958913
+gwendolyn ann	worker	2	0.11111111	3.59959276
+hair	like	3	0.16666667	6.92074744
+half	life	2	0.11111111	8.09940243
+hannah	motl	2	0.11111111	6.59532504
+hannah brooks	motl	2	0.11111111	7.69393733
+harlem	renaissance	2	0.11111111	8.79254961
+harvard	university	2	0.11111111	4.29831099
+hayden	robert	3	0.16666667	7.69393733
+heart	read	2	0.11111111	5.95933627
+here	listen	3	0.16666667	8.38708451
+hershey	late	2	0.11111111	3.62206562
+hershey	late laura	2	0.11111111	3.82970498
+hershey	laura	2	0.11111111	3.86892570
+hershey	lip	2	0.11111111	3.82970498
+hershey	lip reading	2	0.11111111	3.90974769
+hershey	masked	2	0.11111111	3.68660414
+hershey	masked world	2	0.11111111	3.75559701
+hershey	poetry	2	0.11111111	0.80928010
+hershey	reading	2	0.11111111	3.75559701
+hershey	world	2	0.11111111	3.56144100
+hershey lip	joy	2	0.11111111	4.18737943
+hershey lip	late	2	0.11111111	3.71737580
+hershey lip	late laura	2	0.11111111	3.92501516
+hershey lip	laura	2	0.11111111	3.96423588
+hershey lip	masked	2	0.11111111	3.78191432
+hershey lip	masked world	2	0.11111111	3.85090719
+hershey lip	poetry	2	0.11111111	0.90459028
+hershey lip	reading	2	0.11111111	3.85090719
+hershey lip	world	2	0.11111111	3.65675118
+hershey lip reading	joy	2	0.11111111	4.29273994
+hershey lip reading	late	2	0.11111111	3.82273631
+hershey lip reading	late laura	2	0.11111111	4.03037568
+hershey lip reading	laura	2	0.11111111	4.06959639
+hershey lip reading	masked	2	0.11111111	3.88727484
+hershey lip reading	masked world	2	0.11111111	3.95626771
+hershey lip reading	poetry	2	0.11111111	1.00995079
+hershey lip reading	world	2	0.11111111	3.76211169
+hinners	hinners louise	2	0.11111111	4.54405437
+hinners	hinners sipfle	2	0.11111111	4.88052661
+hinners	hinners sipfle prize	2	0.11111111	5.10367016
+hinners	louise	2	0.11111111	4.54405437
+hinners	louise hinners	2	0.11111111	4.88052661
+hinners	louise hinners sipfle	2	0.11111111	5.39135223
+hinners	prize	2	0.11111111	3.02422862
+hinners	sipfle	2	0.11111111	4.54405437
+hinners	sipfle prize	2	0.11111111	4.69820505
+hinners louise	hinners sipfle	2	0.11111111	5.23720155
+hinners louise	hinners sipfle prize	2	0.11111111	5.46034510
+hinners louise	prize	2	0.11111111	3.38090356
+hinners louise	sipfle	2	0.11111111	4.90072932
+hinners louise	sipfle prize	2	0.11111111	5.05488000
+hinners louise hinners	prize	2	0.11111111	3.94051935
+hinners louise hinners	sipfle	2	0.11111111	5.46034510
+hinners louise hinners	sipfle prize	2	0.11111111	5.61449578
+hinners sipfle	louise	2	0.11111111	5.23720155
+hinners sipfle	prize	2	0.11111111	3.71737580
+hinners sipfle prize	louise	2	0.11111111	5.46034510
+history	house	2	0.11111111	4.69820505
+history	lecture	2	0.11111111	5.79681734
+history	mission	4	0.22222222	6.48996452
+history	month	4	0.22222222	4.21269724
+history	poem	2	0.11111111	2.55813889
+holbert	jackson	2	0.11111111	3.59959276
+holbert	john	2	0.11111111	3.12958913
+holbert	john darnielle	2	0.11111111	3.12958913
+holbert	learned	2	0.11111111	3.59959276
+holbert	made	2	0.11111111	3.55080260
+holbert	magazine	2	0.11111111	2.17648443
+holbert	much	2	0.11111111	3.82273631
+holbert	much sense	2	0.11111111	3.82273631
+holbert	poems	2	0.11111111	2.14097774
+holbert	poet	2	0.11111111	1.69748524
+holbert	poet jackson	2	0.11111111	3.82273631
+holbert	sense	2	0.11111111	3.82273631
+holbert	simple	2	0.11111111	4.51588350
+holbert	speak	2	0.11111111	3.16133783
+holbert asked	jackson	2	0.11111111	4.29273994
+holbert asked	john	2	0.11111111	3.82273631
+holbert asked	john darnielle	2	0.11111111	3.82273631
+holbert asked	learned	2	0.11111111	4.29273994
+holbert asked	poet	2	0.11111111	2.39063242
+holbert asked	poet jackson	2	0.11111111	4.51588350
+holbert asked	speak	2	0.11111111	3.85448501
+holly	poetry	2	0.11111111	3.20717537
+home	learn	8	0.44444444	5.23720155
+home	magazine	8	0.44444444	2.89780249
+home	podcasts	3	0.16666667	3.85090719
+home	poems	8	0.44444444	2.86229580
+home	poetry	8	0.44444444	1.03812167
+home	poetry magazine	8	0.44444444	3.03997698
+home	poets	3	0.16666667	0.92864207
+home	prose	5	0.27777778	3.95626771
+home	video	3	0.16666667	4.13858926
+home	visit	5	0.27777778	5.23720155
+hope	naomi	2	0.11111111	4.36173282
+hope	naomi shihab	2	0.11111111	4.51588350
+hope	naomi shihab nye	2	0.11111111	4.51588350
+hope	nye	2	0.11111111	4.36173282
+hope	shihab	2	0.11111111	4.43584079
+hope	shihab nye	2	0.11111111	4.43584079
+house	lecture	2	0.11111111	6.30764296
+house	there	2	0.11111111	5.05488000
+hug	legendary	2	0.11111111	3.59959276
+hug	legendary poet	2	0.11111111	3.68660414
+hug	legendary poet brings	2	0.11111111	3.78191432
+hug	naomi	2	0.11111111	3.44544208
+hug	naomi shihab	2	0.11111111	3.59959276
+hug	naomi shihab nye	2	0.11111111	3.59959276
+hug	nye	2	0.11111111	3.44544208
+hug	poet	2	0.11111111	1.87980679
+hug	poet brings	2	0.11111111	3.68660414
+hug	shihab	2	0.11111111	3.51955006
+hug	shihab nye	2	0.11111111	3.51955006
+hug	smile	2	0.11111111	3.78191432
+hug	whisper	2	0.11111111	4.47506150
+illinois	southern	2	0.11111111	6.30764296
+illinois	university	2	0.11111111	3.19969870
+illinois university	southern	2	0.11111111	6.71310807
+indiana	university	2	0.11111111	4.29831099
+institute	just started working	2	0.11111111	3.62491057
+institute	mfa	2	0.11111111	3.19412766
+institute	naropa	2	0.11111111	3.38649955
+institute	said	2	0.11111111	4.24394978
+institute	started working	2	0.11111111	3.62491057
+institute	started working after	2	0.11111111	3.70495328
+institute	university	3	0.16666667	2.10108641
+institute	working	2	0.11111111	3.48180973
+institute	working after	2	0.11111111	3.55080260
+institute	working after finishing	2	0.11111111	3.62491057
+institute university	just started working	2	0.11111111	3.74269361
+institute university	mfa	2	0.11111111	3.31191069
+institute university	naropa	2	0.11111111	3.50428258
+institute university	said	2	0.11111111	4.36173282
+institute university	started working	2	0.11111111	3.74269361
+institute university	started working after	2	0.11111111	3.82273631
+institute university	working	2	0.11111111	3.59959276
+institute university	working after	2	0.11111111	3.66858563
+institute university	working after finishing	2	0.11111111	3.74269361
+into	like	2	0.11111111	6.92074744
+irvine	university	2	0.11111111	3.60516381
+issue	january	5	0.27777778	5.43217423
+issue	poem	2	0.11111111	2.08813526
+issue	poetry	3	0.16666667	0.84005176
+issue	view	9	0.50000000	6.01996089
+issues	more	9	0.50000000	3.52354664
+issues	poetry	2	0.11111111	0.26273639
+issues	recent	8	0.44444444	5.84811064
+jackson	john	2	0.11111111	3.71737580
+jackson	john darnielle	2	0.11111111	3.71737580
+jackson	learned	2	0.11111111	4.18737943
+jackson	poet	2	0.11111111	2.28527190
+jackson	speak	2	0.11111111	3.74912450
+jackson holbert	john	2	0.11111111	3.94051935
+jackson holbert	john darnielle	2	0.11111111	3.94051935
+jackson holbert	learned	2	0.11111111	4.41052298
+jackson holbert	poet	2	0.11111111	2.50841545
+jackson holbert	speak	2	0.11111111	3.97226805
+jackson holbert asked	john	2	0.11111111	4.07405074
+jackson holbert asked	john darnielle	2	0.11111111	4.07405074
+jackson holbert asked	learned	2	0.11111111	4.54405437
+jackson holbert asked	poet	2	0.11111111	2.64194685
+jackson holbert asked	speak	2	0.11111111	4.10579944
+james	laughlin	7	0.38888889	5.65705540
+james	laughlin award	7	0.38888889	6.35020258
+james	poetry	2	0.11111111	0.76482834
+january	poem	2	0.11111111	3.35664658
+jersey	new	2	0.11111111	4.82225770
+jobs	poets	7	0.38888889	4.07852502
+john	made	2	0.11111111	3.66858563
+john	much	2	0.11111111	3.94051935
+john	much sense	2	0.11111111	3.94051935
+john	poet	2	0.11111111	1.81526827
+john	poet jackson	2	0.11111111	3.94051935
+john	poet jackson holbert	2	0.11111111	4.22820142
+john	speak	2	0.11111111	3.27912087
+john darnielle	made	2	0.11111111	3.66858563
+john darnielle	much	2	0.11111111	3.94051935
+john darnielle	much sense	2	0.11111111	3.94051935
+john darnielle	poet	2	0.11111111	1.81526827
+john darnielle	poet jackson	2	0.11111111	3.94051935
+john darnielle	poet jackson holbert	2	0.11111111	4.22820142
+john darnielle	sense	2	0.11111111	3.94051935
+john darnielle	speak	2	0.11111111	3.27912087
+joy	laura hershey lip	2	0.11111111	4.41052298
+joy	lip	2	0.11111111	3.92501516
+joy	lip reading	2	0.11111111	4.00505787
+joy	masked	2	0.11111111	3.78191432
+joy	masked world	2	0.11111111	3.85090719
+joy	reading	2	0.11111111	3.85090719
+joy	world	2	0.11111111	3.65675118
+just	mfa	2	0.11111111	3.15776001
+just	office	2	0.11111111	3.58854293
+just	poetry	2	0.11111111	0.56811804
+just	poetry project	2	0.11111111	3.51443495
+just	project	2	0.11111111	2.91481383
+just	started	2	0.11111111	3.51443495
+just	started working	2	0.11111111	3.58854293
+just	started working after	2	0.11111111	3.66858563
+just	working	2	0.11111111	3.44544208
+just	working after	2	0.11111111	3.51443495
+just	working after finishing	2	0.11111111	3.58854293
+just started	mfa	2	0.11111111	3.15776001
+just started	naropa	2	0.11111111	3.35013190
+just started	naropa institute	2	0.11111111	3.51443495
+just started	naropa institute university	2	0.11111111	3.58854293
+just started	office	2	0.11111111	3.58854293
+just started	poetry	2	0.11111111	0.56811804
+just started	poetry project	2	0.11111111	3.51443495
+just started	project	2	0.11111111	2.91481383
+just started	working	2	0.11111111	3.44544208
+just started	working after	2	0.11111111	3.51443495
+just started	working after finishing	2	0.11111111	3.58854293
+just started working	mfa	2	0.11111111	3.23186798
+just started working	naropa	2	0.11111111	3.42423988
+just started working	naropa institute	2	0.11111111	3.58854293
+just started working	naropa institute university	2	0.11111111	3.66265090
+just started working	office	2	0.11111111	3.66265090
+just started working	poetry	2	0.11111111	0.64222601
+just started working	poetry project	2	0.11111111	3.58854293
+just started working	project	2	0.11111111	2.98892180
+justice	poetry	2	0.11111111	1.70309797
+justice	racial	2	0.11111111	6.18985993
+justice	social	3	0.16666667	4.72352286
+katherine	robinson	2	0.11111111	8.79254961
+keeper	lewis	2	0.11111111	5.20903068
+keeper	lewis warsh	2	0.11111111	6.30764296
+keeper	warsh	2	0.11111111	5.61449578
+keeper lewis	warsh	2	0.11111111	6.30764296
+kids	poems	3	0.16666667	5.03134950
+king	luther	2	0.11111111	7.00079014
+king	martin	2	0.11111111	6.59532504
+king	martin luther	2	0.11111111	7.69393733
+know	newsletters	9	0.50000000	3.24932720
+know	poetry	10	0.55555556	1.21930102
+know	poetry foundation	9	0.50000000	3.28158807
+know	poetry foundation newsletters	9	0.50000000	3.80894299
+know	stay	9	0.50000000	2.99801278
+know	subscribe	9	0.50000000	3.11579581
+know subscribe	newsletters	9	0.50000000	3.39665192
+know subscribe	poetry	9	0.50000000	1.26126522
+know subscribe	poetry foundation	9	0.50000000	3.42891278
+know subscribe	poetry foundation newsletters	9	0.50000000	3.95626771
+know subscribe	stay	9	0.50000000	3.14533749
+lane	maiden	7	0.38888889	3.03997698
+lane	new	7	0.38888889	2.62503312
+lane	new york	7	0.38888889	3.02579234
+lane	poets	7	0.38888889	1.88130045
+lane	suite	7	0.38888889	3.03997698
+lane	york	7	0.38888889	2.93176339
+lane suite	maiden	7	0.38888889	3.15776001
+lane suite	new	7	0.38888889	2.74281616
+lane suite	new york	7	0.38888889	3.14357538
+lane suite	poets	7	0.38888889	1.99908348
+lane suite	york	7	0.38888889	3.04954643
+language	some	2	0.11111111	8.79254961
+late	laura	2	0.11111111	3.49423225
+late	laura hershey	2	0.11111111	3.82273631
+late	laura hershey lip	2	0.11111111	3.94051935
+late	lip	2	0.11111111	3.45501153
+late	lip reading	2	0.11111111	3.53505424
+late	masked	2	0.11111111	3.31191069
+late	masked world	2	0.11111111	3.38090356
+late	meg day	2	0.11111111	4.41052298
+late	poetry	2	0.11111111	0.43458665
+late	reading	2	0.11111111	3.38090356
+late	world	2	0.11111111	3.18674755
+late laura	lip	2	0.11111111	3.66265090
+late laura	lip reading	2	0.11111111	3.74269361
+late laura	masked	2	0.11111111	3.51955006
+late laura	masked world	2	0.11111111	3.58854293
+late laura	meg day	2	0.11111111	4.61816234
+late laura	poetry	2	0.11111111	0.64222601
+late laura	reading	2	0.11111111	3.58854293
+late laura	world	2	0.11111111	3.39438691
+late laura hershey	lip	2	0.11111111	3.92501516
+late laura hershey	lip reading	2	0.11111111	4.00505787
+late laura hershey	masked	2	0.11111111	3.78191432
+late laura hershey	masked world	2	0.11111111	3.85090719
+late laura hershey	meg day	2	0.11111111	4.88052661
+late laura hershey	poetry	2	0.11111111	0.90459028
+late laura hershey	reading	2	0.11111111	3.85090719
+late laura hershey	world	2	0.11111111	3.65675118
+latest	reviews	3	0.16666667	6.18985993
+latest book	reviews	3	0.16666667	7.28847222
+laura	lip	2	0.11111111	3.70187161
+laura	lip reading	2	0.11111111	3.78191432
+laura	masked	2	0.11111111	3.55877077
+laura	masked world	2	0.11111111	3.62776364
+laura	poetry	3	0.16666667	1.08691183
+laura	reading	2	0.11111111	3.62776364
+laura	world	2	0.11111111	3.43360763
+laura hershey	lip	2	0.11111111	4.03037568
+laura hershey	lip reading	2	0.11111111	4.11041839
+laura hershey	masked	2	0.11111111	3.88727484
+laura hershey	masked world	2	0.11111111	3.95626771
+laura hershey	poetry	2	0.11111111	1.00995079
+laura hershey	reading	2	0.11111111	3.95626771
+laura hershey	world	2	0.11111111	3.76211169
+laura hershey lip	masked	2	0.11111111	4.00505787
+laura hershey lip	masked world	2	0.11111111	4.07405074
+laura hershey lip	poetry	2	0.11111111	1.12773383
+laura hershey lip	reading	2	0.11111111	4.07405074
+laura hershey lip	world	2	0.11111111	3.87989473
+laureate	poet	2	0.11111111	4.58785699
+learned	poet	2	0.11111111	2.28527190
+learned	poet jackson	2	0.11111111	4.41052298
+learned	poet jackson holbert	2	0.11111111	4.69820505
+learned	speak	2	0.11111111	3.74912450
+learning	pigs	2	0.11111111	5.61449578
+leftanglerightarrow	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	2.72412403
+leftanglerightarrow downarrowrightbarscalendarcaret	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.12958913
+leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	8	0.44444444	3.53505424
+legendary	naomi	2	0.11111111	3.66858563
+legendary	naomi shihab	2	0.11111111	3.82273631
+legendary	naomi shihab nye	2	0.11111111	3.82273631
+legendary	nye	2	0.11111111	3.66858563
+legendary	poet	2	0.11111111	2.10295034
+legendary	poet brings	2	0.11111111	3.90974769
+legendary	shihab	2	0.11111111	3.74269361
+legendary	shihab nye	2	0.11111111	3.74269361
+legendary	sunshine	2	0.11111111	3.90974769
+legendary poet	naomi	2	0.11111111	3.75559701
+legendary poet	naomi shihab	2	0.11111111	3.90974769
+legendary poet	naomi shihab nye	2	0.11111111	3.90974769
+legendary poet	nye	2	0.11111111	3.75559701
+legendary poet	shihab	2	0.11111111	3.82970498
+legendary poet	shihab nye	2	0.11111111	3.82970498
+legendary poet	sunshine	2	0.11111111	3.99675907
+legendary poet brings	naomi	2	0.11111111	3.85090719
+legendary poet brings	naomi shihab	2	0.11111111	4.00505787
+legendary poet brings	naomi shihab nye	2	0.11111111	4.00505787
+legendary poet brings	nye	2	0.11111111	3.85090719
+legendary poet brings	shihab	2	0.11111111	3.92501516
+legendary poet brings	shihab nye	2	0.11111111	3.92501516
+legendary poet brings	sunshine	2	0.11111111	4.09206925
+letters	magazine	9	0.50000000	3.27509672
+letters	poetry	9	0.50000000	1.41541590
+letters	poetry magazine	9	0.50000000	3.41727121
+letters	submit	9	0.50000000	4.11041839
+letters	submit poetry	9	0.50000000	3.88727484
+lewis	met	2	0.11111111	5.20903068
+lewis	office	2	0.11111111	4.03037568
+lewis	upstairs	2	0.11111111	4.29273994
+lewis	warsh	2	0.11111111	4.80356557
+library	more	7	0.38888889	3.17214875
+library	texts	7	0.38888889	4.36173282
+library	texts books	7	0.38888889	5.05488000
+library	texts books more	7	0.38888889	5.74802718
+library texts	more	7	0.38888889	3.86529593
+library texts books	more	7	0.38888889	4.96390822
+life	more	2	0.11111111	4.27076104
+like	looks	2	0.11111111	6.92074744
+like	mouths	2	0.11111111	6.92074744
+like	woman	2	0.11111111	5.41667004
+lines	poem	2	0.11111111	4.86072398
+lip	masked	2	0.11111111	3.51955006
+lip	masked world	2	0.11111111	3.58854293
+lip	poetry	2	0.11111111	0.64222601
+lip	reading	2	0.11111111	3.58854293
+lip	world	2	0.11111111	3.39438691
+lip reading	masked	2	0.11111111	3.59959276
+lip reading	masked world	2	0.11111111	3.66858563
+lip reading	poetry	2	0.11111111	0.72226872
+lip reading	world	2	0.11111111	3.47442962
+lives	poetry	2	0.11111111	2.51402819
+lives	poets	2	0.11111111	3.38537784
+logo	poetry	8	0.44444444	2.10856308
+logo	poetry foundation	8	0.44444444	4.27621064
+long	nights	4	0.22222222	4.43584079
+long	perfect	4	0.22222222	4.43584079
+long	snowy	4	0.22222222	4.43584079
+long	snowy days	4	0.22222222	4.61816234
+long nights	perfect	4	0.22222222	4.69820505
+long nights	snowy	4	0.22222222	4.69820505
+long nights	snowy days	4	0.22222222	4.88052661
+look	pandemic	2	0.11111111	3.73312416
+look	pandemic eight	2	0.11111111	3.88727484
+look	pandemic eight poets	2	0.11111111	4.06959639
+look back	pandemic	2	0.11111111	3.55080260
+look back	pandemic eight	2	0.11111111	3.70495328
+look back	pandemic eight poets	2	0.11111111	3.88727484
+los	poetry	2	0.11111111	1.50242728
+los	university	3	0.16666667	2.99902800
+los angeles	poetry	2	0.11111111	1.95441240
+los angeles	university	3	0.16666667	3.45101313
+lost	poets	2	0.11111111	4.07852502
+loud	out	8	0.44444444	5.34256207
+loud	poetry	8	0.44444444	2.10856308
+loud	poetry out	8	0.44444444	6.30764296
+louise	prize	2	0.11111111	3.38090356
+louise	sipfle	2	0.11111111	4.90072932
+louise	sipfle prize	2	0.11111111	5.05488000
+louise hinners	prize	2	0.11111111	3.71737580
+louise hinners	sipfle	2	0.11111111	5.23720155
+louise hinners	sipfle prize	2	0.11111111	5.39135223
+louise hinners sipfle	prize	2	0.11111111	4.22820142
+louisiana	new	2	0.11111111	4.82225770
+love	poems	2	0.11111111	3.64505514
+love	work	2	0.11111111	7.40625525
+lucille	self	3	0.16666667	4.03322875
+lucille	self discovery	2	0.11111111	4.07405074
+lucille	won	3	0.16666667	3.85090719
+lucille clifton	self	3	0.16666667	4.42099428
+lucille clifton	self discovery	2	0.11111111	4.46181627
+lucille clifton	won	3	0.16666667	4.23867272
+lucille clifton celebrates	self	2	0.11111111	4.65738306
+lucille clifton celebrates	self discovery	2	0.11111111	5.10367016
+lucille clifton celebrates	won	2	0.11111111	4.47506150
+luczak	raymond	2	0.11111111	8.79254961
+luther	martin	2	0.11111111	7.00079014
+luther king	martin	2	0.11111111	7.69393733
+macklin	nicole	2	0.11111111	7.40625525
+macklin	ren	2	0.11111111	7.00079014
+made	much	2	0.11111111	4.36173282
+made	much sense	2	0.11111111	4.36173282
+made	poems	3	0.16666667	3.08543935
+made	sense	2	0.11111111	4.36173282
+made	speak	2	0.11111111	3.70033433
+magazine	much sense	2	0.11111111	2.98741465
+magazine	podcast	4	0.22222222	4.15056546
+magazine	podcastdecember	2	0.11111111	3.96824390
+magazine	podcastjanuary	3	0.16666667	3.96824390
+magazine	poems	2	0.11111111	1.30565607
+magazine	poetry	9	0.50000000	0.98555934
+magazine	prose	4	0.22222222	3.56277879
+magazine	sense	2	0.11111111	2.98741465
+magazine	simple	2	0.11111111	3.68056183
+magazine	submit poetry	9	0.50000000	3.45741827
+magazine archive	poetry	8	0.44444444	3.20717537
+magazine home	poetry	8	0.44444444	3.20717537
+magazine podcast	poetry	4	0.22222222	3.20717537
+magazine podcastdecember	poetry	2	0.11111111	3.20717537
+magazine podcastjanuary	poetry	3	0.16666667	3.20717537
+maiden	new	7	0.38888889	2.51967261
+maiden	new york	7	0.38888889	2.92043182
+maiden	poets	7	0.38888889	1.77593993
+maiden	suite	7	0.38888889	2.93461646
+maiden	york	7	0.38888889	2.82640288
+maiden lane	new	7	0.38888889	2.74281616
+maiden lane	new york	7	0.38888889	3.14357538
+maiden lane	poets	7	0.38888889	1.99908348
+maiden lane	suite	7	0.38888889	3.15776001
+maiden lane	york	7	0.38888889	3.04954643
+maiden lane suite	new	7	0.38888889	2.87634755
+maiden lane suite	new york	7	0.38888889	3.27710677
+maiden lane suite	poets	7	0.38888889	2.13261487
+maiden lane suite	york	7	0.38888889	3.18307782
+main	skip	2	0.11111111	6.15349228
+main content	skip	2	0.11111111	6.84663947
+make	room	2	0.11111111	6.92074744
+marble	surrounded	2	0.11111111	5.05488000
+marble	walled	2	0.11111111	5.05488000
+marble	walled garden	2	0.11111111	5.46034510
+marble	walled garden surrounded	2	0.11111111	5.74802718
+marilyn	nelson	2	0.11111111	8.79254961
+mary	oppen	2	0.11111111	8.79254961
+masked	reading	2	0.11111111	3.44544208
+masked	world	2	0.11111111	3.25128607
+masked world	reading	2	0.11111111	3.51443495
+massachusetts	university	2	0.11111111	4.29831099
+materials	teachers	9	0.50000000	7.08780152
+media	partnerships	8	0.44444444	7.40625525
+meet	two	2	0.11111111	7.69393733
+meg	poetry	2	0.11111111	2.10856308
+meg day	poetry	2	0.11111111	1.59773746
+menu	show	8	0.44444444	7.40625525
+met	office	2	0.11111111	4.84130590
+met	upstairs	2	0.11111111	5.10367016
+met lewis	office	2	0.11111111	5.12898797
+met lewis	upstairs	2	0.11111111	5.39135223
+mexico	new	2	0.11111111	4.12911052
+mexico	university	2	0.11111111	3.60516381
+mfa	naropa	2	0.11111111	2.99345696
+mfa	naropa institute	2	0.11111111	3.15776001
+mfa	naropa institute university	2	0.11111111	3.23186798
+mfa	said	2	0.11111111	3.85090719
+mfa	started	2	0.11111111	3.15776001
+mfa	started working	2	0.11111111	3.23186798
+mfa	started working after	2	0.11111111	3.31191069
+mfa	university	4	0.22222222	1.99572590
+mfa	working	2	0.11111111	3.08876714
+mfa	working after	2	0.11111111	3.15776001
+mfa	working after finishing	2	0.11111111	3.23186798
+michael	one	2	0.11111111	6.48996452
+michigan	university	2	0.11111111	4.29831099
+mind	poetry	7	0.38888889	2.51402819
+mississippi	natasha	2	0.11111111	4.29273994
+mississippi	natasha trethewey	2	0.11111111	4.47506150
+mississippi	poet	2	0.11111111	1.87980679
+mississippi	poet professor	2	0.11111111	3.08876714
+mississippi	professor	2	0.11111111	3.03997698
+mississippi	trethewey	2	0.11111111	2.90644558
+mobile	poetry	8	0.44444444	2.51402819
+mobile app	poetry	8	0.44444444	3.20717537
+month	national	7	0.38888889	4.72352286
+month	national poetry	7	0.38888889	5.82213515
+month	poetry	7	0.38888889	1.48952387
+month	read	2	0.11111111	2.98892180
+more	poem	2	0.11111111	1.03208258
+more	poetry	2	0.11111111	0.00000000
+more	press	3	0.16666667	2.19131950
+more	read	10	0.55555556	3.74013279
+more	small	2	0.11111111	4.96390822
+more	texts	7	0.38888889	3.57761386
+more	texts books	7	0.38888889	4.27076104
+more	world	2	0.11111111	2.13069487
+most	one	4	0.22222222	6.08449941
+most	simple	2	0.11111111	6.30764296
+much	poems	2	0.11111111	2.95190796
+much	sense	2	0.11111111	4.63366653
+much sense	poems	2	0.11111111	2.95190796
+naomi	nye	2	0.11111111	3.51443495
+naomi	poet	2	0.11111111	1.94879967
+naomi	poet brings	2	0.11111111	3.75559701
+naomi	shihab	2	0.11111111	3.58854293
+naomi	shihab nye	2	0.11111111	3.58854293
+naomi	smile	2	0.11111111	3.85090719
+naomi shihab	nye	2	0.11111111	3.66858563
+naomi shihab	poet	2	0.11111111	2.10295034
+naomi shihab	poet brings	2	0.11111111	3.90974769
+naomi shihab	smile	2	0.11111111	4.00505787
+naomi shihab nye	poet	2	0.11111111	2.10295034
+naomi shihab nye	poet brings	2	0.11111111	3.90974769
+naomi shihab nye	smile	2	0.11111111	4.00505787
+naomi shihab nye	sunshine	2	0.11111111	3.90974769
+naropa	said	2	0.11111111	4.04327908
+naropa	started	2	0.11111111	3.35013190
+naropa	started working	2	0.11111111	3.42423988
+naropa	started working after	2	0.11111111	3.50428258
+naropa	university	3	0.16666667	1.90041572
+naropa	working	2	0.11111111	3.28113903
+naropa	working after	2	0.11111111	3.35013190
+naropa	working after finishing	2	0.11111111	3.42423988
+naropa institute	said	2	0.11111111	4.20758214
+naropa institute	started	2	0.11111111	3.51443495
+naropa institute	started working	2	0.11111111	3.58854293
+naropa institute	started working after	2	0.11111111	3.66858563
+naropa institute	university	2	0.11111111	1.65925366
+naropa institute	working	2	0.11111111	3.44544208
+naropa institute	working after	2	0.11111111	3.51443495
+naropa institute	working after finishing	2	0.11111111	3.58854293
+naropa institute university	said	2	0.11111111	4.28169011
+naropa institute university	started	2	0.11111111	3.58854293
+naropa institute university	started working	2	0.11111111	3.66265090
+naropa institute university	started working after	2	0.11111111	3.74269361
+naropa institute university	working	2	0.11111111	3.51955006
+naropa institute university	working after	2	0.11111111	3.58854293
+naropa institute university	working after finishing	2	0.11111111	3.66265090
+natasha	trethewey	2	0.11111111	3.82273631
+national	poetry	7	0.38888889	2.10856308
+national	poetry month	7	0.38888889	6.44117436
+near	poetry	9	0.50000000	3.20717537
+nebraska	university	2	0.11111111	4.29831099
+new	orleans	3	0.16666667	4.82225770
+new	poems	3	0.16666667	1.46652269
+new	poetry	2	0.11111111	0.00000000
+new	poets	7	0.38888889	1.36099608
+new	press	2	0.11111111	1.64420387
+new	state	2	0.11111111	3.11750961
+new	state university	2	0.11111111	3.43596334
+new	suite	7	0.38888889	2.51967261
+new	university	3	0.16666667	0.73348418
+new	year	2	0.11111111	3.72364541
+new	york	7	0.38888889	2.41145902
+new	york city	2	0.11111111	4.82225770
+new	york university	2	0.11111111	4.82225770
+new mexico	university	2	0.11111111	4.29831099
+new year	poems	2	0.11111111	5.03134950
+new york	poets	7	0.38888889	1.76175530
+new york	school	2	0.11111111	4.12440463
+new york	suite	7	0.38888889	2.92043182
+new york	university	2	0.11111111	0.72877829
+newsletter	poets	9	0.50000000	2.01306972
+newsletter	poets educator	9	0.50000000	4.12440463
+newsletter	sign	8	0.44444444	5.22301692
+newsletters	poetry	9	0.50000000	1.26126522
+newsletters	poetry foundation	9	0.50000000	3.42891278
+newsletters	stay	9	0.50000000	3.14533749
+newsletters	subscribe	9	0.50000000	3.26312053
+nicole	ren	2	0.11111111	7.00079014
+nicole macklin	ren	2	0.11111111	7.69393733
+nights	perfect	4	0.22222222	4.51588350
+nights	snowy	4	0.22222222	4.51588350
+nights	snowy days	4	0.22222222	4.69820505
+north	texas	2	0.11111111	6.59532504
+north	university	2	0.11111111	3.19969870
+north texas	university	2	0.11111111	4.29831099
+now	out	2	0.11111111	4.42627134
+now	over	2	0.11111111	6.77764659
+now	think	2	0.11111111	6.77764659
+numerous	poetry	2	0.11111111	2.10856308
+numerous	published	2	0.11111111	5.98918923
+numerous collections	poetry	2	0.11111111	2.51402819
+numerous collections	published	2	0.11111111	6.39465434
+nye	poet	2	0.11111111	1.94879967
+nye	poet brings	2	0.11111111	3.75559701
+nye	shihab	2	0.11111111	3.58854293
+nye	smile	2	0.11111111	3.85090719
+nye	sunshine	2	0.11111111	3.75559701
+off	poetry	9	0.50000000	2.31335749
+off	shelf	6	0.33333333	5.29604205
+off	shelfdecember	4	0.22222222	5.29604205
+off	shelfjanuary	3	0.16666667	5.29604205
+office	poetry	2	0.11111111	0.64222601
+office	poetry project	2	0.11111111	3.58854293
+office	project	2	0.11111111	2.98892180
+office	upstairs	2	0.11111111	3.92501516
+oklahoma	university	2	0.11111111	4.29831099
+old	years	2	0.11111111	8.09940243
+one	poem	3	0.16666667	2.96360400
+one	poetry	2	0.11111111	0.90459028
+one	poets	3	0.16666667	2.18140504
+org	poets	7	0.38888889	3.45948581
+out	poetry	9	0.50000000	2.35987751
+out	woman	2	0.11111111	4.93709696
+out loud	poetry	8	0.44444444	3.20717537
+page	problem	8	0.44444444	5.70150716
+page	see	8	0.44444444	5.58372413
+page	submenu	2	0.11111111	5.70150716
+page	submenu block	2	0.11111111	6.39465434
+pandemic	poets	2	0.11111111	1.03400259
+pandemic	poets about	2	0.11111111	3.10896985
+pandemic	poets about zoom	2	0.11111111	3.18307782
+pandemic	shortage	2	0.11111111	2.80358820
+pandemic	zoom	2	0.11111111	2.80358820
+pandemic	zoom calls	2	0.11111111	2.85765542
+pandemic eight	poets	2	0.11111111	1.18815327
+pandemic eight	poets about	2	0.11111111	3.26312053
+pandemic eight	poets about zoom	2	0.11111111	3.33722850
+pandemic eight	shortage	2	0.11111111	2.95773888
+pandemic eight	zoom	2	0.11111111	2.95773888
+pandemic eight	zoom calls	2	0.11111111	3.01180610
+pandemic eight poets	shortage	2	0.11111111	3.14006043
+pandemic eight poets	zoom	2	0.11111111	3.14006043
+pandemic eight poets	zoom calls	2	0.11111111	3.19412766
+perfect	snowy	4	0.22222222	4.51588350
+perfect	snowy days	4	0.22222222	4.69820505
+pittsburgh	press	2	0.11111111	4.69820505
+pittsburgh	university	3	0.16666667	3.78748537
+pittsburgh press	university	2	0.11111111	4.29831099
+podcast	poetry	4	0.22222222	2.29088464
+podcast	poetry magazine	2	0.11111111	3.59959276
+podcastdecember	poetry	2	0.11111111	2.10856308
+podcastdecember	poetry magazine	2	0.11111111	4.11041839
+podcastjanuary	poetry	3	0.16666667	2.10856308
+podcastjanuary	poetry magazine	3	0.16666667	4.11041839
+podcasts	videos	3	0.16666667	5.61449578
+poem	poet	2	0.11111111	0.65603136
+poem	poetry	2	0.11111111	0.00000000
+poem	poets	2	0.11111111	0.14669939
+poem	published	2	0.11111111	3.15597589
+poem	read	2	0.11111111	2.02751064
+poem	reads	3	0.16666667	4.86072398
+poem	sampler	2	0.11111111	4.86072398
+poem	say	2	0.11111111	4.86072398
+poem	talk	2	0.11111111	3.76211169
+poem	talkjanuary	2	0.11111111	4.86072398
+poem	teach	9	0.50000000	4.86072398
+poem	two	2	0.11111111	3.76211169
+poems	poets	6	0.33333333	1.41593720
+poems	press	2	0.11111111	1.85329567
+poems	read	2	0.11111111	2.19813615
+poems	sense	2	0.11111111	2.95190796
+poems	simple	2	0.11111111	3.64505514
+poems	teens	5	0.27777778	5.03134950
+poems	winter	4	0.22222222	5.03134950
+poems	year	2	0.11111111	3.93273721
+poet	professor	2	0.11111111	1.54333456
+poet	project	7	0.38888889	2.60194151
+poet	read	2	0.11111111	1.75464365
+poet	shihab	2	0.11111111	2.02290764
+poet	shihab nye	2	0.11111111	2.02290764
+poet	social	2	0.11111111	1.61744253
+poet	social worker	2	0.11111111	1.87980679
+poet	social worker gwendolyn	2	0.11111111	2.02290764
+poet	speak	2	0.11111111	1.84701697
+poet	speaks	2	0.11111111	2.39063242
+poet	sunshine	2	0.11111111	2.18996172
+poet	talks	2	0.11111111	3.89470981
+poet	talks about	2	0.11111111	4.58785699
+poet	trethewey	2	0.11111111	1.40980316
+poet	week	2	0.11111111	2.39063242
+poet	week esther	2	0.11111111	2.79609753
+poet	week esther belin	2	0.11111111	3.20156263
+poet brings	shihab	2	0.11111111	3.82970498
+poet brings	shihab nye	2	0.11111111	3.82970498
+poet brings	sunshine	2	0.11111111	3.99675907
+poet jackson	speak	2	0.11111111	3.97226805
+poet jackson holbert	speak	2	0.11111111	4.25995012
+poet professor	social	2	0.11111111	2.82640288
+poet professor	social worker	2	0.11111111	3.08876714
+poet professor	social worker gwendolyn	2	0.11111111	3.23186798
+poet professor	trethewey	2	0.11111111	2.61876351
+poet professor	worker	2	0.11111111	3.08876714
+poet professor	worker gwendolyn	2	0.11111111	3.23186798
+poet professor	worker gwendolyn ann	2	0.11111111	3.31191069
+poetic	terms	9	0.50000000	5.48038585
+poetics	talk about	2	0.11111111	8.09940243
+poetry	poetry magazine	9	0.50000000	1.12773383
+poetry	poets	3	0.16666667	0.00000000
+poetry	press	2	0.11111111	0.02912154
+poetry	prizes	6	0.33333333	1.26126522
+poetry	project	2	0.11111111	0.00000000
+poetry	promise	2	0.11111111	3.20717537
+poetry	prose	5	0.27777778	1.92624153
+poetry	published	3	0.16666667	1.90789239
+poetry	published numerous	2	0.11111111	2.51402819
+poetry	published numerous collections	2	0.11111111	3.20717537
+poetry	racial	2	0.11111111	2.10856308
+poetry	racial justice	2	0.11111111	2.51402819
+poetry	read	3	0.16666667	0.77942713
+poetry	ruth	2	0.11111111	3.20717537
+poetry	shelf	6	0.33333333	2.10856308
+poetry	shelfdecember	4	0.22222222	2.10856308
+poetry	shelfjanuary	3	0.16666667	2.10856308
+poetry	started	2	0.11111111	0.56811804
+poetry	started working	2	0.11111111	0.64222601
+poetry	started working after	2	0.11111111	0.72226872
+poetry	stay	9	0.50000000	1.00995079
+poetry	stuart	2	0.11111111	3.20717537
+poetry	students	2	0.11111111	3.20717537
+poetry	submit	9	0.50000000	1.82088101
+poetry	submit poetry	9	0.50000000	1.59773746
+poetry	subscribe	9	0.50000000	1.12773383
+poetry	teachers	2	0.11111111	1.50242728
+poetry	through	3	0.16666667	2.69634975
+poetry	university	8	0.44444444	0.09923111
+poetry	university college	6	0.33333333	1.82088101
+poetry	upstairs	2	0.11111111	0.90459028
+poetry	voice	2	0.11111111	3.20717537
+poetry	weaver	2	0.11111111	3.20717537
+poetry	woman	2	0.11111111	1.70309797
+poetry	working	2	0.11111111	0.49912517
+poetry	working after	2	0.11111111	0.56811804
+poetry	working after finishing	2	0.11111111	0.64222601
+poetry	world	2	0.11111111	0.37396203
+poetry	writer	2	0.11111111	3.20717537
+poetry	writing	3	0.16666667	1.59773746
+poetry	year	2	0.11111111	2.10856308
+poetry foundation	stay	9	0.50000000	3.17759835
+poetry foundation	subscribe	9	0.50000000	3.29538139
+poetry foundation newsletters	stay	9	0.50000000	3.70495328
+poetry foundation newsletters	subscribe	9	0.50000000	3.82273631
+poetry magazine	prose	4	0.22222222	3.70495328
+poetry magazine	submit	9	0.50000000	3.82273631
+poetry magazine	submit poetry	9	0.50000000	3.59959276
+poetry off	shelf	6	0.33333333	5.82213515
+poetry off	shelfdecember	4	0.22222222	5.82213515
+poetry off	shelfjanuary	3	0.16666667	5.82213515
+poetry prizes	university	6	0.33333333	2.91201663
+poetry prizes	university college	6	0.33333333	4.92134860
+poetry project	started	2	0.11111111	3.51443495
+poetry project	started working	2	0.11111111	3.58854293
+poetry project	started working after	2	0.11111111	3.66858563
+poetry project	upstairs	2	0.11111111	3.85090719
+poetry project	working	2	0.11111111	3.44544208
+poetry project	working after	2	0.11111111	3.51443495
+poetry project	working after finishing	2	0.11111111	3.58854293
+poets	poets org	2	0.11111111	2.69223066
+poets	poets prize	3	0.16666667	2.53807998
+poets	poets prize academy	3	0.16666667	2.69223066
+poets	prize	6	0.33333333	1.71140141
+poets	prize academy	5	0.27777778	2.69223066
+poets	shop	7	0.38888889	4.07852502
+poets	shortage	2	0.11111111	1.13408604
+poets	suite	7	0.38888889	1.77593993
+poets	writing	2	0.11111111	2.06362200
+poets	york	7	0.38888889	1.66772635
+poets	zoom	2	0.11111111	1.13408604
+poets	zoom calls	2	0.11111111	1.18815327
+poets about	shortage	2	0.11111111	3.20905331
+poets about	stranded	2	0.11111111	3.58854293
+poets about	stranded abroad	2	0.11111111	3.66858563
+poets about	zoom	2	0.11111111	3.20905331
+poets about	zoom calls	2	0.11111111	3.26312053
+poets about zoom	shortage	2	0.11111111	3.28316128
+poets about zoom	stranded	2	0.11111111	3.66265090
+poets about zoom	stranded abroad	2	0.11111111	3.74269361
+policy	privacy	12	0.66666667	7.00079014
+practicing	proud	2	0.11111111	7.00079014
+press	releases	8	0.44444444	5.61449578
+press	university	2	0.11111111	1.12025716
+prize	pulitzer	2	0.11111111	4.63366653
+prize	rense	2	0.11111111	4.63366653
+prize	sipfle	2	0.11111111	3.38090356
+prize	university	2	0.11111111	0.83257509
+prize	winner	3	0.16666667	4.22820142
+prizes	university	6	0.33333333	2.35240084
+prizes	university college	6	0.33333333	4.36173282
+prizes	university college poetry	6	0.33333333	5.05488000
+problem	see	8	0.44444444	5.90217786
+professor	social	2	0.11111111	2.77761271
+professor	social worker	2	0.11111111	3.03997698
+professor	social worker gwendolyn	2	0.11111111	3.18307782
+professor	trethewey	2	0.11111111	2.56997335
+professor	worker	2	0.11111111	3.03997698
+professor	worker gwendolyn	2	0.11111111	3.18307782
+professor	worker gwendolyn ann	2	0.11111111	3.26312053
+program	university	2	0.11111111	3.60516381
+program	writing	2	0.11111111	6.08449941
+project	started	2	0.11111111	2.91481383
+project	started working	2	0.11111111	2.98892180
+project	started working after	2	0.11111111	3.06896451
+project	upstairs	2	0.11111111	3.25128607
+project	working	2	0.11111111	2.84582096
+project	working after	2	0.11111111	2.91481383
+project	working after finishing	2	0.11111111	2.98892180
+pulitzer	winner	2	0.11111111	6.59532504
+pulitzer prize	winner	2	0.11111111	7.28847222
+read	stanza	6	0.33333333	5.95933627
+reading	world	2	0.11111111	3.32027894
+said	university	2	0.11111111	2.35240084
+san	state	2	0.11111111	5.07289850
+san	state university	2	0.11111111	5.39135223
+san	university	3	0.16666667	2.68887308
+san francisco	state	2	0.11111111	5.83503855
+san francisco	state university	2	0.11111111	6.15349228
+san francisco	university	3	0.16666667	3.45101313
+san francisco state	university	2	0.11111111	4.29831099
+school	york	2	0.11111111	4.03037568
+season	whisper	2	0.11111111	5.93034873
+season	wraps	2	0.11111111	6.15349228
+self	won	2	0.11111111	3.55877077
+self discovery	won	2	0.11111111	4.00505787
+shihab	smile	2	0.11111111	3.92501516
+shihab nye	smile	2	0.11111111	3.92501516
+shihab nye	sunshine	2	0.11111111	3.82970498
+shortage	stranded	2	0.11111111	3.28316128
+shortage	stranded abroad	2	0.11111111	3.36320399
+shortage	zoom	2	0.11111111	2.90367166
+shortage	zoom calls	2	0.11111111	2.95773888
+smile	whisper	2	0.11111111	4.88052661
+smile	wraps	2	0.11111111	5.10367016
+social	trethewey	2	0.11111111	2.64408132
+social	worker	2	0.11111111	3.11408495
+social	worker gwendolyn	2	0.11111111	3.25718579
+social	worker gwendolyn ann	2	0.11111111	3.33722850
+social worker	trethewey	2	0.11111111	2.90644558
+social worker gwendolyn	trethewey	2	0.11111111	3.04954643
+southern	university	2	0.11111111	2.91201663
+southern illinois	university	2	0.11111111	3.60516381
+speaks	week	2	0.11111111	4.39810046
+speaks	week esther	2	0.11111111	4.80356557
+speaks	week esther belin	2	0.11111111	5.20903068
+started	working	2	0.11111111	3.44544208
+started	working after	2	0.11111111	3.51443495
+started	working after finishing	2	0.11111111	3.58854293
+started working after	university	2	0.11111111	1.81340434
+state	university	3	0.16666667	2.99902800
+states	united	2	0.11111111	8.79254961
+stay	subscribe	9	0.50000000	3.01180610
+stranded	zoom	2	0.11111111	3.28316128
+stranded	zoom calls	2	0.11111111	3.33722850
+stranded abroad	zoom	2	0.11111111	3.36320399
+stranded abroad	zoom calls	2	0.11111111	3.41727121
+street	superior	8	0.44444444	5.61449578
+street	west	8	0.44444444	5.20903068
+street	west superior	8	0.44444444	6.30764296
+suite	york	7	0.38888889	2.82640288
+superior	west	8	0.44444444	5.61449578
+superior street	west	8	0.44444444	6.30764296
+surrounded	walled	2	0.11111111	5.20903068
+surrounded	walled garden	2	0.11111111	5.61449578
+terms	use	8	0.44444444	6.22760026
+texas	university	2	0.11111111	3.19969870
+there	within	2	0.11111111	6.84663947
+trethewey	worker	2	0.11111111	2.90644558
+trethewey	worker gwendolyn	2	0.11111111	3.04954643
+trethewey	worker gwendolyn ann	2	0.11111111	3.12958913
+university	utah	2	0.11111111	4.29831099
+university	washington	2	0.11111111	4.29831099
+university	wesleyan	2	0.11111111	4.29831099
+university	working after	2	0.11111111	1.65925366
+university	working after finishing	2	0.11111111	1.73336163
+university	writing	2	0.11111111	2.28340797
+university	york	2	0.11111111	0.63474934
+video	watch	3	0.16666667	7.28847222
+walt	whitman	5	0.27777778	6.08449941
+walt	whitman award	5	0.27777778	6.77764659
+whisper	wraps	2	0.11111111	5.79681734

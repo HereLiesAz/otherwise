@@ -1,0 +1,1063 @@
+{"term": "2nds", "context": {"3rds": 0.45622884, "all": 0.25625478, "either": 0.50417142, "intervals": 0.36496177, "minor": 0.24321817, "repeating": 0.5288173}}
+{"term": "3rds", "context": {"2nds": 0.38157633, "4ths": 0.43124192, "all": 0.20327868, "either": 0.41062884, "either 2nds": 0.43124192, "intervals": 0.29419799, "skips": 0.43124192}}
+{"term": "4ths", "context": {"3rds": 0.57941096, "intervals": 0.47685084, "skips": 0.66098125}}
+{"term": "6th", "context": {"hands": 0.31993008, "harmonic": 0.2545388, "harmonic interval": 0.3774454, "interval": 0.32666315, "largest": 0.36597858, "largest harmonic": 0.39100776, "largest harmonic interval": 0.39100776, "major": 0.15284052, "play": 0.34728404}}
+{"term": "about", "context": {"beginner": 0.11092741, "com": 0.16771926, "detail": 0.29029357, "into": 0.20281298, "know": 0.37409723, "learn": 0.23935062, "many": 0.34383988, "more": 0.20236558, "music theory": 0.02485489, "musicandtheory": 0.16752341, "musicandtheory com": 0.18454511, "song": 0.14849419, "specific": 0.37409723, "teoria": 0.14557863, "teoria com": 0.19118246, "time": 0.23519379, "video": 0.37409723}}
+{"term": "about music", "context": {"theory": 1.0}}
+{"term": "about music theory", "context": {}}
+{"term": "about teoria", "context": {"com": 1.0}}
+{"term": "about teoria com", "context": {}}
+{"term": "above", "context": {"below": 1.0}}
+{"term": "accidentals", "context": {"key": 0.35664873, "key signatures": 0.54666202, "signatures": 0.4897629, "steps": 0.57800918}}
+{"term": "accompaniment", "context": {"lyrics": 0.28216733, "melody": 0.24405022, "piano": 0.15121258, "piano solo": 0.30638655, "read": 0.18700083, "simple": 0.2238721, "solo": 0.30322134, "staff": 0.24275599, "treble": 0.18792527, "treble staff": 0.34240308, "used": 0.18718487, "vocal": 0.33910864, "vocal accompaniment": 0.31670304, "vocalist": 0.32439482}}
+{"term": "according", "context": {}}
+{"term": "account", "context": {}}
+{"term": "across", "context": {"notes": 1.0}}
+{"term": "add", "context": {"cart": 1.0}}
+{"term": "added", "context": {}}
+{"term": "advanced", "context": {"piano": 0.3882171, "piano solo": 0.67880642, "solo": 0.62330516}}
+{"term": "advanced piano", "context": {"solo": 1.0}}
+{"term": "advanced piano solo", "context": {}}
+{"term": "after", "context": {"first": 1.0}}
+{"term": "ages", "context": {"all": 1.0}}
+{"term": "agree", "context": {"com": 0.21955788, "com uses": 0.31359728, "com uses cookies": 0.33342549, "cookies": 0.19041319, "cookies read": 0.23580441, "privacy": 0.23580441, "privacy policy": 0.24353611, "read": 0.2088131, "site": 0.19654379, "teoria com": 0.27956515, "teoria com uses": 0.33342549, "use": 0.21148419, "uses": 0.28369885, "uses cookies": 0.29739646, "using": 0.22424808}}
+{"term": "all", "context": {"2nds": 0.17480383, "3rds": 0.16579526, "ages": 0.27951431, "arrangement": 0.04122289, "arrangements": 0.11997132, "beginner": 0.10159232, "carols": 0.23900676, "christmas": 0.12961859, "come": 0.23900676, "early": 0.08911104, "either": 0.19849922, "either 2nds": 0.21531137, "favorites": 0.11394123, "find": 0.11598174, "halloween": 0.09887369, "including": 0.10592319, "intermediate": 0.07091071, "intervals": 0.10353756, "key": 0.05489541, "key signatures": 0.15912647, "levels": 0.17814417, "levels music": 0.15799168, "long": 0.11060089, "long time": 0.11748414, "long time favorites": 0.11060089, "love": 0.1854587, "main": 0.15092834, "minor": 0.02049034, "most": 0.18368766, "music": 0.03891333, "music including": 0.11060089, "music theory": 0.0084129, "new": 0.04414233, "new original": 0.11060089, "new original pieces": 0.11394123, "night": 0.24966164, "one": 0.12277378, "original": 0.1002172, "original pieces": 0.1074412, "piano sheet": 0.08799787, "piano sheet music": 0.0950191, "piece": 0.04072973, "pieces": 0.12935475, "sheet": 0.07562271, "sheet music": 0.07743495, "shop": 0.19849922, "song": 0.13505036, "theory": 0.02241019, "time": 0.04153325, "time favorites": 0.11394123, "variety": 0.1002172, "view": 0.1854587, "wide": 0.08235281, "wide variety": 0.10159232, "written": 0.11664727}}
+{"term": "all ages", "context": {}}
+{"term": "all halloween", "context": {"music": 0.36308658, "shop": 0.93175541}}
+{"term": "all levels", "context": {"music": 0.19084411, "piano": 0.294095, "piano sheet": 0.49900255, "piano sheet music": 0.51461512, "sheet": 0.38141146, "sheet music": 0.3854412, "theory": 0.26308699}}
+{"term": "all levels music", "context": {"music": 0.19084411, "piano": 0.294095, "piano sheet": 0.49900255, "piano sheet music": 0.51461512, "sheet": 0.38141146, "sheet music": 0.3854412, "theory": 0.26308699}}
+{"term": "all new", "context": {"arrangements": 0.24619473, "favorites": 0.270245, "find": 0.24076314, "including": 0.25932891, "long": 0.26569732, "long time": 0.27506845, "long time favorites": 0.26569732, "music": 0.0462506, "music including": 0.26569732, "original": 0.21930065, "original pieces": 0.26139559, "pieces": 0.2312575, "time": 0.17166579, "time favorites": 0.270245, "variety": 0.25156053, "wide": 0.22723922, "wide variety": 0.25343268}}
+{"term": "all new original", "context": {"arrangements": 0.2620392, "favorites": 0.28664212, "find": 0.2564828, "including": 0.27547519, "long": 0.28198994, "long time": 0.29157642, "long time favorites": 0.28198994, "music": 0.05750054, "music including": 0.28198994, "pieces": 0.24675873, "time": 0.18579766, "time favorites": 0.28664212, "variety": 0.26752831, "wide": 0.24264811, "wide variety": 0.26944348}}
+{"term": "allows", "context": {}}
+{"term": "almost", "context": {"always": 0.73728448, "followed": 0.67558241}}
+{"term": "almost always", "context": {"followed": 1.0}}
+{"term": "along", "context": {}}
+{"term": "alvira", "context": {"guez": 0.38225003, "jos": 0.34293421, "jos rodr": 0.39975902, "jos rodr guez": 0.4898242, "rodr": 0.37915604, "rodr guez": 0.43907483}}
+{"term": "always", "context": {"almost": 0.611445, "followed": 0.55343529, "need": 0.56554787}}
+{"term": "analysis", "context": {"numeral": 0.50708234, "roman": 0.46317416, "roman numeral": 0.58214386, "seventh": 0.43525362}}
+{"term": "animated", "context": {"piano": 1.0}}
+{"term": "answer", "context": {}}
+{"term": "any", "context": {"common": 0.51311367, "halloween": 0.34855429, "piece": 0.36519584, "students": 0.35488671, "time": 0.29024218, "year": 0.52122085}}
+{"term": "any time", "context": {"halloween": 0.52254959, "piece": 0.45360802, "year": 0.72192914}}
+{"term": "appear", "context": {"once": 0.67235279, "tends": 0.74023086}}
+{"term": "appears", "context": {"major": 1.0}}
+{"term": "around", "context": {}}
+{"term": "arpeggios", "context": {}}
+{"term": "arrange", "context": {}}
+{"term": "arranged", "context": {"beginner": 0.56164368, "here": 0.68646522, "music": 0.26950618, "piano": 0.37508439}}
+{"term": "arranged here", "context": {"beginner": 1.0}}
+{"term": "arrangement", "context": {"all": 0.04078211, "available": 0.10780357, "beginner": 0.08877706, "christmas": 0.13994568, "early": 0.1233133, "early intermediate": 0.14620207, "early intermediate level": 0.24816422, "early intermediate piano": 0.19518872, "easy": 0.15298591, "easy piano": 0.19518872, "elementary": 0.12794098, "elementary pianists": 0.22472219, "first": 0.08532605, "intermediate": 0.12193995, "intermediate level": 0.17855634, "intermediate piano": 0.1717467, "key": 0.03795178, "level": 0.12248538, "license": 0.09877, "license only": 0.16801539, "little": 0.22472219, "love": 0.19518872, "main": 0.11414352, "major": 0.01008023, "only": 0.12317449, "original": 0.08741664, "out": 0.15026469, "perfect": 0.10449895, "performance": 0.15807984, "performance piece": 0.16801539, "pianists": 0.11221909, "piano": 0.04767935, "piano solo": 0.16565526, "piece": 0.09208169, "recital": 0.12443596, "sharps": 0.1543961, "single": 0.14221323, "single user": 0.18464778, "single user license": 0.2080898, "solo": 0.13994568, "song": 0.11724967, "theme": 0.14579057, "user": 0.17573553, "user license": 0.19518872, "user license only": 0.18464778}}
+{"term": "arrangements", "context": {"all": 0.15752069, "all new": 0.23743245, "all new original": 0.24703633, "favorites": 0.23743245, "including": 0.22690487, "including all": 0.23743245, "including all new": 0.24703633, "long": 0.23304663, "long time": 0.24208423, "long time favorites": 0.23304663, "music": 0.07459605, "music including": 0.23304663, "music including all": 0.23743245, "new": 0.14578745, "new original": 0.23304663, "new original pieces": 0.23743245, "original": 0.21941298, "original pieces": 0.228898, "pieces": 0.19983255, "time": 0.14236176, "time favorites": 0.23743245}}
+{"term": "arranging", "context": {"music": 1.0}}
+{"term": "articles", "context": {}}
+{"term": "attribution", "context": {"commons": 0.34474232, "creative": 0.32799162, "creative commons": 0.35442226, "international": 0.32063773, "international license": 0.32799162, "license": 0.29245704, "noderivatives": 0.32799162, "noncommercial": 0.34474232, "noncommercial noderivatives": 0.35442226}}
+{"term": "attribution noncommercial", "context": {"commons": 0.395425, "creative": 0.37741773, "creative commons": 0.4058311, "international": 0.36951219, "international license": 0.37741773, "license": 0.33921749, "noderivatives": 0.37741773}}
+{"term": "attribution noncommercial noderivatives", "context": {"commons": 0.4263034, "creative": 0.40760971, "creative commons": 0.43710616, "international": 0.39940282, "international license": 0.40760971, "license": 0.36795333}}
+{"term": "audiences", "context": {"everywhere": 1.0}}
+{"term": "audiences everywhere", "context": {}}
+{"term": "audio", "context": {}}
+{"term": "augmented", "context": {"chord": 0.40078912, "major": 0.31919017, "sixth": 0.56992653, "sixth chord": 0.64239354}}
+{"term": "augmented sixth", "context": {"chord": 0.76974985, "major": 0.63834565}}
+{"term": "augmented sixth chord", "context": {"chord": 0.360617, "dominant": 0.64747368, "dominant chord": 0.60683699, "major": 0.28719693}}
+{"term": "autumn", "context": {}}
+{"term": "available", "context": {"arrangement": 0.11967548, "halloween": 0.13094359, "halloween sheet": 0.18154842, "halloween sheet music": 0.18154842, "license": 0.14502275, "license only": 0.22189382, "music theory": 0.05761814, "music theory pages": 0.18154842, "new spooky": 0.1774062, "new spooky halloween": 0.18597652, "now": 0.17165471, "only": 0.15365076, "pages": 0.15696718, "sheet": 0.08694405, "sheet music": 0.08893435, "sheetmusicplus": 0.19860179, "sheetmusicplusloading": 0.35535668, "single": 0.19325019, "single user": 0.24035785, "single user license": 0.26638144, "spooky": 0.16808812, "spooky halloween": 0.18154842, "spooky halloween sheet": 0.19073292, "theory": 0.02850313, "theory pages": 0.1794439, "user": 0.23046414, "user license": 0.25205963, "user license only": 0.24035785}}
+{"term": "available now", "context": {"halloween": 0.23080566, "halloween sheet": 0.29593913, "halloween sheet music": 0.29593913, "music": 0.05302945, "music theory": 0.13642847, "music theory pages": 0.29593913, "new spooky": 0.29060769, "new spooky halloween": 0.30163855, "pages": 0.26430062, "sheet": 0.17417384, "sheet music": 0.17673556, "spooky": 0.27861438, "spooky halloween": 0.29593913, "spooky halloween sheet": 0.30776051, "theory": 0.09895452, "theory pages": 0.29323041}}
+{"term": "average", "context": {"rating": 0.8036569, "sort": 0.59509293}}
+{"term": "average rating", "context": {"sort": 1.0}}
+{"term": "avoid", "context": {}}
+{"term": "award", "context": {"classic": 0.54710457, "merlot": 0.46203444, "merlot classic": 0.66311801, "music": 0.2178882}}
+{"term": "bach", "context": {}}
+{"term": "back", "context": {}}
+{"term": "balanced", "context": {"melody": 1.0}}
+{"term": "bar", "context": {"each": 0.28713613, "end": 0.58865779, "form": 0.35533418, "line": 0.45862136, "note": 0.30339812, "two": 0.37734401}}
+{"term": "based", "context": {}}
+{"term": "basic", "context": {"phrase": 0.5432675, "repeated": 0.6230772, "repetition": 0.5627035}}
+{"term": "bass", "context": {"clefs": 0.69003453, "simple": 0.44381021, "treble": 0.57173845}}
+{"term": "bass clefs", "context": {"treble": 1.0}}
+{"term": "beat", "context": {"sixth": 1.0}}
+{"term": "beats", "context": {}}
+{"term": "beautiful", "context": {}}
+{"term": "because", "context": {"interval": 0.37921105, "must": 0.5393121, "occurs": 0.5393121, "same": 0.30714668, "set": 0.4244347}}
+{"term": "beethoven", "context": {"sonata": 1.0}}
+{"term": "before", "context": {"chord": 0.53448722, "final": 0.84517656}}
+{"term": "begin", "context": {}}
+{"term": "beginner", "context": {"about": 0.07655667, "all": 0.0915194, "arranged": 0.22252148, "arranged here": 0.29550389, "arrangement": 0.08083916, "cover": 0.29550389, "duet": 0.22252148, "dynamics": 0.25901268, "early": 0.12397918, "friendly": 0.29550389, "fun": 0.1769831, "hand": 0.17298277, "here": 0.16333086, "intermediate": 0.10758342, "intermediate level": 0.17428273, "late": 0.19306013, "left": 0.20820534, "left hand": 0.2355176, "let": 0.2376667, "level": 0.1232253, "little": 0.2376667, "note": 0.08799664, "pianists": 0.13522294, "piano": 0.03996274, "piece": 0.08039489, "simple": 0.10870757, "song": 0.13980371, "teacher": 0.1433383, "while": 0.20117549, "written": 0.1232253}}
+{"term": "beginner arrangement", "context": {}}
+{"term": "beginner friendly", "context": {}}
+{"term": "beginner pianists", "context": {"fun": 0.59930041, "piece": 0.40150826, "while": 0.69255334}}
+{"term": "beginner piano", "context": {"let": 1.0}}
+{"term": "beginners", "context": {"music": 0.61208416, "piano": 0.79079263}}
+{"term": "beginning", "context": {"same": 1.0}}
+{"term": "begins", "context": {"form": 1.0}}
+{"term": "bells", "context": {}}
+{"term": "belong", "context": {"same": 1.0}}
+{"term": "below", "context": {"above": 0.43010394, "button": 0.26841979, "click": 0.26067131, "hear": 0.26841979, "looking": 0.27581805, "minor": 0.15296571, "sample": 0.2840886, "sample click": 0.29346498, "sheetmusicplus": 0.28707707, "sound": 0.26279931, "sound sample": 0.30428921, "sound sample click": 0.30428921}}
+{"term": "best", "context": {"music": 0.39594292, "sheet": 0.6466623, "sheet music": 0.65196401}}
+{"term": "between", "context": {"hands": 0.44031541, "keys": 0.40351842, "other": 0.5345077, "two": 0.4645493, "written": 0.37655105}}
+{"term": "black", "context": {"melody": 1.0}}
+{"term": "both", "context": {"called": 0.56495522, "major": 0.25041046, "melody": 0.43077667, "minor": 0.28877283, "play": 0.46592808, "same": 0.3634184}}
+{"term": "brianne", "context": {"lundberg": 1.0}}
+{"term": "brianne lundberg", "context": {}}
+{"term": "bridge", "context": {"song": 1.0}}
+{"term": "brief", "context": {}}
+{"term": "bring", "context": {}}
+{"term": "build", "context": {}}
+{"term": "building", "context": {}}
+{"term": "builds", "context": {}}
+{"term": "bundle", "context": {"color": 0.86621358, "note": 0.49967393}}
+{"term": "button", "context": {"below": 0.28679675, "click": 0.29575785, "hear": 0.30403682, "looking": 0.31194159, "sample": 0.32077837, "sample click": 0.33079669, "sheetmusicplus": 0.32397145, "sound": 0.29803154, "sound sample": 0.34236199, "sound sample click": 0.34236199}}
+{"term": "button below", "context": {"click": 0.30933141, "hear": 0.31776493, "looking": 0.32581726, "sample": 0.33481901, "sample click": 0.34502435, "sheetmusicplus": 0.3380717, "sound": 0.31164754, "sound sample": 0.35680556, "sound sample click": 0.35680556}}
+{"term": "cadence", "context": {"half": 1.0}}
+{"term": "call", "context": {}}
+{"term": "called", "context": {"both": 0.54374115, "same": 0.43602272, "sometimes": 0.71709814}}
+{"term": "came", "context": {}}
+{"term": "care", "context": {}}
+{"term": "caribbean", "context": {"island": 0.44634414, "made": 0.43017603, "puerto": 0.44634414, "puerto rico": 0.4661323, "rico": 0.44634414}}
+{"term": "caribbean island", "context": {"made": 0.48154263, "puerto": 0.49884541, "puerto rico": 0.52002231, "rico": 0.49884541}}
+{"term": "carols", "context": {"all": 0.57594593, "christmas": 0.81748779}}
+{"term": "carrying", "context": {"chord": 1.0}}
+{"term": "cart", "context": {"add": 0.70710678, "shopping": 0.70710678}}
+{"term": "category", "context": {"dictation": 0.30068624, "dominants": 0.43026429, "exercises": 0.26231179, "new exercises": 0.43026429, "notes": 0.1808416, "secondary": 0.37324393, "secondary dominants": 0.49652942, "using": 0.22796801}}
+{"term": "category using", "context": {"dictation": 0.81881165, "notes": 0.57406226}}
+{"term": "change", "context": {}}
+{"term": "changes", "context": {"intervals": 1.0}}
+{"term": "choice", "context": {"classical": 0.23989544, "classical piano": 0.29176946, "classical piano recital": 0.32317629, "excellent": 0.3481053, "great": 0.21652869, "halloween": 0.17574771, "holiday": 0.30548888, "makes": 0.32317629, "performance": 0.20969026, "piano": 0.09228682, "piano recital": 0.28055987, "piano recital piece": 0.29176946, "piece": 0.1395057, "recital": 0.21652869, "recital piece": 0.2710823}}
+{"term": "choose", "context": {}}
+{"term": "chopin", "context": {"major": 0.39214055, "ric": 0.91990531}}
+{"term": "chord", "context": {"augmented": 0.23973518, "augmented sixth": 0.28591751, "augmented sixth chord": 0.23973518, "before": 0.28591751, "carrying": 0.33209985, "chords": 0.09544191, "dominant": 0.28591751, "dominant chord": 0.25890258, "keys": 0.16464317, "major": 0.04640853, "minor": 0.06913657, "neapolitan": 0.2805845, "only": 0.12804314, "seventh": 0.24913482, "sixth": 0.19638846, "sixth chord": 0.23973518, "tone": 0.13867421, "tonic": 0.27564691, "two": 0.15590222, "used": 0.21584047}}
+{"term": "chords", "context": {"chord": 0.13905564, "flowing": 0.35516145, "full": 0.39452129, "jazz": 0.46180739, "learn": 0.28535382, "major": 0.21331174, "minor": 0.25506852, "music": 0.13821091, "neapolitan": 0.38675128, "note": 0.1263148, "seventh": 0.33013312}}
+{"term": "chorus", "context": {"during": 0.54985066, "final": 0.46083042, "harmonic": 0.31012348, "simple": 0.30168325, "song": 0.34954495, "verse": 0.41943837}}
+{"term": "christmas", "context": {"all": 0.1404408, "arrangement": 0.15326897, "carols": 0.36756636, "classic": 0.24783894, "classic piano": 0.32367673, "holiday": 0.32367673, "intermediate": 0.1854355, "intermediate level": 0.2656578, "level": 0.2042487, "piano": 0.10410504, "piano solos": 0.41145598, "solos": 0.36756636, "vol": 0.29800294}}
+{"term": "christmas carols", "context": {}}
+{"term": "christmas piano", "context": {"piano": 1.0}}
+{"term": "christmas vol", "context": {"classic": 0.59454722, "classic piano": 0.72689514, "piano": 0.34371073}}
+{"term": "chromatic", "context": {"like": 0.51601232, "musical": 0.56754691, "passages": 0.64157758}}
+{"term": "chromatic passages", "context": {"like": 0.67500805, "musical": 0.73781036}}
+{"term": "chromatically", "context": {}}
+{"term": "church", "context": {"performance": 1.0}}
+{"term": "circle", "context": {}}
+{"term": "class", "context": {"content": 0.55200293, "row": 0.42711832, "same": 0.3881912, "type": 0.60180586}}
+{"term": "classes", "context": {"each": 0.41887745, "pitch": 0.65973032, "set": 0.62393716}}
+{"term": "classic", "context": {"award": 0.38392844, "christmas": 0.29507315, "christmas vol": 0.40561593, "merlot": 0.29507315, "music": 0.13887247, "piano": 0.12250984, "piano christmas": 0.40561593, "piano christmas vol": 0.43618274, "vol": 0.35336163}}
+{"term": "classic award", "context": {"merlot": 0.87809066, "music": 0.47849429}}
+{"term": "classic piano", "context": {"christmas": 0.48301222, "christmas vol": 0.62156552, "piano": 0.26672296, "vol": 0.55607046}}
+{"term": "classic piano christmas", "context": {"piano": 0.47137943, "vol": 0.88193051}}
+{"term": "classical", "context": {"choice": 0.28077241, "contemporary": 0.47564046, "holiday": 0.37588438, "level": 0.24016128, "music": 0.10411529, "piano": 0.12635377, "piano recital": 0.34670759, "piano recital piece": 0.35982724, "piece": 0.1816185, "recital": 0.27176582, "recital piece": 0.3356151}}
+{"term": "classical music", "context": {}}
+{"term": "classical piano", "context": {"choice": 0.46753374, "level": 0.41193234, "piece": 0.33178039, "recital": 0.45520266, "recital piece": 0.54261981}}
+{"term": "classical piano recital", "context": {"choice": 0.65354928, "level": 0.58337928, "piece": 0.48222605}}
+{"term": "classics", "context": {"original": 1.0}}
+{"term": "clearly", "context": {}}
+{"term": "clef", "context": {"reading": 0.81104648, "treble": 0.58498171}}
+{"term": "clefs", "context": {"bass": 0.76302557, "treble": 0.6463683}}
+{"term": "click", "context": {"below": 0.25997995, "button": 0.27607254, "button below": 0.28345118, "hear": 0.27607254, "here": 0.29275824, "image": 0.43732788, "looking": 0.28345118, "sample": 0.2916998, "sheetmusicplus": 0.29468035, "sound": 0.27046697, "sound sample": 0.31184684}}
+{"term": "click here", "context": {}}
+{"term": "climax", "context": {}}
+{"term": "close", "context": {"cookies": 0.20360183, "cookies read": 0.24704235, "information": 0.28152302, "menu": 0.41707084, "more": 0.17348313, "more information": 0.28152302, "policy": 0.25444178, "privacy": 0.24704235, "privacy policy": 0.25444178, "read": 0.221211, "toggle": 0.29227324, "toggle menu": 0.45835833}}
+{"term": "close menu", "context": {}}
+{"term": "cobwebs", "context": {"sky": 1.0}}
+{"term": "coda", "context": {}}
+{"term": "collection", "context": {"music": 1.0}}
+{"term": "color", "context": {"bundle": 0.86621358, "note": 0.49967393}}
+{"term": "com", "context": {"about": 0.16674191, "about teoria": 0.39275308, "agree": 0.18738303, "cookies": 0.16556612, "music": 0.03387456, "musicandtheory": 0.27069835, "piano": 0.05539152, "piano sheet": 0.17497389, "piano sheet music": 0.18408525, "search": 0.29774746, "search teoria": 0.39275308, "sheet": 0.10634869, "sheet music": 0.10870041, "site": 0.17079832, "teoria": 0.19631533, "theory": 0.00654629, "theory musicandtheory": 0.34018697, "uses": 0.24518135, "uses cookies": 0.25687165, "using": 0.19444272}}
+{"term": "com uses", "context": {"agree": 0.45431863, "cookies": 0.41728466, "site": 0.42616627, "teoria": 0.46948111, "using": 0.46630237}}
+{"term": "com uses cookies", "context": {"agree": 0.49994803, "site": 0.47081051, "teoria": 0.5156411, "using": 0.51235113}}
+{"term": "combination", "context": {"some": 1.0}}
+{"term": "combined", "context": {}}
+{"term": "combines", "context": {}}
+{"term": "come", "context": {"all": 0.43902142, "grinning": 0.8984766}}
+{"term": "comes", "context": {}}
+{"term": "common", "context": {"any": 0.58300562, "rock": 0.48139935, "tend": 0.65449149}}
+{"term": "commons", "context": {"attribution": 0.32694911, "attribution noncommercial": 0.34884678, "attribution noncommercial noderivatives": 0.36227832, "creative": 0.30188263, "international": 0.2949083, "international license": 0.30188263, "license": 0.2681821, "noderivatives": 0.30188263, "noncommercial": 0.31776877, "noncommercial noderivatives": 0.32694911}}
+{"term": "commons attribution", "context": {"creative": 0.37741773, "international": 0.36951219, "international license": 0.37741773, "license": 0.33921749, "noderivatives": 0.37741773, "noncommercial": 0.395425, "noncommercial noderivatives": 0.4058311}}
+{"term": "commons attribution noncommercial", "context": {"creative": 0.45717546, "international": 0.44837424, "international license": 0.45717546, "license": 0.41464724, "noderivatives": 0.45717546}}
+{"term": "complete", "context": {"lyrics": 1.0}}
+{"term": "complexity", "context": {}}
+{"term": "composed", "context": {}}
+{"term": "composers", "context": {}}
+{"term": "composing", "context": {"music": 0.63883733, "theory": 0.76934184}}
+{"term": "composition", "context": {"early": 0.42984359, "early intermediate": 0.4726827, "intermediate": 0.39614368, "note": 0.40842083, "single": 0.51775299}}
+{"term": "compositional", "context": {}}
+{"term": "compound", "context": {}}
+{"term": "concert", "context": {}}
+{"term": "configuration", "context": {}}
+{"term": "considered", "context": {"major": 1.0}}
+{"term": "constantly", "context": {}}
+{"term": "construction", "context": {"functions": 0.46118297, "harmonic": 0.30605326, "harmonic functions": 0.48418782, "identification": 0.42875945, "secondary": 0.43571742, "seventh": 0.29243715}}
+{"term": "contain", "context": {"note": 1.0}}
+{"term": "contains", "context": {}}
+{"term": "contemporary", "context": {"classical": 1.0}}
+{"term": "content", "context": {"class": 0.55908496, "row": 0.45060161, "skip": 0.69597572}}
+{"term": "cookies", "context": {"agree": 0.18883006, "close": 0.21097582, "com": 0.19238196, "com uses": 0.2856395, "information": 0.2442229, "information close": 0.25598965, "more": 0.13227005, "more information": 0.2442229, "more information close": 0.25598965, "policy": 0.21616083, "privacy": 0.20849341, "privacy policy": 0.21616083, "read": 0.18172652, "site": 0.16955922, "teoria": 0.19920907, "teoria com": 0.25189032, "teoria com uses": 0.30530286, "use": 0.1843754, "uses": 0.25598965, "using": 0.19703316}}
+{"term": "cookies read", "context": {"agree": 0.26152445, "close": 0.28629165, "information": 0.32347425, "information close": 0.33663386, "more": 0.19826932, "more information": 0.32347425, "more information close": 0.33663386, "policy": 0.29209042, "privacy": 0.28351539, "privacy policy": 0.29209042, "site": 0.23997248, "use": 0.25654249}}
+{"term": "countless", "context": {}}
+{"term": "course", "context": {"key": 1.0}}
+{"term": "cover", "context": {"beginner": 1.0}}
+{"term": "create", "context": {}}
+{"term": "created", "context": {"each": 1.0}}
+{"term": "creative", "context": {"attribution": 0.28958465, "attribution noncommercial": 0.30997033, "attribution noncommercial noderivatives": 0.32247445, "commons": 0.2810382, "commons attribution": 0.30997033, "commons attribution noncommercial": 0.33726369, "international": 0.2597562, "international license": 0.26624896, "license": 0.2348754, "noderivatives": 0.26624896, "noncommercial": 0.2810382, "noncommercial noderivatives": 0.28958465}}
+{"term": "creative commons", "context": {"attribution": 0.34271335, "attribution noncommercial": 0.36503994, "attribution noncommercial noderivatives": 0.37873458, "international": 0.31004495, "international license": 0.31715588, "license": 0.28279525, "noderivatives": 0.31715588, "noncommercial": 0.3333532, "noncommercial noderivatives": 0.34271335}}
+{"term": "creative commons attribution", "context": {"international": 0.39940282, "international license": 0.40760971, "license": 0.36795333, "noderivatives": 0.40760971, "noncommercial": 0.4263034, "noncommercial noderivatives": 0.43710616}}
+{"term": "custom", "context": {}}
+{"term": "cut", "context": {"time": 1.0}}
+{"term": "cut time", "context": {}}
+{"term": "cycle", "context": {"song": 1.0}}
+{"term": "dance", "context": {}}
+{"term": "day", "context": {}}
+{"term": "decided", "context": {}}
+{"term": "degree", "context": {}}
+{"term": "degrees", "context": {"scale": 1.0}}
+{"term": "derived", "context": {"row": 0.71360094, "tone": 0.70055242}}
+{"term": "designed", "context": {"discover": 0.25127903, "discover innovative": 0.2560874, "discover innovative music": 0.26674896, "help": 0.21564606, "innovative": 0.26674896, "innovative music": 0.27919514, "innovative music theory": 0.30292117, "language": 0.27919514, "materials": 0.27697098, "music": 0.06721873, "music theory": 0.11222661, "music theory materials": 0.29414588, "students": 0.20200229, "students understand": 0.25127903, "theory": 0.10863801, "theory materials": 0.27271245, "understand": 0.25364443}}
+{"term": "desired", "context": {}}
+{"term": "detail", "context": {"about": 0.46532652, "following": 0.65061911, "into": 0.60013831}}
+{"term": "detail about", "context": {"following": 0.73303707, "into": 0.6801887}}
+{"term": "details", "context": {}}
+{"term": "determine", "context": {"pitch": 1.0}}
+{"term": "develop", "context": {"reading": 0.51318243, "reading skills": 0.66202071, "skills": 0.54623472}}
+{"term": "diatonic", "context": {}}
+{"term": "dictation", "context": {"category": 0.28890755, "category using": 0.38523555, "exercises": 0.23653099, "keys": 0.23320567, "major": 0.10727521, "major keys": 0.38523555, "melodic": 0.2856093, "minor": 0.13360092, "minor keys": 0.38523555, "new": 0.20988745, "new exercises": 0.39790434, "notes": 0.13007807, "using": 0.17535842}}
+{"term": "different", "context": {"same": 1.0}}
+{"term": "digital", "context": {}}
+{"term": "diminished", "context": {}}
+{"term": "discover", "context": {"designed": 0.25202147, "favorites": 0.25833993, "help": 0.22713179, "innovative": 0.27838569, "innovative music": 0.29086863, "innovative music theory": 0.31466477, "long time favorites": 0.25406883, "materials": 0.25833993, "materials designed": 0.27284804, "music": 0.04796794, "music theory": 0.12340677, "music theory materials": 0.30586355, "theory": 0.08950961, "theory materials": 0.2843668, "theory materials designed": 0.29086863, "time favorites": 0.25833993}}
+{"term": "discover innovative", "context": {"designed": 0.27276336, "favorites": 0.27947345, "help": 0.24633101, "long time favorites": 0.27493762, "materials": 0.27947345, "materials designed": 0.29488078, "music": 0.0560625, "music theory": 0.13617707, "music theory materials": 0.3299426, "students": 0.23179879, "students understand": 0.28428434, "theory": 0.10017894, "theory materials": 0.30711347, "theory materials designed": 0.3140183, "time favorites": 0.27947345}}
+{"term": "discover innovative music", "context": {"designed": 0.27971026, "favorites": 0.28631622, "help": 0.25368808, "long time favorites": 0.28185077, "materials": 0.28631622, "materials designed": 0.30148446, "students": 0.23938137, "students understand": 0.29105245, "theory": 0.10980398, "theory materials": 0.31352732, "theory materials designed": 0.320325, "time favorites": 0.28631622, "understand": 0.29353279}}
+{"term": "dissonance", "context": {}}
+{"term": "dissonant", "context": {}}
+{"term": "doesn", "context": {}}
+{"term": "dominant", "context": {"augmented sixth chord": 0.83297733, "chord": 0.55330711}}
+{"term": "dominant chord", "context": {"augmented sixth chord": 0.64390719, "chord": 0.4132397, "sixth chord": 0.64390719}}
+{"term": "dominants", "context": {"category": 0.66234561, "secondary": 0.74919844}}
+{"term": "don", "context": {}}
+{"term": "done", "context": {}}
+{"term": "double", "context": {}}
+{"term": "down", "context": {}}
+{"term": "downbeat", "context": {}}
+{"term": "duet", "context": {"beginner": 0.50731727, "piano": 0.3388034, "teacher": 0.57448496, "two": 0.54571831}}
+{"term": "during", "context": {"chorus": 1.0}}
+{"term": "dyads", "context": {}}
+{"term": "dynamic", "context": {"great": 1.0}}
+{"term": "dynamics", "context": {"beginner": 0.63138725, "hand": 0.77546769}}
+{"term": "each", "context": {"bar": 0.22869477, "classes": 0.27899842, "created": 0.35872781, "first": 0.13925524, "key": 0.08252733, "line": 0.23154113, "major": 0.08461345, "major key": 0.25812052, "minor": 0.07503661, "minor key": 0.21413153, "note": 0.24068273, "notes": 0.20903661, "other": 0.24192636, "pitch": 0.27899842, "pitch classes": 0.35872781, "prelude": 0.27899842, "scale": 0.24192636, "tone": 0.14804087, "use": 0.10548567}}
+{"term": "each major", "context": {"key": 0.48850289, "minor": 0.47463312, "minor key": 0.73218053}}
+{"term": "each major key", "context": {"key": 0.48850289, "minor": 0.47463312, "minor key": 0.73218053}}
+{"term": "each other", "context": {}}
+{"term": "ear", "context": {"exercises": 0.46197326, "music": 0.19149552, "music theory": 0.31063016, "theory": 0.25709902, "training": 0.532732, "training exercises": 0.55092267}}
+{"term": "ear training", "context": {"exercises": 0.69461434, "music": 0.32609694, "music theory": 0.48841414, "theory": 0.41547964}}
+{"term": "ear training exercises", "context": {"music": 0.46627226, "music theory": 0.66953255, "theory": 0.57820096}}
+{"term": "early", "context": {"all": 0.10397668, "arrangement": 0.14543973, "beginner": 0.16058348, "composition": 0.27087292, "elementary": 0.20677469, "great": 0.20264075, "intermediate": 0.19969688, "intermediate level": 0.2388238, "intermediate pianists": 0.30130482, "intermediate piano": 0.28608887, "late": 0.23549685, "late elementary": 0.27365653, "level": 0.17269188, "music": 0.01066663, "perfect": 0.17912639, "performance": 0.19505638, "performance piece": 0.25403976, "pianists": 0.16058348, "piano": 0.09249472, "piano arrangement": 0.24600824, "piece": 0.14486429, "themes": 0.27365653, "written": 0.17269188}}
+{"term": "early intermediate", "context": {"arrangement": 0.18801653, "composition": 0.3247837, "elementary": 0.25489364, "great": 0.25038616, "late": 0.28621109, "late elementary": 0.32781883, "level": 0.21773116, "music": 0.04106551, "perfect": 0.22474708, "performance": 0.24211647, "performance piece": 0.30642951, "pianists": 0.20452866, "piano": 0.13028749, "piano arrangement": 0.29767228, "piece": 0.1873891, "themes": 0.32781883}}
+{"term": "early intermediate level", "context": {"arrangement": 0.70780221, "piece": 0.70641066}}
+{"term": "early intermediate pianists", "context": {"elementary": 0.52834197, "late": 0.57120616, "late elementary": 0.62815467}}
+{"term": "early intermediate piano", "context": {"arrangement": 0.35540875, "perfect": 0.45009967, "performance": 0.4746929, "performance piece": 0.56575337, "piece": 0.35452037}}
+{"term": "easily", "context": {"hands": 1.0}}
+{"term": "easy", "context": {"arrangement": 0.2468427, "find": 0.37364305, "music": 0.10029271, "own": 0.552368, "piano": 0.21223603, "piano arrangement": 0.42224717, "song": 0.39661452, "written": 0.32194818}}
+{"term": "easy piano", "context": {"arrangement": 0.5147006, "music": 0.27519433, "piano": 0.39632783, "sheet": 0.49876711, "sheet music": 0.50349478}}
+{"term": "easy piano arrangement", "context": {"elementary": 1.0}}
+{"term": "edition", "context": {}}
+{"term": "eighth", "context": {"major": 0.63603165, "notes": 0.77166297}}
+{"term": "eighth notes", "context": {"major": 1.0}}
+{"term": "either", "context": {"2nds": 0.58621802, "3rds": 0.57086273, "all": 0.33834579, "intervals": 0.46474327}}
+{"term": "either 2nds", "context": {"3rds": 0.69808003, "all": 0.42733743, "intervals": 0.57451458}}
+{"term": "element", "context": {}}
+{"term": "elementary", "context": {"arrangement": 0.13590682, "early": 0.18623265, "early intermediate": 0.21054651, "early intermediate pianists": 0.31885701, "easy piano arrangement": 0.3863281, "great": 0.21232678, "includes": 0.28748474, "intermediate": 0.16710585, "intermediate pianists": 0.30118906, "large": 0.26682035, "large print": 0.27628749, "late": 0.24191878, "pianists": 0.17444769, "piano arrangement": 0.25138592, "print": 0.26682035, "written": 0.18535318}}
+{"term": "elementary pianists", "context": {"arrangement": 0.46330524, "piano arrangement": 0.68743167, "written": 0.5592727}}
+{"term": "end", "context": {"bar": 1.0}}
+{"term": "ending", "context": {}}
+{"term": "ends", "context": {}}
+{"term": "energy", "context": {"into": 1.0}}
+{"term": "enjoy", "context": {"music": 1.0}}
+{"term": "entire", "context": {}}
+{"term": "entirely", "context": {}}
+{"term": "espa", "context": {}}
+{"term": "especially", "context": {"play": 1.0}}
+{"term": "etc", "context": {}}
+{"term": "eve", "context": {"hallow": 1.0}}
+{"term": "even", "context": {}}
+{"term": "ever", "context": {}}
+{"term": "everett", "context": {}}
+{"term": "every", "context": {"out": 1.0}}
+{"term": "everywhere", "context": {"audiences": 1.0}}
+{"term": "exactly", "context": {}}
+{"term": "example", "context": {"following": 0.41798133, "major": 0.22219882, "prime": 0.52089495, "row": 0.35906337, "same": 0.32300105, "there": 0.52089495}}
+{"term": "examples", "context": {"few": 1.0}}
+{"term": "excellent", "context": {"choice": 0.72201865, "performance": 0.69187359}}
+{"term": "excellent choice", "context": {"performance": 1.0}}
+{"term": "exercise", "context": {"more": 0.55358789, "new": 0.57380108, "using": 0.6035667}}
+{"term": "exercises", "context": {"category": 0.26796379, "dictation": 0.25147858, "ear": 0.28921692, "ear training": 0.31917152, "music": 0.06419867, "music theory": 0.13878254, "music theory ear": 0.34042464, "new": 0.18395001, "reading": 0.25483721, "secondary": 0.29564507, "seventh": 0.16327501, "theory": 0.10526954, "theory ear": 0.31917152, "theory ear training": 0.37037924, "training": 0.27782871}}
+{"term": "exhibit", "context": {}}
+{"term": "experience", "context": {"help": 0.8829813, "music": 0.46940816}}
+{"term": "expressive", "context": {}}
+{"term": "extended", "context": {}}
+{"term": "faces", "context": {}}
+{"term": "fact", "context": {}}
+{"term": "faithful", "context": {}}
+{"term": "falls", "context": {}}
+{"term": "famous", "context": {}}
+{"term": "fantastic", "context": {}}
+{"term": "favorite", "context": {}}
+{"term": "favorites", "context": {"all": 0.14969229, "all new": 0.26078183, "all new original": 0.27039143, "arrangements": 0.23757373, "discover": 0.26543638, "discover innovative": 0.27039143, "discover innovative music": 0.28137823, "including all new": 0.27039143, "long": 0.2563934, "long time": 0.26543638, "new": 0.1690823, "new original": 0.2563934, "new original pieces": 0.26078183, "original": 0.2116214, "original pieces": 0.2522423, "pieces": 0.22315956, "time": 0.16565457}}
+{"term": "features", "context": {}}
+{"term": "feel", "context": {}}
+{"term": "few", "context": {"examples": 1.0}}
+{"term": "few examples", "context": {}}
+{"term": "fifths", "context": {"keys": 0.49481839, "major": 0.29055412, "relative": 0.59244314, "use": 0.41722236, "used": 0.38166699}}
+{"term": "figure", "context": {}}
+{"term": "filled", "context": {}}
+{"term": "film", "context": {"theatre": 1.0}}
+{"term": "filter", "context": {"results": 1.0}}
+{"term": "filter results", "context": {}}
+{"term": "filters", "context": {"reset": 1.0}}
+{"term": "final", "context": {"before": 0.617224, "chorus": 0.51729609, "times": 0.59282316}}
+{"term": "final chorus", "context": {}}
+{"term": "find", "context": {"all": 0.13664657, "all new": 0.20835324, "all new original": 0.21697104, "easy": 0.27578199, "including": 0.19890661, "including all": 0.20835324, "including all new": 0.21697104, "music": 0.04242873, "music including": 0.20441775, "music including all": 0.20835324, "new": 0.12611805, "new original": 0.20441775, "new original pieces": 0.20835324, "perfect": 0.18461012, "perfect piece": 0.40342699, "performer": 0.21697104, "piece": 0.12209741, "student": 0.2125274, "teacher": 0.20441775, "teacher student": 0.21697104, "variety": 0.19218396, "wide": 0.17113661, "wide variety": 0.19380409}}
+{"term": "fine", "context": {}}
+{"term": "finger", "context": {"keys": 0.74413549, "only": 0.66802873}}
+{"term": "fingers", "context": {"hand": 1.0}}
+{"term": "first", "context": {"after": 0.39309438, "arrangement": 0.10446707, "each": 0.13582415, "intervals": 0.23734634, "inversion": 0.39309438, "last": 0.28321672, "little": 0.31532943, "major": 0.0869038, "measures": 0.23010656, "notes": 0.11013287, "piano": 0.0495067, "row": 0.21720098, "sharp": 0.39309438, "verse": 0.27917078, "year": 0.2662652}}
+{"term": "first inversion", "context": {}}
+{"term": "first year", "context": {"piano": 1.0}}
+{"term": "five", "context": {"types": 1.0}}
+{"term": "flat", "context": {"major": 1.0}}
+{"term": "flats", "context": {"key": 0.48868289, "minor": 0.43984393, "sharps": 0.75347618}}
+{"term": "flowing", "context": {"chords": 0.3212716, "full": 0.63849629, "full chords": 0.69936189}}
+{"term": "focus", "context": {}}
+{"term": "folk", "context": {"traditional": 1.0}}
+{"term": "follow", "context": {"indicate": 0.35864275, "lyrics": 0.27228495, "lyrics indicate": 0.37386883, "notes": 0.13389105, "tend": 0.45039031, "teoriaeng": 0.41652902, "tweet": 0.41652902, "used": 0.17905862, "written": 0.24005268}}
+{"term": "follow teoriaeng", "context": {"tweet": 1.0}}
+{"term": "followed", "context": {"almost": 0.43830121, "almost always": 0.49019653, "always": 0.43295114, "however": 0.49019653, "last": 0.37397873}}
+{"term": "following", "context": {"detail": 0.39652772, "detail about": 0.42674387, "example": 0.34487286, "follows": 0.47839873, "into": 0.31106458, "prelude": 0.39652772, "use": 0.24260543}}
+{"term": "following example", "context": {}}
+{"term": "follows", "context": {"following": 1.0}}
+{"term": "form", "context": {"bar": 0.3011695, "begins": 0.43954505, "last": 0.31966427, "main": 0.2696179, "main form": 0.43954505, "music": 0.04081041, "out": 0.29273616, "same": 0.21680312, "scale": 0.31524999, "some": 0.33804154}}
+{"term": "forms", "context": {"one": 0.52742878, "piece": 0.42000632, "row": 0.51242716, "two": 0.53181951}}
+{"term": "fortissimo", "context": {}}
+{"term": "forward", "context": {}}
+{"term": "found", "context": {"music": 1.0}}
+{"term": "four", "context": {"note": 1.0}}
+{"term": "french", "context": {}}
+{"term": "friendly", "context": {"beginner": 1.0}}
+{"term": "full", "context": {"chords": 0.48789318, "flowing": 0.87290334}}
+{"term": "full chords", "context": {"flowing": 1.0}}
+{"term": "fun", "context": {"beginner": 0.2858521, "beginner pianists": 0.47268216, "halloween": 0.31637321, "perfect": 0.30897463, "pianists": 0.2858521, "piano": 0.16647046, "piece": 0.23177396, "play": 0.39237457, "while": 0.42685128}}
+{"term": "fun halloween", "context": {"time": 1.0}}
+{"term": "functions", "context": {"construction": 0.5740262, "harmonic": 0.421296, "identification": 0.5740262, "seventh": 0.40434827}}
+{"term": "genre", "context": {"sort": 1.0}}
+{"term": "get", "context": {}}
+{"term": "give", "context": {"note": 1.0}}
+{"term": "goes", "context": {}}
+{"term": "going", "context": {}}
+{"term": "good", "context": {}}
+{"term": "grand", "context": {}}
+{"term": "great", "context": {"choice": 0.24285808, "dynamic": 0.4296015, "early": 0.20492764, "early intermediate": 0.23222806, "elementary": 0.23840759, "halloween": 0.18848715, "harmonic": 0.1921068, "intermediate": 0.18345143, "minor": 0.12395593, "pianists": 0.1916951, "piano": 0.09487761, "piano recital": 0.30604423, "piano recital piece": 0.31861687, "piece": 0.14783819, "play": 0.27808391, "recital": 0.234227, "recital piece": 0.29541421}}
+{"term": "great choice", "context": {"piano": 0.21524234, "piano recital": 0.48790823, "piano recital piece": 0.50414248, "piece": 0.28362694, "recital": 0.39517526, "recital piece": 0.47418237}}
+{"term": "greater", "context": {}}
+{"term": "grid", "context": {}}
+{"term": "grim", "context": {}}
+{"term": "grinning", "context": {"come": 1.0}}
+{"term": "guez", "context": {"alvira": 0.47588992, "jos": 0.46832618, "jos rodr": 0.53907138, "rodr": 0.51342129}}
+{"term": "guez alvira", "context": {"jos": 0.53519859, "jos rodr": 0.6108727, "rodr": 0.58343553}}
+{"term": "guitar", "context": {}}
+{"term": "half", "context": {"cadence": 1.0}}
+{"term": "half cadence", "context": {}}
+{"term": "hallow", "context": {"eve": 1.0}}
+{"term": "halloween", "context": {"all": 0.11056129, "any": 0.22488226, "any time": 0.29197113, "available": 0.13332246, "available now": 0.18258, "choice": 0.18679746, "fun": 0.24314211, "great": 0.17861829, "minor": 0.07412081, "music": 0.02113888, "music theory": 0.06061574, "music theory pages": 0.18679746, "new": 0.10056865, "new spooky": 0.18258, "now": 0.17672401, "pages": 0.16176966, "pages available": 0.18679746, "pages available now": 0.19130602, "perfect": 0.15608363, "piece": 0.09675265, "sheet": 0.09047441, "sheet music": 0.09250087, "shop": 0.27317166, "shop all": 0.36376333, "spooky": 0.199589, "theory": 0.03097178, "theory pages": 0.18465471, "theory pages available": 0.19614883, "time": 0.14294699, "waltz": 0.25858966}}
+{"term": "halloween music", "context": {"perfect": 0.84561801, "theory": 0.53378851}}
+{"term": "halloween music theory", "context": {}}
+{"term": "halloween sheet", "context": {"available": 0.23359977, "available now": 0.29584894, "music": 0.05834311, "music theory": 0.14171671, "music theory pages": 0.30117876, "new": 0.19220717, "new spooky": 0.29584894, "now": 0.28844845, "pages": 0.26954989, "pages available": 0.30117876, "pages available now": 0.30687644, "spooky": 0.28385929, "theory": 0.10425419, "theory pages": 0.29847086, "theory pages available": 0.31299654}}
+{"term": "halloween sheet music", "context": {"available": 0.23359977, "available now": 0.29584894, "music": 0.05834311, "music theory": 0.14171671, "music theory pages": 0.30117876, "new": 0.19220717, "new spooky": 0.29584894, "now": 0.28844845, "pages": 0.26954989, "pages available": 0.30117876, "pages available now": 0.30687644, "spooky": 0.28385929, "theory": 0.10425419, "theory pages": 0.29847086, "theory pages available": 0.31299654}}
+{"term": "halloweeny", "context": {}}
+{"term": "hand", "context": {"beginner": 0.21898303, "dynamics": 0.40271382, "fingers": 0.44890891, "left": 0.38863104, "movement": 0.38149034, "only": 0.21243898, "right": 0.44890891, "simple": 0.21243898}}
+{"term": "hand movement", "context": {}}
+{"term": "hands", "context": {"6th": 0.24817185, "between": 0.25773849, "easily": 0.37495726, "harmonic interval": 0.27156821, "interval": 0.23217609, "intervals": 0.20120131, "larger": 0.37495726, "largest harmonic interval": 0.28208863, "major": 0.09734074, "major 6th": 0.25496823, "pianists": 0.17588427, "played": 0.31156456, "small": 0.37495726}}
+{"term": "hard", "context": {}}
+{"term": "harmonic", "context": {"6th": 0.22267902, "chorus": 0.24906518, "construction": 0.24906518, "functions": 0.27545134, "great": 0.18129124, "identification": 0.24906518, "interval": 0.20463917, "largest": 0.23903363, "major": 0.05257335, "major 6th": 0.2303439, "melodic": 0.25118511, "melody": 0.18263, "middle": 0.36566621, "minor": 0.22373407, "pianists": 0.16754003, "revised": 0.36566621, "same": 0.17797453, "seventh": 0.16451268}}
+{"term": "harmonic functions", "context": {"construction": 0.6304197, "identification": 0.6304197, "seventh": 0.45292605}}
+{"term": "harmonic interval", "context": {"6th": 0.45591216, "hands": 0.42287161, "largest": 0.47849309, "major": 0.22104596, "major 6th": 0.46649512, "pianists": 0.34334977}}
+{"term": "harmonic minor", "context": {}}
+{"term": "harmonies", "context": {}}
+{"term": "harmony", "context": {}}
+{"term": "haunted", "context": {}}
+{"term": "hear", "context": {"below": 0.28679675, "button": 0.30403682, "button below": 0.31194159, "click": 0.29575785, "sample": 0.32077837, "sample click": 0.33079669, "sheetmusicplus": 0.32397145, "sound": 0.29803154, "sound sample": 0.34236199, "sound sample click": 0.34236199}}
+{"term": "heard", "context": {}}
+{"term": "help", "context": {"designed": 0.18033349, "discover": 0.18937886, "discover innovative": 0.19339985, "discover innovative music": 0.20231556, "experience": 0.3189357, "innovative": 0.20231556, "innovative music": 0.21272364, "innovative music theory": 0.23256448, "intervals": 0.20475915, "language": 0.21272364, "materials": 0.18560173, "materials designed": 0.19769836, "music": 0.05338253, "music theory": 0.07309661, "music theory materials": 0.22522616, "reading": 0.21793311, "reading skills": 0.3189357, "skills": 0.2403626, "students": 0.14817131, "students understand": 0.18937886, "theory": 0.0448337, "theory materials": 0.20730251, "theory materials designed": 0.21272364, "understand": 0.19135692}}
+{"term": "helping", "context": {}}
+{"term": "here", "context": {"arranged": 0.49549474, "beginner": 0.29756215, "click": 0.40094325, "major": 0.21357483, "minor": 0.2033464, "music": 0.08669554, "piano": 0.20179143, "piano solo": 0.38620952, "same": 0.32061795, "solo": 0.34355889}}
+{"term": "high", "context": {"low": 0.49946915, "price": 0.52514006, "price low": 0.56132117, "sort": 0.39959609}}
+{"term": "historic", "context": {"reformatted": 0.69269543, "works": 0.72123023}}
+{"term": "historic works", "context": {"reformatted": 1.0}}
+{"term": "history", "context": {"music": 0.24100837, "revision": 0.74443996, "today": 0.62267496}}
+{"term": "holiday", "context": {"choice": 0.53556316, "christmas": 0.55098759, "classical": 0.56303726, "piano": 0.30425946}}
+{"term": "hope", "context": {}}
+{"term": "hours", "context": {}}
+{"term": "however", "context": {"followed": 1.0}}
+{"term": "idea", "context": {"more": 1.0}}
+{"term": "identification", "context": {"construction": 0.42875945, "functions": 0.46118297, "harmonic": 0.30605326, "harmonic functions": 0.48418782, "secondary": 0.43571742, "seventh": 0.29243715}}
+{"term": "image", "context": {"click": 1.0}}
+{"term": "immediately", "context": {}}
+{"term": "important", "context": {}}
+{"term": "impressive", "context": {}}
+{"term": "imslp", "context": {}}
+{"term": "included", "context": {"key": 0.25691054, "large": 0.46500687, "large print": 0.47846713, "lyrics": 0.38817298, "print": 0.46500687, "written": 0.34917782}}
+{"term": "includes", "context": {"elementary": 0.40724499, "large": 0.4791652, "large print": 0.49257615, "print": 0.4791652, "written": 0.36376047}}
+{"term": "including", "context": {"all": 0.14455208, "all new": 0.25994733, "all new original": 0.26992939, "arrangements": 0.2358397, "find": 0.23039517, "long": 0.25538881, "long time": 0.26478228, "long time favorites": 0.25538881, "music": 0.03541877, "new": 0.16469362, "new original": 0.25538881, "new original pieces": 0.25994733, "original": 0.2088815, "original pieces": 0.25107682, "pieces": 0.22086686, "variety": 0.27355512, "wide": 0.2491758, "wide variety": 0.27543173}}
+{"term": "including all", "context": {"arrangements": 0.25082117, "find": 0.24528752, "long": 0.27069026, "long time": 0.28023749, "long time favorites": 0.27069026, "music": 0.04711973, "new": 0.17851056, "new original": 0.27069026, "new original pieces": 0.27532339, "original": 0.22342171, "original pieces": 0.26630769, "pieces": 0.23560325, "time": 0.17489171, "time favorites": 0.27532339, "variety": 0.25628781, "wide": 0.23150945, "wide variety": 0.25819514}}
+{"term": "including all new", "context": {"arrangements": 0.26515262, "favorites": 0.29004786, "find": 0.2595302, "long": 0.28534041, "long time": 0.29504078, "long time favorites": 0.28534041, "music": 0.05818373, "original": 0.23731366, "original pieces": 0.28088754, "pieces": 0.24969059, "time": 0.18800521, "time favorites": 0.29004786, "variety": 0.27070694, "wide": 0.24553113, "wide variety": 0.27264487}}
+{"term": "index", "context": {}}
+{"term": "indicate", "context": {"follow": 0.42250289, "lyrics": 0.43735579, "notes": 0.27431939, "part": 0.49919986, "piano": 0.23782157, "piano part": 0.49919986}}
+{"term": "information", "context": {"close": 0.37578512, "cookies": 0.31460168, "cookies read": 0.37258735, "more": 0.27439836, "policy": 0.38246432, "privacy": 0.37258735, "privacy policy": 0.38246432, "read": 0.33810692}}
+{"term": "information close", "context": {"cookies": 0.34116062, "cookies read": 0.40115112, "more": 0.29956728, "policy": 0.41136959, "privacy": 0.40115112, "privacy policy": 0.41136959, "read": 0.36547854}}
+{"term": "innovative", "context": {"designed": 0.29590195, "discover": 0.30790072, "help": 0.26837343, "materials": 0.30289032, "materials designed": 0.31893661, "music": 0.07021425, "music theory": 0.15365126, "music theory materials": 0.35545249, "students": 0.25323853, "students understand": 0.30790072, "theory": 0.11616025, "theory materials": 0.33167661, "theory materials designed": 0.33886778}}
+{"term": "innovative music", "context": {"designed": 0.30506359, "discover": 0.31688241, "help": 0.27794792, "materials": 0.31194715, "materials designed": 0.32775279, "students": 0.26304, "students understand": 0.31688241, "theory": 0.12801752, "theory materials": 0.34030172, "theory materials designed": 0.34738505, "understand": 0.31946698}}
+{"term": "innovative music theory", "context": {"designed": 0.35304209, "discover": 0.36564842, "help": 0.32411966, "materials": 0.36038431, "materials designed": 0.3772431, "students": 0.30821842, "students understand": 0.36564842, "understand": 0.36840519}}
+{"term": "instead", "context": {}}
+{"term": "instrumental", "context": {}}
+{"term": "instrumentation", "context": {}}
+{"term": "instruments", "context": {"reading": 1.0}}
+{"term": "intense", "context": {"into": 1.0}}
+{"term": "interesting", "context": {}}
+{"term": "intermediate", "context": {"all": 0.07646195, "arrangement": 0.13290714, "beginner": 0.12877353, "christmas": 0.18454422, "composition": 0.23069439, "early": 0.18454422, "elementary": 0.17145982, "great": 0.16763956, "late": 0.19800259, "late elementary": 0.23326679, "level": 0.18364184, "level arrangement": 0.34617452, "music": 0.03391078, "perfect": 0.14590944, "performance": 0.16063068, "performance piece": 0.2151385, "pianists": 0.12877353, "piano": 0.08397952, "piano arrangement": 0.2077164, "piano solo": 0.2125661, "piano solo arrangement": 0.27694546, "piece": 0.11424708, "sheet": 0.0826426, "sheet music": 0.08459671, "solo": 0.18454422, "solo arrangement": 0.25881717, "theme": 0.19091479, "themes": 0.23326679, "three": 0.17820861}}
+{"term": "intermediate level", "context": {"arrangement": 0.35068645, "beginner": 0.37590408, "christmas": 0.47639976, "early": 0.39769322, "music": 0.12626013, "piano": 0.26252158, "piece": 0.30368784, "sheet": 0.2927787, "sheet music": 0.2962999}}
+{"term": "intermediate level arrangement", "context": {}}
+{"term": "intermediate pianists", "context": {"early": 0.42803243, "elementary": 0.47506315, "late": 0.51586574, "late elementary": 0.57007524}}
+{"term": "intermediate piano", "context": {"arrangement": 0.28540453, "early": 0.40308839, "perfect": 0.37182316, "performance": 0.39426791, "performance piece": 0.47737325, "piece": 0.28459376, "solo": 0.39177229}}
+{"term": "intermediate piano solo", "context": {}}
+{"term": "international", "context": {"attribution": 0.27347417, "attribution noncommercial": 0.29316726, "attribution noncommercial noderivatives": 0.30524657, "commons": 0.26521807, "commons attribution": 0.29316726, "commons attribution noncommercial": 0.31953336, "creative": 0.25093128, "creative commons": 0.27347417, "creative commons attribution": 0.30524657, "license": 0.2206236, "noderivatives": 0.25093128, "noncommercial": 0.26521807, "noncommercial noderivatives": 0.27347417}}
+{"term": "international license", "context": {"attribution": 0.28058087, "attribution noncommercial": 0.30033272, "attribution noncommercial noderivatives": 0.31244806, "commons": 0.27230015, "commons attribution": 0.30033272, "commons attribution noncommercial": 0.32677747, "creative": 0.25797074, "creative commons": 0.28058087, "creative commons attribution": 0.31244806, "noderivatives": 0.25797074, "noncommercial": 0.27230015, "noncommercial noderivatives": 0.28058087}}
+{"term": "interval", "context": {"6th": 0.34282042, "because": 0.36776439, "hands": 0.31411348, "harmonic": 0.24548785, "largest": 0.36243962, "largest harmonic": 0.38870678, "major": 0.13875942, "major 6th": 0.35201531, "pianists": 0.24502178, "row": 0.32036213}}
+{"term": "intervals", "context": {"2nds": 0.26121457, "3rds": 0.2517625, "4ths": 0.30371634, "all": 0.1086348, "changes": 0.37108004, "either": 0.28607651, "either 2nds": 0.30371634, "first": 0.20560069, "hands": 0.21380482, "help": 0.20151677, "like": 0.22132244, "perfect": 0.17621104, "reading": 0.22545774, "same": 0.19423054, "skills": 0.25124939, "skips": 0.30371634}}
+{"term": "into", "context": {"about": 0.17997459, "detail": 0.33223579, "detail about": 0.35968233, "energy": 0.40660249, "following": 0.28255233, "intense": 0.40660249, "last": 0.30152639, "more": 0.15239598, "note": 0.19468404, "tension": 0.40660249}}
+{"term": "intro", "context": {}}
+{"term": "introduces", "context": {"new": 1.0}}
+{"term": "introduction", "context": {}}
+{"term": "inversion", "context": {"first": 1.0}}
+{"term": "invert", "context": {}}
+{"term": "inverted", "context": {"transposed": 1.0}}
+{"term": "island", "context": {"caribbean": 0.44634414, "made": 0.43017603, "puerto": 0.44634414, "puerto rico": 0.4661323, "rico": 0.44634414}}
+{"term": "itself", "context": {}}
+{"term": "jack", "context": {}}
+{"term": "jazz", "context": {"chords": 1.0}}
+{"term": "jos", "context": {"alvira": 0.34401917, "guez": 0.37736471, "guez alvira": 0.40315998, "rodr": 0.37426094, "rodr guez": 0.43436929, "rodr guez alvira": 0.49795661}}
+{"term": "jos rodr", "context": {"alvira": 0.53529431, "guez": 0.57980459, "guez alvira": 0.61423662}}
+{"term": "jos rodr guez", "context": {"alvira": 1.0}}
+{"term": "joy", "context": {"piano": 1.0}}
+{"term": "just", "context": {}}
+{"term": "keep", "context": {}}
+{"term": "key", "context": {"accidentals": 0.22397494, "all": 0.06284657, "arrangement": 0.04391839, "course": 0.31672441, "each": 0.07608162, "each major": 0.2432222, "each major key": 0.2432222, "flats": 0.24868683, "included": 0.19684746, "major": 0.0762176, "major key": 0.22397494, "melody": 0.12854577, "minor": 0.09904033, "minor key": 0.18342167, "reading": 0.190315, "relative": 0.20904561, "sharps": 0.21227055, "signature": 0.31672441, "signatures": 0.26879369, "simple": 0.11181758, "single": 0.15309677, "sort": 0.12984594, "sound": 0.16267087, "three": 0.17087353, "use": 0.08326147, "without": 0.27034968, "written": 0.13026739}}
+{"term": "key signature", "context": {}}
+{"term": "key signatures", "context": {"accidentals": 0.74325692, "all": 0.39441126, "written": 0.54037848}}
+{"term": "keys", "context": {"between": 0.32899392, "chord": 0.19860823, "dictation": 0.26974038, "fifths": 0.3528508, "finger": 0.43168185, "major": 0.21086227, "melodic": 0.31185392, "minor": 0.21426935, "notes": 0.16610534, "only": 0.20221763, "piano": 0.10214044, "played": 0.39909388, "simple": 0.20709014}}
+{"term": "kids", "context": {}}
+{"term": "kind", "context": {"other": 1.0}}
+{"term": "king", "context": {}}
+{"term": "know", "context": {"about": 1.0}}
+{"term": "label", "context": {}}
+{"term": "labeled", "context": {}}
+{"term": "language", "context": {"designed": 0.30171218, "help": 0.27489439, "materials": 0.30852011, "materials designed": 0.32415212, "music": 0.08185138, "music theory materials": 0.35972521, "students": 0.26015026, "students understand": 0.31340116, "theory materials": 0.33656318, "theory materials designed": 0.3435687, "understand": 0.31595733}}
+{"term": "large", "context": {"elementary": 0.35360564, "included": 0.43343579, "includes": 0.44827502, "lyrics": 0.34927205, "pianists": 0.29847184, "print": 0.42088939, "written": 0.31292442}}
+{"term": "large print", "context": {"elementary": 0.39056357, "included": 0.47571602, "includes": 0.4915446, "lyrics": 0.38594105, "pianists": 0.33175397, "written": 0.34717011}}
+{"term": "larger", "context": {"hands": 1.0}}
+{"term": "largest", "context": {"6th": 0.42862042, "harmonic": 0.32000066, "harmonic interval": 0.46394427, "interval": 0.40447, "major": 0.20089544, "major 6th": 0.4388816, "pianists": 0.31948054}}
+{"term": "largest harmonic", "context": {"6th": 0.51465219, "interval": 0.48751056, "major": 0.25872176, "major 6th": 0.5261843, "pianists": 0.39199452}}
+{"term": "largest harmonic interval", "context": {"6th": 0.51686975, "hands": 0.48071078, "major": 0.25983655, "major 6th": 0.52845154, "pianists": 0.39368356}}
+{"term": "last", "context": {"first": 0.40973337, "followed": 0.51152409, "form": 0.42387359, "into": 0.4561558, "main": 0.42745143}}
+{"term": "late", "context": {"beginner": 0.29939729, "early": 0.2819605, "early intermediate": 0.31428254, "early intermediate pianists": 0.45826689, "elementary": 0.32159873, "intermediate": 0.25653397, "intermediate pianists": 0.43477971, "original": 0.26437288, "pianists": 0.26629398, "piano": 0.15166795}}
+{"term": "late beginner", "context": {"piano": 1.0}}
+{"term": "late elementary", "context": {"early": 0.34338928, "early intermediate": 0.37726406, "early intermediate pianists": 0.52816537, "intermediate": 0.31674127, "intermediate pianists": 0.50354988, "pianists": 0.32697014}}
+{"term": "later", "context": {}}
+{"term": "latest", "context": {"sort": 1.0}}
+{"term": "leaps", "context": {}}
+{"term": "learn", "context": {"about": 0.43510826, "chords": 0.40762906, "major": 0.33754339, "minor": 0.39008029, "more": 0.37149917, "students": 0.21633068, "time": 0.44001204}}
+{"term": "learning", "context": {"music": 0.38227779, "while": 0.92404745}}
+{"term": "least", "context": {"two": 1.0}}
+{"term": "leave", "context": {}}
+{"term": "left", "context": {"beginner": 0.46968063, "hand": 0.6925333, "simple": 0.54753788}}
+{"term": "left hand", "context": {"beginner": 0.65730315, "simple": 0.75362628}}
+{"term": "length", "context": {}}
+{"term": "lessons", "context": {"theory": 1.0}}
+{"term": "let", "context": {"beginner": 0.46690481, "beginner piano": 0.82371749, "piano": 0.32169767}}
+{"term": "level", "context": {"arrangement": 0.13761772, "beginner": 0.15204388, "christmas": 0.20953408, "classical": 0.21679581, "classical piano": 0.27160207, "classical piano recital": 0.30478422, "early": 0.16450871, "early intermediate": 0.19022525, "intermediate": 0.18930385, "line": 0.26230654, "music": 0.00923098, "piano": 0.08718157, "piano recital": 0.25975885, "piano recital piece": 0.27160207, "piece": 0.1107314, "recital": 0.19210822, "recital piece": 0.24974555, "sheet": 0.10449065, "sheet music": 0.10650501, "sort": 0.19470688, "syncopation": 0.33112237, "transposed": 0.31969688}}
+{"term": "level arrangement", "context": {"intermediate": 1.0}}
+{"term": "levels", "context": {"all": 0.38959912, "music": 0.1628854, "piano": 0.26443528, "piano sheet": 0.46596705, "piano sheet music": 0.48132241, "sheet": 0.35031323, "sheet music": 0.35427658, "theory": 0.23393811}}
+{"term": "levels music", "context": {"all": 0.34485979, "music": 0.17030476, "piano": 0.27165887, "piano sheet": 0.47280215, "piano sheet music": 0.48812791, "sheet": 0.35737128, "sheet music": 0.36132698, "theory": 0.24122049}}
+{"term": "license", "context": {"arrangement": 0.12504726, "attribution": 0.23300108, "attribution noncommercial": 0.25139644, "attribution noncommercial noderivatives": 0.26267974, "available": 0.16539153, "commons": 0.22528905, "commons attribution": 0.25139644, "commons attribution noncommercial": 0.27602506, "creative": 0.21194374, "creative commons": 0.23300108, "creative commons attribution": 0.26267974, "international": 0.20608488, "noderivatives": 0.21194374, "noncommercial": 0.22528905, "noncommercial noderivatives": 0.23300108, "only": 0.16379445, "single": 0.20895571, "single user": 0.26267974, "used": 0.13051944, "user": 0.25139644}}
+{"term": "license only", "context": {"arrangement": 0.26600957, "available": 0.31646186, "only": 0.31446464, "person": 0.38264209, "single": 0.37094079, "single user": 0.43812507, "used": 0.27285277, "user": 0.4240148}}
+{"term": "like", "context": {"chromatic": 0.3689671, "chromatic passages": 0.39605885, "intervals": 0.24117231, "passages": 0.3689671, "piano": 0.1180466, "sixths": 0.44237249, "song": 0.27720197, "sound": 0.28852189, "times": 0.3781344}}
+{"term": "likewise", "context": {}}
+{"term": "line", "context": {"bar": 0.43159856, "each": 0.27358071, "level": 0.34626506, "order": 0.58524095, "syncopation": 0.52580396}}
+{"term": "lines", "context": {}}
+{"term": "link", "context": {}}
+{"term": "list", "context": {}}
+{"term": "listen", "context": {"sample": 1.0}}
+{"term": "listeners", "context": {}}
+{"term": "little", "context": {"arrangement": 0.52252952, "beginner": 0.60689307, "first": 0.59886869}}
+{"term": "login", "context": {}}
+{"term": "long", "context": {"all": 0.1449955, "all new": 0.25584929, "all new original": 0.2654385, "arrangements": 0.23269044, "favorites": 0.25584929, "including": 0.24533781, "including all": 0.25584929, "including all new": 0.2654385, "music including": 0.25147018, "music including all": 0.25584929, "new": 0.16434436, "new original": 0.25147018, "new original pieces": 0.25584929, "original": 0.20679319, "original pieces": 0.24732789, "pieces": 0.21830686, "time": 0.16092391, "time favorites": 0.25584929}}
+{"term": "long time", "context": {"all": 0.15573892, "all new": 0.26783039, "all new original": 0.27752666, "arrangements": 0.24441297, "favorites": 0.26783039, "including": 0.25720155, "including all": 0.26783039, "including all new": 0.27752666, "music including": 0.26340238, "music including all": 0.26783039, "new": 0.17530381, "new original": 0.26340238, "new original pieces": 0.26783039, "original": 0.21822658, "original pieces": 0.25921384, "pieces": 0.2298688}}
+{"term": "long time favorites", "context": {"all": 0.14097189, "all new": 0.2487495, "all new original": 0.25807261, "arrangements": 0.2262333, "discover": 0.25326528, "discover innovative": 0.25807261, "discover innovative music": 0.26873185, "including": 0.23852971, "including all": 0.2487495, "including all new": 0.25807261, "music including": 0.2444919, "music including all": 0.2487495, "new": 0.15978382, "new original": 0.2444919, "new original pieces": 0.2487495, "original": 0.2010547, "original pieces": 0.24046456, "pieces": 0.21224887}}
+{"term": "looking", "context": {"below": 0.30389819, "button": 0.32167626, "button below": 0.32982772, "click": 0.31313894, "sample": 0.33894027, "sample click": 0.34927122, "sound": 0.31548358, "sound sample": 0.36119744, "sound sample click": 0.36119744}}
+{"term": "love", "context": {"all": 0.43913132, "arrangement": 0.46716538, "music": 0.24977874, "piece": 0.46599766, "students": 0.55621665}}
+{"term": "low", "context": {"high": 0.49946915, "price": 0.52514006, "price high": 0.56132117, "sort": 0.39959609}}
+{"term": "lower", "context": {}}
+{"term": "lundberg", "context": {"brianne": 1.0}}
+{"term": "lyrics", "context": {"accompaniment": 0.23725119, "complete": 0.42323405, "follow": 0.22123957, "included": 0.30165215, "indicate": 0.30165215, "large": 0.29119208, "large print": 0.30165215, "melody": 0.23237904, "music": 0.07289096, "notes": 0.11903475, "part": 0.27413885, "piano": 0.09386155, "piano part": 0.27413885, "print": 0.29119208, "written": 0.20118045}}
+{"term": "lyrics indicate", "context": {"follow": 0.46959733, "notes": 0.31160406, "part": 0.55137164, "piano": 0.27269008, "piano part": 0.55137164}}
+{"term": "made", "context": {"caribbean": 0.40199133, "caribbean island": 0.42048299, "island": 0.40199133, "puerto": 0.40199133, "puerto rico": 0.42048299, "rico": 0.40199133}}
+{"term": "magic", "context": {}}
+{"term": "main", "context": {"all": 0.18986083, "arrangement": 0.14513916, "form": 0.25665167, "last": 0.30685972, "other": 0.3265811, "piano": 0.088059, "piano solo": 0.25922013, "piano solo arrangement": 0.36413437, "piece": 0.18021081, "section": 0.39394207, "solo": 0.22652913, "solo arrangement": 0.34298546, "theme": 0.33471666}}
+{"term": "main form", "context": {"form": 1.0}}
+{"term": "main theme", "context": {}}
+{"term": "major", "context": {"6th": 0.10774278, "appears": 0.22296109, "arrangement": 0.00914273, "augmented": 0.15026643, "augmented sixth": 0.18661376, "augmented sixth chord": 0.15026643, "both": 0.12968124, "chopin": 0.18509371, "chord": 0.03652535, "chords": 0.11522903, "considered": 0.22296109, "dictation": 0.08095605, "each": 0.06113817, "eighth": 0.17553311, "eighth notes": 0.22296109, "example": 0.12900461, "fifths": 0.13518093, "first": 0.06437932, "flat": 0.22296109, "hands": 0.08845999, "harmonic": 0.04236332, "harmonic interval": 0.12900461, "here": 0.11676829, "interval": 0.09320637, "key": 0.0597374, "keys": 0.13757578, "largest": 0.12092124, "largest harmonic": 0.13856521, "largest harmonic interval": 0.13856521, "learn": 0.1276425, "minor": 0.1245339, "minor key": 0.13356732, "movement": 0.17411194, "notes": 0.01531905, "pages": 0.06087266, "pianists": 0.04205026, "piano": 0.02147391, "piano arrangement": 0.10774278, "piano sonata": 0.22296109, "piece": 0.00870021, "play": 0.10774278, "prelude": 0.16535194, "relative": 0.13856521, "relative minor": 0.22296109, "scale": 0.13856521, "sharps": 0.12702558, "simple": 0.09112613, "sixth": 0.11615085, "sixth chord": 0.15026643, "sonata": 0.12480732, "triad": 0.18661376, "verse": 0.13856521, "without": 0.18661376}}
+{"term": "major 6th", "context": {"hands": 0.32452227, "harmonic": 0.25996045, "harmonic interval": 0.38130802, "interval": 0.33116993, "largest": 0.36998666, "largest harmonic": 0.39469835, "largest harmonic interval": 0.39469835, "play": 0.35152926}}
+{"term": "major key", "context": {"each": 0.45531383, "key": 0.42855421, "minor": 0.4153409, "minor key": 0.66069854}}
+{"term": "major keys", "context": {"dictation": 0.81881165, "notes": 0.57406226}}
+{"term": "make", "context": {"sound": 1.0}}
+{"term": "makes", "context": {"choice": 0.63278757, "piece": 0.46690687, "recital": 0.61771989}}
+{"term": "many", "context": {"about": 0.44026344, "out": 0.39349021, "people": 0.62658379, "piano": 0.15248039, "times": 0.48525873}}
+{"term": "many people", "context": {}}
+{"term": "many times", "context": {}}
+{"term": "march", "context": {}}
+{"term": "mark", "context": {}}
+{"term": "material", "context": {}}
+{"term": "materials", "context": {"designed": 0.29319686, "discover": 0.27266871, "discover innovative": 0.27775877, "discover innovative music": 0.28904492, "help": 0.23494824, "innovative": 0.28904492, "innovative music": 0.30222024, "innovative music theory": 0.32733622, "language": 0.30222024, "music": 0.07782554, "music theory": 0.12547013, "students": 0.25248362, "students understand": 0.27266871, "theory": 0.12167131, "understand": 0.27517268}}
+{"term": "materials designed", "context": {"discover": 0.28895159, "discover innovative": 0.2940588, "discover innovative music": 0.30538297, "help": 0.25110406, "innovative": 0.30538297, "innovative music": 0.31860266, "innovative music theory": 0.34380325, "language": 0.31860266, "music": 0.06136592, "music theory": 0.14125717, "students": 0.23661234, "students understand": 0.28895159, "theory": 0.10535938, "understand": 0.291464}}
+{"term": "measure", "context": {}}
+{"term": "measures", "context": {"first": 0.58775432, "notes": 0.80903946}}
+{"term": "melodic", "context": {"dictation": 0.34827708, "harmonic": 0.32705505, "keys": 0.32877357, "melodies": 0.52139169, "new": 0.24645005, "skills": 0.4513452, "two": 0.35685655}}
+{"term": "melodic dictation", "context": {"new": 1.0}}
+{"term": "melodies", "context": {"melodic": 0.84410698, "minor": 0.53617479}}
+{"term": "melody", "context": {"accompaniment": 0.18182699, "balanced": 0.3466244, "black": 0.3466244, "both": 0.25579762, "harmonic": 0.16873926, "key": 0.11552301, "lyrics": 0.20590857, "movement": 0.26142103, "notes": 0.1062686, "only": 0.1332844, "pattern": 0.3466244, "phrase": 0.2742336, "play": 0.21451274, "plays": 0.3466244, "same": 0.18662532, "simple": 0.19410853, "single": 0.17038166, "time": 0.12860895}}
+{"term": "melody only", "context": {}}
+{"term": "members", "context": {}}
+{"term": "memorable", "context": {"most": 1.0}}
+{"term": "menu", "context": {"close": 0.68346483, "toggle": 0.72998345}}
+{"term": "menu close", "context": {"toggle": 1.0}}
+{"term": "merlot", "context": {"award": 0.29526849, "classic": 0.26871537, "classic award": 0.34285511, "music": 0.05832581, "peer": 0.2568492, "peer reviewed": 0.29526849, "peer reviewed web": 0.34285511, "reviewed": 0.27994902, "reviewed web": 0.31501872, "reviewed web site": 0.34285511, "site": 0.16167596, "web": 0.20117642, "web site": 0.29526849}}
+{"term": "merlot classic", "context": {"award": 0.91501999, "music": 0.40340849}}
+{"term": "merlot classic award", "context": {"music": 1.0}}
+{"term": "meter", "context": {"simple": 1.0}}
+{"term": "mid", "context": {}}
+{"term": "middle", "context": {"harmonic": 1.0}}
+{"term": "minor", "context": {"2nds": 0.19382756, "all": 0.0239381, "below": 0.14872819, "both": 0.19470852, "chord": 0.07084486, "chords": 0.17939401, "dictation": 0.13126935, "each": 0.07059113, "each major": 0.24115101, "each major key": 0.24115101, "flats": 0.22841217, "great": 0.12272405, "halloween": 0.07743876, "harmonic": 0.23472559, "here": 0.14474891, "key": 0.10106647, "keys": 0.18201497, "learn": 0.19205413, "major": 0.1621405, "major key": 0.22151, "melodies": 0.26685438, "new": 0.04531963, "night": 0.25359871, "piece": 0.03719377, "preludes": 0.26883346, "relative": 0.20627525, "repeating": 0.24115101, "same": 0.09702674, "sharps": 0.1912509, "simple": 0.07804998, "use": 0.07791787, "waltz": 0.20627525, "written": 0.09273819}}
+{"term": "minor 2nds", "context": {"repeating": 1.0}}
+{"term": "minor key", "context": {"each": 0.2557434, "each major": 0.47227621, "each major key": 0.47227621, "key": 0.23762518, "major": 0.22077556, "major key": 0.44734114, "relative": 0.428}}
+{"term": "minor keys", "context": {"dictation": 0.81881165, "notes": 0.57406226}}
+{"term": "minutes", "context": {}}
+{"term": "modal", "context": {}}
+{"term": "model", "context": {}}
+{"term": "modern", "context": {}}
+{"term": "modulations", "context": {}}
+{"term": "more", "context": {"about": 0.20392769, "close": 0.15681698, "cookies": 0.1153842, "cookies read": 0.15465148, "exercise": 0.28053483, "idea": 0.3456668, "information": 0.18581967, "information close": 0.19608426, "into": 0.17306036, "learn": 0.20593711, "music music": 0.15465148, "music music theory": 0.16866658, "music theory resources": 0.15792305, "once": 0.29238442, "one": 0.16451042, "original": 0.14099309, "out": 0.16221859, "piano sheet": 0.09375196, "piano sheet music": 0.10298748, "policy": 0.16134006, "privacy": 0.15465148, "privacy policy": 0.16134006, "read": 0.1313017, "resources": 0.11733039, "row": 0.15465148, "sheet": 0.02419169, "sheet music": 0.02657545, "sheet music music": 0.17676566, "theory piano": 0.14280188, "theory piano sheet": 0.16134006, "theory resources": 0.14559747, "time": 0.20569113, "use": 0.1557266}}
+{"term": "more information", "context": {"close": 0.36825032, "cookies": 0.30829365, "cookies read": 0.36511666, "policy": 0.37479559, "privacy": 0.36511666, "privacy policy": 0.37479559, "read": 0.33132759, "use": 0.3346714}}
+{"term": "more information close", "context": {"cookies": 0.33350661, "cookies read": 0.39215121, "policy": 0.40214043, "privacy": 0.39215121, "privacy policy": 0.40214043, "read": 0.35727895, "use": 0.36072996}}
+{"term": "most", "context": {"all": 0.25167975, "memorable": 0.55552156, "one": 0.33435429, "recognizable": 0.46755387, "song": 0.35758421, "themes": 0.41205244}}
+{"term": "most memorable", "context": {}}
+{"term": "mostly", "context": {}}
+{"term": "motion", "context": {}}
+{"term": "move", "context": {"new": 1.0}}
+{"term": "movement", "context": {"hand": 0.72293335, "major": 0.41934025, "melody": 0.54910939}}
+{"term": "mozart", "context": {"theme": 1.0}}
+{"term": "much", "context": {"possible": 1.0}}
+{"term": "multiple", "context": {}}
+{"term": "music", "context": {"all": 0.03357524, "all halloween": 0.13722074, "all levels": 0.07405232, "all levels music": 0.07405232, "all new": 0.02931158, "all new original": 0.03562271, "arranged": 0.10226998, "arrangements": 0.04902034, "arranging": 0.17217149, "available now": 0.03236847, "award": 0.10226998, "beginners": 0.13722074, "best": 0.11677586, "chords": 0.07179158, "classic": 0.09288609, "classic award": 0.13722074, "classical": 0.07295612, "collection": 0.17217149, "com": 0.0225229, "composing": 0.13722074, "designed": 0.0454928, "discover": 0.03236847, "discover innovative": 0.03562271, "ear": 0.0818251, "ear training": 0.10226998, "ear training exercises": 0.11677586, "early": 0.00788757, "early intermediate": 0.02784993, "easy": 0.05421131, "easy piano": 0.09101835, "enjoy": 0.17217149, "exercises": 0.04381745, "experience": 0.13722074, "find": 0.03107217, "form": 0.02664541, "found": 0.17217149, "halloween": 0.01631099, "halloween sheet": 0.03562271, "halloween sheet music": 0.03562271, "help": 0.04320328, "here": 0.04557804, "history": 0.11677586, "including": 0.02239345, "including all": 0.02931158, "including all new": 0.03562271, "innovative": 0.04283833, "intermediate": 0.02713469, "intermediate level": 0.0560676, "language": 0.05126174, "learning": 0.13722074, "level": 0.00716551, "levels": 0.06426233, "levels music": 0.06731923, "love": 0.09101835, "lyrics": 0.0541646, "materials": 0.04975646, "materials designed": 0.03910156, "merlot": 0.04283833, "merlot classic": 0.13722074, "merlot classic award": 0.17217149, "music music": 0.04687434, "music music theory": 0.0560676, "music theory": 0.02305931, "music theory pages": 0.03562271, "music theory products": 0.04687434, "music theory resources": 0.06946522, "musicandtheory": 0.0818251, "musicandtheory com": 0.09307673, "musician": 0.07405232, "new original": 0.02642946, "new original pieces": 0.02931158, "new spooky": 0.03236847, "new spooky halloween": 0.03910156, "now": 0.04829481, "open": 0.09921309, "open music": 0.07405232, "open music theory": 0.09823397, "original": 0.0432277, "original pieces": 0.02370322, "pages": 0.05126174, "pages available": 0.03562271, "pages available now": 0.03910156, "perfect": 0.04687434, "performer": 0.03562271, "piano sheet": 0.07009552, "piano sheet music": 0.05918756, "pieces": 0.00460303, "pop": 0.06138022, "pop rock": 0.07405232, "possible": 0.12350895, "printable": 0.0560676, "printable sheet": 0.0560676, "printable sheet music": 0.05126174, "products": 0.04283833, "reference": 0.11677586, "resource": 0.0873159, "resources": 0.0573442, "resources more": 0.04283833, "rock": 0.06138022, "sheet": 0.03120031, "sheet music": 0.01825807, "sheet music music": 0.06138022, "shop": 0.10226998, "spooky": 0.02504792, "spooky halloween": 0.03562271, "spooky halloween sheet": 0.04283833, "story": 0.17217149, "student": 0.05281335, "students": 0.01946347, "students understand": 0.03236847, "takes": 0.17217149, "teacher": 0.04687434, "teacher student": 0.03562271, "teachers": 0.13722074, "teor": 0.05360744, "teoria": 0.02111684, "theory": 0.0529744, "theory ear": 0.10226998, "theory ear training": 0.13722074, "theory materials": 0.04687434, "theory materials designed": 0.05126174, "theory musicandtheory": 0.13722074, "theory musicandtheory com": 0.17217149, "theory pages": 0.05441422, "theory pages available": 0.04283833, "theory piano": 0.03910156, "theory piano sheet": 0.05126174, "theory products": 0.05126174, "theory reference": 0.17217149, "theory resources": 0.06138022, "theory resources more": 0.05126174, "theory tutorials": 0.17217149, "theory web": 0.10226998, "today": 0.12329114, "tone": 0.04219598, "tone music": 0.0818251, "traditional": 0.13722074, "training": 0.07405232, "training exercises": 0.0818251, "tutorials": 0.11677586, "understand": 0.03396934, "used": 0.0870686, "variety": 0.03791508, "view": 0.09101835, "view all": 0.11677586, "web": 0.03316255, "wide": 0.0225013, "wide variety": 0.03910156, "years": 0.05927015}}
+{"term": "music arrangements", "context": {}}
+{"term": "music history", "context": {"today": 1.0}}
+{"term": "music including", "context": {"all": 0.14536619, "all new": 0.25650338, "all new original": 0.26611711, "arrangements": 0.23328532, "find": 0.22804169, "long": 0.25211307, "long time": 0.26115993, "long time favorites": 0.25211307, "new": 0.16476452, "new original": 0.25211307, "new original pieces": 0.25650338, "original": 0.20732187, "original pieces": 0.24796019, "performer": 0.26611711, "pieces": 0.21886498, "variety": 0.23846546, "wide": 0.21498573, "wide variety": 0.24027283}}
+{"term": "music including all", "context": {"arrangements": 0.24143415, "find": 0.2361076, "long": 0.26055963, "long time": 0.26974956, "long time favorites": 0.26055963, "new": 0.17182978, "new original": 0.26055963, "new original pieces": 0.26501937, "original": 0.21506012, "original pieces": 0.25634108, "performer": 0.27478512, "pieces": 0.22678576, "time": 0.16834636, "time favorites": 0.26501937, "variety": 0.2466962, "wide": 0.22284518, "wide variety": 0.24853215}}
+{"term": "music music", "context": {"more": 0.18205447, "music": 0.08412198, "piano": 0.15602183, "piano sheet": 0.29871136, "resources": 0.32646769, "resources more": 0.36315864, "sheet": 0.21682557, "theory": 0.13442907, "theory piano": 0.35645253, "theory piano sheet": 0.37827553, "theory resources": 0.35974348, "theory resources more": 0.37827553}}
+{"term": "music music theory", "context": {"more": 0.22026227, "music": 0.11162206, "piano": 0.19138328, "piano sheet": 0.34967418, "resources": 0.38046532, "resources more": 0.42116797, "sheet": 0.25883517, "theory": 0.16742962, "theory piano": 0.41372864, "theory piano sheet": 0.43793771}}
+{"term": "music students", "context": {}}
+{"term": "music theory", "context": {"about": 0.02150961, "all": 0.0095033, "available": 0.05926316, "available now": 0.10902301, "designed": 0.09943889, "discover": 0.10902301, "discover innovative": 0.11328349, "ear": 0.17377194, "ear training": 0.20053851, "ear training exercises": 0.21952969, "exercises": 0.12401209, "halloween": 0.06123388, "halloween sheet": 0.11328349, "halloween sheet music": 0.11328349, "help": 0.07745025, "innovative": 0.12273021, "materials": 0.10502091, "materials designed": 0.11783802, "music": 0.03018939, "musician": 0.1368292, "new": 0.02617532, "new spooky": 0.10902301, "new spooky halloween": 0.11783802, "now": 0.10310731, "open": 0.19653641, "pages": 0.11476702, "pages available": 0.11328349, "pages available now": 0.11783802, "performer": 0.11328349, "piano sheet": 0.10248158, "piano sheet music": 0.11041284, "pop": 0.14700537, "pop rock": 0.16359577, "printable": 0.14005006, "printable sheet": 0.14005006, "printable sheet music": 0.1337582, "products": 0.12273021, "reference": 0.21952969, "resource": 0.11725122, "resources": 0.12273021, "resources more": 0.12273021, "rock": 0.14700537, "sheet": 0.0617359, "sheet music": 0.06378302, "spooky": 0.09943889, "spooky halloween": 0.11328349, "spooky halloween sheet": 0.12273021, "student": 0.10902301, "students": 0.0921277, "students understand": 0.10902301, "teacher": 0.10124762, "teacher student": 0.11328349, "teor": 0.1368292, "teoria": 0.0942923, "theory piano": 0.11783802, "theory piano sheet": 0.1337582, "tone": 0.12188925, "tone music": 0.17377194, "training": 0.16359577, "training exercises": 0.17377194, "tutorials": 0.21952969, "understand": 0.11111888, "web": 0.11006263}}
+{"term": "music theory ear", "context": {"exercises": 0.52478413, "training": 0.59307249, "training exercises": 0.61062807}}
+{"term": "music theory materials", "context": {"designed": 0.32595804, "discover": 0.33794449, "discover innovative": 0.34327289, "help": 0.29845778, "innovative": 0.35508751, "language": 0.36887975, "students": 0.28333842, "students understand": 0.33794449, "understand": 0.34056571}}
+{"term": "music theory pages", "context": {"available": 0.23140358, "available now": 0.29306751, "halloween": 0.23384577, "halloween sheet": 0.29834723, "halloween sheet music": 0.29834723, "music": 0.05779459, "new": 0.19040013, "new spooky": 0.29306751, "new spooky halloween": 0.30399134, "now": 0.2857366, "sheet": 0.17776348, "sheet music": 0.18030034, "spooky": 0.28119059, "spooky halloween": 0.29834723, "spooky halloween sheet": 0.3100539}}
+{"term": "music theory products", "context": {"music": 0.07398415, "musician": 0.33639056, "performer": 0.30800436, "printable": 0.34027355, "printable sheet": 0.34027355, "printable sheet music": 0.33268823, "resource": 0.31278777, "sheet": 0.19069517, "sheet music": 0.19316314, "student": 0.30286803, "teacher": 0.29349419, "teacher student": 0.30800436}}
+{"term": "music theory reference", "context": {}}
+{"term": "music theory resources", "context": {"more": 0.22310419, "music": 0.14960863, "piano": 0.1918626, "piano sheet": 0.36310332, "piano sheet music": 0.37615071, "sheet": 0.30886529, "sheet music": 0.31223293, "theory": 0.16594927, "theory piano": 0.4323981, "theory piano sheet": 0.45858772}}
+{"term": "music theory tutorials", "context": {}}
+{"term": "music theory web", "context": {"teor": 0.75210458, "teoria": 0.65904378}}
+{"term": "musical", "context": {"chromatic": 0.4389375, "chromatic passages": 0.46824038, "one": 0.32450099, "passages": 0.4389375, "skills": 0.37271735, "themes": 0.38884389}}
+{"term": "musical themes", "context": {}}
+{"term": "musicality", "context": {}}
+{"term": "musicandtheory", "context": {"about": 0.27451148, "com": 0.44617863, "music": 0.20284252, "piano": 0.23830786, "piano sheet": 0.43540953, "piano sheet music": 0.45042735, "sheet": 0.32229803, "sheet music": 0.32617425, "theory": 0.1577987}}
+{"term": "musicandtheory com", "context": {"about": 0.31166296, "music": 0.23779966, "piano": 0.27435086, "piano sheet": 0.47748736, "piano sheet music": 0.49296499, "sheet": 0.36091263, "sheet music": 0.36490753, "theory": 0.19137669}}
+{"term": "musician", "context": {"music": 0.13760926, "music theory": 0.19421362, "music theory products": 0.39604938, "printable": 0.41313293, "printable sheet": 0.41313293, "printable sheet music": 0.40420236, "resource": 0.38077255, "sheet": 0.23702684, "sheet music": 0.2399325, "theory": 0.15170829}}
+{"term": "musicians", "context": {"note": 1.0}}
+{"term": "musopen", "context": {}}
+{"term": "must", "context": {"because": 1.0}}
+{"term": "mysterious", "context": {"waltz": 1.0}}
+{"term": "named", "context": {}}
+{"term": "names", "context": {"note": 1.0}}
+{"term": "navigation", "context": {"teor": 0.68750233, "toggle": 0.72618217}}
+{"term": "navigation teor", "context": {"toggle": 1.0}}
+{"term": "neapolitan", "context": {"chord": 0.6009015, "chords": 0.56848878, "sixth": 0.56190559}}
+{"term": "neapolitan chord", "context": {}}
+{"term": "neapolitan chords", "context": {}}
+{"term": "nearly", "context": {}}
+{"term": "need", "context": {"always": 0.582589, "out": 0.54261505, "students": 0.391477, "years": 0.46141601}}
+{"term": "needed", "context": {}}
+{"term": "new", "context": {"all": 0.04547551, "arrangements": 0.11438847, "dictation": 0.18185369, "exercise": 0.22773835, "exercises": 0.1499072, "favorites": 0.1325873, "find": 0.11027839, "halloween": 0.09265365, "halloween sheet": 0.14012275, "halloween sheet music": 0.14012275, "including": 0.1243271, "including all": 0.1325873, "introduces": 0.30316097, "long": 0.12914607, "long time": 0.1362372, "long time favorites": 0.12914607, "melodic": 0.17511042, "melodic dictation": 0.30316097, "minor": 0.03996393, "move": 0.30316097, "music including": 0.12914607, "music including all": 0.1325873, "music theory": 0.02387182, "music theory pages": 0.14012275, "original": 0.11844877, "original pieces": 0.12589095, "pages": 0.11706469, "pages available": 0.14012275, "pages available now": 0.14427646, "piece": 0.05716467, "pieces": 0.12749652, "section": 0.26143003, "sheet": 0.07579158, "sheet music": 0.07765855, "spooky": 0.12749652, "spooky halloween": 0.14012275, "spooky halloween sheet": 0.14873814, "theory": 0.02097195, "theory pages": 0.13814863, "theory pages available": 0.14873814, "time": 0.0824035, "time favorites": 0.1325873, "using": 0.07958528, "variety": 0.11844877, "wide": 0.10004484, "wide variety": 0.11986543}}
+{"term": "new exercises", "context": {"category": 0.72048901, "dictation": 0.69346635}}
+{"term": "new original", "context": {"all": 0.14941916, "arrangements": 0.23978957, "favorites": 0.26365497, "find": 0.23439974, "including": 0.2528228, "including all": 0.26365497, "long": 0.25914226, "long time": 0.26844135, "long time favorites": 0.25914226, "music": 0.04138236, "music including": 0.25914226, "music including all": 0.26365497, "pieces": 0.22496717, "time": 0.16583353, "time favorites": 0.26365497, "variety": 0.24511414, "wide": 0.22097977, "wide variety": 0.24697189}}
+{"term": "new original pieces", "context": {"all": 0.15510661, "arrangements": 0.24616669, "favorites": 0.27021422, "find": 0.24073573, "including": 0.25929938, "including all": 0.27021422, "long": 0.26566706, "long time": 0.27503713, "long time favorites": 0.26566706, "music": 0.04624533, "music including": 0.26566706, "music including all": 0.27021422, "time": 0.17164625, "time favorites": 0.27021422, "variety": 0.25153189, "wide": 0.22721334, "wide variety": 0.25340382}}
+{"term": "new spooky", "context": {"available": 0.23130622, "available now": 0.29438338, "halloween": 0.23380438, "halloween sheet": 0.29978409, "halloween sheet music": 0.29978409, "music": 0.05371843, "music theory": 0.138201, "music theory pages": 0.29978409, "pages": 0.26773452, "pages available": 0.29978409, "pages available now": 0.30555756, "sheet": 0.17643678, "sheet music": 0.17903178, "theory": 0.10024018, "theory pages": 0.29704017, "theory pages available": 0.31175906}}
+{"term": "new spooky halloween", "context": {"available": 0.25251587, "available now": 0.31820358, "music": 0.0675783, "music theory": 0.15555733, "music theory pages": 0.32382781, "now": 0.3103943, "pages": 0.29045182, "pages available": 0.32382781, "pages available now": 0.32984022, "sheet": 0.19537556, "sheet music": 0.19807796, "theory": 0.11602543, "theory pages": 0.32097033, "theory pages available": 0.33629839}}
+{"term": "next", "context": {}}
+{"term": "night", "context": {"all": 0.75464105, "minor": 0.65613786}}
+{"term": "noderivatives", "context": {"attribution": 0.28958465, "attribution noncommercial": 0.30997033, "commons": 0.2810382, "commons attribution": 0.30997033, "commons attribution noncommercial": 0.33726369, "creative": 0.26624896, "creative commons": 0.28958465, "creative commons attribution": 0.32247445, "international": 0.2597562, "international license": 0.26624896, "license": 0.2348754, "noncommercial": 0.2810382}}
+{"term": "non", "context": {}}
+{"term": "noncommercial", "context": {"attribution": 0.32694911, "commons": 0.31776877, "commons attribution": 0.34884678, "creative": 0.30188263, "creative commons": 0.32694911, "creative commons attribution": 0.36227832, "international": 0.2949083, "international license": 0.30188263, "license": 0.2681821, "noderivatives": 0.30188263}}
+{"term": "noncommercial noderivatives", "context": {"attribution": 0.34271335, "commons": 0.3333532, "commons attribution": 0.36503994, "creative": 0.31715588, "creative commons": 0.34271335, "creative commons attribution": 0.37873458, "international": 0.31004495, "international license": 0.31715588, "license": 0.28279525}}
+{"term": "notation", "context": {}}
+{"term": "note", "context": {"bar": 0.21499843, "beginner": 0.10792732, "bundle": 0.28593538, "chords": 0.08401995, "color": 0.28593538, "composition": 0.24371161, "contain": 0.33069161, "each": 0.21414057, "four": 0.33069161, "give": 0.33069161, "into": 0.18570532, "musicians": 0.33069161, "names": 0.33069161, "notes": 0.19070506, "one": 0.1261621, "two": 0.18094734}}
+{"term": "notes", "context": {"across": 0.27915685, "category": 0.15241376, "category using": 0.23690915, "dictation": 0.11409972, "each": 0.17556014, "eighth": 0.24753609, "first": 0.09483203, "follow": 0.09771901, "indicate": 0.16994814, "keys": 0.12596713, "lyrics": 0.10692078, "lyrics indicate": 0.18106074, "major": 0.01780583, "major keys": 0.23690915, "measures": 0.27273507, "melody": 0.10772484, "minor keys": 0.23690915, "note": 0.18001627, "only": 0.06289338, "part": 0.14523482, "piano part": 0.14523482, "rhythms": 0.27915685, "simple": 0.12314978, "sixteenth": 0.27915685, "staff": 0.21437287, "ties": 0.27915685, "triads": 0.23514235, "using": 0.05281262}}
+{"term": "now", "context": {"available": 0.21903267, "halloween": 0.22147754, "halloween sheet": 0.28604967, "halloween sheet music": 0.28604967, "music": 0.07843976, "music theory": 0.12791372, "music theory pages": 0.28604967, "new spooky halloween": 0.29169996, "pages": 0.25468383, "pages available": 0.28604967, "sheet": 0.1653338, "sheet music": 0.16787343, "spooky halloween": 0.28604967, "spooky halloween sheet": 0.29776917, "theory": 0.09076274, "theory pages": 0.28336428, "theory pages available": 0.29776917}}
+{"term": "number", "context": {}}
+{"term": "numeral", "context": {"analysis": 0.68675171, "roman": 0.72689208}}
+{"term": "numeral analysis", "context": {"roman": 1.0}}
+{"term": "occasionally", "context": {}}
+{"term": "occurs", "context": {"because": 1.0}}
+{"term": "octave", "context": {}}
+{"term": "octaves", "context": {}}
+{"term": "off", "context": {}}
+{"term": "often", "context": {}}
+{"term": "old", "context": {}}
+{"term": "once", "context": {"appear": 0.87473758, "more": 0.48459692}}
+{"term": "one", "context": {"all": 0.156968, "forms": 0.33690977, "more": 0.15990102, "most": 0.31199248, "musical": 0.33548656, "note": 0.14598788, "only": 0.21165688, "other": 0.32023729, "pieces": 0.22846387, "recognizable": 0.35840434, "single": 0.22148044, "some": 0.31797298, "two": 0.29750771, "written": 0.1959855}}
+{"term": "online", "context": {}}
+{"term": "only", "context": {"arrangement": 0.12951416, "available": 0.14553224, "chord": 0.11682723, "finger": 0.29311711, "hand": 0.19377693, "keys": 0.15295134, "license": 0.13603371, "license only": 0.2088431, "melody": 0.13475684, "notes": 0.06272859, "one": 0.17220852, "person": 0.18948403, "played": 0.26846854, "single": 0.18171293, "single user": 0.22633154, "single user license": 0.2509801, "there": 0.29311711, "tone": 0.15877155, "used": 0.11657045, "user": 0.21696059, "user license": 0.23741502, "user license only": 0.22633154, "whole": 0.33525411, "whom": 0.20168297}}
+{"term": "open", "context": {"music": 0.23005069, "music theory": 0.34808835, "pop": 0.37667724, "pop rock": 0.40606071, "rock": 0.37667724, "theory": 0.29505012, "tone": 0.33219373, "tone music": 0.42408388}}
+{"term": "open music", "context": {"music": 0.16199495, "pop": 0.40851643, "pop rock": 0.43623758, "rock": 0.40851643, "theory": 0.33150721, "tone": 0.36654949, "tone music": 0.45324112}}
+{"term": "open music theory", "context": {"music": 0.20097099, "pop": 0.4315202, "pop rock": 0.45744529, "rock": 0.4315202, "tone": 0.39227232, "tone music": 0.47334716}}
+{"term": "opening", "context": {"same": 1.0}}
+{"term": "options", "context": {"select": 1.0}}
+{"term": "optionsloading", "context": {"select": 1.0}}
+{"term": "order", "context": {"line": 1.0}}
+{"term": "original", "context": {"all": 0.11225555, "all new": 0.18042912, "arrangement": 0.09897567, "arrangements": 0.18718356, "classics": 0.36589127, "favorites": 0.18042912, "including": 0.17144794, "including all": 0.18042912, "including all new": 0.1886223, "late": 0.21197024, "long": 0.17668753, "long time": 0.18439761, "long time favorites": 0.17668753, "more": 0.1200648, "music": 0.05611862, "music including": 0.17668753, "music including all": 0.18042912, "new": 0.12878754, "pieces": 0.174894, "reformatted": 0.27514444, "set": 0.21938874, "time": 0.0993233, "time favorites": 0.18042912, "together": 0.36589127, "variety": 0.16505652, "wide": 0.14504621, "wide variety": 0.16659683}}
+{"term": "original pieces", "context": {"all": 0.14298572, "all new": 0.25551784, "arrangements": 0.23200836, "favorites": 0.25551784, "including": 0.24484721, "including all": 0.25551784, "including all new": 0.26525223, "long": 0.25107242, "long time": 0.26023283, "long time favorites": 0.25107242, "music": 0.03656019, "music including": 0.25107242, "music including all": 0.25551784, "new": 0.16262753, "time": 0.15915529, "time favorites": 0.25551784, "variety": 0.23725351, "wide": 0.21347909, "wide variety": 0.23908357}}
+{"term": "other", "context": {"between": 0.48941375, "each": 0.30089212, "kind": 0.59957788, "main": 0.40097535, "one": 0.38686335}}
+{"term": "others", "context": {}}
+{"term": "out", "context": {"arrangement": 0.19507533, "every": 0.50112016, "form": 0.28450102, "many": 0.30237513, "more": 0.15839067, "need": 0.41310012, "piece": 0.19444194, "reach": 0.50112016, "time": 0.23191434}}
+{"term": "out every", "context": {}}
+{"term": "over", "context": {"years": 1.0}}
+{"term": "own", "context": {"easy": 0.72007868, "students": 0.52792643, "time": 0.45031143}}
+{"term": "own students", "context": {}}
+{"term": "page", "context": {}}
+{"term": "pages", "context": {"available": 0.2148451, "available now": 0.28106221, "halloween": 0.21746761, "halloween sheet": 0.28673177, "halloween sheet music": 0.28673177, "major": 0.10197778, "music": 0.08930845, "music theory": 0.15272432, "new": 0.17081401, "new spooky": 0.28106221, "new spooky halloween": 0.29279263, "now": 0.27318999, "sheet": 0.21813566, "sheet music": 0.22085984, "spooky": 0.2683083, "spooky halloween": 0.28673177, "spooky halloween sheet": 0.29930284, "theory": 0.11287383}}
+{"term": "pages available", "context": {"halloween": 0.24774562, "halloween sheet": 0.31608107, "halloween sheet music": 0.31608107, "music": 0.06122992, "music theory": 0.14872884, "new": 0.20171756, "new spooky": 0.31048753, "new spooky halloween": 0.32206067, "now": 0.30272086, "sheet": 0.18832978, "sheet music": 0.19101744, "spooky": 0.29790463, "spooky halloween": 0.31608107, "spooky halloween sheet": 0.32848359, "theory": 0.10941268}}
+{"term": "pages available now", "context": {"halloween": 0.26045534, "halloween sheet": 0.33060339, "halloween sheet music": 0.33060339, "music": 0.06899226, "music theory": 0.15881211, "new": 0.21320637, "new spooky": 0.32486148, "new spooky halloween": 0.3367416, "sheet": 0.19946348, "sheet music": 0.20222242, "spooky": 0.31194482, "spooky halloween": 0.33060339, "spooky halloween sheet": 0.34333489, "theory": 0.11845308}}
+{"term": "part", "context": {"indicate": 0.44268156, "lyrics": 0.35246502, "lyrics indicate": 0.45858799, "notes": 0.20788724, "piano": 0.17552162, "read": 0.24958496, "staff": 0.30985926, "treble": 0.25058433, "treble staff": 0.41758308}}
+{"term": "passages", "context": {"chromatic": 0.64157758, "like": 0.51601232, "musical": 0.56754691}}
+{"term": "patriotic", "context": {}}
+{"term": "pattern", "context": {"melody": 1.0}}
+{"term": "patterns", "context": {}}
+{"term": "peer", "context": {"merlot": 0.31582173, "reviewed": 0.39648189, "reviewed web": 0.43960359, "reviewed web site": 0.4738312, "site": 0.25105335, "web": 0.29962312, "web site": 0.41531871}}
+{"term": "peer reviewed", "context": {"merlot": 0.48731262, "site": 0.4003786, "web": 0.46557036, "web site": 0.62086039}}
+{"term": "peer reviewed web", "context": {"merlot": 0.76330659, "site": 0.64603641}}
+{"term": "pentatonic", "context": {}}
+{"term": "people", "context": {"many": 1.0}}
+{"term": "per", "context": {}}
+{"term": "perfect", "context": {"arrangement": 0.12163429, "early": 0.17677894, "early intermediate": 0.20342092, "early intermediate piano": 0.28772619, "find": 0.1804354, "fun": 0.24453233, "halloween": 0.16073496, "halloween music": 0.34938839, "intermediate": 0.1558207, "intermediate piano": 0.26044022, "intervals": 0.19339151, "music": 0.06255901, "performance": 0.22517263, "performance piece": 0.25609707, "pianists": 0.16386555, "piano": 0.09666909, "piano arrangement": 0.24817081, "piece": 0.16771205, "recital": 0.20537165, "smaller": 0.39603405, "time": 0.12199167}}
+{"term": "perfect piece", "context": {"find": 1.0}}
+{"term": "performance", "context": {"arrangement": 0.17860309, "choice": 0.22278244, "church": 0.39967554, "early": 0.18685275, "early intermediate": 0.21271313, "early intermediate piano": 0.29454512, "excellent": 0.35439833, "excellent choice": 0.39967554, "intermediate": 0.16650937, "intermediate piano": 0.26805965, "perfect": 0.21856671, "pianists": 0.1743182, "piano": 0.1090931, "piece": 0.15926012, "pieces": 0.18259777, "recital": 0.2410921}}
+{"term": "performance piece", "context": {"arrangement": 0.26144378, "early": 0.33516434, "early intermediate": 0.37078087, "early intermediate piano": 0.48348501, "intermediate": 0.30714615, "intermediate piano": 0.44700756, "perfect": 0.34236533, "piano": 0.19159142}}
+{"term": "performed", "context": {"piano": 0.3882171, "piano solo": 0.67880642, "solo": 0.62330516}}
+{"term": "performer", "context": {"find": 0.2546261, "music": 0.05708429, "music including": 0.27994859, "music including all": 0.28456709, "music theory": 0.13865901, "music theory products": 0.31271087, "products": 0.30624328, "student": 0.28946566, "teacher": 0.27994859, "teacher student": 0.29468049, "theory": 0.10200478, "theory products": 0.31974154, "variety": 0.26559164, "wide": 0.24089155, "wide variety": 0.26749295}}
+{"term": "person", "context": {"license only": 0.28635539, "only": 0.21351919, "prohibited": 0.31855152, "purchased": 0.30606215, "purchased reproduction": 0.33383728, "purchased reproduction prohibited": 0.35354404, "reproduction": 0.33383728, "reproduction prohibited": 0.35354404, "used": 0.18237839, "user license only": 0.30606215, "whom": 0.27828703}}
+{"term": "phrase", "context": {"basic": 0.71059566, "melody": 0.51961914, "same": 0.4743941}}
+{"term": "phrases", "context": {"two": 1.0}}
+{"term": "pianist", "context": {}}
+{"term": "pianists", "context": {"arrangement": 0.11151005, "beginner": 0.14756271, "early": 0.1352929, "early intermediate": 0.15803705, "elementary": 0.16318526, "fun": 0.19313369, "great": 0.15970238, "hands": 0.17511411, "harmonic": 0.14790569, "harmonic interval": 0.21953376, "intermediate": 0.11740094, "interval": 0.18031413, "large": 0.21067783, "large print": 0.21953376, "largest": 0.21067783, "largest harmonic": 0.23000811, "largest harmonic interval": 0.23000811, "late": 0.18738391, "late elementary": 0.21953376, "major": 0.04606919, "perfect": 0.13989135, "performance": 0.15331249, "piano arrangement": 0.19623985, "piece": 0.11102524, "play": 0.19623985, "print": 0.21067783, "staccatos": 0.32247009, "while": 0.24282767, "written": 0.13447022}}
+{"term": "piano", "context": {"accompaniment": 0.0855456, "advanced": 0.14201116, "all levels": 0.10332698, "all levels music": 0.10332698, "animated": 0.19216934, "arranged": 0.12887677, "arrangement": 0.03765181, "beginner": 0.03465691, "beginners": 0.16052305, "choice": 0.06853076, "christmas": 0.07506416, "christmas piano": 0.19216934, "christmas vol": 0.14201116, "classic": 0.0741945, "classic piano": 0.12887677, "classic piano christmas": 0.16052305, "classical": 0.0801681, "com": 0.03334726, "duet": 0.12887677, "early": 0.06192977, "early intermediate": 0.08000475, "easy": 0.10387376, "easy piano": 0.11868894, "first": 0.03193168, "first year": 0.19216934, "fun": 0.08938449, "great": 0.06281632, "great choice": 0.11036487, "here": 0.09605674, "holiday": 0.12887677, "indicate": 0.11036487, "intermediate": 0.06084525, "intermediate level": 0.10555454, "joy": 0.19216934, "keys": 0.05802178, "late": 0.08481509, "late beginner": 0.19216934, "let": 0.14201116, "level": 0.06127597, "levels": 0.0944626, "levels music": 0.09723048, "like": 0.08066169, "lyrics": 0.06315326, "lyrics indicate": 0.11868894, "main": 0.0546885, "major": 0.01869655, "many": 0.07127486, "music music": 0.07871859, "music music theory": 0.08704265, "music theory resources": 0.08066169, "musicandtheory": 0.08704265, "musicandtheory com": 0.09723048, "part": 0.09185298, "perfect": 0.06558419, "performance": 0.0762501, "performance piece": 0.09723048, "performed": 0.14201116, "piano christmas": 0.14201116, "piano christmas vol": 0.16052305, "piano sheet": 0.04254821, "piano sheet music": 0.04803351, "piece": 0.02413213, "read": 0.00931465, "recital": 0.08132821, "recital piece": 0.10332698, "resources": 0.07506416, "resources more": 0.07506416, "sheet": 0.05842998, "sheet music": 0.05984578, "sheet music music": 0.09185298, "simple": 0.03017386, "sing": 0.19216934, "solo": 0.11374834, "solo arrangement": 0.12887677, "solos": 0.16052305, "sonata": 0.10671045, "staff": 0.04085706, "students": 0.06703371, "teaching": 0.19216934, "theme": 0.11409396, "theory": 0.0098201, "theory resources": 0.07334109, "theory resources more": 0.08269117, "time": 0.00624799, "treble": 0.00983763, "treble staff": 0.09723048, "used": 0.00941877, "vocal": 0.09536671, "vocal accompaniment": 0.08269117, "vocalist": 0.08704265, "vol": 0.11036487, "world": 0.08508766, "written": 0.04553195, "year": 0.11036487}}
+{"term": "piano arrangement", "context": {"early": 0.30501411, "early intermediate": 0.33848489, "easy": 0.38268488, "elementary": 0.3460611, "elementary pianists": 0.48758652, "intermediate": 0.27868391, "major": 0.17371057, "perfect": 0.31178127, "pianists": 0.28879079}}
+{"term": "piano christmas", "context": {"classic": 0.61425178, "piano": 0.35510204, "vol": 0.7046966}}
+{"term": "piano christmas vol", "context": {"classic": 0.85458739, "piano": 0.51930761}}
+{"term": "piano part", "context": {"indicate": 0.41686649, "lyrics": 0.33191094, "lyrics indicate": 0.43184533, "notes": 0.19576425, "read": 0.23503036, "staff": 0.29178975, "treble": 0.23597144, "treble staff": 0.39323163, "vocalist": 0.37489901}}
+{"term": "piano recital", "context": {"choice": 0.41674457, "classical": 0.44002294, "great": 0.40531388, "great choice": 0.50042602, "level": 0.36520308, "piece": 0.29090367}}
+{"term": "piano recital piece", "context": {"choice": 0.43610382, "classical": 0.45952766, "great": 0.42460169, "great choice": 0.52030823, "level": 0.38424021}}
+{"term": "piano sheet", "context": {"all": 0.11355305, "all levels": 0.28958005, "all levels music": 0.28958005, "com": 0.17399225, "levels": 0.27493847, "levels music": 0.27951025, "more": 0.09197278, "music": 0.10483257, "music music": 0.24893356, "music music theory": 0.26268268, "music theory": 0.11706947, "music theory resources": 0.25214304, "musicandtheory": 0.26268268, "musicandtheory com": 0.27951025, "piano": 0.07027827, "resources": 0.24289742, "resources more": 0.24289742, "theory": 0.12138255, "theory resources": 0.24005137, "theory resources more": 0.25549521}}
+{"term": "piano sheet music", "context": {"all": 0.12697623, "all levels": 0.30926676, "all levels music": 0.30926676, "com": 0.18956603, "levels": 0.29410419, "levels music": 0.29883865, "more": 0.10462808, "music": 0.09166873, "music theory": 0.13061778, "music theory resources": 0.27049764, "musicandtheory": 0.28141231, "musicandtheory com": 0.29883865, "piano": 0.08216161, "resources": 0.26092304, "resources more": 0.26092304, "theory": 0.13508432, "theory resources": 0.25797571, "theory resources more": 0.27396909}}
+{"term": "piano solo", "context": {"accompaniment": 0.28451576, "advanced": 0.40758728, "arrangement": 0.21472753, "here": 0.30176924, "intermediate": 0.25279832, "main": 0.26425176, "performed": 0.40758728, "theme": 0.30527365, "used": 0.18994389, "vocal": 0.3006366, "vocal accompaniment": 0.31021666}}
+{"term": "piano solo arrangement", "context": {"intermediate": 0.51053253, "main": 0.57538669, "theme": 0.63897315}}
+{"term": "piano solos", "context": {"christmas": 1.0}}
+{"term": "piano sonata", "context": {"major": 1.0}}
+{"term": "piano students", "context": {}}
+{"term": "piece", "context": {"all": 0.03860273, "any": 0.19970771, "any time": 0.21482131, "arrangement": 0.08821625, "beginner": 0.08458294, "beginner pianists": 0.20628318, "choice": 0.12567749, "classical": 0.1397955, "classical piano": 0.18652761, "classical piano recital": 0.21482131, "early": 0.1176694, "early intermediate": 0.13959733, "early intermediate level": 0.23727928, "early intermediate piano": 0.18652761, "find": 0.09822091, "forms": 0.19888713, "fun": 0.1509765, "great": 0.11874493, "great choice": 0.17642915, "halloween": 0.08200628, "intermediate": 0.10041952, "intermediate level": 0.14813546, "intermediate piano": 0.16406964, "level": 0.09441827, "love": 0.18652761, "main": 0.13577594, "major": 0.00918966, "makes": 0.21482131, "minor": 0.03017424, "new": 0.05259107, "out": 0.14348942, "perfect": 0.138037, "performance": 0.13504232, "pianists": 0.10704091, "piano": 0.02927625, "piano recital": 0.17642915, "recital": 0.11874493, "row": 0.138037, "row forms": 0.23727928, "set": 0.17860152, "students": 0.08546916, "time": 0.07257621, "type": 0.23727928, "used": 0.08085631, "world": 0.14576374}}
+{"term": "pieces", "context": {"all": 0.16439611, "all new": 0.21587689, "all new original": 0.22517289, "arrangements": 0.19342617, "favorites": 0.21587689, "including": 0.20568681, "including all": 0.21587689, "including all new": 0.22517289, "long": 0.21163167, "long time": 0.22037954, "long time favorites": 0.21163167, "music": 0.00678005, "music including": 0.21163167, "music including all": 0.21587689, "new": 0.15728424, "new original": 0.21163167, "one": 0.22710211, "original": 0.1984351, "performance": 0.20761604, "recital": 0.21587689, "time": 0.12385405, "time favorites": 0.21587689, "variety": 0.1984351, "wide": 0.17573136, "wide variety": 0.20018274}}
+{"term": "pitch", "context": {"classes": 0.59772843, "determine": 0.70618133, "each": 0.37951107}}
+{"term": "pitch classes", "context": {"each": 1.0}}
+{"term": "place", "context": {}}
+{"term": "play", "context": {"6th": 0.34876054, "both": 0.34374501, "especially": 0.5129005, "fun": 0.34472154, "great": 0.30125007, "major": 0.15349033, "major 6th": 0.35755932, "melody": 0.26651783, "pianists": 0.25517499}}
+{"term": "played", "context": {"hands": 0.6306038, "keys": 0.57992853, "only": 0.51577295}}
+{"term": "plays", "context": {"melody": 1.0}}
+{"term": "please", "context": {}}
+{"term": "policy", "context": {"close": 0.30147018, "cookies": 0.24716214, "cookies read": 0.29863175, "information": 0.33948548, "information close": 0.35293979, "more": 0.2114766, "more information": 0.33948548, "more information close": 0.35293979, "privacy": 0.29863175, "read": 0.268026, "use": 0.27105479}}
+{"term": "pop", "context": {"music": 0.10908895, "music theory": 0.19956182, "open": 0.28871353, "open music": 0.33189373, "open music theory": 0.37487094, "rock": 0.34570803, "rock songs": 0.54261355, "songs": 0.41838, "theory": 0.15890936}}
+{"term": "pop rock", "context": {"music": 0.16026825, "music theory": 0.27044117, "open": 0.37900527, "open music": 0.43158775, "open music theory": 0.48392306, "songs": 0.53690601, "theory": 0.22093683}}
+{"term": "pop rock songs", "context": {}}
+{"term": "popular", "context": {}}
+{"term": "popularity", "context": {"sort": 1.0}}
+{"term": "position", "context": {}}
+{"term": "possible", "context": {"much": 0.95717156, "music": 0.28952133}}
+{"term": "power", "context": {}}
+{"term": "practice", "context": {}}
+{"term": "practicing", "context": {}}
+{"term": "prelude", "context": {"each": 0.52789439, "following": 0.73064628, "major": 0.43299369}}
+{"term": "preludes", "context": {"minor": 0.61131472, "written": 0.79138759}}
+{"term": "preparation", "context": {}}
+{"term": "prepared", "context": {}}
+{"term": "present", "context": {}}
+{"term": "previous", "context": {}}
+{"term": "price", "context": {"high": 0.61362368, "low": 0.61362368, "sort": 0.49692248}}
+{"term": "price high", "context": {"low": 0.77248127, "sort": 0.63503755}}
+{"term": "price low", "context": {"high": 0.77248127, "sort": 0.63503755}}
+{"term": "prime", "context": {"example": 0.77684302, "same": 0.62969431}}
+{"term": "print", "context": {"elementary": 0.35360564, "included": 0.43343579, "includes": 0.44827502, "large": 0.42088939, "lyrics": 0.34927205, "pianists": 0.29847184, "written": 0.31292442}}
+{"term": "printable", "context": {"music": 0.10448947, "music theory": 0.19935896, "music theory products": 0.40177722, "musician": 0.41432523, "products": 0.39425556, "resource": 0.3864563, "sheet": 0.24229574, "sheet music": 0.24520979, "theory": 0.15673095, "theory products": 0.40995372}}
+{"term": "printable sheet", "context": {"music": 0.09708135, "music theory": 0.18522476, "music theory products": 0.37329192, "musician": 0.3849503, "products": 0.36630353, "resource": 0.35905722, "teacher": 0.33789149, "teacher student": 0.35380966, "theory": 0.145619, "theory products": 0.38088872}}
+{"term": "printable sheet music", "context": {"music": 0.08594703, "music theory": 0.17129703, "music theory products": 0.35340402, "musician": 0.36469293, "products": 0.34663711, "resource": 0.33962045, "student": 0.32908302, "teacher": 0.3191255, "teacher student": 0.33453919, "theory": 0.13294645, "theory products": 0.36076007}}
+{"term": "privacy", "context": {"agree": 0.26475172, "close": 0.28982456, "cookies": 0.2360506, "cookies read": 0.28701404, "information": 0.327466, "information close": 0.340788, "more": 0.20071601, "more information": 0.327466, "more information close": 0.340788, "policy": 0.29569489, "read": 0.25670928, "use": 0.25970828}}
+{"term": "privacy policy", "context": {"agree": 0.27795014, "close": 0.30343722, "cookies": 0.24877483, "cookies read": 0.30058027, "information": 0.34170056, "information close": 0.35524266, "more": 0.21285645, "more information": 0.34170056, "more information close": 0.35524266, "read": 0.26977483, "use": 0.27282337}}
+{"term": "process", "context": {}}
+{"term": "products", "context": {"music": 0.07193298, "music theory": 0.1574124, "performer": 0.32090208, "printable": 0.35523258, "printable sheet": 0.35523258, "printable sheet music": 0.34716272, "resource": 0.32599104, "sheet": 0.19609934, "sheet music": 0.19872496, "student": 0.31543764, "teacher": 0.30546502, "teacher student": 0.32090208, "theory": 0.11900366}}
+{"term": "progress", "context": {}}
+{"term": "progression", "context": {}}
+{"term": "progressions", "context": {}}
+{"term": "prohibited", "context": {"person": 0.39744435, "purchased": 0.44924904, "purchased reproduction": 0.48390298, "reproduction": 0.48390298, "whom": 0.4145951}}
+{"term": "properly", "context": {}}
+{"term": "published", "context": {}}
+{"term": "puerto", "context": {"caribbean": 0.44634414, "caribbean island": 0.4661323, "island": 0.44634414, "made": 0.43017603, "rico": 0.44634414}}
+{"term": "puerto rico", "context": {"caribbean": 0.49884541, "caribbean island": 0.52002231, "island": 0.49884541, "made": 0.48154263}}
+{"term": "pumpkin", "context": {}}
+{"term": "purchased", "context": {"person": 0.3731616, "prohibited": 0.43901346, "reproduction": 0.45765039, "reproduction prohibited": 0.48167756, "used": 0.27298645, "whom": 0.3899216}}
+{"term": "purchased reproduction", "context": {"person": 0.49986613, "prohibited": 0.5807384, "used": 0.37684164, "whom": 0.52044898}}
+{"term": "purchased reproduction prohibited", "context": {"person": 0.61216316, "used": 0.46989872, "whom": 0.63596498}}
+{"term": "put", "context": {}}
+{"term": "quartet", "context": {"string": 1.0}}
+{"term": "quick", "context": {"tempo": 0.7779339, "view": 0.62834612}}
+{"term": "quick tempo", "context": {}}
+{"term": "quick view", "context": {}}
+{"term": "range", "context": {"through": 1.0}}
+{"term": "rating", "context": {"average": 0.8036569, "sort": 0.59509293}}
+{"term": "reach", "context": {"out": 1.0}}
+{"term": "reach out", "context": {}}
+{"term": "read", "context": {"accompaniment": 0.19296622, "agree": 0.19569686, "close": 0.21662558, "cookies": 0.17173954, "information": 0.24804552, "information close": 0.25916562, "more": 0.14224516, "more information": 0.24804552, "more information close": 0.25916562, "part": 0.2382369, "piano": 0.01699005, "piano part": 0.2382369, "policy": 0.22152564, "privacy": 0.21427959, "privacy policy": 0.22152564, "site": 0.17748507, "staff": 0.14521966, "treble": 0.08863982, "treble staff": 0.24804552, "use": 0.19148701, "used": 0.08787581, "vocal": 0.21088006, "vocal accompaniment": 0.22152564, "vocalist": 0.22946279}}
+{"term": "reading", "context": {"clef": 0.43455483, "develop": 0.40315665, "exercises": 0.24880013, "help": 0.25229426, "instruments": 0.48239625, "intervals": 0.26520483, "key": 0.20517044, "skills": 0.37208558, "treble": 0.19872237}}
+{"term": "reading skills", "context": {"develop": 0.81541109, "help": 0.57888233}}
+{"term": "ready", "context": {}}
+{"term": "recital", "context": {"arrangement": 0.15312173, "choice": 0.25055126, "classical": 0.26868508, "classical piano": 0.32870992, "great": 0.24164677, "great choice": 0.315739, "level": 0.2104005, "makes": 0.36505163, "perfect": 0.21711376, "performance": 0.26257987, "piano": 0.12672915, "piece": 0.15252136, "pieces": 0.20678507, "student": 0.2459598, "students": 0.19890587, "year": 0.315739}}
+{"term": "recital piece", "context": {"choice": 0.37513226, "classical": 0.39681885, "classical piano": 0.46860375, "great": 0.3644832, "great choice": 0.45309157, "level": 0.32711517, "piano": 0.19255338}}
+{"term": "recognizable", "context": {"most": 0.5984335, "one": 0.49160951, "themes": 0.6326116}}
+{"term": "recording", "context": {}}
+{"term": "reference", "context": {"music": 0.46627226, "music theory": 0.66953255, "theory": 0.57820096}}
+{"term": "reformatted", "context": {"historic": 0.53776965, "historic works": 0.59114508, "original": 0.32366867, "works": 0.50654703}}
+{"term": "related", "context": {}}
+{"term": "relative", "context": {"fifths": 0.59560281, "key": 0.35404118, "major": 0.2994166, "minor": 0.3423457, "minor key": 0.55951878}}
+{"term": "relative minor", "context": {"major": 1.0}}
+{"term": "religious", "context": {}}
+{"term": "remains", "context": {}}
+{"term": "repeated", "context": {"basic": 1.0}}
+{"term": "repeating", "context": {"2nds": 0.57809847, "minor": 0.33080019, "minor 2nds": 0.74590441}}
+{"term": "repeats", "context": {}}
+{"term": "repetition", "context": {"basic": 0.64970323, "varied": 0.76018795}}
+{"term": "reproduction", "context": {"person": 0.4613627, "prohibited": 0.53600557, "purchased": 0.51874528, "whom": 0.48036009}}
+{"term": "reproduction prohibited", "context": {"person": 0.54816499, "purchased": 0.6125434, "whom": 0.56947847}}
+{"term": "reset", "context": {"filters": 1.0}}
+{"term": "reset filters", "context": {}}
+{"term": "resource", "context": {"music": 0.15064289, "music theory": 0.15451284, "music theory products": 0.34190197, "musician": 0.35351833, "printable": 0.35776275, "printable sheet": 0.35776275, "printable sheet music": 0.34947139, "products": 0.33493878, "sheet": 0.19426165, "sheet music": 0.19695934, "theory": 0.15032266, "theory products": 0.34947139}}
+{"term": "resources", "context": {"more": 0.14223951, "music": 0.10598058, "music music": 0.33620386, "music music theory": 0.35319435, "music theory": 0.17325276, "piano": 0.15321568, "piano sheet": 0.30016061, "piano sheet music": 0.31135682, "sheet": 0.24264175, "sheet music": 0.24553159, "sheet music music": 0.36301286, "theory": 0.13097896, "theory piano": 0.3218386, "theory piano sheet": 0.34431242}}
+{"term": "resources more", "context": {"music": 0.07593447, "music music": 0.35869769, "music music theory": 0.37499348, "music theory": 0.16616895, "piano": 0.14695113, "piano sheet": 0.2878879, "piano sheet music": 0.29862633, "sheet": 0.20700797, "sheet music": 0.20977964, "sheet music music": 0.38441055, "theory": 0.12562361, "theory piano": 0.34491979, "theory piano sheet": 0.36647471}}
+{"term": "rest", "context": {}}
+{"term": "results", "context": {"filter": 1.0}}
+{"term": "reviewed", "context": {"merlot": 0.4242665, "peer": 0.48867413, "site": 0.34443781, "web": 0.40430129, "web site": 0.54689908}}
+{"term": "reviewed web", "context": {"merlot": 0.57913313, "peer": 0.65726345, "site": 0.48229615}}
+{"term": "reviewed web site", "context": {"merlot": 0.66470841, "peer": 0.74710289}}
+{"term": "revised", "context": {"harmonic": 1.0}}
+{"term": "revised harmonic", "context": {}}
+{"term": "revision", "context": {"history": 1.0}}
+{"term": "revision history", "context": {}}
+{"term": "rhythm", "context": {}}
+{"term": "rhythmic", "context": {}}
+{"term": "rhythmically", "context": {}}
+{"term": "rhythms", "context": {"notes": 1.0}}
+{"term": "ric", "context": {"chopin": 1.0}}
+{"term": "ric chopin", "context": {}}
+{"term": "rico", "context": {"caribbean": 0.44634414, "caribbean island": 0.4661323, "island": 0.44634414, "made": 0.43017603, "puerto": 0.44634414}}
+{"term": "right", "context": {"hand": 1.0}}
+{"term": "right hand", "context": {}}
+{"term": "robust", "context": {}}
+{"term": "rock", "context": {"common": 0.40754094, "music": 0.11859605, "music theory": 0.21695363, "open": 0.31387492, "open music": 0.36081827, "open music theory": 0.40754094, "pop": 0.37583648, "songs": 0.45484181, "theory": 0.17275831}}
+{"term": "rock songs", "context": {"pop": 1.0}}
+{"term": "rodr", "context": {"alvira": 0.47211915, "guez": 0.51350955, "guez alvira": 0.54552812, "jos": 0.46455411}}
+{"term": "rodr guez", "context": {"alvira": 0.71201567, "jos": 0.70216358}}
+{"term": "rodr guez alvira", "context": {"jos": 1.0}}
+{"term": "roman", "context": {"analysis": 0.49462354, "numeral": 0.57316429, "numeral analysis": 0.65332247}}
+{"term": "roman numeral", "context": {"analysis": 1.0}}
+{"term": "roman numeral analysis", "context": {}}
+{"term": "root", "context": {}}
+{"term": "row", "context": {"class": 0.31473875, "content": 0.32783727, "derived": 0.3645365, "example": 0.28560894, "first": 0.2204482, "forms": 0.31473875, "interval": 0.29482311, "more": 0.14453739, "piece": 0.17904523, "row forms": 0.3645365, "set": 0.31180598, "two": 0.24772219}}
+{"term": "row forms", "context": {"piece": 0.64510705, "row": 0.7640922}}
+{"term": "rows", "context": {"tone": 1.0}}
+{"term": "sad", "context": {"waltz": 1.0}}
+{"term": "sale", "context": {}}
+{"term": "same", "context": {"because": 0.20803625, "beginning": 0.29266898, "belong": 0.29266898, "both": 0.19568294, "called": 0.24393662, "class": 0.21708602, "different": 0.29266898, "example": 0.19497942, "form": 0.15305739, "harmonic": 0.14910891, "here": 0.18225694, "intervals": 0.17270481, "melody": 0.16922802, "minor": 0.07748343, "opening": 0.29266898, "phrase": 0.22702648, "prime": 0.2548775, "though": 0.29266898, "version": 0.29266898}}
+{"term": "same melody", "context": {}}
+{"term": "sample", "context": {"below": 0.31071967, "button": 0.32836762, "button below": 0.33645941, "click": 0.31989279, "hear": 0.32836762, "listen": 0.5052084, "looking": 0.33645941, "sound": 0.32222027}}
+{"term": "sample click", "context": {"below": 0.35615113, "button": 0.37573314, "button below": 0.38471172, "hear": 0.37573314, "looking": 0.38471172, "sheetmusicplus": 0.39837575, "sound": 0.36891209}}
+{"term": "scale", "context": {"degrees": 0.57033451, "each": 0.36999255, "form": 0.45306367, "major": 0.29328574, "triads": 0.4965288}}
+{"term": "scale degrees", "context": {}}
+{"term": "scales", "context": {}}
+{"term": "score", "context": {}}
+{"term": "search", "context": {"com": 0.38949586, "teoria": 0.39718183, "teoria com": 0.45649047, "write": 0.69437456}}
+{"term": "search teoria", "context": {"com": 1.0}}
+{"term": "search teoria com", "context": {}}
+{"term": "search write", "context": {}}
+{"term": "second", "context": {}}
+{"term": "secondary", "context": {"category": 0.42521859, "construction": 0.44892053, "dominants": 0.55445588, "exercises": 0.32970978, "identification": 0.44892053}}
+{"term": "secondary dominants", "context": {"category": 1.0}}
+{"term": "section", "context": {"main": 0.77693599, "new": 0.62957959}}
+{"term": "see", "context": {}}
+{"term": "select", "context": {"options": 0.70710678, "optionsloading": 0.70710678}}
+{"term": "select options", "context": {}}
+{"term": "select optionsloading", "context": {}}
+{"term": "selection", "context": {}}
+{"term": "set", "context": {"because": 0.52450056, "classes": 0.56962872, "original": 0.33338697, "piece": 0.32075868, "row": 0.43172825}}
+{"term": "seventh", "context": {"analysis": 0.37455294, "chord": 0.34845502, "chords": 0.31692166, "construction": 0.34079137, "exercises": 0.20595504, "functions": 0.37857609, "harmonic": 0.23558055, "harmonic functions": 0.40538478, "identification": 0.34079137}}
+{"term": "seventh chord", "context": {}}
+{"term": "several", "context": {}}
+{"term": "share", "context": {}}
+{"term": "sharp", "context": {"first": 1.0}}
+{"term": "sharps", "context": {"arrangement": 0.29029745, "flats": 0.6229996, "key": 0.34489137, "major": 0.26332537, "minor": 0.30450967, "three": 0.49657068}}
+{"term": "sheet", "context": {"all": 0.07832099, "all levels": 0.17764741, "all levels music": 0.17764741, "available": 0.08199031, "available now": 0.12761251, "best": 0.2289303, "com": 0.08487663, "easy piano": 0.19801247, "halloween": 0.08379717, "intermediate": 0.0793773, "intermediate level": 0.15605958, "level": 0.09736032, "levels": 0.16589608, "levels music": 0.1695654, "more": 0.01904778, "music": 0.03745106, "music music": 0.14502453, "music music theory": 0.15605958, "music theory": 0.05660241, "music theory pages": 0.13151872, "music theory products": 0.14502453, "music theory resources": 0.17214133, "musicandtheory": 0.15605958, "musicandtheory com": 0.1695654, "musician": 0.15310655, "new": 0.07619467, "new spooky": 0.12761251, "new spooky halloween": 0.13569453, "now": 0.12218872, "pages": 0.15029091, "pages available": 0.13151872, "pages available now": 0.13569453, "piano": 0.07745951, "printable": 0.15605958, "products": 0.14017993, "resource": 0.13515652, "resources": 0.15759195, "resources more": 0.14017993, "spooky": 0.11882534, "spooky halloween": 0.13151872, "teacher": 0.12048367, "teacher student": 0.13151872, "theory": 0.05368712, "theory pages": 0.12953411, "theory pages available": 0.14017993, "theory piano": 0.13569453, "theory products": 0.15029091, "theory resources": 0.16243655, "theory resources more": 0.15029091, "view": 0.19801247, "view all": 0.2289303}}
+{"term": "sheet music", "context": {"all": 0.08040602, "all levels": 0.17999021, "all levels music": 0.17999021, "available": 0.08408486, "available now": 0.12982546, "best": 0.23140618, "com": 0.08697866, "easy piano": 0.20040811, "halloween": 0.0858964, "intermediate": 0.08146507, "intermediate level": 0.15834635, "level": 0.09949476, "levels": 0.16820838, "levels music": 0.17188722, "more": 0.02097898, "music": 0.02197282, "music theory": 0.05863107, "music theory pages": 0.1337418, "music theory products": 0.14728266, "music theory resources": 0.17446983, "musicandtheory": 0.15834635, "musicandtheory com": 0.17188722, "musician": 0.15538566, "new": 0.07827418, "new spooky": 0.12982546, "new spooky halloween": 0.13792845, "now": 0.12438759, "pages": 0.15256271, "pages available": 0.1337418, "pages available now": 0.13792845, "piano": 0.0795423, "printable": 0.15834635, "products": 0.14242549, "resource": 0.13738905, "resources": 0.1598827, "resources more": 0.14242549, "spooky": 0.12101548, "spooky halloween": 0.1337418, "student": 0.12982546, "teacher": 0.12267811, "teacher student": 0.1337418, "theory": 0.05570822, "theory pages": 0.13175204, "theory pages available": 0.14242549, "theory piano": 0.13792845, "theory products": 0.15256271, "theory resources": 0.16473987, "theory resources more": 0.15256271, "view": 0.20040811, "view all": 0.23140618}}
+{"term": "sheet music music", "context": {"more": 0.22588352, "music": 0.11957546, "piano": 0.19762447, "resources": 0.38264752, "resources more": 0.42247641, "theory": 0.17418501, "theory piano": 0.41519678, "theory resources": 0.41876918, "theory resources more": 0.43888616}}
+{"term": "sheetmusicplus", "context": {"available": 0.2560665, "below": 0.33832185, "button": 0.35733749, "button below": 0.36605638, "click": 0.34820586, "hear": 0.35733749, "sample click": 0.38685338, "sound sample click": 0.3996098}}
+{"term": "sheetmusicplusloading", "context": {"available": 1.0}}
+{"term": "shop", "context": {"all": 0.37533267, "all halloween": 0.77169974, "halloween": 0.46192434, "music": 0.22412229}}
+{"term": "shop all", "context": {"halloween": 1.0}}
+{"term": "shop all halloween", "context": {}}
+{"term": "shopping", "context": {"cart": 1.0}}
+{"term": "shopping cart", "context": {}}
+{"term": "short", "context": {}}
+{"term": "shuffle", "context": {"spooky": 1.0}}
+{"term": "sign", "context": {}}
+{"term": "signature", "context": {"key": 1.0}}
+{"term": "signatures", "context": {"accidentals": 0.66707751, "key": 0.58297607, "written": 0.46383888}}
+{"term": "simple", "context": {"accompaniment": 0.22375563, "bass": 0.2680124, "beginner": 0.16655535, "chorus": 0.30030906, "hand": 0.25711382, "key": 0.13480799, "keys": 0.20783421, "left": 0.37187948, "left hand": 0.41372571, "major": 0.14017076, "melody": 0.2603991, "meter": 0.44483348, "minor": 0.09221114, "notes": 0.16297373, "piano": 0.05330833}}
+{"term": "simplest", "context": {}}
+{"term": "simplified", "context": {}}
+{"term": "simply", "context": {}}
+{"term": "since", "context": {}}
+{"term": "sing", "context": {"piano": 1.0}}
+{"term": "single", "context": {"arrangement": 0.19643449, "available": 0.24045048, "composition": 0.38210466, "key": 0.18273825, "license": 0.22797269, "license only": 0.32361909, "melody": 0.22629533, "one": 0.23672213, "only": 0.23870805, "used": 0.2024047, "user": 0.33428267, "user license": 0.36115273, "user license only": 0.34659286}}
+{"term": "single user", "context": {"arrangement": 0.34731674, "available": 0.40725641, "license": 0.39026453, "license only": 0.52051297, "only": 0.40488362, "used": 0.35544678}}
+{"term": "single user license", "context": {"arrangement": 0.46188109, "available": 0.53261246, "only": 0.52981247, "used": 0.47147489}}
+{"term": "site", "context": {"agree": 0.16594242, "com": 0.16896645, "com uses": 0.24836415, "com uses cookies": 0.26510516, "cookies": 0.14435951, "cookies read": 0.18268343, "merlot": 0.17667835, "peer": 0.22312083, "peer reviewed": 0.26510516, "peer reviewed web": 0.31710748, "read": 0.1598946, "reviewed": 0.24836415, "reviewed web": 0.28668807, "teoria": 0.17477891, "teoria com": 0.21963073, "teoria com uses": 0.26510516, "use": 0.16214981, "uses": 0.22312083, "uses cookies": 0.23468575, "using": 0.17292639, "web": 0.16228201}}
+{"term": "sixteenth", "context": {"notes": 1.0}}
+{"term": "sixteenth notes", "context": {}}
+{"term": "sixth", "context": {"augmented": 0.4630132, "beat": 0.58846143, "chord": 0.26673169, "major": 0.20044001, "neapolitan": 0.35635463, "tone": 0.35520185, "used": 0.27359267}}
+{"term": "sixth chord", "context": {"augmented": 0.60429969, "chord": 0.37702238, "dominant chord": 0.63444353, "major": 0.30026224}}
+{"term": "sixths", "context": {"like": 1.0}}
+{"term": "skeleton", "context": {}}
+{"term": "skeletons", "context": {}}
+{"term": "skills", "context": {"develop": 0.48797096, "help": 0.31641982, "intervals": 0.33607323, "melodic": 0.43688749, "musical": 0.42299299, "reading": 0.42311212}}
+{"term": "skip", "context": {"content": 1.0}}
+{"term": "skips", "context": {"3rds": 0.57941096, "4ths": 0.66098125, "intervals": 0.47685084}}
+{"term": "sky", "context": {"cobwebs": 1.0}}
+{"term": "slightly", "context": {}}
+{"term": "small", "context": {"hands": 1.0}}
+{"term": "small hands", "context": {}}
+{"term": "smaller", "context": {"perfect": 1.0}}
+{"term": "sol", "context": {}}
+{"term": "solo", "context": {"accompaniment": 0.26071934, "advanced": 0.34653912, "advanced piano": 0.42277256, "arrangement": 0.16796502, "here": 0.24855932, "intermediate": 0.20321581, "intermediate piano": 0.2829571, "main": 0.21382086, "performed": 0.34653912, "piano": 0.17288161, "theme": 0.25180415, "used": 0.14501718, "vocal": 0.27564606, "vocal accompaniment": 0.25638101}}
+{"term": "solo arrangement", "context": {"intermediate": 0.47817038, "main": 0.54316812, "piano": 0.32863279, "theme": 0.60689535}}
+{"term": "solos", "context": {"christmas": 0.85534339, "piano": 0.51806146}}
+{"term": "some", "context": {"combination": 0.64354074, "form": 0.40601706, "one": 0.39475543, "songs": 0.51495011}}
+{"term": "something", "context": {}}
+{"term": "sometimes", "context": {"called": 1.0}}
+{"term": "sonata", "context": {"beethoven": 0.8861886, "major": 0.33057983, "piano": 0.32463323}}
+{"term": "song", "context": {"about": 0.12179086, "all": 0.1445803, "arrangement": 0.12688016, "beginner": 0.16614213, "bridge": 0.3819868, "chorus": 0.26988734, "cycle": 0.3819868, "easy": 0.26600014, "like": 0.25955931, "most": 0.27939807, "sung": 0.3819868, "verse": 0.28129409, "verse chorus": 0.33862081}}
+{"term": "songs", "context": {"pop": 0.47012369, "pop rock": 0.49543077, "rock": 0.47012369, "some": 0.55903111}}
+{"term": "sort", "context": {"average": 0.28903528, "average rating": 0.32777727, "genre": 0.32777727, "high": 0.2502933, "key": 0.10847478, "latest": 0.32777727, "level": 0.16753513, "low": 0.2502933, "popularity": 0.32777727, "price": 0.26637268, "price high": 0.28903528, "price low": 0.28903528, "rating": 0.28903528}}
+{"term": "sound", "context": {"below": 0.26869275, "button": 0.28518998, "button below": 0.29275415, "click": 0.27726773, "hear": 0.28518998, "key": 0.17455701, "like": 0.31001219, "looking": 0.29275415, "make": 0.4505, "sample": 0.30121017, "sample click": 0.31079682}}
+{"term": "sound like", "context": {}}
+{"term": "sound sample", "context": {"below": 0.3893989, "button": 0.41004735, "button below": 0.41951491, "click": 0.40013162, "hear": 0.41004735, "looking": 0.41951491}}
+{"term": "sound sample click", "context": {"below": 0.38402484, "button": 0.40438832, "button below": 0.41372522, "hear": 0.40438832, "looking": 0.41372522, "sheetmusicplus": 0.42793455}}
+{"term": "sounding", "context": {}}
+{"term": "sounds", "context": {}}
+{"term": "specific", "context": {"about": 1.0}}
+{"term": "spooky", "context": {"available": 0.1982237, "available now": 0.25527587, "halloween": 0.23117246, "halloween sheet": 0.26016073, "halloween sheet music": 0.26016073, "music": 0.03759869, "music theory": 0.11401168, "music theory pages": 0.26016073, "new": 0.16028684, "pages": 0.23117246, "pages available": 0.26016073, "pages available now": 0.26538272, "sheet": 0.14859527, "sheet music": 0.1509424, "shuffle": 0.46513011, "theory": 0.07967679, "theory pages": 0.2576789, "theory pages available": 0.27099187}}
+{"term": "spooky halloween", "context": {"available": 0.24661586, "available now": 0.31233353, "music": 0.06159396, "music theory": 0.14961311, "music theory pages": 0.31796032, "new": 0.20291687, "now": 0.30452068, "pages": 0.28456911, "pages available": 0.31796032, "pages available now": 0.32397547, "sheet": 0.1894495, "sheet music": 0.19215313, "theory": 0.11006319, "theory pages": 0.31510154, "theory pages available": 0.33043659}}
+{"term": "spooky halloween sheet", "context": {"available": 0.25767934, "available now": 0.32303866, "music": 0.07366633, "music theory": 0.16120552, "music theory pages": 0.32863477, "new": 0.21421863, "now": 0.31526842, "pages": 0.29542563, "pages available": 0.32863477, "pages available now": 0.33461712, "theory": 0.12187126, "theory pages": 0.32579158, "theory pages available": 0.341043}}
+{"term": "spooky shuffle", "context": {}}
+{"term": "staccato", "context": {}}
+{"term": "staccatos", "context": {"pianists": 1.0}}
+{"term": "staff", "context": {"accompaniment": 0.30012931, "notes": 0.35092818, "part": 0.35436908, "piano": 0.08928855, "piano part": 0.35436908, "read": 0.17399074, "treble": 0.40487634, "vocal": 0.32159226, "vocal accompaniment": 0.33434696, "vocalist": 0.34385663}}
+{"term": "start", "context": {}}
+{"term": "starting", "context": {}}
+{"term": "step", "context": {}}
+{"term": "steps", "context": {"accidentals": 1.0}}
+{"term": "stepwise", "context": {}}
+{"term": "still", "context": {}}
+{"term": "story", "context": {"music": 1.0}}
+{"term": "strict", "context": {"tone": 1.0}}
+{"term": "string", "context": {"quartet": 1.0}}
+{"term": "string quartet", "context": {}}
+{"term": "strong", "context": {}}
+{"term": "structure", "context": {}}
+{"term": "student", "context": {"find": 0.25482449, "music": 0.08646859, "music theory": 0.13634045, "music theory products": 0.31416994, "performer": 0.29574822, "printable sheet music": 0.3213532, "products": 0.30756197, "recital": 0.28541532, "sheet music": 0.17662154, "teacher": 0.31416994, "theory": 0.09889069, "theory products": 0.3213532, "variety": 0.26602803, "wide": 0.24079185, "wide variety": 0.2679706}}
+{"term": "students", "context": {"any": 0.2218342, "designed": 0.17165811, "discover innovative": 0.18493596, "discover innovative music": 0.19399598, "help": 0.1505696, "innovative": 0.19399598, "innovative music": 0.20457252, "innovative music theory": 0.2247345, "language": 0.20457252, "learn": 0.09876966, "love": 0.25449142, "materials": 0.20268247, "materials designed": 0.18930404, "music": 0.02443858, "music theory": 0.08835636, "music theory materials": 0.21727741, "need": 0.25140241, "own": 0.27485156, "piano": 0.09295713, "piece": 0.09769655, "recital": 0.17701162, "teachers": 0.31250372, "theory": 0.05963598, "theory materials": 0.19906365, "theory materials designed": 0.20457252, "time": 0.09856706, "understand": 0.18285997, "years": 0.18388946}}
+{"term": "students understand", "context": {"designed": 0.24763597, "discover innovative": 0.26303443, "discover innovative music": 0.27354142, "help": 0.22317941, "innovative": 0.27354142, "innovative music": 0.28580715, "innovative music theory": 0.3091892, "language": 0.28580715, "materials": 0.25384449, "materials designed": 0.26810014, "music": 0.04713324, "music theory": 0.12125934, "music theory materials": 0.30054114, "theory": 0.08795203, "theory materials": 0.27941846, "theory materials designed": 0.28580715}}
+{"term": "style", "context": {"waltz": 1.0}}
+{"term": "sung", "context": {"song": 1.0}}
+{"term": "syncopation", "context": {"level": 0.63926674, "line": 0.76898506}}
+{"term": "take", "context": {}}
+{"term": "taken", "context": {}}
+{"term": "takes", "context": {"music": 1.0}}
+{"term": "teacher", "context": {"beginner": 0.21147107, "duet": 0.37175742, "find": 0.23059531, "music": 0.07220304, "music theory": 0.11912339, "music theory products": 0.28642858, "performer": 0.26909709, "printable sheet": 0.30058943, "printable sheet music": 0.29318672, "products": 0.28021169, "sheet": 0.15461201, "sheet music": 0.15702057, "student": 0.29557675, "theory": 0.08388997, "theory products": 0.29318672, "wide": 0.21739315, "wide variety": 0.24296341}}
+{"term": "teacher student", "context": {"find": 0.26117432, "music": 0.05855233, "music theory": 0.14222491, "music theory products": 0.32075286, "performer": 0.30225879, "printable sheet": 0.33586362, "printable sheet music": 0.32796434, "products": 0.31411895, "sheet": 0.18009409, "sheet music": 0.18266421, "theory": 0.10462804, "theory products": 0.32796434, "variety": 0.27242186, "wide": 0.24708656, "wide variety": 0.27437207}}
+{"term": "teachers", "context": {"music": 0.48282005, "students": 0.87571959}}
+{"term": "teaching", "context": {"piano": 1.0}}
+{"term": "tell", "context": {}}
+{"term": "tells", "context": {}}
+{"term": "tempo", "context": {"quick": 1.0}}
+{"term": "tend", "context": {"common": 0.72561796, "follow": 0.6880978}}
+{"term": "tends", "context": {"appear": 1.0}}
+{"term": "tension", "context": {"into": 1.0}}
+{"term": "tension into", "context": {}}
+{"term": "teor", "context": {"music": 0.08816402, "music theory": 0.17188463, "music theory web": 0.43185258, "navigation": 0.43185258, "theory": 0.13426619, "theory web": 0.37437176, "toggle": 0.35226097, "toggle navigation": 0.4893334, "web": 0.2607161}}
+{"term": "teoria", "context": {"about": 0.16109572, "com": 0.21851374, "com uses": 0.3078475, "com uses cookies": 0.32668353, "cookies": 0.19082742, "music": 0.03535109, "music theory": 0.12057076, "music theory web": 0.38519357, "search": 0.3379552, "site": 0.19665125, "theory": 0.08227873, "theory web": 0.32668353, "uses": 0.27944516, "uses cookies": 0.29245735, "using": 0.22296924, "web": 0.2109928}}
+{"term": "teoria com", "context": {"about": 0.25530957, "agree": 0.32049515, "cookies": 0.29118957, "search": 0.4687423, "site": 0.29821773, "uses": 0.39813281, "uses cookies": 0.41383582, "using": 0.32997809}}
+{"term": "teoria com uses", "context": {"agree": 0.51369194, "cookies": 0.47430829, "site": 0.48375341, "using": 0.52643601}}
+{"term": "teoria music", "context": {"theory": 0.36818817, "theory web": 0.73939284, "web": 0.56368049}}
+{"term": "teoria music theory", "context": {"web": 1.0}}
+{"term": "teoriaeng", "context": {"follow": 0.45440622, "tweet": 0.57785033, "tweet follow": 0.67794098}}
+{"term": "test", "context": {}}
+{"term": "texture", "context": {}}
+{"term": "theatre", "context": {"film": 1.0}}
+{"term": "theme", "context": {"arrangement": 0.19157781, "intermediate": 0.2301723, "main": 0.34590735, "mozart": 0.50135928, "piano": 0.18985534, "piano solo": 0.30947289, "piano solo arrangement": 0.41789475, "solo": 0.27568892, "solo arrangement": 0.39603877}}
+{"term": "themes", "context": {"early": 0.33585681, "early intermediate": 0.36898852, "intermediate": 0.30979334, "most": 0.43066237, "musical": 0.4502789, "recognizable": 0.51657971}}
+{"term": "theory", "context": {"about music": 0.24323146, "all": 0.02349169, "all levels": 0.12402443, "all levels music": 0.12402443, "available": 0.02720557, "available now": 0.07338186, "com": 0.00528803, "composing": 0.20076906, "designed": 0.08932688, "discover": 0.07338186, "discover innovative": 0.07733551, "discover innovative music": 0.08610191, "ear": 0.13346775, "ear training": 0.15830666, "ear training exercises": 0.17593015, "exercises": 0.08729146, "halloween": 0.02903437, "halloween music": 0.20076906, "halloween sheet": 0.07733551, "halloween sheet music": 0.07733551, "help": 0.04408289, "innovative": 0.08610191, "innovative music": 0.09633569, "lessons": 0.24323146, "levels": 0.11213038, "levels music": 0.11584426, "materials": 0.09450689, "materials designed": 0.08156203, "music": 0.0643597, "music music": 0.09100535, "music music theory": 0.10217442, "music theory resources": 0.09361256, "musicandtheory": 0.07733551, "musicandtheory com": 0.09100535, "musician": 0.09918552, "new": 0.02133955, "new spooky": 0.07338186, "new spooky halloween": 0.08156203, "now": 0.06789219, "open": 0.15459278, "open music": 0.18411032, "pages": 0.0787122, "pages available": 0.07733551, "pages available now": 0.08156203, "performer": 0.07733551, "piano": 0.01317643, "piano sheet": 0.09860485, "piano sheet music": 0.10596492, "pop": 0.10862883, "pop rock": 0.12402443, "printable": 0.10217442, "printable sheet": 0.10217442, "printable sheet music": 0.09633569, "products": 0.08610191, "reference": 0.17593015, "resource": 0.1058564, "resources": 0.08610191, "resources more": 0.08610191, "rock": 0.10862883, "sheet": 0.05433915, "sheet music": 0.05623884, "sheet music music": 0.10862883, "spooky": 0.06448796, "spooky halloween": 0.07733551, "spooky halloween sheet": 0.08610191, "student": 0.07338186, "students": 0.0577033, "students understand": 0.07338186, "teacher": 0.06616643, "teacher student": 0.07733551, "teor": 0.09918552, "teoria": 0.05971202, "teoria music": 0.17593015, "theory piano": 0.08156203, "theory piano sheet": 0.09633569, "theory resources": 0.08378992, "theory resources more": 0.09633569, "tone": 0.08532151, "tone music": 0.13346775, "training": 0.12402443, "training exercises": 0.13346775, "tutorials": 0.17593015, "understand": 0.1001657, "web": 0.07434661, "works": 0.17593015}}
+{"term": "theory ear", "context": {"exercises": 0.50658875, "music": 0.23782555, "training": 0.57689896, "training exercises": 0.59497432}}
+{"term": "theory ear training", "context": {"exercises": 0.87886887, "music": 0.47706342}}
+{"term": "theory materials", "context": {"designed": 0.28843619, "discover": 0.29987646, "discover innovative": 0.30496206, "discover innovative music": 0.31623834, "help": 0.262189, "innovative": 0.31623834, "innovative music": 0.32940212, "language": 0.32940212, "music": 0.07325337, "students": 0.24775858, "students understand": 0.29987646, "understand": 0.30237824}}
+{"term": "theory materials designed", "context": {"discover": 0.31312663, "discover innovative": 0.31831824, "discover innovative music": 0.32982956, "help": 0.27465359, "innovative": 0.32982956, "innovative music": 0.34326774, "language": 0.34326774, "music": 0.08177968, "students": 0.25992237, "students understand": 0.31312663, "understand": 0.31568056}}
+{"term": "theory musicandtheory", "context": {"com": 0.85496742, "music": 0.51868171}}
+{"term": "theory musicandtheory com", "context": {"music": 1.0}}
+{"term": "theory pages", "context": {"available": 0.23047555, "available now": 0.29261248, "halloween": 0.23293647, "halloween sheet": 0.29793269, "halloween sheet music": 0.29793269, "music": 0.08895927, "new": 0.18915758, "new spooky": 0.29261248, "new spooky halloween": 0.30362009, "now": 0.28522533, "sheet": 0.176424, "sheet music": 0.17898032, "spooky": 0.28064445, "spooky halloween": 0.29793269, "spooky halloween sheet": 0.30972916}}
+{"term": "theory pages available", "context": {"halloween": 0.25360774, "halloween sheet": 0.32022516, "halloween sheet music": 0.32022516, "music": 0.07178124, "new": 0.20873688, "new spooky": 0.31477225, "new spooky halloween": 0.32605443, "now": 0.30720084, "sheet": 0.19568568, "sheet music": 0.19830576, "spooky": 0.3025057, "spooky halloween": 0.32022516, "spooky halloween sheet": 0.33231587}}
+{"term": "theory piano", "context": {"more": 0.15531767, "music": 0.06483478, "music music": 0.32933765, "music music theory": 0.34458109, "music theory": 0.14924207, "music theory resources": 0.33289595, "resources": 0.28874557, "resources more": 0.32264548, "sheet": 0.18744378, "sheet music": 0.19003647, "sheet music music": 0.35339002, "theory": 0.11131508, "theory resources": 0.3194901, "theory resources more": 0.33661245}}
+{"term": "theory piano sheet", "context": {"more": 0.1830072, "music": 0.08864338, "music music": 0.3644911, "music music theory": 0.38038835, "music theory": 0.17667101, "music theory resources": 0.36820202, "resources": 0.32215798, "resources more": 0.35751189, "theory": 0.13711728, "theory resources": 0.35422118, "theory resources more": 0.37207792}}
+{"term": "theory products", "context": {"music": 0.08394993, "performer": 0.32676569, "printable": 0.3602477, "printable sheet": 0.3602477, "printable sheet music": 0.35237729, "resource": 0.33172888, "sheet": 0.20504748, "sheet music": 0.20760821, "student": 0.3214363, "teacher": 0.31171016, "teacher student": 0.32676569}}
+{"term": "theory reference", "context": {"music": 1.0}}
+{"term": "theory resources", "context": {"more": 0.18040933, "music": 0.11594729, "music music": 0.37866121, "piano": 0.15300772, "piano sheet": 0.30320083, "piano sheet music": 0.31464453, "sheet": 0.25562933, "sheet music": 0.25858304, "sheet music music": 0.40606282, "theory": 0.13027947, "theory piano": 0.36397841, "theory piano sheet": 0.38694901}}
+{"term": "theory resources more", "context": {"music": 0.09483594, "music music": 0.38995418, "piano": 0.16895559, "piano sheet": 0.31605043, "piano sheet music": 0.32725807, "sheet": 0.23163655, "sheet music": 0.23452933, "sheet music music": 0.41679053, "theory": 0.14669619, "theory piano": 0.37557427, "theory piano sheet": 0.39807101}}
+{"term": "theory tutorials", "context": {"music": 1.0}}
+{"term": "theory web", "context": {"music": 0.23782233, "teor": 0.52934786, "teoria": 0.45379305, "teoria music": 0.676242}}
+{"term": "there", "context": {"example": 0.76719226, "only": 0.64141721}}
+{"term": "though", "context": {"same": 1.0}}
+{"term": "three", "context": {"intermediate": 0.34313055, "key": 0.30987997, "sharps": 0.5542519, "types": 0.69212763}}
+{"term": "through", "context": {"range": 1.0}}
+{"term": "throughout", "context": {}}
+{"term": "thus", "context": {"tone": 1.0}}
+{"term": "tie", "context": {}}
+{"term": "ties", "context": {"notes": 1.0}}
+{"term": "time", "context": {"about": 0.22212259, "all": 0.05120011, "all new": 0.15543897, "all new original": 0.16445597, "any": 0.20644195, "arrangements": 0.13366207, "cut": 0.35954918, "favorites": 0.15543897, "fun halloween": 0.35954918, "halloween": 0.15758964, "including all": 0.15543897, "including all new": 0.16445597, "learn": 0.22859601, "long": 0.15132117, "melody": 0.1540955, "more": 0.19277152, "music including all": 0.15543897, "new": 0.09860487, "new original": 0.15132117, "new original pieces": 0.15543897, "original": 0.10931018, "original pieces": 0.14742606, "out": 0.22260041, "own": 0.26676965, "perfect": 0.13059599, "piano": 0.0098589, "piece": 0.09439799, "pieces": 0.1201368, "students": 0.11215806, "year": 0.23046734}}
+{"term": "time favorites", "context": {"all": 0.14691847, "all new": 0.25594951, "all new original": 0.26538104, "arrangements": 0.23317145, "discover": 0.26051781, "discover innovative": 0.26538104, "discover innovative music": 0.27616425, "including all": 0.25594951, "including all new": 0.26538104, "long": 0.25164239, "music including all": 0.25594951, "new": 0.16594918, "new original": 0.25164239, "new original pieces": 0.25594951, "original": 0.20770003, "original pieces": 0.24756822, "pieces": 0.21902438}}
+{"term": "times", "context": {"final": 0.65441248, "like": 0.56823954, "many": 0.49884679}}
+{"term": "title", "context": {}}
+{"term": "today", "context": {"history": 0.6240351, "music": 0.25501077, "music history": 0.73861336}}
+{"term": "together", "context": {"original": 1.0}}
+{"term": "toggle", "context": {"close": 0.26815062, "menu": 0.40869227, "menu close": 0.48324231, "navigation": 0.42916221, "navigation teor": 0.48324231, "teor": 0.33142028}}
+{"term": "toggle menu", "context": {"close": 1.0}}
+{"term": "toggle menu close", "context": {}}
+{"term": "toggle navigation", "context": {"teor": 1.0}}
+{"term": "toggle navigation teor", "context": {}}
+{"term": "tone", "context": {"chord": 0.15030341, "derived": 0.3597208, "each": 0.14730964, "music": 0.06043153, "music theory": 0.13333672, "only": 0.1886071, "open": 0.2051773, "open music": 0.23997292, "open music theory": 0.27460499, "rows": 0.40977598, "sixth": 0.28345863, "strict": 0.40977598, "theory": 0.100578, "thus": 0.40977598}}
+{"term": "tone music", "context": {"music": 0.20065611, "music theory": 0.32548981, "open": 0.44850061, "open music": 0.50808028, "open music theory": 0.56737987, "theory": 0.26939789}}
+{"term": "tones", "context": {}}
+{"term": "tonic", "context": {"chord": 0.50883647, "triad": 0.8608632}}
+{"term": "tonic triad", "context": {}}
+{"term": "tonight", "context": {}}
+{"term": "too", "context": {}}
+{"term": "towards", "context": {}}
+{"term": "traditional", "context": {"folk": 0.95099547, "music": 0.30920483}}
+{"term": "training", "context": {"ear": 0.45546042, "exercises": 0.37941292, "music": 0.14816737, "music theory": 0.2500218, "music theory ear": 0.52539154, "theory": 0.20425523, "theory ear": 0.4963675}}
+{"term": "training exercises", "context": {"ear": 0.49048284, "music": 0.1704872, "music theory": 0.276552, "music theory ear": 0.5633047, "theory": 0.22889357, "theory ear": 0.5330809}}
+{"term": "transposed", "context": {"inverted": 0.84285891, "level": 0.53813461}}
+{"term": "transposed inverted", "context": {}}
+{"term": "treble", "context": {"accompaniment": 0.18662423, "bass": 0.34305508, "bass clefs": 0.40628581, "clef": 0.34826814, "clefs": 0.3507343, "part": 0.23019169, "piano": 0.01726886, "piano part": 0.23019169, "read": 0.0853049, "reading": 0.22081032, "staff": 0.32521218, "vocal": 0.20386409, "vocal accompaniment": 0.21410916, "vocalist": 0.22174769, "written": 0.1829321}}
+{"term": "treble clef", "context": {}}
+{"term": "treble staff", "context": {"accompaniment": 0.35852748, "part": 0.40446464, "piano": 0.17996061, "piano part": 0.40446464, "read": 0.25169723, "vocal": 0.37670505, "vocal accompaniment": 0.38750736, "vocalist": 0.39556136}}
+{"term": "triad", "context": {"major": 0.45322078, "tonic": 0.8913983}}
+{"term": "triads", "context": {"notes": 0.65306953, "scale": 0.75729796}}
+{"term": "tricky", "context": {}}
+{"term": "try", "context": {}}
+{"term": "turns", "context": {}}
+{"term": "tutorials", "context": {"music": 0.46627226, "music theory": 0.66953255, "theory": 0.57820096}}
+{"term": "tweet", "context": {"follow": 0.45440622, "follow teoriaeng": 0.67794098, "teoriaeng": 0.57785033}}
+{"term": "tweet follow", "context": {"teoriaeng": 1.0}}
+{"term": "tweet follow teoriaeng", "context": {}}
+{"term": "twelve", "context": {}}
+{"term": "twice", "context": {"use": 1.0}}
+{"term": "two", "context": {"bar": 0.28583184, "between": 0.32526037, "chord": 0.16150302, "duet": 0.31381728, "forms": 0.31381728, "least": 0.40950016, "melodic": 0.29068512, "note": 0.19342069, "one": 0.27482804, "phrases": 0.40950016, "row": 0.2379904}}
+{"term": "two phrases", "context": {}}
+{"term": "type", "context": {"class": 0.82153537, "piece": 0.57015755}}
+{"term": "types", "context": {"five": 0.72785867, "three": 0.68572718}}
+{"term": "typical", "context": {}}
+{"term": "typically", "context": {}}
+{"term": "under", "context": {}}
+{"term": "understand", "context": {"designed": 0.26024981, "discover innovative music": 0.28722092, "help": 0.2347872, "innovative music": 0.29999121, "innovative music theory": 0.32433512, "language": 0.29999121, "materials": 0.26671373, "materials designed": 0.2815558, "music": 0.05149913, "music theory": 0.12867451, "music theory materials": 0.3153313, "students": 0.22078812, "theory": 0.12499246, "theory materials": 0.29333971, "theory materials designed": 0.29999121}}
+{"term": "unique", "context": {}}
+{"term": "upon", "context": {}}
+{"term": "use", "context": {"agree": 0.20689776, "cookies": 0.18188913, "cookies read": 0.22629595, "each": 0.12635619, "fifths": 0.32179994, "following": 0.28300355, "key": 0.10818452, "minor": 0.09921176, "more": 0.17610908, "more information": 0.26154364, "more information close": 0.27315172, "policy": 0.23385998, "privacy": 0.22629595, "privacy policy": 0.23385998, "read": 0.19989001, "site": 0.18788678, "twice": 0.44231256, "using": 0.21499024}}
+{"term": "used", "context": {"accompaniment": 0.15890426, "chord": 0.22193959, "fifths": 0.23199481, "follow": 0.14689178, "license": 0.12216216, "license only": 0.2042165, "music": 0.11829947, "only": 0.13137194, "person": 0.18239931, "piano": 0.01413348, "piano solo": 0.17364148, "piece": 0.10001133, "purchased": 0.22392552, "purchased reproduction": 0.25170383, "purchased reproduction prohibited": 0.27141285, "read": 0.07229302, "single": 0.17364148, "single user": 0.22392552, "single user license": 0.25170383, "sixth": 0.20713224, "solo": 0.14317617, "user": 0.2133647, "user license": 0.23641632, "user license only": 0.22392552, "vocal": 0.17364148, "vocal accompaniment": 0.18239931, "vocalist": 0.18892899, "whom": 0.19614721}}
+{"term": "user", "context": {"arrangement": 0.3112915, "available": 0.36773844, "license": 0.35173669, "license only": 0.47439545, "only": 0.36550391, "single": 0.42869045, "used": 0.3189478}}
+{"term": "user license", "context": {"arrangement": 0.39131469, "available": 0.45520046, "only": 0.45267146, "single": 0.52418501, "used": 0.39997998}}
+{"term": "user license only", "context": {"arrangement": 0.34129386, "available": 0.4001941, "only": 0.39786246, "person": 0.47745584, "single": 0.46379522, "used": 0.34928292}}
+{"term": "uses", "context": {"agree": 0.36875905, "com": 0.37341461, "cookies": 0.33553159, "site": 0.34350031, "teoria": 0.38236306, "teoria com": 0.4514136, "using": 0.37951105}}
+{"term": "uses cookies", "context": {"agree": 0.39225643, "com": 0.39698056, "site": 0.36662571, "teoria": 0.40606079, "teoria com": 0.47612823, "using": 0.40316678}}
+{"term": "using", "context": {"agree": 0.2082877, "category": 0.26016943, "com": 0.21161447, "com uses": 0.29896082, "com uses cookies": 0.3173778, "cookies": 0.18454408, "dictation": 0.2082877, "exercise": 0.32839871, "new": 0.10910235, "notes": 0.07151451, "site": 0.19023836, "teoria": 0.21800883, "teoria com": 0.26735085, "teoria com uses": 0.3173778, "use": 0.20411541, "uses": 0.27119034, "uses cookies": 0.28391305}}
+{"term": "varied", "context": {"repetition": 1.0}}
+{"term": "varied repetition", "context": {}}
+{"term": "variety", "context": {"all": 0.13084836, "all new": 0.24125131, "all new original": 0.25080152, "find": 0.21297766, "including": 0.26172042, "including all": 0.24125131, "including all new": 0.25080152, "music": 0.05737428, "music including": 0.23689001, "music including all": 0.24125131, "new": 0.15011853, "new original": 0.23689001, "new original pieces": 0.24125131, "original": 0.19239472, "original pieces": 0.23276456, "performer": 0.25080152, "pieces": 0.20386157, "student": 0.2458771, "teacher student": 0.25080152, "wide": 0.23094579}}
+{"term": "verse", "context": {"chorus": 0.49598207, "first": 0.37789629, "major": 0.25319159, "song": 0.43080322, "verse chorus": 0.6012477}}
+{"term": "verse chorus", "context": {"song": 0.65314362, "verse": 0.75723406}}
+{"term": "version", "context": {"same": 1.0}}
+{"term": "versions", "context": {}}
+{"term": "very", "context": {}}
+{"term": "video", "context": {"about": 1.0}}
+{"term": "view", "context": {"all": 0.35338814, "music": 0.20100786, "quick": 0.75282189, "sheet": 0.36431022, "sheet music": 0.36776341}}
+{"term": "view all", "context": {"music": 0.39594292, "sheet": 0.6466623, "sheet music": 0.65196401}}
+{"term": "vii", "context": {}}
+{"term": "vimeo", "context": {}}
+{"term": "vocal", "context": {"accompaniment": 0.35701103, "piano": 0.17747199, "piano solo": 0.34083799, "read": 0.2151496, "solo": 0.33750568, "staff": 0.27384821, "treble": 0.21612284, "treble staff": 0.37875592, "used": 0.21534336, "vocal accompaniment": 0.35169911, "vocalist": 0.35979696}}
+{"term": "vocal accompaniment", "context": {"accompaniment": 0.33262547, "piano": 0.15351565, "piano solo": 0.3508583, "read": 0.2254704, "solo": 0.31316674, "staff": 0.28402868, "treble": 0.22644131, "treble staff": 0.38868559, "used": 0.22566369, "vocal": 0.3508583, "vocalist": 0.36977195}}
+{"term": "vocalist", "context": {"accompaniment": 0.34695579, "piano": 0.16455935, "piano part": 0.39387812, "read": 0.23783445, "staff": 0.29746726, "treble": 0.23882318, "treble staff": 0.40404459, "used": 0.23803129, "vocal": 0.36552319, "vocal accompaniment": 0.37655717}}
+{"term": "voice", "context": {}}
+{"term": "vol", "context": {"christmas": 0.36531507, "classic": 0.36383652, "classic piano": 0.45680435, "classic piano christmas": 0.51060765, "piano": 0.18763638, "piano christmas": 0.47913473}}
+{"term": "waltz", "context": {"halloween": 0.28598509, "minor": 0.21835401, "mysterious": 0.53868174, "sad": 0.53868174, "style": 0.53868174}}
+{"term": "want", "context": {}}
+{"term": "way", "context": {}}
+{"term": "web", "context": {"merlot": 0.21389213, "music": 0.04800583, "music theory": 0.12169642, "peer": 0.25907723, "peer reviewed": 0.29992488, "reviewed": 0.28363712, "site": 0.1578884, "teor": 0.22948139, "teoria": 0.18244829, "teoria music": 0.32092346, "teoria music theory": 0.40111371, "theory": 0.08858479, "wide": 0.21404826, "world": 0.28910884, "world wide": 0.36026606, "years": 0.24043344}}
+{"term": "web site", "context": {"merlot": 0.42931998, "peer": 0.49111331, "peer reviewed": 0.5469749, "reviewed": 0.52470042}}
+{"term": "well", "context": {}}
+{"term": "while", "context": {"beginner": 0.32044225, "beginner pianists": 0.53869505, "fun": 0.42096084, "learning": 0.55162161, "pianists": 0.35444319}}
+{"term": "whole", "context": {"only": 1.0}}
+{"term": "whom", "context": {"only": 0.24067248, "person": 0.29470389, "prohibited": 0.35190093, "purchased": 0.33867479, "purchased reproduction": 0.36808843, "purchased reproduction prohibited": 0.38895775, "reproduction": 0.36808843, "reproduction prohibited": 0.38895775, "used": 0.2076946}}
+{"term": "wide", "context": {"all": 0.10272454, "all new": 0.20819976, "all new original": 0.2173237, "find": 0.18118807, "including": 0.22775524, "including all": 0.20819976, "including all new": 0.2173237, "music": 0.0325299, "music including": 0.20403311, "music including all": 0.20819976, "new": 0.1211346, "new original": 0.20403311, "new original pieces": 0.20819976, "original": 0.16152383, "original pieces": 0.2000918, "performer": 0.2173237, "pieces": 0.17247887, "student": 0.21261907, "teacher": 0.20403311, "teacher student": 0.2173237, "variety": 0.22063775, "web": 0.21376707, "world": 0.30287315, "years": 0.27317913}}
+{"term": "wide variety", "context": {"all": 0.13143192, "all new": 0.2408262, "all new original": 0.25028916, "find": 0.21281087, "including": 0.2611083, "including all": 0.2408262, "including all new": 0.25028916, "music": 0.05862912, "music including": 0.23650474, "music including all": 0.2408262, "new": 0.15052603, "new original": 0.23650474, "new original pieces": 0.2408262, "original": 0.19241598, "original pieces": 0.23241699, "performer": 0.25028916, "pieces": 0.20377806, "student": 0.24540973, "teacher": 0.23650474, "teacher student": 0.25028916}}
+{"term": "wide web", "context": {"world": 0.74636303, "years": 0.66553905}}
+{"term": "without", "context": {"key": 0.75045386, "major": 0.66092284}}
+{"term": "work", "context": {}}
+{"term": "works", "context": {"historic": 0.71167171, "reformatted": 0.64383056, "theory": 0.28107934}}
+{"term": "world", "context": {"piano": 0.18483171, "piece": 0.26099949, "web": 0.39281806, "wide": 0.41206121, "wide web": 0.61073031, "years": 0.4479113}}
+{"term": "world wide", "context": {"web": 0.66848637, "years": 0.7437244}}
+{"term": "world wide web", "context": {"years": 1.0}}
+{"term": "write", "context": {"search": 1.0}}
+{"term": "writing", "context": {}}
+{"term": "written", "context": {"all": 0.12780722, "beginner": 0.14987472, "between": 0.2445883, "early": 0.16216172, "easy": 0.22098697, "elementary": 0.19324934, "elementary pianists": 0.30043597, "follow": 0.18405505, "included": 0.25605296, "includes": 0.26772722, "key": 0.12467258, "key signatures": 0.23887571, "large": 0.24618252, "large print": 0.25605296, "lyrics": 0.18984004, "minor": 0.08697589, "one": 0.16795744, "pianists": 0.14987472, "piano": 0.06385725, "preludes": 0.32639836, "print": 0.24618252, "signatures": 0.2046778, "treble": 0.14615402}}
+{"term": "year", "context": {"any": 0.48090178, "any time": 0.57684191, "first": 0.35152609, "piano": 0.22589998, "recital": 0.4147422, "time": 0.29895551}}
+{"term": "years", "context": {"music": 0.07967157, "need": 0.31722508, "over": 0.42961897, "students": 0.19686499, "web": 0.22326272, "wide": 0.25400353, "wide web": 0.37218953, "world": 0.30611406, "world wide": 0.37218953, "world wide web": 0.42961897}}
+{"term": "yet", "context": {}}

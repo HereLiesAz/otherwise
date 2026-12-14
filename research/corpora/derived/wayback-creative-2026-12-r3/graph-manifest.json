@@ -1,0 +1,71 @@
+{
+  "documents": 132,
+  "fields": [
+    {
+      "sector": "creative",
+      "field": "architecture",
+      "documents": 22,
+      "nodes": 1333,
+      "edges": 2495,
+      "nonempty_vectors": 703
+    },
+    {
+      "sector": "creative",
+      "field": "design",
+      "documents": 10,
+      "nodes": 726,
+      "edges": 3175,
+      "nonempty_vectors": 544
+    },
+    {
+      "sector": "creative",
+      "field": "film",
+      "documents": 15,
+      "nodes": 1425,
+      "edges": 5409,
+      "nonempty_vectors": 1097
+    },
+    {
+      "sector": "creative",
+      "field": "literature",
+      "documents": 18,
+      "nodes": 1519,
+      "edges": 2104,
+      "nonempty_vectors": 751
+    },
+    {
+      "sector": "creative",
+      "field": "music",
+      "documents": 26,
+      "nodes": 1063,
+      "edges": 2540,
+      "nonempty_vectors": 710
+    },
+    {
+      "sector": "creative",
+      "field": "visual_art",
+      "documents": 41,
+      "nodes": 2140,
+      "edges": 4629,
+      "nonempty_vectors": 1371
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "creative",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
