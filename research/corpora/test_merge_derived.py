@@ -152,7 +152,9 @@ class MergeDerivedTests(unittest.TestCase):
         listing.write_text("# comment\nold  # trailing\n\n", encoding="utf-8")
         self.assertEqual(md.read_superseded(listing), ["old"])
         real = md.read_superseded(HERE / "derived-superseded.txt")
-        self.assertEqual(real, ["wayback-science-2026-12", "wayback-science-2026-12-https"])
+        # The real list grows as runs are replaced; require the original entries and no duplicates, not exact contents.
+        self.assertTrue({"wayback-science-2026-12", "wayback-science-2026-12-https"} <= set(real))
+        self.assertEqual(len(real), len(set(real)))
 
     def test_skips_dirs_without_files(self):
         self.two_sources()
