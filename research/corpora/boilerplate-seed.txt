@@ -1,0 +1,47 @@
+# SEED list of obvious web navigation and page-furniture terms for filter_terms.py --stoplist.
+# It is a test aid and a starting point only. The mechanism is the data-driven rule in filter_terms.py;
+# 'skip', 'main content' and 'listen' are deliberately absent so that rule can be checked against them.
+# One lowercase term per line; text after # is ignored.
+sign in
+sign up
+log in
+logout
+register
+subscribe
+newsletter
+cookie policy
+cookie settings
+accept cookies
+privacy policy
+terms of use
+terms and conditions
+all rights reserved
+copyright
+about us
+contact us
+home page
+back to top
+next page
+previous page
+read more
+learn more
+click here
+see more
+view all
+load more
+share this
+follow us
+facebook
+twitter
+instagram
+linkedin
+youtube
+rss feed
+site map
+sitemap
+search results
+toggle navigation
+open menu
+close menu
+advertisement
+sponsored
