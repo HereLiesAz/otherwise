@@ -242,7 +242,7 @@ def write_vector_file(path_in, path_out, removed):
 
 
 def filter_field(src_dir, out_dir, boiler, stop, drop_empty, min_context, max_bytes, run, field, terms_writer,
-                 removed_dir=None, removed_terms_writer=None, gacc=None, own_dir=None, own_total=None):
+                 removed_dir=None, removed_terms_writer=None, gacc=None, own_dir=None, own_total=None, lex=None):
     """Rewrite one field; returns its report row. With removed_dir, also write the complement (original rows)."""
     nodes = list(md.read_tsv(src_dir / "nodes.tsv", md.NODE_HEADER))
     reasons = {}
@@ -291,6 +291,8 @@ def filter_field(src_dir, out_dir, boiler, stop, drop_empty, min_context, max_by
            "removed_by_reason": dict(sorted(by_reason.items()))}
     if removed_dir is not None:
         row.update(write_removed(src_dir, removed_dir, nodes, removed, reasons, max_bytes, run, field, gacc))
+    if lex is not None:
+        lex.add_field(src_dir, nodes, removed, reasons, boiler, stop, run, field)
     if own_dir is not None or own_total is not None:
         row.update(write_own(src_dir, own_dir, nodes, removed, max_bytes, own_total))
     return row
@@ -312,6 +314,139 @@ def induced_raw(src_dir, nodes, removed):
             er[edge] += float(rate)
             ew[edge] += 1.0
     return nd, nr, nw, ed, er, ew
+
+
+class Lexicon:
+    """Accumulates, across runs and fields, every term the filter removes (whatever the reason)."""
+
+    def __init__(self, classes):
+        self.classes = classes
+        self.terms = {}
+        self.total = tuple(defaultdict(int if i in (0, 3) else float) for i in range(6))
+
+    def add_field(self, src_dir, nodes, removed, reasons, boiler, stop, run, field):
+        web = self.classes[run]["class"] == "web"
+        sector = field.partition("--")[0]
+        rows = {t: (int(df), float(r)) for t, df, r in nodes if t in removed}
+        for term, (df, rate) in rows.items():
+            e = self.terms.setdefault(term, {"reasons": set(), "where": [], "sectors": set(), "runs": set(), "df": 0,
+                                             "web_rates": [], "ctx": {}, "sources": 0, "nonempty": 0})
+            why = {reasons[term][0]}
+            if term in stop:
+                why.add("stoplist")
+            if term in boiler:
+                why.add("boilerplate")
+            e["reasons"] |= why
+            e["where"].append((run, field))
+            e["sectors"].add(sector)
+            e["runs"].add(run)
+            e["df"] += df
+            if web:
+                e["web_rates"].append(rate)
+        with (src_dir / "vectors.jsonl").open(encoding="utf-8") as f:
+            for line in f:
+                if not line.strip():
+                    continue
+                row = json.loads(line)
+                if row["term"] not in rows:
+                    continue
+                e = self.terms[row["term"]]
+                ctx = row.get("context") or {}
+                e["sources"] += 1
+                norm = math.sqrt(sum(v * v for v in ctx.values()))
+                if norm:
+                    e["nonempty"] += 1
+                    for k, v in ctx.items():
+                        e["ctx"][k] = e["ctx"].get(k, 0.0) + v / norm
+        md.add_raw(self.total, induced_raw(src_dir, nodes, removed))
+
+    def write(self, directory, feats, params, max_bytes, expected_terms, extra_manifest):
+        """Write lexicon.tsv, graph/, original-vectors/ and lexicon-manifest.json; verify coverage."""
+        missing = sorted(set(expected_terms) - set(self.terms))
+        if missing or set(self.terms) != set(expected_terms):
+            raise ValueError(f"Lexicon coverage failed: {len(missing)} filtered terms missing, e.g. {missing[:5]}")
+        directory.mkdir(parents=True)
+        n, e, v = md.finalize(self.total, 1)
+        md.write_field(directory / "graph", n, e, v, max_bytes)
+        (directory / "original-vectors").mkdir()
+        original = {}
+        with (directory / "original-vectors" / "vectors.jsonl").open("w", encoding="utf-8") as f, \
+                (directory / "original-vectors" / "vector-sources.jsonl").open("w", encoding="utf-8") as g:
+            for term in sorted(self.terms):
+                t = self.terms[term]
+                ctx = md.unit(t["ctx"])
+                original[term] = bool(ctx)
+                f.write(json.dumps({"term": term, "context": ctx}) + "\n")
+                g.write(json.dumps({"term": term, "source_vectors": t["sources"], "nonempty_source_vectors": t["nonempty"],
+                                    "removed_from": [{"run": r, "field": fl} for r, fl in sorted(t["where"])]}) + "\n")
+        header = ["term", "reasons", "n_runs", "n_fields", "n_sectors", "document_frequency", "web_mean_rate",
+                  "web_max_rate", "reference_max", "in_reference", "web_top_decile_runs", "web_top_decile_sectors",
+                  "n_own_neighbours", "has_own_vector", "has_original_vector", "removed_from"]
+        by_reason = Counter()
+        own = original_only = no_vector = 0
+        with (directory / "lexicon.tsv").open("w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, delimiter="\t", lineterminator="\n")
+            w.writerow(header)
+            for term in sorted(self.terms):
+                t = self.terms[term]
+                feat = feats.get(term, [0, 0, 0, -1.0, 0])
+                rates = t["web_rates"]
+                where = sorted(t["where"])
+                shown = ",".join(f"{r}:{fl}" for r, fl in where[:12]) + (f",+{len(where) - 12} more" if len(where) > 12 else "")
+                neighbours = len(v.get(term, {}))
+                has_own = neighbours > 0
+                own += has_own
+                original_only += (not has_own) and original[term]
+                no_vector += (not has_own) and not original[term]
+                for r in t["reasons"]:
+                    by_reason[r] += 1
+                w.writerow([term, ",".join(sorted(t["reasons"])), len(t["runs"]), len(set(where)), len(t["sectors"]),
+                            t["df"], f"{sum(rates) / len(rates):.8f}" if rates else "", f"{max(rates):.8f}" if rates else "",
+                            f"{feat[3]:.3f}" if feat[3] >= 0 else "", str(feat[3] >= 0).lower(), popcount(feat[2]),
+                            popcount(feat[4]), neighbours, str(has_own).lower(), str(original[term]).lower(), shown])
+        for name in ("lexicon.tsv", "original-vectors/vectors.jsonl", "original-vectors/vector-sources.jsonl"):
+            md.check_size(directory / name, max_bytes)
+        manifest = dict(extra_manifest)
+        manifest.update({
+            "kind": "filtered_term_lexicon", "raw_text_retained": False, "thresholds": params, "terms": len(self.terms),
+            "terms_per_reason": dict(sorted(by_reason.items())), "terms_with_own_graph_vector": own,
+            "terms_with_only_original_vector": original_only, "terms_without_any_vector": no_vector,
+            "empty_original_vector_terms": sorted(t for t, ok in original.items() if not ok)[:200],
+            "coverage": "lexicon.tsv, graph/nodes.tsv and original-vectors/vectors.jsonl each hold exactly the filter's "
+                        f"distinct removed terms ({len(self.terms)}); verified at write time, the run fails otherwise.",
+            "usage": "As a stoplist: read the term column of lexicon.tsv (filter with reasons, n_runs, web_top_decile_sectors). "
+                     "As a cliche/commons source: weight terms by n_runs, n_sectors, web_mean_rate or document_frequency; "
+                     "graph/vectors.jsonl gives each term's neighbours among the filtered terms and original-vectors/ its "
+                     "context across all fields (every term has one; has_own_vector false means it is isolated in graph/). "
+                     "load_lexicon(dir) in filter_terms.py loads all of it.",
+            "files": {"lexicon.tsv": header, "graph/": "nodes.tsv, edges.tsv, vectors.jsonl: own co-occurrence graph of the "
+                      "filtered terms, PPMI and vectors recomputed within it", "original-vectors/": "vectors.jsonl and "
+                      "vector-sources.jsonl: sum of source unit vectors, equal weights, L2-renormalized"}})
+        (directory / "lexicon-manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+        return manifest
+
+
+def load_lexicon(path):
+    """Load a --lexicon-output directory: {term: {reasons, n_runs, ..., own_vector, original_vector}}."""
+    path = Path(path)
+    out = {}
+    ints = ("n_runs", "n_fields", "n_sectors", "document_frequency", "web_top_decile_runs", "web_top_decile_sectors",
+            "n_own_neighbours")
+    with (path / "lexicon.tsv").open(encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f, delimiter="\t"):
+            entry = {k: int(row[k]) for k in ints}
+            entry.update(reasons=row["reasons"].split(","),
+                         web_mean_rate=float(row["web_mean_rate"]) if row["web_mean_rate"] else None,
+                         web_max_rate=float(row["web_max_rate"]) if row["web_max_rate"] else None,
+                         reference_max=float(row["reference_max"]) if row["reference_max"] else None,
+                         in_reference=row["in_reference"] == "true", has_own_vector=row["has_own_vector"] == "true",
+                         has_original_vector=row["has_original_vector"] == "true", removed_from=row["removed_from"])
+            out[row["term"]] = entry
+    for term, ctx in md.read_vectors(path / "graph" / "vectors.jsonl"):
+        out[term]["own_vector"] = ctx
+    for term, ctx in md.read_vectors(path / "original-vectors" / "vectors.jsonl"):
+        out[term]["original_vector"] = ctx
+    return out
 
 
 def write_own(src_dir, own_dir, nodes, removed, max_bytes, own_total):
@@ -393,7 +528,7 @@ def write_removed_global(directory, gacc, max_bytes):
 
 def run_derived(derived, output, includes, superseded, params, web_prefixes, scholarly, stop, drop_empty, min_context,
                 min_field_terms, degenerate_below, max_mib, scope="web", removed_output=None, removed_global=False,
-                removed_own_output=None, removed_own_global=None, web_fraction=WEB_FRACTION):
+                removed_own_output=None, removed_own_global=None, web_fraction=WEB_FRACTION, lexicon_output=None):
     if scope not in ("web", "all"):
         raise ValueError("scope must be web or all")
     output = Path(output)
@@ -407,7 +542,8 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
         raise ValueError(f"Removed output {removed_output} already exists or lies inside the output")
     own_output = Path(removed_own_output) if removed_own_output else None
     own_global = Path(removed_own_global) if removed_own_global else None
-    extra = [p for p in (removed_output, own_output, own_global) if p]
+    lexicon_dir = Path(lexicon_output) if lexicon_output else None
+    extra = [p for p in (removed_output, own_output, own_global, lexicon_dir) if p]
     for p in extra:
         if p.exists():
             raise ValueError(f"{p} already exists")
@@ -420,6 +556,8 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
     max_bytes = int(max_mib * 1024 * 1024)
     classes = classify_runs(derived, names, web_prefixes, scholarly, web_fraction)
     feats = collect_features(derived, names, params, classes, scholarly)
+    lex = Lexicon(classes) if lexicon_dir else None
+    omitted_terms = set()
     boiler = flag_boilerplate(feats, params)
     report = {"mode": "derived", "params": dict(params, drop_empty_vectors=drop_empty, min_context_size=min_context,
                                                   min_field_terms=min_field_terms, web_prefixes_override=list(web_prefixes), web_fraction=web_fraction,
@@ -462,11 +600,19 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
                         report.setdefault("degenerate_fields", []).append({"run": name, "field": key, "terms": n_in})
                     if n_in < min_field_terms:
                         report["omitted_fields"].append({"run": name, "field": key, "terms": n_in})
+                        nodes_all = list(md.read_tsv(directory / "nodes.tsv", md.NODE_HEADER))
+                        every = {t for t, _, _ in nodes_all}
+                        tiny = {t: ("tiny_field", f"field_terms={n_in};min_field_terms={min_field_terms}") for t in every}
+                        for term in sorted(every):
+                            tw.writerow([term, name, key, *tiny[term]])
+                        omitted_terms |= every
+                        if lex is not None:
+                            lex.add_field(directory, nodes_all, every, tiny, boiler, stop, name, key)
                         continue
                     row = filter_field(directory, output / name / key, boiler, stop, drop_empty, min_context,
                                        max_bytes, name, key, tw,
                                        removed_output / name / key if removed_output else None, rw, gacc,
-                                       own_output / name / key if own_output else None, own_total)
+                                       own_output / name / key if own_output else None, own_total, lex)
                     row["web"] = classes[name]["class"] == "web"
                     rows[key] = row
                     report["fields"].append(row)
@@ -490,6 +636,15 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
                     rm.update(kind="removed_terms", filtered_by="filter_terms.py", raw_text_retained=False)
                     (removed_output / name).mkdir(exist_ok=True)
                     (removed_output / name / "graph-manifest.json").write_text(json.dumps(rm, indent=2) + "\n", encoding="utf-8")
+        if lexicon_dir:
+            expected = set(omitted_terms)
+            for line in (output / "filtered-terms.tsv").read_text(encoding="utf-8").splitlines()[1:]:
+                expected.add(line.split("\t")[0])
+            lex_manifest = lex.write(lexicon_dir, feats, report["params"], max_bytes, expected,
+                                     {"run_classification": classes, "sources": report["sources"], "scope": scope,
+                                      "boilerplate_terms_flagged": len(boiler)})
+            report["lexicon"] = {k: lex_manifest[k] for k in ("terms", "terms_per_reason", "terms_with_own_graph_vector",
+                                                              "terms_with_only_original_vector", "terms_without_any_vector")}
         if own_output:
             for name in sorted({r["run"] for r in report["fields"]}):
                 rm = json.loads((Path(derived) / name / "graph-manifest.json").read_text(encoding="utf-8"))
@@ -673,6 +828,8 @@ def main():
                    help="new dir: per run and field, the subgraph induced on the removed terms with PPMI/vectors recomputed")
     p.add_argument("--removed-own-global", type=Path,
                    help="new dir: one cross-run induced graph of the removed terms (the boilerplate co-occurrence graph)")
+    p.add_argument("--lexicon-output", type=Path,
+                   help="new dir: one self-contained lexicon of EVERY filtered term (any reason): lexicon.tsv, own graph, original vectors")
     p.add_argument("--removed-global", action="store_true", help="with --removed-output: also one cross-run set under global/")
     p.add_argument("--min-web-runs", type=int, default=DEFAULTS["min_web_runs"],
                    help="W: web runs where the term is in a field's top decile (default 3)")
@@ -703,9 +860,9 @@ def main():
             r = run_derived(a.derived, a.output, a.include, superseded, params, web_prefixes, scholarly, stop,
                             a.drop_empty_vectors, a.min_context_size, a.min_field_terms, a.degenerate_below, a.max_mib,
                             a.scope, a.removed_output, a.removed_global,
-                            a.removed_own_output, a.removed_own_global, a.web_fraction)
+                            a.removed_own_output, a.removed_own_global, a.web_fraction, a.lexicon_output)
         else:
-            if a.removed_output or a.removed_own_output or a.removed_own_global:
+            if a.removed_output or a.removed_own_output or a.removed_own_global or a.lexicon_output:
                 raise ValueError("--removed-output, --removed-own-output and --removed-own-global are not supported with --merged")
             r = run_merged(a.merged, a.output, params, web_prefixes or WEB_PREFIXES, scholarly, stop, a.drop_empty_vectors,
                            a.min_context_size, a.max_mib)

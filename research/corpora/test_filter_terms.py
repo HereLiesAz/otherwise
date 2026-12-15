@@ -447,5 +447,103 @@ class ClassifyTests(unittest.TestCase):
         self.assertNotIn("skip", ft.flag_boilerplate(feats2, params))  # a high rate in a REAL reference run does shield
 
 
+class LexiconTests(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.root = Path(self._tmp.name)
+        self.derived = self.root / "derived"
+        self.derived.mkdir()
+        self.params = dict(ft.DEFAULTS, min_runs=3, min_sectors=3, min_web_runs=3, min_web_sectors=3,
+                           web_decile=0.9, scholarly_max=0.5)
+        for run, key in [("wayback-a", "science--physics"), ("wayback-b", "business--finance"),
+                         ("commoncrawl-c", "creative--music")]:
+            nodes = ranked(["n1", "n2", "n3"], n=80) | {"emp": 0.00001, "stopme": 0.00002}
+            make_run(self.derived, run, {key: spec(
+                nodes, edges={("n1", "n2"): (2, 0.4, 1.0), ("n2", "n3"): (3, 0.3, 1.0), ("n1", "filler0"): (4, 0.2, 1.0)},
+                vectors={"n1": {"n2": 0.6, "filler0": 0.8}, "n2": {"n1": 0.6, "n3": 0.8}, "n3": {"n2": 1.0},
+                         "emp": {}, "stopme": {"filler0": 1.0}, "filler0": {"n1": 1.0}})})
+        make_run(self.derived, "wayback-t", {"society--tiny": spec(
+            {"tiny1": 0.5, "tiny2": 0.4}, edges={("tiny1", "tiny2"): (2, 0.3, 1.0)},
+            vectors={"tiny1": {"tiny2": 1.0}, "tiny2": {"tiny1": 1.0}})})
+        make_run(self.derived, "arxiv", {"science--physics": spec(
+            ranked(["x"], n=80) | {"stopme": 0.3}, vectors={"x": {"stopme": 1.0}, "stopme": {"x": 1.0}})})
+
+    def go(self, name, lex="lex", scope="web", stop=("stopme",), drop_empty=True, min_field_terms=5):
+        return ft.run_derived(self.derived, self.root / name, None, (), self.params, ft.WEB_PREFIXES, (), set(stop),
+                              drop_empty, 0, min_field_terms, 50, 95, scope, lexicon_output=self.root / lex)
+
+    def table(self, lex="lex"):
+        rows = [l.split("\t") for l in (self.root / lex / "lexicon.tsv").read_text().splitlines()]
+        return rows[0], {r[0]: dict(zip(rows[0], r)) for r in rows[1:]}, [r[0] for r in rows[1:]]
+
+    def test_every_filtered_term_once_with_all_reasons(self):
+        r = self.go("f")
+        header, t, order = self.table()
+        removed = {l.split("\t")[0] for l in (self.root / "f" / "filtered-terms.tsv").read_text().splitlines()[1:]}
+        self.assertEqual(sorted(order), sorted(set(order)))  # exactly once
+        self.assertEqual(set(order), removed)
+        self.assertEqual(set(order), {"n1", "n2", "n3", "stopme", "emp", "filler0", "tiny1", "tiny2"})
+        self.assertIn("boilerplate", t["n1"]["reasons"])
+        self.assertEqual(t["stopme"]["reasons"], "stoplist")
+        self.assertEqual(t["emp"]["reasons"], "empty_vector")
+        self.assertEqual(t["tiny1"]["reasons"], "tiny_field")
+        self.assertEqual(t["n1"]["n_runs"], "3")
+        self.assertEqual(t["n1"]["n_sectors"], "3")
+        self.assertEqual(t["n1"]["document_frequency"], "9")
+        self.assertEqual(t["n1"]["web_top_decile_runs"], "3")
+        m = json.loads((self.root / "lex" / "lexicon-manifest.json").read_text())
+        self.assertEqual(m["kind"], "filtered_term_lexicon")
+        self.assertEqual(m["terms"], 8)
+        self.assertEqual(m["terms_per_reason"], {"boilerplate": 3, "empty_vector": 2, "stoplist": 1, "tiny_field": 2})
+        self.assertFalse(m["raw_text_retained"])
+        self.assertIn("run_classification", m)
+        self.assertEqual(r["lexicon"]["terms"], 8)
+
+    def test_isolated_terms_still_have_original_vectors(self):
+        self.go("f")
+        _h, t, _o = self.table()
+        self.assertEqual(t["n1"]["has_own_vector"], "true")
+        self.assertEqual(t["stopme"]["has_own_vector"], "false")  # its only neighbour 'filler0' is kept
+        self.assertEqual(t["stopme"]["has_original_vector"], "true")
+        self.assertEqual(t["tiny1"]["has_own_vector"], "true")  # tiny field: both terms removed, own edge
+        lex = ft.load_lexicon(self.root / "lex")
+        self.assertEqual(set(lex), set(t))
+        self.assertEqual(lex["stopme"]["own_vector"], {})
+        self.assertEqual(lex["stopme"]["original_vector"], {"filler0": 1.0})
+        self.assertEqual(lex["emp"]["original_vector"], {})
+        self.assertFalse(lex["emp"]["has_original_vector"])
+        self.assertEqual(lex["n1"]["reasons"], ["boilerplate"])
+        self.assertAlmostEqual(sum(v * v for v in lex["n2"]["original_vector"].values()), 1.0, places=6)
+        self.assertIn("emp", json.loads((self.root / "lex" / "lexicon-manifest.json").read_text())["empty_original_vector_terms"])
+        nodes = [l.split("\t")[0] for l in (self.root / "lex" / "graph" / "nodes.tsv").read_text().splitlines()[1:]]
+        self.assertEqual(sorted(nodes), sorted(t))
+
+    def test_coverage_assertion_fires(self):
+        self.go("f")
+        lex = ft.Lexicon(ft.classify_runs(self.derived, ["arxiv"]))
+        lex.terms["only"] = {"reasons": {"stoplist"}, "where": [], "sectors": set(), "runs": set(), "df": 1,
+                             "web_rates": [], "ctx": {}, "sources": 0, "nonempty": 0}
+        with self.assertRaises(ValueError):
+            lex.write(self.root / "bad", {}, {}, 10 ** 9, {"only", "dropped"}, {})
+        self.assertFalse((self.root / "bad").exists())
+
+    def test_deterministic_refuses_untouched_scope_all(self):
+        before = tree_hash(self.derived)
+        self.go("f1", "l1")
+        self.go("f2", "l2")
+        self.assertEqual(tree_hash(self.root / "l1"), tree_hash(self.root / "l2"))
+        self.assertEqual(tree_hash(self.derived), before)
+        with self.assertRaises(ValueError):
+            self.go("f3", "l1")
+        self.assertFalse((self.root / "f3").exists())
+        self.assertNotIn("arxiv", self.table("l1")[1]["stopme"]["removed_from"])
+        self.go("f4", "l4", scope="all")
+        t = self.table("l4")[1]
+        self.assertIn("arxiv:science--physics", t["stopme"]["removed_from"])
+        self.assertEqual(t["stopme"]["n_runs"], "4")
+        self.assertEqual(t["x"]["reasons"], "empty_vector")  # its only context term was stop-listed
+
+
 if __name__ == "__main__":
     unittest.main()
