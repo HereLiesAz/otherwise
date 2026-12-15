@@ -4,6 +4,9 @@
 Only the files a merge produces are accepted (per-field nodes.tsv, edges.tsv, vectors.jsonl, plus graph-manifest.json and
 provenance.jsonl), so no stray or text-bearing file can be committed. A destination that already exists is refused unless
 --replace is given, and no file may exceed GitHub's 100 MB limit (checked at 50 MiB, with margin).
+
+An unsharded crawler run (`acquisition-output`) also carries the collector's own run `manifest.json` (status, parameters, counts,
+failures). It is not part of a merged graph, so it is skipped and never copied; every other unexpected file is still refused.
 """
 import argparse
 import re
@@ -13,6 +16,7 @@ from pathlib import Path
 
 LIMIT = 50 * 1024 * 1024
 TOP = {"graph-manifest.json", "provenance.jsonl"}
+SKIPPED = {"manifest.json"}
 PER_FIELD = {"nodes.tsv", "edges.tsv", "vectors.jsonl"}
 NAME = re.compile(r"[a-z0-9][a-z0-9._-]{0,62}")
 FIELD_DIR = re.compile(r"[a-z0-9_]+--[a-z0-9_]+")
@@ -29,6 +33,8 @@ def check(source):
             continue
         rel = path.relative_to(source)
         parts = rel.parts
+        if len(parts) == 1 and parts[0] in SKIPPED and not path.is_symlink():
+            continue
         ok = (len(parts) == 1 and parts[0] in TOP) or (len(parts) == 2 and FIELD_DIR.fullmatch(parts[0]) and parts[1] in PER_FIELD)
         if not ok or path.is_symlink():
             raise ValueError(f"Unexpected file in merged graph: {rel}")
