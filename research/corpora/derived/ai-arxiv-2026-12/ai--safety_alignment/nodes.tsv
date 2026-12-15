@@ -1,0 +1,5455 @@
+term	document_frequency	balanced_rate
+14b	7	0.00466667
+20b	7	0.00466667
+27b	10	0.00666667
+32b	9	0.00600000
+a3b	6	0.00400000
+abilities	9	0.00600000
+ability	60	0.04000000
+ablating	6	0.00400000
+ablation	20	0.01333333
+ablation studies	6	0.00400000
+ablations	33	0.02200000
+ablations show	6	0.00400000
+able	11	0.00733333
+about	128	0.08533333
+about half	6	0.00400000
+above	40	0.02666667
+absence	10	0.00666667
+absent	12	0.00800000
+absolute	32	0.02133333
+absolute error	7	0.00466667
+abstract	8	0.00533333
+abstraction	12	0.00800000
+abundant	7	0.00466667
+accelerate	9	0.00600000
+accelerated	10	0.00666667
+accelerating	9	0.00600000
+acceleration	7	0.00466667
+accept	7	0.00466667
+acceptance	19	0.01266667
+accepted	12	0.00800000
+access	52	0.03466667
+accessibility	7	0.00466667
+accessible	24	0.01600000
+accommodate	13	0.00866667
+according	29	0.01933333
+accordingly	10	0.00666667
+account	36	0.02400000
+accounting	19	0.01266667
+accounts	16	0.01066667
+accumulate	16	0.01066667
+accumulated	12	0.00800000
+accumulates	8	0.00533333
+accumulation	8	0.00533333
+accuracies	7	0.00466667
+accuracy	302	0.20133333
+accuracy across	6	0.00400000
+accuracy over	8	0.00533333
+accuracy while	11	0.00733333
+accurate	89	0.05933333
+accurately	28	0.01866667
+achieve	70	0.04666667
+achieve high	8	0.00533333
+achieved	53	0.03533333
+achieved strong	6	0.00400000
+achieves	244	0.16266667
+achieves competitive	6	0.00400000
+achieves higher	8	0.00533333
+achieves state	15	0.01000000
+achieves superior	9	0.00600000
+achieving	67	0.04466667
+acoustic	26	0.01733333
+acquire	7	0.00466667
+acquired	10	0.00666667
+acquiring	6	0.00400000
+acquisition	27	0.01800000
+across	805	0.53666667
+across all	47	0.03133333
+across both	12	0.00800000
+across datasets	7	0.00466667
+across different	16	0.01066667
+across diverse	33	0.02200000
+across eight	11	0.00733333
+across five	40	0.02666667
+across four	49	0.03266667
+across groups	8	0.00533333
+across heterogeneous	8	0.00533333
+across languages	6	0.00400000
+across layers	8	0.00533333
+across modalities	14	0.00933333
+across model	7	0.00466667
+across models	20	0.01333333
+across multiple	48	0.03200000
+across nine	10	0.00666667
+across seven	17	0.01133333
+across six	20	0.01333333
+across tasks	16	0.01066667
+across ten	7	0.00466667
+across three	37	0.02466667
+across training	7	0.00466667
+across two	21	0.01400000
+act	35	0.02333333
+acting	9	0.00600000
+action	104	0.06933333
+action conditioned	7	0.00466667
+action models	10	0.00666667
+action space	6	0.00400000
+action vla	10	0.00666667
+action vla models	6	0.00400000
+actionable	14	0.00933333
+actions	69	0.04600000
+activation	57	0.03800000
+activation steering	8	0.00533333
+activations	33	0.02200000
+active	43	0.02866667
+active learning	6	0.00400000
+actively	11	0.00733333
+activities	7	0.00466667
+activity	42	0.02800000
+actor	16	0.01066667
+actor critic	9	0.00600000
+acts	13	0.00866667
+actual	15	0.01000000
+actually	13	0.00866667
+acute	6	0.00400000
+adam	6	0.00400000
+adapt	43	0.02866667
+adaptability	6	0.00400000
+adaptation	106	0.07066667
+adaptation lora	10	0.00666667
+adapted	27	0.01800000
+adapter	26	0.01733333
+adapters	18	0.01200000
+adapting	26	0.01733333
+adaptive	101	0.06733333
+adaptively	24	0.01600000
+adapts	33	0.02200000
+add	20	0.01333333
+added	19	0.01266667
+adding	30	0.02000000
+addition	25	0.01666667
+additional	104	0.06933333
+additional inference	7	0.00466667
+additionally	30	0.02000000
+additive	28	0.01866667
+address	194	0.12933333
+address both	6	0.00400000
+addresses	28	0.01866667
+addressing	11	0.00733333
+adds	30	0.02000000
+adjacent	9	0.00600000
+adjoint	6	0.00400000
+adjust	6	0.00400000
+adjusted	8	0.00533333
+adjustment	9	0.00600000
+adjustments	6	0.00400000
+adjusts	8	0.00533333
+admissible	7	0.00466667
+admit	12	0.00800000
+admits	14	0.00933333
+adni	6	0.00400000
+adopt	9	0.00600000
+adopted	14	0.00933333
+adopting	6	0.00400000
+adoption	10	0.00666667
+adopts	8	0.00533333
+advance	17	0.01133333
+advanced	25	0.01666667
+advances	29	0.01933333
+advancing	12	0.00800000
+advantage	43	0.02866667
+advantages	16	0.01066667
+adversarial	38	0.02533333
+adversarial attacks	9	0.00600000
+adversarial training	8	0.00533333
+affect	26	0.01733333
+affects	23	0.01533333
+affine	14	0.00933333
+after	125	0.08333333
+again	7	0.00466667
+against	202	0.13466667
+age	22	0.01466667
+agency	10	0.00666667
+agent	135	0.09000000
+agent framework	8	0.00533333
+agent systems	6	0.00400000
+agentic	54	0.03600000
+agentic framework	8	0.00533333
+agents	134	0.08933333
+agents increasingly	6	0.00400000
+agents must	7	0.00466667
+aggregate	34	0.02266667
+aggregate accuracy	6	0.00400000
+aggregated	16	0.01066667
+aggregates	6	0.00400000
+aggregating	10	0.00666667
+aggregation	31	0.02066667
+agnostic	40	0.02666667
+agnostic framework	7	0.00466667
+agree	17	0.01133333
+agreed	7	0.00466667
+agreement	63	0.04200000
+agreement between	8	0.00533333
+ahead	11	0.00733333
+aim	15	0.01000000
+aims	29	0.01933333
+air	9	0.00600000
+algebraic	8	0.00533333
+algorithm	37	0.02466667
+algorithmic	10	0.00666667
+algorithms	30	0.02000000
+align	124	0.08266667
+aligned	340	0.22666667
+aligning	73	0.04866667
+aligning large	7	0.00466667
+aligning large language	7	0.00466667
+alignment	496	0.33066667
+alignment across	9	0.00600000
+alignment between	22	0.01466667
+alignment experiments	8	0.00533333
+alignment framework	6	0.00400000
+alignment loss	6	0.00400000
+alignment methods	15	0.01000000
+alignment training	6	0.00400000
+alignment under	7	0.00466667
+alignment via	7	0.00466667
+alignments	10	0.00666667
+aligns	112	0.07466667
+alike	7	0.00466667
+all	299	0.19933333
+all compared	6	0.00400000
+all evaluated	8	0.00533333
+all five	11	0.00733333
+all four	25	0.01666667
+all six	10	0.00666667
+all three	34	0.02266667
+allocate	6	0.00400000
+allocating	8	0.00533333
+allocation	40	0.02666667
+allow	14	0.00933333
+allowed	10	0.00666667
+allowing	50	0.03333333
+allows	40	0.02666667
+almost	30	0.02000000
+alone	138	0.09200000
+alone cannot	7	0.00466667
+along	74	0.04933333
+alongside	67	0.04466667
+already	40	0.02666667
+alter	11	0.00733333
+altered	7	0.00466667
+altering	6	0.00400000
+alternating	10	0.00666667
+alternative	75	0.05000000
+alternatives	24	0.01600000
+although	84	0.05600000
+always	20	0.01333333
+ambient	6	0.00400000
+ambiguity	15	0.01000000
+ambiguous	14	0.00933333
+among	146	0.09733333
+amount	10	0.00666667
+amounts	8	0.00533333
+amplification	7	0.00466667
+amplifies	6	0.00400000
+amplify	9	0.00600000
+amplitude	10	0.00666667
+analyse	7	0.00466667
+analyses	58	0.03866667
+analyses further	8	0.00533333
+analyses reveal	6	0.00400000
+analysis	244	0.16266667
+analysis further	6	0.00400000
+analysis reveals	16	0.01066667
+analysis shows	21	0.01400000
+analyst	6	0.00400000
+analytic	12	0.00800000
+analytical	26	0.01733333
+analytically	6	0.00400000
+analytics	12	0.00800000
+analyze	44	0.02933333
+analyzed	6	0.00400000
+analyzes	6	0.00400000
+analyzing	24	0.01600000
+anatomical	20	0.01333333
+anatomy	11	0.00733333
+anchor	29	0.01933333
+anchored	33	0.02200000
+anchoring	12	0.00800000
+anchors	24	0.01600000
+angle	7	0.00466667
+angles	6	0.00400000
+angular	10	0.00666667
+anisotropic	9	0.00600000
+annotated	33	0.02200000
+annotation	36	0.02400000
+annotations	45	0.03000000
+anomalies	6	0.00400000
+anomaly	17	0.01133333
+anomaly detection	12	0.00800000
+anonymous	7	0.00466667
+another	35	0.02333333
+answer	76	0.05066667
+answer accuracy	6	0.00400000
+answering	41	0.02733333
+answers	49	0.03266667
+anticipating	6	0.00400000
+any	99	0.06600000
+apart	9	0.00600000
+api	11	0.00733333
+apparent	15	0.01000000
+appear	19	0.01266667
+appearance	23	0.01533333
+appears	14	0.00933333
+applicability	11	0.00733333
+applicable	6	0.00400000
+application	38	0.02533333
+applications	79	0.05266667
+applied	76	0.05066667
+applies	34	0.02266667
+apply	47	0.03133333
+applying	38	0.02533333
+approach	158	0.10533333
+approaches	139	0.09266667
+approaches either	6	0.00400000
+approaches often	7	0.00466667
+approaches rely	6	0.00400000
+approaches typically	10	0.00666667
+appropriate	16	0.01066667
+approx	7	0.00466667
+approximate	31	0.02066667
+approximately	45	0.03000000
+approximation	32	0.02133333
+arabic	7	0.00466667
+arbitrarily	6	0.00400000
+arbitrary	30	0.02000000
+architectural	16	0.01066667
+architecture	104	0.06933333
+architectures	53	0.03533333
+archive	7	0.00466667
+area	29	0.01933333
+area under	9	0.00600000
+areas	15	0.01000000
+argue	58	0.03866667
+argues	7	0.00466667
+argument	10	0.00666667
+arise	17	0.01133333
+arises	7	0.00466667
+arithmetic	8	0.00533333
+around	40	0.02666667
+arrangements	7	0.00466667
+array	6	0.00400000
+arrival	8	0.00533333
+arrive	7	0.00466667
+art	94	0.06266667
+art baselines	9	0.00600000
+art performance	10	0.00666667
+article	14	0.00933333
+articles	7	0.00466667
+artifact	12	0.00800000
+artifacts	26	0.01733333
+artificial	42	0.02800000
+artificial intelligence	32	0.02133333
+ascent	6	0.00400000
+ask	44	0.02933333
+ask whether	19	0.01266667
+asked	9	0.00600000
+asking	10	0.00666667
+asks	12	0.00800000
+aspects	15	0.01000000
+asr	18	0.01200000
+assess	48	0.03200000
+assess whether	6	0.00400000
+assessed	18	0.01200000
+assessing	19	0.01266667
+assessment	59	0.03933333
+assessments	11	0.00733333
+asset	8	0.00533333
+assets	8	0.00533333
+assign	11	0.00733333
+assigned	18	0.01200000
+assigning	8	0.00533333
+assignment	24	0.01600000
+assignments	12	0.00800000
+assigns	16	0.01066667
+assistance	12	0.00800000
+assistant	13	0.00866667
+assistants	15	0.01000000
+assisted	28	0.01866667
+associated	48	0.03200000
+association	12	0.00800000
+associations	22	0.01466667
+associative	6	0.00400000
+assume	8	0.00533333
+assumed	9	0.00600000
+assumes	8	0.00533333
+assuming	11	0.00733333
+assumption	25	0.01666667
+assumptions	30	0.02000000
+astra	7	0.00466667
+asymmetric	20	0.01333333
+asymmetry	11	0.00733333
+asymptotic	10	0.00666667
+asymptotically	6	0.00400000
+asynchronous	15	0.01000000
+atom	8	0.00533333
+atomic	12	0.00800000
+atoms	6	0.00400000
+attack	31	0.02066667
+attack success	7	0.00466667
+attacker	11	0.00733333
+attacks	34	0.02266667
+attains	11	0.00733333
+attempt	15	0.01000000
+attempts	11	0.00733333
+attention	124	0.08266667
+attention based	7	0.00466667
+attention mechanism	9	0.00600000
+attenuation	6	0.00400000
+attraction	6	0.00400000
+attractive	10	0.00666667
+attribute	25	0.01666667
+attributed	11	0.00733333
+attributes	28	0.01866667
+attribution	40	0.02666667
+attributions	11	0.00733333
+auc	39	0.02600000
+audio	41	0.02733333
+audit	34	0.02266667
+auditable	11	0.00733333
+audited	7	0.00466667
+auditing	31	0.02066667
+audits	13	0.00866667
+augmentation	20	0.01333333
+augmented	36	0.02400000
+augmented generation	10	0.00666667
+augmented generation rag	6	0.00400000
+augments	12	0.00800000
+auroc	33	0.02200000
+authority	11	0.00733333
+auto	9	0.00600000
+autoencoder	30	0.02000000
+autoencoders	32	0.02133333
+autoencoders saes	12	0.00800000
+automated	67	0.04466667
+automatic	33	0.02200000
+automatic speech	9	0.00600000
+automatic speech recognition	9	0.00600000
+automatically	20	0.01333333
+automation	10	0.00666667
+autonomous	42	0.02800000
+autonomous agents	8	0.00533333
+autonomous driving	10	0.00666667
+autonomous systems	6	0.00400000
+autonomously	6	0.00400000
+autonomy	7	0.00466667
+autoregressive	20	0.01333333
+auxiliary	34	0.02266667
+availability	19	0.01266667
+available	212	0.14133333
+available data	6	0.00400000
+average	108	0.07200000
+average precision	7	0.00466667
+averaged	19	0.01266667
+averages	11	0.00733333
+averaging	13	0.00866667
+avoid	14	0.00933333
+avoiding	19	0.01266667
+avoids	12	0.00800000
+aware	201	0.13400000
+awareness	11	0.00733333
+away	16	0.01066667
+axes	20	0.01333333
+axis	30	0.02000000
+axis aligned	6	0.00400000
+back	31	0.02066667
+backbone	69	0.04600000
+backbones	53	0.03533333
+background	22	0.01466667
+backpropagation	11	0.00733333
+backward	19	0.01266667
+backward pass	10	0.00666667
+balance	27	0.01800000
+balanced	32	0.02133333
+balanced accuracy	10	0.00666667
+balances	6	0.00400000
+balancing	12	0.00800000
+band	13	0.00866667
+bandwidth	9	0.00600000
+bank	12	0.00800000
+barely	8	0.00533333
+barrier	10	0.00666667
+base	64	0.04266667
+base model	11	0.00733333
+based	507	0.33800000
+based alignment	9	0.00600000
+based approach	6	0.00400000
+based approaches	17	0.01133333
+based baselines	6	0.00400000
+based evaluation	6	0.00400000
+based framework	7	0.00466667
+based generative	6	0.00400000
+based methods	22	0.01466667
+based metrics	8	0.00533333
+based models	9	0.00600000
+based objectives	6	0.00400000
+based optimization	6	0.00400000
+baseline	182	0.12133333
+baseline while	7	0.00466667
+baselines	219	0.14600000
+baselines across	12	0.00800000
+baselines while	11	0.00733333
+basic	10	0.00666667
+basin	7	0.00466667
+basis	44	0.02933333
+batch	23	0.01533333
+batches	6	0.00400000
+battery	8	0.00533333
+bayesian	27	0.01800000
+beam	6	0.00400000
+bearing	6	0.00400000
+beat	8	0.00533333
+beats	9	0.00600000
+because	99	0.06600000
+become	68	0.04533333
+becomes	27	0.01800000
+before	111	0.07400000
+behave	6	0.00400000
+behavior	140	0.09333333
+behavior across	7	0.00466667
+behavior while	6	0.00400000
+behavioral	51	0.03400000
+behaviors	36	0.02400000
+behaviour	14	0.00933333
+behind	23	0.01533333
+belief	9	0.00600000
+beliefs	7	0.00466667
+below	37	0.02466667
+bench	35	0.02333333
+benchmark	150	0.10000000
+benchmark datasets	9	0.00600000
+benchmark suite	6	0.00400000
+benchmarking	23	0.01533333
+benchmarks	142	0.09466667
+benchmarks demonstrate	13	0.00866667
+benchmarks show	10	0.00666667
+beneficial	11	0.00733333
+benefit	33	0.02200000
+benefits	39	0.02600000
+benign	19	0.01266667
+bert	11	0.00733333
+best	129	0.08600000
+better	113	0.07533333
+between	330	0.22000000
+between two	11	0.00733333
+beyond	150	0.10000000
+bias	64	0.04266667
+biased	13	0.00866667
+biases	22	0.01466667
+bidirectional	17	0.01133333
+billion	8	0.00533333
+billion parameter	6	0.00400000
+binary	41	0.02733333
+binary classification	6	0.00400000
+binding	9	0.00600000
+biological	21	0.01400000
+biologically	7	0.00466667
+biology	8	0.00533333
+biomarker	7	0.00466667
+biomarkers	8	0.00533333
+biomedical	7	0.00466667
+bird	6	0.00400000
+bit	19	0.01266667
+bits	7	0.00466667
+black	39	0.02600000
+black box	32	0.02133333
+blind	28	0.01866667
+block	47	0.03133333
+blocks	30	0.02000000
+body	20	0.01333333
+boolean	6	0.00400000
+boosting	12	0.00800000
+bootstrap	18	0.01200000
+both	389	0.25933333
+both datasets	7	0.00466667
+bottleneck	48	0.03200000
+bottleneck models	6	0.00400000
+bottlenecks	12	0.00800000
+bound	68	0.04533333
+boundaries	34	0.02266667
+boundary	52	0.03466667
+bounded	58	0.03866667
+bounding	10	0.00666667
+bounds	48	0.03200000
+box	44	0.02933333
+boxes	11	0.00733333
+brain	35	0.02333333
+brain activity	6	0.00400000
+branch	26	0.01733333
+branches	11	0.00733333
+break	8	0.00533333
+breaking	9	0.00600000
+breaks	10	0.00666667
+breast	9	0.00600000
+bridge	43	0.02866667
+bridges	8	0.00533333
+bridging	20	0.01333333
+bring	8	0.00533333
+bringing	6	0.00400000
+brings	10	0.00666667
+broad	29	0.01933333
+broader	37	0.02466667
+broadly	14	0.00933333
+budget	85	0.05666667
+budgets	50	0.03333333
+buffer	6	0.00400000
+build	39	0.02600000
+building	73	0.04866667
+building upon	9	0.00600000
+builds	18	0.01200000
+built	69	0.04600000
+built around	8	0.00533333
+burden	9	0.00600000
+business	13	0.00866667
+bypass	9	0.00600000
+cache	17	0.01133333
+cached	13	0.00866667
+calibrate	8	0.00533333
+calibrated	51	0.03400000
+calibrates	10	0.00666667
+calibration	65	0.04333333
+call	42	0.02800000
+called	7	0.00466667
+calls	15	0.01000000
+camera	24	0.01600000
+cameras	6	0.00400000
+cancer	17	0.01133333
+candidate	117	0.07800000
+candidates	56	0.03733333
+cannot	95	0.06333333
+canonical	20	0.01333333
+capabilities	77	0.05133333
+capability	55	0.03666667
+capable	25	0.01666667
+capacity	44	0.02933333
+caption	7	0.00466667
+captioning	6	0.00400000
+capture	111	0.07400000
+captured	10	0.00666667
+captures	53	0.03533333
+capturing	21	0.01400000
+carbon	6	0.00400000
+cardiovascular	7	0.00466667
+care	16	0.01066667
+carlo	10	0.00666667
+carries	21	0.01400000
+carry	40	0.02666667
+cascade	6	0.00400000
+case	86	0.05733333
+case study	21	0.01400000
+cases	70	0.04666667
+catastrophic	11	0.00733333
+catastrophic forgetting	6	0.00400000
+categorical	9	0.00600000
+categories	36	0.02400000
+category	11	0.00733333
+causal	72	0.04800000
+causally	15	0.01000000
+cause	35	0.02333333
+causes	19	0.01266667
+causing	16	0.01066667
+ceiling	13	0.00866667
+cell	20	0.01333333
+cells	12	0.00800000
+cellular	8	0.00533333
+center	9	0.00600000
+centered	31	0.02066667
+centers	8	0.00533333
+central	58	0.03866667
+central challenge	11	0.00733333
+centralized	6	0.00400000
+centric	20	0.01333333
+certain	11	0.00733333
+certificate	8	0.00533333
+certified	13	0.00866667
+certify	7	0.00466667
+chain	36	0.02400000
+chains	11	0.00733333
+challenge	86	0.05733333
+challenges	82	0.05466667
+challenging	92	0.06133333
+challenging because	9	0.00600000
+challenging due	16	0.01066667
+chance	25	0.01666667
+change	104	0.06933333
+changed	12	0.00800000
+changes	142	0.09466667
+changing	34	0.02266667
+channel	40	0.02666667
+channels	25	0.01666667
+character	17	0.01133333
+characterise	6	0.00400000
+characteristic	11	0.00733333
+characteristics	32	0.02133333
+characterization	14	0.00933333
+characterize	68	0.04533333
+characterized	7	0.00466667
+characterizes	10	0.00666667
+characterizing	13	0.00866667
+characters	9	0.00600000
+chat	7	0.00466667
+cheap	7	0.00466667
+check	19	0.01266667
+checked	15	0.01000000
+checking	7	0.00466667
+checkpoint	16	0.01066667
+checkpoints	20	0.01333333
+checks	40	0.02666667
+chemical	18	0.01200000
+chemistry	8	0.00533333
+chest	13	0.00866667
+chexpert	6	0.00400000
+child	6	0.00400000
+children	8	0.00533333
+chinese	16	0.01066667
+choice	51	0.03400000
+choices	45	0.03000000
+choose	12	0.00800000
+choosing	13	0.00866667
+chosen	21	0.01400000
+chunk	9	0.00600000
+chunks	8	0.00533333
+cifar	15	0.01000000
+circuit	13	0.00866667
+circuits	10	0.00666667
+citation	6	0.00400000
+cited	6	0.00400000
+cities	6	0.00400000
+city	9	0.00600000
+claim	24	0.01600000
+claims	33	0.02200000
+clarification	7	0.00466667
+clarify	9	0.00600000
+class	108	0.07200000
+class conditional	6	0.00400000
+class imbalance	6	0.00400000
+classes	33	0.02200000
+classical	25	0.01666667
+classification	125	0.08333333
+classification accuracy	11	0.00733333
+classification tasks	6	0.00400000
+classifier	49	0.03266667
+classifier free	9	0.00600000
+classifier free guidance	8	0.00533333
+classifiers	25	0.01666667
+classifies	6	0.00400000
+classify	11	0.00733333
+claude	17	0.01133333
+claude code	6	0.00400000
+clean	34	0.02266667
+cleanly	6	0.00400000
+clear	23	0.01533333
+clearly	11	0.00733333
+client	15	0.01000000
+clients	11	0.00733333
+climate	9	0.00600000
+clinical	87	0.05800000
+clinical reasoning	6	0.00400000
+clinically	20	0.01333333
+clinician	8	0.00533333
+clinicians	8	0.00533333
+clip	24	0.01600000
+clips	8	0.00533333
+clock	8	0.00533333
+close	29	0.01933333
+closed	75	0.05000000
+closed form	34	0.02266667
+closed loop	22	0.01466667
+closely	30	0.02000000
+closer	11	0.00733333
+closes	8	0.00533333
+cloud	13	0.00866667
+clouds	10	0.00666667
+cluster	27	0.01800000
+clustering	29	0.01933333
+clusters	16	0.01066667
+coarse	31	0.02066667
+coarse grained	7	0.00466667
+code	238	0.15866667
+code generation	7	0.00466667
+code https	6	0.00400000
+code https github	6	0.00400000
+codebook	6	0.00400000
+coded	8	0.00533333
+codes	26	0.01733333
+codex	6	0.00400000
+coding	36	0.02400000
+coding agent	11	0.00733333
+coding agents	12	0.00800000
+coefficient	25	0.01666667
+coefficients	22	0.01466667
+cognitive	23	0.01533333
+coherence	25	0.01666667
+coherent	22	0.01466667
+cohort	31	0.02066667
+cohorts	32	0.02133333
+coincide	8	0.00533333
+cold	7	0.00466667
+collaboration	11	0.00733333
+collaborative	20	0.01333333
+collapse	34	0.02266667
+collapses	8	0.00533333
+collapsing	10	0.00666667
+collect	7	0.00466667
+collected	24	0.01600000
+collection	21	0.01400000
+collections	12	0.00800000
+collective	13	0.00866667
+column	11	0.00733333
+columns	10	0.00666667
+com	137	0.09133333
+combination	18	0.01200000
+combinations	25	0.01666667
+combinatorial	16	0.01066667
+combine	34	0.02266667
+combined	30	0.02000000
+combines	116	0.07733333
+combining	54	0.03600000
+come	17	0.01133333
+comes	16	0.01066667
+commerce	6	0.00400000
+commercial	15	0.01000000
+commit	7	0.00466667
+commitment	7	0.00466667
+common	84	0.05600000
+commonly	34	0.02266667
+commonly used	8	0.00533333
+communication	41	0.02733333
+communities	9	0.00600000
+community	14	0.00933333
+compact	77	0.05133333
+compact representations	6	0.00400000
+comparable	54	0.03600000
+comparative	8	0.00533333
+comparatively	6	0.00400000
+comparator	8	0.00533333
+compare	69	0.04600000
+compared	149	0.09933333
+compared methods	13	0.00866667
+compares	29	0.01933333
+comparing	36	0.02400000
+comparison	60	0.04000000
+comparisons	76	0.05066667
+compatibility	15	0.01000000
+compatible	22	0.01466667
+compensate	6	0.00400000
+compensation	8	0.00533333
+competence	11	0.00733333
+competing	28	0.01866667
+competition	11	0.00733333
+competitive	71	0.04733333
+competitive performance	10	0.00666667
+compiled	8	0.00533333
+compiler	6	0.00400000
+compiles	7	0.00466667
+complement	15	0.01000000
+complementary	87	0.05800000
+complements	8	0.00533333
+complete	75	0.05000000
+completed	8	0.00533333
+completely	7	0.00466667
+completeness	9	0.00600000
+completes	6	0.00400000
+completion	24	0.01600000
+complex	96	0.06400000
+complexity	38	0.02533333
+compliance	20	0.01333333
+component	68	0.04533333
+component analysis	6	0.00400000
+components	80	0.05333333
+compose	8	0.00533333
+composed	11	0.00733333
+composite	14	0.00933333
+composition	34	0.02266667
+compositional	21	0.01400000
+comprehension	8	0.00533333
+comprehensive	27	0.01800000
+comprehensive experiments	6	0.00400000
+compress	8	0.00533333
+compressed	10	0.00666667
+compresses	13	0.00866667
+compression	22	0.01466667
+comprises	10	0.00666667
+comprising	24	0.01600000
+compromise	8	0.00533333
+compromising	7	0.00466667
+computable	6	0.00400000
+computation	65	0.04333333
+computational	83	0.05533333
+computational cost	17	0.01133333
+computational costs	7	0.00466667
+computational efficiency	7	0.00466667
+computational overhead	6	0.00400000
+computationally	22	0.01466667
+computationally expensive	11	0.00733333
+computations	8	0.00533333
+compute	44	0.02933333
+computed	24	0.01600000
+computer	24	0.01600000
+computer vision	8	0.00533333
+computes	15	0.01000000
+computing	19	0.01266667
+concentrate	10	0.00666667
+concentrated	10	0.00666667
+concentrates	8	0.00533333
+concentration	16	0.01066667
+concept	48	0.03200000
+concept bottleneck	9	0.00600000
+concept bottleneck models	6	0.00400000
+concepts	53	0.03533333
+conceptual	13	0.00866667
+concern	13	0.00866667
+concerns	22	0.01466667
+conclusion	10	0.00666667
+conclusions	18	0.01200000
+concrete	18	0.01200000
+concurrent	8	0.00533333
+condition	62	0.04133333
+conditional	76	0.05066667
+conditional flow	7	0.00466667
+conditioned	113	0.07533333
+conditioning	53	0.03533333
+conditions	141	0.09400000
+conditions under	9	0.00600000
+conduct	23	0.01533333
+conducted	10	0.00666667
+cone	7	0.00466667
+confidence	54	0.03600000
+configuration	40	0.02666667
+configurations	69	0.04600000
+confirm	33	0.02200000
+confirmation	6	0.00400000
+confirmed	14	0.00933333
+confirms	13	0.00866667
+conflict	19	0.01266667
+conflicting	11	0.00733333
+conflicts	12	0.00800000
+conformal	11	0.00733333
+connect	22	0.01466667
+connected	11	0.00733333
+connecting	15	0.01000000
+connection	7	0.00466667
+connections	14	0.00933333
+connectivity	18	0.01200000
+connects	26	0.01733333
+consensus	14	0.00933333
+consequence	6	0.00400000
+consequences	23	0.01533333
+consequential	7	0.00466667
+consequently	17	0.01133333
+conservation	6	0.00400000
+conservative	7	0.00466667
+consider	13	0.00866667
+considered	13	0.00866667
+considering	9	0.00600000
+consistency	88	0.05866667
+consistent	123	0.08200000
+consistent gains	9	0.00600000
+consistent improvements	10	0.00666667
+consistently	111	0.07400000
+consistently improves	23	0.01533333
+consistently outperforms	30	0.02000000
+consistently reduces	7	0.00466667
+constant	22	0.01466667
+constants	7	0.00466667
+constrain	10	0.00666667
+constrained	76	0.05066667
+constrains	13	0.00866667
+constraint	37	0.02466667
+constraints	103	0.06866667
+construct	66	0.04400000
+constructed	26	0.01733333
+constructing	17	0.01133333
+construction	68	0.04533333
+constructions	6	0.00400000
+constructs	56	0.03733333
+consumer	9	0.00600000
+consuming	7	0.00466667
+consumption	10	0.00666667
+contact	12	0.00800000
+contain	23	0.01533333
+contained	7	0.00466667
+containing	19	0.01266667
+contains	36	0.02400000
+contamination	7	0.00466667
+contemporary	6	0.00400000
+content	110	0.07333333
+context	184	0.12266667
+context aware	7	0.00466667
+context dependent	6	0.00400000
+context learning	6	0.00400000
+contexts	36	0.02400000
+contextual	32	0.02133333
+contiguous	6	0.00400000
+continual	12	0.00800000
+continual learning	9	0.00600000
+continuation	9	0.00600000
+continuations	6	0.00400000
+continue	9	0.00600000
+continued	7	0.00466667
+continuity	12	0.00800000
+continuous	106	0.07066667
+continuous control	10	0.00666667
+continuous control tasks	7	0.00466667
+continuous time	7	0.00466667
+continuously	8	0.00533333
+contract	10	0.00666667
+contraction	9	0.00600000
+contracts	13	0.00866667
+contrast	42	0.02800000
+contrastive	74	0.04933333
+contrastive alignment	13	0.00866667
+contrastive learning	24	0.01600000
+contrastive loss	6	0.00400000
+contrastive objective	7	0.00466667
+contrasts	9	0.00600000
+contribute	23	0.01533333
+contributes	11	0.00733333
+contribution	54	0.03600000
+contributions	49	0.03266667
+control	156	0.10400000
+control over	14	0.00933333
+control tasks	8	0.00533333
+controllable	18	0.01200000
+controlled	136	0.09066667
+controlled comparisons	6	0.00400000
+controlled experiments	9	0.00600000
+controller	17	0.01133333
+controllers	8	0.00533333
+controlling	17	0.01133333
+controls	62	0.04133333
+conventional	56	0.03733333
+conventions	7	0.00466667
+converge	15	0.01000000
+convergence	36	0.02400000
+convergence guarantees	7	0.00466667
+converges	12	0.00800000
+conversation	8	0.00533333
+conversational	21	0.01400000
+conversations	13	0.00866667
+conversely	9	0.00600000
+conversion	7	0.00466667
+convert	10	0.00666667
+converts	18	0.01200000
+convex	9	0.00600000
+convolutional	15	0.01000000
+coordinate	36	0.02400000
+coordinate system	6	0.00400000
+coordinated	10	0.00666667
+coordinates	35	0.02333333
+coordination	16	0.01066667
+copy	14	0.00933333
+core	46	0.03066667
+corpora	22	0.01466667
+corpus	44	0.02933333
+correct	63	0.04200000
+corrected	17	0.01133333
+correcting	14	0.00933333
+correction	54	0.03600000
+corrections	19	0.01266667
+correctly	19	0.01266667
+correctness	35	0.02333333
+corrects	10	0.00666667
+correlate	6	0.00400000
+correlated	11	0.00733333
+correlation	38	0.02533333
+correlation between	6	0.00400000
+correlations	23	0.01533333
+correspond	7	0.00466667
+correspondence	35	0.02333333
+correspondence between	9	0.00600000
+correspondences	13	0.00866667
+corresponding	63	0.04200000
+corrupted	11	0.00733333
+corruption	13	0.00866667
+cortical	6	0.00400000
+cosine	24	0.01600000
+cosine similarity	6	0.00400000
+cost	151	0.10066667
+costly	45	0.03000000
+costs	52	0.03466667
+cot	12	0.00800000
+count	36	0.02400000
+counterfactual	30	0.02000000
+counterpart	16	0.01066667
+counterparts	14	0.00933333
+countries	7	0.00466667
+counts	25	0.01666667
+couple	8	0.00533333
+coupled	30	0.02000000
+couples	18	0.01200000
+coupling	23	0.01533333
+course	6	0.00400000
+covariance	29	0.01933333
+covariate	8	0.00533333
+covariates	9	0.00600000
+cover	20	0.01333333
+coverage	72	0.04800000
+covered	11	0.00733333
+covering	37	0.02466667
+covers	11	0.00733333
+cpu	12	0.00800000
+crafted	6	0.00400000
+create	17	0.01133333
+creates	25	0.01666667
+creating	13	0.00866667
+credit	25	0.01666667
+credit assignment	10	0.00666667
+criteria	38	0.02533333
+criterion	26	0.01733333
+critic	21	0.01400000
+critical	93	0.06200000
+critically	7	0.00466667
+critique	6	0.00400000
+crop	10	0.00666667
+crops	6	0.00400000
+cross	265	0.17666667
+cross attention	13	0.00866667
+cross dataset	8	0.00533333
+cross domain	9	0.00600000
+cross entropy	11	0.00733333
+cross lingual	9	0.00600000
+cross modal	46	0.03066667
+cross modal alignment	14	0.00933333
+cross model	13	0.00866667
+cross task	7	0.00466667
+cross validation	19	0.01266667
+cross view	9	0.00600000
+crossed	6	0.00400000
+crossing	7	0.00466667
+crps	7	0.00466667
+crucial	18	0.01200000
+crucially	16	0.01066667
+cues	47	0.03133333
+cumulative	14	0.00933333
+curated	18	0.01200000
+current	114	0.07600000
+current state	9	0.00600000
+currently	7	0.00466667
+curriculum	13	0.00866667
+curvature	14	0.00933333
+curve	19	0.01266667
+custom	7	0.00466667
+cut	9	0.00600000
+cuts	8	0.00533333
+cxr	6	0.00400000
+cyber	6	0.00400000
+cycle	12	0.00800000
+cycles	6	0.00400000
+daily	8	0.00533333
+damage	9	0.00600000
+data	468	0.31200000
+data distribution	8	0.00533333
+data distributions	7	0.00466667
+data driven	23	0.01533333
+data driven models	6	0.00400000
+data efficient	7	0.00466667
+data generation	7	0.00466667
+data sets	6	0.00400000
+data sources	7	0.00466667
+data while	8	0.00533333
+data without	6	0.00400000
+database	12	0.00800000
+databases	6	0.00400000
+dataset	170	0.11333333
+datasets	206	0.13733333
+datasets demonstrate	13	0.00866667
+datasets show	12	0.00800000
+date	7	0.00466667
+day	11	0.00733333
+days	8	0.00533333
+decay	12	0.00800000
+decide	16	0.01066667
+decides	14	0.00933333
+decision	148	0.09866667
+decision boundary	7	0.00466667
+decision making	39	0.02600000
+decision process	8	0.00533333
+decision support	8	0.00533333
+decisions	108	0.07200000
+decisive	8	0.00533333
+declared	11	0.00733333
+decline	9	0.00600000
+declines	9	0.00600000
+decodability	8	0.00533333
+decodable	13	0.00866667
+decode	11	0.00733333
+decoded	14	0.00933333
+decoder	54	0.03600000
+decoders	10	0.00666667
+decoding	59	0.03933333
+decompose	8	0.00533333
+decomposed	9	0.00600000
+decomposes	18	0.01200000
+decomposing	9	0.00600000
+decomposition	46	0.03066667
+decoupled	15	0.01000000
+decouples	8	0.00533333
+decoupling	10	0.00666667
+decrease	12	0.00800000
+decreases	15	0.01000000
+dedicated	13	0.00866667
+deep	58	0.03866667
+deep learning	14	0.00933333
+deep reinforcement	7	0.00466667
+deep reinforcement learning	6	0.00400000
+deeper	10	0.00666667
+deepseek	14	0.00933333
+default	15	0.01000000
+defect	11	0.00733333
+defects	9	0.00600000
+defense	13	0.00866667
+define	30	0.02000000
+defined	53	0.03533333
+defines	13	0.00866667
+definition	10	0.00666667
+definitions	10	0.00666667
+deformation	9	0.00600000
+degradation	35	0.02333333
+degrade	17	0.01133333
+degraded	9	0.00600000
+degrades	24	0.01600000
+degrading	10	0.00666667
+degree	17	0.01133333
+degrees	10	0.00666667
+delay	8	0.00533333
+delayed	7	0.00466667
+delays	9	0.00600000
+deletion	6	0.00400000
+deliver	9	0.00600000
+delivers	7	0.00466667
+delivery	13	0.00866667
+delta	12	0.00800000
+demand	21	0.01400000
+demands	15	0.01000000
+demographic	6	0.00400000
+demonstrate	270	0.18000000
+demonstrate consistent	6	0.00400000
+demonstrate improved	12	0.00800000
+demonstrated	25	0.01666667
+demonstrates	35	0.02333333
+demonstrating	39	0.02600000
+demonstration	8	0.00533333
+demonstrations	14	0.00933333
+denoiser	10	0.00666667
+denoising	36	0.02400000
+dense	58	0.03866667
+densely	6	0.00400000
+densities	8	0.00533333
+density	30	0.02000000
+depend	30	0.02000000
+dependence	32	0.02133333
+dependencies	33	0.02200000
+dependency	17	0.01133333
+dependent	105	0.07000000
+depends	72	0.04800000
+deploy	6	0.00400000
+deployed	41	0.02733333
+deploying	10	0.00666667
+deployment	91	0.06066667
+deployments	6	0.00400000
+depth	50	0.03333333
+derivative	6	0.00400000
+derivatives	7	0.00466667
+derive	72	0.04800000
+derived	86	0.05733333
+derives	13	0.00866667
+descent	17	0.01133333
+describe	28	0.01866667
+described	8	0.00533333
+describes	10	0.00666667
+describing	8	0.00533333
+description	24	0.01600000
+descriptions	44	0.02933333
+descriptor	16	0.01066667
+descriptors	24	0.01600000
+design	167	0.11133333
+design choices	8	0.00533333
+design principles	6	0.00400000
+design space	6	0.00400000
+designed	50	0.03333333
+designing	13	0.00866667
+designs	29	0.01933333
+desirable	10	0.00666667
+desired	9	0.00600000
+despite	57	0.03800000
+detail	14	0.00933333
+detailed	9	0.00600000
+details	25	0.01666667
+detect	17	0.01133333
+detectable	9	0.00600000
+detected	10	0.00666667
+detecting	23	0.01533333
+detection	100	0.06666667
+detector	12	0.00800000
+detectors	17	0.01133333
+detects	13	0.00866667
+determine	36	0.02400000
+determine whether	6	0.00400000
+determined	16	0.01066667
+determines	15	0.01000000
+determining	7	0.00466667
+deterministic	42	0.02800000
+develop	79	0.05266667
+developed	46	0.03066667
+developers	8	0.00533333
+developing	17	0.01133333
+development	52	0.03466667
+develops	16	0.01066667
+deviation	11	0.00733333
+deviations	17	0.01133333
+device	16	0.01066667
+devices	17	0.01133333
+diagnoses	7	0.00466667
+diagnosing	12	0.00800000
+diagnosis	36	0.02400000
+diagnostic	71	0.04733333
+diagnostics	31	0.02066667
+diagonal	8	0.00533333
+dialogue	15	0.01000000
+dice	7	0.00466667
+dictionary	13	0.00866667
+differ	60	0.04000000
+differ only	7	0.00466667
+differed	8	0.00533333
+difference	45	0.03000000
+difference between	9	0.00600000
+differences	76	0.05066667
+differences between	16	0.01066667
+different	197	0.13133333
+differentiable	20	0.01333333
+differential	21	0.01400000
+differentiated	7	0.00466667
+differentiation	6	0.00400000
+differently	14	0.00933333
+differs	9	0.00600000
+difficult	90	0.06000000
+difficult because	7	0.00466667
+difficulty	31	0.02066667
+diffusion	88	0.05866667
+diffusion based	13	0.00866667
+diffusion model	14	0.00933333
+diffusion models	32	0.02133333
+diffusion transformer	6	0.00400000
+digital	27	0.01800000
+digital twin	6	0.00400000
+dimension	43	0.02866667
+dimensional	86	0.05733333
+dimensionality	11	0.00733333
+dimensions	48	0.03200000
+dinov2	9	0.00600000
+direct	103	0.06866667
+direct preference	12	0.00800000
+direct preference optimization	12	0.00800000
+directed	18	0.01200000
+direction	94	0.06266667
+directional	26	0.01733333
+directional alignment	8	0.00533333
+directions	82	0.05466667
+directly	149	0.09933333
+directly into	8	0.00533333
+directs	6	0.00400000
+disagreement	23	0.01533333
+discard	9	0.00600000
+discarded	8	0.00533333
+discarding	7	0.00466667
+discards	8	0.00533333
+disclosure	10	0.00666667
+discourse	9	0.00600000
+discover	9	0.00600000
+discovered	7	0.00466667
+discovering	18	0.01200000
+discovery	57	0.03800000
+discrepancies	14	0.00933333
+discrepancy	23	0.01533333
+discrete	62	0.04133333
+discretization	8	0.00533333
+discriminability	7	0.00466667
+discrimination	19	0.01266667
+discriminative	17	0.01133333
+discuss	20	0.01333333
+disease	36	0.02400000
+disentangle	8	0.00533333
+disentangling	6	0.00400000
+disjoint	26	0.01733333
+disorder	9	0.00600000
+displacement	20	0.01333333
+displacements	6	0.00400000
+disrupt	9	0.00600000
+disruption	8	0.00533333
+distance	47	0.03133333
+distances	23	0.01533333
+distill	9	0.00600000
+distillation	55	0.03666667
+distillation framework	6	0.00400000
+distilled	11	0.00733333
+distilling	10	0.00666667
+distills	15	0.01000000
+distinct	76	0.05066667
+distinction	13	0.00866667
+distinguish	49	0.03266667
+distinguish between	7	0.00466667
+distinguishes	24	0.01600000
+distinguishing	15	0.01000000
+distort	9	0.00600000
+distortion	12	0.00800000
+distortions	7	0.00466667
+distributed	32	0.02133333
+distributed across	7	0.00466667
+distribution	158	0.10533333
+distribution ood	6	0.00400000
+distribution over	10	0.00666667
+distribution shift	7	0.00466667
+distribution shifts	9	0.00600000
+distributional	30	0.02000000
+distributions	81	0.05400000
+distributions over	7	0.00466667
+diverge	7	0.00466667
+divergence	31	0.02066667
+diverse	110	0.07333333
+diversity	42	0.02800000
+division	6	0.00400000
+document	34	0.02266667
+documentation	8	0.00533333
+documented	7	0.00466667
+documents	29	0.01933333
+doing	8	0.00533333
+domain	133	0.08866667
+domain adaptation	7	0.00466667
+domain experts	8	0.00533333
+domain knowledge	9	0.00600000
+domain specific	19	0.01266667
+domains	77	0.05133333
+dominance	8	0.00533333
+dominant	22	0.01466667
+dominate	6	0.00400000
+dominated	16	0.01066667
+dominates	10	0.00666667
+donor	7	0.00466667
+dose	7	0.00466667
+doubles	6	0.00400000
+down	20	0.01333333
+downstream	115	0.07666667
+downstream applications	7	0.00466667
+downstream performance	7	0.00466667
+downstream task	6	0.00400000
+downstream tasks	18	0.01200000
+dpo	15	0.01000000
+draft	10	0.00666667
+draw	12	0.00800000
+drawing	18	0.01200000
+drawn	6	0.00400000
+draws	11	0.00733333
+drift	53	0.03533333
+drive	15	0.01000000
+driven	110	0.07333333
+driven models	6	0.00400000
+driver	6	0.00400000
+drives	14	0.00933333
+driving	25	0.01666667
+drop	14	0.00933333
+dropout	7	0.00466667
+drops	14	0.00933333
+drug	8	0.00533333
+dual	49	0.03266667
+due	67	0.04466667
+duration	14	0.00933333
+during	173	0.11533333
+during generation	7	0.00466667
+during inference	11	0.00733333
+during training	50	0.03333333
+dynamic	68	0.04533333
+dynamical	18	0.01200000
+dynamically	16	0.01066667
+dynamics	109	0.07266667
+each	416	0.27733333
+each candidate	11	0.00733333
+each dataset	6	0.00400000
+each group	7	0.00466667
+each layer	6	0.00400000
+each model	7	0.00466667
+each other	8	0.00533333
+each question	6	0.00400000
+each step	7	0.00466667
+each target	7	0.00466667
+each task	9	0.00600000
+each token	9	0.00600000
+earlier	26	0.01733333
+early	56	0.03733333
+earth	13	0.00866667
+easier	7	0.00466667
+easily	8	0.00533333
+easy	6	0.00400000
+ecg	10	0.00666667
+economic	11	0.00733333
+edge	35	0.02333333
+edges	10	0.00666667
+edit	24	0.01600000
+editable	7	0.00466667
+editing	24	0.01600000
+edits	22	0.01466667
+education	11	0.00733333
+educational	8	0.00533333
+eeg	25	0.01666667
+eeg foundation	6	0.00400000
+effect	64	0.04266667
+effective	145	0.09666667
+effectively	51	0.03400000
+effectiveness	71	0.04733333
+effects	84	0.05600000
+efficacy	7	0.00466667
+efficiency	67	0.04466667
+efficient	113	0.07533333
+efficient fine	7	0.00466667
+efficient fine tuning	7	0.00466667
+efficiently	21	0.01400000
+effort	17	0.01133333
+efforts	7	0.00466667
+egocentric	8	0.00533333
+ehr	7	0.00466667
+eight	58	0.03866667
+either	68	0.04533333
+elastic	6	0.00400000
+electroencephalography	10	0.00666667
+electroencephalography eeg	9	0.00600000
+electronic	10	0.00666667
+electronic health	7	0.00466667
+element	10	0.00666667
+elements	11	0.00733333
+eleven	13	0.00866667
+eligible	9	0.00600000
+eliminate	7	0.00466667
+eliminates	6	0.00400000
+eliminating	12	0.00800000
+elsewhere	7	0.00466667
+embed	9	0.00600000
+embedded	14	0.00933333
+embedding	90	0.06000000
+embedding based	6	0.00400000
+embedding space	18	0.01200000
+embeddings	86	0.05733333
+embeds	7	0.00466667
+embodied	14	0.00933333
+emerge	18	0.01200000
+emerged	24	0.01600000
+emergence	9	0.00600000
+emergent	11	0.00733333
+emerges	8	0.00533333
+emerging	20	0.01333333
+emission	7	0.00466667
+emotion	6	0.00400000
+emotional	7	0.00466667
+emph	23	0.01533333
+empirical	64	0.04266667
+empirically	39	0.02600000
+employ	10	0.00666667
+employed	8	0.00533333
+employs	20	0.01333333
+enable	45	0.03000000
+enabled	26	0.01733333
+enables	95	0.06333333
+enabling	93	0.06200000
+encode	32	0.02133333
+encoded	23	0.01533333
+encoder	121	0.08066667
+encoder decoder	10	0.00666667
+encoders	52	0.03466667
+encodes	21	0.01400000
+encoding	45	0.03000000
+encodings	6	0.00400000
+encourage	8	0.00533333
+encourages	13	0.00866667
+encouraging	11	0.00733333
+end	99	0.06600000
+ended	13	0.00866667
+endpoint	22	0.01466667
+endpoints	7	0.00466667
+energies	7	0.00466667
+energy	62	0.04133333
+enforce	6	0.00400000
+enforced	7	0.00466667
+enforces	10	0.00666667
+enforcing	11	0.00733333
+engagement	8	0.00533333
+engine	12	0.00800000
+engineering	37	0.02466667
+engines	8	0.00533333
+english	38	0.02533333
+enhance	29	0.01933333
+enhanced	17	0.01133333
+enhancement	12	0.00800000
+enhances	12	0.00800000
+enhancing	13	0.00866667
+enough	25	0.01666667
+enrichment	6	0.00400000
+ensemble	28	0.01866667
+ensembles	14	0.00933333
+ensure	27	0.01800000
+ensuring	20	0.01333333
+entangled	7	0.00466667
+enter	6	0.00400000
+enters	7	0.00466667
+entire	25	0.01666667
+entirely	19	0.01266667
+entities	15	0.01000000
+entity	19	0.01266667
+entries	7	0.00466667
+entropy	34	0.02266667
+entry	7	0.00466667
+envelope	9	0.00600000
+environment	58	0.03866667
+environmental	30	0.02000000
+environments	56	0.03733333
+episode	13	0.00866667
+episodes	6	0.00400000
+epistemic	16	0.01066667
+epoch	8	0.00533333
+epochs	8	0.00533333
+equal	36	0.02400000
+equal weight	7	0.00466667
+equally	16	0.01066667
+equation	20	0.01333333
+equations	11	0.00733333
+equilibrium	12	0.00800000
+equipment	7	0.00466667
+equivalence	11	0.00733333
+equivalent	35	0.02333333
+equivariant	9	0.00600000
+erase	6	0.00400000
+error	184	0.12266667
+error rate	9	0.00600000
+error rates	7	0.00466667
+errors	113	0.07533333
+especially	29	0.01933333
+essential	36	0.02400000
+establish	120	0.08000000
+established	46	0.03066667
+establishes	33	0.02200000
+establishing	16	0.01066667
+estimate	46	0.03066667
+estimated	32	0.02133333
+estimates	74	0.04933333
+estimating	11	0.00733333
+estimation	78	0.05200000
+estimator	30	0.02000000
+estimators	11	0.00733333
+ethical	7	0.00466667
+euclidean	16	0.01066667
+european	8	0.00533333
+evaluate	182	0.12133333
+evaluate three	6	0.00400000
+evaluated	166	0.11066667
+evaluated across	7	0.00466667
+evaluated against	6	0.00400000
+evaluated baselines	7	0.00466667
+evaluated using	13	0.00866667
+evaluates	42	0.02800000
+evaluating	83	0.05533333
+evaluation	275	0.18333333
+evaluation across	7	0.00466667
+evaluation framework	11	0.00733333
+evaluation metrics	12	0.00800000
+evaluation protocol	11	0.00733333
+evaluation protocols	6	0.00400000
+evaluations	83	0.05533333
+evaluator	7	0.00466667
+evaluators	9	0.00600000
+even	104	0.06933333
+even though	14	0.00933333
+event	49	0.03266667
+events	33	0.02200000
+eventually	6	0.00400000
+every	176	0.11733333
+every model	9	0.00600000
+everyday	6	0.00400000
+evidence	207	0.13800000
+evidence grounded	6	0.00400000
+evolution	41	0.02733333
+evolutionary	11	0.00733333
+evolve	21	0.01400000
+evolves	12	0.00800000
+evolving	37	0.02466667
+exact	112	0.07466667
+exact match	6	0.00400000
+exactly	41	0.02733333
+examination	9	0.00600000
+examine	59	0.03933333
+examine whether	6	0.00400000
+examined	10	0.00666667
+examines	14	0.00933333
+examining	14	0.00933333
+example	30	0.02000000
+examples	27	0.01800000
+exceed	15	0.01000000
+exceeded	11	0.00733333
+exceeding	14	0.00933333
+exceeds	19	0.01266667
+excess	8	0.00533333
+excessive	6	0.00400000
+exchange	13	0.00866667
+excluded	12	0.00800000
+excluding	10	0.00666667
+exclusively	10	0.00666667
+executable	40	0.02666667
+executable code	7	0.00466667
+execute	9	0.00600000
+executed	12	0.00800000
+executes	12	0.00800000
+executing	8	0.00533333
+execution	76	0.05066667
+exhaustive	9	0.00600000
+exhibit	48	0.03200000
+exhibiting	10	0.00666667
+exhibits	29	0.01933333
+exist	12	0.00800000
+existing	374	0.24933333
+existing approaches	43	0.02866667
+existing approaches typically	7	0.00466667
+existing baselines	7	0.00466667
+existing benchmarks	8	0.00533333
+existing methods	61	0.04066667
+existing methods typically	6	0.00400000
+existing studies	8	0.00533333
+exists	6	0.00400000
+expand	8	0.00533333
+expanded	8	0.00533333
+expanding	8	0.00533333
+expansion	17	0.01133333
+expectation	12	0.00800000
+expectations	10	0.00666667
+expected	46	0.03066667
+expensive	36	0.02400000
+experience	24	0.01600000
+experiment	26	0.01733333
+experimental	59	0.03933333
+experimental results	23	0.01533333
+experimental results demonstrate	6	0.00400000
+experimental results show	8	0.00533333
+experimentation	7	0.00466667
+experiments	362	0.24133333
+experiments across	35	0.02333333
+experiments across diverse	7	0.00466667
+experiments across multiple	9	0.00600000
+experiments demonstrate	33	0.02200000
+experiments demonstrate improved	6	0.00400000
+experiments further	7	0.00466667
+experiments show	39	0.02600000
+expert	80	0.05333333
+expertise	11	0.00733333
+experts	46	0.03066667
+experts moe	9	0.00600000
+explain	32	0.02133333
+explainability	16	0.01066667
+explainable	38	0.02533333
+explained	16	0.01066667
+explaining	14	0.00933333
+explains	19	0.01266667
+explanation	43	0.02866667
+explanations	53	0.03533333
+explicit	168	0.11200000
+explicitly	72	0.04800000
+explicitly modeling	6	0.00400000
+exploit	25	0.01666667
+exploiting	15	0.01000000
+exploits	14	0.00933333
+exploration	32	0.02133333
+exploratory	16	0.01066667
+explore	33	0.02200000
+explored	11	0.00733333
+explores	7	0.00466667
+exploring	7	0.00466667
+exponential	17	0.01133333
+exponentially	8	0.00533333
+expose	28	0.01866667
+exposed	6	0.00400000
+exposes	20	0.01333333
+exposing	12	0.00800000
+exposure	31	0.02066667
+express	7	0.00466667
+expressed	12	0.00800000
+expression	21	0.01400000
+expressions	11	0.00733333
+expressive	9	0.00600000
+expressiveness	6	0.00400000
+extend	44	0.02933333
+extended	17	0.01133333
+extending	18	0.01200000
+extends	24	0.01600000
+extension	28	0.01866667
+extensions	6	0.00400000
+extensive	96	0.06400000
+extensive evaluations	10	0.00666667
+extensive experiments	66	0.04400000
+extensive experiments across	11	0.00733333
+extensive experiments demonstrate	12	0.00800000
+extensive experiments show	6	0.00400000
+extent	16	0.01066667
+external	69	0.04600000
+externally	10	0.00666667
+extra	15	0.01000000
+extract	21	0.01400000
+extracted	24	0.01600000
+extracting	10	0.00666667
+extraction	37	0.02466667
+extractor	6	0.00400000
+extracts	24	0.01600000
+extrapolation	10	0.00666667
+extreme	17	0.01133333
+eye	7	0.00466667
+face	30	0.02000000
+faces	16	0.01066667
+facial	6	0.00400000
+facilitate	8	0.00533333
+facing	8	0.00533333
+fact	18	0.01200000
+factor	49	0.03266667
+factorization	10	0.00666667
+factorized	6	0.00400000
+factorizes	6	0.00400000
+factors	43	0.02866667
+facts	16	0.01066667
+factual	13	0.00866667
+fail	63	0.04200000
+failed	18	0.01200000
+failing	13	0.00866667
+fails	29	0.01933333
+failure	63	0.04200000
+failure mode	13	0.00866667
+failure modes	12	0.00800000
+failures	52	0.03466667
+fair	6	0.00400000
+fairness	11	0.00733333
+faithful	17	0.01133333
+faithfulness	11	0.00733333
+fall	20	0.01333333
+fall short	6	0.00400000
+falls	19	0.01266667
+false	36	0.02400000
+false positive	10	0.00666667
+familiar	8	0.00533333
+families	54	0.03600000
+family	33	0.02200000
+far	44	0.02933333
+far less	6	0.00400000
+far more	6	0.00400000
+fast	29	0.01933333
+faster	31	0.02066667
+fastest	8	0.00533333
+fault	11	0.00733333
+favor	20	0.01333333
+favorable	13	0.00866667
+favored	8	0.00533333
+favors	7	0.00466667
+feasibility	16	0.01066667
+feasible	21	0.01400000
+feature	158	0.10533333
+feature attribution	8	0.00533333
+feature level	6	0.00400000
+feature space	14	0.00933333
+features	194	0.12933333
+federated	18	0.01200000
+federated learning	10	0.00666667
+feed	12	0.00800000
+feed forward	8	0.00533333
+feedback	92	0.06133333
+fell	6	0.00400000
+few	80	0.05333333
+few shot	20	0.01333333
+few shot adaptation	6	0.00400000
+few step	9	0.00600000
+fewer	47	0.03133333
+fid	13	0.00866667
+fidelity	62	0.04133333
+field	64	0.04266667
+fields	28	0.01866667
+figures	7	0.00466667
+files	12	0.00800000
+fill	6	0.00400000
+filter	7	0.00466667
+filtering	23	0.01533333
+filters	8	0.00533333
+final	78	0.05200000
+final answer	8	0.00533333
+final answers	6	0.00400000
+finally	76	0.05066667
+finance	10	0.00666667
+financial	23	0.01533333
+find	114	0.07600000
+finding	32	0.02133333
+findings	159	0.10600000
+findings demonstrate	15	0.01000000
+findings highlight	14	0.00933333
+findings show	12	0.00800000
+findings suggest	17	0.01133333
+findings support	13	0.00866667
+finds	17	0.01133333
+fine	206	0.13733333
+fine grained	65	0.04333333
+fine tune	12	0.00800000
+fine tuned	26	0.01733333
+fine tuned models	6	0.00400000
+fine tunes	6	0.00400000
+fine tuning	100	0.06666667
+fine tuning sft	10	0.00666667
+finer	9	0.00600000
+finite	70	0.04666667
+finite sample	12	0.00800000
+first	274	0.18266667
+first order	30	0.02000000
+first stage	7	0.00466667
+first step	8	0.00533333
+first systematic	6	0.00400000
+fisher	14	0.00933333
+fisher information	8	0.00533333
+fit	25	0.01666667
+fits	10	0.00666667
+fitted	33	0.02200000
+fitting	22	0.01466667
+five	180	0.12000000
+five fold	9	0.00600000
+fix	7	0.00466667
+fixed	195	0.13000000
+fixed budget	7	0.00466667
+fixes	6	0.00400000
+fixing	11	0.00733333
+flag	7	0.00466667
+flash	9	0.00600000
+flat	21	0.01400000
+flexibility	10	0.00666667
+flexible	21	0.01400000
+flips	6	0.00400000
+floor	14	0.00933333
+flops	7	0.00466667
+flow	75	0.05000000
+flow based	7	0.00466667
+flow matching	25	0.01666667
+flows	11	0.00733333
+fluctuations	7	0.00466667
+flux	7	0.00466667
+fmri	9	0.00600000
+focus	48	0.03200000
+focused	21	0.01400000
+focuses	9	0.00600000
+focusing	16	0.01066667
+fold	26	0.01733333
+folding	8	0.00533333
+follow	33	0.02200000
+followed	25	0.01666667
+following	30	0.02000000
+follows	23	0.01533333
+footprint	7	0.00466667
+force	14	0.00933333
+forced	11	0.00733333
+forcing	12	0.00800000
+forecast	21	0.01400000
+forecaster	7	0.00466667
+forecasters	7	0.00466667
+forecasting	42	0.02800000
+forecasts	26	0.01733333
+forest	14	0.00933333
+forests	6	0.00400000
+forgetting	12	0.00800000
+form	105	0.07000000
+formal	28	0.01866667
+formalize	27	0.01800000
+formally	6	0.00400000
+format	15	0.01000000
+formation	8	0.00533333
+forming	6	0.00400000
+forms	29	0.01933333
+formula	8	0.00533333
+formulate	34	0.02266667
+formulated	12	0.00800000
+formulates	8	0.00533333
+formulating	6	0.00400000
+formulation	31	0.02066667
+formulations	9	0.00600000
+forward	70	0.04666667
+forward pass	26	0.01733333
+forward passes	7	0.00466667
+found	17	0.01133333
+foundation	121	0.08066667
+foundation model	36	0.02400000
+foundation models	68	0.04533333
+foundational	13	0.00866667
+foundations	6	0.00400000
+four	209	0.13933333
+four benchmarks	7	0.00466667
+four datasets	8	0.00533333
+fourier	10	0.00666667
+fraction	20	0.01333333
+fragmented	8	0.00533333
+frame	37	0.02466667
+frames	27	0.01800000
+framework	549	0.36600000
+framework achieves	6	0.00400000
+framework based	6	0.00400000
+framework provides	9	0.00600000
+frameworks	33	0.02200000
+framing	6	0.00400000
+free	152	0.10133333
+free framework	8	0.00533333
+free guidance	8	0.00533333
+free method	10	0.00666667
+french	7	0.00466667
+frequencies	9	0.00600000
+frequency	44	0.02933333
+frequent	17	0.01133333
+frequently	35	0.02333333
+fresh	12	0.00800000
+frontier	44	0.02933333
+frontier models	13	0.00866667
+frozen	135	0.09000000
+frozen backbone	11	0.00733333
+frozen encoder	7	0.00466667
+frozen pretrained	6	0.00400000
+full	148	0.09866667
+full model	6	0.00400000
+fully	55	0.03666667
+function	81	0.05400000
+functional	53	0.03533333
+functionally	6	0.00400000
+functions	37	0.02466667
+fundamental	49	0.03266667
+fundamentally	12	0.00800000
+further	278	0.18533333
+further analysis	9	0.00600000
+further demonstrate	12	0.00800000
+further introduce	21	0.01400000
+further show	26	0.01733333
+further shows	6	0.00400000
+further support	6	0.00400000
+furthermore	51	0.03400000
+fused	17	0.01133333
+fuses	10	0.00666667
+fusion	61	0.04066667
+future	95	0.06333333
+future research	6	0.00400000
+gain	84	0.05600000
+gains	143	0.09533333
+game	17	0.01133333
+games	9	0.00600000
+gap	138	0.09200000
+gap between	23	0.01533333
+gaps	30	0.02000000
+gate	30	0.02000000
+gated	30	0.02000000
+gates	13	0.00866667
+gating	15	0.01000000
+gaussian	47	0.03133333
+gave	10	0.00666667
+gemini	9	0.00600000
+gemma	15	0.01000000
+gender	9	0.00600000
+gene	17	0.01133333
+gene expression	8	0.00533333
+general	94	0.06266667
+general purpose	27	0.01800000
+generality	8	0.00533333
+generalizability	6	0.00400000
+generalizable	10	0.00666667
+generalization	53	0.03533333
+generalize	22	0.01466667
+generalize across	6	0.00400000
+generalized	16	0.01066667
+generalizes	20	0.01333333
+generally	34	0.02266667
+generate	83	0.05533333
+generated	133	0.08866667
+generated samples	9	0.00600000
+generates	40	0.02666667
+generating	60	0.04000000
+generation	216	0.14400000
+generation quality	10	0.00666667
+generation rag	6	0.00400000
+generation via	10	0.00666667
+generations	9	0.00600000
+generative	120	0.08000000
+generative framework	7	0.00466667
+generative model	13	0.00866667
+generative modeling	7	0.00466667
+generative models	27	0.01800000
+generative recommendation	7	0.00466667
+generator	40	0.02666667
+generators	30	0.02000000
+generic	14	0.00933333
+genes	6	0.00400000
+genetic	10	0.00666667
+genuine	10	0.00666667
+geographic	6	0.00400000
+geometric	70	0.04666667
+geometrically	9	0.00600000
+geometries	7	0.00466667
+geometry	129	0.08600000
+german	7	0.00466667
+github	158	0.10533333
+github com	134	0.08933333
+give	35	0.02333333
+given	60	0.04000000
+gives	39	0.02600000
+giving	15	0.01000000
+global	125	0.08333333
+global model	6	0.00400000
+globally	14	0.00933333
+goal	34	0.02266667
+goals	25	0.01666667
+gold	15	0.01000000
+good	22	0.01466667
+governance	14	0.00933333
+governed	15	0.01000000
+governing	13	0.00866667
+governs	9	0.00600000
+gpt	38	0.02533333
+gpt oss	7	0.00466667
+gpu	32	0.02133333
+gpu memory	7	0.00466667
+gpus	10	0.00666667
+grade	13	0.00866667
+graded	14	0.00933333
+grades	6	0.00400000
+gradient	107	0.07133333
+gradient alignment	6	0.00400000
+gradient based	12	0.00800000
+gradient boosting	7	0.00466667
+gradient descent	7	0.00466667
+gradients	36	0.02400000
+grading	9	0.00600000
+gradual	6	0.00400000
+grained	72	0.04800000
+gram	6	0.00400000
+grammar	6	0.00400000
+granularity	13	0.00866667
+graph	110	0.07333333
+graph based	15	0.01000000
+graphs	46	0.03066667
+greater	35	0.02333333
+greedy	8	0.00533333
+grid	27	0.01800000
+grids	9	0.00600000
+ground	66	0.04400000
+ground truth	46	0.03066667
+grounded	93	0.06200000
+grounding	47	0.03133333
+grounds	12	0.00800000
+group	84	0.05600000
+group level	7	0.00466667
+group relative	22	0.01466667
+group relative policy	19	0.01266667
+grouped	10	0.00666667
+grouping	6	0.00400000
+groups	63	0.04200000
+grow	14	0.00933333
+growing	34	0.02266667
+grows	24	0.01600000
+growth	20	0.01333333
+grpo	23	0.01533333
+guarantee	23	0.01533333
+guarantees	44	0.02933333
+guardrails	6	0.00400000
+guidance	58	0.03866667
+guide	74	0.04933333
+guided	136	0.09066667
+guidelines	6	0.00400000
+guides	9	0.00600000
+guiding	15	0.01000000
+hacking	8	0.00533333
+half	28	0.01866667
+hallucination	11	0.00733333
+hallucinations	11	0.00733333
+hamiltonian	6	0.00400000
+hand	35	0.02333333
+handle	15	0.01000000
+handling	8	0.00533333
+hard	55	0.03666667
+harder	8	0.00533333
+hardware	26	0.01733333
+harm	16	0.01066667
+harmful	30	0.02000000
+harness	17	0.01133333
+harnesses	11	0.00733333
+having	9	0.00600000
+hazard	6	0.00400000
+head	53	0.03533333
+heads	20	0.01333333
+health	30	0.02000000
+health records	6	0.00400000
+healthcare	11	0.00733333
+healthy	6	0.00400000
+heart	9	0.00600000
+heavily	16	0.01066667
+heavy	10	0.00666667
+held	98	0.06533333
+held out	88	0.05866667
+held out evaluation	6	0.00400000
+held out test	6	0.00400000
+help	29	0.01933333
+helping	6	0.00400000
+helps	23	0.01533333
+here	62	0.04133333
+hessian	7	0.00466667
+heterogeneity	23	0.01533333
+heterogeneous	101	0.06733333
+heuristic	12	0.00800000
+heuristics	8	0.00533333
+hidden	61	0.04066667
+hidden state	20	0.01333333
+hidden states	11	0.00733333
+hierarchical	64	0.04266667
+hierarchies	7	0.00466667
+hierarchy	27	0.01800000
+high	262	0.17466667
+high dimensional	39	0.02600000
+high fidelity	7	0.00466667
+high frequency	9	0.00600000
+high level	21	0.01400000
+high probability	6	0.00400000
+high quality	26	0.01733333
+high resolution	7	0.00466667
+high risk	10	0.00666667
+high stakes	9	0.00600000
+higher	119	0.07933333
+higher mean	7	0.00466667
+higher order	8	0.00533333
+highest	70	0.04666667
+highest accuracy	7	0.00466667
+highest mean	15	0.01000000
+highlight	33	0.02200000
+highlighting	33	0.02200000
+highlights	10	0.00666667
+highly	38	0.02533333
+hinder	8	0.00533333
+hinders	6	0.00400000
+historical	61	0.04066667
+historically	6	0.00400000
+histories	29	0.01933333
+history	57	0.03800000
+hoc	34	0.02266667
+hold	30	0.02000000
+holding	13	0.00866667
+holds	30	0.02000000
+holistic	8	0.00533333
+holm	7	0.00466667
+home	8	0.00533333
+hop	6	0.00400000
+hope	7	0.00466667
+horizon	49	0.03266667
+horizons	18	0.01200000
+hospital	8	0.00533333
+host	6	0.00400000
+hours	16	0.01066667
+household	6	0.00400000
+however	314	0.20933333
+however existing	49	0.03266667
+however existing methods	11	0.00733333
+however most	9	0.00600000
+however most existing	7	0.00466667
+https	161	0.10733333
+https github	131	0.08733333
+https github com	131	0.08733333
+huggingface	6	0.00400000
+human	222	0.14800000
+human feedback	8	0.00533333
+human interpretable	9	0.00600000
+human oversight	6	0.00400000
+human preferences	13	0.00866667
+human understandable	9	0.00600000
+humans	25	0.01666667
+hundreds	11	0.00733333
+hybrid	34	0.02266667
+hyperparameter	7	0.00466667
+hyperparameters	9	0.00600000
+hypotheses	22	0.01466667
+hypothesis	33	0.02200000
+idea	13	0.00866667
+ideal	9	0.00600000
+idealized	7	0.00466667
+ideas	6	0.00400000
+identical	33	0.02200000
+identifiability	10	0.00666667
+identifiable	13	0.00866667
+identification	33	0.02200000
+identified	35	0.02333333
+identifiers	11	0.00733333
+identifies	52	0.03466667
+identify	135	0.09000000
+identifying	47	0.03133333
+identities	10	0.00666667
+identity	42	0.02800000
+ids	6	0.00400000
+ieee	6	0.00400000
+ignore	12	0.00800000
+ignores	6	0.00400000
+ignoring	6	0.00400000
+iid	6	0.00400000
+iii	24	0.01600000
+ill	6	0.00400000
+illustrate	19	0.01266667
+illustrates	7	0.00466667
+illustrative	6	0.00400000
+image	187	0.12466667
+image based	7	0.00466667
+image classification	7	0.00466667
+image generation	11	0.00733333
+image level	6	0.00400000
+image text	16	0.01066667
+imagenet	24	0.01600000
+imagery	17	0.01133333
+images	104	0.06933333
+imaging	30	0.02000000
+imbalance	15	0.01000000
+imbalanced	6	0.00400000
+imitation	9	0.00600000
+immediate	8	0.00533333
+impact	19	0.01266667
+imperfect	11	0.00733333
+implement	10	0.00666667
+implementation	34	0.02266667
+implementations	14	0.00933333
+implemented	13	0.00866667
+implications	19	0.01266667
+implicit	47	0.03133333
+implicitly	19	0.01266667
+implies	6	0.00400000
+imply	17	0.01133333
+importance	44	0.02933333
+important	47	0.03133333
+importantly	13	0.00866667
+impose	9	0.00600000
+imposed	8	0.00533333
+imposes	6	0.00400000
+improve	121	0.08066667
+improved	74	0.04933333
+improvement	59	0.03933333
+improvement over	7	0.00466667
+improvements	56	0.03733333
+improvements across	6	0.00400000
+improvements over	6	0.00400000
+improves	262	0.17466667
+improves accuracy	6	0.00400000
+improves over	18	0.01200000
+improves performance	6	0.00400000
+improves robustness	6	0.00400000
+improving	89	0.05933333
+imputation	7	0.00466667
+inaccurate	7	0.00466667
+incident	9	0.00600000
+include	23	0.01533333
+included	16	0.01066667
+includes	14	0.00933333
+including	145	0.09666667
+inclusion	6	0.00400000
+incomplete	19	0.01266667
+inconsistency	6	0.00400000
+inconsistent	12	0.00800000
+incorporate	13	0.00866667
+incorporated	8	0.00533333
+incorporates	18	0.01200000
+incorporating	14	0.00933333
+incorrect	18	0.01200000
+incorrectly	6	0.00400000
+increase	36	0.02400000
+increased	18	0.01200000
+increases	62	0.04133333
+increasing	41	0.02733333
+increasingly	121	0.08066667
+increasingly deployed	6	0.00400000
+increasingly used	16	0.01066667
+incremental	18	0.01200000
+incur	10	0.00666667
+incurs	16	0.01066667
+independence	12	0.00800000
+independent	110	0.07333333
+independently	59	0.03933333
+independently trained	9	0.00600000
+index	24	0.01600000
+indexed	6	0.00400000
+indicate	28	0.01866667
+indicates	9	0.00600000
+indicating	26	0.01733333
+indicators	18	0.01200000
+indices	10	0.00666667
+indirect	7	0.00466667
+indistinguishable	8	0.00533333
+individual	103	0.06866667
+individualized	7	0.00466667
+individually	6	0.00400000
+individuals	17	0.01133333
+indoor	7	0.00466667
+induce	21	0.01400000
+induced	43	0.02866667
+induces	16	0.01066667
+inductive	14	0.00933333
+inductive bias	6	0.00400000
+industrial	18	0.01200000
+industry	7	0.00466667
+inefficient	6	0.00400000
+inertial	7	0.00466667
+infeasible	7	0.00466667
+infer	21	0.01400000
+inference	228	0.15200000
+inference cost	11	0.00733333
+inference latency	6	0.00400000
+inference time	47	0.03133333
+inferred	19	0.01266667
+infers	6	0.00400000
+influence	46	0.03066667
+influences	7	0.00466667
+infonce	6	0.00400000
+inform	15	0.01000000
+information	262	0.17466667
+information about	11	0.00733333
+information retrieval	6	0.00400000
+information theoretic	6	0.00400000
+information while	8	0.00533333
+informative	40	0.02666667
+informed	43	0.02866667
+infrastructure	24	0.01600000
+ing	6	0.00400000
+inherent	20	0.01333333
+inherently	16	0.01066667
+inherit	8	0.00533333
+initial	52	0.03466667
+initialization	25	0.01666667
+initialized	10	0.00666667
+injected	9	0.00600000
+injection	17	0.01133333
+injects	10	0.00666667
+inner	8	0.00533333
+innovation	11	0.00733333
+input	130	0.08666667
+inputs	78	0.05200000
+inside	19	0.01266667
+insight	33	0.02200000
+insight into	11	0.00733333
+insights	26	0.01733333
+inspect	14	0.00933333
+inspectable	11	0.00733333
+inspection	18	0.01200000
+inspired	27	0.01800000
+instability	8	0.00533333
+instance	30	0.02000000
+instance level	7	0.00466667
+instances	24	0.01600000
+instantiate	18	0.01200000
+instantiated	7	0.00466667
+instead	81	0.05400000
+institutional	13	0.00866667
+institutions	10	0.00666667
+instruct	14	0.00933333
+instruction	30	0.02000000
+instruction following	6	0.00400000
+instruction tuned	7	0.00466667
+instructions	13	0.00866667
+instrument	9	0.00600000
+instruments	13	0.00866667
+insufficient	29	0.01933333
+insufficiently	8	0.00533333
+intact	7	0.00466667
+integer	7	0.00466667
+integral	8	0.00533333
+integrate	16	0.01066667
+integrated	38	0.02533333
+integrated into	8	0.00533333
+integrates	49	0.03266667
+integrating	31	0.02066667
+integration	35	0.02333333
+integrity	6	0.00400000
+intelligence	48	0.03200000
+intelligent	16	0.01066667
+intended	28	0.01866667
+intensity	10	0.00666667
+intensive	11	0.00733333
+intent	38	0.02533333
+intention	6	0.00400000
+inter	34	0.02266667
+interact	11	0.00733333
+interacting	11	0.00733333
+interaction	105	0.07000000
+interaction between	10	0.00666667
+interaction histories	8	0.00533333
+interactions	67	0.04466667
+interactions across	6	0.00400000
+interactive	24	0.01600000
+interest	19	0.01266667
+interface	59	0.03933333
+interfaces	30	0.02000000
+interference	9	0.00600000
+interleaved	8	0.00533333
+intermediate	59	0.03933333
+intermediate representations	7	0.00466667
+internal	78	0.05200000
+internal representations	19	0.01266667
+international	7	0.00466667
+internet	6	0.00400000
+interpolation	12	0.00800000
+interpret	106	0.07066667
+interpretability	124	0.08266667
+interpretability methods	8	0.00533333
+interpretable	243	0.16200000
+interpretable features	7	0.00466667
+interpretable framework	6	0.00400000
+interpretable model	6	0.00400000
+interpretable representations	7	0.00466667
+interpretation	151	0.10066667
+interpretations	26	0.01733333
+interpreted	47	0.03133333
+interpreter	8	0.00533333
+interpreting	69	0.04600000
+interpretive	9	0.00600000
+interprets	18	0.01200000
+interval	28	0.01866667
+intervals	27	0.01800000
+intervening	6	0.00400000
+intervention	51	0.03400000
+interventional	8	0.00533333
+interventions	59	0.03933333
+into	456	0.30400000
+into compact	10	0.00666667
+into interpretable	7	0.00466667
+into one	8	0.00533333
+into structured	6	0.00400000
+into three	8	0.00533333
+into two	7	0.00466667
+intra	23	0.01533333
+intrinsic	18	0.01200000
+introduce	447	0.29800000
+introduce textbf	7	0.00466667
+introduce two	9	0.00600000
+introduced	24	0.01600000
+introduces	65	0.04333333
+introducing	23	0.01533333
+intuitive	8	0.00533333
+invariance	12	0.00800000
+invariant	38	0.02533333
+invasive	8	0.00533333
+inverse	30	0.02000000
+investigate	72	0.04800000
+investigate whether	9	0.00600000
+investigating	9	0.00600000
+involve	10	0.00666667
+involvement	6	0.00400000
+involves	14	0.00933333
+involving	14	0.00933333
+irregular	7	0.00466667
+irrelevant	8	0.00533333
+isolate	16	0.01066667
+isolated	23	0.01533333
+isolates	7	0.00466667
+isolation	8	0.00533333
+isotropic	10	0.00666667
+issue	20	0.01333333
+issues	23	0.01533333
+item	30	0.02000000
+items	31	0.02066667
+iteration	9	0.00600000
+iterative	33	0.02200000
+iteratively	9	0.00600000
+itself	30	0.02000000
+jacobian	9	0.00600000
+jepa	15	0.01000000
+jev	6	0.00400000
+job	8	0.00533333
+joint	95	0.06333333
+jointly	102	0.06800000
+jointly optimizes	9	0.00600000
+judge	35	0.02333333
+judged	14	0.00933333
+judgement	7	0.00466667
+judgements	6	0.00400000
+judges	20	0.01333333
+judgment	21	0.01400000
+judgments	29	0.01933333
+just	22	0.01466667
+justified	6	0.00400000
+justify	8	0.00533333
+keep	25	0.01666667
+keeping	39	0.02600000
+keeps	36	0.02400000
+kept	6	0.00400000
+kernel	37	0.02466667
+kernels	10	0.00666667
+key	97	0.06466667
+key challenge	7	0.00466667
+key insight	6	0.00400000
+key value	8	0.00533333
+keys	10	0.00666667
+keyword	6	0.00400000
+keywords	7	0.00466667
+kind	10	0.00666667
+know	13	0.00866667
+knowing	9	0.00600000
+knowledge	160	0.10666667
+knowledge distillation	9	0.00600000
+knowledge graph	19	0.01266667
+knowledge graphs	6	0.00400000
+knowledge guided	7	0.00466667
+knowledge transfer	8	0.00533333
+known	75	0.05000000
+kullback	11	0.00733333
+kullback leibler	11	0.00733333
+lab	8	0.00533333
+label	80	0.05333333
+label free	8	0.00533333
+labeled	36	0.02400000
+labeled data	10	0.00666667
+labeling	9	0.00600000
+labelled	7	0.00466667
+labels	111	0.07400000
+labor	8	0.00533333
+laboratory	9	0.00600000
+lack	65	0.04333333
+lacks	10	0.00666667
+lag	6	0.00400000
+land	8	0.00533333
+language	442	0.29466667
+language action	10	0.00666667
+language action vla	10	0.00666667
+language model	117	0.07800000
+language model llm	35	0.02333333
+language modeling	12	0.00800000
+language models	247	0.16466667
+language models large	8	0.00533333
+language models llms	80	0.05333333
+language models mllms	10	0.00666667
+language models vlms	23	0.01533333
+language processing	10	0.00666667
+languages	33	0.02200000
+large	326	0.21733333
+large language	174	0.11600000
+large language model	50	0.03333333
+large language models	129	0.08600000
+large scale	65	0.04333333
+large vision	10	0.00666667
+large vision language	10	0.00666667
+largely	89	0.05933333
+larger	55	0.03666667
+largest	38	0.02533333
+largest gains	6	0.00400000
+last	8	0.00533333
+late	12	0.00800000
+latency	50	0.03333333
+latent	150	0.10000000
+latent diffusion	8	0.00533333
+latent representation	7	0.00466667
+latent representations	8	0.00533333
+latent space	34	0.02266667
+latent spaces	7	0.00466667
+latents	16	0.01066667
+later	38	0.02533333
+latter	13	0.00866667
+lattice	6	0.00400000
+law	24	0.01600000
+laws	15	0.01000000
+layer	87	0.05800000
+layer wise	8	0.00533333
+layers	53	0.03533333
+layout	14	0.00933333
+layouts	17	0.01133333
+lead	43	0.02866667
+leading	47	0.03133333
+leads	28	0.01866667
+leakage	17	0.01133333
+lean	10	0.00666667
+learn	109	0.07266667
+learnable	18	0.01200000
+learned	186	0.12400000
+learned latent	7	0.00466667
+learned representations	9	0.00600000
+learner	11	0.00733333
+learners	9	0.00600000
+learning	463	0.30866667
+learning based	12	0.00800000
+learning framework	30	0.02000000
+learning methods	9	0.00600000
+learning models	21	0.01400000
+learning objective	6	0.00400000
+learning tasks	6	0.00400000
+learning via	7	0.00466667
+learns	102	0.06800000
+least	39	0.02600000
+least one	7	0.00466667
+least squares	8	0.00533333
+leave	45	0.03000000
+leave one	14	0.00933333
+leaves	38	0.02533333
+leaving	57	0.03800000
+led	7	0.00466667
+left	17	0.01133333
+legal	14	0.00933333
+leibler	11	0.00733333
+length	57	0.03800000
+lengths	6	0.00400000
+lens	21	0.01400000
+lesion	7	0.00466667
+less	87	0.05800000
+let	11	0.00733333
+lets	16	0.01066667
+level	354	0.23600000
+level alignment	10	0.00666667
+level analysis	9	0.00600000
+level representations	6	0.00400000
+level semantic	7	0.00466667
+level supervision	7	0.00466667
+levels	58	0.03866667
+leverage	18	0.01200000
+leverages	36	0.02400000
+leveraging	31	0.02066667
+lexical	21	0.01400000
+lexicon	8	0.00533333
+library	10	0.00666667
+license	6	0.00400000
+lie	9	0.00600000
+lies	10	0.00666667
+life	11	0.00733333
+lifetime	6	0.00400000
+lift	8	0.00533333
+lifts	7	0.00466667
+light	13	0.00866667
+lightweight	75	0.05000000
+like	51	0.03400000
+likelihood	28	0.01866667
+likelihoods	7	0.00466667
+likely	15	0.01000000
+limit	30	0.02000000
+limitation	24	0.01600000
+limitations	60	0.04000000
+limited	142	0.09466667
+limiting	53	0.03533333
+limits	47	0.03133333
+line	12	0.00800000
+lineage	6	0.00400000
+linear	116	0.07733333
+linear probe	12	0.00800000
+linear probes	6	0.00400000
+linearly	25	0.01666667
+linearly decodable	7	0.00466667
+lines	8	0.00533333
+lingual	9	0.00600000
+linguistic	32	0.02133333
+link	22	0.01466667
+linked	17	0.01133333
+linking	22	0.01466667
+links	31	0.02066667
+list	14	0.00933333
+literacy	7	0.00466667
+literature	35	0.02333333
+little	46	0.03066667
+live	19	0.01266667
+llama	24	0.01600000
+llm	186	0.12400000
+llm agent	8	0.00533333
+llm agents	21	0.01400000
+llm alignment	7	0.00466667
+llm based	27	0.01800000
+llm generated	10	0.00666667
+llm guided	6	0.00400000
+llm judges	6	0.00400000
+llm training	6	0.00400000
+llms	124	0.08266667
+load	13	0.00866667
+loading	7	0.00466667
+local	201	0.13400000
+localization	28	0.01866667
+localize	7	0.00466667
+localized	31	0.02066667
+localizes	7	0.00466667
+localizing	6	0.00400000
+locally	27	0.01800000
+locate	9	0.00600000
+locates	6	0.00400000
+location	20	0.01333333
+locations	11	0.00733333
+log	48	0.03200000
+logarithmic	9	0.00600000
+logic	19	0.01266667
+logical	13	0.00866667
+logistic	14	0.00933333
+logistic regression	9	0.00600000
+logit	16	0.01066667
+logits	13	0.00866667
+logs	9	0.00600000
+long	122	0.08133333
+long context	7	0.00466667
+long horizon	24	0.01600000
+long range	9	0.00600000
+long term	17	0.01133333
+longer	22	0.01466667
+longitudinal	20	0.01333333
+look	12	0.00800000
+lookup	6	0.00400000
+loop	59	0.03933333
+loops	6	0.00400000
+lora	33	0.02200000
+lose	13	0.00866667
+loses	7	0.00466667
+loss	133	0.08866667
+loss function	8	0.00533333
+losses	34	0.02266667
+lost	16	0.01066667
+low	171	0.11400000
+low bit	6	0.00400000
+low cost	14	0.00933333
+low dimensional	14	0.00933333
+low level	13	0.00866667
+low rank	33	0.02200000
+low rank adaptation	15	0.01000000
+low resource	9	0.00600000
+lower	119	0.07933333
+lower bound	14	0.00933333
+lower bounds	7	0.00466667
+lowers	33	0.02200000
+lowest	22	0.01466667
+lvlms	7	0.00466667
+machine	107	0.07133333
+machine learning	78	0.05200000
+machine learning models	18	0.01200000
+machines	7	0.00466667
+macro	35	0.02333333
+made	27	0.01800000
+mae	18	0.01200000
+magnetic	10	0.00666667
+magnetic resonance	9	0.00600000
+magnetic resonance imaging	7	0.00466667
+magnitude	41	0.02733333
+main	35	0.02333333
+mainly	27	0.01800000
+maintain	16	0.01066667
+maintained	8	0.00533333
+maintaining	54	0.03600000
+maintaining competitive	8	0.00533333
+maintains	14	0.00933333
+maintenance	8	0.00533333
+major	23	0.01533333
+majority	18	0.01200000
+make	92	0.06133333
+make decisions	6	0.00400000
+makes	79	0.05266667
+making	129	0.08600000
+malicious	8	0.00533333
+management	31	0.02066667
+managing	6	0.00400000
+mandarin	7	0.00466667
+manifold	20	0.01333333
+manipulation	28	0.01866667
+manipulation tasks	6	0.00400000
+manner	12	0.00800000
+manual	34	0.02266667
+manually	16	0.01066667
+manufacturing	6	0.00400000
+many	97	0.06466667
+map	58	0.03866667
+mapped	12	0.00800000
+mapping	28	0.01866667
+mappings	7	0.00466667
+maps	67	0.04466667
+margin	32	0.02133333
+marginal	25	0.01666667
+marginals	9	0.00600000
+margins	13	0.00866667
+marker	7	0.00466667
+markers	11	0.00733333
+market	14	0.00933333
+markov	16	0.01066667
+mask	27	0.01800000
+masked	35	0.02333333
+masked language	6	0.00400000
+masked language modeling	6	0.00400000
+masking	18	0.01200000
+masks	20	0.01333333
+mass	26	0.01733333
+massive	8	0.00533333
+match	38	0.02533333
+matched	134	0.08933333
+matched training	7	0.00466667
+matches	47	0.03133333
+matching	103	0.06866667
+material	20	0.01333333
+materials	17	0.01133333
+math	8	0.00533333
+mathcal	10	0.00666667
+mathematical	31	0.02066667
+mathematical reasoning	6	0.00400000
+mathematics	9	0.00600000
+mathrm	14	0.00933333
+matrices	12	0.00800000
+matrix	44	0.02933333
+matter	22	0.01466667
+matters	26	0.01733333
+matters most	6	0.00400000
+max	8	0.00533333
+maximizing	7	0.00466667
+maximum	20	0.01333333
+mean	181	0.12066667
+mean absolute	11	0.00733333
+mean absolute error	7	0.00466667
+mean accuracy	6	0.00400000
+mean square	8	0.00533333
+mean square error	6	0.00400000
+mean squared	11	0.00733333
+mean squared error	9	0.00600000
+meaning	24	0.01600000
+meaningful	39	0.02600000
+means	30	0.02000000
+meanwhile	13	0.00866667
+measurable	17	0.01133333
+measure	57	0.03800000
+measured	59	0.03933333
+measurement	37	0.02466667
+measurements	63	0.04200000
+measures	69	0.04600000
+measuring	32	0.02133333
+mechanical	8	0.00533333
+mechanics	9	0.00600000
+mechanism	106	0.07066667
+mechanisms	68	0.04533333
+mechanisms underlying	6	0.00400000
+mechanistic	29	0.01933333
+mechanistic interpretability	18	0.01200000
+media	8	0.00533333
+median	43	0.02866667
+mediated	8	0.00533333
+medical	44	0.02933333
+medical image	6	0.00400000
+medical imaging	10	0.00666667
+medicine	13	0.00866667
+medium	7	0.00466667
+meet	13	0.00866667
+meeting	7	0.00466667
+meets	6	0.00400000
+member	7	0.00466667
+membership	9	0.00600000
+memorization	6	0.00400000
+memory	84	0.05600000
+mental	13	0.00866667
+merely	19	0.01266667
+merged	7	0.00466667
+merging	12	0.00800000
+mesh	6	0.00400000
+message	13	0.00866667
+message passing	8	0.00533333
+messages	10	0.00666667
+met	6	0.00400000
+meta	12	0.00800000
+metadata	14	0.00933333
+method	204	0.13600000
+method improves	8	0.00533333
+methodological	9	0.00600000
+methodology	15	0.01000000
+methods	365	0.24333333
+methods across	7	0.00466667
+methods mainly	6	0.00400000
+methods often	20	0.01333333
+methods primarily	13	0.00866667
+methods rely	6	0.00400000
+methods remain	7	0.00466667
+methods typically	16	0.01066667
+methods under	7	0.00466667
+methods while	9	0.00600000
+metric	59	0.03933333
+metrics	78	0.05200000
+micro	8	0.00533333
+microscopy	8	0.00533333
+mid	11	0.00733333
+middle	11	0.00733333
+million	24	0.01600000
+mimic	16	0.01066667
+min	7	0.00466667
+mind	7	0.00466667
+minimal	31	0.02066667
+minimax	11	0.00733333
+minimization	6	0.00400000
+minimize	6	0.00400000
+minimizing	11	0.00733333
+minimum	19	0.01266667
+mining	9	0.00600000
+minus	6	0.00400000
+minutes	8	0.00533333
+miou	7	0.00466667
+mirror	7	0.00466667
+misaligned	13	0.00866667
+misalignment	20	0.01333333
+miscalibrated	6	0.00400000
+misleading	11	0.00733333
+mismatch	64	0.04266667
+mismatch between	16	0.01066667
+mismatched	6	0.00400000
+mismatches	6	0.00400000
+miss	11	0.00733333
+missed	6	0.00400000
+misses	7	0.00466667
+missing	44	0.02933333
+missingness	7	0.00466667
+mitigate	20	0.01333333
+mitigates	16	0.01066667
+mitigating	17	0.01133333
+mitigation	10	0.00666667
+mix	8	0.00533333
+mixed	24	0.01600000
+mixing	15	0.01000000
+mixture	43	0.02866667
+mixtures	12	0.00800000
+mllms	12	0.00800000
+mlp	12	0.00800000
+mlps	8	0.00533333
+mnist	12	0.00800000
+mobile	11	0.00733333
+modal	56	0.03733333
+modal alignment	14	0.00933333
+modalities	49	0.03266667
+modality	49	0.03266667
+modality specific	14	0.00933333
+mode	37	0.02466667
+model	837	0.55800000
+model achieves	13	0.00866667
+model agnostic	20	0.01333333
+model agnostic framework	7	0.00466667
+model architecture	8	0.00533333
+model based	16	0.01066667
+model behavior	12	0.00800000
+model families	18	0.01200000
+model free	7	0.00466667
+model learns	10	0.00666667
+model llm	35	0.02333333
+model llm agents	7	0.00466667
+model must	6	0.00400000
+model parameters	15	0.01000000
+model performance	12	0.00800000
+model predictions	11	0.00733333
+model reaches	8	0.00533333
+model responses	6	0.00400000
+model scales	11	0.00733333
+model scores	8	0.00533333
+model specific	7	0.00466667
+model trained	13	0.00866667
+model training	18	0.01200000
+model weights	7	0.00466667
+model without	7	0.00466667
+modeled	6	0.00400000
+modeling	124	0.08266667
+modelling	14	0.00933333
+models	812	0.54133333
+models achieve	6	0.00400000
+models across	13	0.00866667
+models fail	9	0.00600000
+models however	9	0.00600000
+models increasingly	7	0.00466667
+models large	10	0.00666667
+models learn	6	0.00400000
+models llms	80	0.05333333
+models mllms	10	0.00666667
+models must	8	0.00533333
+models offer	8	0.00533333
+models often	7	0.00466667
+models remain	6	0.00400000
+models show	11	0.00733333
+models trained	20	0.01333333
+models under	7	0.00466667
+models using	7	0.00466667
+models via	11	0.00733333
+models vlms	23	0.01533333
+models while	11	0.00733333
+models without	8	0.00533333
+moderate	13	0.00866667
+modern	28	0.01866667
+modes	31	0.02066667
+modest	9	0.00600000
+modification	10	0.00666667
+modifications	7	0.00466667
+modified	8	0.00533333
+modify	6	0.00400000
+modular	16	0.01066667
+modulation	6	0.00400000
+module	37	0.02466667
+modules	16	0.01066667
+moe	17	0.01133333
+moe models	8	0.00533333
+molecular	23	0.01533333
+molecules	6	0.00400000
+moment	8	0.00533333
+moments	6	0.00400000
+monitor	10	0.00666667
+monitoring	36	0.02400000
+monotone	9	0.00600000
+monotonic	12	0.00800000
+monte	10	0.00666667
+monte carlo	10	0.00666667
+month	7	0.00466667
+months	7	0.00466667
+moral	7	0.00466667
+more	294	0.19600000
+more accurate	15	0.01000000
+more accurately	7	0.00466667
+more broadly	6	0.00400000
+more closely	7	0.00466667
+more complex	6	0.00400000
+more effective	8	0.00533333
+more interpretable	12	0.00800000
+more often	8	0.00533333
+more reliable	9	0.00600000
+moreover	51	0.03400000
+morphological	7	0.00466667
+morphology	12	0.00800000
+mortality	6	0.00400000
+most	203	0.13533333
+most existing	15	0.01000000
+most strongly	6	0.00400000
+mostly	20	0.01333333
+motion	46	0.03066667
+motivate	20	0.01333333
+motivated	44	0.02933333
+motivates	23	0.01533333
+motivating	15	0.01000000
+motor	8	0.00533333
+move	21	0.01400000
+moved	6	0.00400000
+movement	12	0.00800000
+moves	18	0.01200000
+moving	24	0.01600000
+mri	14	0.00933333
+mse	8	0.00533333
+much	55	0.03666667
+multi	243	0.16200000
+multi agent	24	0.01600000
+multi level	6	0.00400000
+multi modal	9	0.00600000
+multi objective	15	0.01000000
+multi scale	15	0.01000000
+multi stage	10	0.00666667
+multi step	18	0.01200000
+multi task	10	0.00666667
+multi turn	6	0.00400000
+multi view	12	0.00800000
+multilayer	11	0.00733333
+multilingual	28	0.01866667
+multimodal	125	0.08333333
+multimodal alignment	7	0.00466667
+multimodal large	12	0.00800000
+multimodal large language	12	0.00800000
+multimodal models	10	0.00666667
+multipath	6	0.00400000
+multiple	163	0.10866667
+multiple choice	11	0.00733333
+multiplicative	7	0.00466667
+multiscale	10	0.00666667
+multivariate	10	0.00666667
+music	7	0.00466667
+musical	6	0.00400000
+must	114	0.07600000
+mutual	14	0.00933333
+mutual information	9	0.00600000
+naive	12	0.00800000
+name	9	0.00600000
+named	11	0.00733333
+namely	10	0.00666667
+names	12	0.00800000
+narrative	9	0.00600000
+narratives	7	0.00466667
+narrow	15	0.01000000
+national	9	0.00600000
+native	44	0.02933333
+nats	8	0.00533333
+natural	103	0.06866667
+natural language	51	0.03400000
+natural language processing	9	0.00600000
+naturally	29	0.01933333
+nature	17	0.01133333
+navigate	6	0.00400000
+navigation	18	0.01200000
+ndcg	9	0.00600000
+near	62	0.04133333
+near chance	6	0.00400000
+near optimal	6	0.00400000
+near zero	6	0.00400000
+nearby	8	0.00533333
+nearest	20	0.01333333
+nearest neighbor	7	0.00466667
+nearly	42	0.02800000
+nearly all	6	0.00400000
+necessarily	27	0.01800000
+necessarily imply	6	0.00400000
+necessary	27	0.01800000
+need	93	0.06200000
+needed	37	0.02466667
+needs	41	0.02733333
+negative	51	0.03400000
+negatives	9	0.00600000
+neglect	7	0.00466667
+negligible	11	0.00733333
+neighbor	10	0.00666667
+neighborhood	14	0.00933333
+neighborhoods	6	0.00400000
+neighboring	9	0.00600000
+neither	36	0.02400000
+nested	11	0.00733333
+net	22	0.01466667
+network	125	0.08333333
+networks	79	0.05266667
+neural	101	0.06733333
+neural activity	7	0.00466667
+neural network	8	0.00533333
+neural networks	15	0.01000000
+neural representations	6	0.00400000
+neuro	7	0.00466667
+neuron	10	0.00666667
+neurons	18	0.01200000
+neuroscience	7	0.00466667
+neutral	10	0.00666667
+never	37	0.02466667
+never seen	7	0.00466667
+new	134	0.08933333
+newly	10	0.00666667
+news	8	0.00533333
+next	58	0.03866667
+nine	46	0.03066667
+nlp	8	0.00533333
+node	36	0.02400000
+nodes	19	0.01266667
+noise	91	0.06066667
+noisy	37	0.02466667
+nominal	18	0.01200000
+non	152	0.10133333
+none	12	0.00800000
+nonlinear	31	0.02066667
+nor	24	0.01600000
+norm	24	0.01600000
+normal	25	0.01666667
+normalised	7	0.00466667
+normalization	25	0.01666667
+normalized	47	0.03133333
+normative	7	0.00466667
+norms	8	0.00533333
+notably	15	0.01000000
+note	8	0.00533333
+nothing	9	0.00600000
+notion	9	0.00600000
+notions	6	0.00400000
+novel	77	0.05133333
+novel framework	12	0.00800000
+novelty	8	0.00533333
+now	11	0.00733333
+nuisance	7	0.00466667
+null	13	0.00866667
+number	74	0.04933333
+numbers	8	0.00533333
+numerical	47	0.03133333
+object	39	0.02600000
+objective	167	0.11133333
+objectives	90	0.06000000
+objects	32	0.02133333
+obligations	7	0.00466667
+obscure	11	0.00733333
+obscures	6	0.00400000
+observability	10	0.00666667
+observable	17	0.01133333
+observation	65	0.04333333
+observational	12	0.00800000
+observations	108	0.07200000
+observations into	7	0.00466667
+observe	26	0.01733333
+observed	104	0.06933333
+observing	12	0.00800000
+obtain	27	0.01800000
+obtained	20	0.01333333
+obtaining	6	0.00400000
+obtains	9	0.00600000
+occlusion	6	0.00400000
+occur	12	0.00800000
+occurrence	8	0.00533333
+occurring	6	0.00400000
+occurs	9	0.00600000
+ode	7	0.00466667
+off	54	0.03600000
+off between	8	0.00533333
+offer	58	0.03866667
+offering	23	0.01533333
+offers	71	0.04733333
+official	11	0.00733333
+offline	44	0.02933333
+offs	21	0.01400000
+offset	6	0.00400000
+often	279	0.18600000
+often fail	9	0.00600000
+often overlook	7	0.00466667
+often rely	12	0.00800000
+often require	9	0.00600000
+often struggle	7	0.00466667
+older	6	0.00400000
+omitted	9	0.00600000
+omni	6	0.00400000
+once	60	0.04000000
+one	323	0.21533333
+one another	10	0.00666667
+one shot	6	0.00400000
+one step	10	0.00666667
+ones	34	0.02266667
+ongoing	10	0.00666667
+online	71	0.04733333
+only	432	0.28800000
+only baseline	7	0.00466667
+only one	7	0.00466667
+only through	13	0.00866667
+only training	8	0.00533333
+onset	11	0.00733333
+onto	28	0.01866667
+ontology	13	0.00866667
+ood	12	0.00800000
+opaque	12	0.00800000
+open	140	0.09333333
+open ended	13	0.00866667
+open source	20	0.01333333
+open vocabulary	6	0.00400000
+open weight	7	0.00466667
+open world	9	0.00600000
+opening	9	0.00600000
+operate	18	0.01200000
+operates	15	0.01000000
+operating	32	0.02133333
+operation	21	0.01400000
+operational	39	0.02600000
+operations	28	0.01866667
+operator	39	0.02600000
+operators	22	0.01466667
+opportunities	14	0.00933333
+opportunity	11	0.00733333
+opposing	6	0.00400000
+opposite	12	0.00800000
+optical	10	0.00666667
+optima	6	0.00400000
+optimal	63	0.04200000
+optimal transport	11	0.00733333
+optimality	6	0.00400000
+optimization	168	0.11200000
+optimization dpo	6	0.00400000
+optimization framework	9	0.00600000
+optimization grpo	14	0.00933333
+optimization problem	11	0.00733333
+optimize	29	0.01933333
+optimized	29	0.01933333
+optimizer	11	0.00733333
+optimizers	8	0.00533333
+optimizes	33	0.02200000
+optimizing	19	0.01266667
+option	10	0.00666667
+optional	8	0.00533333
+options	6	0.00400000
+opus	6	0.00400000
+oracle	26	0.01733333
+orchestration	7	0.00466667
+order	108	0.07200000
+ordered	22	0.01466667
+ordering	23	0.01533333
+orders	19	0.01266667
+ordinal	9	0.00600000
+ordinary	11	0.00733333
+organisation	6	0.00400000
+organization	31	0.02066667
+organizational	8	0.00533333
+organizations	7	0.00466667
+organize	17	0.01133333
+organized	8	0.00533333
+organizes	11	0.00733333
+organizing	6	0.00400000
+orientation	10	0.00666667
+oriented	43	0.02866667
+origin	10	0.00666667
+original	70	0.04666667
+orthogonal	31	0.02066667
+oss	7	0.00466667
+other	116	0.07733333
+others	20	0.01333333
+otherwise	12	0.00800000
+out	178	0.11866667
+out evaluation	9	0.00600000
+out test	6	0.00400000
+outcome	46	0.03066667
+outcomes	64	0.04266667
+outlier	6	0.00400000
+outperform	17	0.01133333
+outperformed	10	0.00666667
+outperforming	49	0.03266667
+outperforms	160	0.10666667
+outperforms existing	7	0.00466667
+outperforms representative	7	0.00466667
+outperforms state	13	0.00866667
+outperforms strong	9	0.00600000
+output	116	0.07733333
+outputs	80	0.05333333
+outside	18	0.01200000
+over	440	0.29333333
+over existing	8	0.00533333
+over standard	6	0.00400000
+over state	6	0.00400000
+over time	27	0.01800000
+overall	96	0.06400000
+overall performance	6	0.00400000
+overcome	13	0.00866667
+overhead	38	0.02533333
+overlap	22	0.01466667
+overlapping	15	0.01000000
+overlook	15	0.01000000
+overlooking	12	0.00800000
+oversight	10	0.00666667
+own	83	0.05533333
+pace	8	0.00533333
+package	7	0.00466667
+page	22	0.01466667
+page https	7	0.00466667
+pair	51	0.03400000
+paired	94	0.06266667
+paired data	6	0.00400000
+pairing	15	0.01000000
+pairs	114	0.07600000
+pairs across	9	0.00600000
+pairwise	42	0.02800000
+panel	9	0.00600000
+panels	8	0.00533333
+paper	167	0.11133333
+paper argues	6	0.00400000
+paper develops	7	0.00466667
+paper introduces	9	0.00600000
+paper presents	18	0.01200000
+paper proposes	15	0.01000000
+papers	10	0.00666667
+paradigm	57	0.03800000
+paradigms	18	0.01200000
+parallel	35	0.02333333
+parameter	105	0.07000000
+parameter efficient	10	0.00666667
+parameter free	8	0.00533333
+parameterization	7	0.00466667
+parameters	120	0.08000000
+parametric	15	0.01000000
+parent	11	0.00733333
+pareto	10	0.00666667
+parity	9	0.00600000
+part	34	0.02266667
+partial	46	0.03066667
+partially	27	0.01800000
+participant	18	0.01200000
+participants	33	0.02200000
+particle	7	0.00466667
+particular	36	0.02400000
+particularly	68	0.04533333
+partition	13	0.00866667
+partitioning	6	0.00400000
+partitions	14	0.00933333
+partner	6	0.00400000
+parts	12	0.00800000
+pass	64	0.04266667
+passed	6	0.00400000
+passes	18	0.01200000
+passing	16	0.01066667
+passive	9	0.00600000
+past	36	0.02400000
+patch	23	0.01533333
+patches	18	0.01200000
+patching	7	0.00466667
+path	66	0.04400000
+pathology	12	0.00800000
+paths	36	0.02400000
+pathway	26	0.01733333
+pathways	17	0.01133333
+patient	48	0.03200000
+patient level	9	0.00600000
+patient specific	8	0.00533333
+patients	32	0.02133333
+pattern	30	0.02000000
+patterns	108	0.07200000
+patterns across	6	0.00400000
+pca	7	0.00466667
+peak	18	0.01200000
+peaks	8	0.00533333
+pearson	9	0.00600000
+peer	6	0.00400000
+penalizes	6	0.00400000
+penalty	15	0.01000000
+people	22	0.01466667
+per	164	0.10933333
+per frame	6	0.00400000
+per image	6	0.00400000
+per round	6	0.00400000
+per step	7	0.00466667
+per token	9	0.00600000
+perceive	6	0.00400000
+perceived	17	0.01133333
+percent	6	0.00400000
+percentage	76	0.05066667
+percentage points	72	0.04800000
+percentage points over	6	0.00400000
+percentile	7	0.00466667
+perception	46	0.03066667
+perceptions	8	0.00533333
+perceptrons	7	0.00466667
+perceptual	9	0.00600000
+perfect	13	0.00866667
+perform	36	0.02400000
+performance	346	0.23066667
+performance across	13	0.00866667
+performance among	7	0.00466667
+performance compared	6	0.00400000
+performance degradation	8	0.00533333
+performance gains	6	0.00400000
+performance over	8	0.00533333
+performance remains	6	0.00400000
+performance under	6	0.00400000
+performance while	18	0.01200000
+performed	16	0.01066667
+performing	16	0.01066667
+performs	37	0.02466667
+period	9	0.00600000
+periodic	10	0.00666667
+permutation	19	0.01266667
+perplexity	8	0.00533333
+persist	17	0.01133333
+persistence	11	0.00733333
+persistent	37	0.02466667
+persists	13	0.00866667
+person	18	0.01200000
+persona	13	0.00866667
+personal	10	0.00666667
+personalization	12	0.00800000
+personalized	17	0.01133333
+personas	10	0.00666667
+perspective	37	0.02466667
+perspectives	12	0.00800000
+perturbation	48	0.03200000
+perturbations	44	0.02933333
+perturbed	12	0.00800000
+pervasive	7	0.00466667
+phase	35	0.02333333
+phases	8	0.00533333
+phenomenon	14	0.00933333
+phenotype	6	0.00400000
+physical	110	0.07333333
+physically	28	0.01866667
+physically interpretable	6	0.00400000
+physician	6	0.00400000
+physics	49	0.03266667
+physics based	9	0.00600000
+physics informed	12	0.00800000
+physiological	16	0.01066667
+pilot	7	0.00466667
+pipeline	78	0.05200000
+pipelines	41	0.02733333
+pitch	6	0.00400000
+pixel	29	0.01933333
+pixel level	6	0.00400000
+pixel space	7	0.00466667
+pixels	15	0.01000000
+place	22	0.01466667
+placement	9	0.00600000
+places	10	0.00666667
+plain	12	0.00800000
+plan	18	0.01200000
+plane	12	0.00800000
+planner	9	0.00600000
+planning	47	0.03133333
+plans	19	0.01266667
+plant	6	0.00400000
+planted	6	0.00400000
+plate	6	0.00400000
+platform	10	0.00666667
+platforms	17	0.01133333
+plausible	25	0.01666667
+play	14	0.00933333
+plug	13	0.00866667
+plus	23	0.01533333
+point	90	0.06000000
+point clouds	8	0.00533333
+points	144	0.09600000
+points above	8	0.00533333
+points over	8	0.00533333
+points while	8	0.00533333
+pointwise	17	0.01133333
+policies	57	0.03800000
+policy	166	0.11066667
+policy distillation	13	0.00866667
+policy learning	11	0.00733333
+policy optimization	36	0.02400000
+policy optimization grpo	14	0.00933333
+political	8	0.00533333
+polynomial	6	0.00400000
+pool	14	0.00933333
+pooled	24	0.01600000
+pooling	16	0.01066667
+poor	12	0.00800000
+poorly	30	0.02000000
+poorly understood	10	0.00666667
+popular	13	0.00866667
+population	38	0.02533333
+populations	18	0.01200000
+portfolio	10	0.00666667
+pose	24	0.01600000
+poses	17	0.01133333
+position	43	0.02866667
+positional	8	0.00533333
+positions	31	0.02066667
+positive	76	0.05066667
+positives	7	0.00466667
+possible	22	0.01466667
+post	99	0.06600000
+post hoc	30	0.02000000
+post training	30	0.02000000
+posterior	27	0.01800000
+posteriors	6	0.00400000
+potential	80	0.05333333
+potentially	24	0.01600000
+potentials	9	0.00600000
+power	41	0.02733333
+powered	7	0.00466667
+powerful	18	0.01200000
+ppg	6	0.00400000
+ppo	10	0.00666667
+practical	103	0.06866667
+practical value	6	0.00400000
+practice	53	0.03533333
+practitioners	15	0.01000000
+pre	82	0.05466667
+pre registered	11	0.00733333
+pre trained	25	0.01666667
+pre training	16	0.01066667
+preceding	9	0.00600000
+precise	23	0.01533333
+precisely	16	0.01066667
+precision	55	0.03666667
+precision recall	7	0.00466667
+predefined	19	0.01266667
+predict	67	0.04466667
+predict future	6	0.00400000
+predictability	8	0.00533333
+predictable	8	0.00533333
+predicted	71	0.04733333
+predicting	43	0.02866667
+prediction	241	0.16066667
+prediction accuracy	12	0.00800000
+prediction error	13	0.00866667
+prediction errors	9	0.00600000
+prediction tasks	6	0.00400000
+prediction while	7	0.00466667
+predictions	132	0.08800000
+predictive	114	0.07600000
+predictive accuracy	16	0.01066667
+predictive distributions	7	0.00466667
+predictive performance	24	0.01600000
+predictive uncertainty	6	0.00400000
+predictor	28	0.01866667
+predictors	16	0.01066667
+predicts	59	0.03933333
+predominantly	14	0.00933333
+predominantly rely	7	0.00466667
+preference	64	0.04266667
+preference alignment	9	0.00600000
+preference data	9	0.00600000
+preference learning	7	0.00466667
+preference optimization	20	0.01333333
+preference optimization dpo	6	0.00400000
+preferences	55	0.03666667
+preferred	13	0.00866667
+prefill	7	0.00466667
+prefix	31	0.02066667
+prefixes	6	0.00400000
+preliminary	15	0.01000000
+premise	12	0.00800000
+preparation	11	0.00733333
+prepare	6	0.00400000
+preprocessing	8	0.00533333
+prescribed	11	0.00733333
+presence	10	0.00666667
+present	180	0.12000000
+presentation	10	0.00666667
+presented	11	0.00733333
+presents	33	0.02200000
+preservation	32	0.02133333
+preserve	71	0.04733333
+preserved	21	0.01400000
+preserves	53	0.03533333
+preserving	152	0.10133333
+prespecified	9	0.00600000
+pressure	10	0.00666667
+pretrain	10	0.00666667
+pretrained	109	0.07266667
+pretrained language	8	0.00533333
+pretrained model	9	0.00600000
+pretrained models	10	0.00666667
+pretrained vision	7	0.00466667
+pretraining	59	0.03933333
+pretraining data	8	0.00533333
+prevailing	7	0.00466667
+prevalence	6	0.00400000
+prevent	15	0.01000000
+preventing	8	0.00533333
+prevents	12	0.00800000
+previous	29	0.01933333
+previous work	7	0.00466667
+previously	24	0.01600000
+price	8	0.00533333
+prices	7	0.00466667
+primarily	54	0.03600000
+primary	32	0.02133333
+primitive	9	0.00600000
+primitives	12	0.00800000
+principal	21	0.01400000
+principal component	8	0.00533333
+principle	25	0.01666667
+principled	21	0.01400000
+principles	26	0.01733333
+prior	131	0.08733333
+prior knowledge	8	0.00533333
+prior methods	7	0.00466667
+prior work	27	0.01800000
+priorities	7	0.00466667
+prioritization	6	0.00400000
+prioritize	6	0.00400000
+prioritizes	6	0.00400000
+prioritizing	6	0.00400000
+priors	32	0.02133333
+privacy	27	0.01800000
+private	26	0.01733333
+privileged	12	0.00800000
+pro	9	0.00600000
+proactive	6	0.00400000
+probabilistic	33	0.02200000
+probabilities	32	0.02133333
+probability	77	0.05133333
+probe	45	0.03000000
+probes	29	0.01933333
+probing	25	0.01666667
+problem	122	0.08133333
+problems	47	0.03133333
+procedural	7	0.00466667
+procedure	39	0.02600000
+procedures	15	0.01000000
+process	112	0.07466667
+processed	13	0.00866667
+processes	27	0.01800000
+processing	57	0.03800000
+produce	74	0.04933333
+produced	43	0.02866667
+produces	57	0.03800000
+producing	42	0.02800000
+product	32	0.02133333
+production	34	0.02266667
+products	19	0.01266667
+professional	9	0.00600000
+profile	33	0.02200000
+profiles	40	0.02666667
+profiling	6	0.00400000
+prognostic	9	0.00600000
+program	21	0.01400000
+programming	17	0.01133333
+programs	25	0.01666667
+progress	36	0.02400000
+progresses	8	0.00533333
+progression	9	0.00600000
+progressive	10	0.00666667
+progressively	26	0.01733333
+project	32	0.02133333
+project page	14	0.00933333
+project page https	7	0.00466667
+projected	12	0.00800000
+projection	34	0.02266667
+projections	20	0.01333333
+projects	9	0.00600000
+prominent	7	0.00466667
+promise	14	0.00933333
+promising	53	0.03533333
+promising approach	13	0.00866667
+promising direction	6	0.00400000
+promotes	13	0.00866667
+prompt	21	0.01400000
+prompts	12	0.00800000
+prone	6	0.00400000
+pronounced	7	0.00466667
+proof	25	0.01666667
+proofs	11	0.00733333
+propagate	15	0.01000000
+propagation	27	0.01800000
+proper	6	0.00400000
+properly	7	0.00466667
+properties	65	0.04333333
+property	39	0.02600000
+property prediction	6	0.00400000
+proportion	7	0.00466667
+proportional	8	0.00533333
+proposal	10	0.00666667
+proposals	8	0.00533333
+propose	451	0.30066667
+propose textbf	9	0.00600000
+proposed	117	0.07800000
+proposed approach	8	0.00533333
+proposed framework	21	0.01400000
+proposed method	16	0.01066667
+proposes	34	0.02266667
+proposing	7	0.00466667
+proprietary	8	0.00533333
+prospective	9	0.00600000
+protected	8	0.00533333
+protection	17	0.01133333
+protein	18	0.01200000
+protein language	6	0.00400000
+proteins	6	0.00400000
+protocol	60	0.04000000
+protocols	24	0.01600000
+prototype	23	0.01533333
+prototypes	15	0.01000000
+provable	6	0.00400000
+provably	13	0.00866667
+prove	50	0.03333333
+provenance	10	0.00666667
+provide	214	0.14266667
+provide complementary	8	0.00533333
+provide limited	7	0.00466667
+provide theoretical	6	0.00400000
+provide useful	8	0.00533333
+provided	18	0.01200000
+provider	6	0.00400000
+provides	170	0.11333333
+providing	86	0.05733333
+proving	10	0.00666667
+proxies	8	0.00533333
+proximal	11	0.00733333
+proximal policy	6	0.00400000
+proximal policy optimization	6	0.00400000
+proximity	6	0.00400000
+proxy	28	0.01866667
+pruning	18	0.01200000
+pseudo	16	0.01066667
+psnr	8	0.00533333
+public	82	0.05466667
+public datasets	8	0.00533333
+publication	6	0.00400000
+publicly	44	0.02933333
+publicly available	36	0.02400000
+published	35	0.02333333
+pure	11	0.00733333
+purely	11	0.00733333
+purpose	37	0.02466667
+purposes	6	0.00400000
+python	17	0.01133333
+quadratic	20	0.01333333
+qualified	6	0.00400000
+qualitative	25	0.01666667
+quality	177	0.11800000
+quality over	6	0.00400000
+quality while	6	0.00400000
+quantification	14	0.00933333
+quantified	6	0.00400000
+quantifies	12	0.00800000
+quantify	28	0.01866667
+quantifying	6	0.00400000
+quantile	8	0.00533333
+quantitative	38	0.02533333
+quantitatively	9	0.00600000
+quantities	18	0.01200000
+quantity	9	0.00600000
+quantization	29	0.01933333
+quantized	11	0.00733333
+quantum	12	0.00800000
+quasi	7	0.00466667
+queried	7	0.00466667
+queries	55	0.03666667
+query	65	0.04333333
+question	107	0.07133333
+question answering	27	0.01800000
+questions	71	0.04733333
+questions about	8	0.00533333
+quickly	8	0.00533333
+qwen	20	0.01333333
+qwen2	14	0.00933333
+qwen3	42	0.02800000
+rad	6	0.00400000
+radar	7	0.00466667
+radial	8	0.00533333
+radio	7	0.00466667
+radiographs	8	0.00533333
+radiology	8	0.00533333
+rag	10	0.00666667
+raise	8	0.00533333
+raised	11	0.00733333
+raises	55	0.03666667
+raising	10	0.00666667
+ran	6	0.00400000
+random	95	0.06333333
+random forest	9	0.00600000
+randomized	10	0.00666667
+randomly	11	0.00733333
+range	62	0.04133333
+ranges	11	0.00733333
+ranging	16	0.01066667
+rank	88	0.05866667
+rank adaptation	15	0.01000000
+rank adaptation lora	10	0.00666667
+ranked	18	0.01200000
+ranking	62	0.04133333
+rankings	33	0.02200000
+ranks	27	0.01800000
+rapid	15	0.01000000
+rapidly	16	0.01066667
+rare	17	0.01133333
+rarely	36	0.02400000
+rate	93	0.06200000
+rated	6	0.00400000
+rates	68	0.04533333
+rather	192	0.12800000
+rating	8	0.00533333
+ratings	14	0.00933333
+ratio	32	0.02133333
+rational	7	0.00466667
+rationale	9	0.00600000
+rationales	7	0.00466667
+ratios	15	0.01000000
+raw	53	0.03533333
+ray	13	0.00866667
+reach	30	0.02000000
+reached	15	0.01000000
+reaches	73	0.04866667
+reaching	20	0.01333333
+reaction	6	0.00400000
+read	45	0.03000000
+readable	14	0.00933333
+reader	14	0.00933333
+readers	8	0.00533333
+readily	7	0.00466667
+readiness	6	0.00400000
+reading	32	0.02133333
+readings	6	0.00400000
+readout	30	0.02000000
+reads	18	0.01200000
+ready	7	0.00466667
+real	243	0.16200000
+real data	16	0.01066667
+real time	20	0.01333333
+real world	123	0.08200000
+real world datasets	12	0.00800000
+real world scenarios	6	0.00400000
+realism	10	0.00666667
+realistic	26	0.01733333
+realization	8	0.00533333
+realize	8	0.00533333
+realized	14	0.00933333
+reason	27	0.01800000
+reasoning	167	0.11133333
+reasoning benchmarks	7	0.00466667
+reasoning capabilities	6	0.00400000
+reasoning models	7	0.00466667
+reasoning over	6	0.00400000
+reasoning steps	7	0.00466667
+reasoning traces	6	0.00400000
+reasons	6	0.00400000
+recall	47	0.03133333
+receive	19	0.01266667
+received	10	0.00666667
+receiver	12	0.00800000
+receives	9	0.00600000
+receiving	6	0.00400000
+recent	116	0.07733333
+recent advances	13	0.00866667
+recent studies	7	0.00466667
+recent work	12	0.00800000
+recent works	8	0.00533333
+recently	22	0.01466667
+recipe	16	0.01066667
+reciprocal	8	0.00533333
+recognition	55	0.03666667
+recognition asr	6	0.00400000
+recognize	11	0.00733333
+recognizing	8	0.00533333
+recommendation	22	0.01466667
+recommendations	16	0.01066667
+recommender	8	0.00533333
+reconstruct	21	0.01400000
+reconstructed	9	0.00600000
+reconstructing	13	0.00866667
+reconstruction	100	0.06666667
+reconstruction fidelity	6	0.00400000
+reconstruction quality	7	0.00466667
+reconstructs	24	0.01600000
+record	26	0.01733333
+recorded	32	0.02133333
+recording	15	0.01000000
+recordings	29	0.01933333
+records	52	0.03466667
+recover	57	0.03800000
+recoverable	11	0.00733333
+recovered	21	0.01400000
+recovering	20	0.01333333
+recovers	61	0.04066667
+recovery	53	0.03533333
+recurrence	11	0.00733333
+recurrent	29	0.01933333
+recurring	16	0.01066667
+recursive	17	0.01133333
+recursively	6	0.00400000
+reduce	66	0.04400000
+reduced	52	0.03466667
+reduces	143	0.09533333
+reduces mean	6	0.00400000
+reducing	70	0.04666667
+reduction	39	0.02600000
+reductions	10	0.00666667
+redundancy	13	0.00866667
+redundant	24	0.01600000
+reference	136	0.09066667
+reference free	7	0.00466667
+referenced	7	0.00466667
+references	34	0.02266667
+refine	21	0.01400000
+refined	8	0.00533333
+refinement	40	0.02666667
+refines	20	0.01333333
+refining	15	0.01000000
+refitting	6	0.00400000
+reflect	36	0.02400000
+reflected	6	0.00400000
+reflects	16	0.01066667
+refusal	14	0.00933333
+regarding	6	0.00400000
+regardless	11	0.00733333
+regime	37	0.02466667
+regimes	37	0.02466667
+region	31	0.02066667
+regional	19	0.01266667
+regions	57	0.03800000
+registered	19	0.01266667
+registration	7	0.00466667
+regression	66	0.04400000
+regret	16	0.01066667
+regular	9	0.00600000
+regularity	13	0.00866667
+regularization	39	0.02600000
+regularized	15	0.01000000
+regularizer	10	0.00666667
+regulation	11	0.00733333
+regulatory	17	0.01133333
+reinforce	10	0.00666667
+reinforcement	102	0.06800000
+reinforcement learning	99	0.06600000
+rejected	7	0.00466667
+rejection	8	0.00533333
+relate	13	0.00866667
+related	60	0.04000000
+relates	6	0.00400000
+relation	21	0.01400000
+relational	27	0.01800000
+relations	38	0.02533333
+relationship	14	0.00933333
+relationship between	6	0.00400000
+relationships	42	0.02800000
+relationships among	6	0.00400000
+relationships between	7	0.00466667
+relative	152	0.10133333
+relative policy	20	0.01333333
+relative policy optimization	20	0.01333333
+relatively	9	0.00600000
+relaxation	8	0.00533333
+relaxed	9	0.00600000
+release	33	0.02200000
+released	35	0.02333333
+relevance	29	0.01933333
+relevant	99	0.06600000
+relevant information	11	0.00733333
+reliability	67	0.04466667
+reliable	97	0.06466667
+reliably	40	0.02666667
+reliance	23	0.01533333
+relies	38	0.02533333
+relu	6	0.00400000
+rely	108	0.07200000
+relying	19	0.01266667
+remain	149	0.09933333
+remain limited	8	0.00533333
+remain stable	6	0.00400000
+remain unclear	7	0.00466667
+remaining	47	0.03133333
+remains	239	0.15933333
+remains challenging	41	0.02733333
+remains challenging due	9	0.00600000
+remains competitive	8	0.00533333
+remains largely	13	0.00866667
+remains limited	7	0.00466667
+remains poorly	6	0.00400000
+remains robust	8	0.00533333
+remains stable	7	0.00466667
+remains unclear	14	0.00933333
+remains underexplored	9	0.00600000
+remarkable	10	0.00666667
+remote	8	0.00533333
+removal	14	0.00933333
+remove	13	0.00866667
+removed	23	0.01533333
+removes	31	0.02066667
+removing	22	0.01466667
+render	7	0.00466667
+rendered	12	0.00800000
+rendering	13	0.00866667
+repa	6	0.00400000
+repair	24	0.01600000
+repairs	7	0.00466667
+repeated	35	0.02333333
+repeatedly	13	0.00866667
+repetition	8	0.00533333
+replace	12	0.00800000
+replacement	10	0.00666667
+replaces	11	0.00733333
+replacing	30	0.02000000
+replay	26	0.01733333
+replication	7	0.00466667
+report	51	0.03400000
+report generation	6	0.00400000
+reported	45	0.03000000
+reporting	33	0.02200000
+reports	35	0.02333333
+represent	33	0.02200000
+representation	246	0.16400000
+representation alignment	9	0.00600000
+representation hypothesis	6	0.00400000
+representation learning	39	0.02600000
+representation space	9	0.00600000
+representational	23	0.01533333
+representations	273	0.18200000
+representations across	8	0.00533333
+representations learned	6	0.00400000
+representations while	6	0.00400000
+representative	52	0.03466667
+represented	22	0.01466667
+representing	11	0.00733333
+represents	36	0.02400000
+reproduce	21	0.01400000
+reproduced	10	0.00666667
+reproduces	10	0.00666667
+reproducibility	10	0.00666667
+reproducible	29	0.01933333
+request	20	0.01333333
+requested	8	0.00533333
+requests	27	0.01800000
+require	90	0.06000000
+required	41	0.02733333
+requirement	16	0.01066667
+requirements	54	0.03600000
+requires	219	0.14600000
+requires models	8	0.00533333
+requires more	6	0.00400000
+requires only	8	0.00533333
+requiring	56	0.03733333
+resampling	16	0.01066667
+research	75	0.05000000
+researchers	15	0.01000000
+resemble	6	0.00400000
+residual	93	0.06200000
+residuals	19	0.01266667
+resistance	6	0.00400000
+resnet	10	0.00666667
+resolution	44	0.02933333
+resolutions	6	0.00400000
+resolve	24	0.01600000
+resolved	19	0.01266667
+resolves	14	0.00933333
+resolving	8	0.00533333
+resonance	9	0.00600000
+resonance imaging	7	0.00466667
+resource	50	0.03333333
+resource constrained	7	0.00466667
+resources	36	0.02400000
+respect	13	0.00866667
+respective	6	0.00400000
+respectively	67	0.04466667
+respond	15	0.01000000
+respondents	6	0.00400000
+responds	7	0.00466667
+response	104	0.06933333
+response prediction	6	0.00400000
+response quality	6	0.00400000
+responses	107	0.07133333
+responsibility	8	0.00533333
+responsible	10	0.00666667
+rest	14	0.00933333
+restoration	8	0.00533333
+restore	8	0.00533333
+restores	19	0.01266667
+restoring	11	0.00733333
+restrict	8	0.00533333
+restricted	13	0.00866667
+restricts	9	0.00600000
+result	53	0.03533333
+resulting	113	0.07533333
+results	390	0.26000000
+results characterize	6	0.00400000
+results demonstrate	49	0.03266667
+results establish	25	0.01666667
+results identify	6	0.00400000
+results indicate	11	0.00733333
+results provide	7	0.00466667
+results show	84	0.05600000
+results suggest	41	0.02733333
+results support	18	0.01200000
+retain	44	0.02933333
+retained	27	0.01800000
+retaining	54	0.03600000
+retains	32	0.02133333
+retention	26	0.01733333
+rethinking	14	0.00933333
+retraining	29	0.01933333
+retrieval	94	0.06266667
+retrieval augmented	15	0.01000000
+retrieval augmented generation	10	0.00666667
+retrieve	9	0.00600000
+retrieved	18	0.01200000
+retrieves	16	0.01066667
+retrieving	9	0.00600000
+retrospective	9	0.00600000
+return	33	0.02200000
+returns	26	0.01733333
+reusable	40	0.02666667
+reuse	28	0.01866667
+reused	14	0.00933333
+reuses	9	0.00600000
+reusing	9	0.00600000
+reveal	83	0.05533333
+reveal whether	6	0.00400000
+revealed	11	0.00733333
+revealing	19	0.01266667
+reveals	63	0.04200000
+reversal	10	0.00666667
+reverse	27	0.01800000
+reversed	6	0.00400000
+reversing	7	0.00466667
+review	46	0.03066667
+reviewed	9	0.00600000
+reviewer	7	0.00466667
+reviews	9	0.00600000
+revise	12	0.00800000
+revision	15	0.01000000
+revisions	10	0.00666667
+revisit	10	0.00666667
+revisiting	6	0.00400000
+reward	97	0.06466667
+reward function	6	0.00400000
+reward hacking	6	0.00400000
+reward model	13	0.00866667
+reward modeling	6	0.00400000
+reward models	12	0.00800000
+rewards	56	0.03733333
+reweighting	8	0.00533333
+rgb	18	0.01200000
+rich	26	0.01733333
+richer	8	0.00533333
+ridge	19	0.01266667
+ridge regression	7	0.00466667
+right	25	0.01666667
+rigid	10	0.00666667
+rigorous	19	0.01266667
+rise	11	0.00733333
+rises	13	0.00866667
+risk	87	0.05800000
+risk assessment	8	0.00533333
+risks	26	0.01733333
+rlhf	8	0.00533333
+rlvr	7	0.00466667
+rmse	12	0.00800000
+road	11	0.00733333
+robot	31	0.02066667
+robotic	14	0.00933333
+robotics	15	0.01000000
+robots	12	0.00800000
+robust	81	0.05400000
+robustness	69	0.04600000
+roc	11	0.00733333
+roc auc	10	0.00666667
+role	44	0.02933333
+roles	26	0.01733333
+rolling	10	0.00666667
+rollout	25	0.01666667
+rollouts	24	0.01600000
+room	6	0.00400000
+rooms	6	0.00400000
+root	29	0.01933333
+root cause	8	0.00533333
+root mean	9	0.00600000
+root mean square	7	0.00466667
+rope	8	0.00533333
+rose	6	0.00400000
+rotary	6	0.00400000
+rotation	17	0.01133333
+rouge	6	0.00400000
+roughly	14	0.00933333
+round	22	0.01466667
+rounds	12	0.00800000
+route	29	0.01933333
+routed	8	0.00533333
+router	11	0.00733333
+routes	18	0.01200000
+routine	12	0.00800000
+routinely	8	0.00533333
+routing	39	0.02600000
+row	13	0.00866667
+rows	12	0.00800000
+rubric	10	0.00666667
+rule	72	0.04800000
+rule based	14	0.00933333
+rules	65	0.04333333
+run	44	0.02933333
+running	17	0.01133333
+runs	40	0.02666667
+runtime	22	0.01466667
+sacrificing	6	0.00400000
+sae	17	0.01133333
+saes	14	0.00933333
+safe	27	0.01800000
+safeguards	7	0.00466667
+safety	75	0.05000000
+safety aligned	6	0.00400000
+safety alignment	9	0.00600000
+safety critical	6	0.00400000
+salient	11	0.00733333
+same	269	0.17933333
+same task	6	0.00400000
+same time	7	0.00466667
+sample	98	0.06533333
+sample efficiency	8	0.00533333
+sampled	30	0.02000000
+sampler	8	0.00533333
+samples	82	0.05466667
+sampling	86	0.05733333
+satellite	10	0.00666667
+satisfaction	11	0.00733333
+satisfies	7	0.00466667
+satisfy	11	0.00733333
+satisfying	9	0.00600000
+scalability	16	0.01066667
+scalable	45	0.03000000
+scalar	32	0.02133333
+scale	197	0.13133333
+scaled	12	0.00800000
+scales	65	0.04333333
+scaling	42	0.02800000
+scan	11	0.00733333
+scans	10	0.00666667
+scarce	25	0.01666667
+scarcity	7	0.00466667
+scenario	19	0.01266667
+scenarios	49	0.03266667
+scene	54	0.03600000
+scenes	32	0.02133333
+schedule	16	0.01066667
+schedules	8	0.00533333
+scheduling	11	0.00733333
+schema	14	0.00933333
+scheme	14	0.00933333
+schemes	6	0.00400000
+science	35	0.02333333
+scientific	43	0.02866667
+scientific discovery	11	0.00733333
+scientist	6	0.00400000
+scope	28	0.01866667
+score	176	0.11733333
+score based	6	0.00400000
+scored	13	0.00866667
+scores	147	0.09800000
+scoring	58	0.03866667
+scratch	20	0.01333333
+screen	9	0.00600000
+screening	27	0.01800000
+script	10	0.00666667
+scripts	8	0.00533333
+search	67	0.04466667
+search over	6	0.00400000
+searches	8	0.00533333
+second	117	0.07800000
+second order	8	0.00533333
+second stage	8	0.00533333
+seconds	7	0.00466667
+sections	6	0.00400000
+security	15	0.01000000
+see	14	0.00933333
+seed	26	0.01733333
+seeds	39	0.02600000
+seek	6	0.00400000
+seeking	13	0.00866667
+seen	17	0.01133333
+segment	10	0.00666667
+segmentation	42	0.02800000
+segments	17	0.01133333
+select	36	0.02400000
+selected	79	0.05266667
+selecting	30	0.02000000
+selection	115	0.07666667
+selective	34	0.02266667
+selectively	15	0.01000000
+selector	6	0.00400000
+selectors	6	0.00400000
+selects	40	0.02666667
+self	125	0.08333333
+self attention	11	0.00733333
+self distillation	7	0.00466667
+self evolving	7	0.00466667
+self improvement	6	0.00400000
+self supervised	34	0.02266667
+self supervised learning	11	0.00733333
+semantic	189	0.12600000
+semantic alignment	17	0.01133333
+semantic content	6	0.00400000
+semantic information	9	0.00600000
+semantic representations	7	0.00466667
+semantic segmentation	10	0.00666667
+semantic structure	8	0.00533333
+semantically	31	0.02066667
+semantically aligned	7	0.00466667
+semantics	53	0.03533333
+semantics into	6	0.00400000
+sense	18	0.01200000
+sensing	24	0.01600000
+sensitive	49	0.03266667
+sensitivity	45	0.03000000
+sensor	32	0.02133333
+sensors	11	0.00733333
+sensory	7	0.00466667
+sentence	25	0.01666667
+sentence level	9	0.00600000
+sentences	15	0.01000000
+separability	7	0.00466667
+separable	7	0.00466667
+separate	89	0.05933333
+separated	12	0.00800000
+separately	50	0.03333333
+separates	52	0.03466667
+separating	24	0.01600000
+separation	26	0.01733333
+sequence	74	0.04933333
+sequence level	6	0.00400000
+sequence modeling	7	0.00466667
+sequences	49	0.03266667
+sequential	30	0.02000000
+sequentially	8	0.00533333
+series	40	0.02666667
+series forecasting	9	0.00600000
+series foundation	10	0.00666667
+series foundation models	9	0.00600000
+serve	36	0.02400000
+server	13	0.00866667
+serves	19	0.01266667
+service	27	0.01800000
+services	19	0.01266667
+serving	25	0.01666667
+session	16	0.01066667
+sessions	16	0.01066667
+set	150	0.10000000
+sets	65	0.04333333
+setting	76	0.05066667
+settings	129	0.08600000
+setup	8	0.00533333
+seven	64	0.04266667
+several	60	0.04000000
+severe	22	0.01466667
+severely	9	0.00600000
+severity	15	0.01000000
+sex	7	0.00466667
+sft	25	0.01666667
+shallow	14	0.00933333
+shap	8	0.00533333
+shape	40	0.02666667
+shaped	12	0.00800000
+shapes	21	0.01400000
+shaping	10	0.00666667
+shapley	7	0.00466667
+share	46	0.03066667
+shared	169	0.11266667
+shared across	10	0.00666667
+shares	7	0.00466667
+sharing	26	0.01733333
+sharp	14	0.00933333
+sharply	12	0.00800000
+shift	62	0.04133333
+shifted	15	0.01000000
+shifting	9	0.00600000
+shifts	51	0.03400000
+short	61	0.04066667
+short term	8	0.00533333
+shortcut	10	0.00666667
+shortcuts	7	0.00466667
+shorter	7	0.00466667
+shot	82	0.05466667
+shot adaptation	6	0.00400000
+show	479	0.31933333
+show consistent	10	0.00666667
+showed	33	0.02200000
+showing	56	0.03733333
+shown	25	0.01666667
+shows	114	0.07600000
+shrinks	7	0.00466667
+shuffling	6	0.00400000
+sid	6	0.00400000
+side	46	0.03066667
+sided	8	0.00533333
+sides	6	0.00400000
+sign	24	0.01600000
+signal	108	0.07200000
+signals	90	0.06000000
+signature	7	0.00466667
+signatures	25	0.01666667
+signed	18	0.01200000
+significant	59	0.03933333
+significantly	61	0.04066667
+significantly improves	10	0.00666667
+significantly outperforms	8	0.00533333
+signs	12	0.00800000
+sim	14	0.00933333
+similar	67	0.04466667
+similarities	12	0.00800000
+similarity	79	0.05266667
+similarity between	9	0.00600000
+simple	52	0.03466667
+simpler	10	0.00666667
+simply	17	0.01133333
+simulate	8	0.00533333
+simulated	52	0.03466667
+simulating	7	0.00466667
+simulation	52	0.03466667
+simulations	41	0.02733333
+simulator	22	0.01466667
+simultaneous	14	0.00933333
+simultaneously	21	0.01400000
+since	38	0.02533333
+single	270	0.18000000
+single cell	9	0.00600000
+single modality	6	0.00400000
+single model	12	0.00800000
+single step	6	0.00400000
+singular	9	0.00600000
+singular value	6	0.00400000
+site	13	0.00866667
+sites	8	0.00533333
+six	92	0.06133333
+size	67	0.04466667
+sized	6	0.00400000
+sizes	26	0.01733333
+skeleton	6	0.00400000
+skill	24	0.01600000
+skills	17	0.01133333
+skip	6	0.00400000
+sleep	7	0.00466667
+slice	9	0.00600000
+slide	6	0.00400000
+slightly	13	0.00866667
+slope	6	0.00400000
+slot	8	0.00533333
+slots	6	0.00400000
+slow	16	0.01066667
+slower	6	0.00400000
+small	123	0.08200000
+small number	9	0.00600000
+small set	7	0.00466667
+smaller	28	0.01866667
+smallest	9	0.00600000
+smart	6	0.00400000
+smooth	20	0.01333333
+smoothing	9	0.00600000
+smoothness	9	0.00600000
+social	38	0.02533333
+society	7	0.00466667
+soft	26	0.01733333
+softmax	9	0.00600000
+software	21	0.01400000
+sol	6	0.00400000
+solely	12	0.00800000
+solution	43	0.02866667
+solutions	44	0.02933333
+solve	15	0.01000000
+solved	8	0.00533333
+solver	18	0.01200000
+solvers	8	0.00533333
+solves	12	0.00800000
+solving	11	0.00733333
+some	53	0.03533333
+sometimes	8	0.00533333
+sonnet	6	0.00400000
+sota	8	0.00533333
+sound	13	0.00866667
+source	164	0.10933333
+source code	17	0.01133333
+sources	54	0.03600000
+space	205	0.13666667
+spaces	47	0.03133333
+span	25	0.01666667
+spanish	8	0.00533333
+spanning	54	0.03600000
+spans	8	0.00533333
+sparse	102	0.06800000
+sparse autoencoder	10	0.00666667
+sparse autoencoders	20	0.01333333
+sparse autoencoders saes	12	0.00800000
+sparsity	15	0.01000000
+spatial	117	0.07800000
+spatial reasoning	6	0.00400000
+spatially	21	0.01400000
+spatio	9	0.00600000
+spatio temporal	8	0.00533333
+spatiotemporal	9	0.00600000
+speak	6	0.00400000
+speaker	16	0.01066667
+speakers	9	0.00600000
+spearman	16	0.01066667
+special	10	0.00666667
+specialist	10	0.00666667
+specialization	11	0.00733333
+specialized	28	0.01866667
+species	7	0.00466667
+specific	262	0.17466667
+specific fine	7	0.00466667
+specific fine tuning	6	0.00400000
+specific information	7	0.00466667
+specifically	69	0.04600000
+specification	15	0.01000000
+specifications	17	0.01133333
+specificity	9	0.00600000
+specified	38	0.02533333
+specifies	9	0.00600000
+specify	11	0.00733333
+spectra	14	0.00933333
+spectral	66	0.04400000
+spectrum	13	0.00866667
+speech	54	0.03600000
+speech recognition	12	0.00800000
+speech recognition asr	6	0.00400000
+speed	18	0.01200000
+speedup	9	0.00600000
+speedups	7	0.00466667
+sphere	7	0.00466667
+spherical	8	0.00533333
+split	45	0.03000000
+splits	33	0.02200000
+splitting	8	0.00533333
+spoken	7	0.00466667
+spread	9	0.00600000
+spurious	6	0.00400000
+sqrt	8	0.00533333
+square	11	0.00733333
+square error	6	0.00400000
+squared	22	0.01466667
+squared error	13	0.00866667
+squares	9	0.00600000
+ssl	9	0.00600000
+stability	55	0.03666667
+stabilize	6	0.00400000
+stabilizing	6	0.00400000
+stable	69	0.04600000
+stable under	7	0.00466667
+stack	9	0.00600000
+stage	93	0.06200000
+stage framework	8	0.00533333
+staged	9	0.00600000
+stages	46	0.03066667
+staging	7	0.00466667
+stakeholders	10	0.00666667
+stakes	11	0.00733333
+stale	7	0.00466667
+standalone	11	0.00733333
+standard	143	0.09533333
+standardized	10	0.00666667
+standards	10	0.00666667
+star	6	0.00400000
+start	12	0.00800000
+starting	16	0.01066667
+starting point	6	0.00400000
+starts	12	0.00800000
+state	264	0.17600000
+state dependent	7	0.00466667
+state information	6	0.00400000
+state space	10	0.00666667
+stated	14	0.00933333
+statement	8	0.00533333
+statements	11	0.00733333
+states	118	0.07866667
+static	48	0.03200000
+stationary	16	0.01066667
+statistic	8	0.00533333
+statistical	52	0.03466667
+statistically	20	0.01333333
+statistically significant	7	0.00466667
+statistics	35	0.02333333
+status	12	0.00800000
+stay	12	0.00800000
+stays	20	0.01333333
+steer	10	0.00666667
+steering	38	0.02533333
+stem	7	0.00466667
+stems	6	0.00400000
+step	133	0.08866667
+step size	7	0.00466667
+step toward	12	0.00800000
+steps	58	0.03866667
+still	93	0.06200000
+stochastic	26	0.01733333
+stop	12	0.00800000
+storage	17	0.01133333
+stored	11	0.00733333
+strategies	45	0.03000000
+strategy	54	0.03600000
+stratified	11	0.00733333
+stream	20	0.01333333
+streaming	18	0.01200000
+streams	24	0.01600000
+strength	29	0.01933333
+strengthen	7	0.00466667
+strengths	13	0.00866667
+stress	15	0.01000000
+strict	28	0.01866667
+strictly	16	0.01066667
+strong	130	0.08666667
+strong baselines	6	0.00400000
+strong performance	15	0.01000000
+stronger	35	0.02333333
+strongest	86	0.05733333
+strongest baseline	21	0.01400000
+strongest baselines	9	0.00600000
+strongly	40	0.02666667
+structural	135	0.09000000
+structural constraints	6	0.00400000
+structurally	20	0.01333333
+structure	211	0.14066667
+structure without	7	0.00466667
+structured	128	0.08533333
+structures	66	0.04400000
+struggle	31	0.02066667
+student	36	0.02400000
+students	14	0.00933333
+studied	24	0.01600000
+studies	77	0.05133333
+study	275	0.18333333
+studying	16	0.01066667
+style	38	0.02533333
+styles	7	0.00466667
+stylistic	6	0.00400000
+sub	20	0.01333333
+subgroups	6	0.00400000
+subject	30	0.02000000
+subjective	7	0.00466667
+subjects	14	0.00933333
+submitted	7	0.00466667
+suboptimal	11	0.00733333
+subsequent	36	0.02400000
+subsequently	11	0.00733333
+subset	33	0.02200000
+subsets	7	0.00466667
+subspace	32	0.02133333
+subspaces	9	0.00600000
+substantial	61	0.04066667
+substantially	105	0.07000000
+substantially improves	19	0.01266667
+substantially more	8	0.00533333
+substantially reduces	7	0.00466667
+substitute	6	0.00400000
+substitution	10	0.00666667
+subtle	11	0.00733333
+succeed	8	0.00533333
+succeeds	6	0.00400000
+success	67	0.04466667
+success rate	6	0.00400000
+success rates	13	0.00866667
+successes	6	0.00400000
+successful	22	0.01466667
+successfully	16	0.01066667
+successive	8	0.00533333
+suffer	22	0.01466667
+suffers	10	0.00666667
+suffice	9	0.00600000
+sufficiency	8	0.00533333
+sufficient	35	0.02333333
+sufficiently	19	0.01266667
+suggest	71	0.04733333
+suggesting	17	0.01133333
+suggests	24	0.01600000
+suitable	18	0.01200000
+suite	19	0.01266667
+suited	6	0.00400000
+sum	25	0.01666667
+summaries	16	0.01066667
+summarization	6	0.00400000
+summarize	9	0.00600000
+summarizes	7	0.00466667
+summary	7	0.00466667
+super	7	0.00466667
+superior	22	0.01466667
+superior performance	6	0.00400000
+supervise	7	0.00466667
+supervised	113	0.07533333
+supervised contrastive	6	0.00400000
+supervised fine	28	0.01866667
+supervised fine tuning	27	0.01800000
+supervised learning	12	0.00800000
+supervised models	6	0.00400000
+supervises	9	0.00600000
+supervising	7	0.00466667
+supervision	117	0.07800000
+supplied	13	0.00866667
+supplies	14	0.00933333
+supply	14	0.00933333
+support	207	0.13800000
+supported	52	0.03466667
+supporting	50	0.03333333
+supports	76	0.05066667
+suppress	17	0.01133333
+suppressed	7	0.00466667
+suppresses	9	0.00600000
+suppressing	10	0.00666667
+suppression	12	0.00800000
+surface	39	0.02600000
+surfaces	8	0.00533333
+surpasses	14	0.00933333
+surpassing	8	0.00533333
+surrogate	34	0.02266667
+surrogates	12	0.00800000
+surrounding	12	0.00800000
+survey	23	0.01533333
+surveys	6	0.00400000
+survival	10	0.00666667
+survive	8	0.00533333
+sustain	6	0.00400000
+sustainable	7	0.00466667
+sustained	8	0.00533333
+sweep	8	0.00533333
+switch	8	0.00533333
+switching	11	0.00733333
+symbolic	27	0.01800000
+symbolic regression	6	0.00400000
+symmetric	22	0.01466667
+symmetry	13	0.00866667
+synchronization	10	0.00666667
+synchronized	10	0.00666667
+synchronous	6	0.00400000
+syntactic	7	0.00466667
+synthesis	34	0.02266667
+synthesize	8	0.00533333
+synthesized	8	0.00533333
+synthesizes	6	0.00400000
+synthesizing	7	0.00466667
+synthetic	110	0.07333333
+synthetic data	18	0.01200000
+system	147	0.09800000
+system level	11	0.00733333
+systematic	54	0.03600000
+systematically	46	0.03066667
+systems	201	0.13400000
+table	16	0.01066667
+tables	12	0.00800000
+tabular	28	0.01866667
+tabular data	8	0.00533333
+tabular foundation	6	0.00400000
+tabular foundation models	6	0.00400000
+tackle	6	0.00400000
+tail	17	0.01133333
+tailed	6	0.00400000
+tailored	16	0.01066667
+take	19	0.01266667
+taken	15	0.01000000
+taken together	7	0.00466667
+takes	14	0.00933333
+taking	20	0.01333333
+tangent	8	0.00533333
+target	240	0.16000000
+target distribution	7	0.00466667
+target domain	7	0.00466667
+target model	8	0.00533333
+targeted	48	0.03200000
+targeting	8	0.00533333
+targets	87	0.05800000
+task	292	0.19466667
+task aligned	9	0.00600000
+task aware	6	0.00400000
+task dependent	6	0.00400000
+task oriented	6	0.00400000
+task performance	13	0.00866667
+task relevant	19	0.01266667
+task relevant information	9	0.00600000
+task specific	41	0.02733333
+task success	9	0.00600000
+tasks	269	0.17933333
+tasks demonstrate	6	0.00400000
+tasks including	7	0.00466667
+tasks while	6	0.00400000
+tax	7	0.00466667
+taxonomy	11	0.00733333
+teacher	49	0.03266667
+teachers	12	0.00800000
+team	13	0.00866667
+teams	12	0.00800000
+technical	30	0.02000000
+technique	12	0.00800000
+techniques	29	0.01933333
+technologies	8	0.00533333
+technology	12	0.00800000
+telemetry	6	0.00400000
+tell	12	0.00800000
+temperature	26	0.01733333
+template	7	0.00466667
+temporal	138	0.09200000
+temporal structure	7	0.00466667
+temporally	17	0.01133333
+temporally aligned	6	0.00400000
+ten	37	0.02466667
+tend	11	0.00733333
+tends	6	0.00400000
+tens	6	0.00400000
+tensor	14	0.00933333
+tensors	6	0.00400000
+term	70	0.04666667
+termed	7	0.00466667
+terminal	15	0.01000000
+terms	37	0.02466667
+test	200	0.13333333
+test set	14	0.00933333
+test sets	8	0.00533333
+test time	31	0.02066667
+test time adaptation	6	0.00400000
+test whether	19	0.01266667
+testable	8	0.00533333
+testbed	17	0.01133333
+tested	67	0.04466667
+testing	34	0.02266667
+tests	49	0.03266667
+text	207	0.13800000
+text alignment	11	0.00733333
+text based	8	0.00533333
+text embeddings	8	0.00533333
+text only	6	0.00400000
+textbf	25	0.01666667
+textit	10	0.00666667
+texts	15	0.01000000
+textual	40	0.02666667
+themselves	16	0.01066667
+theorem	18	0.01200000
+theoretic	14	0.00933333
+theoretical	71	0.04733333
+theoretical analysis	16	0.01066667
+theoretical foundation	6	0.00400000
+theoretical framework	6	0.00400000
+theoretically	27	0.01800000
+theory	53	0.03533333
+there	30	0.02000000
+thereby	43	0.02866667
+therefore	89	0.05933333
+therefore propose	6	0.00400000
+thermal	12	0.00800000
+things	14	0.00933333
+third	36	0.02400000
+though	23	0.01533333
+thought	22	0.01466667
+thought cot	9	0.00600000
+threat	11	0.00733333
+three	324	0.21600000
+three benchmarks	6	0.00400000
+three dimensional	9	0.00600000
+three models	10	0.00666667
+three public	7	0.00466667
+three seeds	6	0.00400000
+three stage	9	0.00600000
+threshold	40	0.02666667
+thresholding	6	0.00400000
+thresholds	14	0.00933333
+through	509	0.33933333
+through large	6	0.00400000
+through local	7	0.00466667
+through three	8	0.00533333
+throughout	16	0.01066667
+throughput	19	0.01266667
+thus	67	0.04466667
+thus provides	6	0.00400000
+tied	8	0.00533333
+tight	6	0.00400000
+tile	9	0.00600000
+tiles	8	0.00533333
+time	314	0.20933333
+time adaptation	7	0.00466667
+time alignment	8	0.00533333
+time series	35	0.02333333
+time series forecasting	9	0.00600000
+time series foundation	10	0.00666667
+time varying	7	0.00466667
+times	91	0.06066667
+times faster	11	0.00733333
+times fewer	6	0.00400000
+timing	30	0.02000000
+tiny	6	0.00400000
+tissue	12	0.00800000
+together	105	0.07000000
+token	119	0.07933333
+token budget	7	0.00466667
+token level	14	0.00933333
+token prediction	7	0.00466667
+tokenization	13	0.00866667
+tokenizer	16	0.01066667
+tokenizers	8	0.00533333
+tokens	105	0.07000000
+tomography	7	0.00466667
+too	11	0.00733333
+tool	64	0.04266667
+tool use	16	0.01066667
+tools	48	0.03200000
+top	56	0.03733333
+topic	7	0.00466667
+topics	6	0.00400000
+topological	13	0.00866667
+topologies	7	0.00466667
+topology	26	0.01733333
+total	35	0.02333333
+toward	111	0.07400000
+towards	36	0.02400000
+trace	36	0.02400000
+traceable	16	0.01066667
+traced	6	0.00400000
+traces	30	0.02000000
+tracing	14	0.00933333
+track	31	0.02066667
+tracking	23	0.01533333
+tracks	19	0.01266667
+tractable	14	0.00933333
+trade	56	0.03733333
+trade off	31	0.02066667
+trade off between	8	0.00533333
+trade offs	21	0.01400000
+tradeoff	13	0.00866667
+traditional	28	0.01866667
+traffic	23	0.01533333
+train	62	0.04133333
+trainable	17	0.01133333
+trainable parameters	10	0.00666667
+trained	223	0.14866667
+trained model	10	0.00666667
+trained models	11	0.00733333
+training	509	0.33933333
+training data	42	0.02800000
+training datasets	8	0.00533333
+training dynamics	6	0.00400000
+training examples	6	0.00400000
+training framework	16	0.01066667
+training free	42	0.02800000
+training free framework	8	0.00533333
+training free method	7	0.00466667
+training inference	7	0.00466667
+training objective	13	0.00866667
+training objectives	8	0.00533333
+training set	8	0.00533333
+training time	20	0.01333333
+training without	9	0.00600000
+trains	38	0.02533333
+trajectories	102	0.06800000
+trajectories while	6	0.00400000
+trajectory	80	0.05333333
+transcript	8	0.00533333
+transcription	8	0.00533333
+transcriptomics	6	0.00400000
+transcripts	14	0.00933333
+transfer	126	0.08400000
+transfer across	7	0.00466667
+transferability	14	0.00933333
+transferable	21	0.01400000
+transferable representations	6	0.00400000
+transferred	8	0.00533333
+transferring	14	0.00933333
+transfers	29	0.01933333
+transform	16	0.01066667
+transformation	28	0.01866667
+transformations	17	0.01133333
+transformed	9	0.00600000
+transformer	94	0.06266667
+transformer architecture	7	0.00466667
+transformer based	15	0.01000000
+transformers	38	0.02533333
+transforming	7	0.00466667
+transforms	16	0.01066667
+transient	8	0.00533333
+transition	33	0.02200000
+transitions	31	0.02066667
+translate	29	0.01933333
+translate into	12	0.00800000
+translated	7	0.00466667
+translates	17	0.01133333
+translating	14	0.00933333
+translation	29	0.01933333
+translations	6	0.00400000
+transmission	7	0.00466667
+transparency	19	0.01266667
+transparent	25	0.01666667
+transport	28	0.01866667
+transportation	8	0.00533333
+transports	6	0.00400000
+traversal	7	0.00466667
+treat	17	0.01133333
+treated	15	0.01000000
+treating	24	0.01600000
+treatment	18	0.01200000
+treats	14	0.00933333
+tree	32	0.02133333
+tree based	6	0.00400000
+trees	17	0.01133333
+trend	10	0.00666667
+trends	8	0.00533333
+trial	11	0.00733333
+trials	14	0.00933333
+trigger	9	0.00600000
+triggers	8	0.00533333
+trivial	8	0.00533333
+true	41	0.02733333
+truly	9	0.00600000
+truncated	9	0.00600000
+truncation	7	0.00466667
+trust	20	0.01333333
+trusted	9	0.00600000
+trustworthiness	6	0.00400000
+trustworthy	16	0.01066667
+truth	55	0.03666667
+tts	7	0.00466667
+tumor	8	0.00533333
+tune	17	0.01133333
+tuned	49	0.03266667
+tuned models	8	0.00533333
+tunes	9	0.00600000
+tuning	118	0.07866667
+tuning sft	10	0.00666667
+turn	36	0.02400000
+turning	10	0.00666667
+turns	25	0.01666667
+twelve	16	0.01066667
+twice	7	0.00466667
+twin	9	0.00600000
+twins	7	0.00466667
+two	456	0.30400000
+two challenges	6	0.00400000
+two complementary	16	0.01066667
+two dimensional	8	0.00533333
+two key	10	0.00666667
+two model	8	0.00533333
+two models	10	0.00666667
+two real	7	0.00466667
+two real world	6	0.00400000
+two stage	25	0.01666667
+two tasks	7	0.00466667
+type	47	0.03133333
+typed	10	0.00666667
+types	38	0.02533333
+typical	7	0.00466667
+typically	113	0.07533333
+typically rely	15	0.01000000
+ultimately	16	0.01066667
+ultrasound	6	0.00400000
+unavailable	16	0.01066667
+unbounded	8	0.00533333
+uncertain	19	0.01266667
+uncertainty	75	0.05000000
+uncertainty aware	11	0.00733333
+uncertainty quantification	8	0.00533333
+unchanged	42	0.02800000
+unclear	28	0.01866667
+unconstrained	14	0.00933333
+uncover	9	0.00600000
+uncovering	7	0.00466667
+under	482	0.32133333
+under both	6	0.00400000
+under controlled	7	0.00466667
+under different	8	0.00533333
+under explicit	7	0.00466667
+under fixed	6	0.00400000
+under matched	13	0.00866667
+under one	6	0.00400000
+under real	6	0.00400000
+underexplored	21	0.01400000
+underlying	72	0.04800000
+undermine	6	0.00400000
+understand	25	0.01666667
+understandable	11	0.00733333
+understanding	106	0.07066667
+understood	19	0.01266667
+unequal	8	0.00533333
+uneven	7	0.00466667
+unexplored	9	0.00600000
+unified	86	0.05733333
+unified framework	15	0.01000000
+unified multimodal	7	0.00466667
+unifies	17	0.01133333
+uniform	28	0.01866667
+uniformly	18	0.01200000
+unifying	10	0.00666667
+unimodal	10	0.00666667
+union	6	0.00400000
+unique	29	0.01933333
+uniquely	10	0.00666667
+uniqueness	6	0.00400000
+unit	26	0.01733333
+united	9	0.00600000
+united states	8	0.00533333
+units	37	0.02466667
+universal	22	0.01466667
+unknown	23	0.01533333
+unlabeled	19	0.01266667
+unlearning	8	0.00533333
+unlike	36	0.02400000
+unlocking	6	0.00400000
+unnecessary	10	0.00666667
+unpaired	7	0.00466667
+unrelated	10	0.00666667
+unreliable	24	0.01600000
+unresolved	27	0.01800000
+unsafe	10	0.00666667
+unseen	69	0.04600000
+unstable	11	0.00733333
+unsupervised	22	0.01466667
+unsupported	7	0.00466667
+until	9	0.00600000
+update	53	0.03533333
+updated	15	0.01000000
+updates	83	0.05533333
+updating	13	0.00866667
+upon	25	0.01666667
+upper	27	0.01800000
+upper bound	12	0.00800000
+upstream	7	0.00466667
+urban	16	0.01066667
+usage	9	0.00600000
+use	216	0.14400000
+used	189	0.12600000
+useful	57	0.03800000
+usefulness	11	0.00733333
+user	79	0.05266667
+user preferences	7	0.00466667
+users	57	0.03800000
+uses	158	0.10533333
+using	432	0.28800000
+using only	17	0.01133333
+usually	31	0.02066667
+utility	61	0.04066667
+utilization	6	0.00400000
+utilize	8	0.00533333
+utilizes	6	0.00400000
+utilizing	8	0.00533333
+utterances	7	0.00466667
+vae	11	0.00733333
+valid	47	0.03133333
+validate	47	0.03133333
+validated	38	0.02533333
+validating	12	0.00800000
+validation	99	0.06600000
+validation set	6	0.00400000
+validity	23	0.01533333
+valuable	8	0.00533333
+value	119	0.07933333
+valued	10	0.00666667
+values	64	0.04266667
+vanilla	8	0.00533333
+variability	20	0.01333333
+variable	41	0.02733333
+variables	38	0.02533333
+variance	47	0.03133333
+variant	33	0.02200000
+variants	46	0.03066667
+variation	39	0.02600000
+variational	26	0.01733333
+variational autoencoder	6	0.00400000
+variational autoencoders	7	0.00466667
+variations	24	0.01600000
+varied	12	0.00800000
+varies	16	0.01066667
+various	21	0.01400000
+vary	42	0.02800000
+vary across	13	0.00866667
+vary substantially	6	0.00400000
+varying	43	0.02866667
+vector	34	0.02266667
+vectors	20	0.01333333
+vehicle	11	0.00733333
+velocity	18	0.01200000
+verdict	6	0.00400000
+verifiable	31	0.02066667
+verifiable rewards	10	0.00666667
+verification	49	0.03266667
+verified	32	0.02133333
+verifier	13	0.00866667
+verifies	9	0.00600000
+verify	23	0.01533333
+verifying	8	0.00533333
+version	18	0.01200000
+versioned	6	0.00400000
+versions	15	0.01000000
+versus	44	0.02933333
+vertical	9	0.00600000
+very	16	0.01066667
+via	219	0.14600000
+video	58	0.03866667
+video generation	9	0.00600000
+videos	28	0.01866667
+view	60	0.04000000
+viewpoint	10	0.00666667
+viewpoints	7	0.00466667
+views	35	0.02333333
+violate	12	0.00800000
+violation	7	0.00466667
+violations	16	0.01066667
+virtual	10	0.00666667
+visible	21	0.01400000
+vision	133	0.08866667
+vision language	81	0.05400000
+vision language action	10	0.00666667
+vision language model	15	0.01000000
+vision language models	45	0.03000000
+vision models	6	0.00400000
+visual	172	0.11466667
+visual evidence	18	0.01200000
+visual features	9	0.00600000
+visual information	6	0.00400000
+visual observations	6	0.00400000
+visual perception	8	0.00533333
+visual question	7	0.00466667
+visual question answering	7	0.00466667
+visual reasoning	7	0.00466667
+visual representations	11	0.00733333
+visual token	6	0.00400000
+visual tokens	9	0.00600000
+visual understanding	6	0.00400000
+visualization	13	0.00866667
+visualizations	6	0.00400000
+visually	22	0.01466667
+vit	9	0.00600000
+vital	7	0.00466667
+vla	10	0.00666667
+vla models	6	0.00400000
+vlm	21	0.01400000
+vlms	28	0.01866667
+vocabularies	8	0.00533333
+vocabulary	27	0.01800000
+voice	13	0.00866667
+volume	15	0.01000000
+volumes	9	0.00600000
+vote	10	0.00666667
+voting	8	0.00533333
+voxel	7	0.00466667
+vulnerabilities	8	0.00533333
+vulnerability	9	0.00600000
+vulnerable	17	0.01133333
+wasserstein	10	0.00666667
+water	12	0.00800000
+wave	9	0.00600000
+waveform	10	0.00666667
+waveforms	8	0.00533333
+way	51	0.03400000
+ways	13	0.00866667
+weak	33	0.02200000
+weakens	6	0.00400000
+weaker	16	0.01066667
+weakly	13	0.00866667
+weaknesses	8	0.00533333
+wearable	10	0.00666667
+weather	15	0.01000000
+web	27	0.01800000
+weight	67	0.04466667
+weight space	7	0.00466667
+weighted	59	0.03933333
+weighting	19	0.01266667
+weights	99	0.06600000
+well	101	0.06733333
+well aligned	6	0.00400000
+wer	7	0.00466667
+whenever	8	0.00533333
+whereas	116	0.07733333
+whether	200	0.13333333
+while	753	0.50200000
+while achieving	12	0.00800000
+while existing	9	0.00600000
+while improving	8	0.00533333
+while keeping	20	0.01333333
+while large	7	0.00466667
+while leaving	11	0.00733333
+while limiting	6	0.00400000
+while maintaining	42	0.02800000
+while maintaining competitive	8	0.00533333
+while preserving	79	0.05266667
+while providing	11	0.00733333
+while recent	9	0.00600000
+while reducing	25	0.01666667
+while remaining	8	0.00533333
+while requiring	9	0.00600000
+while retaining	39	0.02600000
+while using	12	0.00800000
+white	10	0.00666667
+white box	7	0.00466667
+whitening	6	0.00400000
+whole	37	0.02466667
+whose	111	0.07400000
+why	40	0.02666667
+wide	20	0.01333333
+wide range	10	0.00666667
+widely	54	0.03600000
+widely adopted	7	0.00466667
+widely used	37	0.02466667
+wider	7	0.00466667
+widespread	6	0.00400000
+width	13	0.00866667
+win	7	0.00466667
+window	30	0.02000000
+windows	24	0.01600000
+wireless	8	0.00533333
+wise	61	0.04066667
+within	255	0.17000000
+within each	20	0.01333333
+without	409	0.27266667
+without additional	11	0.00733333
+without any	11	0.00733333
+without changing	8	0.00533333
+without compromising	6	0.00400000
+without explicit	11	0.00733333
+without explicitly	9	0.00600000
+without relying	6	0.00400000
+without requiring	18	0.01200000
+without retraining	16	0.01066667
+without task	6	0.00400000
+without task specific	6	0.00400000
+word	34	0.02266667
+word error	9	0.00600000
+word level	8	0.00533333
+wording	7	0.00466667
+words	19	0.01266667
+work	208	0.13866667
+work provides	6	0.00400000
+workflow	31	0.02066667
+workflows	29	0.01933333
+working	15	0.01000000
+workload	9	0.00600000
+works	23	0.01533333
+workspace	6	0.00400000
+world	173	0.11533333
+world datasets	12	0.00800000
+world model	19	0.01266667
+world modeling	6	0.00400000
+world models	22	0.01466667
+world scenarios	6	0.00400000
+worlds	6	0.00400000
+worse	16	0.01066667
+worst	12	0.00800000
+worst case	7	0.00466667
+write	12	0.00800000
+writes	11	0.00733333
+writing	14	0.00933333
+written	20	0.01333333
+wrong	26	0.01733333
+xai	12	0.00800000
+xgboost	6	0.00400000
+year	9	0.00600000
+years	21	0.01400000
+yet	291	0.19400000
+yet existing	18	0.01200000
+yield	48	0.03200000
+yielded	12	0.00800000
+yielding	37	0.02466667
+yields	104	0.06933333
+zero	128	0.08533333
+zero shot	52	0.03466667
+zeroth	6	0.00400000
+zeroth order	6	0.00400000
