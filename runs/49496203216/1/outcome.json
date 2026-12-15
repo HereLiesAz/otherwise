@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/otherwise",
+  "repository_id": "1484472913",
+  "workflow_path": ".github/workflows/publish-pypi.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "49496203216",
+  "attempt": "1",
+  "created_at": "2026-12-15T08:19:27Z",
+  "conclusion": "failure",
+  "target_sha": "8c6796c92b5eb8c684b2406fd65750f7a7786de1",
+  "target_ref": "v0.6.0",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 151859,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 151859,
+        "sha": "422c4d5906240760fc4e1824e1b2f9ba899390bb"
+      }
+    ]
+  }
+}
