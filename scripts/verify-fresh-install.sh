@@ -26,9 +26,9 @@ test -f node_modules/@hereliesaz/otherwise-data/swow/edges.tsv
 test -f node_modules/@hereliesaz/otherwise-data/idioms/idioms.tsv
 out="$(echo '{}' | npx otherwise rank --library --anchors surge_then_lull --swow)"
 test -n "$out"
-echo "$out" | head -1 | awk -F'\t' '{ if ($7 == "" || $8 == "") exit 1 }'
-npx otherwise rank --prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold" | grep -q '^Idioms (IdiomKB'
-npx otherwise swow path bundled surge_then_lull mast_seeding | grep -q 'hops'
+awk -F'\t' 'NR == 1 { bad = ($7 == "" || $8 == "") } END { exit (NR == 0 || bad) }' <<< "$out"
+npx otherwise rank --prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold" | grep '^Idioms (IdiomKB' >/dev/null
+npx otherwise swow path bundled surge_then_lull mast_seeding | grep 'hops' >/dev/null
 echo "npm ok"
 
 echo "== python"
@@ -41,7 +41,7 @@ python3 -m venv "$work/venv"
 cd "$work"
 out="$(echo '{}' | "$work/venv/bin/otherwise-engine" rank --library --anchors surge_then_lull --swow)"
 test -n "$out"
-echo "$out" | head -1 | awk -F'\t' '{ if ($7 == "" || $8 == "") exit 1 }'
-"$work/venv/bin/otherwise-engine" prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold" | grep -q '^Idioms (IdiomKB'
+awk -F'\t' 'NR == 1 { bad = ($7 == "" || $8 == "") } END { exit (NR == 0 || bad) }' <<< "$out"
+"$work/venv/bin/otherwise-engine" prompt CREATIVE_WRITING surge_then_lull mast_seeding "friction|threshold" | grep '^Idioms (IdiomKB' >/dev/null
 echo "python ok"
 echo "fresh installs ok"

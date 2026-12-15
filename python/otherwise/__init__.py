@@ -16,7 +16,7 @@ from .secondary import SecondaryGraph
 from .synthesis import SynthesisMode, synthesis_instruction, synthesis_prompt
 from .word_vectors import WordVectors, word_vector_rows
 
-__version__ = "0.2.1"
+__version__ = "0.6.0"
 
 __all__ = [
     "AssociationGraph", "AssociationIndex", "AssociationPath", "BisociativeGraph", "ConceptNode", "DataDir",

@@ -1,0 +1,97 @@
+{
+  "documents": 15928,
+  "fields": [
+    {
+      "sector": "ai",
+      "field": "agents_orchestration",
+      "documents": 1500,
+      "nodes": 5742,
+      "edges": 17678,
+      "nonempty_vectors": 2015
+    },
+    {
+      "sector": "ai",
+      "field": "automation",
+      "documents": 1500,
+      "nodes": 5319,
+      "edges": 13154,
+      "nonempty_vectors": 1919
+    },
+    {
+      "sector": "ai",
+      "field": "computer_vision",
+      "documents": 1500,
+      "nodes": 5584,
+      "edges": 20752,
+      "nonempty_vectors": 2055
+    },
+    {
+      "sector": "ai",
+      "field": "hypothetical",
+      "documents": 928,
+      "nodes": 3442,
+      "edges": 7439,
+      "nonempty_vectors": 1069
+    },
+    {
+      "sector": "ai",
+      "field": "llm",
+      "documents": 1500,
+      "nodes": 5548,
+      "edges": 17018,
+      "nonempty_vectors": 2061
+    },
+    {
+      "sector": "ai",
+      "field": "models_available",
+      "documents": 1500,
+      "nodes": 5918,
+      "edges": 21729,
+      "nonempty_vectors": 2347
+    },
+    {
+      "sector": "ai",
+      "field": "neural_nets",
+      "documents": 1500,
+      "nodes": 5529,
+      "edges": 16443,
+      "nonempty_vectors": 2087
+    },
+    {
+      "sector": "ai",
+      "field": "prompting",
+      "documents": 1500,
+      "nodes": 5633,
+      "edges": 15105,
+      "nonempty_vectors": 1862
+    },
+    {
+      "sector": "ai",
+      "field": "research_experimental",
+      "documents": 1500,
+      "nodes": 5526,
+      "edges": 15891,
+      "nonempty_vectors": 1954
+    },
+    {
+      "sector": "ai",
+      "field": "robotics",
+      "documents": 1500,
+      "nodes": 5760,
+      "edges": 23537,
+      "nonempty_vectors": 2140
+    },
+    {
+      "sector": "ai",
+      "field": "safety_alignment",
+      "documents": 1500,
+      "nodes": 5454,
+      "edges": 13794,
+      "nonempty_vectors": 1769
+    }
+  ],
+  "min_df": 6,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false
+}

@@ -5,10 +5,10 @@
 - [x] npm package (selection and feedback layer, CLI, compiled engine), 9 tests plus CLI regression
 - [x] Python port, 67 tests
 - [x] Skill builder, data package builder
-- [x] .azp package built and verified (docs/AZP.md); store submission awaits Az
+- [x] .azp package built and verified (docs/AZP.md); the store already lists 0.1.1 (HereLiesAz/azphalt submissions); the update pull request awaits Az
 - [x] SWOW and idioms in every distribution (hard deps; scripts/verify-fresh-install.sh; BundledDataTest)
 - [x] IMAGE_PREMISE mode in Kotlin, JS CLI and Python (meanings only; goldens in tests/fixtures/prompt-image-premise-golden.txt)
-- [ ] Version bump (minor, additive) before tagging, after Az confirms the tag plan
+- [x] Version bump to 0.6.0 in every file that carries it (Az chose v0.6.0, 2026-12-15); tag `v0.6.0` itself waits for Az
 - [ ] CI: central workflows requested in .github/workflow-request.yml; first central run unverified
 - [ ] Publish (needs Az's go-ahead and accounts, docs/PUBLISHING.md)
 - [ ] Python parity for the JS CLI's select/swow subcommands (not ported)
@@ -83,3 +83,28 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - noaa.gov: 500 rows at `--from 2018`, all `http` (CDX `original` is the crawl URL, not what the site serves), so 0 survived the https-only rule. Fix: `archived_key` treats http (port 80/none) as its https equivalent; refused: other ports, userinfo, non-http(s). Test `test_http_originals_count_as_their_https_equivalent`.
 - [ ] Rerun the science Wayback crawl in the crawler repo and confirm noaa.gov yields documents.
 - [ ] GitLab is out of compute minutes; crawls now run in `azcamehere/otherwise-crawler` (Actions > Acquire).
+
+## Release 0.6.0 (Az: "Use v0.6.0", 2026-12-15)
+
+- [x] Versions aligned at 0.6.0 (`version.properties`, `kotlin/build.gradle.kts`, `kotlin/data/build.gradle.kts`, `js/package.json` and its data dependency, `python/pyproject.toml` and its data pin, `python/otherwise/__init__.py`, `azp/manifest.json`, `azp/package.json` and lock, `scripts/build_data_packages.py`); docs/PUBLISHING.md and docs/AZP.md state what was checked
+- [ ] Az: confirm npm scope `@hereliesaz` and the central `NPM_AUTH_TOKEN`; register PyPI trusted publishers for `otherwise-engine` and `otherwise-engine-data`; first central run is unverified
+- [ ] Az: merge the PRs that should be in the release, then tag `v0.6.0` (publishes data packages and engine through the central workflows; data packages must land before the engine)
+- [ ] Az: store update PR to HereLiesAz/azphalt (skill 0.6.0) and, if wanted, the seed pack as a new submission (this session has read access only)
+- [ ] `scripts/verify-fresh-install.sh` before tagging (needs network installs)
+
+## Aive consumption (request relayed 2026-12-15; HereLiesAz/aive uses the Kotlin module for bisociation)
+
+Aive builds a `BisociativeGraph` from its own memory (Category tags are the hubs) and asks the engine for a prompt per mode. Goal: like-kind work lives here once. Existing public Kotlin signatures stay; additions only. No publish or tag without Az's go-ahead. Kotlin only for now; the Python and JS ports of the new APIs are open (docs/DEVELOPMENT.md step 3 asks for them; Aive needs only Kotlin, so Az decides).
+
+- [x] 1. Canonical pair record: `PairLine` / `PairRecord` / `NoPair` (format and parse of `anchor × remote via hub` and `none: reason`), `PairRecord.toGap()`, `StructuralGap.toPairRecord()`, `synthesisPrompt(pair, mode, options)` (PairRecordTest)
+- [x] 2. Untrusted-text option: `PromptOptions(untrustedText = true)` quotes names as JSON strings and leads with one sentence; default output unchanged byte for byte (PromptOptionsTest)
+- [x] 3. One-call candidate selection from any graph: `BisociativeGraph.rankCandidates(CandidateOptions)`, least used first, then novelty, then ids; remoteness optional; communities computed once (CandidatesTest)
+- [x] 4. Kotlin secondary retrieval: `SecondaryGraph` / `EvidenceSpace` over text inputs, same results as the Python module on a shared fixture (SecondaryGraphTest)
+  - [ ] evidence-by-default in the JVM data artifact stays open: the research corpora are not bundled (size, their own terms). Python and JS `rank` already return it by default when an evidence directory exists, so the "JS `rank.mjs` parity" and "Kotlin secondary retrieval" items above are done for the library and open only for bundling.
+- [x] 5. Mechanism suggestions from note text: `MechanismSuggester` (suggestions only, at least two distinct words, never links), loads `core/lexicon.tsv` or an app's own word lists (MechanismSuggesterTest, MechanismSuggesterBundledTest). Coverage is bounded by the word lists: the bundled lexicon needs two of a mechanism's WordNet terms or VerbNet verbs in one note.
+- [x] 6. SWOW optional in Kotlin: it already was (`setAssociativeCost`, `wordVector`); docs/DATASETS.md now states what an app without SWOW gets and the Gradle `exclude` (checked in an empty consumer); EngineNeedsNoBundledDataTest guards that engine code never references the data module
+  - [ ] Az: a JVM data split (MIT-only core vs SWOW) would make the exclusion unnecessary; it changes what `com.hereliesaz:otherwise` depends on, so not done
+- [x] 7. Seed pack: `azp/seed/` (13 system archetypes as mechanism rows plus definitions, 40 rhetorical devices; MIT, original text), `azp/build-seed.js` builds and verifies `otherwise-seed-0.1.0.azp` (kind `asset`; deterministic). SeedPackTest.
+  - [ ] Az: sign, publish and store submission; Aive's expected package shape is unconfirmed (asset kind with TSV files is my choice)
+- [x] `js/test/cli.test.mjs`: the `rank` helper passes `--no-secondary`; with `research/corpora/derived` present the CLI appended the evidence section and the column checks failed (pre-existing on main, not from this work)
+- [ ] Python and JS ports of items 1 to 5 (decision for Az); version bump and tag (Az)
