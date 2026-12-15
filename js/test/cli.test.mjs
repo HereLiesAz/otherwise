@@ -7,7 +7,8 @@ import assert from 'node:assert/strict';
 
 const script = (name) => new URL(`../bin/${name}`, import.meta.url).pathname;
 const run = (name, args = [], input = '') => spawnSync('node', [script(name), ...args], { input, encoding: 'utf8' });
-const rank = (input, args = []) => run('rank.mjs', args, JSON.stringify(input));
+// A checkout that has research/corpora/derived makes rank append an evidence section by default; these tests read the ranked rows only.
+const rank = (input, args = []) => run('rank.mjs', args.includes('--secondary') ? args : [...args, '--no-secondary'], JSON.stringify(input));
 const cols = (stdout) => stdout.replace(/\n$/, '').split('\n').map((l) => l.split('\t'));
 const rows = [
   't1\tPROBLEM_TENSION\tsoftware\tqueue|latency',

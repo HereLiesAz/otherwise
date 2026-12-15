@@ -1,0 +1,18 @@
+{
+  "azphalt": "0.1",
+  "id": "com.hereliesaz.azphalt.otherwise-seed",
+  "name": "Otherwise seed pack",
+  "version": "0.1.0",
+  "author": "HereLiesAz",
+  "description": "Seed concepts for the otherwise engine: 13 system archetypes as typed mechanism rows with one-line definitions, and 40 rhetorical devices usable as the rhetorical device of a reframing prompt. Plain TSV in the engine's own formats; no model, network or third-party data.",
+  "homepage": "https://github.com/HereLiesAz/otherwise",
+  "license": "MIT",
+  "compat": ">=0.1",
+  "kind": "asset",
+  "assets": [
+    { "path": "seed/system-archetypes.rows.tsv" },
+    { "path": "seed/system-archetypes.definitions.tsv" },
+    { "path": "seed/rhetorical-devices.tsv" },
+    { "path": "seed/README.md" }
+  ]
+}
