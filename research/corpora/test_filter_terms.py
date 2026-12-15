@@ -92,7 +92,7 @@ class FilterTests(unittest.TestCase):
 
     def test_threshold_logic(self):
         names = md.select_sources(self.derived)
-        feats = ft.collect_features(self.derived, names, self.params, ft.WEB_PREFIXES, ())
+        feats = ft.collect_features(self.derived, names, self.params, ft.classify_runs(self.derived, names, ft.WEB_PREFIXES))
         b = ft.flag_boilerplate(feats, self.params)
         self.assertIn("nav", b)
         self.assertNotIn("both", b)  # also in the top decile of a scholarly run
@@ -144,7 +144,7 @@ class FilterTests(unittest.TestCase):
             make_run(d, run, {key: spec(nodes)})
         make_run(d, "arxiv", {"science--physics": spec(ranked())})
         names = md.select_sources(d)
-        feats = ft.collect_features(d, names, self.params, ft.WEB_PREFIXES, ())
+        feats = ft.collect_features(d, names, self.params, ft.classify_runs(d, names, ft.WEB_PREFIXES))
         p = dict(self.params, min_web_runs=2, min_web_sectors=3, min_runs=3, min_sectors=3)
         flagged = ft.flag_boilerplate(feats, p)
         self.assertIn("furniture", flagged)  # top decile in all four web sectors
@@ -364,6 +364,87 @@ class RemovedSetTests(unittest.TestCase):
         vec = {json.loads(l)["term"]: json.loads(l)["context"] for l in (g / "vectors.jsonl").read_text().splitlines()}
         self.assertEqual(vec["n4"], {})
         self.assertGreater(len(vec["n1"]), 0)
+
+
+def write_provenance(derived, run, docs):
+    (Path(derived) / run / "provenance.jsonl").write_text("".join(json.dumps(d) + "\n" for d in docs), encoding="utf-8")
+
+
+def doaj_docs(n, scraped):
+    return [{"id": i, "record_kind": "doaj_article_text", "fulltext_url": f"https://x.org/{i}",
+             "used_fulltext": i < scraped, "warc_id": "science|engineering|x", "url": f"https://x.org/{i}"} for i in range(n)]
+
+
+class ClassifyTests(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.derived = Path(self._tmp.name) / "derived"
+        self.derived.mkdir()
+
+    def add(self, name, docs, key="science--physics"):
+        make_run(self.derived, name, {key: spec(ranked())})
+        if docs is not None:
+            write_provenance(self.derived, name, docs)
+
+    def test_each_source_kind(self):
+        self.add("a-wayback", [{"acquisition": "wayback", "warc_id": "w1", "url": "https://a"}] * 4)
+        self.add("b-cc", [{"warc_id": "<urn:uuid:CC-1>", "url": "https://b", "rights": "derived_graph_only"}] * 4)
+        self.add("c-doaj-high", doaj_docs(20, 10))  # 50% scraped publisher HTML
+        self.add("d-doaj-low", doaj_docs(20, 2))  # 10%: mostly abstracts
+        self.add("e-jats", [{"acquisition": "europepmc", "pmcid": "PMC1", "url": "https://e"}] * 4)
+        self.add("f-title", [{"record_kind": "research_title", "domain": "x"}] * 4)
+        self.add("g-stm", [{"url": "https://g.org/article", "rights": "CC BY"}] * 4)
+        names = md.select_sources(self.derived)
+        c = ft.classify_runs(self.derived, names)
+        self.assertEqual({n: c[n]["class"] for n in names}, {
+            "a-wayback": "web", "b-cc": "web", "c-doaj-high": "web", "d-doaj-low": "reference",
+            "e-jats": "reference", "f-title": "reference", "g-stm": "reference"})
+        self.assertEqual({c[n]["basis"] for n in names}, {"metadata"})
+        self.assertIn("scraped_share=0.500", c["c-doaj-high"]["evidence"])
+        self.assertIn("used_fulltext", c["c-doaj-high"]["evidence"])
+        self.assertEqual(ft.classify_runs(self.derived, names, web_fraction=0.05)["d-doaj-low"]["class"], "web")
+        self.assertEqual(ft.classify_runs(self.derived, names, web_fraction=0.6)["c-doaj-high"]["class"], "reference")
+
+    def test_fallback_without_metadata(self):
+        self.add("wayback-x", None)
+        self.add("plain", None)
+        (self.derived / "empty").mkdir()
+        make_run(self.derived, "empty", {"science--physics": spec(ranked())})
+        write_provenance(self.derived, "empty", [])
+        c = ft.classify_runs(self.derived, ["wayback-x", "plain", "empty"])
+        self.assertEqual((c["wayback-x"]["class"], c["wayback-x"]["basis"]), ("web", "fallback_name_prefix"))
+        self.assertEqual((c["plain"]["class"], c["plain"]["basis"]), ("reference", "fallback_name_prefix"))
+        self.assertEqual(c["empty"]["basis"], "fallback_name_prefix")
+
+    def test_overrides_win(self):
+        self.add("wayback-y", [{"acquisition": "wayback"}] * 3)
+        self.add("t", [{"record_kind": "research_title"}] * 3)
+        c = ft.classify_runs(self.derived, ["wayback-y", "t"], web_prefixes=("t",), scholarly=("wayback-y",))
+        self.assertEqual((c["wayback-y"]["class"], c["wayback-y"]["basis"]), ("reference", "override"))
+        self.assertEqual((c["t"]["class"], c["t"]["basis"]), ("web", "override"))
+
+    def test_scraped_run_does_not_shield_furniture(self):
+        # neutral names: classification must come from metadata, not prefixes
+        rows = [("pub-s", "science--physics", doaj_docs(10, 6)),
+                ("pub-b", "business--finance", [{"warc_id": "<urn:uuid:x>"}] * 5),
+                ("pub-c", "creative--music", [{"acquisition": "commoncrawl"}] * 5)]
+        for name, key, docs in rows:
+            make_run(self.derived, name, {key: spec(ranked(["skip to main content", "skip"], n=80))})
+            write_provenance(self.derived, name, docs)
+        make_run(self.derived, "clean", {"science--physics": spec(ranked(n=80) | {"skip": 0.0004})})
+        write_provenance(self.derived, "clean", [{"record_kind": "research_title"}] * 5)
+        names = md.select_sources(self.derived)
+        params = dict(ft.DEFAULTS, min_runs=3, min_sectors=3, min_web_runs=3, min_web_sectors=3, scholarly_max=0.8)
+        classes = ft.classify_runs(self.derived, names)
+        self.assertEqual([n for n in names if classes[n]["class"] == "web"], ["pub-b", "pub-c", "pub-s"])
+        feats = ft.collect_features(self.derived, names, params, classes)
+        flagged = ft.flag_boilerplate(feats, params)
+        self.assertIn("skip", flagged)  # the scraped-HTML run is web, so its high rate is evidence, not a shield
+        self.assertIn("skip to main content", flagged)
+        forced = ft.classify_runs(self.derived, names, scholarly=("pub-s", "clean"))
+        feats2 = ft.collect_features(self.derived, names, params, forced, ("pub-s", "clean"))
+        self.assertNotIn("skip", ft.flag_boilerplate(feats2, params))  # a high rate in a REAL reference run does shield
 
 
 if __name__ == "__main__":

@@ -15,7 +15,7 @@ Reasons, in priority order:
 - boilerplate: data-driven, across the selected runs. A term is flagged when ALL hold:
     runs >= B            appears in at least B distinct source runs;
     sectors >= S         in at least S distinct sectors;
-    web_runs >= W        in at least W web-crawled runs (names starting wayback- or commoncrawl-) its balanced_rate is
+    web_runs >= W        in at least W web runs (runs of scraped web pages, classified automatically, see below) its balanced_rate is
                          in the top decile of some field (fraction of that field's terms with a strictly lower rate
                          >= --web-decile);
     web_sectors >= WS    those top-decile web fields span at least WS distinct sectors (site furniture is high
@@ -24,6 +24,11 @@ Reasons, in priority order:
                          default to every selected run that is NOT web-crawled (scholarly and title corpora), so words
                          that are genuinely topical in a title or scholarly corpus ('business', 'story', 'love')
                          are kept; --scholarly-run NAME (repeatable) restricts the reference set.
+  Web runs are classified from each run's recorded provenance, not its name: a document is a scraped page when its
+  provenance records acquisition wayback/commoncrawl, a capture-style warc_id (<urn:...>, wayback:...), or used_fulltext true with a fulltext_url (publisher
+  HTML); a run is web when at least --web-fraction (default 0.25) of its documents are. The run table (class, basis,
+  evidence) is printed and stored in filter-report.json. --web-prefix and --scholarly-run override it; a run without a
+  usable provenance.jsonl falls back to the wayback-/commoncrawl- name prefixes (basis fallback_name_prefix).
   By default (--scope web) a flagged term is removed only from web runs; every other run is left untouched and is not
   copied to the output. --scope all removes it from every selected run. In --merged mode no rates exist, so the rate
   conditions are replaced by: contributed by at least W web runs and by no non-web run.
@@ -80,18 +85,75 @@ def is_web(name, prefixes):
     return name.startswith(tuple(prefixes))
 
 
-def reference_runs(names, web_prefixes, scholarly):
-    """Reference (non-web) run names: the explicit --scholarly-run list, else every selected non-web run."""
-    return set(scholarly) if scholarly else {n for n in names if not is_web(n, web_prefixes)}
+WEB_ACQUISITIONS = ("wayback", "commoncrawl")
+WEB_FRACTION = 0.25
+# A real capture id: a WARC record urn (Common Crawl) or wayback:<timestamp>:<digest>. Other runs reuse the field as a shard key.
+WARC_CAPTURE_PREFIXES = ("<urn:", "wayback:")
 
 
-def collect_features(derived, names, params, web_prefixes, scholarly):
+def classify_run(run_dir, web_fraction=WEB_FRACTION):
+    """Classify a run from its provenance.jsonl: web when the share of scraped-page documents >= web_fraction.
+
+    A document counts as a scraped web page when it records acquisition wayback/commoncrawl, or a warc_id that is a capture id (<urn:... or wayback:..., not the shard key other runs store there), or used_fulltext true with a fulltext_url (the text came from a fetched publisher HTML page).
+    Abstract-only records, JATS XML (Europe PMC), arXiv/STM/title records and the title corpora record none of these.
+    Returns (class, evidence) or None when the run has no usable provenance.
+    """
+    path = Path(run_dir) / "provenance.jsonl"
+    if not path.is_file():
+        return None
+    total, via = 0, Counter()
+    with path.open(encoding="utf-8") as f:
+        for line in f:
+            if not line.strip():
+                continue
+            doc = json.loads(line)
+            total += 1
+            if doc.get("acquisition") in WEB_ACQUISITIONS:
+                via["acquisition"] += 1
+            elif str(doc.get("warc_id", "")).startswith(WARC_CAPTURE_PREFIXES):
+                via["warc_capture_id"] += 1
+            elif str(doc.get("used_fulltext")).lower() == "true" and doc.get("fulltext_url"):
+                via["used_fulltext"] += 1
+    if not total:
+        return None
+    share = sum(via.values()) / total
+    cls = "web" if share >= web_fraction else "reference"
+    return cls, f"docs={total};scraped_share={share:.3f};via={dict(sorted(via.items()))};web_fraction={web_fraction}"
+
+
+def classify_runs(derived, names, web_prefixes=(), scholarly=(), web_fraction=WEB_FRACTION):
+    """Per run {class, basis, evidence}. Overrides win (--scholarly-run, --web-prefix), then provenance, then name prefix."""
+    out = {}
+    for name in names:
+        if name in scholarly:
+            out[name] = {"class": "reference", "basis": "override", "evidence": "--scholarly-run"}
+        elif web_prefixes and is_web(name, web_prefixes):
+            out[name] = {"class": "web", "basis": "override", "evidence": "--web-prefix"}
+        else:
+            meta = classify_run(Path(derived) / name, web_fraction)
+            if meta:
+                out[name] = {"class": meta[0], "basis": "metadata", "evidence": meta[1]}
+            else:
+                cls = "web" if is_web(name, WEB_PREFIXES) else "reference"
+                out[name] = {"class": cls, "basis": "fallback_name_prefix",
+                             "evidence": "no usable provenance.jsonl; matched default prefixes wayback-/commoncrawl-"
+                             if cls == "web" else "no usable provenance.jsonl; no default prefix matched"}
+    return out
+
+
+def reference_runs(classes, scholarly):
+    """Reference run names: the explicit --scholarly-run list, else every run classified as not web."""
+    return set(scholarly) if scholarly else {n for n, c in classes.items() if c["class"] != "web"}
+
+
+def collect_features(derived, names, params, classes, scholarly=()):
     """Pass 1: per term [runs_mask, sectors_mask, web_top_runs_mask, reference_max_fraction (-1 absent), web_top_sectors_mask]."""
     feats = {}
     sectors = {}
+    refs = reference_runs(classes, scholarly)
     for i, name in enumerate(names):
         src = md.load_source(derived, name, ("nodes.tsv",))
-        web, sch = is_web(name, web_prefixes), name in reference_runs(names, web_prefixes, scholarly)
+        web, sch = classes[name]["class"] == "web", name in refs
         for key, directory in src["fields"].items():
             sector = sectors.setdefault(key.partition("--")[0], len(sectors))
             rows = [(t, float(r)) for t, _df, r in md.read_tsv(directory / "nodes.tsv", md.NODE_HEADER)]
@@ -331,7 +393,7 @@ def write_removed_global(directory, gacc, max_bytes):
 
 def run_derived(derived, output, includes, superseded, params, web_prefixes, scholarly, stop, drop_empty, min_context,
                 min_field_terms, degenerate_below, max_mib, scope="web", removed_output=None, removed_global=False,
-                removed_own_output=None, removed_own_global=None):
+                removed_own_output=None, removed_own_global=None, web_fraction=WEB_FRACTION):
     if scope not in ("web", "all"):
         raise ValueError("scope must be web or all")
     output = Path(output)
@@ -356,13 +418,14 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
     if not names:
         raise ValueError("No sources selected")
     max_bytes = int(max_mib * 1024 * 1024)
-    feats = collect_features(derived, names, params, web_prefixes, scholarly)
+    classes = classify_runs(derived, names, web_prefixes, scholarly, web_fraction)
+    feats = collect_features(derived, names, params, classes, scholarly)
     boiler = flag_boilerplate(feats, params)
     report = {"mode": "derived", "params": dict(params, drop_empty_vectors=drop_empty, min_context_size=min_context,
-                                                  min_field_terms=min_field_terms, web_prefixes=list(web_prefixes),
-                                                  reference_runs=sorted(reference_runs(names, web_prefixes, scholarly)), scope=scope,
+                                                  min_field_terms=min_field_terms, web_prefixes_override=list(web_prefixes), web_fraction=web_fraction,
+                                                  reference_runs=sorted(reference_runs(classes, scholarly)), scope=scope,
                                                   stoplist_terms=len(stop)),
-              "sources": {}, "fields": [], "omitted_fields": [], "untouched_runs": [], "distribution": distribution_report(feats, params),
+              "sources": {}, "run_classification": classes, "fields": [], "omitted_fields": [], "untouched_runs": [], "distribution": distribution_report(feats, params),
               "borderline_kept": borderline({t: f for t, f in feats.items() if t not in boiler and t not in stop}, params),
               "boilerplate_terms": len(boiler), "raw_text_retained": False}
     output.mkdir(parents=True)
@@ -386,9 +449,9 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
             for name in names:
                 src = md.load_source(derived, name)
                 report["sources"][name] = {"graph_manifest_sha256": src["sha256"], "skipped": src["skipped"],
-                                           "web": is_web(name, web_prefixes),
-                                           "reference": name in reference_runs(names, web_prefixes, scholarly)}
-                if scope == "web" and not is_web(name, web_prefixes):
+                                           "web": classes[name]["class"] == "web",
+                                           "reference": name in reference_runs(classes, scholarly)}
+                if scope == "web" and classes[name]["class"] != "web":
                     report["untouched_runs"].append(name)  # left as is in derived/, not copied
                     continue
                 manifest = json.loads((Path(derived) / name / "graph-manifest.json").read_text(encoding="utf-8"))
@@ -404,7 +467,7 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
                                        max_bytes, name, key, tw,
                                        removed_output / name / key if removed_output else None, rw, gacc,
                                        own_output / name / key if own_output else None, own_total)
-                    row["web"] = is_web(name, web_prefixes)
+                    row["web"] = classes[name]["class"] == "web"
                     rows[key] = row
                     report["fields"].append(row)
                 for entry in manifest.get("fields", []):
@@ -616,8 +679,11 @@ def main():
     p.add_argument("--web-decile", type=float, default=DEFAULTS["web_decile"], help="rate fraction for 'top decile' (default 0.9)")
     p.add_argument("--scholarly-max", type=float, default=DEFAULTS["scholarly_max"],
                    help="P: reference runs must be absent or below this rate fraction (default 0.8)")
-    p.add_argument("--web-prefix", action="append", help="run name prefix of web-crawled runs (default wayback-, commoncrawl-)")
-    p.add_argument("--scholarly-run", action="append", help="reference run name, repeatable (default: every selected non-web run)")
+    p.add_argument("--web-prefix", action="append",
+                   help="override: runs with this name prefix are web runs (default: classify automatically from provenance)")
+    p.add_argument("--web-fraction", type=float, default=WEB_FRACTION,
+                   help="a run is web when at least this share of its documents are scraped pages (default 0.25)")
+    p.add_argument("--scholarly-run", action="append", help="override: reference run name, repeatable (default: every run not classified web)")
     p.add_argument("--stoplist", type=Path)
     p.add_argument("--drop-empty-vectors", action="store_true")
     p.add_argument("--min-context-size", type=int, default=0)
@@ -627,7 +693,7 @@ def main():
     a = p.parse_args()
     params = {"min_runs": a.min_runs, "min_sectors": a.min_sectors, "min_web_runs": a.min_web_runs, "min_web_sectors": a.min_web_sectors,
               "web_decile": a.web_decile, "scholarly_max": a.scholarly_max}
-    web_prefixes = tuple(a.web_prefix or WEB_PREFIXES)
+    web_prefixes = tuple(a.web_prefix or ())
     scholarly = tuple(a.scholarly_run or ())
     stop = read_stoplist(a.stoplist) if a.stoplist else set()
     start = time.time()
@@ -637,14 +703,17 @@ def main():
             r = run_derived(a.derived, a.output, a.include, superseded, params, web_prefixes, scholarly, stop,
                             a.drop_empty_vectors, a.min_context_size, a.min_field_terms, a.degenerate_below, a.max_mib,
                             a.scope, a.removed_output, a.removed_global,
-                            a.removed_own_output, a.removed_own_global)
+                            a.removed_own_output, a.removed_own_global, a.web_fraction)
         else:
             if a.removed_output or a.removed_own_output or a.removed_own_global:
                 raise ValueError("--removed-output, --removed-own-output and --removed-own-global are not supported with --merged")
-            r = run_merged(a.merged, a.output, params, web_prefixes, scholarly, stop, a.drop_empty_vectors,
+            r = run_merged(a.merged, a.output, params, web_prefixes or WEB_PREFIXES, scholarly, stop, a.drop_empty_vectors,
                            a.min_context_size, a.max_mib)
     except ValueError as exc:
         raise SystemExit(f"filter_terms: {exc}")
+    if "run_classification" in r:
+        for n, c in sorted(r["run_classification"].items()):
+            print(f"run {n}\t{c['class']}\t{c['basis']}\t{c['evidence']}")
     print(f"filtered {len(r['fields'])} field graphs: {r['nodes_in']} -> {r['nodes_out']} nodes, removed "
           f"{r['removed_by_reason_total']}, {r['boilerplate_terms']} boilerplate terms, {time.time() - start:.1f}s")
 
