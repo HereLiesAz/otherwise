@@ -1,5 +1,5 @@
 # otherwise
-
+[![](https://jitpack.io/v/HereLiesAz/otherwise.svg)](https://jitpack.io/#HereLiesAz/otherwise)
 **Make AI fight the slop for you.**
 
 AI can mistake dissatisfaction for direction, making increasingly specific decisions without knowing what the user wants. otherwise finds unexpected connections and helps discover which possibilities serve the user's intent. See [AI Slop: 42 and the Monty Hall Paradox](docs/AI-SLOP-42-AND-THE-MONTY-HALL-PARADOX.md).
