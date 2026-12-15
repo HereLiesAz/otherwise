@@ -22,7 +22,7 @@ node scripts/build-engine.mjs                  # copy the compiled engine into j
 ## Tests
 
 ~~~sh
-scripts/kotlin-check.sh                        # 47 JVM tests, including golden parity against tests/fixtures
+scripts/kotlin-check.sh                        # JVM tests (113 on 2026-12-15), including golden parity against tests/fixtures; compiles JS and Wasm
 (cd js && npm test)                            # 9 unit tests (selection, feedback)
 node js/test/cli.test.mjs                      # CLI regression over rank, prompt, select, swow
 python3 -m unittest discover -s python/tests   # 67 tests, 2 skipped (the local workflow is a central tracker)

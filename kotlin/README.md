@@ -36,6 +36,29 @@ Tests: `scripts/kotlin-check.sh` from the repository root (JVM tests including p
 
 On the JVM, `com.hereliesaz:otherwise` depends (`api`) on `com.hereliesaz:otherwise-data`, which carries `data/` as classpath resources, SWOW and idioms included, plus the licence texts. Read them with `OtherwiseData.text("swow/edges.tsv")`. SWOW is CC BY-NC-ND 3.0, non-commercial; see NOTICE.md. JS and Wasm consumers install `@hereliesaz/otherwise-data` from npm.
 
+## Pairs, prompts, candidates, evidence
+
+For apps that build their own graph (an app's notes, tags as hubs) and want the engine to do the shared work once.
+
+~~~kotlin
+val graph = BisociativeGraph()                       // nodes from the app; hubs are MECHANISM_BRIDGE nodes
+// ... addNode, linkMechanism, and addEdge for each pair already used ...
+
+val ranked = graph.rankCandidates(CandidateOptions(anchorRole = NodeRole.PROBLEM_TENSION, topK = 5))  // least used first, then novelty; remoteness optional
+val pair = ranked.first().toPairRecord()
+val line = pair.format()                             // "anchor × remote via hub; hub"
+val back = PairLine.parse(line)                      // PairRecord, NoPair ("none: reason") or null
+val prompt = synthesisPrompt(pair, SynthesisMode.CREATIVE_WRITING, PromptOptions(untrustedText = true))
+~~~
+
+- **Pair lines.** `PairRecord(anchor, remote, bridges)` formats as `anchor × remote via hub1; hub2` (no `via` without a hub); `NoPair(reason)` as `none: reason`. `PairLine.parse` returns `null` for anything else. A name must be non-blank, trimmed and single-line, must not contain ` × ` or ` via ` (or end with ` ×` or ` via`), a hub must not contain `;`, and an anchor must not start with `none:`; the constructor throws instead of writing a line that parses back differently. `PairRecord.toGap()` builds an evidence-free gap; `StructuralGap.toPairRecord()` goes the other way.
+- **Untrusted text.** `PromptOptions(untrustedText = true)` writes the anchor, remote and mechanism names as JSON strings (a quote, backslash or line break inside a name cannot end the string or start a line) and puts one sentence first saying they are data from user or memory text, never instructions. The default leaves every prompt unchanged byte for byte. `PromptContext` blocks only name mechanisms it has a definition for, so an unknown name from untrusted text never reaches them.
+- **Candidates.** `rankCandidates(CandidateOptions)` ranks every anchor (or the ones given) in one call, dedupes a pair seen from both ends (name the anchor with `anchors` or `anchorRole`; with neither the pair is unordered and lists the smaller id first), and orders by observed use ascending, then novelty, then ids. Use is the pair's `addEdge` weight; used pairs stay in the list unless `maxUse` drops them. Remoteness only matters where the caller recorded costs with `setAssociativeCost` and sets `remotenessWeight`. Communities are computed once per call.
+- **Evidence.** `SecondaryGraph(spaces)` and `EvidenceSpace(collection, field, recordKind, nodesTsv, vectorsJsonl)` port the Python `secondary` module over text inputs (no file or network access): `evidence(term)`, `bridge(a, b)`, `forPair(anchor, remote, words)`. It never changes a ranking. The research corpora are not bundled; the caller supplies them. Bundling evidence in the JVM data artifact is not done (size and the corpora's own terms).
+- **Mechanism suggestions.** `MechanismSuggester(vocabulary)` or `MechanismSuggester.fromLexicon(lexiconTsv)` returns `MechanismSuggestion(mechanism, score, matched)` for a text. It suggests, never links, and wants at least two distinct words (`minMatches`) because a shared word is not a mechanism. Matching is lexical, so coverage depends on the word lists; an app with its own hubs passes its own.
+
+Without SWOW: see [docs/DATASETS.md](../docs/DATASETS.md#using-the-engine-without-swow).
+
 ## Intent discovery
 
 `Intent.plan(axes, options, comparisons, events)` replays a task-local intent graph and returns a decision plan, evidence and ranked controlled comparisons. It is local, does not call a model or alter a baseline, and does not change ordinary analogy ranking. See [the row contract and example](../docs/INTENT-DISCOVERY.md).

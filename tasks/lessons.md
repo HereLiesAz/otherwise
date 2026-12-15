@@ -9,3 +9,5 @@
 - Collectors keep everything they find. Noise (off-topic pages, loose category members, weak matches) is filtered afterward on the graphs, never at collection time (Az, 2026-12-13).
 - Run a new collector against its live API before relying on it: Crossref rejected `select=language`, and DOAJ rejected `sort=id`, stores language as `EN`, caps pages at 50 and has DOI-less old records. Offline tests with injected fakes did not catch any of this.
 - The GitHub Actions runner takes at most 64 arguments per script; split long `--scope` lists into batches of 30.
+- Tests that read `rank` output must pass `--no-secondary`: with `research/corpora/derived` in the checkout the CLI appends an evidence section by default (js/test/cli.test.mjs broke when the derived graphs landed).
+- The Kotlin module is the source of truth; run `scripts/kotlin-check.sh`, then `node scripts/build-engine.mjs` before the JS tests, since `js/engine` is generated and absent from a fresh checkout.

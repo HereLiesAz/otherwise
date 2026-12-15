@@ -83,3 +83,20 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - noaa.gov: 500 rows at `--from 2018`, all `http` (CDX `original` is the crawl URL, not what the site serves), so 0 survived the https-only rule. Fix: `archived_key` treats http (port 80/none) as its https equivalent; refused: other ports, userinfo, non-http(s). Test `test_http_originals_count_as_their_https_equivalent`.
 - [ ] Rerun the science Wayback crawl in the crawler repo and confirm noaa.gov yields documents.
 - [ ] GitLab is out of compute minutes; crawls now run in `azcamehere/otherwise-crawler` (Actions > Acquire).
+
+## Aive consumption (request relayed 2026-12-15; HereLiesAz/aive uses the Kotlin module for bisociation)
+
+Aive builds a `BisociativeGraph` from its own memory (Category tags are the hubs) and asks the engine for a prompt per mode. Goal: like-kind work lives here once. Existing public Kotlin signatures stay; additions only. No publish or tag without Az's go-ahead. Kotlin only for now; the Python and JS ports of the new APIs are open (docs/DEVELOPMENT.md step 3 asks for them; Aive needs only Kotlin, so Az decides).
+
+- [x] 1. Canonical pair record: `PairLine` / `PairRecord` / `NoPair` (format and parse of `anchor × remote via hub` and `none: reason`), `PairRecord.toGap()`, `StructuralGap.toPairRecord()`, `synthesisPrompt(pair, mode, options)` (PairRecordTest)
+- [x] 2. Untrusted-text option: `PromptOptions(untrustedText = true)` quotes names as JSON strings and leads with one sentence; default output unchanged byte for byte (PromptOptionsTest)
+- [x] 3. One-call candidate selection from any graph: `BisociativeGraph.rankCandidates(CandidateOptions)`, least used first, then novelty, then ids; remoteness optional; communities computed once (CandidatesTest)
+- [x] 4. Kotlin secondary retrieval: `SecondaryGraph` / `EvidenceSpace` over text inputs, same results as the Python module on a shared fixture (SecondaryGraphTest)
+  - [ ] evidence-by-default in the JVM data artifact stays open: the research corpora are not bundled (size, their own terms). Python and JS `rank` already return it by default when an evidence directory exists, so the "JS `rank.mjs` parity" and "Kotlin secondary retrieval" items above are done for the library and open only for bundling.
+- [x] 5. Mechanism suggestions from note text: `MechanismSuggester` (suggestions only, at least two distinct words, never links), loads `core/lexicon.tsv` or an app's own word lists (MechanismSuggesterTest, MechanismSuggesterBundledTest). Coverage is bounded by the word lists: the bundled lexicon needs two of a mechanism's WordNet terms or VerbNet verbs in one note.
+- [x] 6. SWOW optional in Kotlin: it already was (`setAssociativeCost`, `wordVector`); docs/DATASETS.md now states what an app without SWOW gets and the Gradle `exclude` (checked in an empty consumer); EngineNeedsNoBundledDataTest guards that engine code never references the data module
+  - [ ] Az: a JVM data split (MIT-only core vs SWOW) would make the exclusion unnecessary; it changes what `com.hereliesaz:otherwise` depends on, so not done
+- [x] 7. Seed pack: `azp/seed/` (13 system archetypes as mechanism rows plus definitions, 40 rhetorical devices; MIT, original text), `azp/build-seed.js` builds and verifies `otherwise-seed-0.1.0.azp` (kind `asset`; deterministic). SeedPackTest.
+  - [ ] Az: sign, publish and store submission; Aive's expected package shape is unconfirmed (asset kind with TSV files is my choice)
+- [x] `js/test/cli.test.mjs`: the `rank` helper passes `--no-secondary`; with `research/corpora/derived` present the CLI appended the evidence section and the column checks failed (pre-existing on main, not from this work)
+- [ ] Python and JS ports of items 1 to 5 (decision for Az); version bump and tag (Az)
