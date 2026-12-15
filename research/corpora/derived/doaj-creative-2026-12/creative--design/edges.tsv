@@ -1,0 +1,612 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+abstracted	indexed	50	1.00000000	6.07055295
+academic	partner	50	1.00000000	6.07055295
+access	open	50	1.00000000	3.87332838
+access	policy	50	1.00000000	3.87332838
+access	url	50	1.00000000	4.97194066
+access policy	open	50	1.00000000	4.97194066
+aims	describe	5	0.10000000	5.88823140
+aims	process	6	0.12000000	2.83974856
+aims	research	8	0.16000000	2.95703764
+aims	study	11	0.22000000	5.19508422
+allegation	misconduct	50	1.00000000	4.27879348
+allegation	research	50	1.00000000	3.18018120
+allegation	research misconduct	50	1.00000000	4.97194066
+analysis	data	9	0.18000000	2.50622942
+analysis	data reduction	5	0.10000000	3.31206316
+analysis	data reduction data	5	0.10000000	3.40443648
+analysis	documentation	6	0.12000000	3.70655923
+analysis	interviews	7	0.14000000	2.92640067
+analysis	observation	7	0.14000000	2.99284577
+analysis	observation interviews	7	0.14000000	3.12311097
+analysis	techniques	5	0.10000000	2.99897137
+analysis	through	7	0.14000000	2.69755910
+approach	collection	7	0.14000000	3.04373738
+approach	cultural	5	0.10000000	2.92467802
+approach	data	8	0.16000000	2.03004879
+approach	data collection	7	0.14000000	3.20558041
+approach	descriptive	7	0.14000000	3.07882870
+approach	method	5	0.10000000	3.73918606
+approach	qualitative	12	0.24000000	3.07190826
+approach	research	11	0.22000000	2.25784815
+approach	through	7	0.14000000	2.33916151
+approach	used	8	0.16000000	3.97961525
+approach	visual	6	0.12000000	4.58290610
+art	context	5	0.10000000	5.26407709
+art	creating	5	0.10000000	4.47561973
+art	cultural	5	0.10000000	2.62501976
+art	culture	5	0.10000000	4.57092991
+art	digital	6	0.12000000	2.99539355
+art	eduarts	6	0.12000000	0.34409616
+art	eduarts jurnal	6	0.12000000	0.69799429
+art	eduarts jurnal pendidikan	6	0.12000000	0.81556071
+art	education	5	0.10000000	5.26407709
+art	fine	5	0.10000000	4.57092991
+art	illustration	7	0.14000000	3.13244979
+art	inspiration	5	0.10000000	2.94168937
+art	jurnal	5	0.10000000	0.44379552
+art	jurnal pendidikan	5	0.10000000	0.55274671
+art	jurnal pendidikan seni	5	0.10000000	0.70390427
+art	learning	8	0.16000000	3.84701107
+art	pendidikan	5	0.10000000	0.39654264
+art	pendidikan seni	5	0.10000000	0.52437601
+art	students	5	0.10000000	3.87778273
+art	through	8	0.16000000	2.17303463
+arts	fine	5	0.10000000	7.67999087
+author	fees	50	1.00000000	5.37740577
+author	guidelines	50	1.00000000	5.37740577
+authorship	criteria	50	1.00000000	6.07055295
+batik	cultural	6	0.12000000	3.48278892
+batik	eduarts	5	0.10000000	0.83722221
+batik	eduarts jurnal	5	0.10000000	1.19112034
+batik	eduarts jurnal pendidikan	5	0.10000000	1.30868676
+batik	jurnal	5	0.10000000	1.11924313
+batik	jurnal pendidikan	5	0.10000000	1.22819431
+batik	jurnal pendidikan seni	5	0.10000000	1.37935187
+batik	motif	6	0.12000000	5.93952469
+batik	motifs	8	0.16000000	5.93952469
+batik	research	7	0.14000000	2.18165237
+berkarya	seni	6	0.12000000	3.39640430
+carried	out	11	0.22000000	6.83529379
+carried	through	5	0.10000000	3.64894115
+carried out	through	5	0.10000000	4.81209196
+central	java	6	0.12000000	8.19081649
+citation	download	50	1.00000000	4.97194066
+citation	formats	50	1.00000000	3.87332838
+citation	more	50	1.00000000	3.87332838
+citation formats	more	50	1.00000000	4.97194066
+collection	data	13	0.26000000	2.46848909
+collection	descriptive	5	0.10000000	2.69528895
+collection	interviews	11	0.22000000	2.97292069
+collection	observation	10	0.20000000	2.94405561
+collection	observation interviews	10	0.20000000	3.07432080
+collection	qualitative	9	0.18000000	2.73715868
+collection	research	7	0.14000000	1.75879551
+collection	techniques	9	0.18000000	3.18129292
+collection	through	6	0.12000000	2.13794331
+collection techniques	data	9	0.18000000	2.73803103
+collection techniques	interviews	9	0.18000000	3.40951672
+collection techniques	observation	8	0.16000000	3.35817878
+collection techniques	observation interviews	8	0.16000000	3.48844398
+collection techniques	qualitative	7	0.14000000	3.12311097
+collection techniques	research	5	0.10000000	2.05959000
+conclusions	data	6	0.12000000	2.00232424
+conclusions	data presentation	6	0.12000000	3.39594464
+conclusions	data reduction	6	0.12000000	3.39594464
+conclusions	data reduction data	6	0.12000000	3.48831796
+conclusions	drawing	6	0.12000000	3.25874352
+conclusions	presentation	6	0.12000000	3.16110505
+conclusions	reduction	6	0.12000000	3.57240108
+conclusions	reduction data	6	0.12000000	3.64516043
+conclusions	reduction data presentation	6	0.12000000	3.70342934
+conclusions	results	5	0.10000000	3.15646467
+conclusions	show	5	0.10000000	3.74425133
+conflict	interest	50	1.00000000	6.07055295
+copyright	notice	50	1.00000000	6.07055295
+correction	retraction	50	1.00000000	6.07055295
+creating	process	6	0.12000000	3.84305067
+creation	process	8	0.16000000	3.96367865
+creation	work	5	0.10000000	5.93602206
+creative	process	7	0.14000000	4.44918647
+cultural	heritage	10	0.20000000	5.73408072
+cultural	local	11	0.22000000	5.08745355
+cultural	preservation	6	0.12000000	5.73408072
+cultural	research	5	0.10000000	1.63973615
+cultural	through	6	0.12000000	2.35535619
+cultural	values	9	0.18000000	5.29224796
+cultural	work	7	0.14000000	4.58894841
+culture	local	5	0.10000000	6.24490634
+dalam	dan	5	0.10000000	8.37313805
+data	data analysis	5	0.10000000	2.29000631
+data	data presentation	9	0.18000000	2.34716472
+data	data reduction	9	0.18000000	2.34716472
+data	data reduction data	7	0.14000000	2.18822362
+data	descriptive	9	0.18000000	2.13585563
+data	descriptive qualitative	6	0.12000000	2.90311078
+data	document	5	0.10000000	2.98315349
+data	documentation	8	0.16000000	2.44155621
+data	drawing	7	0.14000000	1.95864917
+data	drawing conclusions	6	0.12000000	2.10076431
+data	interviews	16	0.32000000	2.20039415
+data	observation	15	0.30000000	2.20230073
+data	observation interviews	13	0.26000000	2.18946508
+data	presentation	9	0.18000000	2.11232513
+data	qualitative	12	0.24000000	1.87762076
+data	reduction	9	0.18000000	2.52362116
+data	reduction data	9	0.18000000	2.59638052
+data	reduction data presentation	9	0.18000000	2.65464942
+data	research	10	0.20000000	0.96825047
+data	results	7	0.14000000	2.03869188
+data	show	5	0.10000000	2.29000631
+data	study	5	0.10000000	2.19469613
+data	techniques	11	0.22000000	2.23474363
+data	through	12	0.24000000	1.68387051
+data	through observation	5	0.10000000	3.67630067
+data	through observation interviews	5	0.10000000	4.36944785
+data	verification	6	0.12000000	2.10076431
+data analysis	data reduction	5	0.10000000	3.68362671
+data analysis	data reduction data	5	0.10000000	3.77600003
+data analysis	documentation	5	0.10000000	3.89580123
+data analysis	interviews	5	0.10000000	2.96149199
+data analysis	observation	5	0.10000000	3.02793709
+data analysis	observation interviews	5	0.10000000	3.15820229
+data analysis	through	5	0.10000000	2.73265042
+data collection	descriptive	5	0.10000000	2.85713198
+data collection	interviews	11	0.22000000	3.13476372
+data collection	observation	10	0.20000000	3.10589864
+data collection	observation interviews	10	0.20000000	3.23616383
+data collection	qualitative	9	0.18000000	2.89900170
+data collection	research	7	0.14000000	1.92063854
+data collection	techniques	9	0.18000000	3.34313595
+data collection	through	6	0.12000000	2.29978634
+data collection techniques	interviews	9	0.18000000	3.62724020
+data collection techniques	observation	8	0.16000000	3.57590226
+data collection techniques	observation interviews	8	0.16000000	3.70616746
+data collection techniques	qualitative	7	0.14000000	3.34083445
+data collection techniques	research	5	0.10000000	2.27731348
+data presentation	data reduction	9	0.18000000	3.74078513
+data presentation	drawing	7	0.14000000	3.35226958
+data presentation	drawing conclusions	6	0.12000000	3.49438471
+data presentation	reduction	9	0.18000000	3.91724156
+data presentation	research	5	0.10000000	1.66872369
+data presentation	results	6	0.12000000	3.27816160
+data presentation	through	5	0.10000000	2.20202217
+data presentation	verification	6	0.12000000	3.49438471
+data reduction	drawing	7	0.14000000	3.35226958
+data reduction	drawing conclusions	6	0.12000000	3.49438471
+data reduction	presentation	9	0.18000000	3.50594553
+data reduction	through	6	0.12000000	2.38434373
+data reduction	verification	6	0.12000000	3.49438471
+data reduction data	drawing	7	0.14000000	3.44464290
+data reduction data	drawing conclusions	6	0.12000000	3.58675803
+data reduction data	presentation	9	0.18000000	3.59831885
+data reduction data	results	5	0.10000000	3.18821337
+data reduction data	through	6	0.12000000	2.47671705
+data reduction data	verification	6	0.12000000	3.58675803
+describe	process	5	0.10000000	3.75603929
+descriptive	method	5	0.10000000	3.72720987
+descriptive	observation	7	0.14000000	2.62247199
+descriptive	observation interviews	7	0.14000000	2.75273718
+descriptive	qualitative	13	0.26000000	3.13997478
+descriptive	research	10	0.20000000	2.15056178
+descriptive	techniques	5	0.10000000	2.62859758
+descriptive	through	6	0.12000000	2.17303463
+descriptive	used	5	0.10000000	3.49763543
+descriptive qualitative	interviews	5	0.10000000	3.39227491
+descriptive qualitative	observation	5	0.10000000	3.45872001
+descriptive qualitative	observation interviews	5	0.10000000	3.58898520
+descriptive qualitative	research	5	0.10000000	2.63013486
+digital	eduarts	5	0.10000000	0.81983047
+digital	eduarts jurnal	5	0.10000000	1.17372859
+digital	eduarts jurnal pendidikan	5	0.10000000	1.29129502
+digital	illustration	7	0.14000000	3.79050565
+digital	jurnal	5	0.10000000	1.10185138
+digital	jurnal pendidikan	5	0.10000000	1.21080257
+digital	jurnal pendidikan seni	5	0.10000000	1.36196013
+digital	pendidikan	5	0.10000000	1.05459850
+digital	pendidikan seni	5	0.10000000	1.18243187
+digital	seni	5	0.10000000	0.94539921
+discussion	post	50	1.00000000	3.67447752
+discussion	post publication	50	1.00000000	4.97194066
+discussion	publication	50	1.00000000	3.58564630
+document	interviews	5	0.10000000	3.65463918
+document	observation	5	0.10000000	3.72108427
+document	observation interviews	5	0.10000000	3.85134947
+documentation	interviews	12	0.24000000	3.51850700
+documentation	observation	9	0.18000000	3.29727003
+documentation	observation interviews	8	0.16000000	3.30975219
+documentation	through	7	0.14000000	2.75066893
+doi	eduarts	50	1.00000000	0.72139039
+doi	eduarts jurnal	50	1.00000000	1.07528852
+doi	eduarts jurnal pendidikan	50	1.00000000	1.19285494
+doi	eduarts v13i2	8	0.16000000	1.72934831
+doi	eduarts v13i3	8	0.16000000	1.72934831
+doi	eduarts v14i1	5	0.10000000	1.72934831
+doi	eduarts v14i2	5	0.10000000	1.72934831
+doi	eduarts v14i3	5	0.10000000	1.72934831
+doi	eduarts v14i4	14	0.28000000	1.72934831
+doi	https	50	1.00000000	0.89643919
+doi	jurnal	50	1.00000000	1.00341131
+doi	jurnal pendidikan	50	1.00000000	1.11236249
+doi	jurnal pendidikan seni	50	1.00000000	1.26352006
+doi	org	50	1.00000000	1.05300825
+doi	pendidikan	50	1.00000000	0.95615843
+doi	pendidikan seni	50	1.00000000	1.08399180
+doi	seni	50	1.00000000	0.84695913
+doi	v13i2	8	0.16000000	1.57519763
+doi	v13i3	8	0.16000000	1.57519763
+doi	v14i1	5	0.10000000	1.57519763
+doi	v14i2	5	0.10000000	1.57519763
+doi	v14i3	5	0.10000000	1.57519763
+doi	v14i4	14	0.28000000	1.57519763
+doi org	eduarts	50	1.00000000	0.80273603
+doi org	eduarts jurnal	50	1.00000000	1.15663416
+doi org	eduarts jurnal pendidikan	50	1.00000000	1.27420058
+doi org	eduarts v13i2	8	0.16000000	1.81069395
+doi org	eduarts v13i3	8	0.16000000	1.81069395
+doi org	eduarts v14i1	5	0.10000000	1.81069395
+doi org	eduarts v14i2	5	0.10000000	1.81069395
+doi org	eduarts v14i3	5	0.10000000	1.81069395
+doi org	eduarts v14i4	14	0.28000000	1.81069395
+doi org	https	50	1.00000000	0.97778483
+doi org	jurnal	50	1.00000000	1.08475695
+doi org	jurnal pendidikan	50	1.00000000	1.19370813
+doi org	jurnal pendidikan seni	50	1.00000000	1.34486569
+doi org	pendidikan	50	1.00000000	1.03750406
+doi org	pendidikan seni	50	1.00000000	1.16533744
+doi org	seni	50	1.00000000	0.92830477
+doi org	v13i2	8	0.16000000	1.65654327
+doi org	v13i3	8	0.16000000	1.65654327
+doi org	v14i1	5	0.10000000	1.65654327
+doi org	v14i2	5	0.10000000	1.65654327
+doi org	v14i3	5	0.10000000	1.65654327
+doi org	v14i4	14	0.28000000	1.65654327
+drawing	presentation	7	0.14000000	3.11742998
+drawing	reduction	7	0.14000000	3.52872601
+drawing	reduction data	7	0.14000000	3.60148537
+drawing	reduction data presentation	7	0.14000000	3.65975428
+drawing	research	5	0.10000000	1.53152257
+drawing	results	5	0.10000000	2.95863893
+drawing	show	6	0.12000000	3.72874715
+drawing conclusions	presentation	6	0.12000000	3.25954512
+drawing conclusions	reduction	6	0.12000000	3.67084115
+drawing conclusions	reduction data	6	0.12000000	3.74360050
+drawing conclusions	reduction data presentation	6	0.12000000	3.80186941
+drawing conclusions	results	5	0.10000000	3.25490474
+drawing conclusions	show	5	0.10000000	3.84269141
+editorial	team	50	1.00000000	5.37740577
+eduarts	https	50	1.00000000	0.64616697
+eduarts	https doi	50	1.00000000	0.80273603
+eduarts	https doi org	50	1.00000000	0.89128943
+eduarts	illustration	5	0.10000000	0.80273603
+eduarts	inspiration	6	0.12000000	1.13076940
+eduarts	issue	14	0.28000000	0.78592891
+eduarts	jurnal	50	1.00000000	0.75313909
+eduarts	jurnal pendidikan	50	1.00000000	0.86209027
+eduarts	jurnal pendidikan seni	50	1.00000000	1.01324784
+eduarts	org	50	1.00000000	0.80273603
+eduarts	pendidikan	50	1.00000000	0.70588621
+eduarts	pendidikan seni	50	1.00000000	0.83371958
+eduarts	pendidikan seni special	14	0.28000000	1.66139765
+eduarts	regency	5	0.10000000	1.07361099
+eduarts	sebagai	6	0.12000000	1.88454120
+eduarts	semarang	5	0.10000000	0.00000000
+eduarts	seni	50	1.00000000	0.59668691
+eduarts	seni special	14	0.28000000	1.19139402
+eduarts	seni special issue	14	0.28000000	1.32492541
+eduarts	special	14	0.28000000	0.96825047
+eduarts	special issue	14	0.28000000	1.07361099
+eduarts	v13i2	8	0.16000000	1.32492541
+eduarts	v13i3	8	0.16000000	1.32492541
+eduarts	v14i1	5	0.10000000	1.32492541
+eduarts	v14i2	5	0.10000000	1.32492541
+eduarts	v14i3	5	0.10000000	1.32492541
+eduarts	v14i4	14	0.28000000	1.32492541
+eduarts	vol	50	1.00000000	0.98437985
+eduarts jurnal	https	50	1.00000000	1.00006510
+eduarts jurnal	https doi	50	1.00000000	1.15663416
+eduarts jurnal	https doi org	50	1.00000000	1.24518756
+eduarts jurnal	illustration	5	0.10000000	1.15663416
+eduarts jurnal	inspiration	6	0.12000000	1.48466753
+eduarts jurnal	issue	14	0.28000000	1.13982704
+eduarts jurnal	pendidikan	50	1.00000000	1.05978433
+eduarts jurnal	pendidikan seni	50	1.00000000	1.18761771
+eduarts jurnal	pendidikan seni special	14	0.28000000	2.01529578
+eduarts jurnal	regency	5	0.10000000	1.42750912
+eduarts jurnal	sebagai	6	0.12000000	2.23843933
+eduarts jurnal	semarang	5	0.10000000	0.06938563
+eduarts jurnal	seni	50	1.00000000	0.95058504
+eduarts jurnal	seni special	14	0.28000000	1.54529215
+eduarts jurnal	seni special issue	14	0.28000000	1.67882354
+eduarts jurnal	special	14	0.28000000	1.32214860
+eduarts jurnal	special issue	14	0.28000000	1.42750912
+eduarts jurnal	vol	50	1.00000000	1.33827798
+eduarts jurnal pendidikan	https	50	1.00000000	1.11763152
+eduarts jurnal pendidikan	https doi	50	1.00000000	1.27420058
+eduarts jurnal pendidikan	https doi org	50	1.00000000	1.36275398
+eduarts jurnal pendidikan	illustration	5	0.10000000	1.27420058
+eduarts jurnal pendidikan	inspiration	6	0.12000000	1.60223395
+eduarts jurnal pendidikan	issue	14	0.28000000	1.25739346
+eduarts jurnal pendidikan	org	50	1.00000000	1.27420058
+eduarts jurnal pendidikan	regency	5	0.10000000	1.54507554
+eduarts jurnal pendidikan	sebagai	6	0.12000000	2.35600575
+eduarts jurnal pendidikan	semarang	5	0.10000000	0.18695205
+eduarts jurnal pendidikan	seni	50	1.00000000	1.06815146
+eduarts jurnal pendidikan	seni special	14	0.28000000	1.66285857
+eduarts jurnal pendidikan	seni special issue	14	0.28000000	1.79638996
+eduarts jurnal pendidikan	special	14	0.28000000	1.43971502
+eduarts jurnal pendidikan	special issue	14	0.28000000	1.54507554
+eduarts jurnal pendidikan	vol	50	1.00000000	1.45584440
+eduarts v13i2	https	8	0.16000000	1.65412489
+eduarts v13i2	https doi	8	0.16000000	1.81069395
+eduarts v13i2	https doi org	8	0.16000000	1.89924735
+eduarts v13i2	org	8	0.16000000	1.81069395
+eduarts v13i3	https	8	0.16000000	1.65412489
+eduarts v13i3	https doi	8	0.16000000	1.81069395
+eduarts v13i3	https doi org	8	0.16000000	1.89924735
+eduarts v13i3	org	8	0.16000000	1.81069395
+eduarts v14i1	https	5	0.10000000	1.65412489
+eduarts v14i1	https doi	5	0.10000000	1.81069395
+eduarts v14i1	https doi org	5	0.10000000	1.89924735
+eduarts v14i1	org	5	0.10000000	1.81069395
+eduarts v14i2	https	5	0.10000000	1.65412489
+eduarts v14i2	https doi	5	0.10000000	1.81069395
+eduarts v14i2	https doi org	5	0.10000000	1.89924735
+eduarts v14i2	org	5	0.10000000	1.81069395
+eduarts v14i3	https	5	0.10000000	1.65412489
+eduarts v14i3	https doi	5	0.10000000	1.81069395
+eduarts v14i3	https doi org	5	0.10000000	1.89924735
+eduarts v14i3	org	5	0.10000000	1.81069395
+eduarts v14i4	https	14	0.28000000	1.65412489
+eduarts v14i4	https doi	14	0.28000000	1.81069395
+eduarts v14i4	https doi org	14	0.28000000	1.89924735
+eduarts v14i4	org	14	0.28000000	1.81069395
+electronic	filing	50	1.00000000	6.07055295
+endnote	mendeley	50	1.00000000	2.89249912
+endnote	mendeley ris	50	1.00000000	3.18018120
+endnote	ris	50	1.00000000	2.48703401
+endnote	zotero	50	1.00000000	2.89249912
+endnote	zotero mendeley	50	1.00000000	3.58564630
+endnote	zotero mendeley ris	50	1.00000000	4.27879348
+endnote zotero	mendeley	50	1.00000000	3.58564630
+endnote zotero	mendeley ris	50	1.00000000	3.87332838
+endnote zotero	ris	50	1.00000000	3.18018120
+endnote zotero mendeley	ris	50	1.00000000	4.27879348
+ethics	publication	50	1.00000000	4.68425859
+focus	scope	50	1.00000000	6.07055295
+formats	more	50	1.00000000	3.87332838
+formats	more citation	50	1.00000000	4.97194066
+grade	students	5	0.10000000	6.98684369
+https	jurnal	50	1.00000000	0.92818789
+https	jurnal pendidikan	50	1.00000000	1.03713907
+https	jurnal pendidikan seni	50	1.00000000	1.18829663
+https	org	50	1.00000000	0.97778483
+https	pendidikan	50	1.00000000	0.88093500
+https	pendidikan seni	50	1.00000000	1.00876838
+https	seni	50	1.00000000	0.77173571
+https	v13i2	8	0.16000000	1.49997421
+https	v13i3	8	0.16000000	1.49997421
+https	v14i1	5	0.10000000	1.49997421
+https	v14i2	5	0.10000000	1.49997421
+https	v14i3	5	0.10000000	1.49997421
+https	v14i4	14	0.28000000	1.49997421
+https doi	jurnal	50	1.00000000	1.08475695
+https doi	jurnal pendidikan	50	1.00000000	1.19370813
+https doi	jurnal pendidikan seni	50	1.00000000	1.34486569
+https doi	org	50	1.00000000	1.13435389
+https doi	pendidikan	50	1.00000000	1.03750406
+https doi	pendidikan seni	50	1.00000000	1.16533744
+https doi	seni	50	1.00000000	0.92830477
+https doi	v13i2	8	0.16000000	1.65654327
+https doi	v13i3	8	0.16000000	1.65654327
+https doi	v14i1	5	0.10000000	1.65654327
+https doi	v14i2	5	0.10000000	1.65654327
+https doi	v14i3	5	0.10000000	1.65654327
+https doi	v14i4	14	0.28000000	1.65654327
+https doi org	jurnal	50	1.00000000	1.17331035
+https doi org	jurnal pendidikan	50	1.00000000	1.28226153
+https doi org	jurnal pendidikan seni	50	1.00000000	1.43341909
+https doi org	pendidikan	50	1.00000000	1.12605746
+https doi org	pendidikan seni	50	1.00000000	1.25389083
+https doi org	seni	50	1.00000000	1.01685817
+https doi org	v13i2	8	0.16000000	1.74509667
+https doi org	v13i3	8	0.16000000	1.74509667
+https doi org	v14i1	5	0.10000000	1.74509667
+https doi org	v14i2	5	0.10000000	1.74509667
+https doi org	v14i3	5	0.10000000	1.74509667
+https doi org	v14i4	14	0.28000000	1.74509667
+illustration	jurnal	5	0.10000000	1.08475695
+illustration	jurnal pendidikan	5	0.10000000	1.19370813
+illustration	jurnal pendidikan seni	5	0.10000000	1.34486569
+illustration	pendidikan	5	0.10000000	1.03750406
+illustration	pendidikan seni	5	0.10000000	1.16533744
+illustration	seni	5	0.10000000	0.92830477
+includes	process	5	0.10000000	4.44918647
+inspiration	jurnal	6	0.12000000	1.41279032
+inspiration	jurnal pendidikan	6	0.12000000	1.52174150
+inspiration	jurnal pendidikan seni	6	0.12000000	1.67289906
+inspiration	pendidikan	5	0.10000000	1.18321588
+inspiration	pendidikan seni	5	0.10000000	1.31104925
+interviews	observation	14	0.28000000	2.80479354
+interviews	qualitative	6	0.12000000	1.85595926
+interviews	research	5	0.10000000	0.94658897
+interviews	techniques	10	0.20000000	2.81091914
+interviews	through	10	0.20000000	2.17303463
+interviews	through observation	5	0.10000000	4.34778636
+issue	jurnal	14	0.28000000	1.06794983
+issue	jurnal pendidikan	14	0.28000000	1.17690101
+issue	jurnal pendidikan seni	14	0.28000000	1.32805858
+issue	pendidikan	14	0.28000000	1.02069695
+issue	pendidikan seni	14	0.28000000	1.14853032
+issue	pendidikan seni special	14	0.28000000	3.24917407
+issue	seni	14	0.28000000	0.91149765
+issue	seni special	14	0.28000000	2.77917044
+issue	special	14	0.28000000	2.55602689
+journal	menu	50	1.00000000	6.07055295
+jurnal	pendidikan	50	1.00000000	0.98790712
+jurnal	pendidikan seni	50	1.00000000	1.11574049
+jurnal	pendidikan seni special	14	0.28000000	1.94341857
+jurnal	regency	5	0.10000000	1.35563190
+jurnal	semarang	5	0.10000000	0.00000000
+jurnal	seni	50	1.00000000	0.87870783
+jurnal	seni special	14	0.28000000	1.47341494
+jurnal	seni special issue	14	0.28000000	1.60694633
+jurnal	special	14	0.28000000	1.25027139
+jurnal	special issue	14	0.28000000	1.35563190
+jurnal	vol	50	1.00000000	1.26640077
+jurnal pendidikan	org	50	1.00000000	1.19370813
+jurnal pendidikan	regency	5	0.10000000	1.46458309
+jurnal pendidikan	semarang	5	0.10000000	0.10645960
+jurnal pendidikan	seni	50	1.00000000	0.98765902
+jurnal pendidikan	seni special	14	0.28000000	1.58236612
+jurnal pendidikan	seni special issue	14	0.28000000	1.71589752
+jurnal pendidikan	special	14	0.28000000	1.35922257
+jurnal pendidikan	special issue	14	0.28000000	1.46458309
+jurnal pendidikan	vol	50	1.00000000	1.37535195
+jurnal pendidikan seni	org	50	1.00000000	1.34486569
+jurnal pendidikan seni	regency	5	0.10000000	1.61574065
+jurnal pendidikan seni	semarang	5	0.10000000	0.25761716
+jurnal pendidikan seni	special	14	0.28000000	1.51038013
+jurnal pendidikan seni	special issue	14	0.28000000	1.61574065
+jurnal pendidikan seni	vol	50	1.00000000	1.52650952
+learning	process	8	0.16000000	3.03212045
+learning	students	5	0.10000000	5.09977404
+learning	study	5	0.10000000	4.31131668
+learning	through	7	0.14000000	3.26149455
+local	values	5	0.10000000	5.90843410
+making	process	5	0.10000000	4.44918647
+management	ownership	50	1.00000000	6.07055295
+manuscript	template	50	1.00000000	5.37740577
+manuscript	type	50	1.00000000	5.37740577
+mendeley	ris	50	1.00000000	2.89249912
+mendeley	zotero	50	1.00000000	3.29796423
+mendeley ris	zotero	50	1.00000000	3.58564630
+method	qualitative	6	0.12000000	3.36361448
+method	research	8	0.16000000	2.92424782
+method	used	7	0.14000000	4.83093726
+method used	research	5	0.10000000	4.27879348
+misconduct	research	50	1.00000000	3.58564630
+negeri	semarang	43	0.86000000	4.09035373
+negeri	universitas	46	0.92000000	4.43977906
+negeri semarang	universitas	43	0.86000000	5.09977404
+observation	qualitative	7	0.14000000	2.07655504
+observation	research	5	0.10000000	1.01303407
+observation	techniques	9	0.18000000	2.77200372
+observation	through	7	0.14000000	1.88280479
+observation interviews	qualitative	7	0.14000000	2.20682024
+observation interviews	research	6	0.12000000	1.32562083
+observation interviews	techniques	9	0.18000000	2.90226891
+observation interviews	through	7	0.14000000	2.01306998
+open	policy	50	1.00000000	3.87332838
+open access	policy	50	1.00000000	4.97194066
+org	pendidikan	50	1.00000000	1.03750406
+org	pendidikan seni	50	1.00000000	1.16533744
+org	seni	50	1.00000000	0.92830477
+org	v13i2	8	0.16000000	1.65654327
+org	v13i3	8	0.16000000	1.65654327
+org	v14i1	5	0.10000000	1.65654327
+org	v14i2	5	0.10000000	1.65654327
+org	v14i3	5	0.10000000	1.65654327
+org	v14i4	14	0.28000000	1.65654327
+out	through	5	0.10000000	3.64894115
+peer	process	50	1.00000000	3.35057418
+peer	review	50	1.00000000	4.27879348
+peer	review process	50	1.00000000	4.97194066
+peer review	process	50	1.00000000	4.44918647
+pendidikan	regency	5	0.10000000	1.30837902
+pendidikan	semarang	5	0.10000000	0.00000000
+pendidikan	seni	50	1.00000000	0.83145495
+pendidikan	seni special	14	0.28000000	1.42616205
+pendidikan	seni special issue	14	0.28000000	1.55969345
+pendidikan	special	14	0.28000000	1.20301850
+pendidikan	special issue	14	0.28000000	1.30837902
+pendidikan	vol	50	1.00000000	1.21914788
+pendidikan seni	regency	5	0.10000000	1.43621239
+pendidikan seni	semarang	5	0.10000000	0.07808891
+pendidikan seni	special	14	0.28000000	1.33085187
+pendidikan seni	special issue	14	0.28000000	1.43621239
+pendidikan seni	vol	50	1.00000000	1.34698126
+pendidikan seni special	vol	14	0.28000000	2.17465933
+plagiarism	screening	50	1.00000000	6.07055295
+post	pre	7	0.14000000	3.28501275
+post	pre production	7	0.14000000	3.67447752
+post	pre production production	6	0.12000000	3.67447752
+post	production	7	0.14000000	2.91233747
+post	production production	6	0.12000000	3.38679544
+post	publication	50	1.00000000	3.38679544
+post	publication discussion	50	1.00000000	4.77308981
+post production	pre	6	0.12000000	4.87461232
+post production	pre production	7	0.14000000	5.41822777
+post production	pre production production	6	0.12000000	5.41822777
+post production	production	7	0.14000000	4.65608772
+post production	production production	6	0.12000000	5.13054569
+pre	process	5	0.10000000	2.62463718
+pre	production	7	0.14000000	4.68783641
+pre	production production	6	0.12000000	5.16229439
+pre production	production	7	0.14000000	5.07730118
+pre production production	production	6	0.12000000	5.07730118
+presentation	reduction	9	0.18000000	3.68240197
+presentation	reduction data	9	0.18000000	3.75516133
+presentation	research	5	0.10000000	1.43388410
+presentation	results	6	0.12000000	3.04332201
+presentation	through	5	0.10000000	1.96718258
+presentation	verification	6	0.12000000	3.25954512
+privacy	statement	50	1.00000000	6.07055295
+process	production	5	0.10000000	2.25196189
+process	research	8	0.16000000	0.82484554
+process	results	6	0.12000000	1.96427982
+process	review	50	1.00000000	3.75603929
+process	stages	5	0.10000000	3.66072911
+process	study	9	0.18000000	2.86222141
+process	through	5	0.10000000	0.88814039
+process	understand	5	0.10000000	4.44918647
+process	work	5	0.10000000	2.96758193
+production	production production	6	0.12000000	4.78961911
+project	study	9	0.18000000	6.19838632
+publication	schedule	50	1.00000000	4.68425859
+qualitative	research	14	0.28000000	1.94111707
+qualitative	research uses	5	0.10000000	5.00584222
+qualitative	study	5	0.10000000	2.83109049
+qualitative	techniques	7	0.14000000	2.41915287
+qualitative	through	7	0.14000000	1.78126837
+qualitative	used	7	0.14000000	3.28819072
+qualitative	uses	5	0.10000000	4.31269504
+qualitative approach	research	5	0.10000000	4.27879348
+reduction	through	5	0.10000000	2.37847861
+reduction	verification	6	0.12000000	3.67084115
+reduction data	results	5	0.10000000	3.34505584
+reduction data	through	5	0.10000000	2.45123796
+reduction data	verification	6	0.12000000	3.74360050
+reduction data presentation	research	5	0.10000000	1.97620839
+reduction data presentation	results	6	0.12000000	3.58564630
+reduction data presentation	through	5	0.10000000	2.50950687
+reduction data presentation	verification	6	0.12000000	3.80186941
+regency	seni	5	0.10000000	1.19917973
+research	results	9	0.18000000	2.19935194
+research	show	7	0.14000000	2.53582418
+research	techniques	6	0.12000000	1.53795346
+research	use	6	0.12000000	4.27879348
+research	used	6	0.12000000	2.40699131
+research	uses	5	0.10000000	3.58564630
+research	verification	5	0.10000000	1.82778839
+results	show	7	0.14000000	3.96294053
+reviewer	team	50	1.00000000	5.37740577
+ris	zotero	50	1.00000000	2.89249912
+ris	zotero mendeley	50	1.00000000	3.58564630
+school	students	5	0.10000000	6.98684369
+sebagai	seni	6	0.12000000	2.01010994
+semarang	seni	6	0.12000000	0.02337780
+semarang	universitas	43	0.86000000	3.69618818
+semarang	universitas negeri	43	0.86000000	4.81778998
+seni	special	14	0.28000000	1.09381921
+seni	special issue	14	0.28000000	1.19917973
+seni	vol	50	1.00000000	1.10994859
+seni special	vol	14	0.28000000	1.70465570
+seni special issue	vol	14	0.28000000	1.83818709
+show	verification	5	0.10000000	3.84269141
+stages	through	6	0.12000000	4.20595616
+stats	view	50	1.00000000	6.07055295
+techniques	used	6	0.12000000	3.57817429
+techniques	using	7	0.14000000	5.44997647
+through	visual	5	0.10000000	3.64894115
+visual	work	5	0.10000000	5.72838270

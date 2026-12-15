@@ -1,0 +1,2237 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+20th	centuries	5	0.10000000	8.41054296
+20th	music	5	0.10000000	3.94924314
+abstracting	babe	22	0.44000000	2.01261380
+abstracting	babe bolyai	22	0.44000000	2.16676448
+abstracting	babe bolyai musica	22	0.44000000	2.85991166
+abstracting	bolyai	22	0.44000000	1.52278632
+abstracting	bolyai musica	22	0.44000000	1.84739290
+abstracting	indexing	22	0.44000000	2.34908604
+abstracting	musica	22	0.44000000	1.43643830
+abstracting	studia	22	0.44000000	1.69928930
+abstracting	studia universitatis	22	0.44000000	2.08905550
+abstracting	studia universitatis babe	22	0.44000000	3.26537677
+abstracting	universitatis	22	0.44000000	1.94564317
+abstracting	universitatis babe	22	0.44000000	2.85991166
+abstracting	universitatis babe bolyai	22	0.44000000	3.11122609
+abstracting studia	babe	22	0.44000000	2.27497806
+abstracting studia	babe bolyai	22	0.44000000	2.42912874
+abstracting studia	babe bolyai musica	22	0.44000000	3.12227592
+abstracting studia	bolyai	22	0.44000000	1.78515059
+abstracting studia	bolyai musica	22	0.44000000	2.10975716
+abstracting studia	indexing	22	0.44000000	2.61145030
+abstracting studia	musica	22	0.44000000	1.69880256
+abstracting studia	universitatis	22	0.44000000	2.20800744
+abstracting studia	universitatis babe	22	0.44000000	3.12227592
+abstracting studia	universitatis babe bolyai	22	0.44000000	3.37359035
+abstracting studia universitatis	babe	22	0.44000000	2.63165301
+abstracting studia universitatis	babe bolyai	22	0.44000000	2.78580369
+abstracting studia universitatis	babe bolyai musica	22	0.44000000	3.47895087
+abstracting studia universitatis	bolyai	22	0.44000000	2.14182553
+abstracting studia universitatis	bolyai musica	22	0.44000000	2.46643210
+abstracting studia universitatis	indexing	22	0.44000000	2.96812525
+abstracting studia universitatis	musica	22	0.44000000	2.05547750
+academy	email	5	0.10000000	3.89049502
+academy	gmail	5	0.10000000	4.68629636
+academy	gmail com	5	0.10000000	4.92991844
+academy	music	13	0.26000000	3.18198799
+academy	national	10	0.20000000	5.11916044
+academy	national music	7	0.14000000	6.68777636
+academy	ukraine	6	0.12000000	4.71833571
+academy	ukraine email	5	0.10000000	4.92991844
+access	diamond	22	0.44000000	5.39500805
+access	diamond open	22	0.44000000	6.49362034
+access	open	24	0.48000000	4.90950024
+accessed	org	6	0.12000000	4.31397864
+accessed	www	5	0.10000000	6.66657415
+ali	avtorske	5	0.10000000	2.54975673
+ali	avtorske pravice	5	0.10000000	2.51338909
+ali	avtorske pravice tretjih	5	0.10000000	2.51338909
+ali	druge	5	0.10000000	2.58749706
+ali	druge pravice	5	0.10000000	2.54975673
+ali	ene	5	0.10000000	2.41160639
+ali	ene avtorske	5	0.10000000	2.51338909
+ali	ene avtorske pravice	5	0.10000000	2.47829777
+ali	kake	5	0.10000000	2.62671777
+ali	kake druge	5	0.10000000	2.62671777
+ali	kake druge pravice	5	0.10000000	2.58749706
+ali	niso	5	0.10000000	2.31923307
+ali	njem	5	0.10000000	2.51338909
+ali	njem niso	5	0.10000000	2.44439622
+ali	oseb	5	0.10000000	2.03893111
+ali	pravice	5	0.10000000	2.23467569
+ali	pravice tretjih	5	0.10000000	2.54975673
+ali	pravice tretjih oseb	5	0.10000000	2.58749706
+ali	primeru	5	0.10000000	2.47829777
+ali	primeru zahtevkov	5	0.10000000	2.47829777
+ali	primeru zahtevkov tretjih	5	0.10000000	2.37985770
+ali	tretjih	5	0.10000000	2.13202153
+ali	tretjih oseb	5	0.10000000	2.06140396
+ali	zahtevkov	5	0.10000000	2.51338909
+ali	zahtevkov tretjih	5	0.10000000	2.41160639
+ali	zahtevkov tretjih oseb	5	0.10000000	2.31923307
+ali kake	avtorske	5	0.10000000	2.67235905
+ali kake	avtorske pravice	5	0.10000000	2.63599141
+ali kake	avtorske pravice tretjih	5	0.10000000	2.63599141
+ali kake	druge	5	0.10000000	2.71009938
+ali kake	druge pravice	5	0.10000000	2.67235905
+ali kake	ene	5	0.10000000	2.53420872
+ali kake	ene avtorske	5	0.10000000	2.63599141
+ali kake	ene avtorske pravice	5	0.10000000	2.60090009
+ali kake	niso	5	0.10000000	2.44183540
+ali kake	njem	5	0.10000000	2.63599141
+ali kake	njem niso	5	0.10000000	2.56699854
+ali kake	oseb	5	0.10000000	2.16153343
+ali kake	pravice	5	0.10000000	2.35727801
+ali kake	pravice tretjih	5	0.10000000	2.67235905
+ali kake	pravice tretjih oseb	5	0.10000000	2.71009938
+ali kake	primeru	5	0.10000000	2.60090009
+ali kake	primeru zahtevkov	5	0.10000000	2.60090009
+ali kake	primeru zahtevkov tretjih	5	0.10000000	2.50246002
+ali kake	tretjih	5	0.10000000	2.25462385
+ali kake	tretjih oseb	5	0.10000000	2.18400629
+ali kake	zahtevkov	5	0.10000000	2.63599141
+ali kake	zahtevkov tretjih	5	0.10000000	2.53420872
+ali kake	zahtevkov tretjih oseb	5	0.10000000	2.44183540
+ali kake druge	avtorji	5	0.10000000	2.20699580
+ali kake druge	avtorji zavezujejo	5	0.10000000	2.56699854
+ali kake druge	avtorske	5	0.10000000	2.67235905
+ali kake druge	avtorske pravice	5	0.10000000	2.63599141
+ali kake druge	avtorske pravice tretjih	5	0.10000000	2.63599141
+ali kake druge	ene	5	0.10000000	2.53420872
+ali kake druge	ene avtorske	5	0.10000000	2.63599141
+ali kake druge	ene avtorske pravice	5	0.10000000	2.60090009
+ali kake druge	niso	5	0.10000000	2.44183540
+ali kake druge	njem	5	0.10000000	2.63599141
+ali kake druge	njem niso	5	0.10000000	2.56699854
+ali kake druge	oseb	5	0.10000000	2.16153343
+ali kake druge	pravice	5	0.10000000	2.35727801
+ali kake druge	pravice tretjih	5	0.10000000	2.67235905
+ali kake druge	pravice tretjih oseb	5	0.10000000	2.71009938
+ali kake druge	primeru	5	0.10000000	2.60090009
+ali kake druge	primeru zahtevkov	5	0.10000000	2.60090009
+ali kake druge	primeru zahtevkov tretjih	5	0.10000000	2.50246002
+ali kake druge	tretjih	5	0.10000000	2.25462385
+ali kake druge	tretjih oseb	5	0.10000000	2.18400629
+ali kake druge	zahtevkov	5	0.10000000	2.63599141
+ali kake druge	zahtevkov tretjih	5	0.10000000	2.53420872
+ali kake druge	zahtevkov tretjih oseb	5	0.10000000	2.44183540
+analysis	comparative	6	0.12000000	8.92136858
+arje	knji	5	0.10000000	9.10369014
+art	department	6	0.12000000	5.35654177
+art	music	8	0.16000000	3.54377803
+art	musical	5	0.10000000	6.00901791
+art	professor	5	0.10000000	4.98562905
+articles	author	12	0.24000000	4.25792949
+articles	most	12	0.24000000	4.63090914
+articles	most read	12	0.24000000	5.05016757
+articles	read	12	0.24000000	4.81049472
+articles	same	12	0.24000000	4.49055178
+articles	same author	12	0.24000000	4.64470246
+arts	music	7	0.14000000	3.59256820
+arts	professor	5	0.10000000	5.16795060
+arts	university	8	0.16000000	3.80038523
+associate	department	6	0.12000000	4.92367769
+associate	faculty	5	0.10000000	3.97544960
+associate	music	6	0.12000000	2.82323188
+associate	phd	9	0.18000000	5.51524508
+associate	professor	11	0.22000000	5.34122233
+associate professor	department	5	0.10000000	5.51906070
+associate professor	music	5	0.10000000	3.41861489
+associate professor	phd	7	0.14000000	6.04163522
+attribution	commons	25	0.50000000	2.11135844
+attribution	creative	25	0.50000000	2.00898403
+attribution	creative commons	25	0.50000000	2.20758647
+attribution	international	25	0.50000000	2.41755956
+attribution	international license	25	0.50000000	2.54709361
+attribution	license	25	0.50000000	2.46215294
+attribution	licensed	24	0.48000000	2.36743518
+attribution	licensed under	24	0.48000000	2.44439622
+attribution	noderivatives	22	0.44000000	2.26207466
+attribution	noncommercial	22	0.44000000	2.33106753
+attribution	noncommercial noderivatives	22	0.44000000	2.40517550
+attribution	under	24	0.48000000	2.36743518
+attribution	work	24	0.48000000	2.36128131
+attribution noncommercial	commons	22	0.44000000	2.23759053
+attribution noncommercial	creative	22	0.44000000	2.13521612
+attribution noncommercial	creative commons	22	0.44000000	2.33381856
+attribution noncommercial	international	22	0.44000000	2.54379165
+attribution noncommercial	international license	22	0.44000000	2.67332570
+attribution noncommercial	license	22	0.44000000	2.58838503
+attribution noncommercial	licensed	22	0.44000000	2.53448926
+attribution noncommercial	licensed under	22	0.44000000	2.61145030
+attribution noncommercial	noderivatives	22	0.44000000	2.51614012
+attribution noncommercial	under	22	0.44000000	2.53448926
+attribution noncommercial	work	22	0.44000000	2.52833539
+attribution noncommercial noderivatives	commons	22	0.44000000	2.33290071
+attribution noncommercial noderivatives	creative	22	0.44000000	2.23052630
+attribution noncommercial noderivatives	creative commons	22	0.44000000	2.42912874
+attribution noncommercial noderivatives	international	22	0.44000000	2.63910183
+attribution noncommercial noderivatives	international license	22	0.44000000	2.76863588
+attribution noncommercial noderivatives	license	22	0.44000000	2.68369521
+attribution noncommercial noderivatives	licensed	22	0.44000000	2.62979944
+attribution noncommercial noderivatives	licensed under	22	0.44000000	2.70676048
+attribution noncommercial noderivatives	under	22	0.44000000	2.62979944
+attribution noncommercial noderivatives	work	22	0.44000000	2.62364557
+august	babes	8	0.16000000	2.11177755
+august	babes bolyai	8	0.16000000	2.26295646
+august	babes bolyai musica	8	0.16000000	2.44113232
+august	bolyai	7	0.14000000	1.32411563
+august	bolyai musica	7	0.14000000	1.64872220
+august	bolyai musica volume	7	0.14000000	3.19591781
+august	issue	7	0.14000000	2.89326219
+august	musica	7	0.14000000	1.23776760
+august	musica volume	7	0.14000000	2.94556169
+august	special	7	0.14000000	2.89326219
+august	special issue	7	0.14000000	2.95229572
+august	studia universitatis babes	8	0.16000000	2.44113232
+august	universitatis babes	8	0.16000000	2.36601169
+august	universitatis babes bolyai	8	0.16000000	2.48092057
+august	volume	7	0.14000000	2.68164984
+author	biographies	11	0.22000000	6.04968895
+author	biography	11	0.22000000	6.04968895
+author	most	12	0.24000000	4.24413616
+author	most read	12	0.24000000	4.66339459
+author	most read articles	12	0.24000000	4.95107667
+author	read	12	0.24000000	4.42372174
+author	read articles	12	0.24000000	4.66339459
+author	same	12	0.24000000	4.10377881
+avtorji	avtorska	5	0.10000000	2.39805104
+avtorji	avtorska stvaritev	5	0.10000000	2.29796758
+avtorji	bodo	5	0.10000000	1.81612950
+avtorji	bodo varovali	5	0.10000000	1.97519419
+avtorji	bodo varovali interese	5	0.10000000	2.04665315
+avtorji	delo	5	0.10000000	1.75897108
+avtorji	delo njihova	5	0.10000000	2.63443982
+avtorji	delo njihova avtorska	5	0.10000000	2.56990130
+avtorji	druge	5	0.10000000	2.08439348
+avtorji	druge pravice	5	0.10000000	2.04665315
+avtorji	ijo	5	0.10000000	2.85758337
+avtorji	interese	5	0.10000000	2.08439348
+avtorji	interese zalo	5	0.10000000	2.20699580
+avtorji	interese zalo nika	5	0.10000000	2.29796758
+avtorji	jam	5	0.10000000	2.94459475
+avtorji	jam ijo	5	0.10000000	3.03990493
+avtorji	kake druge	5	0.10000000	2.12361420
+avtorji	kake druge pravice	5	0.10000000	2.08439348
+avtorji	nika	5	0.10000000	2.29796758
+avtorji	nika ter	5	0.10000000	2.34675775
+avtorji	njihova	5	0.10000000	2.56990130
+avtorji	njihova avtorska	5	0.10000000	2.50927668
+avtorji	njihova avtorska stvaritev	5	0.10000000	2.39805104
+avtorji	oseb	5	0.10000000	1.53582753
+avtorji	pravice	5	0.10000000	1.73157211
+avtorji	primeru	5	0.10000000	1.97519419
+avtorji	primeru zahtevkov	5	0.10000000	1.97519419
+avtorji	primeru zahtevkov tretjih	5	0.10000000	1.87675412
+avtorji	stvaritev	5	0.10000000	2.16443619
+avtorji	ter	5	0.10000000	2.20699580
+avtorji	tretjih	5	0.10000000	1.62891795
+avtorji	tretjih oseb	5	0.10000000	1.55830039
+avtorji	varovali	5	0.10000000	2.01028551
+avtorji	varovali interese	5	0.10000000	2.08439348
+avtorji	varovali interese zalo	5	0.10000000	2.20699580
+avtorji	zahtevkov	5	0.10000000	2.01028551
+avtorji	zahtevkov tretjih	5	0.10000000	1.90850282
+avtorji	zahtevkov tretjih oseb	5	0.10000000	1.81612950
+avtorji	zalo	5	0.10000000	1.62891795
+avtorji	zalo nika	5	0.10000000	2.29796758
+avtorji	zalo nika ter	5	0.10000000	2.34675775
+avtorji	zavezujejo	5	0.10000000	2.01028551
+avtorji jam	avtorska	5	0.10000000	3.85666606
+avtorji jam	avtorska stvaritev	5	0.10000000	3.75658261
+avtorji jam	delo	5	0.10000000	3.21758610
+avtorji jam	delo njihova	5	0.10000000	4.09305484
+avtorji jam	delo njihova avtorska	5	0.10000000	4.02851632
+avtorji jam	ijo	5	0.10000000	4.31619839
+avtorji jam	njihova	5	0.10000000	4.02851632
+avtorji jam	njihova avtorska	5	0.10000000	3.96789170
+avtorji jam	njihova avtorska stvaritev	5	0.10000000	3.85666606
+avtorji jam	stvaritev	5	0.10000000	3.62305121
+avtorji jam ijo	avtorska	5	0.10000000	3.96202658
+avtorji jam ijo	avtorska stvaritev	5	0.10000000	3.86194312
+avtorji jam ijo	delo	5	0.10000000	3.32294662
+avtorji jam ijo	delo njihova	5	0.10000000	4.19841536
+avtorji jam ijo	delo njihova avtorska	5	0.10000000	4.13387684
+avtorji jam ijo	njihova	5	0.10000000	4.13387684
+avtorji jam ijo	njihova avtorska	5	0.10000000	4.07325221
+avtorji jam ijo	njihova avtorska stvaritev	5	0.10000000	3.96202658
+avtorji jam ijo	stvaritev	5	0.10000000	3.72841173
+avtorji zavezujejo	bodo	5	0.10000000	2.17613223
+avtorji zavezujejo	bodo varovali	5	0.10000000	2.33519692
+avtorji zavezujejo	bodo varovali interese	5	0.10000000	2.40665589
+avtorji zavezujejo	druge	5	0.10000000	2.44439622
+avtorji zavezujejo	druge pravice	5	0.10000000	2.40665589
+avtorji zavezujejo	interese	5	0.10000000	2.44439622
+avtorji zavezujejo	interese zalo	5	0.10000000	2.56699854
+avtorji zavezujejo	interese zalo nika	5	0.10000000	2.65797032
+avtorji zavezujejo	kake druge	5	0.10000000	2.48361693
+avtorji zavezujejo	kake druge pravice	5	0.10000000	2.44439622
+avtorji zavezujejo	nika	5	0.10000000	2.65797032
+avtorji zavezujejo	nika ter	5	0.10000000	2.70676048
+avtorji zavezujejo	oseb	5	0.10000000	1.89583026
+avtorji zavezujejo	pravice	5	0.10000000	2.09157484
+avtorji zavezujejo	primeru	5	0.10000000	2.33519692
+avtorji zavezujejo	primeru zahtevkov	5	0.10000000	2.33519692
+avtorji zavezujejo	primeru zahtevkov tretjih	5	0.10000000	2.23675685
+avtorji zavezujejo	ter	5	0.10000000	2.56699854
+avtorji zavezujejo	tretjih	5	0.10000000	1.98892069
+avtorji zavezujejo	tretjih oseb	5	0.10000000	1.91830312
+avtorji zavezujejo	varovali	5	0.10000000	2.37028824
+avtorji zavezujejo	varovali interese	5	0.10000000	2.44439622
+avtorji zavezujejo	varovali interese zalo	5	0.10000000	2.56699854
+avtorji zavezujejo	zahtevkov	5	0.10000000	2.37028824
+avtorji zavezujejo	zahtevkov tretjih	5	0.10000000	2.26850555
+avtorji zavezujejo	zahtevkov tretjih oseb	5	0.10000000	2.17613223
+avtorji zavezujejo	zalo	5	0.10000000	1.98892069
+avtorji zavezujejo	zalo nika	5	0.10000000	2.65797032
+avtorji zavezujejo	zalo nika ter	5	0.10000000	2.70676048
+avtorska	avtorske	5	0.10000000	2.86341429
+avtorska	avtorske pravice	5	0.10000000	2.82704665
+avtorska	avtorske pravice tretjih	5	0.10000000	2.82704665
+avtorska	delo	5	0.10000000	2.57573222
+avtorska	delo njihova	5	0.10000000	3.45120096
+avtorska	ene	5	0.10000000	2.72526395
+avtorska	ene avtorske	5	0.10000000	2.82704665
+avtorska	ene avtorske pravice	5	0.10000000	2.79195533
+avtorska	ijo	5	0.10000000	3.67434451
+avtorska	jam	5	0.10000000	3.76135588
+avtorska	jam ijo	5	0.10000000	3.85666606
+avtorska	niso	5	0.10000000	2.63289063
+avtorska	njem	5	0.10000000	2.82704665
+avtorska	njem niso	5	0.10000000	2.75805378
+avtorska	njihova	5	0.10000000	3.38666243
+avtorska	stvaritev	5	0.10000000	2.98119733
+avtorska stvaritev	avtorske	5	0.10000000	2.76333083
+avtorska stvaritev	avtorske pravice	5	0.10000000	2.72696319
+avtorska stvaritev	avtorske pravice tretjih	5	0.10000000	2.72696319
+avtorska stvaritev	delo	5	0.10000000	2.47564876
+avtorska stvaritev	delo njihova	5	0.10000000	3.35111750
+avtorska stvaritev	ene	5	0.10000000	2.62518049
+avtorska stvaritev	ene avtorske	5	0.10000000	2.72696319
+avtorska stvaritev	ene avtorske pravice	5	0.10000000	2.69187187
+avtorska stvaritev	ijo	5	0.10000000	3.57426105
+avtorska stvaritev	jam	5	0.10000000	3.66127243
+avtorska stvaritev	jam ijo	5	0.10000000	3.75658261
+avtorska stvaritev	niso	5	0.10000000	2.53280717
+avtorska stvaritev	njem	5	0.10000000	2.72696319
+avtorska stvaritev	njem niso	5	0.10000000	2.65797032
+avtorska stvaritev	njihova	5	0.10000000	3.28657898
+avtorska stvaritev	pravice	5	0.10000000	2.44824979
+avtorska stvaritev	pravice tretjih	5	0.10000000	2.76333083
+avtorska stvaritev	pravice tretjih oseb	5	0.10000000	2.80107116
+avtorske	delo njihova avtorska	5	0.10000000	3.03526455
+avtorske	druge	5	0.10000000	2.54975673
+avtorske	druge pravice	5	0.10000000	2.51201640
+avtorske	ene	5	0.10000000	2.37386607
+avtorske	kake	5	0.10000000	2.58897745
+avtorske	kake druge	5	0.10000000	2.58897745
+avtorske	kake druge pravice	5	0.10000000	2.54975673
+avtorske	niso	5	0.10000000	2.28149275
+avtorske	njem	5	0.10000000	2.47564876
+avtorske	njem niso	5	0.10000000	2.40665589
+avtorske	njihova avtorska	5	0.10000000	2.97463993
+avtorske	njihova avtorska stvaritev	5	0.10000000	2.86341429
+avtorske	oseb	5	0.10000000	2.00119078
+avtorske	oseb ali	5	0.10000000	2.58897745
+avtorske	oseb ali kake	5	0.10000000	2.71681082
+avtorske	pravice	5	0.10000000	2.19693536
+avtorske	pravice tretjih	5	0.10000000	2.51201640
+avtorske	pravice tretjih oseb	5	0.10000000	2.54975673
+avtorske	stvaritev	5	0.10000000	2.62979944
+avtorske	tretjih	5	0.10000000	2.09428120
+avtorske	tretjih oseb	5	0.10000000	2.02366364
+avtorske	tretjih oseb ali	5	0.10000000	2.67235905
+avtorske pravice	delo njihova avtorska	5	0.10000000	2.99889690
+avtorske pravice	druge	5	0.10000000	2.51338909
+avtorske pravice	druge pravice	5	0.10000000	2.47564876
+avtorske pravice	ene	5	0.10000000	2.33749842
+avtorske pravice	kake	5	0.10000000	2.55260980
+avtorske pravice	kake druge	5	0.10000000	2.55260980
+avtorske pravice	kake druge pravice	5	0.10000000	2.51338909
+avtorske pravice	niso	5	0.10000000	2.24512510
+avtorske pravice	njem	5	0.10000000	2.43928112
+avtorske pravice	njem niso	5	0.10000000	2.37028824
+avtorske pravice	njihova avtorska	5	0.10000000	2.93827228
+avtorske pravice	njihova avtorska stvaritev	5	0.10000000	2.82704665
+avtorske pravice	oseb	5	0.10000000	1.96482314
+avtorske pravice	oseb ali	5	0.10000000	2.55260980
+avtorske pravice	oseb ali kake	5	0.10000000	2.68044317
+avtorske pravice	pravice	5	0.10000000	2.16056771
+avtorske pravice	primeru	5	0.10000000	2.40418980
+avtorske pravice	primeru zahtevkov	5	0.10000000	2.40418980
+avtorske pravice	primeru zahtevkov tretjih	5	0.10000000	2.30574972
+avtorske pravice	stvaritev	5	0.10000000	2.59343180
+avtorske pravice	tretjih	5	0.10000000	2.05791356
+avtorske pravice	tretjih oseb	5	0.10000000	1.98729599
+avtorske pravice	tretjih oseb ali	5	0.10000000	2.63599141
+avtorske pravice tretjih	delo njihova avtorska	5	0.10000000	2.99889690
+avtorske pravice tretjih	druge	5	0.10000000	2.51338909
+avtorske pravice tretjih	druge pravice	5	0.10000000	2.47564876
+avtorske pravice tretjih	ene	5	0.10000000	2.33749842
+avtorske pravice tretjih	kake	5	0.10000000	2.55260980
+avtorske pravice tretjih	kake druge	5	0.10000000	2.55260980
+avtorske pravice tretjih	kake druge pravice	5	0.10000000	2.51338909
+avtorske pravice tretjih	niso	5	0.10000000	2.24512510
+avtorske pravice tretjih	njem	5	0.10000000	2.43928112
+avtorske pravice tretjih	njem niso	5	0.10000000	2.37028824
+avtorske pravice tretjih	njihova avtorska	5	0.10000000	2.93827228
+avtorske pravice tretjih	njihova avtorska stvaritev	5	0.10000000	2.82704665
+avtorske pravice tretjih	oseb	5	0.10000000	1.96482314
+avtorske pravice tretjih	oseb ali	5	0.10000000	2.55260980
+avtorske pravice tretjih	oseb ali kake	5	0.10000000	2.68044317
+avtorske pravice tretjih	pravice	5	0.10000000	2.16056771
+avtorske pravice tretjih	primeru	5	0.10000000	2.40418980
+avtorske pravice tretjih	primeru zahtevkov	5	0.10000000	2.40418980
+avtorske pravice tretjih	primeru zahtevkov tretjih	5	0.10000000	2.30574972
+avtorske pravice tretjih	stvaritev	5	0.10000000	2.59343180
+avtorske pravice tretjih	zahtevkov	5	0.10000000	2.43928112
+avtorske pravice tretjih	zahtevkov tretjih	5	0.10000000	2.33749842
+avtorske pravice tretjih	zahtevkov tretjih oseb	5	0.10000000	2.24512510
+avtorstva	commons	5	0.10000000	1.45743197
+avtorstva	commons priznanje	5	0.10000000	2.92990403
+avtorstva	creative	5	0.10000000	1.35505756
+avtorstva	creative commons	5	0.10000000	1.55366001
+avtorstva	creative commons priznanje	5	0.10000000	3.09242296
+avtorstva	deljenje	5	0.10000000	2.74758248
+avtorstva	deljenje pod	5	0.10000000	2.83459385
+avtorstva	deljenje pod enakimi	5	0.10000000	2.92990403
+avtorstva	delo	5	0.10000000	2.34211737
+avtorstva	enakimi	5	0.10000000	2.74758248
+avtorstva	enakimi pogoji	5	0.10000000	2.79014209
+avtorstva	licencirano	5	0.10000000	2.79014209
+avtorstva	licencirano pod	5	0.10000000	2.83459385
+avtorstva	licencirano pod creative	5	0.10000000	2.98119733
+avtorstva	licenco	5	0.10000000	3.15304758
+avtorstva	mednarodno	5	0.10000000	2.98119733
+avtorstva	mednarodno licenco	5	0.10000000	3.03526455
+avtorstva	pod	5	0.10000000	2.55834048
+avtorstva	pod creative	5	0.10000000	2.92990403
+avtorstva	pod creative commons	5	0.10000000	3.09242296
+avtorstva	pod enakimi	5	0.10000000	2.83459385
+avtorstva	pod enakimi pogoji	5	0.10000000	2.88111387
+avtorstva	pogoji	5	0.10000000	2.70676048
+avtorstva	priznanje	5	0.10000000	2.79014209
+avtorstva deljenje	commons	5	0.10000000	1.59096337
+avtorstva deljenje	commons priznanje	5	0.10000000	3.06343542
+avtorstva deljenje	creative	5	0.10000000	1.48858896
+avtorstva deljenje	creative commons	5	0.10000000	1.68719140
+avtorstva deljenje	creative commons priznanje	5	0.10000000	3.22595435
+avtorstva deljenje	delo	5	0.10000000	2.47564876
+avtorstva deljenje	enakimi	5	0.10000000	2.88111387
+avtorstva deljenje	enakimi pogoji	5	0.10000000	2.92367348
+avtorstva deljenje	licencirano	5	0.10000000	2.92367348
+avtorstva deljenje	licencirano pod	5	0.10000000	2.96812525
+avtorstva deljenje	licencirano pod creative	5	0.10000000	3.11472872
+avtorstva deljenje	licenco	5	0.10000000	3.28657898
+avtorstva deljenje	mednarodno	5	0.10000000	3.11472872
+avtorstva deljenje	mednarodno licenco	5	0.10000000	3.16879594
+avtorstva deljenje	pod	5	0.10000000	2.69187187
+avtorstva deljenje	pod creative	5	0.10000000	3.06343542
+avtorstva deljenje	pod creative commons	5	0.10000000	3.22595435
+avtorstva deljenje	pod enakimi	5	0.10000000	2.96812525
+avtorstva deljenje	pod enakimi pogoji	5	0.10000000	3.01464526
+avtorstva deljenje	pogoji	5	0.10000000	2.84029187
+avtorstva deljenje	priznanje	5	0.10000000	2.92367348
+avtorstva deljenje pod	commons	5	0.10000000	1.69104683
+avtorstva deljenje pod	commons priznanje	5	0.10000000	3.16351888
+avtorstva deljenje pod	creative	5	0.10000000	1.58867242
+avtorstva deljenje pod	creative commons	5	0.10000000	1.78727486
+avtorstva deljenje pod	creative commons priznanje	5	0.10000000	3.32603781
+avtorstva deljenje pod	delo	5	0.10000000	2.57573222
+avtorstva deljenje pod	enakimi	5	0.10000000	2.98119733
+avtorstva deljenje pod	enakimi pogoji	5	0.10000000	3.02375694
+avtorstva deljenje pod	licencirano	5	0.10000000	3.02375694
+avtorstva deljenje pod	licencirano pod	5	0.10000000	3.06820870
+avtorstva deljenje pod	licencirano pod creative	5	0.10000000	3.21481218
+avtorstva deljenje pod	licenco	5	0.10000000	3.38666243
+avtorstva deljenje pod	mednarodno	5	0.10000000	3.21481218
+avtorstva deljenje pod	mednarodno licenco	5	0.10000000	3.26887940
+avtorstva deljenje pod	pod	5	0.10000000	2.79195533
+avtorstva deljenje pod	pod creative	5	0.10000000	3.16351888
+avtorstva deljenje pod	pod creative commons	5	0.10000000	3.32603781
+avtorstva deljenje pod	pogoji	5	0.10000000	2.94037533
+avtorstva deljenje pod	priznanje	5	0.10000000	3.02375694
+babe	bolyai	22	0.44000000	1.04321324
+babe	bolyai musica	22	0.44000000	1.36781982
+babe	bolyai university	22	0.44000000	2.17966788
+babe	indexing	22	0.44000000	1.86951296
+babe	indexing abstracting	22	0.44000000	2.09265651
+babe	indexing abstracting studia	22	0.44000000	2.38033858
+babe	musica	22	0.44000000	0.95686522
+babe	musica published	22	0.44000000	2.38033858
+babe	published	22	0.44000000	2.09265651
+babe	studia	22	0.44000000	1.21971622
+babe	studia ubb	22	0.44000000	2.38033858
+babe	studia ubb musica	22	0.44000000	2.63165301
+babe	studia universitatis	22	0.44000000	1.60948242
+babe	ubb	22	0.44000000	1.93850583
+babe	ubb musica	22	0.44000000	2.49812162
+babe	ubb musica published	22	0.44000000	2.63165301
+babe	universitatis	22	0.44000000	1.46607009
+babe	university	22	0.44000000	1.67215352
+babe bolyai	indexing	22	0.44000000	2.02366364
+babe bolyai	indexing abstracting	22	0.44000000	2.24680719
+babe bolyai	indexing abstracting studia	22	0.44000000	2.53448926
+babe bolyai	musica	22	0.44000000	1.11101590
+babe bolyai	musica published	22	0.44000000	2.53448926
+babe bolyai	published	22	0.44000000	2.24680719
+babe bolyai	studia	22	0.44000000	1.37386690
+babe bolyai	studia ubb	22	0.44000000	2.53448926
+babe bolyai	studia ubb musica	22	0.44000000	2.78580369
+babe bolyai	studia universitatis	22	0.44000000	1.76363310
+babe bolyai	ubb	22	0.44000000	2.09265651
+babe bolyai	ubb musica	22	0.44000000	2.65227230
+babe bolyai	ubb musica published	22	0.44000000	2.78580369
+babe bolyai	universitatis	22	0.44000000	1.62022077
+babe bolyai	university	22	0.44000000	1.82630420
+babe bolyai musica	indexing	22	0.44000000	2.71681082
+babe bolyai musica	indexing abstracting	22	0.44000000	2.93995437
+babe bolyai musica	indexing abstracting studia	22	0.44000000	3.22763644
+babe bolyai musica	studia	22	0.44000000	2.06701408
+babe bolyai musica	studia universitatis	22	0.44000000	2.45678028
+babe bolyai musica	universitatis	22	0.44000000	2.31336795
+babe bolyai university	musica	22	0.44000000	1.80416308
+babe bolyai university	musica published	22	0.44000000	3.22763644
+babe bolyai university	published	22	0.44000000	2.93995437
+babe bolyai university	studia	22	0.44000000	2.06701408
+babe bolyai university	studia ubb	22	0.44000000	3.22763644
+babe bolyai university	studia ubb musica	22	0.44000000	3.47895087
+babe bolyai university	ubb	22	0.44000000	2.78580369
+babe bolyai university	ubb musica	22	0.44000000	3.34541948
+babe bolyai university	ubb musica published	22	0.44000000	3.47895087
+babes	bolyai	22	0.44000000	1.20751629
+babes	bolyai musica	22	0.44000000	1.53212287
+babes	bolyai musica volume	11	0.22000000	2.38617129
+babes	bolyai university	22	0.44000000	2.34397094
+babes	copyright	22	0.44000000	2.25695956
+babes	december	10	0.20000000	1.90865286
+babes	doi	22	0.44000000	2.10932356
+babes	doi org	22	0.44000000	2.21613756
+babes	https	22	0.44000000	1.73708410
+babes	https doi	22	0.44000000	2.06458767
+babes	https doi org	22	0.44000000	2.16302774
+babes	issue	9	0.18000000	1.88284498
+babes	june	6	0.12000000	2.10280888
+babes	musica	22	0.44000000	1.12116827
+babes	musica volume	11	0.22000000	2.13581518
+babes	special	9	0.18000000	1.88284498
+babes	special issue	9	0.18000000	1.94187851
+babes	studia	22	0.44000000	1.38401927
+babes	studia universitatis	22	0.44000000	1.77378547
+babes	universitatis	22	0.44000000	1.63037314
+babes	university	22	0.44000000	1.83645657
+babes	volume	11	0.22000000	1.87190332
+babes bolyai	copyright	22	0.44000000	2.40813847
+babes bolyai	december	10	0.20000000	2.05983177
+babes bolyai	doi	22	0.44000000	2.26050247
+babes bolyai	doi org	22	0.44000000	2.36731647
+babes bolyai	https	22	0.44000000	1.88826301
+babes bolyai	https doi	22	0.44000000	2.21576658
+babes bolyai	https doi org	22	0.44000000	2.31420665
+babes bolyai	issue	9	0.18000000	2.03402389
+babes bolyai	june	6	0.12000000	2.25398779
+babes bolyai	musica	22	0.44000000	1.27234718
+babes bolyai	musica volume	11	0.22000000	2.28699409
+babes bolyai	org	22	0.44000000	2.19107396
+babes bolyai	special	9	0.18000000	2.03402389
+babes bolyai	special issue	9	0.18000000	2.09305742
+babes bolyai	studia	22	0.44000000	1.53519818
+babes bolyai	studia universitatis	22	0.44000000	1.92496438
+babes bolyai	universitatis	22	0.44000000	1.78155205
+babes bolyai	university	22	0.44000000	1.98763548
+babes bolyai	volume	11	0.22000000	2.02308223
+babes bolyai musica	copyright	22	0.44000000	2.58631433
+babes bolyai musica	december	10	0.20000000	2.23800763
+babes bolyai musica	doi	22	0.44000000	2.43867833
+babes bolyai musica	doi org	22	0.44000000	2.54549233
+babes bolyai musica	https	22	0.44000000	2.06643887
+babes bolyai musica	https doi	22	0.44000000	2.39394244
+babes bolyai musica	https doi org	22	0.44000000	2.49238251
+babes bolyai musica	issue	9	0.18000000	2.21219975
+babes bolyai musica	june	6	0.12000000	2.43216365
+babes bolyai musica	org	22	0.44000000	2.36924982
+babes bolyai musica	special	9	0.18000000	2.21219975
+babes bolyai musica	special issue	9	0.18000000	2.27123328
+babes bolyai musica	studia	22	0.44000000	1.71337404
+babes bolyai musica	studia universitatis	22	0.44000000	2.10314024
+babes bolyai musica	universitatis	22	0.44000000	1.95972791
+babes bolyai musica	volume	11	0.22000000	2.20125809
+besede	klju	5	0.10000000	9.10369014
+between	music	6	0.12000000	3.94924314
+between	relationship	6	0.12000000	8.22822140
+bodo	bodo povrnili	5	0.10000000	2.68695785
+bodo	bodo povrnili morebitno	5	0.10000000	2.80474089
+bodo	bodo varovali	5	0.10000000	2.21003378
+bodo	bodo varovali interese	5	0.10000000	2.28149275
+bodo	interese	5	0.10000000	2.31923307
+bodo	interese zalo	5	0.10000000	2.44183540
+bodo	interese zalo nika	5	0.10000000	2.53280717
+bodo	kodo	5	0.10000000	2.68695785
+bodo	morebitno	5	0.10000000	2.68695785
+bodo	morebitno kodo	5	0.10000000	2.74411627
+bodo	nika	5	0.10000000	2.53280717
+bodo	nika ter	5	0.10000000	2.58159734
+bodo	oseb	5	0.10000000	1.77066712
+bodo	povrnili	5	0.10000000	2.68695785
+bodo	povrnili morebitno	5	0.10000000	2.80474089
+bodo	povrnili morebitno kodo	5	0.10000000	2.86927941
+bodo	primeru	5	0.10000000	2.21003378
+bodo	primeru zahtevkov	5	0.10000000	2.21003378
+bodo	primeru zahtevkov tretjih	5	0.10000000	2.11159371
+bodo	ter	5	0.10000000	2.44183540
+bodo	tretjih	5	0.10000000	1.86375754
+bodo	tretjih oseb	5	0.10000000	1.79313998
+bodo	varovali	5	0.10000000	2.24512510
+bodo	varovali interese	5	0.10000000	2.31923307
+bodo	varovali interese zalo	5	0.10000000	2.44183540
+bodo	zahtevkov	5	0.10000000	2.24512510
+bodo	zahtevkov tretjih	5	0.10000000	2.14334241
+bodo	zahtevkov tretjih oseb	5	0.10000000	2.05096909
+bodo	zalo	5	0.10000000	1.86375754
+bodo	zalo nika	5	0.10000000	2.53280717
+bodo	zalo nika ter	5	0.10000000	2.58159734
+bodo	zavezujejo	5	0.10000000	2.24512510
+bodo povrnili	bodo varovali	5	0.10000000	2.84602255
+bodo povrnili	bodo varovali interese	5	0.10000000	2.91748151
+bodo povrnili	interese	5	0.10000000	2.95522184
+bodo povrnili	interese zalo	5	0.10000000	3.07782416
+bodo povrnili	interese zalo nika	5	0.10000000	3.16879594
+bodo povrnili	kodo	5	0.10000000	3.32294662
+bodo povrnili	morebitno	5	0.10000000	3.32294662
+bodo povrnili	morebitno kodo	5	0.10000000	3.38010503
+bodo povrnili	nika	5	0.10000000	3.16879594
+bodo povrnili	nika ter	5	0.10000000	3.21758610
+bodo povrnili	ter	5	0.10000000	3.07782416
+bodo povrnili	varovali	5	0.10000000	2.88111387
+bodo povrnili	varovali interese	5	0.10000000	2.95522184
+bodo povrnili	varovali interese zalo	5	0.10000000	3.07782416
+bodo povrnili	zalo	5	0.10000000	2.49974631
+bodo povrnili	zalo nika	5	0.10000000	3.16879594
+bodo povrnili	zalo nika ter	5	0.10000000	3.21758610
+bodo povrnili morebitno	bodo varovali	5	0.10000000	2.96380558
+bodo povrnili morebitno	bodo varovali interese	5	0.10000000	3.03526455
+bodo povrnili morebitno	interese	5	0.10000000	3.07300488
+bodo povrnili morebitno	interese zalo	5	0.10000000	3.19560720
+bodo povrnili morebitno	interese zalo nika	5	0.10000000	3.28657898
+bodo povrnili morebitno	kodo	5	0.10000000	3.44072966
+bodo povrnili morebitno	nika	5	0.10000000	3.28657898
+bodo povrnili morebitno	nika ter	5	0.10000000	3.33536914
+bodo povrnili morebitno	ter	5	0.10000000	3.19560720
+bodo povrnili morebitno	varovali	5	0.10000000	2.99889690
+bodo povrnili morebitno	varovali interese	5	0.10000000	3.07300488
+bodo povrnili morebitno	varovali interese zalo	5	0.10000000	3.19560720
+bodo povrnili morebitno	zalo	5	0.10000000	2.61752935
+bodo povrnili morebitno	zalo nika	5	0.10000000	3.28657898
+bodo povrnili morebitno	zalo nika ter	5	0.10000000	3.33536914
+bodo varovali	interese	5	0.10000000	2.47829777
+bodo varovali	interese zalo	5	0.10000000	2.60090009
+bodo varovali	interese zalo nika	5	0.10000000	2.69187187
+bodo varovali	morebitno	5	0.10000000	2.84602255
+bodo varovali	morebitno kodo	5	0.10000000	2.90318096
+bodo varovali	nika	5	0.10000000	2.69187187
+bodo varovali	nika ter	5	0.10000000	2.74066203
+bodo varovali	oseb	5	0.10000000	1.92973182
+bodo varovali	povrnili	5	0.10000000	2.84602255
+bodo varovali	povrnili morebitno	5	0.10000000	2.96380558
+bodo varovali	povrnili morebitno kodo	5	0.10000000	3.02834411
+bodo varovali	primeru	5	0.10000000	2.36909848
+bodo varovali	primeru zahtevkov	5	0.10000000	2.36909848
+bodo varovali	primeru zahtevkov tretjih	5	0.10000000	2.27065840
+bodo varovali	ter	5	0.10000000	2.60090009
+bodo varovali	tretjih	5	0.10000000	2.02282224
+bodo varovali	tretjih oseb	5	0.10000000	1.95220467
+bodo varovali	zahtevkov	5	0.10000000	2.40418980
+bodo varovali	zahtevkov tretjih	5	0.10000000	2.30240710
+bodo varovali	zahtevkov tretjih oseb	5	0.10000000	2.21003378
+bodo varovali	zalo	5	0.10000000	2.02282224
+bodo varovali	zalo nika	5	0.10000000	2.69187187
+bodo varovali	zalo nika ter	5	0.10000000	2.74066203
+bodo varovali	zavezujejo	5	0.10000000	2.40418980
+bodo varovali interese	kodo	5	0.10000000	2.91748151
+bodo varovali interese	morebitno	5	0.10000000	2.91748151
+bodo varovali interese	morebitno kodo	5	0.10000000	2.97463993
+bodo varovali interese	nika	5	0.10000000	2.76333083
+bodo varovali interese	nika ter	5	0.10000000	2.81212100
+bodo varovali interese	oseb	5	0.10000000	2.00119078
+bodo varovali interese	povrnili	5	0.10000000	2.91748151
+bodo varovali interese	povrnili morebitno	5	0.10000000	3.03526455
+bodo varovali interese	povrnili morebitno kodo	5	0.10000000	3.09980307
+bodo varovali interese	primeru	5	0.10000000	2.44055744
+bodo varovali interese	primeru zahtevkov	5	0.10000000	2.44055744
+bodo varovali interese	primeru zahtevkov tretjih	5	0.10000000	2.34211737
+bodo varovali interese	ter	5	0.10000000	2.67235905
+bodo varovali interese	tretjih	5	0.10000000	2.09428120
+bodo varovali interese	tretjih oseb	5	0.10000000	2.02366364
+bodo varovali interese	zahtevkov	5	0.10000000	2.47564876
+bodo varovali interese	zahtevkov tretjih	5	0.10000000	2.37386607
+bodo varovali interese	zahtevkov tretjih oseb	5	0.10000000	2.28149275
+bodo varovali interese	zalo	5	0.10000000	2.09428120
+bodo varovali interese	zalo nika	5	0.10000000	2.76333083
+bodo varovali interese	zalo nika ter	5	0.10000000	2.81212100
+bodo varovali interese	zavezujejo	5	0.10000000	2.47564876
+bolyai	copyright	22	0.44000000	1.60282903
+bolyai	december	10	0.20000000	1.25452234
+bolyai	doi	22	0.44000000	1.45519303
+bolyai	doi org	22	0.44000000	1.56200704
+bolyai	https	22	0.44000000	1.08295357
+bolyai	https doi	22	0.44000000	1.41045714
+bolyai	https doi org	22	0.44000000	1.50889721
+bolyai	indexing	22	0.44000000	1.37968548
+bolyai	indexing abstracting	22	0.44000000	1.60282903
+bolyai	indexing abstracting studia	22	0.44000000	1.89051110
+bolyai	issue	9	0.18000000	1.22871445
+bolyai	june	6	0.12000000	1.44867835
+bolyai	musica	22	0.44000000	0.46703774
+bolyai	musica published	22	0.44000000	1.89051110
+bolyai	musica volume	11	0.22000000	1.48168465
+bolyai	org	22	0.44000000	1.38576453
+bolyai	published	22	0.44000000	1.60282903
+bolyai	special	9	0.18000000	1.22871445
+bolyai	special issue	9	0.18000000	1.28774798
+bolyai	studia	22	0.44000000	0.72988874
+bolyai	studia ubb	22	0.44000000	1.89051110
+bolyai	studia ubb musica	22	0.44000000	2.14182553
+bolyai	studia universitatis	22	0.44000000	1.11965494
+bolyai	studia universitatis babe	22	0.44000000	2.29597621
+bolyai	studia universitatis babes	22	0.44000000	1.53687106
+bolyai	ubb	22	0.44000000	1.44867835
+bolyai	ubb musica	22	0.44000000	2.00829414
+bolyai	ubb musica published	22	0.44000000	2.14182553
+bolyai	universitatis	22	0.44000000	0.97624262
+bolyai	universitatis babe	22	0.44000000	1.89051110
+bolyai	universitatis babes	22	0.44000000	1.46175043
+bolyai	university	22	0.44000000	1.18232605
+bolyai	volume	11	0.22000000	1.21777279
+bolyai musica	copyright	22	0.44000000	1.92743560
+bolyai musica	december	10	0.20000000	1.57912891
+bolyai musica	doi	22	0.44000000	1.77979961
+bolyai musica	doi org	22	0.44000000	1.88661361
+bolyai musica	https	22	0.44000000	1.40756014
+bolyai musica	https doi	22	0.44000000	1.73506371
+bolyai musica	https doi org	22	0.44000000	1.83350378
+bolyai musica	indexing	22	0.44000000	1.70429205
+bolyai musica	indexing abstracting	22	0.44000000	1.92743560
+bolyai musica	indexing abstracting studia	22	0.44000000	2.21511768
+bolyai musica	issue	9	0.18000000	1.55332103
+bolyai musica	june	6	0.12000000	1.77328492
+bolyai musica	org	22	0.44000000	1.71037110
+bolyai musica	special	9	0.18000000	1.55332103
+bolyai musica	special issue	9	0.18000000	1.61235456
+bolyai musica	studia	22	0.44000000	1.05449531
+bolyai musica	studia universitatis	22	0.44000000	1.44426151
+bolyai musica	studia universitatis babe	22	0.44000000	2.62058278
+bolyai musica	studia universitatis babes	22	0.44000000	1.86147764
+bolyai musica	universitatis	22	0.44000000	1.30084919
+bolyai musica	universitatis babe	22	0.44000000	2.21511768
+bolyai musica	universitatis babes	22	0.44000000	1.78635701
+bolyai musica	volume	11	0.22000000	1.54237937
+bolyai musica volume	december	10	0.20000000	3.12632451
+bolyai musica volume	issue	9	0.18000000	3.10051663
+bolyai musica volume	june	6	0.12000000	3.32048053
+bolyai musica volume	special	9	0.18000000	3.10051663
+bolyai musica volume	special issue	9	0.18000000	3.15955016
+bolyai musica volume	studia	11	0.22000000	1.90854374
+bolyai musica volume	studia universitatis	11	0.22000000	2.29830993
+bolyai musica volume	studia universitatis babes	11	0.22000000	2.71552606
+bolyai musica volume	universitatis	11	0.22000000	2.15489761
+bolyai musica volume	universitatis babes	11	0.22000000	2.64040543
+bolyai university	musica	22	0.44000000	1.60349238
+bolyai university	musica published	22	0.44000000	3.02696575
+bolyai university	published	22	0.44000000	2.73928367
+bolyai university	studia	22	0.44000000	1.86634338
+bolyai university	studia ubb	22	0.44000000	3.02696575
+bolyai university	studia ubb musica	22	0.44000000	3.27828017
+bolyai university	ubb	22	0.44000000	2.58513299
+bolyai university	ubb musica	22	0.44000000	3.14474878
+bolyai university	ubb musica published	22	0.44000000	3.27828017
+bra	transilvania	5	0.10000000	7.31193067
+bra	transilvania university	5	0.10000000	8.00507785
+bra	university	5	0.10000000	3.61806367
+bucure	editura	6	0.12000000	7.62208560
+bucure	muzical	5	0.10000000	7.52677542
+centrul	cercet	22	0.44000000	2.42912874
+centrul	cercet rii	22	0.44000000	2.71681082
+centrul	cercet rii tiin	22	0.44000000	2.96812525
+centrul	ifice	22	0.44000000	2.08082205
+centrul	managementul	22	0.44000000	2.42912874
+centrul	managementul cercet	22	0.44000000	2.71681082
+centrul	managementul cercet rii	22	0.44000000	3.12227592
+centrul	pentru	22	0.44000000	2.34908604
+centrul	pentru managementul	22	0.44000000	2.61145030
+centrul	pentru managementul cercet	22	0.44000000	2.96812525
+centrul	rii	22	0.44000000	2.42912874
+centrul	rii tiin	22	0.44000000	2.61145030
+centrul	rii tiin ifice	22	0.44000000	2.71681082
+centrul	tiin	22	0.44000000	2.14144667
+centrul	tiin ifice	22	0.44000000	2.27497806
+centrul pentru	cercet	22	0.44000000	2.65227230
+centrul pentru	cercet rii	22	0.44000000	2.93995437
+centrul pentru	cercet rii tiin	22	0.44000000	3.19126880
+centrul pentru	ifice	22	0.44000000	2.30396560
+centrul pentru	managementul	22	0.44000000	2.65227230
+centrul pentru	managementul cercet	22	0.44000000	2.93995437
+centrul pentru	managementul cercet rii	22	0.44000000	3.34541948
+centrul pentru	rii	22	0.44000000	2.65227230
+centrul pentru	rii tiin	22	0.44000000	2.83459385
+centrul pentru	rii tiin ifice	22	0.44000000	2.93995437
+centrul pentru	tiin	22	0.44000000	2.36459022
+centrul pentru	tiin ifice	22	0.44000000	2.49812162
+centrul pentru managementul	cercet	22	0.44000000	2.93995437
+centrul pentru managementul	cercet rii	22	0.44000000	3.22763644
+centrul pentru managementul	cercet rii tiin	22	0.44000000	3.47895087
+centrul pentru managementul	ifice	22	0.44000000	2.59164767
+centrul pentru managementul	rii	22	0.44000000	2.93995437
+centrul pentru managementul	rii tiin	22	0.44000000	3.12227592
+centrul pentru managementul	rii tiin ifice	22	0.44000000	3.22763644
+centrul pentru managementul	tiin	22	0.44000000	2.65227230
+centrul pentru managementul	tiin ifice	22	0.44000000	2.78580369
+century	first	5	0.10000000	7.41729118
+century	half	5	0.10000000	7.41729118
+century	music	10	0.20000000	3.64913855
+century	twentieth	7	0.14000000	6.87829468
+cercet	ifice	22	0.44000000	2.30396560
+cercet	managementul	22	0.44000000	2.65227230
+cercet	pentru	22	0.44000000	2.57222959
+cercet	pentru managementul	22	0.44000000	2.83459385
+cercet	rii	22	0.44000000	2.65227230
+cercet	rii tiin	22	0.44000000	2.83459385
+cercet	rii tiin ifice	22	0.44000000	2.93995437
+cercet	tiin	22	0.44000000	2.36459022
+cercet	tiin ifice	22	0.44000000	2.49812162
+cercet rii	ifice	22	0.44000000	2.59164767
+cercet rii	managementul	22	0.44000000	2.93995437
+cercet rii	pentru	22	0.44000000	2.85991166
+cercet rii	pentru managementul	22	0.44000000	3.12227592
+cercet rii	tiin	22	0.44000000	2.65227230
+cercet rii	tiin ifice	22	0.44000000	2.78580369
+cercet rii tiin	ifice	22	0.44000000	2.84296210
+cercet rii tiin	managementul	22	0.44000000	3.19126880
+cercet rii tiin	pentru	22	0.44000000	3.11122609
+cercet rii tiin	pentru managementul	22	0.44000000	3.37359035
+chamber	music	7	0.14000000	4.64239032
+citat	prenesi	5	0.10000000	9.10369014
+citation	download	24	0.48000000	5.50912136
+citation	formats	24	0.48000000	4.41050907
+citation	indicator	22	0.44000000	4.12282700
+citation	indicator jci	22	0.44000000	4.41050907
+citation	jci	22	0.44000000	3.31189678
+citation	journal	22	0.44000000	2.65212883
+citation	more	24	0.48000000	4.41050907
+citation	reports	22	0.44000000	4.41050907
+citation formats	more	24	0.48000000	6.43646193
+citation indicator	jci	22	0.44000000	4.73171384
+citation indicator	journal	22	0.44000000	4.07194588
+citation indicator jci	journal	22	0.44000000	4.76509306
+citation reports	journal	22	0.44000000	4.76509306
+citiranja	formatov	5	0.10000000	9.10369014
+citirati	kako	5	0.10000000	9.10369014
+classical	music	5	0.10000000	4.64239032
+cluj	music	5	0.10000000	3.16078578
+cluj	napoca	7	0.14000000	6.73478240
+cluj	napoca romania	5	0.10000000	7.62208560
+cluj	romania	5	0.10000000	5.17108050
+cluj napoca	music	5	0.10000000	3.94924314
+cluj napoca	romania	5	0.10000000	5.95953786
+clujean	presa	22	0.44000000	5.42486102
+clujean	presa universitar	22	0.44000000	6.52347331
+clujean	universitar	22	0.44000000	5.83032613
+com	email	14	0.28000000	4.65500669
+com	gmail	8	0.16000000	4.89119224
+com	https	7	0.14000000	2.27275419
+com	https www	5	0.10000000	6.42266861
+com	music	7	0.14000000	2.29784103
+com	romania	7	0.14000000	4.30813575
+com	ukraine	6	0.12000000	4.45322796
+com	ukraine email	6	0.12000000	4.84713225
+com	www	7	0.14000000	5.11048222
+com	yahoo	6	0.12000000	5.38121473
+commons	creative	30	0.60000000	1.85666653
+commons	deljenje	5	0.10000000	1.45743197
+commons	deljenje pod	5	0.10000000	1.54444335
+commons	deljenje pod enakimi	5	0.10000000	1.63975353
+commons	delo	5	0.10000000	1.05196687
+commons	enakimi	5	0.10000000	1.45743197
+commons	enakimi pogoji	5	0.10000000	1.49999159
+commons	international	25	0.50000000	2.08292051
+commons	international license	25	0.50000000	2.21245456
+commons	licencirano	5	0.10000000	1.49999159
+commons	licencirano pod	5	0.10000000	1.54444335
+commons	licencirano pod creative	5	0.10000000	1.69104683
+commons	license	25	0.50000000	2.12751388
+commons	licensed	24	0.48000000	2.03279612
+commons	licensed under	24	0.48000000	2.10975716
+commons	noderivatives	22	0.44000000	1.92743560
+commons	noncommercial	22	0.44000000	1.99642848
+commons	noncommercial noderivatives	22	0.44000000	2.07053645
+commons	pod	5	0.10000000	1.26818998
+commons	pod creative	5	0.10000000	1.63975353
+commons	pod enakimi	5	0.10000000	1.54444335
+commons	pod enakimi pogoji	5	0.10000000	1.59096337
+commons	pogoji	5	0.10000000	1.41660998
+commons	priznanje	5	0.10000000	1.49999159
+commons	priznanje avtorstva	5	0.10000000	1.59096337
+commons	priznanje avtorstva deljenje	5	0.10000000	1.74511405
+commons	under	24	0.48000000	2.03279612
+commons	work	24	0.48000000	2.02664225
+commons attribution	creative	25	0.50000000	2.18364272
+commons attribution	international	25	0.50000000	2.59221825
+commons attribution	international license	25	0.50000000	2.72175230
+commons attribution	license	25	0.50000000	2.63681162
+commons attribution	licensed	24	0.48000000	2.54209386
+commons attribution	licensed under	24	0.48000000	2.61905490
+commons attribution	noderivatives	22	0.44000000	2.43673334
+commons attribution	noncommercial	22	0.44000000	2.50572622
+commons attribution	noncommercial noderivatives	22	0.44000000	2.57983419
+commons attribution	under	24	0.48000000	2.54209386
+commons attribution	work	24	0.48000000	2.53593999
+commons attribution noncommercial	creative	22	0.44000000	2.33588682
+commons attribution noncommercial	international	22	0.44000000	2.74446235
+commons attribution noncommercial	international license	22	0.44000000	2.87399640
+commons attribution noncommercial	license	22	0.44000000	2.78905572
+commons attribution noncommercial	licensed	22	0.44000000	2.73515996
+commons attribution noncommercial	licensed under	22	0.44000000	2.81212100
+commons attribution noncommercial	noderivatives	22	0.44000000	2.71681082
+commons attribution noncommercial	under	22	0.44000000	2.73515996
+commons attribution noncommercial	work	22	0.44000000	2.72900609
+commons priznanje	creative	5	0.10000000	1.53737912
+commons priznanje	deljenje	5	0.10000000	2.92990403
+commons priznanje	deljenje pod	5	0.10000000	3.01691541
+commons priznanje	deljenje pod enakimi	5	0.10000000	3.11222559
+commons priznanje	delo	5	0.10000000	2.52443892
+commons priznanje	enakimi	5	0.10000000	2.92990403
+commons priznanje	enakimi pogoji	5	0.10000000	2.97246365
+commons priznanje	licencirano	5	0.10000000	2.97246365
+commons priznanje	licencirano pod	5	0.10000000	3.01691541
+commons priznanje	licencirano pod creative	5	0.10000000	3.16351888
+commons priznanje	mednarodno	5	0.10000000	3.16351888
+commons priznanje	mednarodno licenco	5	0.10000000	3.21758610
+commons priznanje	pod	5	0.10000000	2.74066203
+commons priznanje	pod creative	5	0.10000000	3.11222559
+commons priznanje	pod enakimi	5	0.10000000	3.01691541
+commons priznanje	pod enakimi pogoji	5	0.10000000	3.06343542
+commons priznanje	pogoji	5	0.10000000	2.88908204
+commons priznanje avtorstva	creative	5	0.10000000	1.64273964
+commons priznanje avtorstva	deljenje	5	0.10000000	3.03526455
+commons priznanje avtorstva	deljenje pod	5	0.10000000	3.12227592
+commons priznanje avtorstva	deljenje pod enakimi	5	0.10000000	3.21758610
+commons priznanje avtorstva	delo	5	0.10000000	2.62979944
+commons priznanje avtorstva	enakimi	5	0.10000000	3.03526455
+commons priznanje avtorstva	enakimi pogoji	5	0.10000000	3.07782416
+commons priznanje avtorstva	licencirano	5	0.10000000	3.07782416
+commons priznanje avtorstva	licencirano pod	5	0.10000000	3.12227592
+commons priznanje avtorstva	licencirano pod creative	5	0.10000000	3.26887940
+commons priznanje avtorstva	licenco	5	0.10000000	3.44072966
+commons priznanje avtorstva	mednarodno	5	0.10000000	3.26887940
+commons priznanje avtorstva	mednarodno licenco	5	0.10000000	3.32294662
+commons priznanje avtorstva	pod	5	0.10000000	2.84602255
+commons priznanje avtorstva	pod creative	5	0.10000000	3.21758610
+commons priznanje avtorstva	pod enakimi	5	0.10000000	3.12227592
+commons priznanje avtorstva	pod enakimi pogoji	5	0.10000000	3.16879594
+commons priznanje avtorstva	pogoji	5	0.10000000	2.99444255
+composers	works	6	0.12000000	8.92136858
+contemporary	music	5	0.10000000	4.64239032
+content	uploads	5	0.10000000	9.10369014
+copyright	musica	22	0.44000000	1.51648100
+copyright	studia	22	0.44000000	1.77933200
+copyright	studia universitatis	22	0.44000000	2.16909820
+copyright	studia universitatis babes	22	0.44000000	2.58631433
+copyright	universitatis	22	0.44000000	2.02568588
+copyright	universitatis babes	22	0.44000000	2.51119370
+copyright	universitatis babes bolyai	22	0.44000000	2.62610258
+creative	deljenje	5	0.10000000	1.35505756
+creative	deljenje pod	5	0.10000000	1.44206894
+creative	deljenje pod enakimi	5	0.10000000	1.53737912
+creative	delo	5	0.10000000	0.94959246
+creative	enakimi	5	0.10000000	1.35505756
+creative	enakimi pogoji	5	0.10000000	1.39761718
+creative	international	25	0.50000000	1.98054610
+creative	international license	25	0.50000000	2.11008015
+creative	licencirano	5	0.10000000	1.39761718
+creative	licencirano pod	5	0.10000000	1.44206894
+creative	license	25	0.50000000	2.02513947
+creative	licensed	24	0.48000000	1.93042171
+creative	licensed under	24	0.48000000	2.00738275
+creative	noderivatives	22	0.44000000	1.82506119
+creative	noncommercial	22	0.44000000	1.89405407
+creative	noncommercial noderivatives	22	0.44000000	1.96816204
+creative	pod	5	0.10000000	1.16581556
+creative	pod enakimi	5	0.10000000	1.44206894
+creative	pod enakimi pogoji	5	0.10000000	1.48858896
+creative	pogoji	5	0.10000000	1.31423557
+creative	priznanje	5	0.10000000	1.39761718
+creative	priznanje avtorstva	5	0.10000000	1.48858896
+creative	priznanje avtorstva deljenje	5	0.10000000	1.64273964
+creative	under	24	0.48000000	1.93042171
+creative	work	24	0.48000000	1.92426784
+creative commons	deljenje	5	0.10000000	1.55366001
+creative commons	deljenje pod	5	0.10000000	1.64067138
+creative commons	deljenje pod enakimi	5	0.10000000	1.73598156
+creative commons	delo	5	0.10000000	1.14819490
+creative commons	enakimi	5	0.10000000	1.55366001
+creative commons	enakimi pogoji	5	0.10000000	1.59621962
+creative commons	international	25	0.50000000	2.17914854
+creative commons	international license	25	0.50000000	2.30868259
+creative commons	licencirano	5	0.10000000	1.59621962
+creative commons	licencirano pod	5	0.10000000	1.64067138
+creative commons	license	25	0.50000000	2.22374191
+creative commons	licensed	24	0.48000000	2.12902415
+creative commons	licensed under	24	0.48000000	2.20598519
+creative commons	noderivatives	22	0.44000000	2.02366364
+creative commons	noncommercial	22	0.44000000	2.09265651
+creative commons	noncommercial noderivatives	22	0.44000000	2.16676448
+creative commons	pod	5	0.10000000	1.36441801
+creative commons	pod enakimi	5	0.10000000	1.64067138
+creative commons	pod enakimi pogoji	5	0.10000000	1.68719140
+creative commons	pogoji	5	0.10000000	1.51283801
+creative commons	priznanje	5	0.10000000	1.59621962
+creative commons	priznanje avtorstva	5	0.10000000	1.68719140
+creative commons	priznanje avtorstva deljenje	5	0.10000000	1.84134208
+creative commons	under	24	0.48000000	2.12902415
+creative commons	work	24	0.48000000	2.12287029
+creative commons attribution	international	25	0.50000000	2.69250261
+creative commons attribution	international license	25	0.50000000	2.82203666
+creative commons attribution	license	25	0.50000000	2.73709598
+creative commons attribution	licensed	24	0.48000000	2.64237822
+creative commons attribution	licensed under	24	0.48000000	2.71933926
+creative commons attribution	noderivatives	22	0.44000000	2.53701771
+creative commons attribution	noncommercial	22	0.44000000	2.60601058
+creative commons attribution	noncommercial noderivatives	22	0.44000000	2.68011855
+creative commons attribution	under	24	0.48000000	2.64237822
+creative commons attribution	work	24	0.48000000	2.63622436
+creative commons priznanje	deljenje	5	0.10000000	3.09242296
+creative commons priznanje	deljenje pod	5	0.10000000	3.17943434
+creative commons priznanje	deljenje pod enakimi	5	0.10000000	3.27474452
+creative commons priznanje	delo	5	0.10000000	2.68695785
+creative commons priznanje	enakimi	5	0.10000000	3.09242296
+creative commons priznanje	enakimi pogoji	5	0.10000000	3.13498258
+creative commons priznanje	licencirano	5	0.10000000	3.13498258
+creative commons priznanje	licencirano pod	5	0.10000000	3.17943434
+creative commons priznanje	mednarodno	5	0.10000000	3.32603781
+creative commons priznanje	mednarodno licenco	5	0.10000000	3.38010503
+creative commons priznanje	pod	5	0.10000000	2.90318096
+creative commons priznanje	pod enakimi	5	0.10000000	3.17943434
+creative commons priznanje	pod enakimi pogoji	5	0.10000000	3.22595435
+creative commons priznanje	pogoji	5	0.10000000	3.05160097
+culture	musical	6	0.12000000	7.57763383
+december	issue	6	0.12000000	2.31284328
+december	musica	10	0.20000000	1.16817431
+december	musica volume	10	0.20000000	2.87596840
+december	special	6	0.12000000	2.31284328
+december	special issue	6	0.12000000	2.37187681
+december	studia universitatis	10	0.20000000	1.82079151
+december	studia universitatis babes	10	0.20000000	2.23800763
+december	universitatis	10	0.20000000	1.67737919
+december	universitatis babes	10	0.20000000	2.16288700
+december	universitatis babes bolyai	10	0.20000000	2.27779588
+december	volume	22	0.44000000	3.40051391
+deljenje	delo	5	0.10000000	2.34211737
+deljenje	enakimi	5	0.10000000	2.74758248
+deljenje	enakimi pogoji	5	0.10000000	2.79014209
+deljenje	licencirano	5	0.10000000	2.79014209
+deljenje	licencirano pod	5	0.10000000	2.83459385
+deljenje	licencirano pod creative	5	0.10000000	2.98119733
+deljenje	licenco	5	0.10000000	3.15304758
+deljenje	mednarodno	5	0.10000000	2.98119733
+deljenje	mednarodno licenco	5	0.10000000	3.03526455
+deljenje	pod	5	0.10000000	2.55834048
+deljenje	pod creative	5	0.10000000	2.92990403
+deljenje	pod creative commons	5	0.10000000	3.09242296
+deljenje	pod enakimi	5	0.10000000	2.83459385
+deljenje	pod enakimi pogoji	5	0.10000000	2.88111387
+deljenje	pogoji	5	0.10000000	2.70676048
+deljenje	priznanje	5	0.10000000	2.79014209
+deljenje	priznanje avtorstva	5	0.10000000	2.88111387
+deljenje pod	delo	5	0.10000000	2.42912874
+deljenje pod	enakimi	5	0.10000000	2.83459385
+deljenje pod	enakimi pogoji	5	0.10000000	2.87715347
+deljenje pod	licencirano	5	0.10000000	2.87715347
+deljenje pod	licencirano pod	5	0.10000000	2.92160523
+deljenje pod	licencirano pod creative	5	0.10000000	3.06820870
+deljenje pod	licenco	5	0.10000000	3.24005896
+deljenje pod	mednarodno	5	0.10000000	3.06820870
+deljenje pod	mednarodno licenco	5	0.10000000	3.12227592
+deljenje pod	pod	5	0.10000000	2.64535185
+deljenje pod	pod creative	5	0.10000000	3.01691541
+deljenje pod	pod creative commons	5	0.10000000	3.17943434
+deljenje pod	pogoji	5	0.10000000	2.79377186
+deljenje pod	priznanje	5	0.10000000	2.87715347
+deljenje pod	priznanje avtorstva	5	0.10000000	2.96812525
+deljenje pod enakimi	delo	5	0.10000000	2.52443892
+deljenje pod enakimi	licencirano	5	0.10000000	2.97246365
+deljenje pod enakimi	licencirano pod	5	0.10000000	3.01691541
+deljenje pod enakimi	licencirano pod creative	5	0.10000000	3.16351888
+deljenje pod enakimi	licenco	5	0.10000000	3.33536914
+deljenje pod enakimi	mednarodno	5	0.10000000	3.16351888
+deljenje pod enakimi	mednarodno licenco	5	0.10000000	3.21758610
+deljenje pod enakimi	pod	5	0.10000000	2.74066203
+deljenje pod enakimi	pod creative	5	0.10000000	3.11222559
+deljenje pod enakimi	pod creative commons	5	0.10000000	3.27474452
+deljenje pod enakimi	pogoji	5	0.10000000	2.88908204
+deljenje pod enakimi	priznanje	5	0.10000000	2.97246365
+deljenje pod enakimi	priznanje avtorstva	5	0.10000000	3.06343542
+delo	ijo	5	0.10000000	3.03526455
+delo	jam	5	0.10000000	3.12227592
+delo	jam ijo	5	0.10000000	3.21758610
+delo	licencirano	5	0.10000000	2.38467698
+delo	licencirano pod	5	0.10000000	2.42912874
+delo	licencirano pod creative	5	0.10000000	2.57573222
+delo	niso	5	0.10000000	1.99381067
+delo	njem	5	0.10000000	2.18796669
+delo	njem niso	5	0.10000000	2.11897382
+delo	njihova	5	0.10000000	2.74758248
+delo	njihova avtorska	5	0.10000000	2.68695785
+delo	njihova avtorska stvaritev	5	0.10000000	2.57573222
+delo	pod	5	0.10000000	2.15287537
+delo	pod creative	5	0.10000000	2.52443892
+delo	pod creative commons	5	0.10000000	2.68695785
+delo	priznanje	5	0.10000000	2.38467698
+delo	priznanje avtorstva	5	0.10000000	2.47564876
+delo	priznanje avtorstva deljenje	5	0.10000000	2.62979944
+delo	stvaritev	5	0.10000000	2.34211737
+delo njihova	ene	5	0.10000000	2.96165273
+delo njihova	ene avtorske	5	0.10000000	3.06343542
+delo njihova	ene avtorske pravice	5	0.10000000	3.02834411
+delo njihova	ijo	5	0.10000000	3.91073329
+delo njihova	jam	5	0.10000000	3.99774466
+delo njihova	jam ijo	5	0.10000000	4.09305484
+delo njihova	niso	5	0.10000000	2.86927941
+delo njihova	njem	5	0.10000000	3.06343542
+delo njihova	njem niso	5	0.10000000	2.99444255
+delo njihova	stvaritev	5	0.10000000	3.21758610
+delo njihova avtorska	ene	5	0.10000000	2.89711421
+delo njihova avtorska	ene avtorske	5	0.10000000	2.99889690
+delo njihova avtorska	ene avtorske pravice	5	0.10000000	2.96380558
+delo njihova avtorska	ijo	5	0.10000000	3.84619476
+delo njihova avtorska	jam	5	0.10000000	3.93320614
+delo njihova avtorska	jam ijo	5	0.10000000	4.02851632
+delo njihova avtorska	niso	5	0.10000000	2.80474089
+delo njihova avtorska	njem	5	0.10000000	2.99889690
+delo njihova avtorska	njem niso	5	0.10000000	2.92990403
+delo njihova avtorska	stvaritev	5	0.10000000	3.15304758
+department	faculty	6	0.12000000	3.79839716
+department	music	10	0.20000000	2.97468350
+department	phd	5	0.10000000	4.56808441
+department	professor	10	0.20000000	4.88653814
+department	university	5	0.10000000	2.35582196
+diamond	open	22	0.44000000	4.85234183
+diamond	open access	22	0.44000000	6.52347331
+disserenda	dmd22	5	0.10000000	4.94480705
+disserenda	doi	5	0.10000000	2.91010140
+disserenda	doi org	5	0.10000000	3.01691541
+disserenda	https	5	0.10000000	2.53786194
+disserenda	https doi	5	0.10000000	2.86536551
+disserenda	https doi org	5	0.10000000	2.96380558
+disserenda	musica	5	0.10000000	1.92194611
+disserenda	org	5	0.10000000	2.84067290
+dmd22	doi	5	0.10000000	2.91010140
+dmd22	doi org	5	0.10000000	3.01691541
+dmd22	https	5	0.10000000	2.53786194
+dmd22	https doi	5	0.10000000	2.86536551
+dmd22	https doi org	5	0.10000000	2.96380558
+dmd22	musica disserenda	5	0.10000000	5.07833845
+dmd22	org	5	0.10000000	2.84067290
+doi	https	30	0.60000000	2.29491577
+doi	music	6	0.12000000	0.71056469
+doi	musica	27	0.54000000	1.57363942
+doi	musica disserenda	5	0.10000000	3.04363280
+doi	org	30	0.60000000	2.59772672
+doi	studia universitatis babes	22	0.44000000	2.43867833
+doi	subbmusica	22	0.44000000	3.19778348
+doi	universitatis babes	22	0.44000000	2.36355770
+doi	universitatis babes bolyai	22	0.44000000	2.47846658
+doi org	https	30	0.60000000	2.40172977
+doi org	music	5	0.10000000	0.63505714
+doi org	musica	27	0.54000000	1.68045342
+doi org	musica disserenda	5	0.10000000	3.15044680
+doi org	studia universitatis babes	22	0.44000000	2.54549233
+doi org	subbmusica	22	0.44000000	3.30459748
+doi org	universitatis babes	22	0.44000000	2.47037170
+doi org	universitatis babes bolyai	22	0.44000000	2.58528058
+druge	ene	5	0.10000000	2.41160639
+druge	ene avtorske	5	0.10000000	2.51338909
+druge	ene avtorske pravice	5	0.10000000	2.47829777
+druge	kake	5	0.10000000	2.62671777
+druge	oseb	5	0.10000000	2.03893111
+druge	oseb ali	5	0.10000000	2.62671777
+druge	oseb ali kake	5	0.10000000	2.75455114
+druge	pravice	5	0.10000000	2.23467569
+druge	pravice tretjih	5	0.10000000	2.54975673
+druge	pravice tretjih oseb	5	0.10000000	2.58749706
+druge	primeru	5	0.10000000	2.47829777
+druge	primeru zahtevkov	5	0.10000000	2.47829777
+druge	primeru zahtevkov tretjih	5	0.10000000	2.37985770
+druge	tretjih	5	0.10000000	2.13202153
+druge	tretjih oseb	5	0.10000000	2.06140396
+druge	tretjih oseb ali	5	0.10000000	2.71009938
+druge	zahtevkov	5	0.10000000	2.51338909
+druge	zahtevkov tretjih	5	0.10000000	2.41160639
+druge	zahtevkov tretjih oseb	5	0.10000000	2.31923307
+druge pravice	ene	5	0.10000000	2.37386607
+druge pravice	ene avtorske	5	0.10000000	2.47564876
+druge pravice	ene avtorske pravice	5	0.10000000	2.44055744
+druge pravice	kake	5	0.10000000	2.58897745
+druge pravice	oseb	5	0.10000000	2.00119078
+druge pravice	oseb ali	5	0.10000000	2.58897745
+druge pravice	oseb ali kake	5	0.10000000	2.71681082
+druge pravice	pravice	5	0.10000000	2.19693536
+druge pravice	pravice tretjih	5	0.10000000	2.51201640
+druge pravice	pravice tretjih oseb	5	0.10000000	2.54975673
+druge pravice	primeru	5	0.10000000	2.44055744
+druge pravice	primeru zahtevkov	5	0.10000000	2.44055744
+druge pravice	primeru zahtevkov tretjih	5	0.10000000	2.34211737
+druge pravice	tretjih	5	0.10000000	2.09428120
+druge pravice	tretjih oseb	5	0.10000000	2.02366364
+druge pravice	tretjih oseb ali	5	0.10000000	2.67235905
+druge pravice	zahtevkov	5	0.10000000	2.47564876
+druge pravice	zahtevkov tretjih	5	0.10000000	2.37386607
+druge pravice	zahtevkov tretjih oseb	5	0.10000000	2.28149275
+druge pravice	zavezujejo	5	0.10000000	2.47564876
+editura	muzical	6	0.12000000	7.62208560
+education	music	8	0.16000000	4.64239032
+email	gmail	7	0.14000000	4.64140104
+email	gmail com	7	0.14000000	4.88502312
+email	music	9	0.18000000	2.43289565
+email	national	5	0.10000000	4.04464570
+email	romania	8	0.16000000	4.32540733
+email	ukraine	7	0.14000000	4.49111883
+email	university	8	0.16000000	2.38939825
+email	yahoo	6	0.12000000	5.26495493
+email	yahoo com	6	0.12000000	5.70027300
+enakimi	licencirano	5	0.10000000	2.79014209
+enakimi	licencirano pod	5	0.10000000	2.83459385
+enakimi	licencirano pod creative	5	0.10000000	2.98119733
+enakimi	licenco	5	0.10000000	3.15304758
+enakimi	mednarodno	5	0.10000000	2.98119733
+enakimi	mednarodno licenco	5	0.10000000	3.03526455
+enakimi	pod	5	0.10000000	2.55834048
+enakimi	pod creative	5	0.10000000	2.92990403
+enakimi	pod creative commons	5	0.10000000	3.09242296
+enakimi	pogoji	5	0.10000000	2.70676048
+enakimi	priznanje	5	0.10000000	2.79014209
+enakimi	priznanje avtorstva	5	0.10000000	2.88111387
+enakimi	priznanje avtorstva deljenje	5	0.10000000	3.03526455
+enakimi pogoji	licencirano	5	0.10000000	2.83270170
+enakimi pogoji	licencirano pod	5	0.10000000	2.87715347
+enakimi pogoji	licencirano pod creative	5	0.10000000	3.02375694
+enakimi pogoji	licenco	5	0.10000000	3.19560720
+enakimi pogoji	mednarodno	5	0.10000000	3.02375694
+enakimi pogoji	mednarodno licenco	5	0.10000000	3.07782416
+enakimi pogoji	pod	5	0.10000000	2.60090009
+enakimi pogoji	pod creative	5	0.10000000	2.97246365
+enakimi pogoji	pod creative commons	5	0.10000000	3.13498258
+enakimi pogoji	priznanje	5	0.10000000	2.83270170
+enakimi pogoji	priznanje avtorstva	5	0.10000000	2.92367348
+enakimi pogoji	priznanje avtorstva deljenje	5	0.10000000	3.07782416
+endnote	mendeley	30	0.60000000	4.13387684
+endnote	mendeley ris	30	0.60000000	4.42155891
+endnote	ris	30	0.60000000	3.72841173
+endnote	zotero	30	0.60000000	4.13387684
+endnote	zotero mendeley	30	0.60000000	4.82702402
+endnote	zotero mendeley ris	30	0.60000000	5.52017120
+endnote zotero	mendeley	30	0.60000000	4.82702402
+endnote zotero	mendeley ris	30	0.60000000	5.11470609
+endnote zotero	ris	30	0.60000000	4.42155891
+endnote zotero mendeley	ris	30	0.60000000	5.52017120
+ene	kake	5	0.10000000	2.45082711
+ene	kake druge	5	0.10000000	2.45082711
+ene	kake druge pravice	5	0.10000000	2.41160639
+ene	niso	5	0.10000000	2.14334241
+ene	njem	5	0.10000000	2.33749842
+ene	njem niso	5	0.10000000	2.26850555
+ene	njihova	5	0.10000000	2.89711421
+ene	njihova avtorska	5	0.10000000	2.83648959
+ene	njihova avtorska stvaritev	5	0.10000000	2.72526395
+ene	oseb	5	0.10000000	1.86304044
+ene	oseb ali	5	0.10000000	2.45082711
+ene	oseb ali kake	5	0.10000000	2.57866048
+ene	pravice	5	0.10000000	2.05878502
+ene	pravice tretjih	5	0.10000000	2.37386607
+ene	pravice tretjih oseb	5	0.10000000	2.41160639
+ene	stvaritev	5	0.10000000	2.49164910
+ene	tretjih	5	0.10000000	1.95613086
+ene	tretjih oseb	5	0.10000000	1.88551330
+ene	tretjih oseb ali	5	0.10000000	2.53420872
+ene avtorske	kake	5	0.10000000	2.55260980
+ene avtorske	kake druge	5	0.10000000	2.55260980
+ene avtorske	kake druge pravice	5	0.10000000	2.51338909
+ene avtorske	niso	5	0.10000000	2.24512510
+ene avtorske	njem	5	0.10000000	2.43928112
+ene avtorske	njem niso	5	0.10000000	2.37028824
+ene avtorske	njihova	5	0.10000000	2.99889690
+ene avtorske	njihova avtorska	5	0.10000000	2.93827228
+ene avtorske	njihova avtorska stvaritev	5	0.10000000	2.82704665
+ene avtorske	oseb	5	0.10000000	1.96482314
+ene avtorske	oseb ali	5	0.10000000	2.55260980
+ene avtorske	oseb ali kake	5	0.10000000	2.68044317
+ene avtorske	pravice	5	0.10000000	2.16056771
+ene avtorske	pravice tretjih	5	0.10000000	2.47564876
+ene avtorske	pravice tretjih oseb	5	0.10000000	2.51338909
+ene avtorske	stvaritev	5	0.10000000	2.59343180
+ene avtorske	tretjih	5	0.10000000	2.05791356
+ene avtorske	tretjih oseb	5	0.10000000	1.98729599
+ene avtorske	tretjih oseb ali	5	0.10000000	2.63599141
+ene avtorske pravice	kake	5	0.10000000	2.51751848
+ene avtorske pravice	kake druge	5	0.10000000	2.51751848
+ene avtorske pravice	kake druge pravice	5	0.10000000	2.47829777
+ene avtorske pravice	niso	5	0.10000000	2.21003378
+ene avtorske pravice	njem	5	0.10000000	2.40418980
+ene avtorske pravice	njem niso	5	0.10000000	2.33519692
+ene avtorske pravice	njihova	5	0.10000000	2.96380558
+ene avtorske pravice	njihova avtorska	5	0.10000000	2.90318096
+ene avtorske pravice	njihova avtorska stvaritev	5	0.10000000	2.79195533
+ene avtorske pravice	oseb	5	0.10000000	1.92973182
+ene avtorske pravice	oseb ali	5	0.10000000	2.51751848
+ene avtorske pravice	oseb ali kake	5	0.10000000	2.64535185
+ene avtorske pravice	pravice	5	0.10000000	2.12547639
+ene avtorske pravice	primeru	5	0.10000000	2.36909848
+ene avtorske pravice	primeru zahtevkov	5	0.10000000	2.36909848
+ene avtorske pravice	primeru zahtevkov tretjih	5	0.10000000	2.27065840
+ene avtorske pravice	stvaritev	5	0.10000000	2.55834048
+ene avtorske pravice	tretjih	5	0.10000000	2.02282224
+ene avtorske pravice	tretjih oseb	5	0.10000000	1.95220467
+ene avtorske pravice	tretjih oseb ali	5	0.10000000	2.60090009
+factor	impact	22	0.44000000	4.84949687
+factor	jif	22	0.44000000	4.44403176
+factor	journal	22	0.44000000	3.37879870
+factor	journal impact	22	0.44000000	5.13717895
+factor jif	impact	22	0.44000000	5.13717895
+factor jif	journal	22	0.44000000	3.66648077
+factor jif	journal impact	22	0.44000000	5.42486102
+faculty	music	22	0.44000000	2.99723433
+faculty	professor	7	0.14000000	3.76395667
+faculty	reformed	22	0.44000000	4.59063524
+faculty	reformed teology	22	0.44000000	4.87831731
+faculty	teology	22	0.44000000	4.59063524
+faculty	university	8	0.16000000	2.05991905
+formats	more	24	0.48000000	5.33784964
+formats	more citation	24	0.48000000	6.43646193
+gmail	music	5	0.10000000	2.64091032
+gmail	ukraine	6	0.12000000	5.13276949
+gmail	ukraine email	6	0.12000000	5.52667378
+gmail com	music	5	0.10000000	2.88453240
+gmail com	ukraine	6	0.12000000	5.37639157
+gmail com	ukraine email	6	0.12000000	5.77029586
+gostujo	revije	5	0.10000000	7.71739577
+history	music	8	0.16000000	4.64239032
+https	music	10	0.20000000	0.84915085
+https	musica	27	0.54000000	1.20139996
+https	musica disserenda	5	0.10000000	2.67139334
+https	orcid	22	0.44000000	3.92415631
+https	orcid org	22	0.44000000	4.61730349
+https	org	30	0.60000000	2.22548726
+https	studia universitatis	22	0.44000000	1.64922274
+https	studia universitatis babes	22	0.44000000	2.06643887
+https	subbmusica	22	0.44000000	2.82554402
+https	universitatis	22	0.44000000	1.50581042
+https	universitatis babes	22	0.44000000	1.99131824
+https	universitatis babes bolyai	22	0.44000000	2.10622712
+https	www	9	0.18000000	3.55643153
+https doi	music	6	0.12000000	0.66582879
+https doi	musica	27	0.54000000	1.52890352
+https doi	musica disserenda	5	0.10000000	2.99889690
+https doi	org	30	0.60000000	2.55299083
+https doi	studia universitatis	22	0.44000000	1.97672631
+https doi	studia universitatis babes	22	0.44000000	2.39394244
+https doi	subbmusica	22	0.44000000	3.15304758
+https doi	universitatis	22	0.44000000	1.83331399
+https doi	universitatis babes	22	0.44000000	2.31882180
+https doi	universitatis babes bolyai	22	0.44000000	2.43373069
+https doi org	music	6	0.12000000	0.76426887
+https doi org	musica	27	0.54000000	1.62734360
+https doi org	musica disserenda	5	0.10000000	3.09733698
+https doi org	studia universitatis	22	0.44000000	2.07516638
+https doi org	studia universitatis babes	22	0.44000000	2.49238251
+https doi org	subbmusica	22	0.44000000	3.25148766
+https doi org	universitatis	22	0.44000000	1.93175406
+https doi org	universitatis babes	22	0.44000000	2.41726188
+https doi org	universitatis babes bolyai	22	0.44000000	2.53217076
+https orcid	org	22	0.44000000	4.92011444
+ifice	managementul	22	0.44000000	2.30396560
+ifice	managementul cercet	22	0.44000000	2.59164767
+ifice	managementul cercet rii	22	0.44000000	2.99711278
+ifice	pentru	22	0.44000000	2.22392289
+ifice	pentru managementul	22	0.44000000	2.48628716
+ifice	pentru managementul cercet	22	0.44000000	2.84296210
+ifice	publica	22	0.44000000	2.99711278
+ifice	rii	22	0.44000000	2.30396560
+ifice	rii tiin	22	0.44000000	2.48628716
+ifice	tiin	22	0.44000000	2.01628353
+ifice	ubb	22	0.44000000	2.14981492
+ifice ubb	publica	22	0.44000000	5.13717895
+ifice ubb	tiin	22	0.44000000	4.15634969
+ijo	jam	5	0.10000000	4.22088821
+ijo	njihova	5	0.10000000	3.84619476
+ijo	njihova avtorska	5	0.10000000	3.78557014
+ijo	njihova avtorska stvaritev	5	0.10000000	3.67434451
+ijo	stvaritev	5	0.10000000	3.44072966
+impact	jif	22	0.44000000	4.44403176
+impact	journal	22	0.44000000	3.37879870
+impact factor	jif	22	0.44000000	5.13717895
+impact factor	journal	22	0.44000000	4.07194588
+impact factor jif	journal	22	0.44000000	4.76509306
+ina	sloven	5	0.10000000	9.10369014
+indexing	musica	22	0.44000000	1.29333745
+indexing	studia	22	0.44000000	1.55618845
+indexing	studia universitatis	22	0.44000000	1.94595465
+indexing	studia universitatis babe	22	0.44000000	3.12227592
+indexing	universitatis	22	0.44000000	1.80254233
+indexing	universitatis babe	22	0.44000000	2.71681082
+indexing	universitatis babe bolyai	22	0.44000000	2.96812525
+indexing abstracting	musica	22	0.44000000	1.51648100
+indexing abstracting	studia	22	0.44000000	1.77933200
+indexing abstracting	studia universitatis	22	0.44000000	2.16909820
+indexing abstracting	studia universitatis babe	22	0.44000000	3.34541948
+indexing abstracting	universitatis	22	0.44000000	2.02568588
+indexing abstracting	universitatis babe	22	0.44000000	2.93995437
+indexing abstracting	universitatis babe bolyai	22	0.44000000	3.19126880
+indexing abstracting studia	musica	22	0.44000000	1.80416308
+indexing abstracting studia	universitatis	22	0.44000000	2.31336795
+indexing abstracting studia	universitatis babe	22	0.44000000	3.22763644
+indexing abstracting studia	universitatis babe bolyai	22	0.44000000	3.47895087
+indicator	jci	22	0.44000000	4.03856666
+indicator	journal	22	0.44000000	3.37879870
+indicator	journal citation	22	0.44000000	4.84949687
+indicator jci	journal	22	0.44000000	3.66648077
+indicator jci	journal citation	22	0.44000000	5.13717895
+interese	kodo	5	0.10000000	2.95522184
+interese	morebitno	5	0.10000000	2.95522184
+interese	morebitno kodo	5	0.10000000	3.01238025
+interese	nika	5	0.10000000	2.80107116
+interese	nika ter	5	0.10000000	2.84986132
+interese	oseb	5	0.10000000	2.03893111
+interese	povrnili	5	0.10000000	2.95522184
+interese	povrnili morebitno	5	0.10000000	3.07300488
+interese	povrnili morebitno kodo	5	0.10000000	3.13754340
+interese	primeru zahtevkov tretjih	5	0.10000000	2.37985770
+interese	ter	5	0.10000000	2.71009938
+interese	tretjih	5	0.10000000	2.13202153
+interese	tretjih oseb	5	0.10000000	2.06140396
+interese	varovali	5	0.10000000	2.51338909
+interese	zahtevkov tretjih	5	0.10000000	2.41160639
+interese	zahtevkov tretjih oseb	5	0.10000000	2.31923307
+interese	zalo	5	0.10000000	2.13202153
+interese	zalo nika	5	0.10000000	2.80107116
+interese	zalo nika ter	5	0.10000000	2.84986132
+interese	zavezujejo	5	0.10000000	2.51338909
+interese zalo	kodo	5	0.10000000	3.07782416
+interese zalo	morebitno	5	0.10000000	3.07782416
+interese zalo	morebitno kodo	5	0.10000000	3.13498258
+interese zalo	nika	5	0.10000000	2.92367348
+interese zalo	nika ter	5	0.10000000	2.97246365
+interese zalo	oseb	5	0.10000000	2.16153343
+interese zalo	povrnili	5	0.10000000	3.07782416
+interese zalo	povrnili morebitno	5	0.10000000	3.19560720
+interese zalo	povrnili morebitno kodo	5	0.10000000	3.26014572
+interese zalo	primeru zahtevkov tretjih	5	0.10000000	2.50246002
+interese zalo	ter	5	0.10000000	2.83270170
+interese zalo	tretjih	5	0.10000000	2.25462385
+interese zalo	tretjih oseb	5	0.10000000	2.18400629
+interese zalo	varovali	5	0.10000000	2.63599141
+interese zalo	zahtevkov tretjih	5	0.10000000	2.53420872
+interese zalo	zahtevkov tretjih oseb	5	0.10000000	2.44183540
+interese zalo	zavezujejo	5	0.10000000	2.63599141
+interese zalo nika	kodo	5	0.10000000	3.16879594
+interese zalo nika	morebitno	5	0.10000000	3.16879594
+interese zalo nika	morebitno kodo	5	0.10000000	3.22595435
+interese zalo nika	oseb	5	0.10000000	2.25250521
+interese zalo nika	povrnili	5	0.10000000	3.16879594
+interese zalo nika	povrnili morebitno	5	0.10000000	3.28657898
+interese zalo nika	povrnili morebitno kodo	5	0.10000000	3.35111750
+interese zalo nika	primeru zahtevkov tretjih	5	0.10000000	2.59343180
+interese zalo nika	ter	5	0.10000000	2.92367348
+interese zalo nika	tretjih	5	0.10000000	2.34559563
+interese zalo nika	tretjih oseb	5	0.10000000	2.27497806
+interese zalo nika	varovali	5	0.10000000	2.72696319
+interese zalo nika	zahtevkov tretjih	5	0.10000000	2.62518049
+interese zalo nika	zahtevkov tretjih oseb	5	0.10000000	2.53280717
+interese zalo nika	zavezujejo	5	0.10000000	2.72696319
+international	journal	6	0.12000000	0.78541141
+international	license	25	0.50000000	2.43371500
+international	music	8	0.16000000	0.95039074
+international	noderivatives	22	0.44000000	2.23363672
+international	noncommercial	22	0.44000000	2.30262960
+international	noncommercial noderivatives	22	0.44000000	2.37673757
+international license	noderivatives	22	0.44000000	2.36317078
+international license	noncommercial	22	0.44000000	2.43216365
+international license	noncommercial noderivatives	22	0.44000000	2.50627162
+issn	issn online	22	0.44000000	5.02954828
+issn	issn print	22	0.44000000	5.02954828
+issn	online	27	0.54000000	5.16131756
+issn	print	27	0.54000000	5.16131756
+issn online	issn print	22	0.44000000	5.42486102
+issn online	print	22	0.44000000	5.35183588
+issn print	online	22	0.44000000	5.35183588
+issue	musica	9	0.18000000	1.14236643
+issue	musica volume	9	0.18000000	2.85016051
+issue	special	9	0.18000000	2.79786102
+issue	studia	9	0.18000000	1.40521743
+issue	studia universitatis	9	0.18000000	1.79498362
+issue	studia universitatis babes	9	0.18000000	2.21219975
+issue	universitatis	9	0.18000000	1.65157130
+issue	universitatis babes	9	0.18000000	2.13707912
+issue	universitatis babes bolyai	9	0.18000000	2.25198800
+issue	volume	9	0.18000000	2.58624866
+jam	njihova	5	0.10000000	3.93320614
+jam	njihova avtorska	5	0.10000000	3.87258152
+jam	njihova avtorska stvaritev	5	0.10000000	3.76135588
+jam	stvaritev	5	0.10000000	3.52774103
+jam ijo	njihova	5	0.10000000	4.02851632
+jam ijo	njihova avtorska	5	0.10000000	3.96789170
+jam ijo	njihova avtorska stvaritev	5	0.10000000	3.85666606
+jam ijo	stvaritev	5	0.10000000	3.62305121
+jci	journal	22	0.44000000	2.56786848
+jci	journal citation	22	0.44000000	4.03856666
+jci	journal citation indicator	22	0.44000000	5.42486102
+jci	percentile	22	0.44000000	5.42486102
+jci	quartile	22	0.44000000	5.42486102
+jci	rank	22	0.44000000	5.42486102
+jif	journal	22	0.44000000	2.97333359
+jif	journal impact	22	0.44000000	4.73171384
+jif	journal impact factor	22	0.44000000	5.83032613
+journal	music	11	0.22000000	1.09225060
+journal	musical	5	0.10000000	3.23903676
+journal	open	25	0.50000000	3.22179495
+journal	reports	22	0.44000000	3.66648077
+journal	systems	23	0.46000000	3.66648077
+journal	vol	5	0.10000000	3.48415921
+journal citation	reports	22	0.44000000	5.13717895
+journal systems	open	23	0.46000000	5.95095411
+june	musica	6	0.12000000	1.36233032
+june	musica volume	6	0.12000000	3.07012441
+june	studia universitatis	6	0.12000000	2.01494752
+june	studia universitatis babes	6	0.12000000	2.43216365
+june	universitatis	6	0.12000000	1.87153520
+june	universitatis babes	6	0.12000000	2.35704302
+june	universitatis babes bolyai	6	0.12000000	2.47195190
+june	volume	6	0.12000000	2.80621256
+kake	niso	5	0.10000000	2.35845379
+kake	njem niso	5	0.10000000	2.48361693
+kake	oseb	5	0.10000000	2.07815182
+kake	oseb ali	5	0.10000000	2.66593849
+kake	pravice	5	0.10000000	2.27389640
+kake	pravice tretjih	5	0.10000000	2.58897745
+kake	pravice tretjih oseb	5	0.10000000	2.62671777
+kake	primeru	5	0.10000000	2.51751848
+kake	primeru zahtevkov	5	0.10000000	2.51751848
+kake	primeru zahtevkov tretjih	5	0.10000000	2.41907841
+kake	tretjih	5	0.10000000	2.17124224
+kake	tretjih oseb	5	0.10000000	2.10062468
+kake	tretjih oseb ali	5	0.10000000	2.74932010
+kake	zahtevkov	5	0.10000000	2.55260980
+kake	zahtevkov tretjih	5	0.10000000	2.45082711
+kake	zahtevkov tretjih oseb	5	0.10000000	2.35845379
+kake druge	niso	5	0.10000000	2.35845379
+kake druge	njem niso	5	0.10000000	2.48361693
+kake druge	oseb	5	0.10000000	2.07815182
+kake druge	oseb ali	5	0.10000000	2.66593849
+kake druge	pravice	5	0.10000000	2.27389640
+kake druge	pravice tretjih	5	0.10000000	2.58897745
+kake druge	pravice tretjih oseb	5	0.10000000	2.62671777
+kake druge	primeru	5	0.10000000	2.51751848
+kake druge	primeru zahtevkov	5	0.10000000	2.51751848
+kake druge	primeru zahtevkov tretjih	5	0.10000000	2.41907841
+kake druge	tretjih	5	0.10000000	2.17124224
+kake druge	tretjih oseb	5	0.10000000	2.10062468
+kake druge	tretjih oseb ali	5	0.10000000	2.74932010
+kake druge	zahtevkov	5	0.10000000	2.55260980
+kake druge	zahtevkov tretjih	5	0.10000000	2.45082711
+kake druge	zahtevkov tretjih oseb	5	0.10000000	2.35845379
+kake druge pravice	niso	5	0.10000000	2.31923307
+kake druge pravice	njem niso	5	0.10000000	2.44439622
+kake druge pravice	oseb	5	0.10000000	2.03893111
+kake druge pravice	oseb ali	5	0.10000000	2.62671777
+kake druge pravice	pravice	5	0.10000000	2.23467569
+kake druge pravice	pravice tretjih	5	0.10000000	2.54975673
+kake druge pravice	pravice tretjih oseb	5	0.10000000	2.58749706
+kake druge pravice	primeru	5	0.10000000	2.47829777
+kake druge pravice	primeru zahtevkov	5	0.10000000	2.47829777
+kake druge pravice	primeru zahtevkov tretjih	5	0.10000000	2.37985770
+kake druge pravice	tretjih	5	0.10000000	2.13202153
+kake druge pravice	tretjih oseb	5	0.10000000	2.06140396
+kake druge pravice	tretjih oseb ali	5	0.10000000	2.71009938
+kake druge pravice	zahtevkov	5	0.10000000	2.51338909
+kake druge pravice	zahtevkov tretjih	5	0.10000000	2.41160639
+kake druge pravice	zahtevkov tretjih oseb	5	0.10000000	2.31923307
+kake druge pravice	zavezujejo	5	0.10000000	2.51338909
+kodo	morebitno	5	0.10000000	3.32294662
+kodo	nika	5	0.10000000	3.16879594
+kodo	nika ter	5	0.10000000	3.21758610
+kodo	povrnili	5	0.10000000	3.32294662
+kodo	povrnili morebitno	5	0.10000000	3.44072966
+kodo	ter	5	0.10000000	3.07782416
+kodo	varovali interese	5	0.10000000	2.95522184
+kodo	varovali interese zalo	5	0.10000000	3.07782416
+kodo	zalo	5	0.10000000	2.49974631
+kodo	zalo nika	5	0.10000000	3.16879594
+kodo	zalo nika ter	5	0.10000000	3.21758610
+licencirano	pod	5	0.10000000	2.60090009
+licencirano	pod creative	5	0.10000000	2.97246365
+licencirano	pod creative commons	5	0.10000000	3.13498258
+licencirano	pod enakimi	5	0.10000000	2.87715347
+licencirano	pod enakimi pogoji	5	0.10000000	2.92367348
+licencirano	priznanje	5	0.10000000	2.83270170
+licencirano	priznanje avtorstva	5	0.10000000	2.92367348
+licencirano	priznanje avtorstva deljenje	5	0.10000000	3.07782416
+licencirano pod	pod	5	0.10000000	2.64535185
+licencirano pod	pod enakimi	5	0.10000000	2.92160523
+licencirano pod	pod enakimi pogoji	5	0.10000000	2.96812525
+licencirano pod	pogoji	5	0.10000000	2.79377186
+licencirano pod	priznanje	5	0.10000000	2.87715347
+licencirano pod	priznanje avtorstva	5	0.10000000	2.96812525
+licencirano pod	priznanje avtorstva deljenje	5	0.10000000	3.12227592
+licencirano pod creative	pod	5	0.10000000	2.79195533
+licencirano pod creative	pod enakimi	5	0.10000000	3.06820870
+licencirano pod creative	pod enakimi pogoji	5	0.10000000	3.11472872
+licencirano pod creative	pogoji	5	0.10000000	2.94037533
+licencirano pod creative	priznanje	5	0.10000000	3.02375694
+licencirano pod creative	priznanje avtorstva	5	0.10000000	3.11472872
+licencirano pod creative	priznanje avtorstva deljenje	5	0.10000000	3.26887940
+licenco	mednarodno	5	0.10000000	3.38666243
+licenco	pod	5	0.10000000	2.96380558
+licenco	pod enakimi	5	0.10000000	3.24005896
+licenco	pod enakimi pogoji	5	0.10000000	3.28657898
+licenco	pogoji	5	0.10000000	3.11222559
+licenco	priznanje avtorstva	5	0.10000000	3.28657898
+licenco	priznanje avtorstva deljenje	5	0.10000000	3.44072966
+license	noderivatives	22	0.44000000	2.27823010
+license	noncommercial	22	0.44000000	2.34722297
+license	noncommercial noderivatives	22	0.44000000	2.42133094
+licensed	noderivatives	22	0.44000000	2.22433433
+licensed	noncommercial	22	0.44000000	2.29332720
+licensed	noncommercial noderivatives	22	0.44000000	2.36743518
+licensed	under	24	0.48000000	2.32969485
+licensed	work	24	0.48000000	2.32354098
+licensed under	noderivatives	22	0.44000000	2.30129537
+licensed under	noncommercial	22	0.44000000	2.37028824
+licensed under	noncommercial noderivatives	22	0.44000000	2.44439622
+licensed under	work	24	0.48000000	2.40050202
+ljubljana	nik zrc	5	0.10000000	3.99774466
+ljubljana	nik zrc sazu	5	0.10000000	4.09305484
+ljubljana	novi	5	0.10000000	3.68758973
+ljubljana	novi trg	5	0.10000000	3.75658261
+ljubljana	sazu	5	0.10000000	3.50526818
+ljubljana	sazu zalo	5	0.10000000	3.75658261
+ljubljana	slovenija	5	0.10000000	3.83069058
+ljubljana	trg	5	0.10000000	3.62305121
+ljubljana	zalo	5	0.10000000	2.68206787
+ljubljana	zalo nik zrc	5	0.10000000	3.99774466
+ljubljana	zrc	5	0.10000000	3.39990766
+ljubljana	zrc novi	5	0.10000000	3.68758973
+ljubljana	zrc novi trg	5	0.10000000	3.75658261
+ljubljana	zrc sazu	5	0.10000000	3.75658261
+ljubljana	zrc sazu zalo	5	0.10000000	3.91073329
+ljubljana slovenija	nik zrc	5	0.10000000	4.06673753
+ljubljana slovenija	nik zrc sazu	5	0.10000000	4.16204771
+ljubljana slovenija	novi	5	0.10000000	3.75658261
+ljubljana slovenija	novi trg	5	0.10000000	3.82557548
+ljubljana slovenija	sazu	5	0.10000000	3.57426105
+ljubljana slovenija	sazu zalo	5	0.10000000	3.82557548
+ljubljana slovenija	trg	5	0.10000000	3.69204408
+ljubljana slovenija	zalo	5	0.10000000	2.75106074
+ljubljana slovenija	zalo nik zrc	5	0.10000000	4.06673753
+ljubljana slovenija	zrc	5	0.10000000	3.46890053
+ljubljana slovenija	zrc novi	5	0.10000000	3.75658261
+ljubljana slovenija	zrc novi trg	5	0.10000000	3.82557548
+ljubljana slovenija	zrc sazu	5	0.10000000	3.82557548
+ljubljana slovenija	zrc sazu zalo	5	0.10000000	3.97972616
+make	submission	24	0.48000000	7.53507422
+managementul	pentru	22	0.44000000	2.57222959
+managementul	rii	22	0.44000000	2.65227230
+managementul	rii tiin	22	0.44000000	2.83459385
+managementul	rii tiin ifice	22	0.44000000	2.93995437
+managementul	tiin	22	0.44000000	2.36459022
+managementul	tiin ifice	22	0.44000000	2.49812162
+managementul cercet	pentru	22	0.44000000	2.85991166
+managementul cercet	rii	22	0.44000000	2.93995437
+managementul cercet	rii tiin	22	0.44000000	3.12227592
+managementul cercet	rii tiin ifice	22	0.44000000	3.22763644
+managementul cercet	tiin	22	0.44000000	2.65227230
+managementul cercet	tiin ifice	22	0.44000000	2.78580369
+managementul cercet rii	pentru	22	0.44000000	3.26537677
+managementul cercet rii	tiin	22	0.44000000	3.05773740
+managementul cercet rii	tiin ifice	22	0.44000000	3.19126880
+mednarodno	pod	5	0.10000000	2.79195533
+mednarodno	pod enakimi	5	0.10000000	3.06820870
+mednarodno	pod enakimi pogoji	5	0.10000000	3.11472872
+mednarodno	pogoji	5	0.10000000	2.94037533
+mednarodno	priznanje	5	0.10000000	3.02375694
+mednarodno	priznanje avtorstva	5	0.10000000	3.11472872
+mednarodno	priznanje avtorstva deljenje	5	0.10000000	3.26887940
+mednarodno licenco	pod	5	0.10000000	2.84602255
+mednarodno licenco	pod enakimi	5	0.10000000	3.12227592
+mednarodno licenco	pod enakimi pogoji	5	0.10000000	3.16879594
+mednarodno licenco	pogoji	5	0.10000000	2.99444255
+mednarodno licenco	priznanje	5	0.10000000	3.07782416
+mednarodno licenco	priznanje avtorstva	5	0.10000000	3.16879594
+mednarodno licenco	priznanje avtorstva deljenje	5	0.10000000	3.32294662
+mendeley	ris	30	0.60000000	4.13387684
+mendeley	zotero	30	0.60000000	4.53934194
+mendeley ris	zotero	30	0.60000000	4.82702402
+modern	music	7	0.14000000	4.64239032
+monografije	sazu	5	0.10000000	5.11470609
+monografije	zrc	5	0.10000000	5.00934557
+monografije	zrc sazu	5	0.10000000	5.36602052
+monografije zrc	sazu	5	0.10000000	6.21331838
+morebitno	nika	5	0.10000000	3.16879594
+morebitno	nika ter	5	0.10000000	3.21758610
+morebitno	povrnili	5	0.10000000	3.32294662
+morebitno	ter	5	0.10000000	3.07782416
+morebitno	varovali	5	0.10000000	2.88111387
+morebitno	varovali interese	5	0.10000000	2.95522184
+morebitno	varovali interese zalo	5	0.10000000	3.07782416
+morebitno	zalo	5	0.10000000	2.49974631
+morebitno	zalo nika	5	0.10000000	3.16879594
+morebitno	zalo nika ter	5	0.10000000	3.21758610
+morebitno kodo	nika	5	0.10000000	3.22595435
+morebitno kodo	nika ter	5	0.10000000	3.27474452
+morebitno kodo	povrnili	5	0.10000000	3.38010503
+morebitno kodo	ter	5	0.10000000	3.13498258
+morebitno kodo	varovali	5	0.10000000	2.93827228
+morebitno kodo	varovali interese	5	0.10000000	3.01238025
+morebitno kodo	varovali interese zalo	5	0.10000000	3.13498258
+morebitno kodo	zalo	5	0.10000000	2.55690473
+morebitno kodo	zalo nika	5	0.10000000	3.22595435
+morebitno kodo	zalo nika ter	5	0.10000000	3.27474452
+most	read	13	0.26000000	4.87674410
+most	read articles	12	0.24000000	5.03637425
+most	same	12	0.24000000	4.47675846
+most	same author	12	0.24000000	4.63090914
+most read	same	12	0.24000000	4.89601689
+most read	same author	12	0.24000000	5.05016757
+most read articles	same	12	0.24000000	5.18369896
+most read articles	same author	12	0.24000000	5.33784964
+music	musical	7	0.14000000	3.45280625
+music	napoca	5	0.10000000	3.41861489
+music	national	14	0.28000000	3.41024664
+music	national academy	5	0.10000000	4.64239032
+music	new	9	0.18000000	3.70412068
+music	org	9	0.18000000	1.04660129
+music	performance	8	0.16000000	4.64239032
+music	phd	8	0.16000000	2.93764223
+music	press	6	0.12000000	3.13831292
+music	professor	11	0.22000000	2.88140251
+music	reformed	22	0.44000000	3.25609596
+music	reformed teology	22	0.44000000	3.54377803
+music	research	8	0.16000000	4.08277453
+music	review	5	0.10000000	4.64239032
+music	romania	8	0.16000000	2.66138885
+music	teology	22	0.44000000	3.25609596
+music	theory	5	0.10000000	4.64239032
+music	twentieth	5	0.10000000	3.76692158
+music	ukraine	6	0.12000000	2.67294967
+music	ukraine email	6	0.12000000	3.06685396
+music	university	14	0.28000000	1.28499556
+music	vol	8	0.16000000	3.83146010
+music academy	national	7	0.14000000	6.84192704
+music faculty	reformed	22	0.44000000	5.13717895
+music faculty	reformed teology	22	0.44000000	5.42486102
+music faculty	teology	22	0.44000000	5.13717895
+musica	org	27	0.54000000	1.50421091
+musica	published	22	0.44000000	1.51648100
+musica	special	9	0.18000000	1.14236643
+musica	special issue	9	0.18000000	1.20139996
+musica	studia	22	0.44000000	0.64354071
+musica	studia ubb	22	0.44000000	1.80416308
+musica	studia universitatis	22	0.44000000	1.03330691
+musica	studia universitatis babe	22	0.44000000	2.20962818
+musica	studia universitatis babes	22	0.44000000	1.45052304
+musica	ubb	22	0.44000000	1.36233032
+musica	universitatis	22	0.44000000	0.88989459
+musica	universitatis babe	22	0.44000000	1.80416308
+musica	universitatis babe bolyai	22	0.44000000	2.05547750
+musica	universitatis babes	22	0.44000000	1.37540241
+musica	universitatis babes bolyai	22	0.44000000	1.49031129
+musica	university	22	0.44000000	1.09597802
+musica	volume	11	0.22000000	1.13142477
+musica disserenda	org	5	0.10000000	2.97420429
+musica published	studia	22	0.44000000	2.06701408
+musica published	studia ubb	22	0.44000000	3.22763644
+musica published	ubb	22	0.44000000	2.78580369
+musica published	university	22	0.44000000	2.51945138
+musica volume	special	9	0.18000000	2.85016051
+musica volume	special issue	9	0.18000000	2.90919405
+musica volume	studia	11	0.22000000	1.65818762
+musica volume	studia universitatis	11	0.22000000	2.04795382
+musica volume	studia universitatis babes	11	0.22000000	2.46516994
+musica volume	universitatis	11	0.22000000	1.90454150
+musica volume	universitatis babes	11	0.22000000	2.39004931
+musica volume	universitatis babes bolyai	11	0.22000000	2.50495819
+napoca	romania	5	0.10000000	5.42890961
+national	ukraine	6	0.12000000	4.87248639
+national	university	6	0.12000000	2.63723442
+new	press	6	0.12000000	6.07355644
+new	york	8	0.16000000	7.57763383
+nik	novi	5	0.10000000	3.99774466
+nik	novi trg	5	0.10000000	4.06673753
+nik	sazu	5	0.10000000	3.81542311
+nik	sazu zalo	5	0.10000000	4.06673753
+nik	trg	5	0.10000000	3.93320614
+nik	zalo	5	0.10000000	2.99222280
+nik	zrc	5	0.10000000	3.71006259
+nik	zrc novi	5	0.10000000	3.99774466
+nik	zrc novi trg	5	0.10000000	4.06673753
+nik	zrc sazu	5	0.10000000	4.06673753
+nik	zrc sazu zalo	5	0.10000000	4.22088821
+nik zrc	novi	5	0.10000000	3.99774466
+nik zrc	novi trg	5	0.10000000	4.06673753
+nik zrc	sazu	5	0.10000000	3.81542311
+nik zrc	sazu zalo	5	0.10000000	4.06673753
+nik zrc	trg	5	0.10000000	3.93320614
+nik zrc	zalo	5	0.10000000	2.99222280
+nik zrc	zrc	5	0.10000000	3.71006259
+nik zrc	zrc novi	5	0.10000000	3.99774466
+nik zrc	zrc novi trg	5	0.10000000	4.06673753
+nik zrc sazu	novi	5	0.10000000	4.09305484
+nik zrc sazu	novi trg	5	0.10000000	4.16204771
+nik zrc sazu	slovenija	5	0.10000000	4.23615569
+nik zrc sazu	trg	5	0.10000000	4.02851632
+nik zrc sazu	zalo	5	0.10000000	3.08753298
+nik zrc sazu	zrc	5	0.10000000	3.80537277
+nik zrc sazu	zrc novi	5	0.10000000	4.09305484
+nik zrc sazu	zrc novi trg	5	0.10000000	4.16204771
+nika	povrnili	5	0.10000000	3.16879594
+nika	povrnili morebitno	5	0.10000000	3.28657898
+nika	povrnili morebitno kodo	5	0.10000000	3.35111750
+nika	ter	5	0.10000000	2.92367348
+nika	varovali	5	0.10000000	2.72696319
+nika	varovali interese	5	0.10000000	2.80107116
+nika	varovali interese zalo	5	0.10000000	2.92367348
+nika	zalo	5	0.10000000	2.34559563
+nika	zavezujejo	5	0.10000000	2.72696319
+nika ter	povrnili	5	0.10000000	3.21758610
+nika ter	povrnili morebitno	5	0.10000000	3.33536914
+nika ter	povrnili morebitno kodo	5	0.10000000	3.39990766
+nika ter	varovali	5	0.10000000	2.77575335
+nika ter	varovali interese	5	0.10000000	2.84986132
+nika ter	varovali interese zalo	5	0.10000000	2.97246365
+nika ter	zalo	5	0.10000000	2.39438580
+nika ter	zavezujejo	5	0.10000000	2.77575335
+niso	njem	5	0.10000000	2.24512510
+niso	njihova	5	0.10000000	2.80474089
+niso	njihova avtorska	5	0.10000000	2.74411627
+niso	njihova avtorska stvaritev	5	0.10000000	2.63289063
+niso	oseb	5	0.10000000	1.77066712
+niso	oseb ali	5	0.10000000	2.35845379
+niso	oseb ali kake	5	0.10000000	2.48628716
+niso	podatki	5	0.10000000	4.47871732
+niso	pravice	5	0.10000000	1.96641170
+niso	pravice tretjih	5	0.10000000	2.28149275
+niso	pravice tretjih oseb	5	0.10000000	2.31923307
+niso	prenosih	5	0.10000000	4.47871732
+niso	stvaritev	5	0.10000000	2.39927578
+niso	tretjih	5	0.10000000	1.86375754
+niso	tretjih oseb	5	0.10000000	1.79313998
+niso	tretjih oseb ali	5	0.10000000	2.44183540
+niso	voljo	5	0.10000000	4.47871732
+njem	njihova	5	0.10000000	2.99889690
+njem	njihova avtorska	5	0.10000000	2.93827228
+njem	njihova avtorska stvaritev	5	0.10000000	2.82704665
+njem	oseb	5	0.10000000	1.96482314
+njem	oseb ali	5	0.10000000	2.55260980
+njem	oseb ali kake	5	0.10000000	2.68044317
+njem	pravice	5	0.10000000	2.16056771
+njem	pravice tretjih	5	0.10000000	2.47564876
+njem	pravice tretjih oseb	5	0.10000000	2.51338909
+njem	stvaritev	5	0.10000000	2.59343180
+njem	tretjih	5	0.10000000	2.05791356
+njem	tretjih oseb	5	0.10000000	1.98729599
+njem	tretjih oseb ali	5	0.10000000	2.63599141
+njem niso	njihova	5	0.10000000	2.92990403
+njem niso	njihova avtorska	5	0.10000000	2.86927941
+njem niso	njihova avtorska stvaritev	5	0.10000000	2.75805378
+njem niso	oseb	5	0.10000000	1.89583026
+njem niso	oseb ali	5	0.10000000	2.48361693
+njem niso	oseb ali kake	5	0.10000000	2.61145030
+njem niso	pravice	5	0.10000000	2.09157484
+njem niso	pravice tretjih	5	0.10000000	2.40665589
+njem niso	pravice tretjih oseb	5	0.10000000	2.44439622
+njem niso	stvaritev	5	0.10000000	2.52443892
+njem niso	tretjih	5	0.10000000	1.98892069
+njem niso	tretjih oseb	5	0.10000000	1.91830312
+njem niso	tretjih oseb ali	5	0.10000000	2.56699854
+njihova	stvaritev	5	0.10000000	3.15304758
+njihova avtorska	stvaritev	5	0.10000000	3.09242296
+njihova avtorska stvaritev	pravice	5	0.10000000	2.54833324
+njihova avtorska stvaritev	pravice tretjih	5	0.10000000	2.86341429
+njihova avtorska stvaritev	pravice tretjih oseb	5	0.10000000	2.90115462
+noderivatives	noncommercial	22	0.44000000	2.27497806
+noderivatives	under	22	0.44000000	2.22433433
+noncommercial	under	22	0.44000000	2.29332720
+noncommercial	work	22	0.44000000	2.28717334
+noncommercial noderivatives	under	22	0.44000000	2.36743518
+noncommercial noderivatives	work	22	0.44000000	2.36128131
+novi	sazu	5	0.10000000	3.50526818
+novi	sazu zalo	5	0.10000000	3.75658261
+novi	slovenija	5	0.10000000	3.83069058
+novi	trg	5	0.10000000	3.62305121
+novi	zalo	5	0.10000000	2.68206787
+novi	zalo nik	5	0.10000000	3.99774466
+novi	zalo nik zrc	5	0.10000000	3.99774466
+novi	zrc	5	0.10000000	3.39990766
+novi	zrc sazu	5	0.10000000	3.75658261
+novi	zrc sazu zalo	5	0.10000000	3.91073329
+novi trg	sazu	5	0.10000000	3.57426105
+novi trg	sazu zalo	5	0.10000000	3.82557548
+novi trg	slovenija	5	0.10000000	3.89968345
+novi trg	zalo	5	0.10000000	2.75106074
+novi trg	zalo nik	5	0.10000000	4.06673753
+novi trg	zalo nik zrc	5	0.10000000	4.06673753
+novi trg	zrc	5	0.10000000	3.46890053
+novi trg	zrc sazu	5	0.10000000	3.82557548
+novi trg	zrc sazu zalo	5	0.10000000	3.97972616
+online	print	22	0.44000000	5.27881075
+open	systems	23	0.46000000	4.85234183
+open journal	systems	23	0.46000000	6.47902154
+orcid	org	22	0.44000000	4.22696726
+org	subbmusica	22	0.44000000	3.12835497
+org	universitatis babes bolyai	22	0.44000000	2.40903807
+org	www	5	0.10000000	3.27145581
+oseb	oseb ali	5	0.10000000	2.07815182
+oseb	oseb ali kake	5	0.10000000	2.20598519
+oseb	pravice	5	0.10000000	1.68610973
+oseb	pravice tretjih	5	0.10000000	2.00119078
+oseb	primeru	5	0.10000000	1.92973182
+oseb	primeru zahtevkov	5	0.10000000	1.92973182
+oseb	primeru zahtevkov tretjih	5	0.10000000	1.83129174
+oseb	tretjih	5	0.10000000	1.58345558
+oseb	tretjih oseb	5	0.10000000	1.51283801
+oseb	tretjih oseb ali	5	0.10000000	2.16153343
+oseb	varovali	5	0.10000000	1.96482314
+oseb	varovali interese	5	0.10000000	2.03893111
+oseb	varovali interese zalo	5	0.10000000	2.16153343
+oseb	zahtevkov	5	0.10000000	1.96482314
+oseb	zahtevkov tretjih	5	0.10000000	1.86304044
+oseb	zahtevkov tretjih oseb	5	0.10000000	1.77066712
+oseb	zalo	5	0.10000000	1.58345558
+oseb	zalo nika	5	0.10000000	2.25250521
+oseb	zalo nika ter	5	0.10000000	2.30129537
+oseb	zavezujejo	5	0.10000000	1.96482314
+oseb ali	pravice	5	0.10000000	2.27389640
+oseb ali	pravice tretjih	5	0.10000000	2.58897745
+oseb ali	primeru	5	0.10000000	2.51751848
+oseb ali	primeru zahtevkov	5	0.10000000	2.51751848
+oseb ali	primeru zahtevkov tretjih	5	0.10000000	2.41907841
+oseb ali	tretjih	5	0.10000000	2.17124224
+oseb ali	tretjih oseb	5	0.10000000	2.10062468
+oseb ali	zahtevkov	5	0.10000000	2.55260980
+oseb ali	zahtevkov tretjih	5	0.10000000	2.45082711
+oseb ali	zahtevkov tretjih oseb	5	0.10000000	2.35845379
+oseb ali kake	pravice	5	0.10000000	2.40172977
+oseb ali kake	pravice tretjih	5	0.10000000	2.71681082
+oseb ali kake	primeru	5	0.10000000	2.64535185
+oseb ali kake	primeru zahtevkov	5	0.10000000	2.64535185
+oseb ali kake	primeru zahtevkov tretjih	5	0.10000000	2.54691178
+oseb ali kake	tretjih	5	0.10000000	2.29907562
+oseb ali kake	tretjih oseb	5	0.10000000	2.22845805
+oseb ali kake	zahtevkov	5	0.10000000	2.68044317
+oseb ali kake	zahtevkov tretjih	5	0.10000000	2.57866048
+oseb ali kake	zahtevkov tretjih oseb	5	0.10000000	2.48628716
+oxford	press	5	0.10000000	7.41729118
+pentru	rii	22	0.44000000	2.57222959
+pentru	rii tiin	22	0.44000000	2.75455114
+pentru	rii tiin ifice	22	0.44000000	2.85991166
+pentru	tiin	22	0.44000000	2.28454752
+pentru	tiin ifice	22	0.44000000	2.41807891
+pentru managementul	rii	22	0.44000000	2.83459385
+pentru managementul	rii tiin	22	0.44000000	3.01691541
+pentru managementul	rii tiin ifice	22	0.44000000	3.12227592
+pentru managementul	tiin	22	0.44000000	2.54691178
+pentru managementul	tiin ifice	22	0.44000000	2.68044317
+pentru managementul cercet	rii	22	0.44000000	3.19126880
+pentru managementul cercet	rii tiin	22	0.44000000	3.37359035
+pentru managementul cercet	rii tiin ifice	22	0.44000000	3.47895087
+pentru managementul cercet	tiin	22	0.44000000	2.90358672
+pentru managementul cercet	tiin ifice	22	0.44000000	3.03711812
+phd	professor	10	0.20000000	5.07264042
+phd	university	5	0.10000000	2.54192424
+pod	pod creative	5	0.10000000	2.74066203
+pod	pod creative commons	5	0.10000000	2.90318096
+pod	pod enakimi	5	0.10000000	2.64535185
+pod	pod enakimi pogoji	5	0.10000000	2.69187187
+pod	pogoji	5	0.10000000	2.51751848
+pod	priznanje	5	0.10000000	2.60090009
+pod	priznanje avtorstva	5	0.10000000	2.69187187
+pod	priznanje avtorstva deljenje	5	0.10000000	2.84602255
+pod creative	pod enakimi	5	0.10000000	3.01691541
+pod creative	pod enakimi pogoji	5	0.10000000	3.06343542
+pod creative	pogoji	5	0.10000000	2.88908204
+pod creative	priznanje	5	0.10000000	2.97246365
+pod creative	priznanje avtorstva	5	0.10000000	3.06343542
+pod creative	priznanje avtorstva deljenje	5	0.10000000	3.21758610
+pod creative commons	pod enakimi	5	0.10000000	3.17943434
+pod creative commons	pod enakimi pogoji	5	0.10000000	3.22595435
+pod creative commons	pogoji	5	0.10000000	3.05160097
+pod creative commons	priznanje	5	0.10000000	3.13498258
+pod creative commons	priznanje avtorstva	5	0.10000000	3.22595435
+pod creative commons	priznanje avtorstva deljenje	5	0.10000000	3.38010503
+pod enakimi	pogoji	5	0.10000000	2.79377186
+pod enakimi	priznanje	5	0.10000000	2.87715347
+pod enakimi	priznanje avtorstva	5	0.10000000	2.96812525
+pod enakimi	priznanje avtorstva deljenje	5	0.10000000	3.12227592
+pod enakimi pogoji	priznanje	5	0.10000000	2.92367348
+pod enakimi pogoji	priznanje avtorstva	5	0.10000000	3.01464526
+pod enakimi pogoji	priznanje avtorstva deljenje	5	0.10000000	3.16879594
+podatki	prenosih	5	0.10000000	6.90646556
+podatki	voljo	5	0.10000000	6.90646556
+podrobneje	prispevki	5	0.10000000	7.31193067
+podrobneje	rubriki	5	0.10000000	7.31193067
+podrobneje	rubriki prispevki	5	0.10000000	8.00507785
+pogoji	priznanje	5	0.10000000	2.74932010
+pogoji	priznanje avtorstva	5	0.10000000	2.84029187
+pogoji	priznanje avtorstva deljenje	5	0.10000000	2.99444255
+povrnili	ter	5	0.10000000	3.07782416
+povrnili	varovali	5	0.10000000	2.88111387
+povrnili	varovali interese	5	0.10000000	2.95522184
+povrnili	varovali interese zalo	5	0.10000000	3.07782416
+povrnili	zalo	5	0.10000000	2.49974631
+povrnili	zalo nika	5	0.10000000	3.16879594
+povrnili	zalo nika ter	5	0.10000000	3.21758610
+povrnili morebitno	ter	5	0.10000000	3.19560720
+povrnili morebitno	varovali	5	0.10000000	2.99889690
+povrnili morebitno	varovali interese	5	0.10000000	3.07300488
+povrnili morebitno	varovali interese zalo	5	0.10000000	3.19560720
+povrnili morebitno	zalo	5	0.10000000	2.61752935
+povrnili morebitno	zalo nika	5	0.10000000	3.28657898
+povrnili morebitno	zalo nika ter	5	0.10000000	3.33536914
+povrnili morebitno kodo	ter	5	0.10000000	3.26014572
+povrnili morebitno kodo	varovali	5	0.10000000	3.06343542
+povrnili morebitno kodo	varovali interese	5	0.10000000	3.13754340
+povrnili morebitno kodo	varovali interese zalo	5	0.10000000	3.26014572
+povrnili morebitno kodo	zalo	5	0.10000000	2.68206787
+povrnili morebitno kodo	zalo nika	5	0.10000000	3.35111750
+povrnili morebitno kodo	zalo nika ter	5	0.10000000	3.39990766
+pravice	pravice tretjih	5	0.10000000	2.19693536
+pravice	pravice tretjih oseb	5	0.10000000	2.23467569
+pravice	primeru	5	0.10000000	2.12547639
+pravice	primeru zahtevkov	5	0.10000000	2.12547639
+pravice	primeru zahtevkov tretjih	5	0.10000000	2.02703632
+pravice	stvaritev	5	0.10000000	2.31471839
+pravice	tretjih	5	0.10000000	1.77920016
+pravice	tretjih oseb	5	0.10000000	1.70858259
+pravice	tretjih oseb ali	5	0.10000000	2.35727801
+pravice	zahtevkov	5	0.10000000	2.16056771
+pravice	zahtevkov tretjih	5	0.10000000	2.05878502
+pravice	zahtevkov tretjih oseb	5	0.10000000	1.96641170
+pravice	zavezujejo	5	0.10000000	2.16056771
+pravice tretjih	primeru	5	0.10000000	2.44055744
+pravice tretjih	primeru zahtevkov	5	0.10000000	2.44055744
+pravice tretjih	primeru zahtevkov tretjih	5	0.10000000	2.34211737
+pravice tretjih	stvaritev	5	0.10000000	2.62979944
+pravice tretjih	zahtevkov	5	0.10000000	2.47564876
+pravice tretjih	zahtevkov tretjih	5	0.10000000	2.37386607
+pravice tretjih	zahtevkov tretjih oseb	5	0.10000000	2.28149275
+pravice tretjih oseb	primeru	5	0.10000000	2.47829777
+pravice tretjih oseb	primeru zahtevkov	5	0.10000000	2.47829777
+pravice tretjih oseb	primeru zahtevkov tretjih	5	0.10000000	2.37985770
+pravice tretjih oseb	stvaritev	5	0.10000000	2.66753977
+pravice tretjih oseb	tretjih	5	0.10000000	2.13202153
+pravice tretjih oseb	tretjih oseb	5	0.10000000	2.06140396
+pravice tretjih oseb	zahtevkov	5	0.10000000	2.51338909
+pravice tretjih oseb	zahtevkov tretjih	5	0.10000000	2.41160639
+pravice tretjih oseb	zahtevkov tretjih oseb	5	0.10000000	2.31923307
+prenosih	voljo	5	0.10000000	6.90646556
+presa	universitar	22	0.44000000	5.83032613
+presa	universitar clujean	22	0.44000000	6.52347331
+present	study	6	0.12000000	8.22822140
+press	university	10	0.20000000	3.72342419
+primeru	tretjih	5	0.10000000	2.02282224
+primeru	tretjih oseb	5	0.10000000	1.95220467
+primeru	tretjih oseb ali	5	0.10000000	2.60090009
+primeru	zahtevkov	5	0.10000000	2.40418980
+primeru	zahtevkov tretjih	5	0.10000000	2.30240710
+primeru	zahtevkov tretjih oseb	5	0.10000000	2.21003378
+primeru	zavezujejo	5	0.10000000	2.40418980
+primeru zahtevkov	tretjih	5	0.10000000	2.02282224
+primeru zahtevkov	tretjih oseb	5	0.10000000	1.95220467
+primeru zahtevkov	tretjih oseb ali	5	0.10000000	2.60090009
+primeru zahtevkov	varovali	5	0.10000000	2.40418980
+primeru zahtevkov	varovali interese	5	0.10000000	2.47829777
+primeru zahtevkov	varovali interese zalo	5	0.10000000	2.60090009
+primeru zahtevkov	zavezujejo	5	0.10000000	2.40418980
+primeru zahtevkov tretjih	tretjih	5	0.10000000	1.92438217
+primeru zahtevkov tretjih	tretjih oseb	5	0.10000000	1.85376460
+primeru zahtevkov tretjih	tretjih oseb ali	5	0.10000000	2.50246002
+primeru zahtevkov tretjih	varovali	5	0.10000000	2.30574972
+primeru zahtevkov tretjih	varovali interese	5	0.10000000	2.37985770
+primeru zahtevkov tretjih	varovali interese zalo	5	0.10000000	2.50246002
+primeru zahtevkov tretjih	zavezujejo	5	0.10000000	2.30574972
+prispevki	rubriki	5	0.10000000	7.71739577
+professor	university	5	0.10000000	2.16723079
+publica	tiin	22	0.44000000	3.05773740
+publica	tiin ifice	22	0.44000000	3.19126880
+publica	tiin ifice ubb	22	0.44000000	5.83032613
+publica	ubb	22	0.44000000	3.19126880
+published	studia	22	0.44000000	1.77933200
+published	studia ubb	22	0.44000000	2.93995437
+published	studia ubb musica	22	0.44000000	3.19126880
+published	ubb	22	0.44000000	2.49812162
+published	ubb musica	22	0.44000000	3.05773740
+published	university	22	0.44000000	2.23176931
+read	same	12	0.24000000	4.65634404
+read	same author	12	0.24000000	4.81049472
+read articles	same	12	0.24000000	4.89601689
+read articles	same author	12	0.24000000	5.05016757
+reformed	teology	22	0.44000000	4.84949687
+research	study	6	0.12000000	7.38092354
+revije	sazu	5	0.10000000	4.82702402
+revije	zrc	5	0.10000000	4.72166350
+revije	zrc sazu	5	0.10000000	5.07833845
+revije zrc	sazu	5	0.10000000	6.21331838
+rii	tiin	22	0.44000000	2.36459022
+rii	tiin ifice	22	0.44000000	2.49812162
+ris	zotero	30	0.60000000	4.13387684
+ris	zotero mendeley	30	0.60000000	4.82702402
+romania	university	10	0.20000000	2.95881804
+romania	yahoo	5	0.10000000	5.42890961
+romania	yahoo com	5	0.10000000	5.86422768
+romania email	university	5	0.10000000	4.71667596
+sazu	slovenija	5	0.10000000	3.64836902
+sazu	trg	5	0.10000000	3.44072966
+sazu	zalo	5	0.10000000	2.49974631
+sazu	zalo nik	5	0.10000000	3.81542311
+sazu	zalo nik zrc	5	0.10000000	3.81542311
+sazu	zrc	5	0.10000000	3.21758610
+sazu	zrc novi	5	0.10000000	3.50526818
+sazu	zrc novi trg	5	0.10000000	3.57426105
+sazu zalo	slovenija	5	0.10000000	3.89968345
+sazu zalo	trg	5	0.10000000	3.69204408
+sazu zalo	zalo	5	0.10000000	2.75106074
+sazu zalo	zalo nik	5	0.10000000	4.06673753
+sazu zalo	zalo nik zrc	5	0.10000000	4.06673753
+sazu zalo	zrc	5	0.10000000	3.46890053
+sazu zalo	zrc novi	5	0.10000000	3.75658261
+sazu zalo	zrc novi trg	5	0.10000000	3.82557548
+slovenija	trg	5	0.10000000	3.76615206
+slovenija	zalo	5	0.10000000	2.82516871
+slovenija	zrc	5	0.10000000	3.54300851
+slovenija	zrc novi	5	0.10000000	3.83069058
+slovenija	zrc novi trg	5	0.10000000	3.89968345
+slovenija	zrc sazu	5	0.10000000	3.89968345
+slovenija	zrc sazu zalo	5	0.10000000	4.05383413
+special	studia	9	0.18000000	1.40521743
+special	studia universitatis	9	0.18000000	1.79498362
+special	studia universitatis babes	9	0.18000000	2.21219975
+special	universitatis	9	0.18000000	1.65157130
+special	universitatis babes	9	0.18000000	2.13707912
+special	universitatis babes bolyai	9	0.18000000	2.25198800
+special	volume	9	0.18000000	2.58624866
+special issue	studia	9	0.18000000	1.46425096
+special issue	studia universitatis	9	0.18000000	1.85401716
+special issue	studia universitatis babes	9	0.18000000	2.27123328
+special issue	universitatis	9	0.18000000	1.71060483
+special issue	universitatis babes	9	0.18000000	2.19611265
+special issue	universitatis babes bolyai	9	0.18000000	2.31102153
+special issue	volume	9	0.18000000	2.64528219
+studia	ubb	22	0.44000000	1.62518132
+studia	ubb musica	22	0.44000000	2.18479711
+studia	ubb musica published	22	0.44000000	2.31832851
+studia	universitatis	22	0.44000000	1.15274559
+studia	universitatis babe	22	0.44000000	2.06701408
+studia	universitatis babe bolyai	22	0.44000000	2.31832851
+studia	universitatis babes	22	0.44000000	1.63825341
+studia	universitatis babes bolyai	22	0.44000000	1.75316229
+studia	university	22	0.44000000	1.35882902
+studia	volume	11	0.22000000	1.39427577
+studia ubb	university	22	0.44000000	2.51945138
+studia ubb musica	university	22	0.44000000	2.77076581
+studia universitatis	volume	11	0.22000000	1.78404197
+studia universitatis babes	volume	11	0.22000000	2.20125809
+studies	vol	5	0.10000000	7.82275629
+ter	varovali	5	0.10000000	2.63599141
+ter	varovali interese	5	0.10000000	2.71009938
+ter	varovali interese zalo	5	0.10000000	2.83270170
+ter	zalo	5	0.10000000	2.25462385
+ter	zalo nika	5	0.10000000	2.92367348
+ter	zavezujejo	5	0.10000000	2.63599141
+tevilka	trenutna	5	0.10000000	9.10369014
+tiin	ubb	22	0.44000000	2.21043954
+tiin ifice	ubb	22	0.44000000	2.34397094
+transilvania	university	5	0.10000000	4.02352878
+tretjih	tretjih oseb	5	0.10000000	1.60592844
+tretjih	tretjih oseb ali	5	0.10000000	2.25462385
+tretjih	varovali	5	0.10000000	2.05791356
+tretjih	varovali interese	5	0.10000000	2.13202153
+tretjih	varovali interese zalo	5	0.10000000	2.25462385
+tretjih	zahtevkov	5	0.10000000	2.05791356
+tretjih	zahtevkov tretjih	5	0.10000000	1.95613086
+tretjih	zahtevkov tretjih oseb	5	0.10000000	1.86375754
+tretjih	zavezujejo	5	0.10000000	2.05791356
+tretjih oseb	tretjih oseb ali	5	0.10000000	2.18400629
+tretjih oseb	varovali	5	0.10000000	1.98729599
+tretjih oseb	varovali interese	5	0.10000000	2.06140396
+tretjih oseb	varovali interese zalo	5	0.10000000	2.18400629
+tretjih oseb	zahtevkov	5	0.10000000	1.98729599
+tretjih oseb	zahtevkov tretjih	5	0.10000000	1.88551330
+tretjih oseb	zahtevkov tretjih oseb	5	0.10000000	1.79313998
+tretjih oseb	zalo	5	0.10000000	1.60592844
+tretjih oseb	zalo nika	5	0.10000000	2.27497806
+tretjih oseb	zalo nika ter	5	0.10000000	2.32376823
+tretjih oseb	zavezujejo	5	0.10000000	1.98729599
+tretjih oseb ali	zahtevkov	5	0.10000000	2.63599141
+tretjih oseb ali	zahtevkov tretjih	5	0.10000000	2.53420872
+tretjih oseb ali	zahtevkov tretjih oseb	5	0.10000000	2.44183540
+trg	zalo	5	0.10000000	2.61752935
+trg	zalo nik	5	0.10000000	3.93320614
+trg	zalo nik zrc	5	0.10000000	3.93320614
+trg	zrc	5	0.10000000	3.33536914
+trg	zrc novi	5	0.10000000	3.62305121
+trg	zrc sazu	5	0.10000000	3.69204408
+trg	zrc sazu zalo	5	0.10000000	3.84619476
+ubb	university	22	0.44000000	2.07761863
+ubb musica	university	22	0.44000000	2.63723442
+ubb musica published	university	22	0.44000000	2.77076581
+under	work	24	0.48000000	2.32354098
+universitatis	volume	11	0.22000000	1.64062965
+universitatis babes	volume	11	0.22000000	2.12613746
+universitatis babes bolyai	volume	11	0.22000000	2.24104634
+varovali	zahtevkov	5	0.10000000	2.43928112
+varovali	zahtevkov tretjih	5	0.10000000	2.33749842
+varovali	zahtevkov tretjih oseb	5	0.10000000	2.24512510
+varovali	zalo	5	0.10000000	2.05791356
+varovali	zalo nika	5	0.10000000	2.72696319
+varovali	zalo nika ter	5	0.10000000	2.77575335
+varovali	zavezujejo	5	0.10000000	2.43928112
+varovali interese	zahtevkov	5	0.10000000	2.51338909
+varovali interese	zahtevkov tretjih	5	0.10000000	2.41160639
+varovali interese	zahtevkov tretjih oseb	5	0.10000000	2.31923307
+varovali interese	zalo	5	0.10000000	2.13202153
+varovali interese	zalo nika	5	0.10000000	2.80107116
+varovali interese	zalo nika ter	5	0.10000000	2.84986132
+varovali interese	zavezujejo	5	0.10000000	2.51338909
+varovali interese zalo	zahtevkov	5	0.10000000	2.63599141
+varovali interese zalo	zahtevkov tretjih	5	0.10000000	2.53420872
+varovali interese zalo	zahtevkov tretjih oseb	5	0.10000000	2.44183540
+varovali interese zalo	zavezujejo	5	0.10000000	2.63599141
+zahtevkov	zavezujejo	5	0.10000000	2.43928112
+zahtevkov tretjih	zavezujejo	5	0.10000000	2.33749842
+zahtevkov tretjih oseb	zalo	5	0.10000000	1.86375754
+zahtevkov tretjih oseb	zalo nika	5	0.10000000	2.53280717
+zahtevkov tretjih oseb	zalo nika ter	5	0.10000000	2.58159734
+zahtevkov tretjih oseb	zavezujejo	5	0.10000000	2.24512510
+zalo	zalo nik	5	0.10000000	2.99222280
+zalo	zalo nik zrc	5	0.10000000	2.99222280
+zalo	zavezujejo	5	0.10000000	2.05791356
+zalo	zrc	5	0.10000000	2.39438580
+zalo	zrc novi	5	0.10000000	2.68206787
+zalo	zrc novi trg	5	0.10000000	2.75106074
+zalo	zrc sazu	5	0.10000000	2.75106074
+zalo	zrc sazu zalo	5	0.10000000	2.90521142
+zalo nik	zrc	5	0.10000000	3.71006259
+zalo nik	zrc novi	5	0.10000000	3.99774466
+zalo nik	zrc novi trg	5	0.10000000	4.06673753
+zalo nik	zrc sazu	5	0.10000000	4.06673753
+zalo nik	zrc sazu zalo	5	0.10000000	4.22088821
+zalo nik zrc	zrc	5	0.10000000	3.71006259
+zalo nik zrc	zrc novi	5	0.10000000	3.99774466
+zalo nik zrc	zrc novi trg	5	0.10000000	4.06673753
+zalo nika	zavezujejo	5	0.10000000	2.72696319
+zalo nika ter	zavezujejo	5	0.10000000	2.77575335
+zrc	zrc novi	5	0.10000000	3.39990766
+zrc	zrc novi trg	5	0.10000000	3.46890053
+zrc	zrc sazu	5	0.10000000	3.46890053
+zrc	zrc sazu zalo	5	0.10000000	3.62305121
+zrc novi	zrc sazu	5	0.10000000	3.75658261
+zrc novi	zrc sazu zalo	5	0.10000000	3.91073329
+zrc novi trg	zrc sazu	5	0.10000000	3.82557548
+zrc novi trg	zrc sazu zalo	5	0.10000000	3.97972616
