@@ -1,8 +1,8 @@
 import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 
 plugins {
-    kotlin("multiplatform") version "2.1.21"
-    kotlin("jvm") version "2.1.21" apply false
+    kotlin("multiplatform") version "2.5.0"
+    kotlin("jvm") version "2.5.0" apply false
     `maven-publish`
 }
 

@@ -1,6 +1,6 @@
 # otherwise (Kotlin Multiplatform)
 
-Coordinates: `com.hereliesaz:otherwise:0.6.0` (with `com.hereliesaz:otherwise-data`, which it depends on). Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free apart from the bundled data (below); Kotlin 2.1.21, Gradle 8.10.2, JDK 17 or 21.
+Coordinates: `com.hereliesaz:otherwise:0.6.0` (with `com.hereliesaz:otherwise-data`, which it depends on). Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free apart from the bundled data (below); Kotlin 2.5.0, Gradle 9.8.1, JDK 17 or 21.
 
 Not published to Maven Central, and not yet released to JitPack or GitHub Packages (see [docs/PUBLISHING.md](../docs/PUBLISHING.md)). Routes:
 
