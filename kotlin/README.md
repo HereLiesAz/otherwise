@@ -10,6 +10,8 @@ Not published to Maven Central, and not yet released to JitPack or GitHub Packag
 
 On the JVM the data comes with the dependency (see Bundled data). The engine itself takes data as text you pass in, so JS and Wasm consumers read the TSVs from the npm data package or `data/` in a checkout.
 
+`rankAssociationRows(rows, observations, embeddings, remoteness, remotenessWeight)` ranks every tension-to-vehicle pair of a concept catalog from its text rows and the observed uses, least-used first; Infinite Prompts calls it.
+
 ~~~kotlin
 import com.hereliesaz.otherwise.*
 
