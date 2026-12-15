@@ -30,6 +30,31 @@ Vectors are on by default in the CLIs and the skill (cosine term in novelty); li
 - **wordfreq** frequencies are CC BY-SA 4.0: `norms.tsv` stays CC BY-SA 4.0 with attribution.
 - **VerbNet**: its license for the 3.4 release is not confirmed here. Confirm before relying on `lexicon.tsv` outside the owner's own use.
 
+## Using the engine without SWOW
+
+The engine's own code never reads the bundled data: nothing in `kotlin/src/commonMain` or `jsMain` references `otherwise-data` (`EngineNeedsNoBundledDataTest` fails if it ever does). Word-association remoteness and SWOW word vectors are inputs the caller injects, so an app that cannot ship SWOW (non-commercial) excludes the data artifact and keeps the engine:
+
+~~~kotlin
+dependencies {
+    implementation("com.hereliesaz:otherwise:<version>") {
+        exclude(group = "com.hereliesaz", module = "otherwise-data")
+    }
+}
+~~~
+
+Checked on 2026-12-15 with `gradle dependencies --configuration runtimeClasspath` in an empty consumer: without the `exclude` the graph lists `otherwise-jvm` and `otherwise-data`; with it, `otherwise-jvm` only. JS and Wasm consumers never receive the data (they install the npm data packages separately).
+
+What such an app still gets, all with no bundled file:
+
+- ranking by structure: typed mechanisms (`linkMechanism`), observed use (`addEdge`), domains and communities, `BisociativeGraph.rankCandidates` and `findStructuralGaps`;
+- semantic distance from the caller's own embeddings (`ConceptNode.embedding`, one encoder and dimension); without them distance is unknown and adds nothing, never zero;
+- all four prompt modes, pair records, the untrusted-text option and `PromptContext` fed with whatever definition, lexicon, norm and idiom texts the caller owns;
+- `MechanismSuggester` with the caller's own word lists, and `SecondaryGraph` over research evidence the caller loads.
+
+What it does not get: SWOW word vectors (`ConceptNode.wordVector`, `WordVectors`), SWOW remoteness (`setAssociativeCost`, `remotenessWeight` has nothing to scale and adds 0, exactly as if the weight were 0), and the bundled library, definitions, lexicon, norms and idioms. Excluding the artifact drops all of them together. The other files carry their own terms (see the table): the project's own files are MIT, the lexicon and norms need attribution (norms stay CC BY-SA), IdiomKB states no license and VerbNet is unconfirmed. An app that wants some of them ships them itself with the notices intact.
+
+Open for Az: a JVM artifact split (for example MIT-only core data in one artifact and SWOW in another) would make the exclusion unnecessary. It changes what `com.hereliesaz:otherwise` depends on, which the 2026-12-05 decision above covers, so it is not done here.
+
 ## Image premises
 
 The engine has four modes: problem solving, rhetorical reframing, creative writing and `IMAGE_PREMISE`. An image premise prompt carries the mechanism meanings (`core/definitions.tsv`) and nothing else from these datasets: no lexicon words, no idioms. Its instruction forbids requiring either domain's objects, imagery or vocabulary, so word lists and idioms would contradict it. SWOW remoteness still applies, as a ranking signal only. The engine carries no image-generation prompt for any particular generator and none of the Infinite Prompts app's own concept catalog (`app-concepts.tsv`); those stay in Infinite Prompts.
