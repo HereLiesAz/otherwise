@@ -1,0 +1,628 @@
+{"term": "about", "context": {"directory": 0.73764466, "more": 0.67518913}}
+{"term": "access", "context": {}}
+{"term": "across", "context": {}}
+{"term": "add", "context": {"event": 1.0}}
+{"term": "add event", "context": {}}
+{"term": "address", "context": {"email": 1.0}}
+{"term": "advanced", "context": {}}
+{"term": "advancing", "context": {"automation": 1.0}}
+{"term": "advancing automation", "context": {}}
+{"term": "advertise", "context": {}}
+{"term": "all", "context": {"view": 1.0}}
+{"term": "america", "context": {}}
+{"term": "analysis", "context": {"confidence": 0.27717216, "develop": 0.21987749, "develop confidence": 0.28539686, "instrumentation": 0.26487895, "instrumentation systems": 0.27717216, "measurement": 0.24612048, "measurement uncertainty": 0.24997916, "results": 0.23127979, "select": 0.25713578, "select instrumentation": 0.27717216, "select instrumentation systems": 0.28539686, "uncertainty": 0.23373511, "use": 0.24424865, "use measurement": 0.25607963, "use measurement uncertainty": 0.25607963}}
+{"term": "analysis results", "context": {"confidence": 0.27853798, "develop": 0.22096098, "develop confidence": 0.28680321, "instrumentation": 0.2661842, "instrumentation systems": 0.27853798, "measurement": 0.24733329, "measurement uncertainty": 0.25121098, "select": 0.25840287, "select instrumentation": 0.27853798, "select instrumentation systems": 0.28680321, "systems": 0.21009312, "uncertainty": 0.23488689, "use": 0.24545224, "use measurement": 0.25734152, "use measurement uncertainty": 0.25734152}}
+{"term": "analytics", "context": {"data": 1.0}}
+{"term": "analyzer", "context": {"book": 0.32343143, "execute": 0.37135473, "methods": 0.31299402, "projects": 0.39036852, "smoothly": 0.3413532, "smoothly execute": 0.36300731, "systems": 0.29621105, "systems projects": 0.41363951}}
+{"term": "analyzer systems", "context": {"book": 0.3783292, "execute": 0.42962827, "methods": 0.36715656, "projects": 0.44998141, "smoothly": 0.39751339, "smoothly execute": 0.42069284}}
+{"term": "analyzer systems projects", "context": {"book": 0.42482096, "execute": 0.47948333, "methods": 0.41291582, "smoothly": 0.44526292, "smoothly execute": 0.46996207}}
+{"term": "applications", "context": {}}
+{"term": "appropriate", "context": {"arthur": 0.28215162, "automation": 0.09175593, "automation problems": 0.25690625, "complex": 0.24313671, "complex automation": 0.25690625, "complex automation problems": 0.26460816, "most": 0.21955038, "platform": 0.21545519, "problems": 0.2349426, "russell": 0.24313671, "russell selects": 0.23692664, "selects": 0.23109318, "solves": 0.23109318, "solves complex": 0.24977538, "solves complex automation": 0.26460816, "technologies": 0.15626041, "technologies solves": 0.23692664, "technologies solves complex": 0.25690625}}
+{"term": "appropriate platform", "context": {"arthur": 0.2803776, "automation": 0.09117902, "automation problems": 0.25529096, "complex": 0.24160799, "complex automation": 0.25529096, "complex automation problems": 0.26294445, "most": 0.21816997, "problems": 0.23346541, "provid": 0.24160799, "russell": 0.24160799, "russell selects": 0.23543697, "selects": 0.22964019, "solves": 0.22964019, "solves complex": 0.24820493, "solves complex automation": 0.26294445, "technologies": 0.15527793, "technologies solves": 0.23543697, "technologies solves complex": 0.25529096}}
+{"term": "april", "context": {}}
+{"term": "archive", "context": {"intech": 0.47008963, "intech plus": 0.53361259, "newsletter": 0.48679835, "plus": 0.50724818}}
+{"term": "archived", "context": {"articles": 1.0}}
+{"term": "archived articles", "context": {}}
+{"term": "archives", "context": {"newsletter": 1.0}}
+{"term": "around", "context": {}}
+{"term": "arthur", "context": {"appropriate": 0.31445697, "appropriate platform": 0.31445697, "inc": 0.29792589, "most": 0.30772222, "most appropriate": 0.32058662, "most appropriate platform": 0.32058662, "platform": 0.30315813, "russell": 0.33400909, "russell selects": 0.32708799, "selects": 0.32058662}}
+{"term": "articles", "context": {"archived": 0.46001779, "automation": 0.13314478, "automation news": 0.4070965, "featured": 0.39532721, "latest": 0.243704, "latest automation": 0.29226128, "latest automation news": 0.46001779, "news": 0.30367792}}
+{"term": "artificial", "context": {"intelligence": 1.0}}
+{"term": "artificial intelligence", "context": {}}
+{"term": "asset", "context": {"management": 0.69005867, "plant": 0.72375343}}
+{"term": "asset management", "context": {"plant": 1.0}}
+{"term": "automatic", "context": {"identification": 1.0}}
+{"term": "automatic identification", "context": {}}
+{"term": "automation", "context": {"advancing": 0.2193317, "appropriate": 0.05441022, "appropriate platform": 0.05441022, "articles": 0.0995045, "automation com": 0.12526102, "automation com news": 0.14023125, "beckhoff": 0.2193317, "browse": 0.11709585, "building": 0.2193317, "com": 0.14246914, "com news": 0.14023125, "com news resources": 0.15664607, "complex": 0.06481329, "content": 0.11363667, "content sent": 0.10830017, "control": 0.0925687, "early": 0.05441022, "early pioneer": 0.05767162, "embedded": 0.2193317, "factory": 0.2193317, "form": 0.07297847, "iiot": 0.1015796, "inbox": 0.07297847, "industrial": 0.0074393, "industrial automation": 0.06113079, "industrial internet": 0.0605395, "industry": 0.1730609, "information": 0.11709585, "latest": 0.05767162, "latest information": 0.14023125, "leading": 0.07297847, "leading industrial": 0.08794869, "more": 0.11522489, "most": 0.05962254, "most appropriate": 0.05767162, "most appropriate platform": 0.05767162, "news": 0.09487341, "news articles": 0.15664607, "news resources": 0.12749892, "pioneer": 0.05441022, "platform": 0.04839846, "privacy": 0.14315799, "problems": 0.0763691, "process": 0.04083877, "product": 0.17978147, "product suppliers": 0.2193317, "professionals": 0.2193317, "provid": 0.06481329, "provider": 0.0641828, "receive": 0.08794869, "resources": 0.10921314, "sent": 0.08794869, "seqent": 0.07754562, "software": 0.07754562, "software provider": 0.07754562, "solves": 0.05767162, "solves complex": 0.06874995, "special": 0.17978147, "special topics": 0.2193317, "suppliers": 0.1356641, "system": 0.2193317, "technologies": 0.03643204, "technologies solves": 0.06113079, "technologies solves complex": 0.07297847, "topic": 0.12749892, "topics": 0.08794869}}
+{"term": "automation com", "context": {"automation": 0.23425665, "industrial": 0.20634527, "industrial automation": 0.34073806, "news": 0.40384174, "news resources": 0.46485627, "privacy": 0.49414105, "resources": 0.40384174}}
+{"term": "automation com news", "context": {"automation": 0.36711393, "industrial": 0.3613745, "industrial automation": 0.54950363, "resources": 0.65778537}}
+{"term": "automation content", "context": {"form": 0.44094138, "inbox": 0.44094138, "latest": 0.41100131, "receive": 0.470223, "sent": 0.470223}}
+{"term": "automation content sent", "context": {"enewsletters": 0.470223, "form": 0.44094138, "inbox": 0.44094138, "latest": 0.41100131, "receive": 0.470223}}
+{"term": "automation control", "context": {}}
+{"term": "automation news", "context": {"articles": 0.75724842, "latest": 0.65312696}}
+{"term": "automation news articles", "context": {"latest": 1.0}}
+{"term": "automation problems", "context": {"appropriate": 0.27351165, "appropriate platform": 0.27351165, "complex": 0.29218905, "most": 0.2670782, "most appropriate": 0.27936708, "most appropriate platform": 0.27936708, "platform": 0.2627183, "provid": 0.29218905, "solves": 0.27936708, "solves complex": 0.29925682, "technologies": 0.19969741, "technologies solves": 0.28557759, "technologies solves complex": 0.30684859}}
+{"term": "automation product", "context": {"suppliers": 1.0}}
+{"term": "automation product suppliers", "context": {}}
+{"term": "automation software", "context": {"early": 0.30696645, "early pioneer": 0.31295009, "industrial": 0.15733603, "industrial internet": 0.31821176, "internet": 0.3284054, "leading": 0.34103338, "leading industrial": 0.36849905, "pioneer": 0.30696645, "provider": 0.32489607, "seqent": 0.34941267}}
+{"term": "automation software provider", "context": {"early": 0.32504846, "early pioneer": 0.33116481, "industrial": 0.17209963, "industrial internet": 0.33654317, "internet": 0.34696288, "leading": 0.35987091, "leading industrial": 0.38794569, "pioneer": 0.32504846, "seqent": 0.36843603}}
+{"term": "automation topic", "context": {"browse": 0.51339992, "information": 0.51339992, "latest": 0.40532177, "latest information": 0.55547755}}
+{"term": "automotive", "context": {}}
+{"term": "available", "context": {}}
+{"term": "avoid", "context": {"book": 0.18477385, "breakdowns": 0.24029003, "breakdowns follow": 0.2245204, "defines": 0.21118738, "defines each": 0.21118738, "defines each phase": 0.21118738, "each": 0.16103686, "each phase": 0.15438023, "follow": 0.21118738, "ideal": 0.21118738, "ideal reference": 0.23204632, "ideal reference defines": 0.23204632, "methods": 0.17611729, "minimize": 0.25959049, "minimize risk": 0.27114009, "reference": 0.2245204, "reference defines": 0.2245204, "reference defines each": 0.2245204, "reinventing": 0.21118738, "risk": 0.25959049, "wheel": 0.20521994}}
+{"term": "avoid breakdowns", "context": {"book": 0.28719528, "follow": 0.31659097, "methods": 0.27756136, "minimize": 0.37045894, "minimize risk": 0.38331252, "risk": 0.37045894, "smoothly": 0.30373739, "smoothly execute": 0.32372452, "smoothly execute analyzer": 0.3489794}}
+{"term": "avoid breakdowns follow", "context": {"book": 0.25032599, "execute": 0.29166158, "execute analyzer": 0.31753899, "execute analyzer systems": 0.34014507, "methods": 0.24132334, "minimize": 0.32813374, "minimize risk": 0.34014507, "risk": 0.32813374, "smoothly": 0.26578417, "smoothly execute": 0.28446162, "smoothly execute analyzer": 0.30806166}}
+{"term": "avoid reinventing", "context": {"defines": 0.28384669, "defines each": 0.28384669, "defines each phase": 0.28384669, "each": 0.22750755, "each phase": 0.22002949, "ideal": 0.28384669, "ideal reference": 0.30727964, "ideal reference defines": 0.30727964, "phase": 0.20979194, "reference": 0.29882502, "reference defines": 0.29882502, "reference defines each": 0.29882502, "wheel": 0.27714287}}
+{"term": "back", "context": {}}
+{"term": "based", "context": {}}
+{"term": "batch", "context": {"controllers": 0.60257855, "dcs": 0.79805958}}
+{"term": "batch controllers", "context": {"dcs": 1.0}}
+{"term": "beckhoff", "context": {"automation": 1.0}}
+{"term": "best", "context": {"introduction": 0.32385746, "practical": 0.29760197, "practical introduction": 0.34953553, "principles": 0.29760197, "principles technologies": 0.30353541, "selling": 0.371375, "selling practical": 0.39953097, "selling practical introduction": 0.371375, "technologies": 0.26117021}}
+{"term": "best selling", "context": {"introduction": 0.40471915, "practical": 0.37468034, "practical introduction": 0.43409734, "principles": 0.37468034, "principles technologies": 0.38146877, "strategies": 0.37250601, "technologies": 0.28759702}}
+{"term": "best selling practical", "context": {"introduction": 0.48989412, "principles": 0.45663015, "principles technologies": 0.46414743, "strategies": 0.45422236, "technologies": 0.36019698}}
+{"term": "beverage", "context": {"food": 1.0}}
+{"term": "book", "context": {"analyzer": 0.25237696, "analyzer systems": 0.27578748, "analyzer systems projects": 0.29062413, "avoid": 0.17384222, "avoid breakdowns": 0.24279221, "avoid breakdowns follow": 0.22646237, "breakdowns": 0.23421836, "breakdowns follow": 0.2193817, "execute": 0.2193817, "execute analyzer": 0.24279221, "execute analyzer systems": 0.26324326, "follow": 0.20683748, "methods": 0.17384222, "projects": 0.23421836, "smoothly": 0.19597119, "smoothly execute": 0.21286812, "smoothly execute analyzer": 0.23421836, "systems": 0.1607463, "systems projects": 0.25237696}}
+{"term": "books", "context": {"isa": 1.0}}
+{"term": "bookstore", "context": {}}
+{"term": "breakdowns", "context": {"avoid": 0.26583553, "book": 0.27541238, "follow": 0.30463395, "methods": 0.26583553, "minimize": 0.35818286, "minimize risk": 0.3709603, "risk": 0.35818286, "smoothly": 0.29185651, "smoothly execute": 0.31172525, "smoothly execute analyzer": 0.33683054}}
+{"term": "breakdowns follow", "context": {"avoid": 0.23307684, "book": 0.2420633, "execute": 0.28332459, "execute analyzer": 0.30915548, "execute analyzer systems": 0.33172094, "methods": 0.23307684, "minimize": 0.31973119, "minimize risk": 0.33172094, "risk": 0.31973119, "smoothly": 0.25749369, "smoothly execute": 0.27613757, "smoothly execute analyzer": 0.29969519}}
+{"term": "browse", "context": {"automation": 0.19714731, "automation topic": 0.47525953, "information": 0.43630783, "latest": 0.33625879, "latest information": 0.47525953, "topic": 0.45382287}}
+{"term": "building", "context": {"automation": 1.0}}
+{"term": "building automation", "context": {}}
+{"term": "buses", "context": {"field": 0.5829702, "networks": 0.4941037, "networks field": 0.64498626}}
+{"term": "business", "context": {}}
+{"term": "calendar", "context": {"search": 1.0}}
+{"term": "caption", "context": {"comic": 0.33097739, "contest": 0.33097739, "contest february": 0.34059611, "february": 0.31433265, "mation": 0.31690446, "mation comic": 0.35929248, "otto": 0.29396112, "otto mation": 0.3279839, "otto mation comic": 0.37761238}}
+{"term": "caption contest", "context": {"comic": 0.37629025, "february": 0.35859348, "mation": 0.36132784, "mation comic": 0.40639499, "otto": 0.33693437, "otto mation": 0.37310756, "otto mation comic": 0.4258728}}
+{"term": "caption contest february", "context": {"comic": 0.40333603, "mation": 0.38791152, "mation comic": 0.43437052, "otto": 0.36276469, "otto mation": 0.40005504, "otto mation comic": 0.45444988}}
+{"term": "care", "context": {"ebooks": 0.4360646, "pick": 0.4360646, "rest": 0.48226285, "take": 0.46434184, "topics": 0.41413106}}
+{"term": "cart", "context": {}}
+{"term": "case", "context": {"studies": 1.0}}
+{"term": "case studies", "context": {}}
+{"term": "center", "context": {"job": 1.0}}
+{"term": "chemical", "context": {}}
+{"term": "cloud", "context": {"computing": 1.0}}
+{"term": "cloud computing", "context": {}}
+{"term": "cnc", "context": {"dnc": 0.48030475, "machine": 0.45105533, "machine tools": 0.54520808, "tools": 0.51827077}}
+{"term": "cnc dnc", "context": {"machine": 0.51751929, "machine tools": 0.61945782, "tools": 0.59029297}}
+{"term": "com", "context": {"automation": 0.30028848, "industrial": 0.23727765, "industrial automation": 0.3887446, "news": 0.4598654, "news resources": 0.52863163, "resources": 0.4598654}}
+{"term": "com news", "context": {"automation": 0.36711393, "industrial": 0.3613745, "industrial automation": 0.54950363, "resources": 0.65778537}}
+{"term": "com news resources", "context": {"automation": 0.4963202, "industrial": 0.48937388, "industrial automation": 0.71706308}}
+{"term": "comic", "context": {"caption": 0.33058205, "caption contest": 0.35349798, "caption contest february": 0.3675541, "contest": 0.32097482, "contest february": 0.33058205, "february": 0.30434995, "mation": 0.33315079, "otto": 0.31023485, "otto mation": 0.34421699}}
+{"term": "comic caption", "context": {"contest": 0.41950732, "contest february": 0.43047251, "february": 0.40053255, "mation": 0.40346438, "otto": 0.37730932, "otto mation": 0.41609478}}
+{"term": "comic caption contest", "context": {"february": 0.50108683, "mation": 0.50440511, "otto": 0.47480254, "otto mation": 0.51870032}}
+{"term": "comics", "context": {"mation": 0.58253304, "otto": 0.55049748, "otto mation": 0.59800316}}
+{"term": "commercial", "context": {"designed": 0.30249761, "engineering": 0.31015407, "engineering solutions": 0.31847712, "governme": 0.33767221, "implemented": 0.30249761, "implemented engineering": 0.31847712, "implemented engineering solutions": 0.32759398, "industrial": 0.13464673, "solutions": 0.30127906, "successfully": 0.30249761, "successfully designed": 0.31015407}}
+{"term": "commercial industrial", "context": {"designed": 0.305593, "engineering": 0.31310151, "engineering solutions": 0.32126373, "governme": 0.3400879, "implemented": 0.305593, "implemented engineering": 0.32126373, "implemented engineering solutions": 0.33020442, "solutions": 0.304398, "successfully": 0.305593, "successfully designed": 0.31310151}}
+{"term": "companies", "context": {}}
+{"term": "company", "context": {"name": 1.0}}
+{"term": "company name", "context": {}}
+{"term": "complex", "context": {"appropriate": 0.26299212, "appropriate platform": 0.26299212, "automation": 0.11822517, "automation problems": 0.29686225, "most": 0.25645577, "most appropriate": 0.2689412, "most appropriate platform": 0.2689412, "platform": 0.25202615, "problems": 0.27310498, "provid": 0.28196824, "russell selects": 0.27525104, "selects": 0.2689412, "solves": 0.2689412, "technologies": 0.18799732, "technologies solves": 0.27525104}}
+{"term": "complex automation", "context": {"appropriate": 0.27758484, "appropriate platform": 0.27758484, "most": 0.27105558, "most appropriate": 0.28352747, "most appropriate platform": 0.28352747, "platform": 0.26663075, "problems": 0.28768673, "provid": 0.29654039, "russell selects": 0.28983047, "selects": 0.28352747, "solves": 0.28352747, "technologies": 0.20267135, "technologies solves": 0.28983047}}
+{"term": "complex automation problems", "context": {"appropriate": 0.28983317, "appropriate platform": 0.28983317, "most": 0.28321424, "most appropriate": 0.29585741, "most appropriate platform": 0.29585741, "platform": 0.27872865, "provid": 0.30904904, "russell selects": 0.30224697, "selects": 0.29585741, "solves": 0.29585741, "technologies": 0.21389086, "technologies solves": 0.30224697}}
+{"term": "components", "context": {}}
+{"term": "computers", "context": {"industrial": 1.0}}
+{"term": "computing", "context": {"cloud": 1.0}}
+{"term": "conditions", "context": {"terms": 1.0}}
+{"term": "conference", "context": {}}
+{"term": "confidence", "context": {"analysis": 0.29837449, "analysis results": 0.29837449, "develop": 0.25940307, "measurement": 0.28765352, "measurement uncertainty": 0.29180737, "results": 0.27167758, "uncertainty": 0.27432072, "uncertainty analysis": 0.29837449, "uncertainty analysis results": 0.29837449, "use": 0.2856385, "use measurement": 0.29837449, "use measurement uncertainty": 0.29837449}}
+{"term": "congrats", "context": {}}
+{"term": "congress", "context": {}}
+{"term": "contact", "context": {}}
+{"term": "content", "context": {"automation": 0.19700693, "form": 0.33833014, "inbox": 0.33833014, "latest": 0.31179332, "latest automation": 0.37470568, "receive": 0.36428336, "sent": 0.36428336, "submit": 0.47877923}}
+{"term": "content sent", "context": {"automation": 0.20367658, "enewsletters": 0.41600856, "form": 0.38785456, "inbox": 0.38785456, "latest": 0.35906747, "latest automation": 0.42731468, "receive": 0.41600856}}
+{"term": "contest", "context": {"caption": 0.31006449, "comic": 0.30105353, "comic caption": 0.34474188, "february": 0.28546049, "mation": 0.2878698, "mation comic": 0.32757952, "mation comic caption": 0.37941926, "otto": 0.26637615, "otto mation": 0.29824919, "otto mation comic": 0.34474188}}
+{"term": "contest february", "context": {"caption": 0.3238406, "comic": 0.31469508, "comic caption": 0.35903587, "mation": 0.30131446, "mation comic": 0.34161721, "mation comic caption": 0.39423114, "otto": 0.27949981, "otto mation": 0.31184885, "otto mation comic": 0.35903587}}
+{"term": "contro", "context": {"industrial": 0.1532283, "industrial process": 0.28569143, "instruments": 0.28649999, "interface": 0.29578713, "interface instruments": 0.30118473, "manufactures": 0.28569143, "manufactures signal": 0.30118473, "manufactures signal interface": 0.31279715, "process": 0.29147335, "signal": 0.29578713, "signal interface": 0.30684572, "signal interface instruments": 0.31279715}}
+{"term": "control", "context": {"automation": 0.14726039, "electrical": 0.41852991, "industrial": 0.15333637, "industrial process": 0.21059705, "motion": 0.49907098, "panels": 0.39934925, "principles": 0.24189844, "principles technologies": 0.24740137, "process": 0.25192469, "strategies": 0.26624893, "systems": 0.20811003, "technologies": 0.17130571}}
+{"term": "control panels", "context": {"electrical": 1.0}}
+{"term": "controllers", "context": {"batch": 0.37108764, "dcs": 0.34050437, "dcs batch": 0.42337009, "design": 0.18108244, "implement": 0.26652274, "implement programmable": 0.27659469, "installation": 0.24969155, "installation maintenance": 0.25763864, "learn": 0.19996621, "maintenance": 0.25763864, "programmable": 0.30476793, "programming": 0.24250253}}
+{"term": "corporation", "context": {}}
+{"term": "critical", "context": {}}
+{"term": "cyber", "context": {}}
+{"term": "cybersecurity", "context": {"industrial": 1.0}}
+{"term": "cycle", "context": {"design": 0.25565725, "design life": 0.33842734, "develop": 0.26797118, "fgs": 0.29417867, "fgs design": 0.30034097, "fgs design life": 0.32144683, "isa": 0.28931426, "isa tr84": 0.30034097, "learn": 0.28110513, "life": 0.35882486, "tr84": 0.29417867}}
+{"term": "data", "context": {"analytics": 1.0}}
+{"term": "dcs", "context": {"batch": 0.60812085, "batch controllers": 0.67281242, "controllers": 0.4213223}}
+{"term": "dcs batch", "context": {"controllers": 1.0}}
+{"term": "dcs batch controllers", "context": {}}
+{"term": "defines", "context": {"avoid": 0.23693059, "avoid reinventing": 0.28346683, "each": 0.22001189, "each phase": 0.21254384, "ideal": 0.27627563, "ideal reference": 0.29967723, "phase": 0.20231999, "project": 0.25188888, "provides": 0.28346683, "provides practical": 0.29967723, "provides practical knowledge": 0.30892583, "reference": 0.29123392, "reinventing": 0.27627563, "wheel": 0.26958078}}
+{"term": "defines each", "context": {"avoid": 0.22777836, "avoid reinventing": 0.27251699, "ideal": 0.26560357, "ideal reference": 0.2881012, "phase": 0.19450471, "practical": 0.24749106, "practical knowledge": 0.31780926, "project": 0.24215884, "provides": 0.27251699, "provides practical": 0.2881012, "provides practical knowledge": 0.29699254, "reference": 0.27998405, "reinventing": 0.26560357, "wheel": 0.25916733}}
+{"term": "defines each phase", "context": {"avoid": 0.22090776, "avoid reinventing": 0.26429691, "ideal": 0.25759203, "ideal reference": 0.27941106, "knowledge": 0.30822301, "practical": 0.24002585, "practical knowledge": 0.30822301, "project": 0.23485447, "provides": 0.26429691, "provides practical": 0.27941106, "provides practical knowledge": 0.2880342, "reference": 0.27153874, "reinventing": 0.25759203, "wheel": 0.25134993}}
+{"term": "design", "context": {"controllers": 0.18076407, "cycle": 0.1893786, "design life cycle": 0.1893786, "develop": 0.13718807, "each phase": 0.12176807, "fgs": 0.15660132, "implement": 0.21335658, "implement programmable": 0.22341083, "implement programmable controllers": 0.23501761, "installation": 0.19655498, "installation maintenance": 0.20448811, "isa": 0.152998, "isa tr84": 0.16116605, "learn": 0.14691707, "life": 0.20448811, "life cycle": 0.21335658, "maintenance": 0.20448811, "phase": 0.11383495, "programmable": 0.20589553, "programmable controllers": 0.22341083, "programming": 0.1893786, "simulation": 0.36992818, "start": 0.24874552, "tr84": 0.15660132, "understand each phase": 0.20448811}}
+{"term": "design life", "context": {"cycle": 0.34752968, "develop": 0.27517854, "each phase": 0.25380197, "fgs": 0.30209091, "fgs design": 0.30841894, "isa": 0.29709566, "isa tr84": 0.30841894, "learn": 0.28866574, "phase": 0.24280437, "tr84": 0.30209091, "understand each phase": 0.36847582}}
+{"term": "design life cycle", "context": {"design": 0.26961668, "develop": 0.28260298, "each phase": 0.26064966, "fgs": 0.31024146, "fgs design": 0.31674023, "isa": 0.30511144, "isa tr84": 0.31674023, "learn": 0.29645408, "phase": 0.24935534, "tr84": 0.31024146, "understand each phase": 0.37841747}}
+{"term": "design simulation", "context": {}}
+{"term": "designed", "context": {"commercial": 0.28678021, "commercial industrial": 0.29542338, "engineering": 0.27888962, "engineering solutions": 0.28678021, "implemented": 0.27163098, "implemented engineering": 0.28678021, "implemented engineering solutions": 0.29542338, "industrial": 0.11250142, "malec": 0.29542338, "solutions": 0.27047575, "successfully": 0.27163098, "wunderlich": 0.29542338, "wunderlich malec": 0.30497795}}
+{"term": "designs", "context": {"inc": 0.19614673, "industrial": 0.06756308, "industrial process": 0.18268206, "industrial process contro": 0.230075, "industries": 0.22356724, "industries international": 0.24450461, "industries international inc": 0.23703191, "instruments": 0.18338475, "interface": 0.19145587, "interface instruments": 0.19614673, "international": 0.230075, "international inc": 0.22356724, "manufactures": 0.18268206, "manufactures signal": 0.19614673, "manufactures signal interface": 0.20623867, "moore": 0.21745414, "moore industries": 0.230075, "moore industries international": 0.25257573, "process": 0.18770692, "process contro": 0.24450461, "signal": 0.19145587, "signal interface": 0.2010665, "signal interface instruments": 0.20623867}}
+{"term": "develop", "context": {"analysis": 0.20907795, "analysis results": 0.20907795, "confidence": 0.22913449, "cycle": 0.23695522, "design": 0.16376525, "design life": 0.23695522, "design life cycle": 0.23695522, "fgs": 0.19782806, "fgs design": 0.20327711, "fgs design life": 0.2219401, "learn": 0.1862677, "life": 0.25499186, "life cycle": 0.26557841, "measurement": 0.19960796, "measurement uncertainty": 0.20327711, "results": 0.18549618, "uncertainty": 0.1878309, "uncertainty analysis": 0.20907795, "uncertainty analysis results": 0.20907795, "use": 0.19782806, "use measurement": 0.20907795, "use measurement uncertainty": 0.20907795}}
+{"term": "develop confidence", "context": {"analysis": 0.30873544, "analysis results": 0.30873544, "measurement": 0.29796188, "measurement uncertainty": 0.3021361, "results": 0.28190757, "uncertainty": 0.28456368, "uncertainty analysis": 0.30873544, "uncertainty analysis results": 0.30873544, "use": 0.29593697, "use measurement": 0.30873544, "use measurement uncertainty": 0.30873544}}
+{"term": "device", "context": {}}
+{"term": "devices", "context": {}}
+{"term": "digital", "context": {"transformation": 1.0}}
+{"term": "digital transformation", "context": {}}
+{"term": "directory", "context": {"about": 0.56197455, "search": 0.53482721, "supplier": 0.6309869}}
+{"term": "distribution", "context": {}}
+{"term": "dnc", "context": {"cnc": 0.38469827, "machine": 0.33086232, "machine tools": 0.40627361, "machine tools cnc": 0.48866642, "tools": 0.38469827, "tools cnc": 0.43668235}}
+{"term": "don", "context": {}}
+{"term": "drive", "context": {}}
+{"term": "each", "context": {"avoid": 0.15984751, "avoid reinventing": 0.2010211, "defines": 0.19465858, "fgs": 0.17798938, "fgs design": 0.18319429, "fgs design life": 0.2010211, "ideal": 0.19465858, "ideal reference": 0.21536347, "ideal reference defines": 0.21536347, "isa": 0.17388072, "isa tr84": 0.18319429, "knowledge": 0.24270421, "phase": 0.1292253, "practical": 0.17798938, "practical knowledge": 0.24270421, "project": 0.17308207, "provides": 0.2010211, "provides practical": 0.21536347, "provides practical knowledge": 0.2235463, "reference": 0.20789314, "reference defines": 0.20789314, "reinventing": 0.19465858, "tr84": 0.17798938, "understand": 0.26740307, "wheel": 0.18873522}}
+{"term": "each phase", "context": {"avoid": 0.15120688, "avoid reinventing": 0.19183419, "defines": 0.18555609, "design": 0.1370031, "design life": 0.20598627, "design life cycle": 0.20598627, "fgs": 0.16910805, "fgs design": 0.1742439, "fgs design life": 0.19183419, "ideal": 0.18555609, "ideal reference": 0.20598627, "ideal reference defines": 0.20598627, "isa": 0.1650539, "isa tr84": 0.1742439, "knowledge": 0.23296426, "practical": 0.16910805, "practical knowledge": 0.23296426, "project": 0.16426584, "provides": 0.19183419, "provides practical": 0.20598627, "provides practical knowledge": 0.21406052, "reference": 0.19861505, "reference defines": 0.19861505, "reinventing": 0.18555609, "tr84": 0.16910805, "understand": 0.25733541, "wheel": 0.17971132}}
+{"term": "early", "context": {"automation": 0.0850894, "automation software": 0.26165191, "automation software provider": 0.27105339, "iiot": 0.25729828, "industrial": 0.08166088, "industrial automation": 0.19404242, "industrial automation software": 0.27105339, "industrial internet": 0.21878806, "internet": 0.22747691, "leading": 0.23824073, "leading industrial": 0.26165191, "leading industrial automation": 0.27105339, "pioneer": 0.20920278, "provider": 0.22448563, "software": 0.23162796, "software provider": 0.24538307, "things": 0.27272132, "things iiot": 0.29347857}}
+{"term": "early pioneer", "context": {"automation": 0.09034672, "automation software": 0.26721654, "automation software provider": 0.27663439, "iiot": 0.26285534, "industrial": 0.08691222, "industrial automation": 0.19948938, "industrial automation software": 0.27663439, "industrial internet": 0.22427808, "internet": 0.23298206, "leading": 0.24376462, "leading industrial": 0.26721654, "leading industrial automation": 0.27663439, "provider": 0.22998557, "software": 0.23714033, "software provider": 0.25091938, "things": 0.27830522, "things iiot": 0.2990986}}
+{"term": "ebook", "context": {"series": 1.0}}
+{"term": "ebook series", "context": {}}
+{"term": "ebooks", "context": {"care": 0.39609207, "enewsletters": 0.33420568, "form": 0.31078097, "inbox": 0.31078097, "pick": 0.35412865, "take": 0.37981382, "take care": 0.39609207, "topics": 0.33420568}}
+{"term": "edge", "context": {}}
+{"term": "education", "context": {}}
+{"term": "efficiency", "context": {}}
+{"term": "electrical", "context": {"control": 0.44520276, "control panels": 0.6839776, "panels": 0.57790063}}
+{"term": "electrical control", "context": {"panels": 1.0}}
+{"term": "electrical control panels", "context": {}}
+{"term": "email", "context": {"address": 1.0}}
+{"term": "email address", "context": {}}
+{"term": "embedded", "context": {"automation": 1.0}}
+{"term": "embedded automation", "context": {}}
+{"term": "emerson", "context": {}}
+{"term": "energy", "context": {"power": 0.6763033, "utilities": 0.73662327}}
+{"term": "energy utilities", "context": {"power": 1.0}}
+{"term": "enewsletters", "context": {"automation content sent": 0.35505618, "content sent": 0.32670097, "ebooks": 0.31544801, "form": 0.27453326, "inbox": 0.27453326, "pick": 0.31544801, "sent": 0.29664324, "take": 0.33969157, "take care": 0.35505618, "topics": 0.29664324}}
+{"term": "engineering", "context": {"commercial": 0.29963598, "commercial industrial": 0.30844368, "designed": 0.28419838, "governme": 0.31818013, "implemented": 0.28419838, "industrial": 0.12203973, "malec": 0.30844368, "solutions": 0.28302116, "successfully": 0.28419838, "successfully designed": 0.29159519, "wunderlich": 0.30844368, "wunderlich malec": 0.31818013}}
+{"term": "engineering solutions", "context": {"commercial": 0.3122526, "commercial industrial": 0.32119128, "designed": 0.2965854, "governme": 0.33107253, "implemented": 0.2965854, "industrial": 0.13201511, "malec": 0.32119128, "successfully": 0.2965854, "successfully designed": 0.30409222, "wunderlich": 0.32119128, "wunderlich malec": 0.33107253}}
+{"term": "enhanced", "context": {}}
+{"term": "enterprise", "context": {}}
+{"term": "equipment", "context": {}}
+{"term": "ethercat", "context": {}}
+{"term": "ethernet", "context": {}}
+{"term": "europe", "context": {}}
+{"term": "event", "context": {"add": 1.0}}
+{"term": "events", "context": {}}
+{"term": "execute", "context": {"analyzer": 0.31824575, "analyzer systems": 0.34395663, "analyzer systems projects": 0.36025118, "avoid breakdowns follow": 0.28978472, "book": 0.2409387, "breakdowns follow": 0.28200829, "follow": 0.26823144, "methods": 0.23199398, "projects": 0.29830283, "smoothly": 0.2562974, "systems": 0.21761122, "systems projects": 0.31824575}}
+{"term": "execute analyzer", "context": {"avoid breakdowns follow": 0.35718954, "book": 0.30188834, "breakdowns follow": 0.34838543, "follow": 0.33278792, "methods": 0.29176154, "projects": 0.36683336, "smoothly": 0.31927675, "systems": 0.27547805, "systems projects": 0.3894118}}
+{"term": "execute analyzer systems", "context": {"avoid breakdowns follow": 0.40446482, "book": 0.34600608, "breakdowns follow": 0.39515801, "follow": 0.37866994, "methods": 0.33530107, "projects": 0.41465927, "smoothly": 0.36438731}}
+{"term": "factory", "context": {"automation": 1.0}}
+{"term": "factory automation", "context": {}}
+{"term": "fci", "context": {"flow": 1.0}}
+{"term": "fdt", "context": {"technology": 1.0}}
+{"term": "fdt technology", "context": {}}
+{"term": "featured", "context": {"articles": 0.64717568, "suppliers": 0.7623409}}
+{"term": "featured articles", "context": {}}
+{"term": "featured suppliers", "context": {}}
+{"term": "features", "context": {}}
+{"term": "february", "context": {"caption": 0.27517132, "caption contest": 0.29525625, "comic": 0.26675096, "comic caption": 0.3075759, "comic caption contest": 0.33998048, "contest": 0.26675096, "mation": 0.25443131, "mation comic": 0.29153839, "mation comic caption": 0.33998048, "otto": 0.23434638, "otto mation": 0.26413041, "otto mation comic": 0.3075759}}
+{"term": "fgs", "context": {"cycle": 0.26653754, "design": 0.19154456, "design life": 0.26653754, "design life cycle": 0.26653754, "develop": 0.20270147, "each": 0.19092853, "each phase": 0.18384073, "fgs design life": 0.25115253, "isa": 0.22203915, "isa tr84": 0.23202978, "learn": 0.21460135, "life": 0.28501851, "life cycle": 0.29586585, "phase": 0.17413745, "tr84": 0.2264465, "understand each": 0.30816356, "understand each phase": 0.28501851}}
+{"term": "fgs design", "context": {"cycle": 0.27116779, "design life": 0.27116779, "design life cycle": 0.27116779, "develop": 0.20755529, "each": 0.19582359, "each phase": 0.18876061, "fgs design life": 0.25583667, "isa": 0.22682525, "isa tr84": 0.23678089, "learn": 0.2194135, "life": 0.28958403, "life cycle": 0.30039339, "phase": 0.17909131, "tr84": 0.23121716, "understand each": 0.31264802, "understand each phase": 0.28958403}}
+{"term": "fgs design life", "context": {"cycle": 0.316097, "develop": 0.24681345, "each": 0.23403586, "each phase": 0.22634321, "fgs": 0.27258476, "fgs design": 0.2786445, "isa": 0.26780131, "isa tr84": 0.2786445, "learn": 0.25972881, "phase": 0.2158119, "tr84": 0.27258476, "understand each": 0.36127519, "understand each phase": 0.33615505}}
+{"term": "field", "context": {"buses": 0.73968244, "networks": 0.67295608}}
+{"term": "field buses", "context": {"networks": 1.0}}
+{"term": "fields", "context": {"required": 1.0}}
+{"term": "find", "context": {}}
+{"term": "first", "context": {"name": 1.0}}
+{"term": "first name", "context": {}}
+{"term": "flow", "context": {"fci": 1.0}}
+{"term": "follow", "context": {"avoid": 0.21134354, "avoid breakdowns": 0.28468347, "book": 0.22000651, "breakdowns": 0.27556374, "execute": 0.25978245, "execute analyzer": 0.28468347, "execute analyzer systems": 0.30643661, "methods": 0.21134354, "minimize": 0.29487847, "minimize risk": 0.30643661, "risk": 0.29487847, "smoothly": 0.23488143, "smoothly execute": 0.25285416, "smoothly execute analyzer": 0.27556374}}
+{"term": "food", "context": {"beverage": 1.0}}
+{"term": "food beverage", "context": {}}
+{"term": "form", "context": {"automation": 0.10394928, "automation content": 0.32110031, "automation content sent": 0.32110031, "content": 0.27797417, "content sent": 0.29375395, "ebooks": 0.28290136, "enewsletters": 0.26476564, "inbox": 0.24344232, "latest automation": 0.27332869, "latest automation content": 0.33923602, "pick": 0.28290136, "sent": 0.26476564, "topics": 0.26476564}}
+{"term": "free", "context": {"listing": 0.71253782, "submit": 0.7016337}}
+{"term": "free listing", "context": {"submit": 1.0}}
+{"term": "future", "context": {}}
+{"term": "gas", "context": {"generation": 0.50191626, "oil": 0.5148337, "power": 0.43934722, "power generation": 0.53851681}}
+{"term": "generation", "context": {"gas": 0.58860477, "oil": 0.58860477, "power": 0.55415598}}
+{"term": "get", "context": {}}
+{"term": "global", "context": {}}
+{"term": "governme", "context": {"commercial": 0.35187154, "commercial industrial": 0.36137178, "engineering": 0.34319851, "engineering solutions": 0.35187154, "implemented": 0.33522009, "implemented engineering": 0.35187154, "implemented engineering solutions": 0.36137178, "industrial": 0.16031097, "solutions": 0.3339503}}
+{"term": "group", "context": {}}
+{"term": "growth", "context": {}}
+{"term": "handling", "context": {"material": 1.0}}
+{"term": "hannover", "context": {"messe": 1.0}}
+{"term": "hannover messe", "context": {}}
+{"term": "held", "context": {}}
+{"term": "help", "context": {}}
+{"term": "helps", "context": {}}
+{"term": "here", "context": {}}
+{"term": "high", "context": {}}
+{"term": "hmi", "context": {"oits": 1.0}}
+{"term": "hmi oits", "context": {}}
+{"term": "home", "context": {}}
+{"term": "human", "context": {}}
+{"term": "ideal", "context": {"avoid": 0.24095323, "avoid reinventing": 0.28827957, "defines": 0.28096628, "defines each": 0.28096628, "defines each phase": 0.28096628, "each": 0.22374728, "each phase": 0.21615243, "phase": 0.205755, "project": 0.25616548, "reference": 0.29617853, "reference defines": 0.29617853, "reference defines each": 0.29617853, "reinventing": 0.28096628, "wheel": 0.27415776}}
+{"term": "ideal reference", "context": {"avoid": 0.28259258, "avoid reinventing": 0.33310803, "defines": 0.32530192, "defines each": 0.32530192, "defines each phase": 0.32530192, "each": 0.2642272, "each phase": 0.25612057, "phase": 0.2450225, "project": 0.29882992, "reinventing": 0.32530192, "wheel": 0.31803461}}
+{"term": "ideal reference defines", "context": {"avoid": 0.27622617, "avoid reinventing": 0.32560358, "each": 0.25827454, "each phase": 0.25035054, "phase": 0.2395025, "project": 0.2920977, "provides": 0.32560358, "provides practical": 0.34280366, "provides practical knowledge": 0.35261691, "reinventing": 0.31797333, "wheel": 0.31086975}}
+{"term": "identification", "context": {"automatic": 1.0}}
+{"term": "iiot", "context": {"automation": 0.18882348, "early": 0.30583795, "early pioneer": 0.31190047, "industrial": 0.18474816, "industrial internet": 0.34774456, "industry": 0.47654334, "internet": 0.35807258, "pioneer": 0.30583795, "things": 0.41185241}}
+{"term": "implement", "context": {"controllers": 0.34661918, "design": 0.27796402, "installation": 0.36719181, "installation maintenance": 0.37752719, "learn": 0.30252282, "programmable": 0.37936081, "programmable controllers": 0.40217999, "programming": 0.35784231}}
+{"term": "implement programmable", "context": {"controllers": 0.37893882, "design": 0.30661521, "installation": 0.40061071, "installation maintenance": 0.41149834, "learn": 0.33248626, "maintenance": 0.41149834, "programming": 0.39076164}}
+{"term": "implement programmable controllers", "context": {"design": 0.33451343, "installation": 0.43199684, "installation maintenance": 0.44328848, "learn": 0.36134448, "maintenance": 0.44328848, "programming": 0.4217823}}
+{"term": "implemented", "context": {"commercial": 0.28659783, "commercial industrial": 0.2952355, "designed": 0.27145824, "engineering": 0.27871226, "engineering solutions": 0.28659783, "governme": 0.304784, "industrial": 0.11242987, "malec": 0.2952355, "solutions": 0.27030374, "successfully": 0.27145824, "successfully designed": 0.27871226, "wunderlich": 0.2952355, "wunderlich malec": 0.304784}}
+{"term": "implemented engineering", "context": {"commercial": 0.31236308, "commercial industrial": 0.32130492, "designed": 0.29669034, "governme": 0.33118967, "industrial": 0.13206181, "malec": 0.32130492, "solutions": 0.29549518, "successfully": 0.29669034, "successfully designed": 0.30419981, "wunderlich": 0.32130492, "wunderlich malec": 0.33118967}}
+{"term": "implemented engineering solutions", "context": {"commercial": 0.32681468, "commercial industrial": 0.33590985, "designed": 0.31087318, "governme": 0.34596411, "industrial": 0.1434216, "malec": 0.33590985, "successfully": 0.31087318, "successfully designed": 0.31851143, "wunderlich": 0.33590985, "wunderlich malec": 0.34596411}}
+{"term": "improve", "context": {}}
+{"term": "improved", "context": {}}
+{"term": "inbox", "context": {"automation": 0.105594, "automation content": 0.32618086, "automation content sent": 0.32618086, "content": 0.28237236, "content sent": 0.29840182, "ebooks": 0.28737751, "enewsletters": 0.26895485, "form": 0.24729414, "latest": 0.22514635, "latest automation": 0.27765338, "latest automation content": 0.34460352, "receive": 0.26895485, "sent": 0.26895485}}
+{"term": "inc", "context": {"arthur": 0.27975515, "designs": 0.19588193, "industrial": 0.07663265, "industrial process": 0.19159622, "industrial process contro": 0.23892517, "industries": 0.2324262, "industries international": 0.2533353, "instruments": 0.19229795, "interface": 0.20035819, "interface instruments": 0.20504271, "international": 0.23892517, "manufactures": 0.19159622, "manufactures signal": 0.20504271, "manufactures signal interface": 0.21512103, "moore": 0.22632135, "moore industries": 0.23892517, "moore industries international": 0.26139553, "russell": 0.23892517, "signal": 0.20035819, "signal interface": 0.20995584, "signal interface instruments": 0.21512103}}
+{"term": "inc designs", "context": {"industrial": 0.0827419, "industrial process": 0.19939177, "industrial process contro": 0.24741495, "industries": 0.24082065, "industries international": 0.26203645, "instruments": 0.2001038, "interface": 0.20828226, "interface instruments": 0.2130355, "international": 0.24741495, "manufactures": 0.19939177, "manufactures signal": 0.2130355, "manufactures signal interface": 0.22326164, "moore": 0.23462625, "moore industries": 0.24741495, "moore industries international": 0.27021491, "process": 0.20448345, "process contro": 0.26203645, "signal": 0.20828226, "signal interface": 0.21802069, "signal interface instruments": 0.22326164}}
+{"term": "increase", "context": {}}
+{"term": "industrial", "context": {"automation": 0.00970859, "automation com": 0.14399345, "automation com news": 0.18014642, "automation software": 0.11191553, "automation software provider": 0.11976112, "com": 0.14691399, "com news": 0.18014642, "com news resources": 0.20156844, "commercial": 0.10481833, "computers": 0.28337576, "contro": 0.0983391, "control": 0.12579042, "cybersecurity": 0.28337576, "designed": 0.09237878, "designs": 0.04989359, "early": 0.06814645, "early pioneer": 0.07240271, "engineering": 0.0983391, "engineering solutions": 0.10481833, "governme": 0.11976112, "iiot": 0.12970443, "implemented": 0.09237878, "implemented engineering": 0.10481833, "implemented engineering solutions": 0.11191553, "inc": 0.05666774, "inc designs": 0.06030086, "industrial automation": 0.05549505, "industrial automation software": 0.11976112, "industries international inc": 0.08686038, "industry": 0.18799201, "instruments": 0.04724334, "interface": 0.05320366, "interface instruments": 0.05666774, "international inc": 0.07691707, "international inc designs": 0.07240271, "internet": 0.11358896, "introduction": 0.09237878, "leading": 0.09237878, "leading industrial automation": 0.11976112, "manufactures": 0.04672442, "manufactures signal": 0.05666774, "manufactures signal interface": 0.06412037, "networks": 0.15779936, "news": 0.12095257, "news resources": 0.1635302, "pioneer": 0.06814645, "practical introduction": 0.11191553, "principles": 0.07240271, "principles technologies": 0.07691707, "process": 0.07185718, "process contro": 0.09237878, "process control": 0.17256725, "provider": 0.09237878, "resources": 0.13966651, "selling practical introduction": 0.12853174, "sensors": 0.28337576, "seqent": 0.0983391, "signal": 0.05320366, "signal interface": 0.06030086, "signal interface instruments": 0.06412037, "software": 0.08686038, "software provider": 0.0983391, "solutions": 0.10290889, "strategies": 0.07095675, "successfully": 0.09237878, "successfully designed": 0.0983391, "technologies": 0.01449153, "things": 0.15134566, "things iiot": 0.15989708}}
+{"term": "industrial automation", "context": {"automation": 0.08871892, "automation com": 0.26442401, "automation com news": 0.30462863, "com": 0.26767185, "com news": 0.30462863, "com news resources": 0.32845141, "early": 0.18007685, "early pioneer": 0.18481011, "industrial": 0.06171436, "industrial internet": 0.18897226, "leading": 0.20702489, "news": 0.23880095, "news resources": 0.28615024, "pioneer": 0.18007685, "provider": 0.19425976, "resources": 0.25961215, "seqent": 0.21365318, "software": 0.20088805, "software provider": 0.21365318}}
+{"term": "industrial automation software", "context": {"early": 0.33047906, "early pioneer": 0.33669759, "industrial": 0.17497491, "industrial internet": 0.34216581, "internet": 0.3527596, "leading": 0.36588328, "pioneer": 0.33047906, "provider": 0.34911251, "seqent": 0.3745915}}
+{"term": "industrial computers", "context": {}}
+{"term": "industrial internet", "context": {"automation": 0.09567476, "automation software": 0.27410235, "automation software provider": 0.28360314, "early": 0.22109918, "early pioneer": 0.2262534, "iiot": 0.29564422, "industrial automation": 0.20577868, "industrial automation software": 0.28360314, "leading industrial automation": 0.28360314, "pioneer": 0.22109918, "provider": 0.23654347, "software": 0.24376125, "software provider": 0.25766166, "things": 0.32185116, "things iiot": 0.33220669}}
+{"term": "industrial networks", "context": {}}
+{"term": "industrial process", "context": {"contro": 0.24007655, "control": 0.22621427, "designs": 0.17664304, "inc": 0.18551296, "inc designs": 0.19027009, "industries international inc": 0.22504657, "instruments": 0.17317285, "interface": 0.18097717, "interface instruments": 0.18551296, "international inc": 0.21202701, "international inc designs": 0.20611599, "introduction": 0.23227224, "manufactures": 0.1724934, "manufactures signal": 0.18551296, "manufactures signal interface": 0.19527128, "practical introduction": 0.25785325, "principles": 0.20611599, "principles technologies": 0.21202701, "selling practical introduction": 0.27961017, "signal": 0.18097717, "signal interface": 0.19027009, "signal interface instruments": 0.19527128, "strategies": 0.20422269, "technologies": 0.13028833}}
+{"term": "industrial process contro", "context": {"designs": 0.24278823, "inc": 0.25246828, "inc designs": 0.2576599, "industries international inc": 0.29561264, "instruments": 0.23900111, "interface": 0.24751822, "interface instruments": 0.25246828, "international inc": 0.28140396, "international inc designs": 0.27495307, "manufactures": 0.23825959, "manufactures signal": 0.25246828, "manufactures signal interface": 0.26311787, "signal": 0.24751822, "signal interface": 0.2576599, "signal interface instruments": 0.26311787}}
+{"term": "industrial process control", "context": {"introduction": 0.39118867, "practical introduction": 0.41958469, "principles": 0.36215411, "principles technologies": 0.36871559, "selling practical introduction": 0.44373581, "strategies": 0.36005247, "technologies": 0.27798215}}
+{"term": "industries", "context": {"designs": 0.23413733, "inc": 0.24374419, "inc designs": 0.24889656, "instruments": 0.23037883, "interface": 0.23883155, "interface instruments": 0.24374419, "international": 0.27927656, "international inc": 0.27246112, "international inc designs": 0.266059, "manufactures": 0.22964292, "manufactures signal": 0.24374419, "manufactures signal interface": 0.25431327, "moore": 0.266059, "signal": 0.23883155, "signal interface": 0.24889656, "signal interface instruments": 0.25431327}}
+{"term": "industries international", "context": {"designs": 0.26660465, "inc": 0.27660695, "inc designs": 0.2819714, "instruments": 0.26269145, "interface": 0.2714921, "interface instruments": 0.27660695, "manufactures": 0.26192525, "manufactures signal": 0.27660695, "manufactures signal interface": 0.28761107, "moore": 0.29984027, "signal": 0.2714921, "signal interface": 0.2819714, "signal interface instruments": 0.28761107}}
+{"term": "industries international inc", "context": {"designs": 0.26252415, "industrial": 0.13027134, "industrial process": 0.2577711, "industrial process contro": 0.31026104, "instruments": 0.25854936, "interface": 0.26748852, "interface instruments": 0.27268387, "manufactures": 0.2577711, "manufactures signal": 0.27268387, "manufactures signal interface": 0.28386117, "moore": 0.29628284, "signal": 0.26748852, "signal interface": 0.27813275, "signal interface instruments": 0.28386117}}
+{"term": "industry", "context": {"automation": 0.50720274, "iiot": 0.75133833, "industrial": 0.42218016}}
+{"term": "information", "context": {"automation": 0.19943046, "automation topic": 0.48076347, "browse": 0.44136068, "latest": 0.34015298, "more": 0.45589206, "topic": 0.45907855}}
+{"term": "innovative", "context": {}}
+{"term": "inside", "context": {}}
+{"term": "insights", "context": {}}
+{"term": "installation", "context": {"controllers": 0.28597639, "design": 0.22551457, "implement": 0.32337094, "implement programmable": 0.33490654, "implement programmable controllers": 0.34822341, "maintenance": 0.31319582, "programmable": 0.31481061, "programmable controllers": 0.33490654, "programming": 0.29586014, "start": 0.36397393}}
+{"term": "installation maintenance", "context": {"controllers": 0.30208864, "design": 0.24019041, "implement": 0.34037159, "implement programmable": 0.35218125, "implement programmable controllers": 0.3658145, "programmable": 0.33160789, "programmable controllers": 0.35218125, "programming": 0.31220721, "start": 0.38193921}}
+{"term": "instrumentation", "context": {"analysis": 0.28255674, "analysis results": 0.28255674, "measurement": 0.30094076, "measurement uncertainty": 0.27604913, "results": 0.25610178, "select": 0.28368338, "systems": 0.26141001, "uncertainty": 0.25872097, "uncertainty analysis": 0.28255674, "uncertainty analysis results": 0.28255674, "use": 0.26993618, "use measurement": 0.28255674, "use measurement uncertainty": 0.28255674}}
+{"term": "instrumentation systems", "context": {"analysis": 0.29508534, "analysis results": 0.29508534, "measurement": 0.28448255, "measurement uncertainty": 0.28859061, "results": 0.26868273, "select": 0.29620975, "uncertainty": 0.27129673, "uncertainty analysis": 0.29508534, "uncertainty analysis results": 0.29508534, "use": 0.28248974, "use measurement": 0.29508534, "use measurement uncertainty": 0.29508534}}
+{"term": "instruments", "context": {"contro": 0.24692227, "designs": 0.18186409, "inc": 0.19096119, "inc designs": 0.19584016, "industrial": 0.06344378, "industrial process": 0.17760817, "industrial process contro": 0.22460811, "industries": 0.21815432, "industries international": 0.23891807, "industries international inc": 0.23150734, "interface": 0.18630923, "international": 0.22460811, "international inc": 0.21815432, "international inc designs": 0.21209191, "manufactures": 0.17760817, "manufactures signal": 0.19096119, "manufactures signal interface": 0.20096945, "moore industries": 0.22460811, "moore industries international": 0.24692227, "process": 0.2432044, "process contro": 0.23891807, "signal": 0.18630923, "signal interface": 0.19584016}}
+{"term": "intech", "context": {"archive": 0.4209357, "magazine": 0.53469734, "newsletter": 0.40262417, "newsletter archive": 0.44454337, "plus": 0.4209357}}
+{"term": "intech magazine", "context": {}}
+{"term": "intech plus", "context": {"archive": 0.57485717, "newsletter": 0.55282671, "newsletter archive": 0.60325937}}
+{"term": "integrated", "context": {}}
+{"term": "integration", "context": {}}
+{"term": "integrators", "context": {"systems": 1.0}}
+{"term": "intelligence", "context": {"artificial": 1.0}}
+{"term": "interface", "context": {"contro": 0.25361505, "designs": 0.18889155, "inc": 0.19794185, "inc designs": 0.20279572, "industrial": 0.07108043, "industrial process": 0.18465752, "industrial process contro": 0.23141568, "industries": 0.22499509, "industries international": 0.24565202, "industries international inc": 0.23827942, "instruments": 0.18535079, "international": 0.23141568, "international inc": 0.22499509, "international inc designs": 0.21896387, "manufactures": 0.18465752, "manufactures signal": 0.19794185, "moore": 0.21896387, "moore industries": 0.23141568, "moore industries international": 0.25361505, "process": 0.18961508, "process contro": 0.24565202, "signal": 0.19331382}}
+{"term": "interface instruments", "context": {"contro": 0.25733142, "designs": 0.19283641, "inc": 0.20185476, "inc designs": 0.20669149, "industrial": 0.07544119, "industrial process": 0.18861732, "industrial process contro": 0.23521042, "industries": 0.22881249, "industries international": 0.2493965, "industries international inc": 0.24204992, "international": 0.23521042, "international inc": 0.22881249, "international inc designs": 0.22280256, "manufactures": 0.18861732, "manufactures signal": 0.20185476, "moore": 0.22280256, "moore industries": 0.23521042, "moore industries international": 0.25733142, "process": 0.19355738, "process contro": 0.2493965, "signal": 0.19724306}}
+{"term": "international", "context": {"designs": 0.24331027, "inc": 0.25301112, "inc designs": 0.25821391, "industries": 0.28200902, "instruments": 0.239515, "interface": 0.24805042, "interface instruments": 0.25301112, "manufactures": 0.23877189, "manufactures signal": 0.25301112, "manufactures signal interface": 0.26368361, "moore": 0.27554426, "moore industries": 0.28889114, "signal": 0.24805042, "signal interface": 0.25821391, "signal interface instruments": 0.26368361}}
+{"term": "international inc", "context": {"designs": 0.24015893, "industrial": 0.11188658, "industrial process": 0.23554894, "industrial process contro": 0.28645906, "industries": 0.27946834, "instruments": 0.23630377, "interface": 0.24497389, "interface instruments": 0.25001287, "manufactures": 0.23554894, "manufactures signal": 0.25001287, "manufactures signal interface": 0.26085377, "moore": 0.27290157, "moore industries": 0.28645906, "signal": 0.24497389, "signal interface": 0.25529775, "signal interface instruments": 0.26085377}}
+{"term": "international inc designs", "context": {"industrial": 0.10345301, "industrial process": 0.22492343, "industrial process contro": 0.27493118, "industries": 0.26806437, "instruments": 0.22566489, "interface": 0.23418133, "interface instruments": 0.23913099, "manufactures": 0.22492343, "manufactures signal": 0.23913099, "manufactures signal interface": 0.24977973, "moore": 0.26161399, "moore industries": 0.27493118, "process": 0.23022553, "process contro": 0.29015691, "signal": 0.23418133, "signal interface": 0.2443222, "signal interface instruments": 0.24977973}}
+{"term": "internet", "context": {"automation software": 0.29114226, "automation software provider": 0.30092045, "early": 0.23659158, "early pioneer": 0.24189627, "iiot": 0.31331309, "industrial": 0.14156923, "industrial automation software": 0.30092045, "pioneer": 0.23659158, "provider": 0.25248678, "software": 0.2599153, "software provider": 0.27422156, "things": 0.34028519, "things iiot": 0.35094307}}
+{"term": "interstates", "context": {"systems": 1.0}}
+{"term": "into", "context": {}}
+{"term": "introduction", "context": {"best": 0.30207508, "best selling": 0.32995308, "best selling practical": 0.36066932, "industrial": 0.11325131, "industrial process": 0.21747184, "industrial process control": 0.32995308, "practical": 0.248952, "principles": 0.248952, "principles technologies": 0.25448637, "selling": 0.31776313, "selling practical": 0.34402535, "strategies": 0.24717935, "technologies": 0.17795608}}
+{"term": "iot", "context": {}}
+{"term": "isa", "context": {"books": 0.40100479, "cycle": 0.21764536, "design": 0.15537907, "design life": 0.21764536, "design life cycle": 0.21764536, "each": 0.15486758, "each phase": 0.14898262, "fgs": 0.18435797, "fgs design": 0.18899374, "fgs design life": 0.20487126, "life": 0.23299001, "life cycle": 0.2419965, "phase": 0.14092603, "technical": 0.40100479, "tr84": 0.18435797, "understand": 0.26399463, "understand each": 0.25220722, "understand each phase": 0.23299001}}
+{"term": "isa books", "context": {}}
+{"term": "isa tr84", "context": {"cycle": 0.26452515, "design": 0.19162544, "design life": 0.26452515, "design life cycle": 0.26452515, "each": 0.19102661, "each phase": 0.18413665, "fgs": 0.22555316, "fgs design": 0.2309806, "fgs design life": 0.24956958, "learn": 0.21403865, "life": 0.28249026, "life cycle": 0.29303482, "phase": 0.17470421, "understand": 0.31878965, "understand each": 0.30498927, "understand each phase": 0.28249026}}
+{"term": "job", "context": {"center": 0.70710678, "post": 0.70710678}}
+{"term": "job center", "context": {}}
+{"term": "jobs", "context": {"search": 1.0}}
+{"term": "know", "context": {}}
+{"term": "knowledge", "context": {"defines each phase": 0.38123208, "each": 0.31634731, "each phase": 0.30773496, "phase": 0.29594455, "practical": 0.35950499, "project": 0.35310866, "provides": 0.38952516, "provides practical": 0.4082194}}
+{"term": "largest", "context": {}}
+{"term": "last", "context": {"name": 1.0}}
+{"term": "last name", "context": {}}
+{"term": "latest", "context": {"articles": 0.21841439, "automation": 0.06916113, "automation content": 0.25198594, "automation content sent": 0.25198594, "automation news": 0.31468439, "automation news articles": 0.36211393, "automation topic": 0.26725484, "browse": 0.23951033, "content": 0.21567697, "content sent": 0.22896236, "inbox": 0.18660376, "information": 0.23951033, "news": 0.2023127, "news articles": 0.28693988, "receive": 0.20455639, "sent": 0.20455639, "topic": 0.25198594}}
+{"term": "latest automation", "context": {"articles": 0.3357376, "content": 0.33222886, "content sent": 0.34925768, "form": 0.29496369, "inbox": 0.29496369, "news": 0.31509894, "news articles": 0.42357152, "receive": 0.31797483, "sent": 0.31797483}}
+{"term": "latest automation content", "context": {"form": 0.48453971, "inbox": 0.48453971, "receive": 0.51499638, "sent": 0.51499638}}
+{"term": "latest automation news", "context": {"articles": 1.0}}
+{"term": "latest information", "context": {"automation": 0.26582496, "automation topic": 0.57895279, "browse": 0.53509689, "topic": 0.55481715}}
+{"term": "leading", "context": {"automation": 0.12798108, "automation software": 0.3259762, "automation software provider": 0.33651892, "early": 0.26716037, "early pioneer": 0.27287982, "industrial": 0.12413637, "industrial automation": 0.25015972, "industrial automation software": 0.33651892, "pioneer": 0.26716037, "provider": 0.28429837, "seqent": 0.30773252, "software": 0.2923077, "software provider": 0.30773252}}
+{"term": "leading industrial", "context": {"automation": 0.15723968, "automation software": 0.35909315, "automation software provider": 0.36984131, "early": 0.29913117, "early pioneer": 0.30496208, "pioneer": 0.29913117, "provider": 0.31660314, "seqent": 0.34049395, "software": 0.32476855, "software provider": 0.34049395}}
+{"term": "leading industrial automation", "context": {"early": 0.3288317, "early pioneer": 0.33501924, "industrial": 0.1741027, "industrial internet": 0.3404602, "pioneer": 0.3288317, "provider": 0.34737227, "seqent": 0.37272426, "software": 0.35603708, "software provider": 0.37272426}}
+{"term": "learn", "context": {"controllers": 0.21615373, "cycle": 0.22548202, "design": 0.1590899, "design life": 0.22548202, "design life cycle": 0.22548202, "develop": 0.16896724, "fgs": 0.18998897, "fgs design": 0.19493191, "fgs design life": 0.2118615, "implement": 0.2514467, "implement programmable": 0.26233399, "implement programmable controllers": 0.27490245, "isa tr84": 0.19493191, "life": 0.24184342, "life cycle": 0.2514467, "more": 0.31055007, "programmable": 0.24336746, "programmable controllers": 0.26233399, "tr84": 0.18998897}}
+{"term": "learn more", "context": {}}
+{"term": "level", "context": {}}
+{"term": "library", "context": {}}
+{"term": "life", "context": {"cycle": 0.38281191, "design": 0.29450873, "develop": 0.30764584, "fgs": 0.33560527, "fgs design": 0.34217951, "isa": 0.33041568, "isa tr84": 0.34217951, "learn": 0.32165778, "tr84": 0.33560527}}
+{"term": "life cycle", "context": {"design": 0.3201146, "develop": 0.33380037, "fgs": 0.36292749, "fgs design": 0.3697763, "isa": 0.35752117, "isa tr84": 0.3697763, "learn": 0.3483975, "tr84": 0.36292749}}
+{"term": "like", "context": {}}
+{"term": "line", "context": {}}
+{"term": "listing", "context": {"free": 0.53369202, "options": 0.49894741, "purchase": 0.49894741, "submit": 0.46612851}}
+{"term": "listing options", "context": {"purchase": 1.0}}
+{"term": "login", "context": {}}
+{"term": "long", "context": {}}
+{"term": "look", "context": {}}
+{"term": "machine", "context": {"cnc": 0.31926976, "cnc dnc": 0.33833676, "dnc": 0.29239634, "manufacturers": 0.41115059, "safety": 0.35312627, "tools": 0.31926976, "tools cnc": 0.36521018, "tools cnc dnc": 0.41115059}}
+{"term": "machine manufacturers", "context": {}}
+{"term": "machine safety", "context": {}}
+{"term": "machine tools", "context": {"cnc": 0.58056844, "cnc dnc": 0.60925281, "dnc": 0.54014008}}
+{"term": "machine tools cnc", "context": {"dnc": 1.0}}
+{"term": "machinery", "context": {}}
+{"term": "magazine", "context": {"intech": 1.0}}
+{"term": "maintenance", "context": {"controllers": 0.30407851, "design": 0.24177255, "implement programmable": 0.35450108, "implement programmable controllers": 0.36822413, "installation": 0.32274859, "programmable": 0.3337922, "programmable controllers": 0.35450108, "programming": 0.31426373, "start": 0.38445505}}
+{"term": "make", "context": {}}
+{"term": "malec", "context": {"designed": 0.30661031, "engineering": 0.31414381, "engineering solutions": 0.3223332, "implemented": 0.30661031, "implemented engineering": 0.3223332, "implemented engineering solutions": 0.33130366, "solutions": 0.30541133, "successfully": 0.30661031, "successfully designed": 0.31414381, "wunderlich": 0.33130366}}
+{"term": "management", "context": {"asset": 0.41318585, "manufacturing": 0.36712537, "manufacturing operations": 0.44417195, "operations": 0.40637168, "plant": 0.36712537, "plant asset": 0.44417195}}
+{"term": "manufacturers", "context": {"machine": 1.0}}
+{"term": "manufactures", "context": {"contro": 0.24468283, "designs": 0.18003224, "inc": 0.18907234, "inc designs": 0.19392075, "industrial": 0.06235381, "industrial process": 0.17580298, "industrial process contro": 0.22250847, "industries": 0.21609511, "industries international": 0.23672878, "industries international inc": 0.22936448, "instruments": 0.17649547, "interface": 0.18444953, "interface instruments": 0.18907234, "international": 0.22250847, "international inc": 0.21609511, "international inc designs": 0.21007068, "moore": 0.21007068, "moore industries": 0.22250847, "moore industries international": 0.24468283, "process": 0.18075495, "process contro": 0.23672878, "signal": 0.18444953, "signal interface": 0.19392075, "signal interface instruments": 0.1990179}}
+{"term": "manufactures signal", "context": {"contro": 0.25729783, "designs": 0.19281124, "inc": 0.20182841, "inc designs": 0.20666452, "industrial": 0.07543134, "industrial process": 0.18859271, "industrial process contro": 0.23517972, "industries": 0.22878263, "industries international": 0.24936395, "industries international inc": 0.24201833, "instruments": 0.18928344, "interface": 0.19721732, "interface instruments": 0.20182841, "international": 0.23517972, "international inc": 0.22878263, "international inc designs": 0.22277348, "moore": 0.22277348, "moore industries": 0.23517972, "moore industries international": 0.25729783, "process": 0.19353212, "process contro": 0.24936395}}
+{"term": "manufactures signal interface", "context": {"contro": 0.26670817, "designs": 0.20234465, "inc": 0.21134462, "inc designs": 0.21617149, "industrial": 0.08518877, "industrial process": 0.19813417, "industrial process contro": 0.24463227, "industries": 0.23824739, "industries international": 0.25878944, "industries international inc": 0.25145783, "instruments": 0.19882359, "international": 0.24463227, "international inc": 0.23824739, "international inc designs": 0.23224971, "moore": 0.23224971, "moore industries": 0.24463227, "moore industries international": 0.26670817, "process": 0.20306416, "process contro": 0.25878944}}
+{"term": "manufacturing", "context": {"management": 0.47890306, "operations": 0.57940781, "operations management": 0.65949864}}
+{"term": "manufacturing operations", "context": {"management": 1.0}}
+{"term": "manufacturing operations management", "context": {}}
+{"term": "many", "context": {}}
+{"term": "march", "context": {}}
+{"term": "material", "context": {"handling": 1.0}}
+{"term": "material handling", "context": {}}
+{"term": "mation", "context": {"caption": 0.28100323, "caption contest": 0.30134738, "caption contest february": 0.31382603, "comic": 0.29576234, "comic caption": 0.31382603, "comic caption contest": 0.34664883, "comics": 0.36993698, "contest": 0.27247419, "contest february": 0.28100323, "february": 0.25771508, "otto": 0.26293954}}
+{"term": "mation comic", "context": {"caption": 0.37676623, "caption contest": 0.40082539, "caption contest february": 0.41558274, "contest": 0.36667972, "contest february": 0.37676623, "february": 0.34922547, "otto": 0.35540396}}
+{"term": "mation comic caption", "context": {"contest": 0.51345429, "contest february": 0.52564848, "february": 0.49235279, "otto": 0.46652664}}
+{"term": "mation comics", "context": {"otto": 1.0}}
+{"term": "measurement", "context": {"analysis": 0.2463483, "analysis results": 0.2463483, "confidence": 0.26746034, "develop": 0.21011265, "develop confidence": 0.27569266, "instrumentation": 0.28237393, "instrumentation systems": 0.26746034, "results": 0.2215255, "select": 0.24740542, "select instrumentation": 0.26746034, "select instrumentation systems": 0.27569266, "systems": 0.22650623, "uncertainty": 0.22398309, "uncertainty analysis": 0.2463483, "uncertainty analysis results": 0.2463483, "use": 0.23450637}}
+{"term": "measurement uncertainty", "context": {"analysis": 0.24966378, "analysis results": 0.24966378, "confidence": 0.27072969, "develop": 0.21350731, "develop confidence": 0.27894402, "instrumentation": 0.258452, "instrumentation systems": 0.27072969, "results": 0.22489522, "select": 0.2507186, "select instrumentation": 0.27072969, "select instrumentation systems": 0.27894402, "systems": 0.20270638, "uncertainty": 0.22734745, "uncertainty analysis": 0.24966378, "uncertainty analysis results": 0.24966378, "use": 0.23784773}}
+{"term": "mes", "context": {"software": 1.0}}
+{"term": "mes software", "context": {}}
+{"term": "messe", "context": {"hannover": 1.0}}
+{"term": "meters", "context": {}}
+{"term": "methods", "context": {"analyzer": 0.23643427, "analyzer systems": 0.25909729, "analyzer systems projects": 0.27346022, "avoid": 0.16040712, "avoid breakdowns": 0.22715556, "avoid breakdowns follow": 0.21134712, "book": 0.16829149, "breakdowns": 0.21885547, "breakdowns follow": 0.20449254, "execute": 0.20449254, "execute analyzer": 0.22715556, "execute analyzer systems": 0.24695361, "follow": 0.19234885, "minimize": 0.23643427, "minimize risk": 0.24695361, "risk": 0.23643427, "smoothly": 0.18182952, "smoothly execute": 0.19818693, "smoothly execute analyzer": 0.21885547, "systems": 0.14772934, "systems projects": 0.23643427}}
+{"term": "minimize", "context": {"avoid": 0.29988249, "avoid breakdowns": 0.38454318, "avoid breakdowns follow": 0.36449247, "breakdowns": 0.37401572, "breakdowns follow": 0.35579843, "follow": 0.34039593, "methods": 0.29988249, "risk": 0.39631187}}
+{"term": "minimize risk", "context": {"avoid": 0.32857755, "avoid breakdowns": 0.4173879, "avoid breakdowns follow": 0.39635441, "breakdowns": 0.40634444, "breakdowns follow": 0.38723422, "follow": 0.37107677, "methods": 0.32857755}}
+{"term": "moore", "context": {"designs": 0.22076423, "inc": 0.23007703, "inc designs": 0.23507168, "industries": 0.25791493, "industries international": 0.27917101, "industries international inc": 0.27158456, "interface": 0.22531477, "interface instruments": 0.23007703, "international": 0.26452175, "international inc": 0.25791493, "international inc designs": 0.25170878, "manufactures": 0.2164074, "manufactures signal": 0.23007703, "manufactures signal interface": 0.24032259, "signal": 0.22531477, "signal interface": 0.23507168, "signal interface instruments": 0.24032259}}
+{"term": "moore industries", "context": {"designs": 0.24331027, "inc": 0.25301112, "inc designs": 0.25821391, "instruments": 0.239515, "interface": 0.24805042, "interface instruments": 0.25301112, "international": 0.28889114, "international inc": 0.28200902, "international inc designs": 0.27554426, "manufactures": 0.23877189, "manufactures signal": 0.25301112, "manufactures signal interface": 0.26368361, "signal": 0.24805042, "signal interface": 0.25821391, "signal interface instruments": 0.26368361}}
+{"term": "moore industries international", "context": {"designs": 0.27975205, "inc": 0.28991222, "inc designs": 0.29536134, "instruments": 0.27577709, "interface": 0.28471664, "interface instruments": 0.28991222, "manufactures": 0.27499879, "manufactures signal": 0.28991222, "manufactures signal interface": 0.30109002, "signal": 0.28471664, "signal interface": 0.29536134, "signal interface instruments": 0.30109002}}
+{"term": "more", "context": {"about": 0.54294538, "automation": 0.18656606, "information": 0.43340942, "learn": 0.35188833, "read": 0.59894432}}
+{"term": "more information", "context": {}}
+{"term": "most", "context": {"appropriate": 0.21913268, "appropriate platform": 0.21913268, "arthur": 0.27558345, "automation": 0.10035455, "automation problems": 0.2503861, "complex": 0.23664276, "complex automation": 0.2503861, "complex automation problems": 0.25807337, "platform": 0.20901391, "problems": 0.22846425, "russell": 0.23664276, "russell selects": 0.23044451, "selects": 0.22462215, "solves": 0.22462215, "solves complex": 0.24326881, "solves complex automation": 0.25807337, "technologies": 0.14993175, "technologies solves": 0.23044451, "technologies solves complex": 0.2503861}}
+{"term": "most appropriate", "context": {"arthur": 0.28825901, "automation": 0.09746124, "automation problems": 0.26296032, "complex": 0.2491617, "complex automation": 0.26296032, "complex automation problems": 0.2706785, "platform": 0.22142172, "problems": 0.24095029, "russell": 0.2491617, "russell selects": 0.24293852, "selects": 0.23709274, "solves": 0.23709274, "solves complex": 0.2558144, "solves complex automation": 0.2706785, "technologies": 0.16210194, "technologies solves": 0.24293852, "technologies solves complex": 0.26296032}}
+{"term": "most appropriate platform", "context": {"arthur": 0.28639577, "automation": 0.09683127, "automation problems": 0.2612606, "complex": 0.24755118, "complex automation": 0.2612606, "complex automation problems": 0.2689289, "problems": 0.23939284, "provid": 0.24755118, "russell": 0.24755118, "russell selects": 0.24136822, "selects": 0.23556023, "solves": 0.23556023, "solves complex": 0.25416087, "solves complex automation": 0.2689289, "technologies": 0.16105415, "technologies solves": 0.24136822, "technologies solves complex": 0.2612606}}
+{"term": "motion", "context": {"control": 1.0}}
+{"term": "motion control", "context": {}}
+{"term": "motor", "context": {}}
+{"term": "motors", "context": {}}
+{"term": "name", "context": {"company": 0.57735027, "first": 0.57735027, "last": 0.57735027}}
+{"term": "need", "context": {}}
+{"term": "networking", "context": {}}
+{"term": "networks", "context": {"buses": 0.43961456, "field": 0.47189104, "field buses": 0.52706805, "industrial": 0.16869033, "wireless": 0.52706805}}
+{"term": "networks field", "context": {"buses": 1.0}}
+{"term": "networks field buses", "context": {}}
+{"term": "new", "context": {"products": 1.0}}
+{"term": "new products", "context": {}}
+{"term": "news", "context": {"articles": 0.41210438, "automation": 0.17227407, "automation com": 0.39211246, "com": 0.39617609, "industrial": 0.16829311, "industrial automation": 0.29878256, "latest": 0.30633638, "latest automation": 0.37223076, "resources": 0.37388854}}
+{"term": "news articles", "context": {"automation": 0.39443273, "latest": 0.60248239, "latest automation": 0.69385718}}
+{"term": "news resources", "context": {"automation": 0.28834295, "automation com": 0.56214139, "com": 0.56720245, "industrial": 0.28338485, "industrial automation": 0.44590336}}
+{"term": "newsletter", "context": {"archive": 0.42430478, "archives": 0.53504096, "intech": 0.39191652, "intech plus": 0.44728461, "plus": 0.42430478}}
+{"term": "newsletter archive", "context": {"intech": 0.54014008, "intech plus": 0.60925281, "plus": 0.58056844}}
+{"term": "newsletter archives", "context": {}}
+{"term": "next", "context": {}}
+{"term": "north", "context": {}}
+{"term": "now", "context": {}}
+{"term": "october", "context": {}}
+{"term": "offers", "context": {}}
+{"term": "oil", "context": {"gas": 0.5148337, "generation": 0.50191626, "power": 0.43934722, "power generation": 0.53851681}}
+{"term": "oil gas", "context": {}}
+{"term": "oits", "context": {"hmi": 1.0}}
+{"term": "one", "context": {"select": 1.0}}
+{"term": "online", "context": {"training": 1.0}}
+{"term": "online training", "context": {}}
+{"term": "only", "context": {}}
+{"term": "opc", "context": {}}
+{"term": "opc opc", "context": {}}
+{"term": "operating", "context": {}}
+{"term": "operational", "context": {}}
+{"term": "operations", "context": {"management": 0.67501491, "manufacturing": 0.73780409}}
+{"term": "operations management", "context": {"manufacturing": 1.0}}
+{"term": "opportunities", "context": {}}
+{"term": "options", "context": {"listing": 0.52456672, "purchase": 0.55048419, "purchase listing": 0.64945894}}
+{"term": "other", "context": {}}
+{"term": "otto", "context": {"caption": 0.23131529, "caption contest": 0.24936919, "caption contest february": 0.26044305, "comic": 0.24441288, "comic caption": 0.26044305, "comic caption contest": 0.28957081, "comics": 0.31023729, "contest": 0.22374641, "contest february": 0.23131529, "february": 0.21064881, "mation": 0.23333902, "mation comic": 0.26669376, "mation comic caption": 0.28957081, "mation comics": 0.38915929}}
+{"term": "otto mation", "context": {"caption": 0.29208137, "caption contest": 0.31251323, "caption contest february": 0.32504568, "comic": 0.30690411, "comic caption": 0.32504568, "comic caption contest": 0.35800999, "comics": 0.38139854, "contest": 0.28351556, "contest february": 0.29208137, "february": 0.26869282}}
+{"term": "otto mation comic", "context": {"caption": 0.40335989, "caption contest": 0.42786762, "caption contest february": 0.44290011, "contest": 0.39308532, "contest february": 0.40335989, "february": 0.37530565}}
+{"term": "otto mation comics", "context": {}}
+{"term": "out", "context": {}}
+{"term": "over", "context": {}}
+{"term": "packaging", "context": {}}
+{"term": "panels", "context": {"control": 0.42502774, "electrical": 0.57821083, "electrical control": 0.6964364}}
+{"term": "paper", "context": {"white": 1.0}}
+{"term": "papers", "context": {"white": 1.0}}
+{"term": "performance", "context": {}}
+{"term": "pharmaceutical", "context": {}}
+{"term": "pharmaceuticals", "context": {}}
+{"term": "phase", "context": {"avoid reinventing": 0.18032956, "defines": 0.17413998, "defines each": 0.17413998, "design": 0.12627157, "design life": 0.1942821, "design life cycle": 0.1942821, "each": 0.1257129, "fgs": 0.15792386, "fgs design": 0.16298729, "fgs design life": 0.18032956, "ideal": 0.17413998, "ideal reference": 0.1942821, "ideal reference defines": 0.1942821, "isa": 0.15392687, "isa tr84": 0.16298729, "knowledge": 0.22087971, "practical": 0.15792386, "practical knowledge": 0.22087971, "project": 0.15314992, "provides": 0.18032956, "provides practical": 0.1942821, "provides practical knowledge": 0.20224252, "reference": 0.18701482, "reference defines": 0.18701482, "reference defines each": 0.18701482, "reinventing": 0.17413998, "tr84": 0.15792386, "understand": 0.24490724, "understand each": 0.2320324, "wheel": 0.16837762}}
+{"term": "pick", "context": {"care": 0.38466345, "ebooks": 0.34391082, "enewsletters": 0.3245627, "form": 0.30181387, "rest": 0.38466345, "take": 0.36885489, "take care": 0.38466345, "topics": 0.3245627}}
+{"term": "pioneer", "context": {"automation": 0.0850894, "automation software": 0.26165191, "automation software provider": 0.27105339, "early": 0.20920278, "iiot": 0.25729828, "industrial": 0.08166088, "industrial automation": 0.19404242, "industrial automation software": 0.27105339, "industrial internet": 0.21878806, "internet": 0.22747691, "leading": 0.23824073, "leading industrial": 0.26165191, "leading industrial automation": 0.27105339, "provider": 0.22448563, "software": 0.23162796, "software provider": 0.24538307, "things": 0.27272132, "things iiot": 0.29347857}}
+{"term": "planning", "context": {}}
+{"term": "plant", "context": {"asset": 0.56992445, "asset management": 0.66488711, "management": 0.48281596}}
+{"term": "plant asset", "context": {"management": 1.0}}
+{"term": "plant asset management", "context": {}}
+{"term": "platform", "context": {"appropriate": 0.21284983, "arthur": 0.26872428, "automation": 0.08063091, "automation problems": 0.24378417, "complex": 0.23018114, "complex automation": 0.24378417, "complex automation problems": 0.25139296, "most": 0.20688003, "most appropriate": 0.21828325, "problems": 0.22208612, "provid": 0.23018114, "russell": 0.23018114, "russell selects": 0.22404617, "selects": 0.21828325, "solves": 0.21828325, "solves complex": 0.23673954, "solves complex automation": 0.25139296, "technologies": 0.14435538, "technologies solves": 0.22404617, "technologies solves complex": 0.24378417}}
+{"term": "plus", "context": {"archive": 0.50724818, "intech": 0.47008963, "newsletter": 0.48679835, "newsletter archive": 0.53361259}}
+{"term": "podcasts", "context": {"videos": 1.0}}
+{"term": "policy", "context": {"privacy": 1.0}}
+{"term": "portals", "context": {}}
+{"term": "portfolio", "context": {}}
+{"term": "post", "context": {"job": 1.0}}
+{"term": "power", "context": {"energy": 0.42904646, "energy utilities": 0.47445329, "gas": 0.36460708, "generation": 0.39215407, "oil": 0.36460708, "utilities": 0.4137049}}
+{"term": "power energy", "context": {"utilities": 1.0}}
+{"term": "power energy utilities", "context": {}}
+{"term": "power generation", "context": {"gas": 0.70710678, "oil": 0.70710678}}
+{"term": "practical", "context": {"best": 0.28146476, "best selling": 0.30973236, "defines each": 0.24557131, "defines each phase": 0.24557131, "each": 0.19190051, "each phase": 0.18477663, "introduction": 0.2524311, "knowledge": 0.29737205, "phase": 0.17502395, "principles": 0.22759929, "principles technologies": 0.233211, "project": 0.22230844, "provides": 0.2524311, "reference defines each": 0.25984024, "selling": 0.29737205, "strategies": 0.22580186, "technologies": 0.15561121}}
+{"term": "practical introduction", "context": {"best": 0.3607073, "best selling": 0.39155084, "industrial": 0.15179728, "industrial process": 0.26710434, "industrial process control": 0.39155084, "principles": 0.30193323, "principles technologies": 0.30805631, "selling": 0.37806417, "strategies": 0.299972, "technologies": 0.22338507}}
+{"term": "practical knowledge", "context": {"defines each": 0.3796712, "defines each phase": 0.3796712, "each": 0.31505208, "each phase": 0.30647499, "phase": 0.29473286, "project": 0.35166293, "provides": 0.38793033, "reference defines each": 0.39685086}}
+{"term": "principles", "context": {"best": 0.25716417, "best selling": 0.28299125, "best selling practical": 0.31144776, "control": 0.22538249, "industrial": 0.08223174, "industrial process": 0.178785, "industrial process control": 0.28299125, "introduction": 0.23063717, "practical": 0.20794924, "practical introduction": 0.25282613, "process": 0.18299948, "process control": 0.30867462, "selling": 0.27169808, "selling practical": 0.29602826, "selling practical introduction": 0.27169808, "strategies": 0.20630699, "technologies": 0.14217633}}
+{"term": "principles technologies", "context": {"best": 0.25974739, "best selling": 0.28532397, "best selling practical": 0.31350448, "control": 0.22827396, "industrial": 0.08651165, "industrial process": 0.18212843, "industrial process control": 0.28532397, "introduction": 0.23347768, "practical": 0.2110098, "practical introduction": 0.25545143, "process": 0.18630203, "process control": 0.31075824, "selling": 0.27414034, "selling practical": 0.29823453, "selling practical introduction": 0.27414034, "strategies": 0.20938348}}
+{"term": "print", "context": {}}
+{"term": "privacy", "context": {"automation": 0.28712608, "automation com": 0.52994649, "policy": 0.79794444}}
+{"term": "privacy policy", "context": {}}
+{"term": "problems", "context": {"appropriate": 0.24725165, "appropriate platform": 0.24725165, "automation": 0.13553417, "complex": 0.26571424, "complex automation": 0.28020519, "most": 0.24089219, "most appropriate": 0.25303974, "most appropriate platform": 0.25303974, "platform": 0.23658244, "provid": 0.26571424, "solves": 0.25303974, "solves complex": 0.27270073, "solves complex automation": 0.28831063, "technologies": 0.17428635, "technologies solves": 0.25917882, "technologies solves complex": 0.28020519}}
+{"term": "process", "context": {"automation": 0.07150942, "contro": 0.25098772, "control": 0.2772934, "designs": 0.18598675, "inc designs": 0.19995053, "industrial": 0.09641321, "instruments": 0.24299056, "interface": 0.19042798, "interface instruments": 0.19507585, "international inc designs": 0.21618799, "manufactures": 0.18173457, "manufactures signal": 0.19507585, "manufactures signal interface": 0.2050753, "principles": 0.21618799, "principles technologies": 0.22224507, "safety": 0.44540592, "signal": 0.19042798, "signal interface": 0.19995053, "signal interface instruments": 0.2050753, "strategies": 0.21424791, "technologies": 0.1384866}}
+{"term": "process automation", "context": {}}
+{"term": "process contro", "context": {"designs": 0.27467596, "inc designs": 0.29050793, "industrial": 0.14053047, "instruments": 0.27064428, "interface": 0.27971137, "interface instruments": 0.28498107, "international inc designs": 0.30891776, "manufactures": 0.26985488, "manufactures signal": 0.28498107, "manufactures signal interface": 0.29631833, "signal": 0.27971137, "signal interface": 0.29050793, "signal interface instruments": 0.29631833}}
+{"term": "process control", "context": {"industrial": 0.31569467, "principles": 0.49719312, "principles technologies": 0.5054517, "strategies": 0.49454789, "technologies": 0.39125037}}
+{"term": "process instruments", "context": {}}
+{"term": "process safety", "context": {}}
+{"term": "product", "context": {"automation": 0.46701512, "suppliers": 0.88424933}}
+{"term": "product suppliers", "context": {"automation": 1.0}}
+{"term": "production", "context": {}}
+{"term": "products", "context": {"new": 1.0}}
+{"term": "professional", "context": {}}
+{"term": "professionals", "context": {"automation": 1.0}}
+{"term": "profinet", "context": {}}
+{"term": "programmable", "context": {"controllers": 0.40074189, "design": 0.27121057, "implement": 0.38355673, "installation": 0.36142526, "installation maintenance": 0.37187496, "learn": 0.296041, "maintenance": 0.37187496, "programming": 0.35197235}}
+{"term": "programmable controllers", "context": {"design": 0.30125516, "implement": 0.41626336, "installation": 0.39360748, "installation maintenance": 0.40430479, "learn": 0.32667394, "maintenance": 0.40430479, "programming": 0.38393059}}
+{"term": "programming", "context": {"controllers": 0.27146771, "design": 0.21237189, "implement": 0.30801742, "implement programmable": 0.3192924, "implement programmable controllers": 0.33230841, "installation": 0.28917586, "installation maintenance": 0.29807218, "maintenance": 0.29807218, "programmable": 0.29965049, "programmable controllers": 0.3192924, "start": 0.34770308}}
+{"term": "project", "context": {"defines": 0.23090564, "defines each": 0.23090564, "defines each phase": 0.23090564, "each": 0.17932887, "each phase": 0.17248293, "ideal": 0.23090564, "ideal reference": 0.25235781, "ideal reference defines": 0.25235781, "knowledge": 0.28068532, "phase": 0.16311077, "practical": 0.21363482, "practical knowledge": 0.28068532, "provides": 0.23749779, "provides practical": 0.25235781, "provides practical knowledge": 0.26083596, "reference": 0.24461786, "reference defines": 0.24461786, "reference defines each": 0.24461786}}
+{"term": "projects", "context": {"analyzer": 0.34604021, "analyzer systems": 0.37263491, "book": 0.26607571, "execute": 0.30855708, "execute analyzer": 0.33515178, "execute analyzer systems": 0.35838449, "smoothly": 0.28196237, "smoothly execute": 0.30115754, "smoothly execute analyzer": 0.32541175, "systems": 0.24194634}}
+{"term": "provid", "context": {"appropriate platform": 0.25180942, "automation": 0.11319811, "automation problems": 0.28423935, "complex": 0.26997866, "complex automation": 0.28423935, "complex automation problems": 0.292216, "most appropriate platform": 0.25750554, "platform": 0.24130973, "problems": 0.26149226, "solves": 0.25750554, "solves complex": 0.27685413, "solves complex automation": 0.292216, "technologies": 0.18000347, "technologies solves": 0.26354708, "technologies solves complex": 0.28423935}}
+{"term": "provide", "context": {}}
+{"term": "provider", "context": {"automation": 0.1092609, "automation software": 0.30145923, "early": 0.24436537, "early pioneer": 0.24991738, "industrial": 0.12050197, "industrial automation": 0.22786246, "industrial automation software": 0.31169328, "industrial internet": 0.25479949, "internet": 0.2642578, "leading": 0.27597483, "leading industrial": 0.30145923, "leading industrial automation": 0.31169328, "pioneer": 0.24436537, "seqent": 0.28374967, "software": 0.26877646}}
+{"term": "provides", "context": {"defines": 0.28033471, "defines each": 0.28033471, "defines each phase": 0.28033471, "each": 0.22469265, "each phase": 0.21730711, "ideal reference defines": 0.30347774, "knowledge": 0.33403803, "phase": 0.20719623, "practical": 0.2617026, "practical knowledge": 0.33403803, "project": 0.25621742, "reference defines": 0.29512772, "reference defines each": 0.29512772}}
+{"term": "provides practical", "context": {"defines": 0.30929952, "defines each": 0.30929952, "defines each phase": 0.30929952, "each": 0.25122921, "each phase": 0.24352137, "ideal reference defines": 0.33345251, "knowledge": 0.36534647, "phase": 0.23296924, "project": 0.28412973, "reference defines": 0.3247381, "reference defines each": 0.3247381}}
+{"term": "provides practical knowledge", "context": {"defines": 0.33183691, "defines each": 0.33183691, "defines each phase": 0.33183691, "each": 0.27140044, "each phase": 0.26337853, "ideal reference defines": 0.35697405, "phase": 0.25239644, "project": 0.30564154, "reference defines": 0.34790456, "reference defines each": 0.34790456}}
+{"term": "publications", "context": {"subscribe": 1.0}}
+{"term": "pumps", "context": {"valves": 1.0}}
+{"term": "purchase", "context": {"listing": 0.52456672, "listing options": 0.64945894, "options": 0.55048419}}
+{"term": "purchase listing", "context": {"options": 1.0}}
+{"term": "purchase listing options", "context": {}}
+{"term": "range", "context": {}}
+{"term": "read", "context": {"more": 1.0}}
+{"term": "receive", "context": {"automation": 0.13454973, "automation content": 0.36778196, "automation content sent": 0.36778196, "content": 0.32146209, "content sent": 0.33841046, "inbox": 0.28437297, "latest": 0.26095554, "latest automation": 0.31647259, "latest automation content": 0.38726072, "sent": 0.30727541}}
+{"term": "reference", "context": {"avoid": 0.2680671, "avoid reinventing": 0.31759226, "defines": 0.30993918, "defines each": 0.30993918, "defines each phase": 0.30993918, "each": 0.25006176, "each phase": 0.24211405, "ideal": 0.30993918, "phase": 0.23123355, "project": 0.28398613, "reinventing": 0.30993918, "wheel": 0.30281434}}
+{"term": "reference defines", "context": {"avoid": 0.26240676, "avoid reinventing": 0.31088617, "each": 0.2447816, "each phase": 0.23700171, "ideal": 0.30339469, "phase": 0.22635096, "project": 0.27798965, "provides": 0.31088617, "provides practical": 0.32777345, "provides practical knowledge": 0.33740823, "reinventing": 0.30339469, "wheel": 0.2964203}}
+{"term": "reference defines each", "context": {"avoid": 0.25087887, "avoid reinventing": 0.29722852, "ideal": 0.29006615, "phase": 0.21640705, "practical": 0.27130141, "practical knowledge": 0.34415174, "project": 0.26577718, "provides": 0.29722852, "provides practical": 0.31337391, "provides practical knowledge": 0.32258542, "reinventing": 0.29006615, "wheel": 0.28339814}}
+{"term": "reinventing", "context": {"avoid": 0.23661129, "defines": 0.27590331, "defines each": 0.27590331, "defines each phase": 0.27590331, "each": 0.21971539, "each phase": 0.2122574, "ideal": 0.27590331, "ideal reference": 0.29927337, "ideal reference defines": 0.29927337, "phase": 0.20204733, "reference": 0.29084144, "reference defines": 0.29084144, "reference defines each": 0.29084144, "wheel": 0.26921748}}
+{"term": "related", "context": {}}
+{"term": "report", "context": {}}
+{"term": "required", "context": {"fields": 1.0}}
+{"term": "required fields", "context": {}}
+{"term": "research", "context": {}}
+{"term": "resources", "context": {"automation": 0.19358572, "automation com": 0.38276628, "automation com news": 0.44537576, "com": 0.38673305, "com news": 0.44537576, "industrial": 0.18969965, "industrial automation": 0.31707882, "news": 0.36497674}}
+{"term": "response", "context": {}}
+{"term": "rest", "context": {"care": 0.47234723, "pick": 0.42709884, "take": 0.45479469, "take care": 0.47234723, "topics": 0.40561627}}
+{"term": "results", "context": {"analysis": 0.1917306, "confidence": 0.20921628, "develop": 0.16171909, "develop confidence": 0.21603454, "instrumentation": 0.19902523, "instrumentation systems": 0.20921628, "measurement": 0.18347449, "measurement uncertainty": 0.18667332, "salary": 0.30803933, "salary survey": 0.40393515, "select": 0.19260615, "select instrumentation": 0.20921628, "select instrumentation systems": 0.21603454, "survey": 0.33533286, "systems": 0.15275382, "uncertainty": 0.17320703, "uncertainty analysis": 0.1917306, "use": 0.18192274, "use measurement": 0.1917306, "use measurement uncertainty": 0.1917306}}
+{"term": "risk", "context": {"avoid": 0.29988249, "avoid breakdowns": 0.38454318, "avoid breakdowns follow": 0.36449247, "breakdowns": 0.37401572, "breakdowns follow": 0.35579843, "follow": 0.34039593, "methods": 0.29988249, "minimize": 0.39631187}}
+{"term": "robot", "context": {}}
+{"term": "robotics", "context": {}}
+{"term": "robots", "context": {}}
+{"term": "rtu", "context": {"scada": 1.0}}
+{"term": "russell", "context": {"appropriate": 0.25086877, "appropriate platform": 0.25086877, "arthur": 0.30922577, "inc": 0.23556428, "most": 0.24463373, "most appropriate": 0.25654361, "most appropriate platform": 0.25654361, "platform": 0.2404083, "selects": 0.25654361, "solves": 0.25654361, "solves complex": 0.27581992, "solves complex automation": 0.29112441, "technologies": 0.17933106, "technologies solves": 0.26256258, "technologies solves complex": 0.28317756}}
+{"term": "russell selects", "context": {"appropriate": 0.23712825, "appropriate platform": 0.23712825, "arthur": 0.29373476, "complex": 0.25468664, "complex automation": 0.2684679, "complex automation problems": 0.27617637, "most": 0.23108025, "most appropriate": 0.24263287, "most appropriate platform": 0.24263287, "platform": 0.22698156, "solves": 0.24263287, "solves complex": 0.26133096, "solves complex automation": 0.27617637, "technologies": 0.16773642, "technologies solves": 0.24847129, "technologies solves complex": 0.2684679}}
+{"term": "russian", "context": {}}
+{"term": "safety", "context": {"machine": 0.76694151, "process": 0.64171701}}
+{"term": "salary", "context": {"results": 0.37744938, "survey": 0.62841419, "survey results": 0.68016731}}
+{"term": "salary survey", "context": {"results": 1.0}}
+{"term": "salary survey results", "context": {}}
+{"term": "scada", "context": {"rtu": 1.0}}
+{"term": "scada rtu", "context": {}}
+{"term": "search", "context": {"calendar": 0.60651379, "directory": 0.5140837, "jobs": 0.60651379}}
+{"term": "search calendar", "context": {}}
+{"term": "search directory", "context": {}}
+{"term": "security", "context": {}}
+{"term": "select", "context": {"analysis": 0.24023237, "analysis results": 0.24023237, "instrumentation": 0.24845325, "instrumentation systems": 0.25993833, "measurement": 0.23092791, "measurement uncertainty": 0.23453293, "one": 0.47938212, "results": 0.2170628, "systems": 0.1963064, "uncertainty": 0.21935671, "uncertainty analysis": 0.24023237, "uncertainty analysis results": 0.24023237, "use": 0.22917912, "use measurement": 0.24023237, "use measurement uncertainty": 0.24023237}}
+{"term": "select instrumentation", "context": {"analysis": 0.29925926, "analysis results": 0.29925926, "measurement": 0.2885065, "measurement uncertainty": 0.29267267, "results": 0.27248319, "systems": 0.24849591, "uncertainty": 0.27513417, "uncertainty analysis": 0.29925926, "uncertainty analysis results": 0.29925926, "use": 0.28648551, "use measurement": 0.29925926, "use measurement uncertainty": 0.29925926}}
+{"term": "select instrumentation systems", "context": {"analysis": 0.30873544, "analysis results": 0.30873544, "measurement": 0.29796188, "measurement uncertainty": 0.3021361, "results": 0.28190757, "uncertainty": 0.28456368, "uncertainty analysis": 0.30873544, "uncertainty analysis results": 0.30873544, "use": 0.29593697, "use measurement": 0.30873544, "use measurement uncertainty": 0.30873544}}
+{"term": "select one", "context": {}}
+{"term": "selects", "context": {"appropriate": 0.22945579, "appropriate platform": 0.22945579, "arthur": 0.28561342, "complex": 0.24687494, "complex automation": 0.26054692, "complex automation problems": 0.26819426, "most": 0.22345574, "most appropriate": 0.23491675, "most appropriate platform": 0.23491675, "platform": 0.21938955, "russell": 0.24687494, "solves": 0.23491675, "solves complex": 0.25346658, "solves complex automation": 0.26819426, "technologies": 0.1606142, "technologies solves": 0.24070888, "technologies solves complex": 0.26054692}}
+{"term": "selling", "context": {"best": 0.40448087, "introduction": 0.37104606, "practical": 0.34245005, "practical introduction": 0.39901318, "principles": 0.34245005, "principles technologies": 0.34891243, "strategies": 0.34038015, "technologies": 0.25954944}}
+{"term": "selling practical", "context": {"best": 0.47034771, "introduction": 0.43420822, "principles": 0.40329895, "principles technologies": 0.41028409, "strategies": 0.40106161, "technologies": 0.31369215}}
+{"term": "selling practical introduction", "context": {"best": 0.42538283, "industrial": 0.19350301, "industrial process": 0.32148816, "industrial process control": 0.45961764, "principles": 0.36014651, "principles technologies": 0.36694283, "strategies": 0.35796964, "technologies": 0.27296192}}
+{"term": "sensors", "context": {"industrial": 1.0}}
+{"term": "sensors industrial", "context": {}}
+{"term": "sent", "context": {"automation": 0.13986028, "automation content": 0.38229797, "content": 0.33414989, "enewsletters": 0.31940328, "form": 0.2955969, "inbox": 0.2955969, "latest": 0.2712552, "latest automation": 0.32896346, "latest automation content": 0.40254553, "receive": 0.31940328}}
+{"term": "seqent", "context": {"automation": 0.13259785, "automation software": 0.32565358, "automation software provider": 0.33593328, "industrial": 0.12884906, "industrial automation": 0.25172849, "industrial automation software": 0.33593328, "leading": 0.3000555, "leading industrial": 0.32565358, "leading industrial automation": 0.33593328, "provider": 0.28501548, "software": 0.29282501, "software provider": 0.30786502}}
+{"term": "sercos", "context": {}}
+{"term": "series", "context": {"ebook": 1.0}}
+{"term": "service", "context": {}}
+{"term": "services", "context": {}}
+{"term": "share", "context": {}}
+{"term": "show", "context": {}}
+{"term": "siemens", "context": {}}
+{"term": "signal", "context": {"contro": 0.25361505, "designs": 0.18889155, "inc": 0.19794185, "inc designs": 0.20279572, "industrial": 0.07108043, "industrial process": 0.18465752, "industrial process contro": 0.23141568, "industries": 0.22499509, "industries international": 0.24565202, "industries international inc": 0.23827942, "instruments": 0.18535079, "interface": 0.19331382, "interface instruments": 0.19794185, "international": 0.23141568, "international inc": 0.22499509, "international inc designs": 0.21896387, "manufactures": 0.18465752, "moore": 0.21896387, "moore industries": 0.23141568, "moore industries international": 0.25361505, "process": 0.18961508, "process contro": 0.24565202}}
+{"term": "signal interface", "context": {"contro": 0.26239605, "designs": 0.19784498, "inc": 0.20687116, "inc designs": 0.21171211, "industrial": 0.08034771, "industrial process": 0.19362223, "industrial process contro": 0.24025582, "industries": 0.23385233, "industries international": 0.25445424, "industries international inc": 0.24710127, "instruments": 0.19431365, "international": 0.24025582, "international inc": 0.23385233, "international inc designs": 0.22783718, "manufactures": 0.19362223, "moore": 0.22783718, "moore industries": 0.24025582, "moore industries international": 0.26239605, "process": 0.19856658, "process contro": 0.25445424}}
+{"term": "signal interface instruments", "context": {"contro": 0.26674467, "designs": 0.20237235, "inc": 0.21137354, "inc designs": 0.21620108, "industrial": 0.08520043, "industrial process": 0.19816129, "industrial process contro": 0.24466576, "industries": 0.23828, "industries international": 0.25882486, "industries international inc": 0.25149225, "international": 0.24466576, "international inc": 0.23828, "international inc designs": 0.2322815, "manufactures": 0.19816129, "moore": 0.2322815, "moore industries": 0.24466576, "moore industries international": 0.26674467, "process": 0.20309195, "process contro": 0.25882486}}
+{"term": "simple", "context": {}}
+{"term": "simulation", "context": {"design": 1.0}}
+{"term": "sitemap", "context": {}}
+{"term": "smart", "context": {}}
+{"term": "smoothly", "context": {"analyzer": 0.27040794, "analyzer systems": 0.29417409, "analyzer systems projects": 0.30923614, "avoid breakdowns": 0.26067758, "avoid breakdowns follow": 0.24409966, "book": 0.19894829, "breakdowns": 0.25197348, "breakdowns follow": 0.23691143, "execute": 0.23691143, "execute analyzer": 0.26067758, "execute analyzer systems": 0.28143931, "follow": 0.22417665, "methods": 0.19068014, "projects": 0.25197348, "systems": 0.17738527, "systems projects": 0.27040794}}
+{"term": "smoothly execute", "context": {"analyzer": 0.30150103, "analyzer systems": 0.32641924, "analyzer systems projects": 0.34221142, "avoid breakdowns": 0.29129899, "avoid breakdowns follow": 0.27391746, "book": 0.22657739, "breakdowns": 0.28217296, "breakdowns follow": 0.26638078, "follow": 0.25302869, "methods": 0.21790844, "projects": 0.28217296, "systems": 0.20396911, "systems projects": 0.30150103}}
+{"term": "smoothly execute analyzer", "context": {"avoid breakdowns": 0.34919057, "avoid breakdowns follow": 0.32986255, "book": 0.27722105, "breakdowns": 0.33904255, "breakdowns follow": 0.32148187, "follow": 0.30663452, "methods": 0.2675813, "projects": 0.33904255, "systems": 0.25208096, "systems projects": 0.36053509}}
+{"term": "software", "context": {"automation": 0.12354607, "early": 0.2359759, "early pioneer": 0.24117197, "industrial": 0.10603988, "industrial automation": 0.22053096, "industrial internet": 0.2457411, "internet": 0.25459305, "leading": 0.26555893, "leading industrial": 0.28940956, "leading industrial automation": 0.29898752, "mes": 0.49872963, "pioneer": 0.2359759, "provider": 0.25154562, "seqent": 0.27283533}}
+{"term": "software provider", "context": {"automation": 0.14126281, "early": 0.28583814, "early pioneer": 0.29177934, "industrial": 0.13726904, "industrial automation": 0.26817837, "industrial internet": 0.29700369, "internet": 0.30712503, "leading": 0.31966343, "leading industrial": 0.34693429, "leading industrial automation": 0.35788575, "pioneer": 0.28583814, "seqent": 0.32798329}}
+{"term": "solutions", "context": {"commercial": 0.28605272, "commercial industrial": 0.29470883, "designed": 0.27088081, "engineering": 0.27815032, "governme": 0.30427772, "implemented": 0.27088081, "implemented engineering": 0.28605272, "industrial": 0.12551296, "malec": 0.29470883, "successfully": 0.27088081, "successfully designed": 0.27815032, "wunderlich": 0.29470883, "wunderlich malec": 0.30427772}}
+{"term": "solves", "context": {"appropriate": 0.24059847, "appropriate platform": 0.24059847, "automation": 0.10125617, "automation problems": 0.27319942, "complex": 0.25886352, "complex automation": 0.27319942, "complex automation problems": 0.28121814, "most": 0.23430704, "most appropriate": 0.24632462, "most appropriate platform": 0.24632462, "platform": 0.2300434, "problems": 0.25033237, "provid": 0.25886352, "russell": 0.25886352, "russell selects": 0.25239802, "selects": 0.24632462, "technologies": 0.16841384}}
+{"term": "solves complex", "context": {"appropriate": 0.27246931, "appropriate platform": 0.27246931, "automation": 0.12647189, "automation problems": 0.30662732, "most": 0.26587741, "most appropriate": 0.27846895, "most appropriate platform": 0.27846895, "platform": 0.26141013, "problems": 0.28266812, "provid": 0.29160672, "russell": 0.29160672, "russell selects": 0.28483243, "selects": 0.27846895, "technologies": 0.19683708}}
+{"term": "solves complex automation", "context": {"appropriate": 0.28887128, "appropriate platform": 0.28887128, "most": 0.28227431, "most appropriate": 0.29487552, "most appropriate platform": 0.29487552, "platform": 0.27780361, "problems": 0.29907791, "provid": 0.30802337, "russell": 0.30802337, "russell selects": 0.30124388, "selects": 0.29487552, "technologies": 0.213181}}
+{"term": "special", "context": {"automation": 0.52339677, "topics": 0.85208909}}
+{"term": "special topics", "context": {"automation": 1.0}}
+{"term": "sponsored", "context": {}}
+{"term": "start", "context": {"design": 0.36278833, "installation": 0.46267685, "installation maintenance": 0.47424709, "maintenance": 0.47424709, "programming": 0.4522103}}
+{"term": "strategies", "context": {"best selling": 0.28442298, "best selling practical": 0.3131904, "control": 0.25078079, "industrial": 0.08147, "industrial process": 0.17907819, "industrial process control": 0.28442298, "introduction": 0.23149688, "practical": 0.20856107, "practical introduction": 0.25392828, "principles": 0.20856107, "principles technologies": 0.2137443, "process": 0.18333871, "process control": 0.31038696, "selling": 0.27300642, "selling practical": 0.29760242, "selling practical introduction": 0.27300642, "technologies": 0.14206953}}
+{"term": "studies", "context": {"case": 1.0}}
+{"term": "submit", "context": {"content": 0.41317951, "free": 0.52353926, "free listing": 0.58271115, "listing": 0.46436737}}
+{"term": "submit content", "context": {}}
+{"term": "subscribe", "context": {"publications": 1.0}}
+{"term": "successfully", "context": {"commercial": 0.28678021, "commercial industrial": 0.29542338, "designed": 0.27163098, "engineering": 0.27888962, "engineering solutions": 0.28678021, "implemented": 0.27163098, "implemented engineering": 0.28678021, "implemented engineering solutions": 0.29542338, "industrial": 0.11250142, "malec": 0.29542338, "solutions": 0.27047575, "wunderlich": 0.29542338, "wunderlich malec": 0.30497795}}
+{"term": "successfully designed", "context": {"commercial": 0.29786524, "commercial industrial": 0.30662088, "engineering": 0.28987197, "engineering solutions": 0.29786524, "implemented": 0.28251887, "implemented engineering": 0.29786524, "implemented engineering solutions": 0.30662088, "industrial": 0.12131852, "malec": 0.30662088, "solutions": 0.2813486, "wunderlich": 0.30662088, "wunderlich malec": 0.31629979}}
+{"term": "summit", "context": {}}
+{"term": "supplier", "context": {"directory": 1.0}}
+{"term": "supplier directory", "context": {}}
+{"term": "suppliers", "context": {"automation": 0.21456948, "automation product": 0.60093707, "featured": 0.55043415, "product": 0.53838352}}
+{"term": "supply", "context": {}}
+{"term": "supports", "context": {}}
+{"term": "survey", "context": {"results": 0.54725564, "salary": 0.83696551}}
+{"term": "survey results", "context": {"salary": 1.0}}
+{"term": "system", "context": {"automation": 1.0}}
+{"term": "systems", "context": {"analysis results": 0.17171393, "analyzer": 0.22051768, "book": 0.15336125, "control": 0.17800019, "execute": 0.18903829, "execute analyzer": 0.21137327, "instrumentation": 0.20127624, "integrators": 0.38196077, "interstates": 0.38196077, "measurement": 0.18586896, "measurement uncertainty": 0.16670331, "methods": 0.145591, "projects": 0.20319332, "results": 0.15134457, "select": 0.1725814, "select instrumentation": 0.18903829, "smoothly": 0.16670331, "smoothly execute": 0.18282396, "smoothly execute analyzer": 0.20319332, "uncertainty": 0.15336125, "uncertainty analysis results": 0.17171393, "use": 0.16199655, "use measurement": 0.17171393, "use measurement uncertainty": 0.17171393}}
+{"term": "systems integrators", "context": {}}
+{"term": "systems projects", "context": {"analyzer": 0.39925666, "book": 0.31218525, "execute": 0.35844218, "execute analyzer": 0.38740052, "methods": 0.30211076, "smoothly": 0.32948385, "smoothly execute": 0.35038501, "smoothly execute analyzer": 0.37679483}}
+{"term": "take", "context": {"care": 0.44376662, "ebooks": 0.39961544, "enewsletters": 0.37865378, "pick": 0.39961544, "rest": 0.44376662, "topics": 0.37865378}}
+{"term": "take care", "context": {"ebooks": 0.44601206, "enewsletters": 0.42357817, "pick": 0.44601206, "rest": 0.49326418, "topics": 0.42357817}}
+{"term": "tech", "context": {}}
+{"term": "technical", "context": {"isa": 1.0}}
+{"term": "technologies", "context": {"appropriate": 0.1384655, "appropriate platform": 0.1384655, "automation": 0.05444145, "automation problems": 0.16621257, "best": 0.22752843, "best selling": 0.21899483, "best selling practical": 0.24768407, "complex": 0.15401111, "complex automation": 0.16621257, "complex automation problems": 0.1730374, "control": 0.16091492, "industrial": 0.01659344, "industrial process": 0.11393634, "industrial process control": 0.21899483, "introduction": 0.16621257, "most": 0.13311079, "most appropriate": 0.1433391, "most appropriate platform": 0.1433391, "platform": 0.12948195, "practical": 0.1433391, "practical introduction": 0.18858301, "principles": 0.1433391, "problems": 0.14675015, "process": 0.11818529, "process control": 0.24488825, "provid": 0.15401111, "russell": 0.15401111, "russell selects": 0.14850825, "selects": 0.1433391, "selling": 0.2076093, "selling practical": 0.23213846, "selling practical introduction": 0.2076093, "solves": 0.1433391, "solves complex": 0.15989377, "solves complex automation": 0.1730374, "strategies": 0.14168342}}
+{"term": "technologies solves", "context": {"appropriate": 0.24430011, "appropriate platform": 0.24430011, "automation": 0.1062976, "automation problems": 0.27658761, "complex": 0.26238954, "complex automation": 0.27658761, "complex automation problems": 0.28452922, "most": 0.23806918, "most appropriate": 0.24997121, "most appropriate platform": 0.24997121, "platform": 0.23384654, "problems": 0.25394042, "provid": 0.26238954, "russell": 0.26238954, "russell selects": 0.25598621, "selects": 0.24997121}}
+{"term": "technologies solves complex", "context": {"appropriate": 0.27798339, "appropriate platform": 0.27798339, "automation": 0.13316576, "automation problems": 0.31186537, "most": 0.27144475, "most appropriate": 0.28393455, "most appropriate platform": 0.28393455, "platform": 0.26701358, "problems": 0.28809978, "provid": 0.29696615, "russell": 0.29696615, "russell selects": 0.2902466, "selects": 0.28393455}}
+{"term": "technology", "context": {"fdt": 1.0}}
+{"term": "terms", "context": {"conditions": 1.0}}
+{"term": "terms conditions", "context": {}}
+{"term": "things", "context": {"early": 0.35584957, "early pioneer": 0.36250454, "iiot": 0.45209997, "industrial": 0.23664, "industrial internet": 0.41556495, "internet": 0.42690225, "pioneer": 0.35584957}}
+{"term": "things iiot", "context": {"early": 0.40696496, "early pioneer": 0.41403757, "industrial": 0.26570026, "industrial internet": 0.45585369, "internet": 0.46790247, "pioneer": 0.40696496}}
+{"term": "time", "context": {}}
+{"term": "today", "context": {}}
+{"term": "tools", "context": {"cnc": 0.51827077, "cnc dnc": 0.54520808, "dnc": 0.48030475, "machine": 0.45105533}}
+{"term": "tools cnc", "context": {"dnc": 0.72632123, "machine": 0.68735542}}
+{"term": "tools cnc dnc", "context": {"machine": 1.0}}
+{"term": "top", "context": {}}
+{"term": "topic", "context": {"automation": 0.23619622, "browse": 0.49934815, "information": 0.49934815, "latest": 0.38926268, "latest information": 0.5422073}}
+{"term": "topics", "context": {"automation": 0.12618224, "care": 0.34491005, "ebooks": 0.30643372, "enewsletters": 0.28816632, "form": 0.26668816, "pick": 0.30643372, "rest": 0.34491005, "special": 0.41992117, "take": 0.3299845, "take care": 0.34491005}}
+{"term": "total", "context": {}}
+{"term": "tr84", "context": {"cycle": 0.25853947, "design": 0.18579682, "design life": 0.25853947, "design life cycle": 0.25853947, "each": 0.18519928, "each phase": 0.17832416, "fgs": 0.21965145, "fgs design": 0.22506719, "fgs design life": 0.24361612, "isa": 0.21537635, "learn": 0.20816174, "life": 0.27646587, "life cycle": 0.28698771, "phase": 0.16891205, "understand": 0.31268705, "understand each": 0.2989164, "understand each phase": 0.27646587}}
+{"term": "training", "context": {"online": 1.0}}
+{"term": "transformation", "context": {"digital": 1.0}}
+{"term": "two", "context": {}}
+{"term": "type", "context": {}}
+{"term": "uncertainty", "context": {"analysis": 0.22879844, "analysis results": 0.22879844, "confidence": 0.24944547, "develop": 0.19336092, "develop confidence": 0.25749646, "instrumentation": 0.23741191, "instrumentation systems": 0.24944547, "measurement": 0.21904964, "measurement uncertainty": 0.22282682, "results": 0.20452239, "select": 0.22983228, "select instrumentation": 0.24944547, "select instrumentation systems": 0.25749646, "systems": 0.18277475, "uncertainty analysis": 0.22879844, "uncertainty analysis results": 0.22879844, "use": 0.21721734, "use measurement": 0.22879844, "use measurement uncertainty": 0.22879844}}
+{"term": "uncertainty analysis", "context": {"confidence": 0.27717216, "develop": 0.21987749, "develop confidence": 0.28539686, "instrumentation": 0.26487895, "instrumentation systems": 0.27717216, "measurement": 0.24612048, "measurement uncertainty": 0.24997916, "results": 0.23127979, "select": 0.25713578, "select instrumentation": 0.27717216, "select instrumentation systems": 0.28539686, "uncertainty": 0.23373511, "use": 0.24424865, "use measurement": 0.25607963, "use measurement uncertainty": 0.25607963}}
+{"term": "uncertainty analysis results", "context": {"confidence": 0.27853798, "develop": 0.22096098, "develop confidence": 0.28680321, "instrumentation": 0.2661842, "instrumentation systems": 0.27853798, "measurement": 0.24733329, "measurement uncertainty": 0.25121098, "select": 0.25840287, "select instrumentation": 0.27853798, "select instrumentation systems": 0.28680321, "systems": 0.21009312, "uncertainty": 0.23488689, "use": 0.24545224, "use measurement": 0.25734152, "use measurement uncertainty": 0.25734152}}
+{"term": "understand", "context": {"each": 0.38818305, "each phase": 0.37859114, "isa": 0.43028498, "isa tr84": 0.44380529, "phase": 0.36545971, "tr84": 0.43624944}}
+{"term": "understand each", "context": {"fgs": 0.38067076, "fgs design": 0.38756772, "fgs design life": 0.41118983, "isa": 0.37522641, "isa tr84": 0.38756772, "phase": 0.31605402, "tr84": 0.38067076}}
+{"term": "understand each phase", "context": {"design": 0.2832026, "design life": 0.36811584, "design life cycle": 0.36811584, "fgs": 0.32272145, "fgs design": 0.3290433, "fgs design life": 0.35069566, "isa": 0.31773109, "isa tr84": 0.3290433, "tr84": 0.32272145}}
+{"term": "usa", "context": {}}
+{"term": "use", "context": {"analysis": 0.24244659, "analysis results": 0.24244659, "confidence": 0.26338349, "develop": 0.20651155, "develop confidence": 0.27154752, "instrumentation": 0.25118099, "instrumentation systems": 0.26338349, "measurement": 0.23256092, "measurement uncertainty": 0.23639113, "results": 0.21782972, "select": 0.24349495, "select instrumentation": 0.26338349, "select instrumentation systems": 0.27154752, "systems": 0.19577676, "uncertainty": 0.22026693, "uncertainty analysis": 0.24244659, "uncertainty analysis results": 0.24244659}}
+{"term": "use measurement", "context": {"analysis": 0.25709218, "analysis results": 0.25709218, "confidence": 0.2782681, "develop": 0.2207469, "develop confidence": 0.28652533, "instrumentation": 0.26592629, "instrumentation systems": 0.2782681, "results": 0.23219428, "select": 0.25815251, "select instrumentation": 0.2782681, "select instrumentation systems": 0.28652533, "systems": 0.20988956, "uncertainty": 0.23465931, "uncertainty analysis": 0.25709218, "uncertainty analysis results": 0.25709218}}
+{"term": "use measurement uncertainty", "context": {"analysis": 0.25709218, "analysis results": 0.25709218, "confidence": 0.2782681, "develop": 0.2207469, "develop confidence": 0.28652533, "instrumentation": 0.26592629, "instrumentation systems": 0.2782681, "results": 0.23219428, "select": 0.25815251, "select instrumentation": 0.2782681, "select instrumentation systems": 0.28652533, "systems": 0.20988956, "uncertainty": 0.23465931, "uncertainty analysis": 0.25709218, "uncertainty analysis results": 0.25709218}}
+{"term": "using", "context": {}}
+{"term": "utilities", "context": {"energy": 0.57236502, "power": 0.50670536, "power energy": 0.64470765}}
+{"term": "value", "context": {}}
+{"term": "valves", "context": {"pumps": 1.0}}
+{"term": "valves pumps", "context": {}}
+{"term": "videos", "context": {"podcasts": 1.0}}
+{"term": "videos podcasts", "context": {}}
+{"term": "view", "context": {"all": 1.0}}
+{"term": "view all", "context": {}}
+{"term": "virtual", "context": {}}
+{"term": "vision", "context": {}}
+{"term": "waste", "context": {"water": 1.0}}
+{"term": "waste water", "context": {"water": 1.0}}
+{"term": "wastewater", "context": {"water": 1.0}}
+{"term": "water", "context": {"waste": 0.5, "waste water": 0.5, "wastewater": 0.5, "water waste": 0.5}}
+{"term": "water waste", "context": {"water": 1.0}}
+{"term": "water waste water", "context": {}}
+{"term": "water wastewater", "context": {}}
+{"term": "well", "context": {}}
+{"term": "wheel", "context": {"avoid": 0.2264525, "avoid reinventing": 0.27222406, "defines": 0.26515103, "defines each": 0.26515103, "defines each phase": 0.26515103, "each": 0.20981181, "each phase": 0.20246647, "ideal": 0.26515103, "ideal reference": 0.28816809, "ideal reference defines": 0.28816809, "phase": 0.19241062, "reference": 0.27986352, "reference defines": 0.27986352, "reference defines each": 0.27986352, "reinventing": 0.26515103}}
+{"term": "while", "context": {}}
+{"term": "white", "context": {"paper": 0.70710678, "papers": 0.70710678}}
+{"term": "white paper", "context": {}}
+{"term": "white papers", "context": {}}
+{"term": "why", "context": {}}
+{"term": "wireless", "context": {"networks": 1.0}}
+{"term": "wireless networks", "context": {}}
+{"term": "without", "context": {}}
+{"term": "world", "context": {}}
+{"term": "wunderlich", "context": {"designed": 0.30661031, "engineering": 0.31414381, "engineering solutions": 0.3223332, "implemented": 0.30661031, "implemented engineering": 0.3223332, "implemented engineering solutions": 0.33130366, "malec": 0.33130366, "solutions": 0.30541133, "successfully": 0.30661031, "successfully designed": 0.31414381}}
+{"term": "wunderlich malec", "context": {"designed": 0.32522235, "engineering": 0.33296282, "engineering solutions": 0.34137719, "implemented": 0.32522235, "implemented engineering": 0.34137719, "implemented engineering solutions": 0.35059409, "solutions": 0.32399043, "successfully": 0.32522235, "successfully designed": 0.33296282}}
+{"term": "years", "context": {}}

@@ -1,0 +1,751 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	all	8	0.36363636	2.54749972
+about	chatted	6	0.27272727	1.31777441
+about	claire	6	0.27272727	1.50349156
+about	claire chatted	6	0.27272727	1.89880430
+about	impactful	6	0.27272727	2.21725803
+about	impactful stories	6	0.27272727	2.50494010
+about	learn	7	0.31818182	2.03791710
+about	learning	6	0.27272727	2.11816713
+about	like	6	0.27272727	1.91407177
+about	more	9	0.40909091	3.85486682
+about	podcast claire	6	0.27272727	2.09947499
+about	podcast claire chatted	6	0.27272727	2.21725803
+about	robot	9	0.40909091	0.69180577
+about	robotics	8	0.36363636	0.00000000
+about	robots	10	0.45454545	1.67203098
+about	stories	7	0.31818182	2.25362567
+about	system	6	0.27272727	1.53458215
+about	talk podcast claire	6	0.27272727	2.35078942
+about	tell	6	0.27272727	1.99411448
+about	tell impactful	6	0.27272727	2.35078942
+about	tell impactful stories	6	0.27272727	2.68726166
+about	university	9	0.40909091	1.83996380
+across	balance	6	0.27272727	3.96687188
+across	cube	6	0.27272727	4.12102256
+across	desk	6	0.27272727	4.30334411
+across	jump	6	0.27272727	3.96687188
+across	walk	6	0.27272727	4.30334411
+adults	guide	6	0.27272727	3.83334048
+adults	quick	6	0.27272727	3.83334048
+adults	quick guide	6	0.27272727	3.96687188
+adults	robotics	6	0.27272727	1.27805304
+adults	teens	6	0.27272727	4.12102256
+agricultural	cornucopia	10	0.45454545	4.23880559
+agricultural	robotic	10	0.45454545	3.73803030
+agricultural	robotic cornucopia	10	0.45454545	4.52648766
+agricultural	robotics	10	0.45454545	1.50119659
+agricultural robotics	cornucopia	10	0.45454545	4.52648766
+agricultural robotics	robotic	10	0.45454545	4.02571238
+agricultural robotics	robotic cornucopia	10	0.45454545	4.81416974
+agriculture	enviro	10	0.45454545	7.01139431
+aihub	lucy	6	0.27272727	5.73046047
+aihub	lucy smith	6	0.27272727	6.42360765
+aihub	smith	6	0.27272727	5.73046047
+alan	robot	5	0.22727273	3.51186103
+all	chatted	5	0.22727273	2.32409130
+all	learning	6	0.27272727	3.30680557
+all	robot	6	0.27272727	1.47497910
+all	robotics	9	0.40909091	1.25607413
+all	robots	6	0.27272727	2.34984379
+all	university	6	0.27272727	2.62313713
+all about	chatted	5	0.22727273	2.65622513
+all about	learning	6	0.27272727	3.63893940
+all about	robot	5	0.22727273	1.62479138
+all about	robotics	6	0.27272727	1.18274286
+all about	robots	5	0.22727273	2.49965607
+all about	university	6	0.27272727	2.95527096
+andra	keay	6	0.27272727	7.52221994
+articles	other	6	0.27272727	4.74963122
+articles	similar	6	0.27272727	4.74963122
+articles	similar topics	6	0.27272727	5.03731329
+articles	topics	6	0.27272727	4.74963122
+artificial	association	7	0.31818182	4.36420686
+artificial	intelligence	12	0.54545455	5.28269298
+artificial	understanding	7	0.31818182	4.66958851
+artificial intelligence	association	7	0.31818182	4.98324607
+artificial intelligence	understanding	7	0.31818182	5.28862772
+arts	entertainment	10	0.45454545	4.23880559
+arts	focus	10	0.45454545	2.71819889
+arts	robohub	10	0.45454545	2.25093124
+arts	robohub focus	10	0.45454545	3.54565841
+assembly	brief	6	0.27272727	4.30334411
+assembly	brief history	6	0.27272727	4.52648766
+assembly	evolution	6	0.27272727	3.51488675
+assembly	history	6	0.27272727	4.30334411
+assembly	lines	6	0.27272727	4.30334411
+assembly lines	brief	6	0.27272727	4.52648766
+assembly lines	brief history	6	0.27272727	4.74963122
+assembly lines	evolution	6	0.27272727	3.73803030
+assembly lines	history	6	0.27272727	4.52648766
+assistive	robots	6	0.27272727	4.38672572
+association	intelligence	7	0.31818182	4.36420686
+association	robots	10	0.45454545	3.05172465
+association	understanding	7	0.31818182	4.29009889
+audience	available	6	0.27272727	2.47236393
+audience	gen	6	0.27272727	2.76004600
+audience	gen now	6	0.27272727	3.01136043
+audience	gen now available	6	0.27272727	3.16551111
+audience	nao	6	0.27272727	2.47236393
+audience	nao next	6	0.27272727	2.76004600
+audience	nao next gen	6	0.27272727	3.16551111
+audience	next	6	0.27272727	2.13390953
+audience	next gen	6	0.27272727	3.01136043
+audience	next gen now	6	0.27272727	3.34783267
+audience	now	6	0.27272727	2.65468549
+audience	now available	6	0.27272727	2.76004600
+audience	wider	6	0.27272727	2.39232122
+audrow	nash	7	0.31818182	7.36806926
+automation	industrial	11	0.50000000	6.48076606
+automation	robotics	6	0.27272727	1.84603707
+autonomous	car	10	0.45454545	5.36273569
+autonomous	evolution	10	0.45454545	4.16881322
+autonomous	robotics	6	0.27272727	1.42115388
+autonomous car	evolution	10	0.45454545	5.12432466
+available	gen	6	0.27272727	2.84008871
+available	gen now	6	0.27272727	3.09140314
+available	nao	6	0.27272727	2.55240664
+available	nao next	6	0.27272727	2.84008871
+available	nao next gen	6	0.27272727	3.24555382
+available	next	6	0.27272727	2.21395224
+available	next gen	6	0.27272727	3.09140314
+available	next gen now	6	0.27272727	3.42787538
+available	now	6	0.27272727	2.73472819
+available	wider	6	0.27272727	2.47236393
+available	wider audience	6	0.27272727	2.55240664
+bair	blog	5	0.22727273	7.70454149
+balance	cube	6	0.27272727	3.78455032
+balance	cubli	6	0.27272727	4.47769750
+balance	desk	6	0.27272727	3.96687188
+balance	jump	6	0.27272727	3.63039964
+balance	walk	6	0.27272727	3.96687188
+balance	walk across	6	0.27272727	4.19001543
+big	deals	10	0.45454545	3.45604625
+big	deals giants	10	0.45454545	3.96687188
+big	deals giants investing	10	0.45454545	4.37233698
+big	giants	10	0.45454545	3.45604625
+big	giants investing	10	0.45454545	3.67918980
+big	investing	10	0.45454545	3.11957402
+big	robotics	10	0.45454545	0.94158080
+big deals	giants	10	0.45454545	4.01566204
+big deals	giants investing	10	0.45454545	4.23880559
+big deals	investing	10	0.45454545	3.67918980
+big deals	robotics	10	0.45454545	1.50119659
+big deals giants	investing	10	0.45454545	4.37233698
+big deals giants	robotics	10	0.45454545	2.19434377
+brad	com	5	0.22727273	4.12102256
+brad	robocars	5	0.22727273	4.52648766
+brad	robocars com	5	0.22727273	4.81416974
+brad	templeton	5	0.22727273	4.52648766
+brad	templeton robocars	5	0.22727273	5.21963484
+brad	templeton robocars com	5	0.22727273	5.91278203
+brad templeton	com	5	0.22727273	4.81416974
+brad templeton	robocars	5	0.22727273	5.21963484
+brad templeton	robocars com	5	0.22727273	5.50731692
+brad templeton robocars	com	5	0.22727273	5.91278203
+brain	human	5	0.22727273	5.75863135
+brief	evolution	6	0.27272727	3.51488675
+brief	history	6	0.27272727	4.30334411
+brief	lines	6	0.27272727	4.30334411
+brief history	evolution	6	0.27272727	3.73803030
+brief history	lines	6	0.27272727	4.52648766
+bristol	university	5	0.22727273	4.66001906
+browse	topic	10	0.45454545	7.01139431
+business	finance	10	0.45454545	7.01139431
+campaign	crowdfunding	6	0.27272727	3.78455032
+campaign	crowdfunding page	6	0.27272727	3.96687188
+campaign	increase	6	0.27272727	3.37908521
+campaign	page	6	0.27272727	3.63039964
+campaign	robohub crowdfunding	6	0.27272727	3.96687188
+campaign	robohub crowdfunding page	6	0.27272727	4.19001543
+campaign	visibility	6	0.27272727	3.37908521
+car	evolution	10	0.45454545	4.43117748
+cars	driving	8	0.36363636	4.55823636
+cars	self	8	0.36363636	4.17524411
+cars	self driving	8	0.36363636	4.91491131
+cars	work	7	0.31818182	3.95470134
+cars work	driving	6	0.27272727	4.81416974
+cars work	self	6	0.27272727	4.43117748
+cars work	self driving	6	0.27272727	5.17084468
+chatted	claire	9	0.40909091	2.15555188
+chatted	episode	6	0.27272727	1.73993440
+chatted	latest	6	0.27272727	1.90423745
+chatted	latest episode	6	0.27272727	2.05838813
+chatted	podcast	9	0.40909091	2.34607020
+chatted	podcast claire	6	0.27272727	2.34607020
+chatted	robot	9	0.40909091	0.93840098
+chatted	robot talk	9	0.40909091	2.53582674
+chatted	robot talk podcast	9	0.40909091	2.80869373
+chatted	talk	9	0.40909091	2.39671394
+chatted	talk podcast	9	0.40909091	2.62964550
+chatted	talk podcast claire	6	0.27272727	2.59738463
+chatted	university	9	0.40909091	2.08655901
+claire	episode	9	0.40909091	2.33111666
+claire	latest	6	0.27272727	2.08995460
+claire	latest episode	6	0.27272727	2.24410528
+claire	podcast	9	0.40909091	2.53178735
+claire	robot	9	0.40909091	1.12411813
+claire	robot talk	9	0.40909091	2.72154389
+claire	robot talk podcast	9	0.40909091	2.99441087
+claire	talk	9	0.40909091	2.58243108
+claire	talk podcast	9	0.40909091	2.81536264
+claire	university	8	0.36363636	2.15449312
+claire chatted	episode	6	0.27272727	2.32096428
+claire chatted	latest	6	0.27272727	2.48526734
+claire chatted	latest episode	6	0.27272727	2.63941801
+claire chatted	podcast	6	0.27272727	2.52163498
+claire chatted	robot	6	0.27272727	1.11396576
+claire chatted	robot talk	6	0.27272727	2.71139151
+claire chatted	robot talk podcast	6	0.27272727	2.98425850
+claire chatted	talk	6	0.27272727	2.57227871
+claire chatted	talk podcast	6	0.27272727	2.80521027
+claire chatted	university	6	0.27272727	2.26212378
+cmu	company	6	0.27272727	4.88316261
+cmu	human	6	0.27272727	3.81272120
+cmu	learning	6	0.27272727	3.39777734
+cmu	multi	6	0.27272727	4.53485591
+cmu	robot	6	0.27272727	1.56595088
+cmu	robotics	6	0.27272727	0.94158080
+cmu	seminar	6	0.27272727	3.37908521
+com	robocars	5	0.22727273	4.52648766
+com	templeton	5	0.22727273	4.52648766
+com	templeton robocars	5	0.22727273	5.21963484
+comments	disqus	6	0.27272727	5.32499536
+comments	powered	6	0.27272727	5.73046047
+comments	view	6	0.27272727	6.42360765
+comments powered	disqus	6	0.27272727	6.42360765
+commercializing	robotics	5	0.22727273	2.88749095
+communicators	generation	6	0.27272727	3.85865829
+communicators	next	6	0.27272727	2.90709942
+communicators	next generation	6	0.27272727	4.12102256
+communicators	robotics	6	0.27272727	1.09573148
+communicators	science	6	0.27272727	3.93870100
+communicators	training	6	0.27272727	3.78455032
+community	global	5	0.22727273	5.91278203
+community	robotics	10	0.45454545	2.48202584
+company	seminar	6	0.27272727	4.63184818
+company cmu	seminar	6	0.27272727	5.32499536
+consumer	household	10	0.45454545	7.01139431
+cornucopia	robotic	10	0.45454545	3.73803030
+cornucopia	robotics	10	0.45454545	1.50119659
+cornucopia agricultural	robotic	10	0.45454545	4.43117748
+cornucopia agricultural	robotics	10	0.45454545	2.19434377
+cornucopia agricultural robotics	robotic	10	0.45454545	5.12432466
+crowdfund	planning	6	0.27272727	4.74963122
+crowdfund	robot	6	0.27272727	2.12556667
+crowdfund	robot startup	6	0.27272727	5.44277840
+crowdfund	startup	6	0.27272727	5.03731329
+crowdfunding	increase	6	0.27272727	3.53323589
+crowdfunding	join	6	0.27272727	3.65101893
+crowdfunding	page	6	0.27272727	3.78455032
+crowdfunding	robohub	6	0.27272727	1.84546614
+crowdfunding	visibility	6	0.27272727	3.53323589
+crowdfunding page	increase	6	0.27272727	3.71555745
+crowdfunding page	join	6	0.27272727	3.83334048
+crowdfunding page	robohub	6	0.27272727	2.02778769
+crowdfunding page	visibility	6	0.27272727	3.71555745
+cube	cubli	6	0.27272727	4.63184818
+cube	jump	6	0.27272727	3.78455032
+cube	walk	6	0.27272727	4.12102256
+cube	walk across	6	0.27272727	4.34416611
+cubli	jump	6	0.27272727	4.47769750
+dealing	focus	10	0.45454545	2.31273378
+dealing	jobs	10	0.45454545	3.27372470
+dealing	jobs question	10	0.45454545	3.42787538
+dealing	question	10	0.45454545	3.27372470
+dealing	robohub	10	0.45454545	1.84546614
+dealing	robohub focus	10	0.45454545	3.14019330
+deals	giants	10	0.45454545	3.79251849
+deals	giants investing	10	0.45454545	4.01566204
+deals	investing	10	0.45454545	3.45604625
+deals	robotics	10	0.45454545	1.27805304
+deals giants	investing	10	0.45454545	3.96687188
+deals giants	robotics	10	0.45454545	1.78887866
+deals giants investing	robotics	10	0.45454545	2.19434377
+defense	military	10	0.45454545	7.01139431
+design	robot	6	0.27272727	3.51186103
+desk	jump	6	0.27272727	3.96687188
+desk	walk	6	0.27272727	4.30334411
+desk	walk across	6	0.27272727	4.52648766
+development	robotics	5	0.22727273	2.88749095
+digest	robohub	11	0.50000000	3.63722560
+director	founder	5	0.22727273	5.62509995
+director	managing	5	0.22727273	6.31824713
+disqus	powered	6	0.27272727	5.73046047
+diversity	focus	10	0.45454545	3.00588097
+diversity	robohub	10	0.45454545	2.53861332
+diversity	robohub focus	10	0.45454545	3.83334048
+diy	education	10	0.45454545	5.03731329
+driving	self	9	0.40909091	4.32581697
+driving	work	7	0.31818182	3.98749116
+driving cars	self	8	0.36363636	4.90118111
+driving cars	work	7	0.31818182	4.68063834
+driving cars work	self	6	0.27272727	5.52978977
+education	focus	10	0.45454545	2.13041223
+education	getting	10	0.45454545	3.42787538
+education	getting started	10	0.45454545	3.65101893
+education	robotics	12	0.54545455	1.09573148
+education	robotics focus	10	0.45454545	3.65101893
+education	started	10	0.45454545	2.95787175
+eldercare	robots	10	0.45454545	4.38672572
+elsewhere	reported	6	0.27272727	7.52221994
+engineering	mechanical	5	0.22727273	7.01139431
+engineering	robotic	5	0.22727273	4.43117748
+entertainment	focus	10	0.45454545	2.71819889
+entertainment	robohub	10	0.45454545	2.25093124
+entertainment	robohub focus	10	0.45454545	3.54565841
+episode	latest	6	0.27272727	2.07980223
+episode	podcast	9	0.40909091	2.52163498
+episode	podcast claire	6	0.27272727	2.52163498
+episode	podcast claire chatted	6	0.27272727	2.63941801
+episode	robot	9	0.40909091	1.11396576
+episode	robot talk	9	0.40909091	2.71139151
+episode	robot talk podcast	9	0.40909091	2.98425850
+episode	talk	9	0.40909091	2.57227871
+episode	talk podcast	9	0.40909091	2.80521027
+episode	talk podcast claire	6	0.27272727	2.77294941
+evolution	history	6	0.27272727	3.51488675
+evolution	lines	6	0.27272727	3.51488675
+exploration	mining	10	0.45454545	7.01139431
+farming	robots	6	0.27272727	4.38672572
+features	robohub	10	0.45454545	3.63722560
+find	more	5	0.22727273	6.67492208
+first	robot	5	0.22727273	2.81871385
+first	world	5	0.22727273	6.31824713
+focus	getting	10	0.45454545	2.49505534
+focus	getting started	10	0.45454545	2.71819889
+focus	jobs	10	0.45454545	2.15858310
+focus	jobs question	10	0.45454545	2.31273378
+focus	question	10	0.45454545	2.15858310
+focus	robohub	10	0.45454545	0.73032454
+focus	robotics	10	0.45454545	0.00000000
+focus	robots	12	0.54545455	1.66214622
+focus	series	10	0.45454545	3.00588097
+focus	soft	10	0.45454545	3.27158413
+focus	soft robotics	10	0.45454545	4.10449325
+focus	started	10	0.45454545	2.02505171
+focus	warfare	11	0.50000000	3.45786609
+focus dealing	jobs	10	0.45454545	3.67918980
+focus dealing	jobs question	10	0.45454545	3.83334048
+focus dealing	question	10	0.45454545	3.67918980
+focus dealing	robohub	10	0.45454545	2.25093124
+focus series	robohub	10	0.45454545	3.63722560
+follow	robohub	6	0.27272727	3.63722560
+forces	robot	5	0.22727273	3.51186103
+foundation	open	5	0.22727273	3.93408205
+foundation	open source	5	0.22727273	4.71684139
+foundation	open source robotics	5	0.22727273	5.87999220
+foundation	robotics	6	0.27272727	1.24526321
+foundation	source	5	0.22727273	4.27055429
+foundation	source robotics	5	0.22727273	5.18684502
+founder	managing	5	0.22727273	5.62509995
+founder	managing director	5	0.22727273	6.31824713
+founder	robotics	5	0.22727273	1.50119659
+frontier	high	10	0.45454545	2.12029359
+frontier	high rewards	10	0.45454545	2.41627446
+frontier	high risks	10	0.45454545	2.82173957
+frontier	high risks high	10	0.45454545	3.22720468
+frontier	rewards	10	0.45454545	2.21560377
+frontier	risks	10	0.45454545	2.53405750
+frontier	risks high	10	0.45454545	2.66758889
+frontier	risks high rewards	10	0.45454545	2.82173957
+frontier	robotics	10	0.45454545	0.48959568
+frontier	robotics high	10	0.45454545	2.66758889
+frontier	robotics high risks	10	0.45454545	3.22720468
+frontier robotics	high	10	0.45454545	2.43874732
+frontier robotics	high rewards	10	0.45454545	2.73472819
+frontier robotics	high risks	10	0.45454545	3.14019330
+frontier robotics	high risks high	10	0.45454545	3.54565841
+frontier robotics	rewards	10	0.45454545	2.53405750
+frontier robotics	risks	10	0.45454545	2.85251123
+frontier robotics	risks high	10	0.45454545	2.98604262
+frontier robotics	risks high rewards	10	0.45454545	3.14019330
+frontier robotics high	high	10	0.45454545	2.72642939
+frontier robotics high	high rewards	10	0.45454545	3.02241027
+frontier robotics high	rewards	10	0.45454545	2.82173957
+frontier robotics high	risks	10	0.45454545	3.14019330
+frontier robotics high	risks high	10	0.45454545	3.27372470
+frontier robotics high	risks high rewards	10	0.45454545	3.42787538
+gen	nao	6	0.27272727	2.84008871
+gen	nao next	6	0.27272727	3.12777078
+gen	next	6	0.27272727	2.50163431
+gen	now	6	0.27272727	3.02241027
+gen	now available	6	0.27272727	3.12777078
+gen	wider	6	0.27272727	2.76004600
+gen	wider audience	6	0.27272727	2.84008871
+gen now	nao	6	0.27272727	3.09140314
+gen now	nao next	6	0.27272727	3.37908521
+gen now	next	6	0.27272727	2.75294874
+gen now	wider	6	0.27272727	3.01136043
+gen now	wider audience	6	0.27272727	3.09140314
+gen now available	nao	6	0.27272727	3.24555382
+gen now available	nao next	6	0.27272727	3.53323589
+gen now available	next	6	0.27272727	2.90709942
+gen now available	wider	6	0.27272727	3.16551111
+gen now available	wider audience	6	0.27272727	3.24555382
+generation	next	9	0.40909091	3.23252182
+generation	robotics	6	0.27272727	1.01568877
+generation	science	6	0.27272727	3.85865829
+generation	science communicators	6	0.27272727	4.04097985
+generation	training	6	0.27272727	3.70450761
+get	guide	6	0.27272727	3.47333775
+get	into	6	0.27272727	5.55277929
+get	progress	6	0.27272727	3.45271846
+get	quick	6	0.27272727	3.47333775
+get	quick guide	6	0.27272727	3.60686914
+get	robotics	7	0.31818182	1.07220098
+get	started	6	0.27272727	2.96251213
+get started	guide	6	0.27272727	3.83334048
+get started	progress	6	0.27272727	3.81272120
+get started	quick	6	0.27272727	3.83334048
+get started	quick guide	6	0.27272727	3.96687188
+get started	robotics	6	0.27272727	1.27805304
+getting	robotics	10	0.45454545	1.27805304
+getting	robotics focus	10	0.45454545	4.01566204
+getting	started	10	0.45454545	3.32251486
+getting started	robotics	10	0.45454545	1.50119659
+getting started	robotics focus	10	0.45454545	4.23880559
+giants	investing	10	0.45454545	3.45604625
+giants	robotics	10	0.45454545	1.27805304
+giants investing	robotics	10	0.45454545	1.50119659
+global	robotics	5	0.22727273	2.19434377
+guide	progress	6	0.27272727	3.34271757
+guide	quick	6	0.27272727	3.36333685
+guide	robotics	6	0.27272727	0.80804941
+guide	started	6	0.27272727	2.85251123
+guide	teens	6	0.27272727	3.65101893
+guidelines	republishing	6	0.27272727	7.52221994
+health	medicine	10	0.45454545	7.01139431
+help	need	6	0.27272727	4.98324607
+help	spreading	6	0.27272727	4.98324607
+help	word	7	0.31818182	4.70453266
+help spreading	need	6	0.27272727	5.44277840
+help spreading	word	6	0.27272727	5.00991431
+here	robotics	6	0.27272727	2.88749095
+high	high rewards	10	0.45454545	2.32096428
+high	high risks	10	0.45454545	2.72642939
+high	rewards	10	0.45454545	2.12029359
+high	risks	10	0.45454545	2.43874732
+high	risks high	10	0.45454545	2.57227871
+high	risks high rewards	10	0.45454545	2.72642939
+high	robotics	11	0.50000000	0.48959568
+high	robotics high	10	0.45454545	2.57227871
+high	robotics high risks	10	0.45454545	3.13189450
+high rewards	high risks	10	0.45454545	3.02241027
+high rewards	risks	10	0.45454545	2.73472819
+high rewards	robotics	10	0.45454545	0.69026637
+high rewards	robotics high	10	0.45454545	2.86825959
+high rewards	robotics high risks	10	0.45454545	3.42787538
+high risks	rewards	10	0.45454545	2.82173957
+high risks	robotics	10	0.45454545	1.09573148
+high risks high	rewards	10	0.45454545	3.22720468
+high risks high	robotics	10	0.45454545	1.50119659
+history	lines	6	0.27272727	4.30334411
+holiday	videos	5	0.22727273	7.70454149
+horizon	magazine	5	0.22727273	7.70454149
+human	robot	13	0.59090909	2.52146233
+human	robotics	5	0.22727273	0.94158080
+human	seminar	6	0.27272727	3.56140677
+humans	robots	6	0.27272727	4.38672572
+ieee	robotics	5	0.22727273	2.88749095
+impactful	learn	6	0.27272727	3.02984525
+impactful	like	6	0.27272727	3.06015060
+impactful	robot	6	0.27272727	1.43241949
+impactful	stories	6	0.27272727	3.24555382
+impactful	stories about	6	0.27272727	3.49686825
+impactful	system	6	0.27272727	2.68066097
+impactful	tell	6	0.27272727	3.14019330
+impactful stories	learn	6	0.27272727	3.31752732
+impactful stories	like	6	0.27272727	3.34783267
+impactful stories	robot	6	0.27272727	1.72010156
+impactful stories	system	6	0.27272727	2.96834305
+impactful stories	tell	6	0.27272727	3.42787538
+impactful stories about	learn	6	0.27272727	3.49984887
+impactful stories about	like	6	0.27272727	3.53015422
+impactful stories about	robot	6	0.27272727	1.90242312
+impactful stories about	system	6	0.27272727	3.15066460
+impactful stories about	tell	6	0.27272727	3.61019693
+increase	join	6	0.27272727	3.24555382
+increase	page	6	0.27272727	3.37908521
+increase	robohub	6	0.27272727	1.44000103
+increase	robohub crowdfunding	6	0.27272727	3.71555745
+increase	robohub crowdfunding page	6	0.27272727	3.93870100
+increase	visibility	6	0.27272727	3.12777078
+industry	robotics	5	0.22727273	2.88749095
+innovation	research	12	0.54545455	6.82907276
+intelligence	understanding	7	0.31818182	4.66958851
+intelligent	systems	5	0.22727273	7.70454149
+interest	robotics	5	0.22727273	2.88749095
+international	robotics	6	0.27272727	2.88749095
+intro	operating	6	0.27272727	4.07223239
+intro	operating system	6	0.27272727	4.37233698
+intro	robot	6	0.27272727	1.56595088
+intro	robot operating	6	0.27272727	4.37233698
+intro	robot operating system	6	0.27272727	4.80311990
+intro	ros	6	0.27272727	3.49686825
+intro	system	6	0.27272727	2.81419237
+investing	robotics	10	0.45454545	0.94158080
+jobs	question	10	0.45454545	3.11957402
+jobs	robohub	10	0.45454545	1.69131546
+jobs	robohub focus	10	0.45454545	2.98604262
+jobs	robohub focus dealing	10	0.45454545	3.96687188
+jobs question	robohub	10	0.45454545	1.84546614
+jobs question	robohub focus	10	0.45454545	3.14019330
+jobs question	robohub focus dealing	10	0.45454545	4.12102256
+join	page	6	0.27272727	3.49686825
+join	robohub	6	0.27272727	1.55778406
+join	robohub crowdfunding	6	0.27272727	3.83334048
+join	robohub crowdfunding page	6	0.27272727	4.05648403
+join	visibility	6	0.27272727	3.24555382
+jump	walk	6	0.27272727	3.96687188
+jump	walk across	6	0.27272727	4.19001543
+latest	podcast	6	0.27272727	2.28047292
+latest	podcast claire	6	0.27272727	2.68593803
+latest	podcast claire chatted	6	0.27272727	2.80372107
+latest	posts	6	0.27272727	3.96687188
+latest	robot	6	0.27272727	0.87280370
+latest	robot talk	6	0.27272727	2.47022946
+latest	robot talk podcast	6	0.27272727	2.74309644
+latest	talk	6	0.27272727	2.33111666
+latest	talk podcast	6	0.27272727	2.56404821
+latest	talk podcast claire	6	0.27272727	2.93725246
+latest episode	podcast	6	0.27272727	2.43462360
+latest episode	podcast claire	6	0.27272727	2.84008871
+latest episode	podcast claire chatted	6	0.27272727	2.95787175
+latest episode	robot	6	0.27272727	1.02695438
+latest episode	robot talk	6	0.27272727	2.62438014
+latest episode	robot talk podcast	6	0.27272727	2.89724712
+latest episode	talk	6	0.27272727	2.48526734
+latest episode	talk podcast	6	0.27272727	2.71819889
+latest episode	talk podcast claire	6	0.27272727	3.09140314
+law	politics	10	0.45454545	5.21963484
+law	society	10	0.45454545	5.21963484
+law society	politics	10	0.45454545	5.91278203
+learn	like	6	0.27272727	2.72665899
+learn	robot	6	0.27272727	1.09892788
+learn	stories	6	0.27272727	2.91206221
+learn	stories about	6	0.27272727	3.16337664
+learn	tell	6	0.27272727	2.80670169
+learn	tell impactful	6	0.27272727	3.16337664
+learn	tell impactful stories	6	0.27272727	3.49984887
+learning	robot	9	0.40909091	1.73879370
+learning	robots	9	0.40909091	2.61365839
+learning	seminar	6	0.27272727	3.14646292
+learning	university	5	0.22727273	2.29916506
+like	robot	5	0.22727273	0.94691167
+like	stories	6	0.27272727	2.94236756
+like	stories about	6	0.27272727	3.19368199
+like	tell	6	0.27272727	2.83700704
+like	tell impactful	6	0.27272727	3.19368199
+like	tell impactful stories	6	0.27272727	3.53015422
+list	mailing	21	0.95454545	3.78455032
+list	robohub	21	0.95454545	2.25093124
+list	robohub mailing	21	0.95454545	4.19001543
+list	subscribe	21	0.95454545	3.04488312
+lucy	smith	6	0.27272727	6.13592558
+mailing	robohub	21	0.95454545	2.53861332
+mailing	subscribe	21	0.95454545	3.33256520
+mailing list	robohub	21	0.95454545	2.94407842
+mailing list	subscribe	21	0.95454545	3.73803030
+making	robots	5	0.22727273	4.38672572
+mapping	surveillance	10	0.45454545	7.01139431
+mit	news	10	0.45454545	7.01139431
+multi	robot	5	0.22727273	2.28808560
+multi	seminar	6	0.27272727	4.28354149
+nao	next	6	0.27272727	2.21395224
+nao	next gen	6	0.27272727	3.09140314
+nao	next gen now	6	0.27272727	3.42787538
+nao	now	6	0.27272727	2.73472819
+nao	now available	6	0.27272727	2.84008871
+nao	wider	6	0.27272727	2.47236393
+nao	wider audience	6	0.27272727	2.55240664
+nao next	now	6	0.27272727	3.02241027
+nao next	now available	6	0.27272727	3.12777078
+nao next	wider	6	0.27272727	2.76004600
+nao next	wider audience	6	0.27272727	2.84008871
+nao next gen	now	6	0.27272727	3.42787538
+nao next gen	now available	6	0.27272727	3.53323589
+nao next gen	wider	6	0.27272727	3.16551111
+nao next gen	wider audience	6	0.27272727	3.24555382
+need	spreading	6	0.27272727	4.74963122
+need	word	6	0.27272727	4.31676713
+need help	spreading	6	0.27272727	5.44277840
+need help	word	6	0.27272727	5.00991431
+need help spreading	word	6	0.27272727	5.70306149
+new	robot	6	0.27272727	2.30788823
+new	robotics	6	0.27272727	1.68351814
+new	robots	8	0.36363636	3.47043499
+newsletter	robohub	5	0.22727273	2.94407842
+newsletter	subscribe	5	0.22727273	3.73803030
+next	now	6	0.27272727	2.39627380
+next	now available	6	0.27272727	2.50163431
+next	robotics	8	0.36363636	0.35181197
+next	science	6	0.27272727	2.90709942
+next	science communicators	6	0.27272727	3.08942098
+next	training	6	0.27272727	2.75294874
+next	wider	6	0.27272727	2.13390953
+next	wider audience	6	0.27272727	2.21395224
+next gen	now	6	0.27272727	3.27372470
+next gen	now available	6	0.27272727	3.37908521
+next gen	wider	6	0.27272727	3.01136043
+next gen	wider audience	6	0.27272727	3.09140314
+next gen now	wider	6	0.27272727	3.34783267
+next gen now	wider audience	6	0.27272727	3.42787538
+next generation	robotics	6	0.27272727	1.27805304
+next generation	science	6	0.27272727	4.12102256
+next generation	science communicators	6	0.27272727	4.30334411
+next generation	training	6	0.27272727	3.96687188
+now	wider	6	0.27272727	2.65468549
+now	wider audience	6	0.27272727	2.73472819
+now available	wider	6	0.27272727	2.76004600
+now available	wider audience	6	0.27272727	2.84008871
+open	robotics	6	0.27272727	1.12390236
+open	robotics foundation	5	0.22727273	4.66001906
+open	source	9	0.40909091	4.73698010
+open	source robotics	5	0.22727273	5.06548416
+open	source robotics foundation	5	0.22727273	5.75863135
+open source	robotics	6	0.27272727	1.90666170
+open source	robotics foundation	5	0.22727273	5.44277840
+operating	robot	7	0.31818182	2.16193431
+operating	ros	7	0.31818182	4.09285168
+operating	system	7	0.31818182	3.41017580
+operating system	robot	7	0.31818182	2.46203891
+operating system	ros	7	0.31818182	4.39295627
+org	robohub	12	0.54545455	3.63722560
+other	similar	6	0.27272727	4.74963122
+other	similar topics	6	0.27272727	5.03731329
+other	topics	6	0.27272727	4.74963122
+other articles	similar	6	0.27272727	5.03731329
+other articles	similar topics	6	0.27272727	5.32499536
+other articles	topics	6	0.27272727	5.03731329
+page	robohub	6	0.27272727	1.69131546
+page	robohub crowdfunding	6	0.27272727	3.96687188
+page	visibility	6	0.27272727	3.37908521
+people	robot	6	0.27272727	3.51186103
+planning	robot	6	0.27272727	2.12556667
+planning	robot startup	6	0.27272727	5.44277840
+planning	startup	6	0.27272727	5.03731329
+podcast	robot	10	0.45454545	1.41999697
+podcast	robot talk	10	0.45454545	3.01742273
+podcast	talk	10	0.45454545	2.87830992
+podcast	university	6	0.27272727	2.05732937
+podcast claire	robot	6	0.27272727	1.31463645
+podcast claire	robot talk	6	0.27272727	2.91206221
+podcast claire	talk	6	0.27272727	2.77294941
+podcast claire	university	6	0.27272727	2.46279448
+podcast claire chatted	robot	6	0.27272727	1.43241949
+podcast claire chatted	robot talk	6	0.27272727	3.02984525
+podcast claire chatted	talk	6	0.27272727	2.89073244
+podcast claire chatted	university	6	0.27272727	2.58057751
+policy	privacy	10	0.45454545	7.01139431
+politics	society	10	0.45454545	4.81416974
+politics law	society	10	0.45454545	5.91278203
+posts	related	9	0.40909091	6.60592921
+progress	quick	6	0.27272727	3.34271757
+progress	quick guide	6	0.27272727	3.47624896
+progress	robotics	7	0.31818182	0.94158080
+progress	started	6	0.27272727	2.83189194
+progress	teens	6	0.27272727	3.63039964
+question	robohub	10	0.45454545	1.69131546
+question	robohub focus	10	0.45454545	2.98604262
+question	robohub focus dealing	10	0.45454545	3.96687188
+quick	robotics	6	0.27272727	0.80804941
+quick	started	6	0.27272727	2.85251123
+quick	teens	6	0.27272727	3.65101893
+quick guide	robotics	6	0.27272727	0.94158080
+quick guide	started	6	0.27272727	2.98604262
+quick guide	teens	6	0.27272727	3.78455032
+regulating	robotics	11	0.50000000	2.88749095
+rescue	robots	5	0.22727273	4.38672572
+rewards	risks	10	0.45454545	2.53405750
+rewards	risks high	10	0.45454545	2.66758889
+rewards	robotics	10	0.45454545	0.48959568
+rewards	robotics high	10	0.45454545	2.66758889
+rewards	robotics high risks	10	0.45454545	3.22720468
+risks	robotics	10	0.45454545	0.80804941
+risks	robotics high	10	0.45454545	2.98604262
+risks high	robotics	10	0.45454545	0.94158080
+risks high	robotics high	10	0.45454545	3.11957402
+risks high rewards	robotics	10	0.45454545	1.09573148
+risks high rewards	robotics high	10	0.45454545	3.27372470
+robocars	templeton	5	0.22727273	4.93195277
+robocars com	templeton	5	0.22727273	5.21963484
+robohub	robotics	11	0.50000000	0.00000000
+robohub	series	10	0.45454545	2.53861332
+robohub	subscribe	22	1.00000000	1.84546614
+robohub	supported	6	0.27272727	3.63722560
+robohub	visibility	6	0.27272727	1.44000103
+robohub crowdfunding	visibility	6	0.27272727	3.71555745
+robohub crowdfunding page	visibility	6	0.27272727	3.93870100
+robohub focus	series	10	0.45454545	3.83334048
+robohub mailing	subscribe	21	0.95454545	3.73803030
+robohub mailing list	subscribe	21	0.95454545	4.43117748
+robot	robots	9	0.40909091	0.78183192
+robot	ros	7	0.31818182	1.58657017
+robot	seminar	6	0.27272727	1.31463645
+robot	startup	6	0.27272727	2.41324874
+robot	stories	6	0.27272727	1.31463645
+robot	stories about	6	0.27272727	1.56595088
+robot	system	14	0.63636364	1.59704147
+robot	talk	10	0.45454545	1.47064070
+robot	talk episode	9	0.40909091	3.51186103
+robot	talk podcast	10	0.45454545	1.70357226
+robot	talk podcast claire	6	0.27272727	1.56595088
+robot	tell	6	0.27272727	1.20927594
+robot	tell impactful	6	0.27272727	1.56595088
+robot	tell impactful stories	6	0.27272727	1.90242312
+robot	trust	5	0.22727273	3.51186103
+robot	university	5	0.22727273	0.46733859
+robot operating	ros	7	0.31818182	4.39295627
+robot operating	system	7	0.31818182	3.71028039
+robot operating system	ros	7	0.31818182	4.82373919
+robot talk podcast	university	6	0.27272727	2.51995289
+robotic	robotics	11	0.50000000	1.09573148
+robotic cornucopia	robotics	10	0.45454545	1.78887866
+robotic cornucopia agricultural	robotics	10	0.45454545	2.88749095
+robotics	science	6	0.27272727	1.09573148
+robotics	science communicators	6	0.27272727	1.27805304
+robotics	seminar	6	0.27272727	0.69026637
+robotics	silicon	6	0.27272727	1.78887866
+robotics	silicon valley	6	0.27272727	2.88749095
+robotics	socially	5	0.22727273	2.88749095
+robotics	soft	13	0.59090909	2.31694609
+robotics	source	6	0.27272727	1.46037459
+robotics	standardizing	10	0.45454545	2.88749095
+robotics	started	10	0.45454545	0.80804941
+robotics	stories	5	0.22727273	0.50794482
+robotics	teens	6	0.27272727	1.09573148
+robotics	training	6	0.27272727	0.94158080
+robotics	university	5	0.22727273	0.00000000
+robotics	valley	6	0.27272727	2.19434377
+robotics	women	8	0.36363636	2.88749095
+robotics	world	5	0.22727273	2.19434377
+robotics cmu	seminar	6	0.27272727	5.32499536
+robotics focus	started	10	0.45454545	3.54565841
+robotics foundation	source	5	0.22727273	4.99649129
+robots	smart	5	0.22727273	4.38672572
+robots	time	5	0.22727273	4.38672572
+robots	university	5	0.22727273	1.34220328
+robots	warfare	10	0.45454545	3.64478838
+robots	work	6	0.27272727	2.30728418
+ros	system	7	0.31818182	2.83481165
+science	training	6	0.27272727	3.78455032
+science communicators	training	6	0.27272727	3.96687188
+self	work	7	0.31818182	3.60449891
+self driving	work	7	0.31818182	4.34416611
+self driving cars	work	7	0.31818182	5.44277840
+silicon	valley	6	0.27272727	5.73046047
+silicon	valley robotics	6	0.27272727	6.42360765
+similar	topics	6	0.27272727	4.74963122
+spreading	word	6	0.27272727	4.31676713
+stories	system	6	0.27272727	2.56287794
+stories	tell	6	0.27272727	3.02241027
+stories	tell impactful	6	0.27272727	3.37908521
+stories about	system	6	0.27272727	2.81419237
+stories about	tell	6	0.27272727	3.27372470
+stories about	tell impactful	6	0.27272727	3.63039964
+system	tell	6	0.27272727	2.45751742
+system	tell impactful	6	0.27272727	2.81419237
+system	tell impactful stories	6	0.27272727	3.15066460
+talk podcast	university	6	0.27272727	2.34090466
+talk podcast claire	university	6	0.27272727	2.71410891

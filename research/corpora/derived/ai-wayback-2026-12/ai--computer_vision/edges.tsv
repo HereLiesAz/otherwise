@@ -1,0 +1,1231 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+59pm	due	6	0.28571429	6.19508180
+59pm	pst	5	0.23809524	7.23653567
+59pm pst	due	5	0.23809524	6.80121760
+adagrad	rmsprop	6	0.28571429	7.84267147
+adversarial	generative	5	0.23809524	6.23323356
+adversarial	networks	5	0.23809524	3.40789427
+adversarial networks	generative	5	0.23809524	6.92638074
+after	data	5	0.23809524	3.99964134
+after	start	5	0.23809524	6.23323356
+all	code	8	0.38095238	0.89089931
+all	colab	6	0.28571429	0.50313378
+all	colab notebooks	6	0.28571429	0.98270686
+all	colab notebooks except	6	0.28571429	1.53275320
+all	collect	6	0.28571429	1.02192757
+all	collect submission	6	0.28571429	1.06274957
+all	collect submission ipynb	6	0.28571429	1.14976094
+all	completed	6	0.28571429	0.87350757
+all	convert	6	0.28571429	1.75589675
+all	except	6	0.28571429	1.19628096
+all	except collect	6	0.28571429	1.35043164
+all	except collect submission	6	0.28571429	1.46821468
+all	file	6	0.28571429	0.78553879
+all	filled	6	0.28571429	1.84290813
+all	filled out	6	0.28571429	1.93821830
+all	into	9	0.42857143	2.06858012
+all	ipynb	6	0.28571429	0.57297735
+all	ipynb proceed	6	0.28571429	1.24507112
+all	necessary	6	0.28571429	1.84290813
+all	necessary code	6	0.28571429	1.93821830
+all	notebooks	6	0.28571429	0.10830707
+all	notebooks except	6	0.28571429	1.35043164
+all	notebooks except collect	6	0.28571429	1.53275320
+all	notebooks into	6	0.28571429	2.04357882
+all	once	8	0.38095238	1.27681982
+all	out	7	0.33333333	1.96720584
+all	pdf	6	0.28571429	1.07673581
+all	pdf file	6	0.28571429	1.93821830
+all	proceed	6	0.28571429	1.10530918
+all	single	8	0.38095238	1.90140433
+all	single pdf	6	0.28571429	1.93821830
+all	single pdf file	6	0.28571429	2.04357882
+all	submission	6	0.28571429	0.65266551
+all	submission ipynb	6	0.28571429	1.02192757
+all	submission ipynb proceed	6	0.28571429	1.35043164
+all colab	collect	6	0.28571429	1.79058231
+all colab	collect submission	6	0.28571429	1.83140430
+all colab	collect submission ipynb	6	0.28571429	1.91841568
+all colab	completed	6	0.28571429	1.64216230
+all colab	except	6	0.28571429	1.96493569
+all colab	except collect	6	0.28571429	2.11908637
+all colab	except collect submission	6	0.28571429	2.23686941
+all colab	ipynb	6	0.28571429	1.34163209
+all colab	ipynb proceed	6	0.28571429	2.01372586
+all colab	notebooks	6	0.28571429	0.87696180
+all colab	notebooks except	6	0.28571429	2.11908637
+all colab	notebooks except collect	6	0.28571429	2.30140793
+all colab	once	6	0.28571429	1.75779248
+all colab	proceed	6	0.28571429	1.87396391
+all colab	submission	6	0.28571429	1.42132025
+all colab	submission ipynb	6	0.28571429	1.79058231
+all colab	submission ipynb proceed	6	0.28571429	2.11908637
+all colab notebooks	collect	6	0.28571429	1.91574545
+all colab notebooks	collect submission	6	0.28571429	1.95656744
+all colab notebooks	collect submission ipynb	6	0.28571429	2.04357882
+all colab notebooks	completed	6	0.28571429	1.76732544
+all colab notebooks	except	6	0.28571429	2.09009884
+all colab notebooks	except collect	6	0.28571429	2.24424952
+all colab notebooks	except collect submission	6	0.28571429	2.36203255
+all colab notebooks	ipynb	6	0.28571429	1.46679523
+all colab notebooks	ipynb proceed	6	0.28571429	2.13888900
+all colab notebooks	once	6	0.28571429	1.88295563
+all colab notebooks	proceed	6	0.28571429	1.99912706
+all colab notebooks	submission	6	0.28571429	1.54648339
+all colab notebooks	submission instructions	6	0.28571429	2.24424952
+all colab notebooks	submission ipynb	6	0.28571429	1.91574545
+all colab notebooks	submission ipynb proceed	6	0.28571429	2.24424952
+all notebooks	code	6	0.28571429	1.43249659
+all notebooks	completed	6	0.28571429	1.70278692
+all notebooks	convert	6	0.28571429	2.58517610
+all notebooks	file	6	0.28571429	1.61481815
+all notebooks	filled	6	0.28571429	2.67218748
+all notebooks	filled out	6	0.28571429	2.76749766
+all notebooks	into	6	0.28571429	2.49239437
+all notebooks	necessary	6	0.28571429	2.67218748
+all notebooks	necessary code	6	0.28571429	2.76749766
+all notebooks	once	6	0.28571429	1.81841711
+all notebooks	out	6	0.28571429	2.64233452
+all notebooks	pdf	6	0.28571429	1.90601516
+all notebooks	pdf file	6	0.28571429	2.76749766
+all notebooks	single	6	0.28571429	2.44300161
+all notebooks	single pdf	6	0.28571429	2.76749766
+all notebooks	single pdf file	6	0.28571429	2.87285818
+all notebooks into	convert	6	0.28571429	3.41185468
+all notebooks into	file	6	0.28571429	2.44149672
+all notebooks into	pdf	6	0.28571429	2.73269374
+all notebooks into	pdf file	6	0.28571429	3.59417623
+all notebooks into	single	6	0.28571429	3.26968019
+all notebooks into	single pdf	6	0.28571429	3.59417623
+all notebooks into	single pdf file	6	0.28571429	3.69953675
+analytic	gradient	5	0.23809524	4.24535921
+analytic	numerical	5	0.23809524	6.23323356
+analytic	numerical gradient	5	0.23809524	6.92638074
+any	see	5	0.23809524	5.30369760
+apply	implement	6	0.28571429	4.78631458
+apply	layer	5	0.23809524	4.20596289
+apply	neural	6	0.28571429	3.19934952
+approach	classification	7	0.33333333	3.24586954
+approach	data	7	0.33333333	2.74687837
+approach	data driven	7	0.33333333	4.13317273
+approach	driven	7	0.33333333	3.95085118
+approach	image	7	0.33333333	2.95232235
+approach	image classification	7	0.33333333	3.34471537
+approach	train	7	0.33333333	2.76853987
+architecture	networks	8	0.38095238	2.81318717
+architecture	neural	8	0.38095238	2.95294911
+architecture	neural networks	8	0.38095238	3.66444543
+architecture	understand	5	0.23809524	3.86923984
+architectures	networks	6	0.28571429	3.49490565
+architectures	neural networks	5	0.23809524	4.16384236
+assignment	away	8	0.38095238	2.87677207
+assignment	before	6	0.28571429	2.54560489
+assignment	colab	6	0.28571429	0.86632340
+assignment	convolutional	6	0.28571429	1.56743875
+assignment	disconnects	6	0.28571429	3.21769866
+assignment	due	6	0.28571429	3.56253915
+assignment	follows	8	0.38095238	3.91084584
+assignment	goals	10	0.47619048	4.01620636
+assignment	image	7	0.33333333	1.81370472
+assignment	image classification	7	0.33333333	2.20609775
+assignment	locally	6	0.28571429	2.65808287
+assignment	networks	6	0.28571429	0.86236300
+assignment	neural	5	0.23809524	0.81980339
+assignment	practice	8	0.38095238	3.42533803
+assignment	progress	6	0.28571429	2.44450877
+assignment	softmax	7	0.33333333	3.50538073
+assignment	step	6	0.28571429	1.84187560
+assignment	step away	6	0.28571429	2.81223355
+assignment	submitting	6	0.28571429	2.22136522
+assignment	svm	7	0.33333333	2.96638423
+assignment	svm softmax	7	0.33333333	4.60399302
+assignment	tutorial	7	0.33333333	3.37184934
+assignment	two	6	0.28571429	2.84040443
+away	colab	6	0.28571429	2.09009884
+away	disconnects	6	0.28571429	4.44147409
+away	don	6	0.28571429	3.37103268
+away	lose	6	0.28571429	3.50865406
+away	progress	6	0.28571429	3.66828421
+away	step	7	0.33333333	3.21980171
+babysitting	learning	5	0.23809524	3.72363430
+babysitting	learning process	5	0.23809524	6.92638074
+babysitting	process	5	0.23809524	5.54008638
+backpropagation	code	5	0.23809524	3.41662795
+backpropagation	practice	6	0.28571429	5.77019860
+batch	fully	6	0.28571429	4.16426332
+batch	fully connected	6	0.28571429	4.44611447
+batch	loss	5	0.23809524	4.76689649
+batch	normalization	8	0.38095238	4.88407875
+batch normalization	connected	6	0.28571429	4.72915617
+batch normalization	fully	6	0.28571429	4.49276739
+batch normalization	fully connected	6	0.28571429	4.77461854
+before	gradescope	6	0.28571429	3.16932356
+before	locally	6	0.28571429	3.83837319
+before	pdf	6	0.28571429	2.62021575
+before	pdf locally	6	0.28571429	4.17484543
+before	submitting	6	0.28571429	3.40165554
+before	watch	5	0.23809524	4.39798898
+before	zip	6	0.28571429	2.52618680
+before submitting	gradescope	6	0.28571429	3.61827378
+before submitting	locally	6	0.28571429	4.28732341
+before submitting	pdf	6	0.28571429	3.06916597
+before submitting	pdf locally	6	0.28571429	4.62379565
+before submitting	zip	6	0.28571429	2.97513702
+below	instructions	5	0.23809524	3.90108967
+below	tutorial	5	0.23809524	5.35776483
+below	work	5	0.23809524	5.27772212
+between	differences	7	0.33333333	7.14952429
+between	understand	5	0.23809524	4.75162902
+called	code	6	0.28571429	2.53110888
+called	file	8	0.38095238	3.00111251
+called	ipynb	6	0.28571429	2.50086900
+called	zip	6	0.28571429	2.91059850
+called	zip file	6	0.28571429	3.93510282
+captioning	image	6	0.28571429	4.29209669
+captioning	rnns	5	0.23809524	6.13792338
+cell	notebooks	7	0.33333333	1.91841568
+cell	outputs	7	0.33333333	4.10500186
+cell	run	7	0.33333333	3.16984264
+cell	submitted	7	0.33333333	3.25770400
+cell	submitted notebooks	7	0.33333333	3.33181197
+cell	visible	7	0.33333333	4.51046696
+cell outputs	notebooks	7	0.33333333	2.10073723
+cell outputs	run	7	0.33333333	3.35216420
+cell outputs	submitted	7	0.33333333	3.44002555
+cell outputs	submitted notebooks	7	0.33333333	3.51413353
+cell outputs	visible	7	0.33333333	4.69278852
+cells	colab	6	0.28571429	1.90777728
+cells	collect submission	6	0.28571429	2.46739307
+cells	collect submission ipynb	6	0.28571429	2.55440444
+cells	execute	6	0.28571429	3.08049754
+cells	ipynb	6	0.28571429	1.97762085
+cells	notebook	6	0.28571429	2.30140793
+cells	open collect submission	6	0.28571429	3.85368743
+cells	submission	6	0.28571429	2.05730901
+cells	submission ipynb	6	0.28571429	2.42657107
+checks	gradient	5	0.23809524	4.24535921
+checks	learning	5	0.23809524	3.72363430
+checks	sanity	5	0.23809524	5.82776845
+cifar	dataset	6	0.28571429	6.08865233
+cifar	network	7	0.33333333	4.30586153
+classification	data	7	0.33333333	2.19604741
+classification	data driven	7	0.33333333	3.58234178
+classification	data driven approach	7	0.33333333	3.80548533
+classification	driven	7	0.33333333	3.40002022
+classification	driven approach	7	0.33333333	3.58234178
+classification	image	10	0.47619048	2.75816633
+classification	nearest	7	0.33333333	3.80548533
+classification	nearest neighbor	7	0.33333333	4.09316740
+classification	neighbor	7	0.33333333	3.80548533
+classification	simple	5	0.23809524	5.19177969
+classification	train	7	0.33333333	2.21770891
+classifier	network	6	0.28571429	3.16131215
+classifier	neural	6	0.28571429	2.47721481
+classifier	neural network	6	0.28571429	4.23325619
+classifier	softmax	6	0.28571429	4.82631991
+classifier	svm	6	0.28571429	4.28732341
+classifier	vector	5	0.23809524	4.74408182
+code	colab	6	0.28571429	0.46741570
+code	colab notebooks	6	0.28571429	0.94698878
+code	completed	6	0.28571429	0.83778949
+code	completed all	6	0.28571429	0.98620949
+code	completed all notebooks	6	0.28571429	2.25917517
+code	containing	6	0.28571429	2.00786074
+code	containing colab	6	0.28571429	2.25917517
+code	containing colab notebooks	6	0.28571429	2.41332585
+code	download	6	0.28571429	2.47048426
+code	downloaded	6	0.28571429	1.64013596
+code	downloaded here	6	0.28571429	1.72017867
+code	file	10	0.47619048	1.26064634
+code	filled	6	0.28571429	1.80719004
+code	filled out	6	0.28571429	1.90250022
+code	follow	6	0.28571429	2.53110888
+code	generate	8	0.38095238	2.81879095
+code	get	5	0.23809524	2.63646940
+code	here	8	0.38095238	1.84187560
+code	ipynb	6	0.28571429	0.53725927
+code	ipynb called	6	0.28571429	2.81879095
+code	necessary	6	0.28571429	1.80719004
+code	need	8	0.38095238	3.10647303
+code	notebooks	6	0.28571429	0.07258899
+code	once	5	0.23809524	0.77109811
+code	out	7	0.33333333	1.93148776
+code	practice	6	0.28571429	2.73874825
+code	starter	9	0.42857143	2.02028326
+code	writing	9	0.42857143	4.20508532
+code	zip	10	0.47619048	1.45781440
+code	zip file	10	0.47619048	2.48231872
+code containing	colab	6	0.28571429	2.15909171
+code containing	colab notebooks	6	0.28571429	2.63866479
+code containing	downloaded	6	0.28571429	3.33181197
+code containing	downloaded here	6	0.28571429	3.41185468
+code containing	here	6	0.28571429	3.24586954
+code containing	notebooks	6	0.28571429	1.76426500
+code containing	starter	6	0.28571429	3.30649416
+code containing colab	downloaded	6	0.28571429	3.66828421
+code containing colab	downloaded here	6	0.28571429	3.74832691
+code containing colab	here	6	0.28571429	3.58234178
+code containing colab	notebooks	6	0.28571429	2.10073723
+code containing colab	starter	6	0.28571429	3.64296640
+colab	collect	6	0.28571429	0.88612603
+colab	collect submission	6	0.28571429	0.92694803
+colab	collect submission ipynb	6	0.28571429	1.01395940
+colab	completed	6	0.28571429	0.73770603
+colab	completed all	6	0.28571429	0.88612603
+colab	containing	6	0.28571429	1.90777728
+colab	disconnects	6	0.28571429	2.71870750
+colab	downloaded	6	0.28571429	1.54005250
+colab	downloaded here	6	0.28571429	1.62009521
+colab	except	6	0.28571429	1.06047942
+colab	except collect	6	0.28571429	1.21463010
+colab	except collect submission	6	0.28571429	1.33241313
+colab	execute	6	0.28571429	1.54005250
+colab	here	6	0.28571429	1.45411007
+colab	ipynb	6	0.28571429	0.43717581
+colab	ipynb proceed	6	0.28571429	1.10926958
+colab	notebook	6	0.28571429	0.76096289
+colab	notebook cells	6	0.28571429	1.80241676
+colab	notebooks	6	0.28571429	0.00000000
+colab	notebooks except	6	0.28571429	1.21463010
+colab	notebooks except collect	6	0.28571429	1.39695166
+colab	once	6	0.28571429	0.85333621
+colab	open	6	0.28571429	2.00494103
+colab	open collect	6	0.28571429	2.15909171
+colab	open collect submission	6	0.28571429	2.31324239
+colab	proceed	6	0.28571429	0.96950764
+colab	starter	6	0.28571429	1.51473469
+colab	starter code	6	0.28571429	1.81922388
+colab	starter code containing	6	0.28571429	2.31324239
+colab	step	6	0.28571429	1.34288443
+colab	step away	6	0.28571429	2.31324239
+colab	submission	6	0.28571429	0.51686397
+colab	submission ipynb	6	0.28571429	0.88612603
+colab	submission ipynb proceed	6	0.28571429	1.21463010
+colab	tutorial	7	0.33333333	2.87285818
+colab	watch	5	0.23809524	2.71870750
+colab notebooks	collect	6	0.28571429	1.36569911
+colab notebooks	collect submission	6	0.28571429	1.40652111
+colab notebooks	collect submission ipynb	6	0.28571429	1.49353248
+colab notebooks	completed	6	0.28571429	1.21727911
+colab notebooks	completed all	6	0.28571429	1.36569911
+colab notebooks	containing	6	0.28571429	2.38735036
+colab notebooks	downloaded	6	0.28571429	2.01962558
+colab notebooks	downloaded here	6	0.28571429	2.09966829
+colab notebooks	except	6	0.28571429	1.54005250
+colab notebooks	except collect	6	0.28571429	1.69420318
+colab notebooks	except collect submission	6	0.28571429	1.81198621
+colab notebooks	here	6	0.28571429	1.93368315
+colab notebooks	ipynb	6	0.28571429	0.91674889
+colab notebooks	ipynb proceed	6	0.28571429	1.58884266
+colab notebooks	once	6	0.28571429	1.33290929
+colab notebooks	proceed	6	0.28571429	1.44908072
+colab notebooks	starter	6	0.28571429	1.99430777
+colab notebooks	starter code	6	0.28571429	2.29879696
+colab notebooks	starter code containing	6	0.28571429	2.79281547
+colab notebooks	submission	6	0.28571429	0.99643705
+colab notebooks	submission instructions	6	0.28571429	1.69420318
+colab notebooks	submission ipynb	6	0.28571429	1.36569911
+colab notebooks	submission ipynb proceed	6	0.28571429	1.69420318
+colab notebooks except	collect	6	0.28571429	1.91574545
+colab notebooks except	collect submission	6	0.28571429	1.95656744
+colab notebooks except	collect submission ipynb	6	0.28571429	2.04357882
+colab notebooks except	completed	6	0.28571429	1.76732544
+colab notebooks except	completed all	6	0.28571429	1.91574545
+colab notebooks except	instructions	6	0.28571429	2.29165175
+colab notebooks except	ipynb	6	0.28571429	1.46679523
+colab notebooks except	ipynb proceed	6	0.28571429	2.13888900
+colab notebooks except	once	6	0.28571429	1.88295563
+colab notebooks except	proceed	6	0.28571429	1.99912706
+colab notebooks except	submission	6	0.28571429	1.54648339
+colab notebooks except	submission instructions	6	0.28571429	2.24424952
+colab notebooks except	submission ipynb	6	0.28571429	1.91574545
+colab notebooks except	submission ipynb proceed	6	0.28571429	2.24424952
+collect	completed	6	0.28571429	1.25649982
+collect	completed all	6	0.28571429	1.40491983
+collect	completed all colab	6	0.28571429	1.85120693
+collect	except	6	0.28571429	1.57927321
+collect	execute	6	0.28571429	2.05884629
+collect	instructions	6	0.28571429	1.78082613
+collect	ipynb	6	0.28571429	0.95596961
+collect	ipynb proceed	6	0.28571429	1.62806338
+collect	notebook	6	0.28571429	1.27975668
+collect	notebook cells	6	0.28571429	2.32121056
+collect	notebooks	6	0.28571429	0.49129932
+collect	notebooks except	6	0.28571429	1.73342389
+collect	once	6	0.28571429	1.37213000
+collect	open	6	0.28571429	2.52373482
+collect	proceed	6	0.28571429	1.48830143
+collect	submission	6	0.28571429	1.03565777
+collect	submission instructions	6	0.28571429	1.73342389
+collect	submission ipynb	6	0.28571429	1.40491983
+collect	submission ipynb proceed	6	0.28571429	1.73342389
+collect submission	completed	6	0.28571429	1.29732181
+collect submission	completed all	6	0.28571429	1.44574182
+collect submission	completed all colab	6	0.28571429	1.89202892
+collect submission	except	6	0.28571429	1.62009521
+collect submission	execute	6	0.28571429	2.09966829
+collect submission	instructions	6	0.28571429	1.82164813
+collect submission	ipynb	6	0.28571429	0.99679160
+collect submission	ipynb proceed	6	0.28571429	1.66888537
+collect submission	notebook	6	0.28571429	1.32057868
+collect submission	notebook cells	6	0.28571429	2.36203255
+collect submission	notebooks	6	0.28571429	0.53212132
+collect submission	notebooks except	6	0.28571429	1.77424589
+collect submission	once	6	0.28571429	1.41295200
+collect submission	open	6	0.28571429	2.56455682
+collect submission	proceed	6	0.28571429	1.52912343
+collect submission	submission	6	0.28571429	1.07647976
+collect submission	submission instructions	6	0.28571429	1.77424589
+collect submission ipynb	completed	6	0.28571429	1.38433319
+collect submission ipynb	completed all	6	0.28571429	1.53275320
+collect submission ipynb	completed all colab	6	0.28571429	1.97904030
+collect submission ipynb	except	6	0.28571429	1.70710658
+collect submission ipynb	execute	6	0.28571429	2.18667966
+collect submission ipynb	instructions	6	0.28571429	1.90865950
+collect submission ipynb	notebook	6	0.28571429	1.40759005
+collect submission ipynb	notebook cells	6	0.28571429	2.44904393
+collect submission ipynb	notebooks	6	0.28571429	0.61913269
+collect submission ipynb	notebooks except	6	0.28571429	1.86125726
+collect submission ipynb	once	6	0.28571429	1.49996337
+collect submission ipynb	open	6	0.28571429	2.65156819
+collect submission ipynb	proceed	6	0.28571429	1.61613481
+collect submission ipynb	submission	6	0.28571429	1.16349114
+collect submission ipynb	submission instructions	6	0.28571429	1.86125726
+collectsubmission	script	6	0.28571429	6.68999197
+color	features	5	0.23809524	8.02499303
+commonly	convolutional	5	0.23809524	3.28006090
+commonly	convolutional networks	5	0.23809524	5.40032444
+commonly	networks	6	0.28571429	2.75730671
+commonly	used	7	0.33333333	4.53282387
+commonly used	networks	5	0.23809524	4.10104146
+completed	except	6	0.28571429	1.43085321
+completed	except collect	6	0.28571429	1.58500389
+completed	except collect submission	6	0.28571429	1.70278692
+completed	filled	6	0.28571429	2.07748037
+completed	filled out	6	0.28571429	2.17279055
+completed	ipynb	6	0.28571429	0.80754960
+completed	ipynb proceed	6	0.28571429	1.47964337
+completed	necessary	6	0.28571429	2.07748037
+completed	necessary code	6	0.28571429	2.17279055
+completed	notebooks	6	0.28571429	0.34287932
+completed	notebooks except	6	0.28571429	1.58500389
+completed	notebooks except collect	6	0.28571429	1.76732544
+completed	once	6	0.28571429	1.22371000
+completed	out	6	0.28571429	2.04762741
+completed	proceed	6	0.28571429	1.33988143
+completed	submission	6	0.28571429	0.88723776
+completed	submission ipynb	6	0.28571429	1.25649982
+completed	submission ipynb proceed	6	0.28571429	1.58500389
+completed all	except	6	0.28571429	1.57927321
+completed all	except collect	6	0.28571429	1.73342389
+completed all	except collect submission	6	0.28571429	1.85120693
+completed all	filled	6	0.28571429	2.22590038
+completed all	filled out	6	0.28571429	2.32121056
+completed all	ipynb	6	0.28571429	0.95596961
+completed all	ipynb proceed	6	0.28571429	1.62806338
+completed all	necessary	6	0.28571429	2.22590038
+completed all	necessary code	6	0.28571429	2.32121056
+completed all	notebooks	6	0.28571429	0.49129932
+completed all	notebooks except	6	0.28571429	1.73342389
+completed all	notebooks except collect	6	0.28571429	1.91574545
+completed all	once	6	0.28571429	1.37213000
+completed all	out	6	0.28571429	2.19604741
+completed all	proceed	6	0.28571429	1.48830143
+completed all	submission	6	0.28571429	1.03565777
+completed all	submission ipynb	6	0.28571429	1.40491983
+completed all	submission ipynb proceed	6	0.28571429	1.73342389
+completed all colab	except	6	0.28571429	2.02556032
+completed all colab	except collect	6	0.28571429	2.17971099
+completed all colab	except collect submission	6	0.28571429	2.29749403
+completed all colab	ipynb	6	0.28571429	1.40225671
+completed all colab	ipynb proceed	6	0.28571429	2.07435048
+completed all colab	notebooks	6	0.28571429	0.93758642
+completed all colab	notebooks except	6	0.28571429	2.17971099
+completed all colab	notebooks except collect	6	0.28571429	2.36203255
+completed all colab	once	6	0.28571429	1.81841711
+completed all colab	proceed	6	0.28571429	1.93458854
+completed all colab	submission	6	0.28571429	1.48194487
+completed all colab	submission ipynb	6	0.28571429	1.85120693
+completed all colab	submission ipynb proceed	6	0.28571429	2.17971099
+completed all notebooks	filled	6	0.28571429	3.49886605
+completed all notebooks	filled out	6	0.28571429	3.59417623
+completed all notebooks	necessary	6	0.28571429	3.49886605
+completed all notebooks	necessary code	6	0.28571429	3.59417623
+completed all notebooks	once	6	0.28571429	2.64509568
+completed all notebooks	out	6	0.28571429	3.46901309
+compute	gradients	5	0.23809524	7.33184585
+computer	vision	5	0.23809524	8.02499303
+connected	fully	8	0.38095238	3.86415873
+connected	network	6	0.28571429	2.90999772
+connected	networks	5	0.23809524	1.90381688
+connected	neural	7	0.33333333	2.38005106
+connected	neural network	5	0.23809524	3.79962021
+connected	normalization	8	0.38095238	4.29629208
+connected neural	fully	6	0.28571429	4.98524387
+connected neural	network	5	0.23809524	4.13644338
+connected neural network	fully	5	0.23809524	5.59137968
+containing	downloaded	6	0.28571429	3.08049754
+containing	downloaded here	6	0.28571429	3.16054025
+containing	here	6	0.28571429	2.99455511
+containing	notebooks	6	0.28571429	1.51295057
+containing	starter	6	0.28571429	3.05517973
+containing	starter code	6	0.28571429	3.35966892
+containing colab	downloaded	6	0.28571429	3.33181197
+containing colab	downloaded here	6	0.28571429	3.41185468
+containing colab	here	6	0.28571429	3.24586954
+containing colab	notebooks	6	0.28571429	1.76426500
+containing colab	starter	6	0.28571429	3.30649416
+containing colab	starter code	6	0.28571429	3.61098335
+containing colab notebooks	downloaded	6	0.28571429	3.48596265
+containing colab notebooks	downloaded here	6	0.28571429	3.56600536
+containing colab notebooks	here	6	0.28571429	3.40002022
+containing colab notebooks	starter	6	0.28571429	3.46064484
+containing colab notebooks	starter code	6	0.28571429	3.76513403
+contents	table	5	0.23809524	8.02499303
+convert	file	6	0.28571429	1.90250022
+convert	into	6	0.28571429	2.78007644
+convert	notebooks	6	0.28571429	1.22526850
+convert	notebooks into	6	0.28571429	3.16054025
+convert	pdf	6	0.28571429	2.19369724
+convert	pdf file	6	0.28571429	3.05517973
+convert	single	6	0.28571429	2.73068369
+convert	single pdf	6	0.28571429	3.05517973
+convert	single pdf file	6	0.28571429	3.16054025
+convert all	file	6	0.28571429	2.19018229
+convert all	into	6	0.28571429	3.06775851
+convert all	notebooks	6	0.28571429	1.51295057
+convert all	notebooks into	6	0.28571429	3.44822232
+convert all	pdf	6	0.28571429	2.48137931
+convert all	pdf file	6	0.28571429	3.34286180
+convert all	single	6	0.28571429	3.01836576
+convert all	single pdf	6	0.28571429	3.34286180
+convert all	single pdf file	6	0.28571429	3.44822232
+convert all notebooks	file	6	0.28571429	2.44149672
+convert all notebooks	into	6	0.28571429	3.31907294
+convert all notebooks	pdf	6	0.28571429	2.73269374
+convert all notebooks	pdf file	6	0.28571429	3.59417623
+convert all notebooks	single	6	0.28571429	3.26968019
+convert all notebooks	single pdf	6	0.28571429	3.59417623
+convert all notebooks	single pdf file	6	0.28571429	3.69953675
+convolutional	cs231n	9	0.42857143	2.54899449
+convolutional	layers	8	0.38095238	3.38905119
+convolutional	learning	5	0.23809524	1.60337076
+convolutional	network	8	0.38095238	2.17602855
+convolutional	networks	14	0.66666667	1.91178505
+convolutional	neural	13	0.61904762	1.97743902
+convolutional	neural networks	13	0.61904762	2.68893534
+convolutional	recognition	9	0.42857143	2.49248228
+convolutional	several	5	0.23809524	3.70750492
+convolutional	understand	5	0.23809524	2.40822193
+convolutional	used	7	0.33333333	2.84000435
+convolutional	visual	9	0.42857143	2.49248228
+convolutional	visual recognition	9	0.42857143	2.60889263
+convolutional networks	several	5	0.23809524	5.82776845
+convolutional networks	used	5	0.23809524	4.62379565
+convolutional neural	cs231n	9	0.42857143	3.14320172
+convolutional neural	learning	5	0.23809524	2.19757800
+convolutional neural	networks	13	0.61904762	2.43188431
+convolutional neural	neural	5	0.23809524	1.61613481
+convolutional neural	neural networks	5	0.23809524	2.32763112
+convolutional neural	recognition	9	0.42857143	3.08668951
+convolutional neural	understand	5	0.23809524	3.00242917
+convolutional neural	visual	9	0.42857143	3.08668951
+convolutional neural	visual recognition	9	0.42857143	3.20309986
+convolutional neural networks	cs231n	9	0.42857143	3.35195653
+convolutional neural networks	learning	5	0.23809524	2.40633281
+convolutional neural networks	networks	5	0.23809524	1.68512768
+convolutional neural networks	neural	5	0.23809524	1.82488962
+convolutional neural networks	neural networks	5	0.23809524	2.53638594
+convolutional neural networks	recognition	9	0.42857143	3.29544432
+convolutional neural networks	visual	9	0.42857143	3.29544432
+convolutional neural networks	visual recognition	9	0.42857143	3.41185468
+cross	loss	5	0.23809524	5.68318723
+cross	validation	5	0.23809524	5.54008638
+cs231n	datasets	5	0.23809524	5.18008365
+cs231n	networks	9	0.42857143	1.84391874
+cs231n	neural	9	0.42857143	1.98368068
+cs231n	neural networks	9	0.42857143	2.69517700
+cs231n	recognition	9	0.42857143	2.86644872
+cs231n	visual	9	0.42857143	2.86644872
+cs231n	visual recognition	9	0.42857143	2.98285907
+cs231n convolutional	networks	9	0.42857143	2.30928199
+cs231n convolutional	neural	9	0.42857143	2.44904393
+cs231n convolutional	neural networks	9	0.42857143	3.16054025
+cs231n convolutional	recognition	9	0.42857143	3.33181197
+cs231n convolutional	visual	9	0.42857143	3.33181197
+cs231n convolutional	visual recognition	9	0.42857143	3.44822232
+cs231n convolutional neural	networks	9	0.42857143	2.71474709
+cs231n convolutional neural	recognition	9	0.42857143	3.73727708
+cs231n convolutional neural	visual	9	0.42857143	3.73727708
+cs231n convolutional neural	visual recognition	9	0.42857143	3.85368743
+data	driven	7	0.33333333	2.90102905
+data	driven approach	7	0.33333333	3.08335061
+data	gradients	5	0.23809524	3.99964134
+data	image	8	0.38095238	2.03603161
+data	image classification	7	0.33333333	2.29489325
+data	loss	6	0.28571429	3.22645145
+data	server	5	0.23809524	3.99964134
+data	start	5	0.23809524	3.59417623
+data	test	8	0.38095238	3.01102995
+data	test splits	7	0.33333333	3.30649416
+data	train	9	0.42857143	1.97003217
+data	train val	7	0.33333333	3.30649416
+data	train val test	7	0.33333333	3.99964134
+data	training	6	0.28571429	2.51425608
+data	val	7	0.33333333	3.02778076
+data	val test	7	0.33333333	3.59417623
+data	val test splits	7	0.33333333	3.99964134
+data	validation	6	0.28571429	3.08335061
+data driven	image	7	0.33333333	3.28879458
+data driven	image classification	7	0.33333333	3.68118761
+data driven	train	7	0.33333333	3.10501211
+data driven approach	image	7	0.33333333	3.51193813
+data driven approach	image classification	7	0.33333333	3.90433116
+data driven approach	train	7	0.33333333	3.32815566
+dataset	download	5	0.23809524	4.94491961
+dataset	need	5	0.23809524	5.29322630
+deep	learning	9	0.42857143	3.88397695
+deep	networks	8	0.38095238	3.04498878
+deep	training	6	0.28571429	4.32040428
+deep networks	training	6	0.28571429	5.66413903
+descent	gradient	6	0.28571429	5.34397150
+directory	following	5	0.23809524	5.11264237
+directory	run	5	0.23809524	4.26845493
+disconnects	step away	6	0.28571429	4.66461764
+display	following	6	0.28571429	3.95996286
+display	message	8	0.38095238	4.49276739
+display	see	8	0.38095238	3.74555299
+display	step	8	0.38095238	3.52240943
+display	successful	8	0.38095238	3.87159371
+display message	following	6	0.28571429	4.19635164
+display message	see	8	0.38095238	3.98194176
+display message	step	8	0.38095238	3.75879821
+display message	successful	8	0.38095238	4.10798248
+don	file	5	0.23809524	1.74834954
+don	file save	5	0.23809524	2.98804043
+don	lose	6	0.28571429	3.06682131
+don	notebook	5	0.23809524	1.85957518
+don	notebook file	5	0.23809524	3.08335061
+don	notebook file save	5	0.23809524	3.10355332
+don	periodically saving	5	0.23809524	2.93493060
+don	progress	6	0.28571429	3.22645145
+don	save	5	0.23809524	2.86823923
+don	saving	5	0.23809524	2.85223889
+don	step	6	0.28571429	2.62381828
+don	step away	6	0.28571429	3.59417623
+done	please	6	0.28571429	3.64296640
+done	please submit	6	0.28571429	5.76322993
+done	submit	6	0.28571429	4.05848184
+done	zip	6	0.28571429	3.19828058
+done please	submit	6	0.28571429	4.75162902
+done please	zip	6	0.28571429	3.89142776
+done please submit	zip	6	0.28571429	4.58457494
+download	need	5	0.23809524	4.53945450
+download	pdf	6	0.28571429	2.94400283
+download	remember	6	0.28571429	5.41492324
+download	zip	6	0.28571429	2.84997388
+downloaded	here	6	0.28571429	2.62683033
+downloaded	notebooks	6	0.28571429	1.14522579
+downloaded	starter	6	0.28571429	2.68745495
+downloaded	starter code	6	0.28571429	2.99194414
+downloaded	starter code containing	6	0.28571429	3.48596265
+downloaded here	notebooks	6	0.28571429	1.22526850
+downloaded here	starter	6	0.28571429	2.76749766
+downloaded here	starter code	6	0.28571429	3.07198685
+downloaded here	starter code containing	6	0.28571429	3.56600536
+driven	image	7	0.33333333	3.10647303
+driven	image classification	7	0.33333333	3.49886605
+driven	train	7	0.33333333	2.92269055
+driven approach	image	7	0.33333333	3.28879458
+driven approach	image classification	7	0.33333333	3.68118761
+driven approach	train	7	0.33333333	3.10501211
+dropout	ipynb	5	0.23809524	2.78855107
+dropout	notebook	5	0.23809524	3.11233815
+dropout	regularization	5	0.23809524	5.54008638
+dropout	weight	5	0.23809524	5.54008638
+during	forward	5	0.23809524	6.23323356
+during	forward pass	5	0.23809524	6.92638074
+during	pass	5	0.23809524	6.23323356
+efficient	vectorized	5	0.23809524	8.02499303
+either	two	5	0.23809524	6.07908288
+ensembles	model	5	0.23809524	6.92638074
+ensure	file	6	0.28571429	2.08482178
+ensure	file save	6	0.28571429	3.32451267
+ensure	note	6	0.28571429	3.41982285
+ensure	notebook	6	0.28571429	2.19604741
+ensure	notebook file	6	0.28571429	3.41982285
+ensure	notebook file save	6	0.28571429	3.44002555
+ensure	periodically	6	0.28571429	3.25430841
+ensure	periodically saving	6	0.28571429	3.27140284
+ensure	save	6	0.28571429	3.20471147
+ensure	saving	6	0.28571429	3.18871112
+env	virtual	5	0.23809524	7.33184585
+etc	gradient	5	0.23809524	5.34397150
+except	instructions	6	0.28571429	1.95517952
+except	ipynb	6	0.28571429	1.13032299
+except	ipynb proceed	6	0.28571429	1.80241676
+except	notebooks	6	0.28571429	0.66565271
+except	once	6	0.28571429	1.54648339
+except	proceed	6	0.28571429	1.66265482
+except	submission	6	0.28571429	1.21001115
+except	submission instructions	6	0.28571429	1.90777728
+except	submission ipynb	6	0.28571429	1.57927321
+except	submission ipynb proceed	6	0.28571429	1.90777728
+except collect	instructions	6	0.28571429	2.10933020
+except collect	ipynb	6	0.28571429	1.28447367
+except collect	ipynb proceed	6	0.28571429	1.95656744
+except collect	notebooks	6	0.28571429	0.81980339
+except collect	once	6	0.28571429	1.70063407
+except collect	proceed	6	0.28571429	1.81680550
+except collect	submission	6	0.28571429	1.36416183
+except collect	submission instructions	6	0.28571429	2.06192796
+except collect	submission ipynb	6	0.28571429	1.73342389
+except collect	submission ipynb proceed	6	0.28571429	2.06192796
+except collect submission	instructions	6	0.28571429	2.22711323
+except collect submission	ipynb	6	0.28571429	1.40225671
+except collect submission	ipynb proceed	6	0.28571429	2.07435048
+except collect submission	notebooks	6	0.28571429	0.93758642
+except collect submission	once	6	0.28571429	1.81841711
+except collect submission	proceed	6	0.28571429	1.93458854
+except collect submission	submission	6	0.28571429	1.48194487
+except collect submission	submission instructions	6	0.28571429	2.17971099
+execute	ipynb	6	0.28571429	1.60989607
+execute	notebook	6	0.28571429	1.93368315
+execute	notebook cells	6	0.28571429	2.97513702
+execute	open	6	0.28571429	3.17766129
+execute	open collect	6	0.28571429	3.33181197
+execute	open collect submission	6	0.28571429	3.48596265
+execute	submission	6	0.28571429	1.68958423
+execute	submission ipynb	6	0.28571429	2.05884629
+familiarize	please	5	0.23809524	3.41982285
+familiarize	recommended	5	0.23809524	4.46964497
+familiarize	recommended workflow	5	0.23809524	4.62379565
+familiarize	workflow	5	0.23809524	4.31142097
+familiarize	yourself	5	0.23809524	4.62379565
+familiarize yourself	please	5	0.23809524	3.64296640
+familiarize yourself	recommended	5	0.23809524	4.69278852
+familiarize yourself	recommended workflow	5	0.23809524	4.84693920
+familiarize yourself	workflow	5	0.23809524	4.53456452
+file	generate	8	0.38095238	3.00111251
+file	gradescope	6	0.28571429	1.77244709
+file	into	6	0.28571429	1.80971849
+file	ipynb	6	0.28571429	0.71958083
+file	ipynb called	6	0.28571429	3.00111251
+file	lose	5	0.23809524	1.88597092
+file	note	5	0.23809524	2.08482178
+file	note ensure	5	0.23809524	2.19018229
+file	notebook	6	0.28571429	1.04336790
+file	notebooks	6	0.28571429	0.25491054
+file	notebooks into	6	0.28571429	2.19018229
+file	pdf	6	0.28571429	1.22333928
+file	periodically	6	0.28571429	2.10162890
+file	periodically saving	6	0.28571429	2.11872333
+file	save	6	0.28571429	2.05203196
+file	saving	6	0.28571429	2.03603161
+file	single	6	0.28571429	1.76032573
+file	single pdf	6	0.28571429	2.08482178
+file	submit	8	0.38095238	2.27719367
+file	zip	10	0.47619048	1.64013596
+file save	lose	5	0.23809524	3.12566181
+file save	note	5	0.23809524	3.32451267
+file save	note ensure	5	0.23809524	3.42987318
+file save	notebook	6	0.28571429	2.28305879
+file save	periodically	6	0.28571429	3.34131978
+file save	periodically saving	6	0.28571429	3.35841422
+file save	progress	5	0.23809524	3.28529195
+file save	saving	6	0.28571429	3.27572250
+filled	necessary	6	0.28571429	3.04688093
+filled	necessary code	6	0.28571429	3.14219111
+filled	notebooks	6	0.28571429	1.31227987
+filled	once	6	0.28571429	2.19311055
+filled	out	6	0.28571429	3.01702797
+filled out	necessary	6	0.28571429	3.14219111
+filled out	necessary code	6	0.28571429	3.23750129
+filled out	notebooks	6	0.28571429	1.40759005
+filled out	once	6	0.28571429	2.28842073
+first	layer	5	0.23809524	5.42973832
+follow	instructions	8	0.38095238	3.61340759
+follow	necessary	6	0.28571429	3.77079977
+follow	necessary code	6	0.28571429	3.86610995
+follow	submit	6	0.28571429	3.77079977
+following	message	6	0.28571429	4.01403008
+following	run	5	0.23809524	2.74239863
+following	see	6	0.28571429	3.26681568
+following	step	6	0.28571429	3.04367213
+following	successful	6	0.28571429	3.39285640
+following display	message	6	0.28571429	4.66461764
+following display	see	6	0.28571429	3.91740324
+following display	step	6	0.28571429	3.69425969
+following display	successful	6	0.28571429	4.04344396
+following display message	see	6	0.28571429	4.20508532
+following display message	step	6	0.28571429	3.98194176
+following display message	successful	6	0.28571429	4.33112604
+follows	goals	8	0.38095238	6.05091201
+forward	pass	5	0.23809524	6.63869867
+fully	network	6	0.28571429	2.67360894
+fully	neural	7	0.33333333	2.14366228
+fully	neural network	5	0.23809524	3.56323143
+fully	normalization	8	0.38095238	4.05990331
+fully connected	network	6	0.28571429	2.95546010
+fully connected	networks	5	0.23809524	1.94927925
+fully connected	neural	7	0.33333333	2.42551343
+fully connected	neural network	5	0.23809524	3.84508258
+fully connected	normalization	8	0.38095238	4.34175446
+fully connected neural	network	5	0.23809524	4.92490074
+functions	loss	5	0.23809524	6.37633441
+generate	zip	8	0.38095238	3.19828058
+generate	zip file	8	0.38095238	4.22278489
+generative	networks	5	0.23809524	3.00242917
+generative adversarial	networks	5	0.23809524	4.10104146
+get	performance	9	0.42857143	6.45637711
+get	training	5	0.23809524	4.09552311
+get	understanding	5	0.23809524	5.76322993
+gradescope	locally	6	0.28571429	3.28180155
+gradescope	locally before	6	0.28571429	3.84141734
+gradescope	locally before submitting	6	0.28571429	4.12909941
+gradescope	pdf	8	0.38095238	2.35132618
+gradescope	pdf locally	6	0.28571429	3.61827378
+gradescope	pdf locally before	6	0.28571429	4.12909941
+gradescope	submit	8	0.38095238	3.11749850
+gradescope	submitting	6	0.28571429	2.84508390
+gradescope	zip	6	0.28571429	1.96961516
+gradescope	zip file	6	0.28571429	2.99411948
+gradient	histograms	6	0.28571429	5.34397150
+gradient	interpretation	5	0.23809524	5.34397150
+gradient	learning	5	0.23809524	2.14122506
+gradient	learning rate	5	0.23809524	5.34397150
+gradient	local	6	0.28571429	5.34397150
+gradient	momentum	5	0.23809524	3.55221203
+gradient	numerical	5	0.23809524	4.65082432
+gradient	process	5	0.23809524	3.95767714
+gradient	rate	5	0.23809524	4.55551414
+gradient	raw	5	0.23809524	3.62120491
+here	issues	5	0.23809524	5.19177969
+here	notebooks	6	0.28571429	1.05928336
+here	starter	6	0.28571429	2.60151252
+here	starter code	6	0.28571429	2.90600171
+here	starter code containing	6	0.28571429	3.40002022
+higher	improvements	6	0.28571429	7.84267147
+hyperparameter	model	5	0.23809524	5.23998179
+hyperparameter	optimization	5	0.23809524	4.95229972
+hyperparameter	search	5	0.23809524	5.64544690
+hyperparameter	tuning	5	0.23809524	5.64544690
+hyperparameter	validation	7	0.33333333	4.88330685
+image	nearest	7	0.33333333	3.51193813
+image	nearest neighbor	7	0.33333333	3.79962021
+image	neighbor	7	0.33333333	3.51193813
+image	networks	5	0.23809524	0.97428092
+image	neural	5	0.23809524	1.11404286
+image	representations	5	0.23809524	4.20508532
+image	rnns	5	0.23809524	3.79962021
+image	train	7	0.33333333	1.92416172
+image captioning	rnns	5	0.23809524	6.92638074
+image classification	nearest	7	0.33333333	3.90433116
+image classification	nearest neighbor	7	0.33333333	4.19201323
+image classification	neighbor	7	0.33333333	3.90433116
+image classification	train	7	0.33333333	2.31655475
+implement	layer	8	0.38095238	3.70251738
+implement	layers	5	0.23809524	3.94069881
+implement	network	6	0.28571429	2.90999772
+implement	networks	6	0.28571429	2.08613843
+implement	neural	9	0.42857143	2.63136549
+implement	understand	5	0.23809524	3.42987318
+implementation	ipynb	5	0.23809524	2.48844648
+implementation	layer	5	0.23809524	3.74333937
+implementation	neural	7	0.33333333	2.89087668
+implementation	through	5	0.23809524	4.28447034
+implementation	walk	5	0.23809524	4.81253777
+important	make	7	0.33333333	3.29407164
+important	make sure	7	0.33333333	3.54538607
+important	notebooks	7	0.33333333	1.51295057
+important	please	7	0.33333333	2.83203618
+important	please make	7	0.33333333	3.69953675
+important	please make sure	7	0.33333333	3.88185831
+important	submitted	7	0.33333333	2.85223889
+important	submitted notebooks	7	0.33333333	2.92634686
+important	sure	7	0.33333333	3.09340095
+important please	make	7	0.33333333	3.69953675
+important please	make sure	7	0.33333333	3.95085118
+important please	notebooks	7	0.33333333	1.91841568
+important please	submitted	7	0.33333333	3.25770400
+important please	submitted notebooks	7	0.33333333	3.33181197
+important please	sure	7	0.33333333	3.49886605
+important please make	notebooks	7	0.33333333	2.10073723
+important please make	run	7	0.33333333	3.35216420
+important please make	submitted	7	0.33333333	3.44002555
+important please make	submitted notebooks	7	0.33333333	3.51413353
+important please make	sure	7	0.33333333	3.68118761
+initialization	weight	5	0.23809524	6.92638074
+instructions	ipynb	6	0.28571429	1.33187591
+instructions	ipynb proceed	6	0.28571429	2.00396968
+instructions	notebooks except	6	0.28571429	2.10933020
+instructions	notebooks except collect	6	0.28571429	2.29165175
+instructions	proceed	6	0.28571429	1.86420774
+instructions	submission	6	0.28571429	1.41156407
+instructions	submission ipynb	6	0.28571429	1.78082613
+instructions	submission ipynb proceed	6	0.28571429	2.10933020
+into	notebooks	6	0.28571429	1.13248676
+into	pdf	6	0.28571429	2.10091550
+into	pdf file	6	0.28571429	2.96239800
+into	single	10	0.47619048	3.14872758
+into	single pdf	6	0.28571429	2.96239800
+into	single pdf file	6	0.28571429	3.06775851
+ipynb	ipython	5	0.23809524	3.29937669
+ipynb	ipython notebook	5	0.23809524	4.17484543
+ipynb	notebook	10	0.47619048	1.34163209
+ipynb	notebook cells	6	0.28571429	1.87226034
+ipynb	notebooks	6	0.28571429	0.04234910
+ipynb	notebooks except	6	0.28571429	1.28447367
+ipynb	notebooks except collect	6	0.28571429	1.46679523
+ipynb	open	7	0.33333333	2.22893528
+ipynb	open collect	6	0.28571429	2.22893528
+ipynb	open collect submission	6	0.28571429	2.38308596
+ipynb	proceed	6	0.28571429	1.03935121
+ipynb	submission	6	0.28571429	0.58670755
+ipynb	submission instructions	6	0.28571429	1.28447367
+ipynb	through	6	0.28571429	2.30304325
+ipynb	walk	6	0.28571429	2.83111068
+ipynb	zip	6	0.28571429	0.91674889
+ipynb	zip file	6	0.28571429	1.94125321
+ipynb called	zip	6	0.28571429	3.19828058
+ipynb called	zip file	6	0.28571429	4.22278489
+ipynb proceed	notebooks	6	0.28571429	0.71444287
+ipynb proceed	notebooks except	6	0.28571429	1.95656744
+ipynb proceed	notebooks except collect	6	0.28571429	2.13888900
+ipynb proceed	submission	6	0.28571429	1.25880132
+ipynb proceed	submission instructions	6	0.28571429	1.95656744
+ipython	notebook	7	0.33333333	3.95963601
+keep	track	5	0.23809524	8.02499303
+layer	layers	7	0.33333333	3.87914091
+layer	net	5	0.23809524	4.73659114
+layer	network	7	0.33333333	2.66611827
+layer	neural	8	0.38095238	2.11555232
+layer	neural network	7	0.33333333	3.73806231
+layer	through	5	0.23809524	3.37561459
+layer	two	5	0.23809524	3.48382818
+layer neural	network	5	0.23809524	4.92490074
+layers	networks	8	0.38095238	2.68397544
+layers	used	5	0.23809524	3.83533829
+learning	methods	5	0.23809524	3.03048712
+learning	momentum	5	0.23809524	3.03048712
+learning	networks	6	0.28571429	1.08061657
+learning	neural	6	0.28571429	1.22037851
+learning	neural networks	6	0.28571429	1.93187483
+learning	optimization	5	0.23809524	3.43595223
+learning	order	5	0.23809524	3.03048712
+learning	order methods	5	0.23809524	4.12909941
+learning	process	5	0.23809524	3.43595223
+learning	rate	6	0.28571429	4.21611079
+learning	sanity	5	0.23809524	3.72363430
+learning	sanity checks	5	0.23809524	4.82224659
+learning	second	5	0.23809524	3.03048712
+learning	second order	5	0.23809524	4.12909941
+learning	second order methods	5	0.23809524	4.82224659
+learning	tuning	5	0.23809524	4.12909941
+locally	pdf	6	0.28571429	2.73269374
+locally	submitting	6	0.28571429	3.51413353
+locally	zip	6	0.28571429	2.63866479
+locally before	pdf	6	0.28571429	3.29230953
+locally before	submitting	6	0.28571429	4.07374931
+locally before	zip	6	0.28571429	3.19828058
+locally before submitting	pdf	6	0.28571429	3.57999160
+locally before submitting	zip	6	0.28571429	3.48596265
+lose	notebook	5	0.23809524	1.99719656
+lose	notebook file	5	0.23809524	3.22097199
+lose	notebook file save	5	0.23809524	3.24117469
+lose	progress	7	0.33333333	3.51822351
+lose	save	5	0.23809524	3.00586061
+lose	step	6	0.28571429	2.76143966
+lose	step away	6	0.28571429	3.73179761
+loss	regularization	5	0.23809524	5.27772212
+machine	support	8	0.38095238	5.32699317
+machine	support vector	7	0.33333333	6.33859408
+machine	training	5	0.23809524	3.97774008
+machine	vector	7	0.33333333	5.34006525
+make	notebooks	7	0.33333333	1.51295057
+make	please	7	0.33333333	2.83203618
+make	run	7	0.33333333	2.76437753
+make	submitted	7	0.33333333	2.85223889
+make	submitted notebooks	7	0.33333333	2.92634686
+make	sure	14	0.66666667	3.78654813
+make sure	notebooks	7	0.33333333	1.76426500
+make sure	please	7	0.33333333	3.08335061
+make sure	run	7	0.33333333	3.01569196
+make sure	submitted	7	0.33333333	3.10355332
+make sure	submitted notebooks	7	0.33333333	3.17766129
+message	see	8	0.38095238	3.79962021
+message	successful	8	0.38095238	3.92566093
+methods	momentum	5	0.23809524	4.44147409
+methods	order	5	0.23809524	4.44147409
+methods	process	5	0.23809524	4.84693920
+methods	second	5	0.23809524	4.44147409
+methods	second order	5	0.23809524	5.54008638
+model	use	5	0.23809524	4.87225701
+models	networks	5	0.23809524	4.10104146
+momentum	nesterov	5	0.23809524	5.54008638
+momentum	order	5	0.23809524	4.44147409
+momentum	second	5	0.23809524	4.44147409
+momentum nesterov	order	5	0.23809524	6.23323356
+more	see	5	0.23809524	4.61055042
+more	use	5	0.23809524	5.27772212
+most	popular	5	0.23809524	8.02499303
+nearest	neighbor	7	0.33333333	4.91593207
+necessary	notebooks	6	0.28571429	1.31227987
+necessary	out	6	0.28571429	3.01702797
+necessary code	notebooks	6	0.28571429	1.40759005
+necessary code	out	6	0.28571429	3.11233815
+need	notebooks	6	0.28571429	2.32388079
+nesterov	order	5	0.23809524	5.54008638
+net	notebook	5	0.23809524	3.80548533
+nets	neural	5	0.23809524	4.24080340
+network	neural	15	0.71428571	2.23932340
+network	points	5	0.23809524	3.82628845
+network	svm	5	0.23809524	2.95081972
+network	through	6	0.28571429	3.05309857
+network	training	8	0.38095238	3.03405037
+network	weights	5	0.23809524	4.92490074
+networks	neural	15	0.71428571	1.41546411
+networks	neural networks	5	0.23809524	1.02834814
+networks	recognition	9	0.42857143	1.78740653
+networks	recurrent	6	0.28571429	4.10104146
+networks	train	6	0.28571429	0.97282000
+networks	training	6	0.28571429	1.92250901
+networks	training deep	6	0.28571429	4.10104146
+networks	understand	7	0.33333333	2.03961842
+networks	update	6	0.28571429	3.40789427
+networks	use	5	0.23809524	2.04691772
+networks	used	5	0.23809524	1.79845636
+networks	very	6	0.28571429	4.10104146
+networks	visual	9	0.42857143	1.78740653
+networks	visual recognition	9	0.42857143	1.90381688
+neural	neural networks	5	0.23809524	1.16811008
+neural	points	5	0.23809524	3.14219111
+neural	recognition	9	0.42857143	1.92716847
+neural	svm	5	0.23809524	2.26672237
+neural	through	5	0.23809524	2.18667966
+neural	training	5	0.23809524	1.87994940
+neural	understand	6	0.28571429	2.02522968
+neural	used	5	0.23809524	1.93821830
+neural	visual	9	0.42857143	1.92716847
+neural	visual recognition	9	0.42857143	2.04357882
+neural network	points	5	0.23809524	4.89823250
+neural network	svm	5	0.23809524	4.02276376
+neural networks	recognition	9	0.42857143	2.63866479
+neural networks	understand	6	0.28571429	2.73672600
+neural networks	used	5	0.23809524	2.64971462
+neural networks	visual	9	0.42857143	2.63866479
+neural networks	visual recognition	9	0.42857143	2.75507514
+normalization	use	5	0.23809524	3.96938930
+note	notebook	7	0.33333333	2.53251965
+note	notebook file	5	0.23809524	3.41982285
+note	notebook file save	5	0.23809524	3.44002555
+note	periodically	6	0.28571429	3.43662996
+note	periodically saving	6	0.28571429	3.45372440
+note	saving	5	0.23809524	3.18871112
+note ensure	notebook	5	0.23809524	2.30140793
+note ensure	notebook file	5	0.23809524	3.52518336
+note ensure	notebook file save	5	0.23809524	3.54538607
+note ensure	periodically	5	0.23809524	3.35966892
+note ensure	periodically saving	5	0.23809524	3.37676336
+note ensure	save	5	0.23809524	3.31007198
+note ensure	saving	5	0.23809524	3.29407164
+notebook	open collect	6	0.28571429	2.55272236
+notebook	open collect submission	6	0.28571429	2.70687304
+notebook	periodically	6	0.28571429	2.21285453
+notebook	periodically saving	6	0.28571429	2.22994897
+notebook	save	6	0.28571429	2.16325759
+notebook	saving	6	0.28571429	2.14725725
+notebook	script	7	0.33333333	3.50010368
+notebook	submission	6	0.28571429	0.91049462
+notebook	submission ipynb	6	0.28571429	1.27975668
+notebook	through	6	0.28571429	2.62683033
+notebook	walk	6	0.28571429	3.15489776
+notebook cells	open collect	6	0.28571429	3.59417623
+notebook cells	open collect submission	6	0.28571429	3.74832691
+notebook cells	submission	6	0.28571429	1.95194850
+notebook cells	submission ipynb	6	0.28571429	2.32121056
+notebook file	periodically	6	0.28571429	3.43662996
+notebook file	periodically saving	6	0.28571429	3.45372440
+notebook file	save	6	0.28571429	3.38703302
+notebook file	saving	6	0.28571429	3.37103268
+notebook file save	periodically	6	0.28571429	3.45683267
+notebook file save	periodically saving	6	0.28571429	3.47392710
+notebook file save	progress	5	0.23809524	3.40080484
+notebook file save	saving	6	0.28571429	3.39123539
+notebooks	once	6	0.28571429	0.45850950
+notebooks	out	6	0.28571429	1.28242691
+notebooks	outputs	7	0.33333333	1.91841568
+notebooks	pdf	6	0.28571429	0.54610756
+notebooks	pdf file	6	0.28571429	1.40759005
+notebooks	please	7	0.33333333	1.05091511
+notebooks	please make	7	0.33333333	1.91841568
+notebooks	please make sure	7	0.33333333	2.10073723
+notebooks	proceed	6	0.28571429	0.57468093
+notebooks	run	7	0.33333333	0.98325646
+notebooks	single	6	0.28571429	1.08309401
+notebooks	single pdf	6	0.28571429	1.40759005
+notebooks	single pdf file	6	0.28571429	1.51295057
+notebooks	starter	6	0.28571429	1.11990798
+notebooks	starter code	6	0.28571429	1.42439717
+notebooks	starter code containing	6	0.28571429	1.91841568
+notebooks	submission	6	0.28571429	0.12203726
+notebooks	submission instructions	6	0.28571429	0.81980339
+notebooks	submission ipynb	6	0.28571429	0.49129932
+notebooks	submission ipynb proceed	6	0.28571429	0.81980339
+notebooks	submitted	7	0.33333333	1.07111782
+notebooks	sure	7	0.33333333	1.31227987
+notebooks except	once	6	0.28571429	1.70063407
+notebooks except	proceed	6	0.28571429	1.81680550
+notebooks except	submission	6	0.28571429	1.36416183
+notebooks except	submission instructions	6	0.28571429	2.06192796
+notebooks except	submission ipynb	6	0.28571429	1.73342389
+notebooks except	submission ipynb proceed	6	0.28571429	2.06192796
+notebooks except collect	once	6	0.28571429	1.88295563
+notebooks except collect	proceed	6	0.28571429	1.99912706
+notebooks except collect	submission	6	0.28571429	1.54648339
+notebooks except collect	submission instructions	6	0.28571429	2.24424952
+notebooks except collect	submission ipynb	6	0.28571429	1.91574545
+notebooks except collect	submission ipynb proceed	6	0.28571429	2.24424952
+notebooks into	pdf	6	0.28571429	2.48137931
+notebooks into	pdf file	6	0.28571429	3.34286180
+notebooks into	single	6	0.28571429	3.01836576
+notebooks into	single pdf	6	0.28571429	3.34286180
+notebooks into	single pdf file	6	0.28571429	3.44822232
+once	out	6	0.28571429	2.16325759
+once	starter	5	0.23809524	1.81841711
+once	starter code	5	0.23809524	2.12290630
+one	only	6	0.28571429	5.99684478
+one	two	8	0.38095238	5.21408545
+one	work	5	0.23809524	5.04133334
+only	two	6	0.28571429	5.38593570
+open	submission	6	0.28571429	2.15447276
+open	submission ipynb	6	0.28571429	2.52373482
+open collect	submission	6	0.28571429	2.30862344
+open collect	submission ipynb	6	0.28571429	2.67788550
+optimization	search	5	0.23809524	5.94555149
+optimization	stochastic	5	0.23809524	6.63869867
+order	second	5	0.23809524	4.44147409
+order methods	second	5	0.23809524	5.54008638
+other	words	5	0.23809524	8.02499303
+outputs	run	7	0.33333333	3.16984264
+outputs	submitted	7	0.33333333	3.25770400
+outputs	submitted notebooks	7	0.33333333	3.33181197
+outputs	visible	7	0.33333333	4.51046696
+pdf	single	6	0.28571429	2.05152275
+pdf	submission	6	0.28571429	1.09046600
+pdf	submit	8	0.38095238	2.56839069
+pdf	submitting	6	0.28571429	2.29597609
+pdf	zip	6	0.28571429	1.42050735
+pdf	zip file	6	0.28571429	2.44501167
+pdf file	single	6	0.28571429	2.91300524
+pdf locally	submitting	6	0.28571429	3.85060576
+pdf locally	zip	6	0.28571429	2.97513702
+pdf locally before	submitting	6	0.28571429	4.36143139
+pdf locally before	zip	6	0.28571429	3.48596265
+periodically	save	6	0.28571429	3.22151858
+periodically	saving	6	0.28571429	3.20551824
+periodically saving	save	6	0.28571429	3.23861302
+pixel	raw	6	0.28571429	5.69609063
+pixel	values	5	0.23809524	6.01276024
+pixel values	raw	5	0.23809524	6.30222643
+pixels	raw	5	0.23809524	6.30222643
+please	recommended	5	0.23809524	3.08335061
+please	recommended workflow	5	0.23809524	3.23750129
+please	submit	8	0.38095238	2.91904756
+please	submitted	7	0.33333333	2.39020343
+please	submitted notebooks	7	0.33333333	2.46431140
+please	sure	7	0.33333333	2.63136549
+please	workflow	6	0.28571429	3.10744816
+please	yourself	5	0.23809524	3.23750129
+please	zip	6	0.28571429	1.77116422
+please familiarize	recommended	5	0.23809524	4.69278852
+please familiarize	recommended workflow	5	0.23809524	4.84693920
+please familiarize	workflow	5	0.23809524	4.53456452
+please familiarize	yourself	5	0.23809524	4.84693920
+please familiarize yourself	recommended	5	0.23809524	4.98047059
+please familiarize yourself	recommended workflow	5	0.23809524	5.13462127
+please familiarize yourself	workflow	5	0.23809524	4.82224659
+please make	run	7	0.33333333	3.16984264
+please make	submitted	7	0.33333333	3.25770400
+please make	submitted notebooks	7	0.33333333	3.33181197
+please make	sure	7	0.33333333	3.49886605
+please make sure	run	7	0.33333333	3.35216420
+please make sure	submitted	7	0.33333333	3.44002555
+please make sure	submitted notebooks	7	0.33333333	3.51413353
+please submit	zip	6	0.28571429	3.89142776
+practice	training	6	0.28571429	4.19780196
+proceed	submission	6	0.28571429	1.11903937
+proceed	submission instructions	6	0.28571429	1.81680550
+proceed	submission ipynb	6	0.28571429	1.48830143
+progress	save	5	0.23809524	3.16549075
+progress	step	6	0.28571429	2.92106980
+progress	step away	6	0.28571429	3.89142776
+putting	together	7	0.33333333	7.68852080
+raw	values	7	0.33333333	5.41492324
+raw pixel	values	5	0.23809524	6.80121760
+recognition	visual	10	0.47619048	2.91529702
+recommended	workflow	5	0.23809524	3.97494873
+recommended	yourself	5	0.23809524	4.28732341
+recommended workflow	yourself	5	0.23809524	4.44147409
+regularization	weight	5	0.23809524	5.82776845
+remember	zip	6	0.28571429	3.89142776
+representations	understanding	5	0.23809524	6.63869867
+requirements	txt	6	0.28571429	7.84267147
+run	script	6	0.28571429	3.80892260
+run	submitted	7	0.33333333	2.32254478
+run	submitted notebooks	7	0.33333333	2.39665275
+run	sure	7	0.33333333	2.56370684
+run	visible	7	0.33333333	3.57530775
+sanity	second	5	0.23809524	5.13462127
+save	saving	6	0.28571429	3.15592130
+see	step	8	0.38095238	2.82926225
+see	submission	8	0.38095238	2.00324179
+see	successful	8	0.38095238	3.17844653
+server	start	5	0.23809524	6.23323356
+several	used	5	0.23809524	4.62379565
+single	using	5	0.23809524	5.21559034
+softmax	svm	8	0.38095238	5.08583111
+splits	test	7	0.33333333	4.08147136
+splits	train	7	0.33333333	2.92269055
+splits	train val	7	0.33333333	4.51046696
+splits	train val test	7	0.33333333	5.20361415
+splits	val	7	0.33333333	4.23175356
+splits	val test	7	0.33333333	4.79814904
+step	submission	8	0.38095238	1.78009824
+step	successful	8	0.38095238	2.95530297
+submission	submission instructions	6	0.28571429	1.36416183
+submission	submission ipynb	6	0.28571429	1.03565777
+submission	submission ipynb proceed	6	0.28571429	1.36416183
+submission	successful	9	0.42857143	2.24706555
+submission instructions	submission ipynb	6	0.28571429	1.73342389
+submission instructions	submission ipynb proceed	6	0.28571429	2.06192796
+submit	zip	8	0.38095238	2.47436174
+submit	zip file	8	0.38095238	3.49886605
+submitted	sure	7	0.33333333	2.65156819
+submitted notebooks	sure	7	0.33333333	2.72567616
+submitting	work	11	0.52380952	4.59984241
+submitting	zip	6	0.28571429	2.20194714
+support	vector	7	0.33333333	5.54485966
+support	vector machine	7	0.33333333	6.54338849
+test	train	9	0.42857143	3.15047448
+test	train val	7	0.33333333	4.48693647
+test	understand	5	0.23809524	3.47533556
+test	val	7	0.33333333	4.20822306
+test splits	train	7	0.33333333	3.32815566
+test splits	train val	7	0.33333333	4.91593207
+test splits	val	7	0.33333333	4.63721867
+there	two	5	0.23809524	6.07908288
+through	walk	6	0.28571429	4.62713455
+train	understand	6	0.28571429	2.49887630
+train	use	8	0.38095238	3.13032991
+train	val	9	0.42857143	3.30075668
+train	val test	7	0.33333333	3.61583773
+train	val test splits	7	0.33333333	4.02130284
+train	validation	6	0.28571429	3.10501211
+tutorial	watch	5	0.23809524	5.07008275
+update	used	6	0.28571429	5.02926076
+use	validation	6	0.28571429	4.36143139
+use	virtual	5	0.23809524	5.27772212
+watch	workflow	5	0.23809524	4.53456452
+ways	work	5	0.23809524	6.37633441
+workflow	yourself	5	0.23809524	4.12909941
