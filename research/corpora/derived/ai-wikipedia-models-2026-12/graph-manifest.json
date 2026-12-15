@@ -1,0 +1,31 @@
+{
+  "documents": 253,
+  "fields": [
+    {
+      "sector": "ai",
+      "field": "models_available",
+      "documents": 253,
+      "nodes": 5493,
+      "edges": 8769,
+      "nonempty_vectors": 1867
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "models_available",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
