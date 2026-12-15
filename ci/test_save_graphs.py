@@ -29,6 +29,17 @@ class SaveGraphTests(unittest.TestCase):
                 sg.save(src, "cc-2026", derived)
             sg.save(src, "cc-2026", derived, replace=True)
 
+    def test_the_collectors_run_manifest_is_skipped_not_copied(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src, derived = graph(Path(tmp) / "src", ["manifest.json"]), Path(tmp) / "derived"
+            self.assertNotIn(Path("manifest.json"), sg.check(src))
+            destination, count = sg.save(src, "ai-2026", derived)
+            self.assertEqual(count, 5)
+            self.assertFalse((destination / "manifest.json").exists())
+            # only that exact top-level file is skipped; a nested one is still refused
+            with self.assertRaises(ValueError):
+                sg.check(graph(Path(tmp) / "nested", ["science--physics/manifest.json"]))
+
     def test_rejects_unexpected_files_and_non_graphs(self):
         with tempfile.TemporaryDirectory() as tmp:
             for extra in (["notes.txt"], ["science--physics/book.txt"], ["a/b/c.tsv"], ["Bad Dir/nodes.tsv"]):
