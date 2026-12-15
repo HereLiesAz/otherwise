@@ -6,6 +6,7 @@ import kotlin.test.assertTrue
 
 class RankingTest {
     private val rows = listOf(
+        "threshold\tMECHANISM_BRIDGE\t\t",
         "t\tPROBLEM_TENSION\tsocial\tthreshold",
         "v1\tDOMAIN_VEHICLE\tbiology\tthreshold",
         "v2\tDOMAIN_VEHICLE\tphysics\tthreshold",
