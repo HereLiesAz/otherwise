@@ -1,0 +1,274 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+417x	issn	13	0.13000000	3.70161848
+417x	online	13	0.13000000	4.39476566
+417x	online issn	13	0.13000000	5.08791284
+784x	issn	13	0.13000000	3.70161848
+784x	print	13	0.13000000	4.39476566
+784x	print issn	13	0.13000000	5.08791284
+accessed	https www	5	0.05000000	5.97888576
+accessed	org	6	0.06000000	3.35180463
+accessed	www	5	0.05000000	5.19042840
+acta	doi	14	0.14000000	2.49134687
+acta	doi org	14	0.14000000	2.75236070
+acta	https	14	0.14000000	2.11328074
+acta	https doi	14	0.14000000	2.75236070
+acta	https doi org	14	0.14000000	3.10653251
+acta	neophilologica	13	0.13000000	2.12618414
+acta	neophilologica vol	8	0.08000000	4.15635464
+acta	vol	8	0.08000000	2.86850035
+acta neophilologica	doi	13	0.13000000	2.55801146
+acta neophilologica	doi org	13	0.13000000	2.81902528
+acta neophilologica	https	13	0.13000000	2.17994532
+acta neophilologica	https doi	13	0.13000000	2.81902528
+acta neophilologica	https doi org	13	0.13000000	3.17319709
+acta neophilologica	org	13	0.13000000	2.44323594
+acta neophilologica	vol	8	0.08000000	3.00927290
+ais	fran	13	0.13000000	6.18652513
+among	english	5	0.05000000	4.03297562
+among	study	5	0.05000000	4.32065769
+analysis	english	5	0.05000000	4.72612280
+art	culo	6	0.06000000	6.95971502
+article	examines	9	0.09000000	6.04342429
+articles	author	7	0.07000000	3.04436422
+articles	most	7	0.07000000	3.19851490
+articles	most read	7	0.07000000	3.60398001
+articles	read	7	0.07000000	3.38083646
+articles	same	8	0.08000000	3.15769291
+articles	same author	7	0.07000000	3.19851490
+artificial	intelligence	5	0.05000000	7.14203657
+arts	faculty	6	0.06000000	3.74529354
+arts	ljubljana	5	0.05000000	2.80920018
+arts	ljubljana faculty	5	0.05000000	3.93766544
+arts	slovenia	6	0.06000000	2.94834957
+arts	university	6	0.06000000	2.48364163
+arts slovenia	faculty	6	0.06000000	3.98645560
+arts slovenia	ljubljana	5	0.05000000	3.05036224
+arts slovenia	ljubljana faculty	5	0.05000000	4.17882749
+arts slovenia	university	6	0.06000000	2.72480368
+attention	paid	5	0.05000000	5.16795555
+attention	particular	7	0.07000000	5.72757134
+attribution	commons	17	0.17000000	1.21558125
+attribution	creative	17	0.17000000	1.05419290
+attribution	creative commons	17	0.17000000	1.31655717
+attribution	international	17	0.17000000	1.13423561
+attribution	international license	17	0.17000000	1.22694501
+attribution	license	17	0.17000000	1.31032662
+attribution	licensed	16	0.16000000	1.21911857
+attribution	licensed under	16	0.16000000	1.13814951
+attribution	sharealike	14	0.14000000	1.01018916
+attribution	under	17	0.17000000	1.05901219
+attribution	work	15	0.15000000	1.10751254
+attribution sharealike	commons	14	0.14000000	1.29440116
+attribution sharealike	creative	14	0.14000000	1.13301281
+attribution sharealike	creative commons	14	0.14000000	1.39537708
+attribution sharealike	international	14	0.14000000	1.21305552
+attribution sharealike	international license	14	0.14000000	1.30576492
+attribution sharealike	license	14	0.14000000	1.38914653
+attribution sharealike	licensed	13	0.13000000	1.28445513
+attribution sharealike	licensed under	13	0.13000000	1.20348607
+attribution sharealike	under	14	0.14000000	1.13783210
+attribution sharealike	work	13	0.13000000	1.23738762
+author	most	7	0.07000000	3.06789472
+author	most read	7	0.07000000	3.47335983
+author	most read articles	7	0.07000000	3.76104190
+author	read	7	0.07000000	3.25021628
+author	read articles	7	0.07000000	3.47335983
+author	same	7	0.07000000	2.89354133
+availability	data	6	0.06000000	3.86867256
+availability	statement	5	0.05000000	5.25496693
+availability statement	data	5	0.05000000	4.47480837
+available	data	14	0.14000000	3.08851401
+available	download	14	0.14000000	3.08851401
+available	download data	14	0.14000000	3.62751051
+available	yet	14	0.14000000	3.33982844
+based	study	5	0.05000000	5.01380487
+between	relationship	7	0.07000000	6.80556434
+cambridge	press	6	0.06000000	3.96398274
+cambridge	university	5	0.05000000	2.86093586
+cambridge	university press	5	0.05000000	5.97888576
+citation	download	16	0.16000000	3.41875569
+citation	formats	15	0.15000000	3.82422080
+citation	more	15	0.15000000	3.82422080
+citation formats	more	15	0.15000000	4.94481200
+commons	creative	17	0.17000000	1.07100002
+commons	international	17	0.17000000	1.15104273
+commons	international license	17	0.17000000	1.24375212
+commons	license	17	0.17000000	1.32713373
+commons	licensed	16	0.16000000	1.23592569
+commons	licensed under	16	0.16000000	1.15495663
+commons	sharealike	14	0.14000000	1.02699628
+commons	under	17	0.17000000	1.07581931
+commons	work	15	0.15000000	1.12431966
+commons attribution	creative	17	0.17000000	1.26354313
+commons attribution	international	17	0.17000000	1.34358584
+commons attribution	international license	17	0.17000000	1.43629524
+commons attribution	license	17	0.17000000	1.51967684
+commons attribution	licensed	16	0.16000000	1.42846880
+commons attribution	licensed under	16	0.16000000	1.34749974
+commons attribution	sharealike	14	0.14000000	1.21953939
+commons attribution	under	17	0.17000000	1.26836242
+commons attribution	work	15	0.15000000	1.31686277
+commons attribution sharealike	creative	14	0.14000000	1.36164585
+commons attribution sharealike	international	14	0.14000000	1.44168856
+commons attribution sharealike	international license	14	0.14000000	1.53439796
+commons attribution sharealike	license	14	0.14000000	1.61777957
+commons attribution sharealike	licensed	13	0.13000000	1.51308817
+commons attribution sharealike	licensed under	13	0.13000000	1.43211911
+commons attribution sharealike	under	14	0.14000000	1.36646514
+commons attribution sharealike	work	13	0.13000000	1.46602066
+como	los	6	0.06000000	5.22511396
+creative	international	17	0.17000000	0.98965438
+creative	international license	17	0.17000000	1.08236378
+creative	license	17	0.17000000	1.16574539
+creative	licensed	16	0.16000000	1.07453734
+creative	licensed under	16	0.16000000	0.99356828
+creative	sharealike	14	0.14000000	0.86560793
+creative	under	17	0.17000000	0.91443096
+creative	work	15	0.15000000	0.96293131
+creative commons	international	17	0.17000000	1.25201864
+creative commons	international license	17	0.17000000	1.34472804
+creative commons	license	17	0.17000000	1.42810965
+creative commons	licensed	16	0.16000000	1.33690161
+creative commons	licensed under	16	0.16000000	1.25593254
+creative commons	sharealike	14	0.14000000	1.12797220
+creative commons	under	17	0.17000000	1.17679522
+creative commons	work	15	0.15000000	1.22529557
+creative commons attribution	international	17	0.17000000	1.46738005
+creative commons attribution	international license	17	0.17000000	1.56008945
+creative commons attribution	license	17	0.17000000	1.64347106
+creative commons attribution	licensed	16	0.16000000	1.55226302
+creative commons attribution	licensed under	16	0.16000000	1.47129395
+creative commons attribution	sharealike	14	0.14000000	1.34333361
+creative commons attribution	under	17	0.17000000	1.39215663
+creative commons attribution	work	15	0.15000000	1.44065698
+data	download	14	0.14000000	2.83719958
+data	statement	5	0.05000000	3.37619608
+data	yet	14	0.14000000	3.08851401
+data	yet available	14	0.14000000	3.37619608
+data availability	statement	5	0.05000000	6.04342429
+del	estudio	6	0.06000000	4.78118257
+del	las	6	0.06000000	4.08803539
+del	libro	7	0.07000000	4.78118257
+del	los	10	0.10000000	3.55740714
+del	que	5	0.05000000	3.90571384
+del	siglo	7	0.07000000	4.78118257
+del	una	7	0.07000000	4.78118257
+del	xvi	5	0.05000000	4.78118257
+doi	https	17	0.17000000	2.59849151
+doi	neophilologica	13	0.13000000	2.41723890
+doi	org	17	0.17000000	2.86178213
+doi org	https	17	0.17000000	2.85950534
+doi org	neophilologica	13	0.13000000	2.67825273
+download	yet	14	0.14000000	3.08851401
+download	yet available	14	0.14000000	3.37619608
+download data	yet	14	0.14000000	3.62751051
+download data	yet available	14	0.14000000	3.91519258
+edu	https	6	0.06000000	4.06934326
+education	english	5	0.05000000	4.72612280
+endnote	mendeley	16	0.16000000	2.80083193
+endnote	mendeley ris	16	0.16000000	3.08851401
+endnote	ris	16	0.16000000	2.39536683
+endnote	zotero	16	0.16000000	2.80083193
+endnote	zotero mendeley	16	0.16000000	3.49397912
+endnote	zotero mendeley ris	16	0.16000000	4.18712630
+endnote zotero	mendeley	16	0.16000000	3.49397912
+endnote zotero	mendeley ris	16	0.16000000	3.78166119
+endnote zotero	ris	16	0.16000000	3.08851401
+endnote zotero mendeley	ris	16	0.16000000	4.18712630
+english	instruction	5	0.05000000	4.72612280
+english	language	8	0.08000000	3.67007012
+english	specific	5	0.05000000	4.03297562
+english	students	6	0.06000000	3.74529354
+english	studies	6	0.06000000	4.03297562
+english	study	6	0.06000000	2.78021265
+english	teaching	5	0.05000000	4.03297562
+examines	study	6	0.06000000	4.09751414
+faculty	ljubljana	6	0.06000000	2.85799035
+faculty	slovenia	7	0.07000000	2.96896886
+faculty	university	7	0.07000000	2.50426091
+findings	reveal	6	0.06000000	6.95971502
+formats	more	15	0.15000000	3.84619971
+formats	more citation	15	0.15000000	4.94481200
+highlights	study	5	0.05000000	5.01380487
+https	journal	5	0.05000000	1.91758106
+https	neophilologica	13	0.13000000	2.03917277
+https	org	17	0.17000000	2.48371600
+https	www	6	0.06000000	3.46320746
+https doi	neophilologica	13	0.13000000	2.67825273
+https doi	org	17	0.17000000	3.12279596
+https doi org	neophilologica	13	0.13000000	3.03242454
+ina	sloven	13	0.13000000	6.18652513
+international	license	17	0.17000000	1.24578809
+international	licensed under	15	0.15000000	1.00907247
+international	sharealike	14	0.14000000	0.94565064
+international	under	16	0.16000000	0.93384904
+international license	licensed under	15	0.15000000	1.10178186
+international license	sharealike	14	0.14000000	1.03836004
+international license	under	16	0.16000000	1.02655844
+issn	online	13	0.13000000	4.10708359
+issn	print	13	0.13000000	4.10708359
+journal	open	14	0.14000000	3.94045225
+journal	studies	6	0.06000000	4.29712719
+journal	systems	13	0.13000000	3.89166208
+journal	vol	5	0.05000000	3.23241645
+journal systems	open	13	0.13000000	5.06259503
+language	students	5	0.05000000	4.45282946
+language	study	5	0.05000000	3.48774857
+language	teaching	5	0.05000000	4.92283309
+las	los	6	0.06000000	4.53196678
+license	sharealike	14	0.14000000	1.12174165
+licensed	sharealike	13	0.13000000	1.01705025
+licensed	under	16	0.16000000	1.07935663
+licensed	work	15	0.15000000	1.18848160
+licensed under	sharealike	13	0.13000000	0.93608119
+licensed under	work	15	0.15000000	1.10751254
+ljubljana	press	13	0.13000000	3.29025365
+ljubljana	press slovenia	13	0.13000000	3.83881960
+ljubljana	slovenia	13	0.13000000	2.83423626
+ljubljana	university	13	0.13000000	2.36952832
+ljubljana faculty	slovenia	6	0.06000000	3.18951163
+ljubljana faculty	university	6	0.06000000	2.72480368
+ljubljana press	slovenia	13	0.13000000	3.79564743
+ljubljana press	university	13	0.13000000	3.33093949
+ljubljana press slovenia	university	13	0.13000000	4.02408667
+ljubljani	univerze	13	0.13000000	4.80023077
+ljubljani	zalo	13	0.13000000	4.80023077
+los	por	5	0.05000000	5.22511396
+los	que	7	0.07000000	4.68611746
+make	submission	13	0.13000000	6.18652513
+mendeley	ris	16	0.16000000	2.80083193
+mendeley	zotero	16	0.16000000	3.20629704
+mendeley ris	zotero	16	0.16000000	3.49397912
+most	read	7	0.07000000	3.40436696
+most	read articles	7	0.07000000	3.62751051
+most	same	7	0.07000000	3.04769201
+most	same author	7	0.07000000	3.22204540
+most read	same	7	0.07000000	3.45315712
+most read	same author	7	0.07000000	3.62751051
+most read articles	same	7	0.07000000	3.74083919
+most read articles	same author	7	0.07000000	3.91519258
+neophilologica	org	13	0.13000000	2.30246339
+neophilologica	vol	8	0.08000000	2.86850035
+new	york	7	0.07000000	6.80556434
+open	systems	13	0.13000000	3.96398274
+open journal	systems	13	0.13000000	5.08791284
+paid	particular	5	0.05000000	5.16795555
+paid	particular attention	5	0.05000000	6.04342429
+press	slovenia	13	0.13000000	3.24708148
+press	university	13	0.13000000	2.78237354
+press slovenia	university	13	0.13000000	3.33093949
+purposes	specific	5	0.05000000	6.44888939
+read	same	7	0.07000000	3.23001357
+read	same author	7	0.07000000	3.40436696
+read articles	same	7	0.07000000	3.45315712
+read articles	same author	7	0.07000000	3.62751051
+ris	zotero	16	0.16000000	2.80083193
+ris	zotero mendeley	16	0.16000000	3.49397912
+sharealike	under	14	0.14000000	0.87042722
+sharealike	work	13	0.13000000	0.96998274
+slovenia	university	13	0.13000000	2.32635615
+students	university	5	0.05000000	2.86093586
+study	through	5	0.05000000	5.01380487
+study	within	5	0.05000000	5.01380487
+under	work	15	0.15000000	0.96775060
+univerze	zalo	13	0.13000000	4.80023077

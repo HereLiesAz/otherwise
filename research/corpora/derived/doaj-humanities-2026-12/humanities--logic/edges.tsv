@@ -1,0 +1,22 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+artificial	intelligence	5	0.10000000	3.90399083
+directions	new	6	0.12000000	0.50279345
+directions	russellian	6	0.12000000	0.50279345
+directions	russellian theory	6	0.12000000	0.72593700
+directions	theory	6	0.12000000	0.43825493
+directions	time	6	0.12000000	0.03278982
+neither	nor	5	0.10000000	3.90399083
+new	russellian	6	0.12000000	0.50279345
+new	russellian theory	6	0.12000000	0.72593700
+new	theory	6	0.12000000	0.43825493
+new	time	6	0.12000000	0.03278982
+new directions	russellian	6	0.12000000	0.72593700
+new directions	russellian theory	6	0.12000000	0.94908055
+new directions	theory	6	0.12000000	0.66139848
+new directions	time	6	0.12000000	0.25593337
+relations	time	5	0.10000000	1.64222774
+russellian	theory	6	0.12000000	0.43825493
+russellian	time	6	0.12000000	0.03278982
+russellian theory	time	6	0.12000000	0.25593337
+temporal	time	5	0.10000000	1.64222774
+theory	time	8	0.16000000	0.25593337
