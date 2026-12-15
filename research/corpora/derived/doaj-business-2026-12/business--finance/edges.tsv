@@ -1,0 +1,3872 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+able	content	5	0.05000000	4.57425032
+able	following	5	0.05000000	5.93008547
+able	following link	5	0.05000000	5.93008547
+able	link	5	0.05000000	3.64770309
+able	read	5	0.05000000	5.93008547
+able	share	5	0.05000000	5.74776392
+about	article	5	0.05000000	1.70389427
+about	changes	6	0.06000000	3.10764895
+about	learn	5	0.05000000	3.53146319
+about	learn more	5	0.05000000	3.71378475
+about	link	5	0.05000000	2.59455317
+about	link learn	5	0.05000000	3.71378475
+about	link learn more	5	0.05000000	3.92142411
+about	more	5	0.05000000	2.77769139
+about	moved	5	0.05000000	3.35087926
+about	nature	5	0.05000000	2.87545556
+about	nature link	5	0.05000000	3.65316013
+about	nature link learn	5	0.05000000	3.84731614
+about	springer	5	0.05000000	2.72517336
+about	springer nature	5	0.05000000	2.90285453
+about	springer nature link	5	0.05000000	3.71378475
+about	website	5	0.05000000	3.65316013
+about	website changes	5	0.05000000	3.71378475
+about website	changes	5	0.05000000	3.13117944
+about website	learn	5	0.05000000	3.73731525
+about website	learn more	5	0.05000000	3.91963680
+about website	link	5	0.05000000	2.80040523
+about website	link learn	5	0.05000000	3.91963680
+about website	link learn more	5	0.05000000	4.12727617
+about website	more	5	0.05000000	2.98354344
+about website	moved	5	0.05000000	3.55673131
+about website	nature	5	0.05000000	3.08130761
+about website	nature link	5	0.05000000	3.85901218
+about website	nature link learn	5	0.05000000	4.05316820
+about website	springer	5	0.05000000	2.93102541
+about website	springer nature	5	0.05000000	3.10870659
+about website	springer nature link	5	0.05000000	3.91963680
+about website changes	learn	5	0.05000000	3.81142322
+about website changes	learn more	5	0.05000000	3.99374478
+about website changes	link	5	0.05000000	2.87451320
+about website changes	link learn	5	0.05000000	3.99374478
+about website changes	link learn more	5	0.05000000	4.20138414
+about website changes	more	5	0.05000000	3.05765142
+about website changes	moved	5	0.05000000	3.63083928
+about website changes	nature	5	0.05000000	3.15541559
+about website changes	nature link	5	0.05000000	3.93312015
+about website changes	nature link learn	5	0.05000000	4.12727617
+about website changes	springer	5	0.05000000	3.00513338
+about website changes	springer nature	5	0.05000000	3.18281456
+about website changes	springer nature link	5	0.05000000	3.99374478
+abstract	study	6	0.06000000	4.44696693
+abstractthis	article	6	0.06000000	2.38931941
+abstractthis	article research	6	0.06000000	3.60508679
+abstractthis	article research article	6	0.06000000	3.85398283
+abstractthis	examines	5	0.05000000	3.62910166
+abstractthis	research	6	0.06000000	2.66093910
+abstractthis	research article	6	0.06000000	3.66924873
+abstractthis	study	6	0.06000000	2.28748268
+abstractthis	study examines	5	0.05000000	4.36480846
+abstractthis	type	6	0.06000000	3.42937839
+abstractthis study	article	6	0.06000000	2.62699106
+abstractthis study	article research	6	0.06000000	3.84275844
+abstractthis study	article research article	6	0.06000000	4.09165449
+abstractthis study	examines	5	0.05000000	3.86677331
+abstractthis study	research	6	0.06000000	2.89861075
+abstractthis study	research article	6	0.06000000	3.90692038
+abstractthis study	type	6	0.06000000	3.66705004
+abstractthis study examines	article	5	0.05000000	2.75704419
+abstractthis study examines	article research	5	0.05000000	3.97281157
+abstractthis study examines	article research article	5	0.05000000	4.22170761
+abstractthis study examines	research	5	0.05000000	3.02866388
+abstractthis study examines	research article	5	0.05000000	4.03697351
+abstractthis study examines	type	5	0.05000000	3.79710317
+academy	sciences	5	0.05000000	5.74222374
+accepted	november	5	0.05000000	9.33128286
+access	access article	5	0.05000000	4.89098731
+access	article	6	0.06000000	1.67712403
+access	commons	5	0.05000000	2.51144118
+access	commons attribution	5	0.05000000	3.19537170
+access	creative	5	0.05000000	2.47954782
+access	creative commons	5	0.05000000	2.49764786
+access	creative commons attribution	5	0.05000000	3.21389075
+access	full	5	0.05000000	4.08005710
+access	full access	5	0.05000000	4.48552220
+access	licensed	5	0.05000000	3.49227043
+access	licensed under	5	0.05000000	3.48000034
+access	open	35	0.35000000	5.37828244
+access	open access	5	0.05000000	3.77584572
+access	open access article	5	0.05000000	5.17866939
+access	under	5	0.05000000	3.30175211
+access article	full	5	0.05000000	5.74776392
+access article	full access	5	0.05000000	6.15322903
+access article	open	5	0.05000000	5.10007911
+across	alternative	5	0.05000000	7.89619833
+across	both	5	0.05000000	7.89619833
+across	different	6	0.06000000	7.89619833
+across	groups	5	0.05000000	7.89619833
+adam	faculty	29	0.29000000	3.17515169
+adam	history	29	0.29000000	2.54298702
+adam	history pozna	29	0.29000000	3.17897578
+adam	mickiewicz	29	0.29000000	3.43029021
+adam	mickiewicz university	29	0.29000000	3.76676245
+adam	mickiewicz university faculty	29	0.29000000	3.98990600
+adam	pozna	29	0.29000000	2.85461823
+adam	university	29	0.29000000	3.31415056
+adam	university faculty	29	0.29000000	3.58444089
+adam mickiewicz	faculty	29	0.29000000	3.58061680
+adam mickiewicz	history	29	0.29000000	2.94845212
+adam mickiewicz	history pozna	29	0.29000000	3.58444089
+adam mickiewicz	pozna	29	0.29000000	3.26008334
+adam mickiewicz	university	29	0.29000000	3.71961567
+adam mickiewicz	university faculty	29	0.29000000	3.98990600
+adam mickiewicz university	faculty	29	0.29000000	3.98608190
+adam mickiewicz university	history	29	0.29000000	3.35391723
+adam mickiewicz university	history pozna	29	0.29000000	3.98990600
+adam mickiewicz university	pozna	29	0.29000000	3.66554845
+adaptation	any	5	0.05000000	3.66832238
+adaptation	any medium	5	0.05000000	3.62750038
+adaptation	distribution	5	0.05000000	3.72181106
+adaptation	format	5	0.05000000	3.79001931
+adaptation	international	5	0.05000000	3.37285816
+adaptation	international license	5	0.05000000	3.38848348
+adaptation	license	5	0.05000000	3.38848348
+adaptation	medium	5	0.05000000	3.62750038
+adaptation	permits	5	0.05000000	3.57871022
+adaptation	permits use	5	0.05000000	3.67879368
+adaptation	permits use sharing	5	0.05000000	3.85064393
+adaptation	reproduction	5	0.05000000	3.67879368
+adaptation	sharing	5	0.05000000	3.32739579
+adaptation	use	5	0.05000000	2.95455591
+adaptation	use sharing	5	0.05000000	3.85064393
+adaptation distribution	any	5	0.05000000	3.73731525
+adaptation distribution	any medium	5	0.05000000	3.69649325
+adaptation distribution	format	5	0.05000000	3.85901218
+adaptation distribution	international	5	0.05000000	3.44185103
+adaptation distribution	international license	5	0.05000000	3.45747635
+adaptation distribution	license	5	0.05000000	3.45747635
+adaptation distribution	medium	5	0.05000000	3.69649325
+adaptation distribution	permits	5	0.05000000	3.64770309
+adaptation distribution	permits use	5	0.05000000	3.74778655
+adaptation distribution	permits use sharing	5	0.05000000	3.91963680
+adaptation distribution	reproduction	5	0.05000000	3.74778655
+adaptation distribution	sharing	5	0.05000000	3.39638866
+adaptation distribution	use	5	0.05000000	3.02354878
+adaptation distribution	use sharing	5	0.05000000	3.91963680
+additional	information	5	0.05000000	7.32980286
+administrative	analysis	5	0.05000000	2.92585607
+administrative	archival	6	0.06000000	4.65131446
+administrative	based	6	0.06000000	3.52173995
+administrative	contemporary	8	0.08000000	4.11349790
+administrative	data	6	0.06000000	2.71624453
+administrative	documents	7	0.07000000	5.40846122
+administrative	relevant	5	0.05000000	5.00529761
+administrative	sources	6	0.06000000	4.20276577
+administrative	statistical	7	0.07000000	4.44502371
+administrative	statistical data	5	0.05000000	4.97354891
+affiliations	authors	5	0.05000000	6.15322903
+affiliations	claims	5	0.05000000	4.41862797
+affiliations	institutional	5	0.05000000	5.14770716
+affiliations	jurisdictional	5	0.05000000	4.41862797
+affiliations	jurisdictional claims	5	0.05000000	4.47925259
+affiliations	maps	5	0.05000000	4.85394604
+affiliations	published	5	0.05000000	4.53054589
+affiliations	published maps	5	0.05000000	4.68689196
+against	background	8	0.08000000	5.34926748
+against	second	5	0.05000000	3.91678373
+against	second world	5	0.05000000	4.17706683
+against	second world war	5	0.05000000	4.22315794
+against	war	6	0.06000000	3.67529104
+against	world	5	0.05000000	4.03456677
+against	world war	5	0.05000000	4.05031513
+agrarian	economic	6	0.06000000	4.53549231
+agrarian	policy	5	0.05000000	6.32362201
+agrarpolitik	der	7	0.07000000	2.58907630
+agrarpolitik	die	7	0.07000000	2.68898233
+agrarpolitik	und	6	0.06000000	2.41953556
+agricultural	analysis	5	0.05000000	2.77405006
+agricultural	article	6	0.06000000	2.07788325
+agricultural	article examines	5	0.05000000	5.98489371
+agricultural	during	5	0.05000000	3.10009300
+agricultural	economic	5	0.05000000	2.48838615
+agricultural	examines	5	0.05000000	3.31766550
+agricultural	food	5	0.05000000	3.94367338
+agricultural	german	6	0.06000000	5.10250453
+agricultural	land	5	0.05000000	5.98489371
+agricultural	livestock	5	0.05000000	5.98489371
+agricultural	output	5	0.05000000	6.67804089
+agricultural	production	14	0.14000000	5.46695062
+agriculture	article	5	0.05000000	1.68090475
+agriculture	article examines	5	0.05000000	5.77023677
+agriculture	during	6	0.06000000	3.06775762
+agriculture	economic	5	0.05000000	2.27372921
+agriculture	examines	5	0.05000000	3.10300857
+agriculture	food	10	0.10000000	4.42216362
+agriculture	food supply	5	0.05000000	5.30023314
+agriculture	german	6	0.06000000	4.88784759
+agriculture	second	7	0.07000000	3.43948080
+agriculture	second world	7	0.07000000	3.69976390
+agriculture	second world war	7	0.07000000	3.74585501
+agriculture	supply	5	0.05000000	5.12838289
+agriculture	war	5	0.05000000	2.67919432
+agriculture	world	5	0.05000000	3.22079160
+agriculture	world war	5	0.05000000	3.23653996
+aim	analyze	8	0.08000000	6.17854683
+aim	study	16	0.16000000	4.04150182
+aims	scope	7	0.07000000	7.94498849
+aims	study	13	0.13000000	4.01618401
+ainsi	que	5	0.05000000	7.60851626
+ais	fran	7	0.07000000	6.22222190
+ais	france	7	0.07000000	5.81675679
+ais	pdf	7	0.07000000	5.34973379
+ais	pdf fran	7	0.07000000	6.50990397
+ais france	fran	7	0.07000000	6.50990397
+ais france	pdf	7	0.07000000	5.63741586
+ais france	pdf fran	7	0.07000000	6.79758604
+allem	vor	7	0.07000000	6.73602815
+als	auch	5	0.05000000	5.42568042
+als	dass	5	0.05000000	3.16301193
+als	der	9	0.09000000	1.84713896
+als	des	8	0.08000000	2.99569683
+als	die	13	0.13000000	2.31476976
+als	ein	5	0.05000000	4.51812337
+als	und	9	0.09000000	1.83174889
+among	evidence	5	0.05000000	5.90767188
+among	study	8	0.08000000	3.96145911
+analyse	auf	6	0.06000000	2.27321282
+analyse	critique	5	0.05000000	5.48539965
+analyse	daten	5	0.05000000	3.27712524
+analyse	der	9	0.09000000	1.07394907
+analyse	des	5	0.05000000	1.75250331
+analyse	die	15	0.15000000	1.68468072
+analyse	eine	8	0.08000000	2.72855929
+analyse	mit	8	0.08000000	3.66286852
+analyse	sich	7	0.07000000	2.70392198
+analyse	sources	5	0.05000000	3.36914414
+analyse	sur	7	0.07000000	4.43557753
+analyse	sur une	5	0.05000000	6.17854683
+analyse	tzt	5	0.05000000	2.41734672
+analyse	tzt sich	5	0.05000000	2.60620120
+analyse	und	11	0.11000000	1.25922970
+analyse	une	6	0.06000000	4.41495824
+analyse	zur	5	0.05000000	3.19286490
+analyse critique	sur	5	0.05000000	7.25184131
+analyses	using	5	0.05000000	5.61771079
+analysieren	augenmerk	5	0.05000000	4.66935434
+analysieren	besonderes	5	0.05000000	4.51812337
+analysieren	besonderes augenmerk	5	0.05000000	4.87229518
+analysieren	dabei	5	0.05000000	4.19172678
+analysieren	den	9	0.09000000	3.61162703
+analysieren	der	8	0.08000000	1.72935592
+analysieren	die	6	0.06000000	1.54157987
+analysieren	und	11	0.11000000	2.03241959
+analysis	article	7	0.07000000	0.98128506
+analysis	based	21	0.21000000	3.37194803
+analysis	combines	8	0.08000000	3.74553345
+analysis	comparative	9	0.09000000	4.44646277
+analysis	contemporary	11	0.11000000	3.02939675
+analysis	critical	5	0.05000000	5.42729202
+analysis	data	21	0.21000000	2.56645261
+analysis	economic	8	0.08000000	1.70764091
+analysis	financial	5	0.05000000	2.55939312
+analysis	historical	6	0.06000000	2.71924182
+analysis	methodologically	9	0.09000000	2.95168776
+analysis	model	5	0.05000000	3.54022237
+analysis	performance	5	0.05000000	2.59407868
+analysis	production	6	0.06000000	3.36890389
+analysis	qualitative	6	0.06000000	4.27461251
+analysis	quantitative	11	0.11000000	3.02939675
+analysis	regression	6	0.06000000	4.82115622
+analysis	research	11	0.11000000	1.70488988
+analysis	results	5	0.05000000	2.99367867
+analysis	shows	5	0.05000000	3.90123572
+analysis	social	5	0.05000000	1.49939567
+analysis	sources	7	0.07000000	2.95436156
+analysis	statistical	11	0.11000000	3.49445395
+analysis	statistical data	6	0.06000000	3.75331559
+analysis	structural	9	0.09000000	3.09191711
+analysis	study	13	0.13000000	1.49848754
+analysis	through	5	0.05000000	3.18658233
+analysis	using	12	0.12000000	2.58918869
+analyze	main	5	0.05000000	5.01539602
+analyze	main objective	5	0.05000000	6.32164768
+analyze	objective	6	0.06000000	5.77308173
+analyze	study	15	0.15000000	3.49145548
+analyzed	data	5	0.05000000	4.15989018
+analyzed	using	7	0.07000000	5.07871429
+any	distribution	5	0.05000000	3.47495098
+any	format	5	0.05000000	3.54315923
+any	give	5	0.05000000	3.97847730
+any	give appropriate	5	0.05000000	4.17914800
+any	give appropriate credit	5	0.05000000	4.07378748
+any	long	5	0.05000000	3.44251571
+any	medium	5	0.05000000	3.38064030
+any	permits	5	0.05000000	3.33185014
+any	permits use	5	0.05000000	3.43193360
+any	permits use sharing	5	0.05000000	3.60378385
+any	reproduction	5	0.05000000	3.43193360
+any	sharing	5	0.05000000	3.08053571
+any	sharing adaptation	5	0.05000000	3.66832238
+any	sharing adaptation distribution	5	0.05000000	3.73731525
+any	use	6	0.06000000	2.89001739
+any	use sharing	5	0.05000000	3.60378385
+any	use sharing adaptation	5	0.05000000	3.66832238
+any medium	appropriate	5	0.05000000	4.11634710
+any medium	appropriate credit	5	0.05000000	4.03296549
+any medium	distribution	5	0.05000000	3.43412899
+any medium	format	5	0.05000000	3.50233724
+any medium	give	5	0.05000000	3.93765531
+any medium	give appropriate	5	0.05000000	4.13832600
+any medium	give appropriate credit	5	0.05000000	4.03296549
+any medium	long	5	0.05000000	3.40169371
+any medium	permits	5	0.05000000	3.29102814
+any medium	permits use	5	0.05000000	3.39111160
+any medium	permits use sharing	5	0.05000000	3.56296186
+any medium	reproduction	5	0.05000000	3.39111160
+any medium	sharing	5	0.05000000	3.03971372
+any medium	sharing adaptation	5	0.05000000	3.62750038
+any medium	sharing adaptation distribution	5	0.05000000	3.69649325
+any medium	use	5	0.05000000	2.66687384
+any medium	use sharing	5	0.05000000	3.56296186
+any medium	use sharing adaptation	5	0.05000000	3.62750038
+anyone	following	5	0.05000000	6.33555058
+anyone	following link	5	0.05000000	6.33555058
+anyone	link	5	0.05000000	4.05316820
+anyone	share	5	0.05000000	6.15322903
+approach	combines	5	0.05000000	4.64582384
+approach	data	5	0.05000000	2.50166211
+approach	economic	9	0.09000000	3.19571796
+approach	historical	9	0.09000000	4.49500095
+approach	methodologically	7	0.07000000	4.07066736
+approach	quantitative	10	0.10000000	4.30438059
+approach	social	6	0.06000000	3.05201124
+approach	study	7	0.07000000	2.24974235
+approach	using	5	0.05000000	3.08401398
+appropriate	author	5	0.05000000	3.36022512
+appropriate	credit	6	0.06000000	3.99118396
+appropriate	format	5	0.05000000	4.27886603
+appropriate	give	5	0.05000000	4.71418410
+appropriate	long	5	0.05000000	4.17822250
+appropriate	medium	5	0.05000000	4.11634710
+appropriate	original	5	0.05000000	4.62717272
+appropriate	original author	5	0.05000000	4.71418410
+appropriate credit	author	5	0.05000000	3.27684351
+appropriate credit	format	5	0.05000000	4.19548442
+appropriate credit	give	5	0.05000000	4.63080249
+appropriate credit	long	5	0.05000000	4.09484089
+appropriate credit	medium	5	0.05000000	4.03296549
+appropriate credit	original	5	0.05000000	4.54379111
+appropriate credit	original author	5	0.05000000	4.63080249
+appropriate credit	source	5	0.05000000	4.38964043
+appropriate credit	source provide	5	0.05000000	4.46374841
+arbeitskr	der	8	0.08000000	2.72260769
+arbeitskr	die	5	0.05000000	2.35251009
+arbeitskr	und	7	0.07000000	2.57368624
+archival	contemporary	7	0.07000000	4.12054846
+archival	data	5	0.05000000	2.67450492
+archival	documents	5	0.05000000	5.21257094
+archival	materials	7	0.07000000	5.62050214
+archival	methodologically	7	0.07000000	4.24351017
+archival	relevant	5	0.05000000	5.14587956
+archival	statistical	6	0.06000000	4.43145498
+archival	statistical data	5	0.05000000	5.11413086
+archival materials	contemporary	5	0.05000000	5.45178304
+archival materials	methodologically	5	0.05000000	5.57474475
+area	research	5	0.05000000	4.82042335
+article	article abstractthis	6	0.06000000	2.65168367
+article	article abstractthis study	6	0.06000000	2.97326729
+article	article research	28	0.28000000	2.70485843
+article	attribution	5	0.05000000	1.43085375
+article	author	12	0.12000000	1.67241814
+article	author email	12	0.12000000	2.55637349
+article	available	5	0.05000000	1.16780898
+article	based	6	0.06000000	1.24069670
+article	cite	5	0.05000000	4.54880365
+article	commons	5	0.05000000	0.78296316
+article	commons attribution	5	0.05000000	1.46689369
+article	commons licence	5	0.05000000	1.37074982
+article	commons licence unless	5	0.05000000	2.35157908
+article	concludes	5	0.05000000	4.54880365
+article	contemporary	5	0.05000000	1.36245102
+article	corresponding	12	0.12000000	2.19742840
+article	corresponding author	12	0.12000000	2.47983341
+article	corresponding author email	12	0.12000000	2.62699106
+article	creative	5	0.05000000	0.75106980
+article	creative commons	5	0.05000000	0.76916984
+article	creative commons attribution	5	0.05000000	1.48541273
+article	creative commons licence	5	0.05000000	1.37074982
+article	currently	5	0.05000000	2.75704419
+article	currently available	5	0.05000000	2.93936574
+article	development	9	0.09000000	2.85420793
+article	economic	7	0.07000000	0.69562115
+article	email	12	0.12000000	2.33322994
+article	examines	23	0.23000000	2.71448457
+article	full	5	0.05000000	2.35157908
+article	full access	5	0.05000000	2.75704419
+article	historical	6	0.06000000	1.84075345
+article	images	5	0.05000000	1.72742477
+article	included	5	0.05000000	1.34605721
+article	indicated	5	0.05000000	1.84075345
+article	indicated otherwise	5	0.05000000	1.90974633
+article	intended	5	0.05000000	2.06389701
+article	intended use	5	0.05000000	2.06389701
+article	licence	5	0.05000000	0.78760354
+article	licence unless	5	0.05000000	2.15090838
+article	licence unless indicated	5	0.05000000	2.24621856
+article	licensed	5	0.05000000	1.76379241
+article	licensed under	5	0.05000000	1.75152232
+article	link	5	0.05000000	0.65698336
+article	material	6	0.06000000	1.58697293
+article	methodologically	10	0.10000000	2.17855991
+article	number	5	0.05000000	1.93873386
+article	open	6	0.06000000	1.88621583
+article	open access	6	0.06000000	2.22968926
+article	other	6	0.06000000	2.22968926
+article	other third	5	0.05000000	2.35157908
+article	other third party	5	0.05000000	2.60289351
+article	otherwise	5	0.05000000	1.71559031
+article	party	5	0.05000000	2.22641593
+article	party material	5	0.05000000	2.46936211
+article	research	31	0.31000000	1.86249344
+article	research article	28	0.28000000	2.76902038
+article	research article abstractthis	6	0.06000000	3.00835861
+article	role	5	0.05000000	1.88157545
+article	save	5	0.05000000	4.54880365
+article	share	5	0.05000000	2.75704419
+article	shareable	5	0.05000000	2.35157908
+article	shareable link	5	0.05000000	2.46936211
+article	study	9	0.09000000	0.25227439
+article	study examines	6	0.06000000	2.10645662
+article	third	6	0.06000000	2.29751186
+article	third party	5	0.05000000	2.52065541
+article	third party material	5	0.05000000	2.75704419
+article	type	28	0.28000000	2.52915003
+article	under	5	0.05000000	1.57327409
+article	unless	5	0.05000000	1.90974633
+article	unless indicated	5	0.05000000	1.98385430
+article	unless indicated otherwise	5	0.05000000	2.06389701
+article	use	5	0.05000000	0.88012691
+article	volume	5	0.05000000	3.45019137
+article abstractthis	article research	6	0.06000000	3.86745105
+article abstractthis	examines	5	0.05000000	3.89146593
+article abstractthis	research	6	0.06000000	2.92330336
+article abstractthis	study	6	0.06000000	2.54984694
+article abstractthis	study examines	5	0.05000000	4.62717272
+article abstractthis	type	6	0.06000000	3.69174265
+article abstractthis study	article research	6	0.06000000	4.18903467
+article abstractthis study	examines	5	0.05000000	4.21304955
+article abstractthis study	research	6	0.06000000	3.24488699
+article abstractthis study	type	6	0.06000000	4.01332627
+article number	volume	5	0.05000000	8.23267057
+article research	author	12	0.12000000	2.88818552
+article research	author email	12	0.12000000	3.77214087
+article research	corresponding	12	0.12000000	3.41319578
+article research	corresponding author	12	0.12000000	3.69560079
+article research	corresponding author email	12	0.12000000	3.84275844
+article research	email	11	0.11000000	3.46198594
+article research	examines	6	0.06000000	2.58651721
+article research	study	9	0.09000000	1.46804177
+article research	study examines	6	0.06000000	3.32222400
+article research	type	28	0.28000000	3.74491741
+article research article	author	12	0.12000000	3.13708157
+article research article	author email	12	0.12000000	4.02103692
+article research article	corresponding	12	0.12000000	3.66209183
+article research article	corresponding author	12	0.12000000	3.94449684
+article research article	corresponding author email	12	0.12000000	4.09165449
+article research article	email	12	0.12000000	3.79789337
+article research article	examines	6	0.06000000	2.83541325
+article research article	study	9	0.09000000	1.71693782
+article research article	study examines	6	0.06000000	3.57112005
+article research article	type	28	0.28000000	3.99381346
+articles	books	6	0.06000000	3.48600082
+articles	discover	5	0.05000000	3.95600445
+articles	latest	5	0.05000000	3.61953221
+articles	news	5	0.05000000	3.16754709
+articles	related	5	0.05000000	3.21406710
+articles	related subjects	5	0.05000000	3.36821778
+articles	related subjects suggested	5	0.05000000	3.61953221
+articles	subjects	5	0.05000000	3.31415056
+articles	subjects suggested	5	0.05000000	3.61953221
+articles	subjects suggested using	5	0.05000000	3.86069427
+articles	suggested	5	0.05000000	3.48600082
+articles	suggested using	5	0.05000000	3.69364018
+articles	suggested using machine	5	0.05000000	3.86069427
+articles	using	5	0.05000000	2.54501747
+articles	using machine	5	0.05000000	3.69364018
+articles	using machine learning	5	0.05000000	3.77368289
+articles	vol	27	0.27000000	5.29174653
+articles books	discover	5	0.05000000	4.19548442
+articles books	latest	5	0.05000000	3.85901218
+articles books	machine	5	0.05000000	3.79001931
+articles books	machine learning	5	0.05000000	3.91785268
+articles books	news	5	0.05000000	3.40702706
+articles books	related	5	0.05000000	3.45354707
+articles books	related subjects	5	0.05000000	3.60769775
+articles books	related subjects suggested	5	0.05000000	3.85901218
+articles books	subjects	5	0.05000000	3.55363053
+articles books	subjects suggested	5	0.05000000	3.85901218
+articles books	subjects suggested using	5	0.05000000	4.10017424
+articles books	suggested	5	0.05000000	3.72548079
+articles books	suggested using	5	0.05000000	3.93312015
+articles books	suggested using machine	5	0.05000000	4.10017424
+articles books	using	5	0.05000000	2.78449744
+articles books	using machine	5	0.05000000	3.93312015
+articles books	using machine learning	5	0.05000000	4.01316286
+artificial	intelligence	8	0.08000000	8.86127923
+assess	economic	6	0.06000000	4.53549231
+assess	study	5	0.05000000	3.65850957
+assets	return	5	0.05000000	9.33128286
+associated	characteristics	5	0.05000000	6.91536908
+associated	more	5	0.05000000	3.89983418
+associated	positively	6	0.06000000	7.60851626
+associated	results	6	0.06000000	5.35722446
+associated	while	6	0.06000000	5.78935781
+association	bank	5	0.05000000	4.53847195
+association	between	8	0.08000000	4.35454911
+association	shows	6	0.06000000	6.22969019
+association	significant	5	0.05000000	4.86537474
+association	study	5	0.05000000	2.68910901
+association between	study	5	0.05000000	4.44696693
+associations	bank	5	0.05000000	5.34081842
+associations	between	8	0.08000000	5.15689559
+attention	between	6	0.06000000	3.56296186
+attention	economic	6	0.06000000	3.06218657
+attention	paid	15	0.15000000	6.01636984
+attention	particular	15	0.15000000	5.90636895
+attention	special	6	0.06000000	7.06951976
+attribution	commons	7	0.07000000	2.78396469
+attribution	creative	7	0.07000000	2.75207133
+attribution	creative commons	7	0.07000000	2.77017137
+attribution	international	7	0.07000000	3.29943069
+attribution	international license	7	0.07000000	3.31505601
+attribution	license	7	0.07000000	3.31505601
+attribution	licensed	7	0.07000000	3.76479394
+attribution	licensed under	7	0.07000000	3.75252385
+attribution	permits	5	0.05000000	3.16881051
+attribution	permits use	5	0.05000000	3.26889397
+attribution	permits use sharing	5	0.05000000	3.44074423
+attribution	sharing	5	0.05000000	2.91749608
+attribution	sharing adaptation	5	0.05000000	3.50528275
+attribution	sharing adaptation distribution	5	0.05000000	3.57427562
+attribution	under	7	0.07000000	3.57427562
+attribution	use	5	0.05000000	2.54465620
+attribution	use sharing	5	0.05000000	3.44074423
+attribution	use sharing adaptation	5	0.05000000	3.50528275
+auch	der	5	0.05000000	2.11284212
+auch	die	7	0.07000000	2.54922038
+auch	und	6	0.06000000	2.27977361
+auf	aus	5	0.05000000	3.00291759
+auf	auswertung	8	0.08000000	3.06038895
+auf	breite	6	0.06000000	3.01003506
+auf	daten	6	0.06000000	2.52452724
+auf	dem	7	0.07000000	2.43594724
+auf	den	5	0.05000000	1.31573093
+auf	der	18	0.18000000	0.83217670
+auf	des	7	0.07000000	1.15405600
+auf	deutschen	5	0.05000000	2.04088084
+auf	die	20	0.20000000	1.03744324
+auf	die studie	13	0.13000000	3.05498645
+auf	eine	16	0.16000000	2.48678692
+auf	eine breite	6	0.06000000	3.37182510
+auf	methodisch	8	0.08000000	2.45553437
+auf	sich	20	0.20000000	2.81882456
+auf	sowie	11	0.11000000	2.37366440
+auf	ssische	6	0.06000000	3.01003506
+auf	ssischer	8	0.08000000	3.28001756
+auf	statistischer	6	0.06000000	3.37182510
+auf	studie	13	0.13000000	2.68461266
+auf	tzt	20	0.20000000	2.86872153
+auf	tzt sich	20	0.20000000	3.05757600
+auf	und	17	0.17000000	0.75962822
+auf	verwaltungsakten	6	0.06000000	3.60139955
+auf	war	5	0.05000000	1.45943765
+auf	zeitgen	15	0.15000000	2.69940405
+auf	zeitgen ssische	7	0.07000000	3.11199999
+auf	zeitgen ssischer	8	0.08000000	3.41104582
+auf eine	auswertung	6	0.06000000	3.60226591
+auf eine	breite	6	0.06000000	3.83959410
+auf eine	daten	5	0.05000000	3.17176472
+auf eine	der	8	0.08000000	0.85080552
+auf eine	die	10	0.10000000	1.17385509
+auf eine	die studie	6	0.06000000	3.11135560
+auf eine	methodisch	5	0.05000000	2.81508978
+auf eine	sich	14	0.14000000	3.29170865
+auf eine	ssischer	8	0.08000000	4.10957659
+auf eine	statistischer	6	0.06000000	4.20138414
+auf eine	studie	6	0.06000000	2.74098181
+auf eine	tzt	14	0.14000000	3.34160562
+auf eine	tzt sich	14	0.14000000	3.53046010
+auf eine	verwaltungsakten	5	0.05000000	4.24863703
+auf eine	zeitgen	9	0.09000000	3.01813747
+auf eine	zeitgen ssischer	8	0.08000000	4.24060485
+auf eine breite	die	5	0.05000000	2.21274815
+auf eine breite	sich	6	0.06000000	4.17645102
+auf eine breite	tzt	6	0.06000000	4.22634799
+auf eine breite	tzt sich	6	0.06000000	4.41520247
+aufmerksamkeit	besondere	6	0.06000000	6.41893219
+aufmerksamkeit	der	6	0.06000000	2.29516368
+aufmerksamkeit	gilt	6	0.06000000	5.13107790
+aufmerksamkeit	und	5	0.05000000	2.09745206
+aufmerksamkeit gilt	besondere	6	0.06000000	6.72121306
+aufmerksamkeit gilt	der	6	0.06000000	2.59744455
+aufmerksamkeit gilt	und	5	0.05000000	2.39973293
+aufzuzeigen	und	5	0.05000000	3.62350836
+augenmerk	besonderes	9	0.09000000	5.20307378
+augenmerk	dabei	5	0.05000000	4.28889053
+augenmerk	den	5	0.05000000	3.12100412
+augenmerk	der	7	0.07000000	1.69298828
+augenmerk	gilt	8	0.08000000	4.66243389
+augenmerk	gilt dabei	5	0.05000000	5.13197786
+augenmerk	und	5	0.05000000	1.34112597
+augenmerk gilt	besonderes	8	0.08000000	5.57591366
+augenmerk gilt	dabei	5	0.05000000	4.77951345
+augenmerk gilt	den	5	0.05000000	3.61162703
+augenmerk gilt	der	7	0.07000000	2.18361119
+augenmerk gilt	und	5	0.05000000	1.83174889
+augenmerk gilt dabei	besonderes	5	0.05000000	6.89766950
+aus	den	6	0.06000000	3.34499837
+aus	der	6	0.06000000	1.58051029
+aus	des	5	0.05000000	2.66452965
+aus	deutschen	5	0.05000000	3.88782672
+aus	die	5	0.05000000	1.49809476
+aus	sowie	6	0.06000000	3.61447448
+aus	und	9	0.09000000	1.97058534
+ausbeutung	der	9	0.09000000	3.06353428
+ausbeutung	und	7	0.07000000	2.79682979
+auswertung	daten	5	0.05000000	3.77661930
+auswertung	der	9	0.09000000	1.57344313
+auswertung	eine	10	0.10000000	3.45119690
+auswertung	sich	6	0.06000000	3.04926536
+auswertung	sowie auf	5	0.05000000	4.79097124
+auswertung	tzt	5	0.05000000	2.91684078
+auswertung	tzt sich	5	0.05000000	3.10569525
+auswertung	und	7	0.07000000	1.30673863
+auswertung	zeitgen	5	0.05000000	3.03520538
+author	com	6	0.06000000	2.77606822
+author	corresponding	18	0.18000000	3.63351845
+author	credit	5	0.05000000	2.27621163
+author	email	12	0.12000000	3.36385489
+author	give	5	0.05000000	3.18153333
+author	give appropriate	5	0.05000000	3.38220403
+author	give appropriate credit	5	0.05000000	3.27684351
+author	gmail	5	0.05000000	3.63351845
+author	gmail com	5	0.05000000	3.78766913
+author	google	5	0.05000000	3.93076998
+author	google scholar	5	0.05000000	4.19313424
+author	information	5	0.05000000	3.57794860
+author	link	5	0.05000000	1.68760830
+author	original	5	0.05000000	3.09452195
+author	provide	5	0.05000000	3.18153333
+author	publications	5	0.05000000	4.48081631
+author	pubmed	5	0.05000000	3.78766913
+author	pubmed google	5	0.05000000	4.19313424
+author	pubmed google scholar	5	0.05000000	4.48081631
+author	research	14	0.14000000	2.09818851
+author	research article	12	0.12000000	2.95234746
+author	scholar	5	0.05000000	3.75487931
+author	search	5	0.05000000	3.63351845
+author	source	5	0.05000000	2.94037127
+author	source provide	5	0.05000000	3.01447925
+author	view	5	0.05000000	2.24722409
+author email	com	6	0.06000000	3.66002357
+author email	corresponding	12	0.12000000	4.11200870
+author email	gmail	5	0.05000000	4.51747380
+author email	gmail com	5	0.05000000	4.67162448
+author email	research	12	0.12000000	2.82799318
+author email	research article	12	0.12000000	3.83630282
+author publications	view	5	0.05000000	5.99907835
+authors	declare	5	0.05000000	7.53952339
+authors	interests	5	0.05000000	6.84637621
+authors declare	interests	5	0.05000000	7.94498849
+availability	data	5	0.05000000	5.03535892
+available	currently	5	0.05000000	4.15852871
+available	data	30	0.30000000	3.44612372
+available	download	29	0.29000000	4.22998768
+available	download data	29	0.29000000	4.85167589
+available	link	5	0.05000000	2.05846788
+available	shareable	5	0.05000000	3.75306360
+available	shareable link	5	0.05000000	3.87084664
+available	sorry	5	0.05000000	4.15852871
+available	yet	29	0.29000000	4.55541008
+background	economic	5	0.05000000	2.74373284
+background	second	6	0.06000000	3.75533375
+background	second world	7	0.07000000	4.16976753
+background	second world war	7	0.07000000	4.21585864
+background	war	8	0.08000000	3.61920158
+background	world	7	0.07000000	4.02726747
+background	world war	7	0.07000000	4.04301583
+badania	hitlerowskich	5	0.05000000	5.01539602
+badania	komisji	5	0.05000000	5.27776029
+badania	polsce	6	0.06000000	4.17914800
+badania	wnej	5	0.05000000	5.05461674
+badania	wnej komisji	5	0.05000000	5.41129168
+badania	zbrodni	5	0.05000000	5.27776029
+badania	zbrodni hitlerowskich	5	0.05000000	5.41129168
+badania zbrodni	hitlerowskich	5	0.05000000	5.38003914
+badania zbrodni	komisji	5	0.05000000	5.64240340
+badania zbrodni	polsce	5	0.05000000	4.36146956
+badania zbrodni	wnej	5	0.05000000	5.41925985
+badania zbrodni	wnej komisji	5	0.05000000	5.77593479
+badania zbrodni hitlerowskich	komisji	5	0.05000000	5.86554695
+badania zbrodni hitlerowskich	polsce	5	0.05000000	4.58461311
+badania zbrodni hitlerowskich	wnej	5	0.05000000	5.64240340
+badania zbrodni hitlerowskich	wnej komisji	5	0.05000000	5.99907835
+balanced	panel	5	0.05000000	7.04890047
+bank	banks	6	0.06000000	4.25944794
+bank	between	8	0.08000000	3.07745404
+bank	effects	8	0.08000000	3.87596174
+bank	financial	5	0.05000000	3.42843097
+bank	level	6	0.06000000	4.79225247
+bank	observations	5	0.05000000	5.07255444
+bank	panel	5	0.05000000	4.01394748
+bank	performance	5	0.05000000	3.46311652
+bank	positive	6	0.06000000	3.92920625
+bank	profitability	6	0.06000000	5.69019407
+bank	study	12	0.12000000	2.28748268
+bank	using	7	0.07000000	2.91923004
+bank	whether	5	0.05000000	4.35041972
+bank	year	5	0.05000000	4.26818162
+bank	year observations	5	0.05000000	6.29632987
+bank year	observations	5	0.05000000	8.10750742
+banking	digital	6	0.06000000	6.22222190
+banking	sector	5	0.05000000	7.00498124
+banking	study	5	0.05000000	3.28381612
+banks	commercial	11	0.11000000	6.41893219
+banks	data	5	0.05000000	2.81615544
+banks	effects	5	0.05000000	4.22170761
+banks	panel	9	0.09000000	5.41748365
+banks	profitability	5	0.05000000	6.32362201
+banks	vietnamese	5	0.05000000	6.01346708
+based	contemporary	14	0.14000000	3.68412112
+based	contemporary statistical	6	0.06000000	5.23471854
+based	contemporary statistical data	5	0.05000000	5.84085434
+based	data	9	0.09000000	2.13271707
+based	documents	5	0.05000000	4.08299642
+based	economic	5	0.05000000	1.65119960
+based	framework	6	0.06000000	4.33677694
+based	including	6	0.06000000	4.49711959
+based	methodologically	6	0.06000000	2.95978498
+based	model	6	0.06000000	4.13610625
+based	research	11	0.11000000	2.11845219
+based	sources	6	0.06000000	3.21377320
+based	sources including	6	0.06000000	5.84085434
+based	statistical	11	0.11000000	3.90801627
+based	statistical data	6	0.06000000	4.16687791
+based	study	18	0.18000000	2.23747226
+based	theory	5	0.05000000	2.21918364
+because	research	6	0.06000000	4.82042335
+bedeutung	der	5	0.05000000	2.47574762
+bedeutung	die	5	0.05000000	2.57565364
+bedeutung	und	6	0.06000000	2.64267911
+bei	und	6	0.06000000	3.62350836
+beitrag	der	17	0.17000000	1.85699125
+beitrag	der vorliegende	6	0.06000000	5.71946445
+beitrag	die	15	0.15000000	1.83173413
+beitrag	eine	5	0.05000000	2.40560908
+beitrag	entwicklung	5	0.05000000	4.00321253
+beitrag	ern	5	0.05000000	3.27159907
+beitrag	methodisch	5	0.05000000	3.06750371
+beitrag	sich	5	0.05000000	2.51450316
+beitrag	und	10	0.10000000	1.31097294
+beitrag	untersucht	12	0.12000000	4.85926318
+beitrag	untersucht die	10	0.10000000	5.16244944
+beitrag	vorliegende	6	0.06000000	5.28414638
+beitrag untersucht	der	10	0.10000000	2.72260769
+beitrag untersucht	die	10	0.10000000	2.82251372
+beitrag untersucht	und	5	0.05000000	2.01407045
+beitrag untersucht die	der	10	0.10000000	3.23343332
+beitrag untersucht die	und	5	0.05000000	2.52489607
+ber	der	10	0.10000000	2.04966322
+ber	des	8	0.08000000	3.09286058
+ber	die	10	0.10000000	2.14956925
+ber	mit	5	0.05000000	4.06321853
+ber	und	11	0.11000000	2.12958333
+ber	von	5	0.05000000	3.98550955
+ber die	der	8	0.08000000	2.67381753
+ber die	des	6	0.06000000	3.65247637
+ber die	und	7	0.07000000	2.52489607
+berichte	sowie	5	0.05000000	4.97971543
+berichte	zeitgen	5	0.05000000	4.99530016
+berlin	bundesarchiv	5	0.05000000	5.54709322
+berlin	der	5	0.05000000	1.24100315
+berlin	des	7	0.07000000	2.84381630
+berlin	deutschen	8	0.08000000	4.20064477
+berlin	held	5	0.05000000	5.36477167
+berlin	now	5	0.05000000	5.36477167
+berlin	now held	5	0.05000000	5.83477529
+berlin	und	8	0.08000000	1.69561672
+berlin	verlag	7	0.07000000	5.98892597
+besetzten	den	5	0.05000000	3.42930548
+besetzten	der	8	0.08000000	2.13482103
+besetzten	des	7	0.07000000	3.26763055
+besetzten	die	7	0.07000000	2.10119566
+besetzten	und	9	0.09000000	2.23721400
+besondere	gilt	6	0.06000000	5.08851829
+besondere	und	6	0.06000000	2.23721400
+besondere aufmerksamkeit	der	6	0.06000000	2.54028614
+besondere aufmerksamkeit	gilt	6	0.06000000	5.37620036
+besondere aufmerksamkeit	und	6	0.06000000	2.52489607
+besondere aufmerksamkeit gilt	der	6	0.06000000	2.94575125
+besondere aufmerksamkeit gilt	und	6	0.06000000	2.93036118
+besonderes	dabei	5	0.05000000	4.13765956
+besonderes	der	7	0.07000000	1.54175731
+besonderes	gilt	8	0.08000000	4.51120292
+besonderes	gilt dabei	5	0.05000000	4.98074689
+besonderes	und	5	0.05000000	1.18989500
+besonderes augenmerk	dabei	5	0.05000000	4.49183137
+besonderes augenmerk	den	5	0.05000000	3.32394496
+besonderes augenmerk	der	7	0.07000000	1.89592912
+besonderes augenmerk	gilt	8	0.08000000	4.86537474
+besonderes augenmerk	gilt dabei	5	0.05000000	5.33491870
+besonderes augenmerk	und	5	0.05000000	1.54406682
+besonderes augenmerk gilt	dabei	5	0.05000000	5.08966837
+besonderes augenmerk gilt	den	5	0.05000000	3.92178196
+besonderes augenmerk gilt	der	7	0.07000000	2.49376612
+besonderes augenmerk gilt	und	5	0.05000000	2.14190382
+between	differences	5	0.05000000	5.64240340
+between	economic	5	0.05000000	1.45274866
+between	examines	8	0.08000000	2.75203164
+between	financial	5	0.05000000	2.77450450
+between	information	5	0.05000000	3.64092340
+between	level	5	0.05000000	3.95600445
+between	paid	6	0.06000000	3.67296276
+between	particular	7	0.07000000	3.71711254
+between	particular attention	6	0.06000000	4.60094953
+between	perceived	5	0.05000000	5.64240340
+between	performance	9	0.09000000	3.39697672
+between	polish	5	0.05000000	4.61278398
+between	positive	5	0.05000000	3.09295823
+between	relationship	17	0.17000000	4.38127218
+between	relationships	6	0.06000000	4.17606633
+between	research	9	0.09000000	1.71933056
+between	results	6	0.06000000	3.39111160
+between	show	5	0.05000000	3.75533375
+between	statistically	5	0.05000000	4.30740233
+between	study	16	0.16000000	1.92123828
+between	study examines	6	0.06000000	3.20005637
+between	two	5	0.05000000	3.51417170
+between	well	6	0.06000000	4.86921351
+between	whether	8	0.08000000	4.16649688
+between	within	5	0.05000000	3.42319992
+bev	der	10	0.10000000	2.11284212
+bev	die	11	0.11000000	2.30805833
+bev	lkerung	11	0.11000000	5.50264146
+bev	sowie	6	0.06000000	3.63598068
+bev	und	8	0.08000000	1.87430851
+bev lkerung	der	9	0.09000000	2.57802647
+bev lkerung	die	11	0.11000000	2.87860319
+bev lkerung	und	6	0.06000000	2.15717129
+bis	der	7	0.07000000	2.32671204
+bis	des	6	0.06000000	3.43890227
+bis	und	5	0.05000000	1.97484973
+bis	von	8	0.08000000	5.08923694
+blieb	die	5	0.05000000	3.73880445
+boden	und	5	0.05000000	3.62350836
+books	discover	5	0.05000000	4.07378748
+books	latest	5	0.05000000	3.73731525
+books	latest articles	5	0.05000000	3.66832238
+books	machine	5	0.05000000	3.66832238
+books	machine learning	5	0.05000000	3.79615575
+books	news	5	0.05000000	3.28533012
+books	related	5	0.05000000	3.33185014
+books	related subjects	5	0.05000000	3.48600082
+books	related subjects suggested	5	0.05000000	3.73731525
+books	subjects	5	0.05000000	3.43193360
+books	subjects suggested	5	0.05000000	3.73731525
+books	subjects suggested using	5	0.05000000	3.97847730
+books	suggested	5	0.05000000	3.60378385
+books	suggested using	5	0.05000000	3.81142322
+books	suggested using machine	5	0.05000000	3.97847730
+books	using	5	0.05000000	2.66280051
+books	using machine	5	0.05000000	3.81142322
+books	using machine learning	5	0.05000000	3.89146593
+breite	die	5	0.05000000	1.32289067
+breite	eine	6	0.06000000	3.17769946
+breite	sich	6	0.06000000	3.28659355
+breite	sich auf	5	0.05000000	4.19407365
+breite	sich auf eine	5	0.05000000	5.48028455
+breite	tzt	6	0.06000000	3.33649052
+breite	tzt sich	6	0.06000000	3.52534500
+breite	tzt sich auf	5	0.05000000	4.32011437
+broader	within	6	0.06000000	7.11207937
+bundesarchiv	held	5	0.05000000	6.37637258
+bundesarchiv	now	5	0.05000000	6.37637258
+bundesarchiv	now held	5	0.05000000	6.84637621
+bundesarchiv berlin	held	5	0.05000000	6.66405465
+bundesarchiv berlin	now	5	0.05000000	6.66405465
+bundesarchiv berlin	now held	5	0.05000000	7.13405828
+bus	doi	5	0.05000000	3.05991642
+bus	doi org	5	0.05000000	3.21406710
+bus	futur	5	0.05000000	5.43946256
+bus	https	5	0.05000000	2.94037127
+bus	https doi	5	0.05000000	3.11707484
+bus	https doi org	5	0.05000000	3.22961952
+bus	org	5	0.05000000	3.01339641
+business	future	5	0.05000000	6.91536908
+business	journal	5	0.05000000	6.44091110
+business journal	future	5	0.05000000	7.60851626
+cambridge	press	5	0.05000000	6.47481265
+cambridge	university	5	0.05000000	4.41276285
+cambridge	university press	5	0.05000000	7.53952339
+case	study	6	0.06000000	4.44696693
+causal	effects	6	0.06000000	5.83477529
+causal	rather	5	0.05000000	8.54282550
+central	role	6	0.06000000	6.66405465
+century	eighteenth	5	0.05000000	9.33128286
+changes	commons	5	0.05000000	2.00439628
+changes	commons licence	5	0.05000000	2.59218294
+changes	creative	5	0.05000000	1.97250291
+changes	creative commons	5	0.05000000	1.99060296
+changes	creative commons licence	5	0.05000000	2.59218294
+changes	images	5	0.05000000	2.94885789
+changes	indicate	5	0.05000000	2.90233787
+changes	learn	5	0.05000000	2.81532649
+changes	learn more	5	0.05000000	2.99764805
+changes	learn more about	5	0.05000000	3.20528742
+changes	licence	5	0.05000000	2.00903666
+changes	link	5	0.05000000	1.87841648
+changes	link learn	5	0.05000000	2.99764805
+changes	link learn more	5	0.05000000	3.20528742
+changes	made	5	0.05000000	2.87986502
+changes	more	5	0.05000000	2.06155469
+changes	more about	5	0.05000000	3.06218657
+changes	more about website	5	0.05000000	3.20528742
+changes	nature	5	0.05000000	2.15931886
+changes	nature link	5	0.05000000	2.93702343
+changes	nature link learn	5	0.05000000	3.13117944
+changes	other	5	0.05000000	3.26880082
+changes	other third	5	0.05000000	3.57301220
+changes	other third party	5	0.05000000	3.82432662
+changes	party	5	0.05000000	3.44784905
+changes	party material	5	0.05000000	3.69079523
+changes	springer	5	0.05000000	2.00903666
+changes	springer nature	5	0.05000000	2.18671783
+changes	springer nature link	5	0.05000000	2.99764805
+changes	third	5	0.05000000	3.33662342
+changes	third party	5	0.05000000	3.74208853
+changes	third party material	5	0.05000000	3.97847730
+changes	website	5	0.05000000	2.93702343
+characteristics	study	5	0.05000000	3.75381975
+ciowa	polityka	5	0.05000000	7.53952339
+citation	download	36	0.36000000	4.83147319
+citation	formats	31	0.31000000	5.23693829
+citation	more	33	0.33000000	4.51393815
+citation formats	more	31	0.31000000	5.62260077
+claims	institutional	5	0.05000000	4.39393536
+claims	institutional affiliations	5	0.05000000	4.55215936
+claims	jurisdictional	5	0.05000000	3.66485617
+claims	maps	5	0.05000000	4.10017424
+claims	nature	5	0.05000000	2.88715160
+claims	nature remains	5	0.05000000	4.41862797
+claims	nature remains neutral	5	0.05000000	4.41862797
+claims	neutral	5	0.05000000	3.93312015
+claims	published	5	0.05000000	3.77677408
+claims	published maps	5	0.05000000	3.93312015
+claims	regard	5	0.05000000	3.66485617
+claims	remains	5	0.05000000	4.19548442
+claims	remains neutral	5	0.05000000	4.19548442
+claims	springer	5	0.05000000	2.73686940
+claims	springer nature	5	0.05000000	2.91455057
+claims	springer nature remains	5	0.05000000	4.55215936
+cle	pologne	5	0.05000000	8.45581412
+cle	xviiie	7	0.07000000	8.45581412
+clipboard	copy	5	0.05000000	4.28142685
+clipboard	copy shareable	5	0.05000000	6.84637621
+clipboard	copy shareable link	5	0.05000000	7.53952339
+clipboard	link	5	0.05000000	3.64770309
+clipboard	shareable	5	0.05000000	5.34229881
+clipboard	shareable link	5	0.05000000	5.46008184
+collected	data	9	0.09000000	5.03535892
+com	corresponding	6	0.06000000	3.30107848
+com	corresponding author	6	0.06000000	3.58348350
+com	corresponding author email	6	0.06000000	3.73064114
+com	email	6	0.06000000	3.43688002
+com	gmail	5	0.05000000	4.39969077
+com	openjournaltheme	29	0.29000000	5.65245374
+com	themes	29	0.29000000	5.24698863
+combines	economic	5	0.05000000	2.98986591
+combines	historical	6	0.06000000	4.47147045
+combines	methodologically	7	0.07000000	4.45260197
+combines	quantitative	7	0.07000000	4.32964026
+combines	structural	5	0.05000000	4.25635907
+commercial	panel	6	0.06000000	5.74961749
+commercial	vietnamese	5	0.05000000	6.75106603
+commercial banks	panel	7	0.07000000	6.50990397
+commercial banks	vietnamese	5	0.05000000	7.35720183
+commons	creative	7	0.07000000	2.10418074
+commons	credit	5	0.05000000	2.26222539
+commons	credit line	5	0.05000000	2.73222902
+commons	included	5	0.05000000	2.36269592
+commons	indicate	5	0.05000000	2.69754346
+commons	indicated	5	0.05000000	2.85739216
+commons	indicated otherwise	5	0.05000000	2.92638503
+commons	intended	5	0.05000000	3.08053571
+commons	intended use	5	0.05000000	3.08053571
+commons	international	7	0.07000000	2.65154011
+commons	international license	7	0.07000000	2.66716542
+commons	licence	5	0.05000000	1.80424224
+commons	licence unless	5	0.05000000	3.16754709
+commons	licence unless indicated	5	0.05000000	3.26285727
+commons	license	7	0.07000000	2.66716542
+commons	licensed	7	0.07000000	3.11690335
+commons	licensed under	7	0.07000000	3.10463326
+commons	line	5	0.05000000	2.73222902
+commons	link	5	0.05000000	1.67362206
+commons	made	5	0.05000000	2.67507060
+commons	open access	5	0.05000000	3.06400641
+commons	otherwise	5	0.05000000	2.73222902
+commons	permits	5	0.05000000	2.52091992
+commons	permits use	5	0.05000000	2.62100338
+commons	permits use sharing	5	0.05000000	2.79285364
+commons	permitted	5	0.05000000	2.56971009
+commons	provide	5	0.05000000	3.16754709
+commons	source	5	0.05000000	2.92638503
+commons	source provide	5	0.05000000	3.00049300
+commons	under	7	0.07000000	2.92638503
+commons	unless	5	0.05000000	2.92638503
+commons	unless indicated	5	0.05000000	3.00049300
+commons	unless indicated otherwise	5	0.05000000	3.08053571
+commons	use	5	0.05000000	1.89676561
+commons	use sharing	5	0.05000000	2.79285364
+commons	use sharing adaptation	5	0.05000000	2.85739216
+commons attribution	creative	7	0.07000000	2.78811126
+commons attribution	international	7	0.07000000	3.33547063
+commons attribution	international license	7	0.07000000	3.35109595
+commons attribution	license	7	0.07000000	3.35109595
+commons attribution	licensed	7	0.07000000	3.80083388
+commons attribution	licensed under	7	0.07000000	3.78856379
+commons attribution	open access	5	0.05000000	3.74793693
+commons attribution	permits	5	0.05000000	3.20485045
+commons attribution	permits use	5	0.05000000	3.30493391
+commons attribution	permits use sharing	5	0.05000000	3.47678416
+commons attribution	sharing	5	0.05000000	2.95353602
+commons attribution	sharing adaptation	5	0.05000000	3.54132268
+commons attribution	sharing adaptation distribution	5	0.05000000	3.61031556
+commons attribution	under	7	0.07000000	3.61031556
+commons attribution	use	5	0.05000000	2.58069614
+commons attribution	use sharing	5	0.05000000	3.47678416
+commons attribution	use sharing adaptation	5	0.05000000	3.54132268
+commons licence	creative	5	0.05000000	2.35549517
+commons licence	credit	5	0.05000000	2.85001205
+commons licence	credit line	5	0.05000000	3.32001568
+commons licence	images	5	0.05000000	3.33185014
+commons licence	included	5	0.05000000	2.95048258
+commons licence	indicate	5	0.05000000	3.28533012
+commons licence	indicated	5	0.05000000	3.44517882
+commons licence	indicated otherwise	5	0.05000000	3.51417170
+commons licence	intended	5	0.05000000	3.66832238
+commons licence	intended use	5	0.05000000	3.66832238
+commons licence	line	5	0.05000000	3.32001568
+commons licence	link	5	0.05000000	2.26140873
+commons licence	made	5	0.05000000	3.26285727
+commons licence	otherwise	5	0.05000000	3.32001568
+commons licence	permitted	5	0.05000000	3.15749675
+commons licence	provide	5	0.05000000	3.75533375
+commons licence	source	5	0.05000000	3.51417170
+commons licence	source provide	5	0.05000000	3.58827967
+commons licence	unless	5	0.05000000	3.51417170
+commons licence	unless indicated	5	0.05000000	3.58827967
+commons licence	unless indicated otherwise	5	0.05000000	3.66832238
+commons licence	use	5	0.05000000	2.48455228
+commons licence unless	creative	5	0.05000000	3.33632442
+commons licence unless	credit	5	0.05000000	3.83084131
+commons licence unless	credit line	5	0.05000000	4.30084493
+commons licence unless	included	5	0.05000000	3.93131184
+commons licence unless	indicated	5	0.05000000	4.42600808
+commons licence unless	indicated otherwise	5	0.05000000	4.49500095
+commons licence unless	line	5	0.05000000	4.30084493
+commons licence unless	otherwise	5	0.05000000	4.30084493
+comparative	data	5	0.05000000	3.46674300
+comparative	economic	5	0.05000000	3.57301220
+comparative	study	5	0.05000000	2.87835101
+competing	interests	5	0.05000000	7.94498849
+compl	par	5	0.05000000	8.63813568
+conditions	economic	6	0.06000000	3.75533375
+conditions	political	5	0.05000000	6.28106240
+conditions	structural	5	0.05000000	4.83950536
+conditions	under	8	0.08000000	5.25714100
+conducted	study	6	0.06000000	3.67377704
+conducted	using	7	0.07000000	4.99867158
+conomie	dans	5	0.05000000	8.54282550
+conomique	histoire	5	0.05000000	8.54282550
+conomique	une	6	0.06000000	6.77923690
+consent	participate	5	0.05000000	9.33128286
+consequences	economic	5	0.05000000	3.66002357
+consequences	particular	5	0.05000000	5.58791522
+consequences	policy	6	0.06000000	5.81279639
+consequences	social	6	0.06000000	4.10410352
+considered	study	5	0.05000000	4.44696693
+constituted	key	5	0.05000000	8.16813205
+contemporary	data	12	0.12000000	2.72447502
+contemporary	documents	6	0.06000000	4.56939386
+contemporary	including	5	0.05000000	4.61887392
+contemporary	materials	5	0.05000000	4.45853127
+contemporary	official	5	0.05000000	4.98177941
+contemporary	relevant	5	0.05000000	4.32038093
+contemporary	research	5	0.05000000	1.63407072
+contemporary	sources	6	0.06000000	3.51784908
+contemporary	statistical	12	0.12000000	4.29910353
+contemporary	statistical data	10	0.10000000	4.98177941
+contemporary statistical	data	5	0.05000000	4.24690156
+content	following link	5	0.05000000	4.75657188
+content	initiative	5	0.05000000	3.80106043
+content	link	5	0.05000000	2.47418949
+content	main	6	0.06000000	4.28656825
+content	nature	5	0.05000000	2.75509188
+content	nature sharedit	5	0.05000000	4.28656825
+content	others	5	0.05000000	4.97971543
+content	provided	5	0.05000000	3.65795959
+content	read	5	0.05000000	4.75657188
+content	sharedit	5	0.05000000	4.06342470
+content	sharing	5	0.05000000	3.07017292
+content	sharing initiative	5	0.05000000	4.06342470
+content	similar	5	0.05000000	5.26739750
+content	skip	6	0.06000000	5.26739750
+content	springer	5	0.05000000	2.60480967
+content	springer nature	5	0.05000000	2.78249085
+content	springer nature sharedit	5	0.05000000	4.42009964
+content	viewed	5	0.05000000	4.97971543
+content sharing	initiative	5	0.05000000	4.68689196
+content sharing	nature	5	0.05000000	3.64092340
+content sharing	nature sharedit	5	0.05000000	5.17239977
+content sharing	provided	5	0.05000000	4.54379111
+content sharing	sharedit	5	0.05000000	4.94925622
+content sharing	springer	5	0.05000000	3.49064120
+content sharing	springer nature	5	0.05000000	3.66832238
+content sharing	springer nature sharedit	5	0.05000000	5.30593117
+content sharing initiative	nature	5	0.05000000	3.77445479
+content sharing initiative	nature sharedit	5	0.05000000	5.30593117
+content sharing initiative	provided	5	0.05000000	4.67732251
+content sharing initiative	sharedit	5	0.05000000	5.08278761
+content sharing initiative	springer	5	0.05000000	3.62417259
+content sharing initiative	springer nature	5	0.05000000	3.80185377
+content sharing initiative	springer nature sharedit	5	0.05000000	5.43946256
+context	economic	5	0.05000000	3.61557181
+context	study	7	0.07000000	3.25738286
+context	within	11	0.11000000	6.37448043
+contributes	study	9	0.09000000	4.44696693
+copy	copyright	5	0.05000000	3.47793161
+copy	copyright holder	5	0.05000000	3.35189089
+copy	creativecommons	5	0.05000000	3.67529104
+copy	creativecommons org	5	0.05000000	3.87596174
+copy	creativecommons org licenses	5	0.05000000	3.99374478
+copy	directly	5	0.05000000	3.58827967
+copy	holder	5	0.05000000	3.27590498
+copy	http	5	0.05000000	3.67529104
+copy	http creativecommons	5	0.05000000	3.99374478
+copy	http creativecommons org	5	0.05000000	4.28142685
+copy	licence	5	0.05000000	2.31198620
+copy	licence visit	5	0.05000000	3.43412899
+copy	licence visit http	5	0.05000000	3.67529104
+copy	licenses	5	0.05000000	3.50823696
+copy	link	5	0.05000000	2.18136602
+copy	obtain permission directly	5	0.05000000	3.77060122
+copy	org	5	0.05000000	1.70121002
+copy	org licenses	5	0.05000000	3.77060122
+copy	permission directly	5	0.05000000	3.77060122
+copy	shareable	5	0.05000000	3.87596174
+copy	shareable link	5	0.05000000	3.99374478
+copy	view	5	0.05000000	2.74098181
+copy	visit	5	0.05000000	3.43412899
+copy	visit http	5	0.05000000	3.67529104
+copy	visit http creativecommons	5	0.05000000	3.99374478
+copy shareable	link	5	0.05000000	4.74631538
+copyright	directly	5	0.05000000	4.25112150
+copyright	holder	6	0.06000000	4.12106837
+copyright	licence	5	0.05000000	2.97482803
+copyright	licence visit	5	0.05000000	4.09697082
+copyright	licence visit http	5	0.05000000	4.33813288
+copyright	need	5	0.05000000	4.02797795
+copyright	obtain	5	0.05000000	4.25112150
+copyright	obtain permission	5	0.05000000	4.43344306
+copyright	obtain permission directly	5	0.05000000	4.43344306
+copyright	permission	6	0.06000000	4.53880357
+copyright	permission directly	5	0.05000000	4.43344306
+copyright	view	5	0.05000000	3.40382364
+copyright holder	directly	5	0.05000000	4.12508078
+copyright holder	licence	5	0.05000000	2.84878731
+copyright holder	licence visit	5	0.05000000	3.97093010
+copyright holder	licence visit http	5	0.05000000	4.21209216
+copyright holder	need	5	0.05000000	3.90193723
+copyright holder	obtain	5	0.05000000	4.12508078
+copyright holder	obtain permission	5	0.05000000	4.30740233
+copyright holder	obtain permission directly	5	0.05000000	4.30740233
+copyright holder	permission	6	0.06000000	4.41276285
+copyright holder	permission directly	5	0.05000000	4.30740233
+copyright holder	view	5	0.05000000	3.27778292
+copyright holder	visit	5	0.05000000	3.97093010
+copyright holder	visit http	5	0.05000000	4.21209216
+copyright holder	visit http creativecommons	5	0.05000000	4.53054589
+corresponding	email	12	0.12000000	3.88886515
+corresponding	gmail	5	0.05000000	4.15852871
+corresponding	gmail com	5	0.05000000	4.31267939
+corresponding	research	14	0.14000000	2.62319877
+corresponding	research article	12	0.12000000	3.47735772
+corresponding	type	6	0.06000000	2.54434020
+corresponding author	email	12	0.12000000	4.17127016
+corresponding author	gmail	5	0.05000000	4.44093373
+corresponding author	gmail com	5	0.05000000	4.59508441
+corresponding author	research	13	0.13000000	2.83149582
+corresponding author	research article	12	0.12000000	3.75976274
+corresponding author	type	6	0.06000000	2.82674521
+corresponding author email	gmail	5	0.05000000	4.58809137
+corresponding author email	gmail com	5	0.05000000	4.74224205
+corresponding author email	research	12	0.12000000	2.89861075
+corresponding author email	research article	12	0.12000000	3.90692038
+corresponding author email	type	6	0.06000000	2.97390286
+corv	system	5	0.05000000	7.94498849
+creative	credit	5	0.05000000	2.23033202
+creative	credit line	5	0.05000000	2.70033565
+creative	included	5	0.05000000	2.33080255
+creative	indicate	5	0.05000000	2.66565009
+creative	indicated	5	0.05000000	2.82549880
+creative	indicated otherwise	5	0.05000000	2.89449167
+creative	intended	5	0.05000000	3.04864235
+creative	intended use	5	0.05000000	3.04864235
+creative	international	7	0.07000000	2.61964674
+creative	international license	7	0.07000000	2.63527206
+creative	licence	5	0.05000000	1.77234888
+creative	licence unless	5	0.05000000	3.13565372
+creative	licence unless indicated	5	0.05000000	3.23096390
+creative	license	7	0.07000000	2.63527206
+creative	licensed	7	0.07000000	3.08500999
+creative	licensed under	7	0.07000000	3.07273990
+creative	link	5	0.05000000	1.64172870
+creative	made	5	0.05000000	2.64317724
+creative	material	5	0.05000000	2.38939672
+creative	open	5	0.05000000	2.68863961
+creative	open access	5	0.05000000	3.03211304
+creative	otherwise	5	0.05000000	2.70033565
+creative	permits	5	0.05000000	2.48902656
+creative	permits use	5	0.05000000	2.58911002
+creative	permits use sharing	5	0.05000000	2.76096027
+creative	provide	5	0.05000000	3.13565372
+creative	source	5	0.05000000	2.89449167
+creative	source provide	5	0.05000000	2.96859964
+creative	under	7	0.07000000	2.89449167
+creative	unless	5	0.05000000	2.89449167
+creative	unless indicated	5	0.05000000	2.96859964
+creative	unless indicated otherwise	5	0.05000000	3.04864235
+creative	use	5	0.05000000	1.86487225
+creative commons	credit	5	0.05000000	2.24843207
+creative commons	credit line	5	0.05000000	2.71843569
+creative commons	included	5	0.05000000	2.34890260
+creative commons	indicate	5	0.05000000	2.68375014
+creative commons	indicated	5	0.05000000	2.84359884
+creative commons	indicated otherwise	5	0.05000000	2.91259171
+creative commons	intended	5	0.05000000	3.06674239
+creative commons	intended use	5	0.05000000	3.06674239
+creative commons	international	7	0.07000000	2.63774678
+creative commons	international license	7	0.07000000	2.65337210
+creative commons	licence	5	0.05000000	1.79044892
+creative commons	licence unless	5	0.05000000	3.15375377
+creative commons	licence unless indicated	5	0.05000000	3.24906395
+creative commons	license	7	0.07000000	2.65337210
+creative commons	licensed	7	0.07000000	3.10311003
+creative commons	licensed under	7	0.07000000	3.09083994
+creative commons	line	5	0.05000000	2.71843569
+creative commons	link	5	0.05000000	1.65982874
+creative commons	made	5	0.05000000	2.66127728
+creative commons	material	5	0.05000000	2.40749676
+creative commons	open	5	0.05000000	2.70673965
+creative commons	open access	5	0.05000000	3.05021309
+creative commons	otherwise	5	0.05000000	2.71843569
+creative commons	permits	5	0.05000000	2.50712660
+creative commons	permits use	5	0.05000000	2.60721006
+creative commons	permits use sharing	5	0.05000000	2.77906032
+creative commons	permitted	5	0.05000000	2.55591676
+creative commons	provide	5	0.05000000	3.15375377
+creative commons	source	5	0.05000000	2.91259171
+creative commons	source provide	5	0.05000000	2.98669968
+creative commons	under	7	0.07000000	2.91259171
+creative commons	unless	5	0.05000000	2.91259171
+creative commons	unless indicated	5	0.05000000	2.98669968
+creative commons	unless indicated otherwise	5	0.05000000	3.06674239
+creative commons	use	5	0.05000000	1.88297229
+creative commons	use sharing	5	0.05000000	2.77906032
+creative commons	use sharing adaptation	5	0.05000000	2.84359884
+creative commons attribution	international	7	0.07000000	3.35398968
+creative commons attribution	international license	7	0.07000000	3.36961500
+creative commons attribution	license	7	0.07000000	3.36961500
+creative commons attribution	licensed	7	0.07000000	3.81935293
+creative commons attribution	licensed under	7	0.07000000	3.80708284
+creative commons attribution	open	5	0.05000000	3.42298255
+creative commons attribution	open access	5	0.05000000	3.76645598
+creative commons attribution	permits	5	0.05000000	3.22336950
+creative commons attribution	permits use	5	0.05000000	3.32345295
+creative commons attribution	permits use sharing	5	0.05000000	3.49530321
+creative commons attribution	sharing	5	0.05000000	2.97205507
+creative commons attribution	sharing adaptation	5	0.05000000	3.55984173
+creative commons attribution	sharing adaptation distribution	5	0.05000000	3.62883460
+creative commons attribution	under	7	0.07000000	3.62883460
+creative commons attribution	use	5	0.05000000	2.59921519
+creative commons attribution	use sharing	5	0.05000000	3.49530321
+creative commons attribution	use sharing adaptation	5	0.05000000	3.55984173
+creative commons licence	credit	5	0.05000000	2.85001205
+creative commons licence	credit line	5	0.05000000	3.32001568
+creative commons licence	images	5	0.05000000	3.33185014
+creative commons licence	included	5	0.05000000	2.95048258
+creative commons licence	indicate	5	0.05000000	3.28533012
+creative commons licence	indicated	5	0.05000000	3.44517882
+creative commons licence	indicated otherwise	5	0.05000000	3.51417170
+creative commons licence	intended	5	0.05000000	3.66832238
+creative commons licence	intended use	5	0.05000000	3.66832238
+creative commons licence	line	5	0.05000000	3.32001568
+creative commons licence	link	5	0.05000000	2.26140873
+creative commons licence	made	5	0.05000000	3.26285727
+creative commons licence	material	5	0.05000000	3.00907675
+creative commons licence	otherwise	5	0.05000000	3.32001568
+creative commons licence	permitted	5	0.05000000	3.15749675
+creative commons licence	provide	5	0.05000000	3.75533375
+creative commons licence	source	5	0.05000000	3.51417170
+creative commons licence	source provide	5	0.05000000	3.58827967
+creative commons licence	unless	5	0.05000000	3.51417170
+creative commons licence	unless indicated	5	0.05000000	3.58827967
+creative commons licence	unless indicated otherwise	5	0.05000000	3.66832238
+creative commons licence	use	5	0.05000000	2.48455228
+creativecommons	http	5	0.05000000	4.53549231
+creativecommons	licence	5	0.05000000	3.17218747
+creativecommons	licence visit	5	0.05000000	4.29433025
+creativecommons	licence visit http	5	0.05000000	4.53549231
+creativecommons	licenses	5	0.05000000	4.36843823
+creativecommons	org	5	0.05000000	2.56141128
+creativecommons	org licenses	5	0.05000000	4.63080249
+creativecommons	view	5	0.05000000	3.60118307
+creativecommons	visit	5	0.05000000	4.29433025
+creativecommons	visit http	5	0.05000000	4.53549231
+creativecommons org	http	5	0.05000000	4.73616301
+creativecommons org	licence	5	0.05000000	3.37285816
+creativecommons org	licence visit	5	0.05000000	4.49500095
+creativecommons org	licence visit http	5	0.05000000	4.73616301
+creativecommons org	licenses	5	0.05000000	4.56910892
+creativecommons org	view	5	0.05000000	3.80185377
+creativecommons org	visit	5	0.05000000	4.49500095
+creativecommons org	visit http	5	0.05000000	4.73616301
+creativecommons org licenses	http	5	0.05000000	4.85394604
+creativecommons org licenses	licence	5	0.05000000	3.49064120
+creativecommons org licenses	licence visit	5	0.05000000	4.61278398
+creativecommons org licenses	licence visit http	5	0.05000000	4.85394604
+creativecommons org licenses	view	5	0.05000000	3.91963680
+creativecommons org licenses	visit	5	0.05000000	4.61278398
+creativecommons org licenses	visit http	5	0.05000000	4.85394604
+credit	format	5	0.05000000	3.19485254
+credit	give	5	0.05000000	3.63017061
+credit	give appropriate	5	0.05000000	3.83084131
+credit	indicated	5	0.05000000	3.32001568
+credit	indicated otherwise	5	0.05000000	3.38900855
+credit	licence	5	0.05000000	2.26686577
+credit	licence unless	5	0.05000000	3.63017061
+credit	licence unless indicated	5	0.05000000	3.72548079
+credit	line	5	0.05000000	3.19485254
+credit	long	5	0.05000000	3.09420901
+credit	material	5	0.05000000	2.88391360
+credit	original	5	0.05000000	3.54315923
+credit	original author	5	0.05000000	3.63017061
+credit	otherwise	5	0.05000000	3.19485254
+credit	source	5	0.05000000	3.38900855
+credit	source provide	5	0.05000000	3.46311652
+credit	unless	5	0.05000000	3.38900855
+credit	unless indicated	5	0.05000000	3.46311652
+credit	unless indicated otherwise	5	0.05000000	3.54315923
+credit line	included	5	0.05000000	3.29532307
+credit line	indicated	5	0.05000000	3.79001931
+credit line	indicated otherwise	5	0.05000000	3.85901218
+credit line	licence	5	0.05000000	2.73686940
+credit line	licence unless	5	0.05000000	4.10017424
+credit line	licence unless indicated	5	0.05000000	4.19548442
+credit line	material	5	0.05000000	3.35391723
+credit line	otherwise	5	0.05000000	3.66485617
+credit line	unless	5	0.05000000	3.85901218
+credit line	unless indicated	5	0.05000000	3.93312015
+credit line	unless indicated otherwise	5	0.05000000	4.01316286
+critique	sur	5	0.05000000	6.55869413
+cross	sectional	6	0.06000000	9.14896130
+currently	link	5	0.05000000	3.64770309
+currently	shareable	5	0.05000000	5.34229881
+currently	shareable link	5	0.05000000	5.46008184
+currently	sorry	5	0.05000000	5.74776392
+currently available	link	5	0.05000000	3.83002465
+currently available	shareable	5	0.05000000	5.52462037
+currently available	shareable link	5	0.05000000	5.64240340
+currently available	sorry	5	0.05000000	5.93008547
+dabei	den	6	0.06000000	2.82569812
+dabei	der	14	0.14000000	1.90850790
+dabei	die	6	0.06000000	1.16111607
+dabei	gilt	8	0.08000000	4.18480634
+dabei	herauszuarbeiten	5	0.05000000	5.13618839
+dabei	und	10	0.10000000	1.55664560
+dabei den	der	5	0.05000000	2.94575125
+dabei den	gilt	5	0.05000000	5.78166547
+dans	les	6	0.06000000	6.08608972
+das	der	16	0.16000000	2.62729751
+das	des	6	0.06000000	2.91280917
+das	die	9	0.09000000	2.15183939
+das	und	13	0.13000000	2.40426808
+dass	dem	6	0.06000000	2.58072734
+dass	den	6	0.06000000	1.79698327
+dass	der	15	0.15000000	0.94878593
+dass	die	20	0.20000000	1.33637402
+dass	die ergebnisse	11	0.11000000	3.82957948
+dass	die ergebnisse zeigen	11	0.11000000	4.44394578
+dass	die studie	6	0.06000000	2.58072734
+dass	die untersuchung	5	0.05000000	4.84941089
+dass	ein	5	0.05000000	3.10894471
+dass	ergebnisse	15	0.15000000	3.65548842
+dass	ergebnisse zeigen	15	0.15000000	4.24327508
+dass	insgesamt	11	0.11000000	3.66378722
+dass	insgesamt verdeutlicht	7	0.07000000	4.15626371
+dass	insgesamt verdeutlicht die	6	0.06000000	4.50110419
+dass	kommt	5	0.05000000	4.84941089
+dass	nur	7	0.07000000	3.96210769
+dass	studie	6	0.06000000	2.21035356
+dass	und	16	0.16000000	0.99793438
+dass	untersuchung	5	0.05000000	2.52702317
+dass	verdeutlicht	7	0.07000000	3.87755030
+dass	verdeutlicht die	6	0.06000000	4.11544171
+dass	zeigen	15	0.15000000	3.85615911
+dass	zeigt	5	0.05000000	4.84941089
+dass	zur	5	0.05000000	2.55687613
+dass die	der	7	0.07000000	1.26732046
+dass die	die	13	0.13000000	1.98626569
+dass die	die ergebnisse	7	0.07000000	4.45826894
+dass die	die ergebnisse zeigen	7	0.07000000	5.07263524
+dass die	ergebnisse	9	0.09000000	4.22533738
+dass die	ergebnisse zeigen	9	0.09000000	4.81312405
+dass die	nur	5	0.05000000	4.70631004
+dass die	und	9	0.09000000	1.50324482
+dass die	zeigen	9	0.09000000	4.42600808
+data	digital	5	0.05000000	2.90712721
+data	download	29	0.29000000	3.31505841
+data	economic	7	0.07000000	1.18217641
+data	historical	10	0.10000000	2.83813434
+data	including	5	0.05000000	3.50930262
+data	materials	5	0.05000000	3.34895997
+data	panel	8	0.08000000	3.22298016
+data	production	7	0.07000000	3.13112147
+data	public	5	0.05000000	5.03535892
+data	qualitative	6	0.06000000	3.88267941
+data	quantitative	12	0.12000000	2.72447502
+data	research	6	0.06000000	0.70682097
+data	sources	13	0.13000000	3.18146767
+data	statistical	12	0.12000000	3.18953223
+data	statistics	8	0.08000000	3.50388255
+data	structural	5	0.05000000	2.11219734
+data	study	11	0.11000000	0.93950035
+data	through	5	0.05000000	2.79464923
+data	use	8	0.08000000	1.83668580
+data	used	5	0.05000000	5.03535892
+data	using	14	0.14000000	2.35140627
+data	yet	30	0.30000000	3.67438237
+data	yet available	29	0.29000000	3.93674663
+daten	der	7	0.07000000	1.07394907
+daten	die	8	0.08000000	1.30738649
+daten	eine	9	0.09000000	3.09765675
+daten	sich	7	0.07000000	2.95523641
+daten	sowie	7	0.07000000	3.10791325
+daten	sowie auf	5	0.05000000	4.54279161
+daten	statistische	5	0.05000000	5.04356690
+daten	und	8	0.08000000	1.19209039
+daten	zeitgen	8	0.08000000	3.25702938
+daten	zur	6	0.06000000	3.62650088
+december	published	5	0.05000000	5.51137514
+december	record	5	0.05000000	7.53952339
+december	version	5	0.05000000	7.53952339
+decision	making	9	0.09000000	8.74349619
+declarations	ethics	5	0.05000000	9.33128286
+declare	interests	5	0.05000000	7.25184131
+dem	den	5	0.05000000	2.25923422
+dem	der	13	0.13000000	1.45025759
+dem	des	12	0.12000000	2.63655579
+dem	des deutschen	5	0.05000000	4.10768904
+dem	deutschen	8	0.08000000	3.45438776
+dem	die	12	0.12000000	1.47012091
+dem	ein	5	0.05000000	3.75351722
+dem	hintergrund	8	0.08000000	4.03246561
+dem	kommt	5	0.05000000	5.49398340
+dem	und	13	0.13000000	1.43486753
+dem	unter	5	0.05000000	4.96335515
+dem	vor	7	0.07000000	3.92834811
+dem	zweiten	5	0.05000000	2.92903404
+dem hintergrund	hrend	5	0.05000000	4.76111828
+dem hintergrund	und	6	0.06000000	2.58205449
+dem hintergrund	vor	6	0.06000000	5.69457427
+demographic	economic	5	0.05000000	4.44848093
+demographic	social	5	0.05000000	4.71023932
+demonstrate	findings	20	0.20000000	6.41893219
+demonstrates	overall	5	0.05000000	7.60851626
+den	der	19	0.19000000	1.04600314
+den	der deutschen	6	0.06000000	3.22485406
+den	des	12	0.12000000	1.85281172
+den	deutschen	7	0.07000000	2.53711229
+den	die	22	0.22000000	1.29251264
+den	diese	6	0.06000000	3.97627015
+den	gebieten	6	0.06000000	4.36193263
+den	gilt	9	0.09000000	3.13470296
+den	gilt dabei	6	0.06000000	3.66878545
+den	insbesondere	8	0.08000000	4.01709214
+den	ist	5	0.05000000	1.92522808
+den	jahren	5	0.05000000	5.40338650
+den	landwirtschaft	6	0.06000000	2.24638608
+den	sowie	9	0.09000000	2.33275292
+den	studie	6	0.06000000	2.07118199
+den	und	21	0.21000000	1.13069653
+den	untersuchung	7	0.07000000	2.72432384
+den	von	10	0.10000000	3.03314276
+den	ziel	5	0.05000000	1.93765060
+den	ziel der	5	0.05000000	2.25065048
+den	zur	6	0.06000000	2.60002612
+den	zwischen	6	0.06000000	4.42255725
+der	der beitrag	8	0.08000000	1.78651434
+der	der deutschen	8	0.08000000	1.74804805
+der	der landwirtschaft	9	0.09000000	2.50391849
+der	der landwirtschaftlichen	5	0.05000000	3.63889843
+der	der polnischen	7	0.07000000	2.75159523
+der	der untersuchung	12	0.12000000	1.98067035
+der	der untersuchung ist	12	0.12000000	2.21178207
+der	deren	7	0.07000000	2.58907630
+der	des	17	0.17000000	0.43663034
+der	des deutschen	9	0.09000000	2.14724355
+der	des deutschen reiches	6	0.06000000	3.63889843
+der	des zweiten	5	0.05000000	1.07394907
+der	des zweiten weltkrieges	5	0.05000000	1.69298828
+der	deutsche	6	0.06000000	2.54028614
+der	deutschen	15	0.15000000	1.53476427
+der	deutschen reiches	6	0.06000000	2.94575125
+der	deutscher	5	0.05000000	2.94575125
+der	deutschland	7	0.07000000	2.21751275
+der	die	23	0.23000000	0.00000000
+der	die entwicklung	6	0.06000000	2.94575125
+der	die landwirtschaft	5	0.05000000	2.94575125
+der	die studie	11	0.11000000	1.28320351
+der	diese	6	0.06000000	2.21178207
+der	durch	7	0.07000000	2.49376612
+der	ein	9	0.09000000	1.79307174
+der	eine	15	0.15000000	0.81751954
+der	einem	7	0.07000000	2.64036960
+der	einen	9	0.09000000	2.70062879
+der	einer	8	0.08000000	2.00476790
+der	einschl	6	0.06000000	1.74177844
+der	entwicklung	13	0.13000000	2.27202215
+der	entwicklung der	5	0.05000000	3.63889843
+der	ergebnisse	9	0.09000000	1.24100315
+der	ergebnisse zeigen	6	0.06000000	1.42332471
+der	ergebnisse zeigen dass	6	0.06000000	2.02946051
+der	ern	8	0.08000000	1.05490087
+der	ersten	5	0.05000000	2.20381390
+der	frage	5	0.05000000	3.63889843
+der	gebiete	7	0.07000000	3.09990193
+der	gebieten	6	0.06000000	2.59744455
+der	geschichte	5	0.05000000	2.54028614
+der	gilt	13	0.13000000	1.73793966
+der	gilt dabei	7	0.07000000	2.05844805
+der	gilt dabei den	5	0.05000000	3.63889843
+der	gleichzeitig	6	0.06000000	2.59744455
+der	gro	5	0.05000000	2.47574762
+der	herauszuarbeiten	5	0.05000000	2.20381390
+der	higkeit	5	0.05000000	2.94575125
+der	hintergrund	9	0.09000000	1.60201650
+der	hrend	14	0.14000000	1.32212870
+der	hrend der	5	0.05000000	3.63889843
+der	hrend des	7	0.07000000	1.29434913
+der	hrung	8	0.08000000	0.99095215
+der	insbesondere	5	0.05000000	1.78260044
+der	insgesamt	11	0.11000000	1.76012758
+der	insgesamt verdeutlicht	7	0.07000000	2.25260406
+der	insgesamt verdeutlicht die	6	0.06000000	2.59744455
+der	instrument	5	0.05000000	3.63889843
+der	ist	20	0.20000000	1.54703436
+der	konomischen	7	0.07000000	2.64036960
+der	kriegswirtschaft	5	0.05000000	2.94575125
+der	lage	5	0.05000000	3.63889843
+der	landwirtschaft	13	0.13000000	1.25508789
+der	landwirtschaft und	6	0.06000000	1.93415033
+der	landwirtschaftlichen	5	0.05000000	2.94575125
+der	lkerung	12	0.12000000	2.11647189
+der	methodisch	10	0.10000000	1.07394907
+der	milit	6	0.06000000	2.94575125
+der	mit	12	0.12000000	1.52868523
+der	nach	5	0.05000000	2.47574762
+der	nahmen	5	0.05000000	2.20381390
+der	nationalsozialistischen	11	0.11000000	2.34791424
+der	nicht	6	0.06000000	2.21178207
+der	nur	8	0.08000000	2.19197944
+der	oder	5	0.05000000	2.94575125
+der	okkupation	5	0.05000000	3.63889843
+der	polen	8	0.08000000	2.62729751
+der	polnischen	8	0.08000000	2.42250310
+der	produktion	5	0.05000000	1.99023980
+der	reich	5	0.05000000	1.72197581
+der	reiches	9	0.09000000	2.02946051
+der	rolle	11	0.11000000	2.63559632
+der	rolle der	5	0.05000000	3.63889843
+der	sich	11	0.11000000	0.61625870
+der	sondern	6	0.06000000	2.48621892
+der	sowie	16	0.16000000	1.14362899
+der	sowie der	9	0.09000000	2.84039073
+der	stellte	5	0.05000000	2.94575125
+der	strukturellen	5	0.05000000	2.85044107
+der	studie	13	0.13000000	1.07988380
+der	studie ist	6	0.06000000	2.06336207
+der	ten	5	0.05000000	3.63889843
+der	trotz	8	0.08000000	2.62729751
+der	tzt	9	0.09000000	0.46548498
+der	tzt sich	9	0.09000000	0.65433945
+der	tzt sich auf	5	0.05000000	1.04364372
+der	und	23	0.23000000	0.00000000
+der	und den	5	0.05000000	3.63889843
+der	und der	11	0.11000000	2.77869716
+der	und die	10	0.10000000	2.72260769
+der	und ern	5	0.05000000	0.97167022
+der	unter	7	0.07000000	2.75159523
+der	untersucht	13	0.13000000	2.25260406
+der	untersucht die	11	0.11000000	2.57105780
+der	untersuchung	16	0.16000000	1.78651434
+der	untersuchung ist	14	0.14000000	2.10356849
+der	ver	5	0.05000000	3.63889843
+der	verdeutlicht	7	0.07000000	1.97389066
+der	verdeutlicht die	6	0.06000000	2.21178207
+der	verlag	6	0.06000000	2.54028614
+der	versorgung	6	0.06000000	3.03276262
+der	vol	5	0.05000000	0.98565646
+der	von	18	0.18000000	1.85644135
+der	vor	9	0.09000000	1.63143038
+der	vorliegende	6	0.06000000	2.59744455
+der	vorliegende beitrag	6	0.06000000	3.03276262
+der	war	7	0.07000000	0.19118103
+der	wehrmacht	5	0.05000000	2.94575125
+der	weltkrieg	12	0.12000000	1.94941781
+der	weltkrieges	6	0.06000000	1.28752317
+der	wird	5	0.05000000	2.94575125
+der	wirtschaftliche	6	0.06000000	2.43492562
+der	wirtschafts	5	0.05000000	2.76342969
+der	wirtschafts und	5	0.05000000	3.63889843
+der	wurde	5	0.05000000	2.25260406
+der	wurden	8	0.08000000	2.88512662
+der	zeigen	6	0.06000000	1.03620874
+der	zeigen dass	6	0.06000000	1.44167385
+der	zeitgen	8	0.08000000	0.46606654
+der	zentrales	6	0.06000000	3.03276262
+der	ziel	20	0.20000000	1.55945688
+der	ziel der	13	0.13000000	1.44167385
+der	ziel der untersuchung	12	0.12000000	2.23198478
+der	zur	16	0.16000000	1.81636730
+der	zweite	5	0.05000000	2.94575125
+der	zweite weltkrieg	5	0.05000000	3.63889843
+der	zweiten	10	0.10000000	1.07394907
+der	zweiten weltkrieg	5	0.05000000	2.76342969
+der	zweiten weltkrieges	5	0.05000000	1.37713533
+der beitrag	die	11	0.11000000	2.20487409
+der beitrag	eine	5	0.05000000	3.08890396
+der beitrag	methodisch	5	0.05000000	3.75079860
+der beitrag	und	8	0.08000000	1.77112427
+der beitrag	untersucht	8	0.08000000	5.13709296
+der beitrag	untersucht die	6	0.06000000	5.33491870
+der beitrag untersucht	die	6	0.06000000	3.73880445
+der deutschen	des	5	0.05000000	2.54438533
+der deutschen	die	11	0.11000000	2.16640781
+der deutschen	hrend	6	0.06000000	3.80636127
+der deutschen	landwirtschaft	6	0.06000000	3.81342843
+der deutschen	und	11	0.11000000	2.05111172
+der landwirtschaft	die	11	0.11000000	2.80449521
+der landwirtschaft	und	8	0.08000000	2.37074539
+der nationalsozialistischen	die	8	0.08000000	2.98503265
+der nationalsozialistischen	und	9	0.09000000	2.98751959
+der polnischen	die	5	0.05000000	2.51502902
+der polnischen	und	5	0.05000000	2.39973293
+der studie	die	5	0.05000000	2.35251009
+der studie	ist	5	0.05000000	4.46683007
+der studie	und	5	0.05000000	2.23721400
+der studie	ziel	5	0.05000000	4.47925259
+der studie ist	die	5	0.05000000	2.64019216
+der studie ist	und	5	0.05000000	2.52489607
+der studie ist	ziel	5	0.05000000	4.76693466
+der untersuchung	die	12	0.12000000	2.08057637
+der untersuchung	ist	14	0.14000000	4.34904704
+der untersuchung	und	11	0.11000000	1.87826891
+der untersuchung	ziel	14	0.14000000	4.36146956
+der untersuchung ist	die	12	0.12000000	2.31168810
+der untersuchung ist	und	12	0.12000000	2.19639200
+der untersuchung ist	ziel	14	0.14000000	4.59258128
+der vorliegende	die	5	0.05000000	2.95034709
+der vorliegende beitrag	die	5	0.05000000	3.73880445
+der zweite	weltkrieg	5	0.05000000	6.76633350
+deren	sowie	6	0.06000000	4.46888980
+deren	und	7	0.07000000	2.57368624
+des	des deutschen	5	0.05000000	2.82579779
+des	deutschen	11	0.11000000	2.49095025
+des	deutschen reiches	6	0.06000000	4.21209216
+des	deutscher	5	0.05000000	4.21209216
+des	deutschland	5	0.05000000	3.14738142
+des	die	20	0.20000000	0.69905529
+des	ein	6	0.06000000	2.65394754
+des	eine	8	0.08000000	1.45525179
+des	ern	8	0.08000000	2.32124178
+des	ern hrung	6	0.06000000	3.03343716
+des	ersten	5	0.05000000	3.47015481
+des	hintergrund	5	0.05000000	2.28057074
+des	hrend	12	0.12000000	2.43431893
+des	hrung	9	0.09000000	2.37507609
+des	imperialismus	5	0.05000000	4.90523934
+des	ist	5	0.05000000	1.42708091
+des	jahrhunderts	5	0.05000000	4.90523934
+des	krieges	6	0.06000000	4.90523934
+des	landwirtschaft	7	0.07000000	1.90238959
+des	landwirtschaft und	5	0.05000000	3.01816969
+des	les	7	0.07000000	2.60265424
+des	nationalsozialistischen	6	0.06000000	3.00811935
+des	polen	6	0.06000000	3.60595635
+des	polnischen	5	0.05000000	3.21884038
+des	reiches	9	0.09000000	3.29580142
+des	rolle	5	0.05000000	3.11347987
+des	sich	5	0.05000000	1.09414225
+des	sowie	8	0.08000000	1.71682272
+des	studie	9	0.09000000	1.97849993
+des	sur	6	0.06000000	3.00811935
+des	tzt	5	0.05000000	1.14403922
+des	tzt sich	5	0.05000000	1.33289370
+des	und	18	0.18000000	0.47839869
+des	und der	7	0.07000000	3.59305295
+des	und ern	7	0.07000000	2.57448337
+des	une	6	0.06000000	3.14165074
+des	von	8	0.08000000	2.31185204
+des	weltkrieges	8	0.08000000	2.84154615
+des	ziel	5	0.05000000	1.43950343
+des	ziel der	5	0.05000000	1.75250331
+des	zur	6	0.06000000	2.10187895
+des	zweiten	10	0.10000000	2.34028998
+des	zweiten weltkrieges	7	0.07000000	2.97994847
+des deutschen	die	7	0.07000000	1.99583515
+des deutschen	reiches	6	0.06000000	5.23693829
+des deutschen	und	8	0.08000000	2.01407045
+des zweiten	die	5	0.05000000	1.17385509
+des zweiten	ern	7	0.07000000	4.04880455
+des zweiten	ern hrung	5	0.05000000	4.71220976
+des zweiten	hrend	9	0.09000000	4.00773102
+des zweiten	hrung	6	0.06000000	3.83070515
+des zweiten	landwirtschaft	5	0.05000000	3.42701152
+des zweiten	und	9	0.09000000	1.64634567
+des zweiten	und ern	7	0.07000000	4.43557753
+des zweiten	weltkrieges	7	0.07000000	4.56910892
+des zweiten weltkrieges	ern	6	0.06000000	4.51369308
+des zweiten weltkrieges	hrend	7	0.07000000	4.37545580
+des zweiten weltkrieges	hrung	5	0.05000000	4.26742280
+des zweiten weltkrieges	und	7	0.07000000	2.01407045
+des zweiten weltkrieges	und ern	5	0.05000000	4.71814450
+determine	study	5	0.05000000	4.44696693
+deutsch	pdf	20	0.20000000	6.73602815
+deutsche	die	6	0.06000000	2.64019216
+deutsche	und	6	0.06000000	2.52489607
+deutschen	die	11	0.11000000	1.32451537
+deutschen	geschichte	5	0.05000000	5.02992412
+deutschen	hrend	6	0.06000000	2.96446882
+deutschen	landwirtschaft	6	0.06000000	2.97153599
+deutschen	reiches	6	0.06000000	4.11363339
+deutschen	sowie	5	0.05000000	2.47011617
+deutschen	und	15	0.15000000	1.51937421
+deutschen	weltkrieg	5	0.05000000	3.56358706
+deutschen	zur	5	0.05000000	3.14285448
+deutschland	die	7	0.07000000	2.31741877
+deutschland	und	5	0.05000000	1.86565044
+deutschland	von	5	0.05000000	4.51003402
+development	economic	7	0.07000000	3.19571796
+development	financial	5	0.05000000	4.18100157
+development	long	6	0.06000000	4.29736516
+development	long term	5	0.05000000	7.04890047
+development	research	6	0.06000000	2.72036252
+development	review	5	0.05000000	4.92066876
+development	term	6	0.06000000	5.40667273
+die	die ergebnisse	7	0.07000000	1.57384074
+die	die ergebnisse zeigen	7	0.07000000	2.18820704
+die	die studie	7	0.07000000	0.93112441
+die	diese	7	0.07000000	2.46583877
+die	dritten	5	0.05000000	3.73880445
+die	durch	8	0.08000000	2.72720354
+die	ein	10	0.10000000	1.99833828
+die	eine	14	0.14000000	0.84843269
+die	eine breite	5	0.05000000	1.68468072
+die	einem	5	0.05000000	2.40380338
+die	einen	6	0.06000000	2.39506970
+die	einer	10	0.10000000	2.32781748
+die	einschl	6	0.06000000	1.84168447
+die	entwicklung	12	0.12000000	2.29188547
+die	ergebnisse	15	0.15000000	1.85173480
+die	ergebnisse zeigen	14	0.14000000	2.37052860
+die	ergebnisse zeigen dass	13	0.13000000	2.90255643
+die	ern	9	0.09000000	1.27258993
+die	folgen	7	0.07000000	2.64019216
+die	gebieten	5	0.05000000	2.51502902
+die	gleichzeitig	6	0.06000000	2.69735058
+die	gro	5	0.05000000	2.57565364
+die	herauszuarbeiten	5	0.05000000	2.30371993
+die	higkeit	5	0.05000000	3.04565727
+die	hintergrund	7	0.07000000	1.45060810
+die	historisch	5	0.05000000	3.04565727
+die	hrend	7	0.07000000	0.72888754
+die	hrend des	5	0.05000000	1.05778292
+die	hrung	8	0.08000000	1.09085817
+die	insbesondere	9	0.09000000	2.47029313
+die	insgesamt	15	0.15000000	2.17018853
+die	insgesamt verdeutlicht	9	0.09000000	2.60382452
+die	ist	18	0.18000000	1.54157987
+die	konomischen	7	0.07000000	2.74027562
+die	kontext	5	0.05000000	3.04565727
+die	landwirtschaft	14	0.14000000	1.42910189
+die	landwirtschaft und	6	0.06000000	2.03405636
+die	landwirtschaftliche	7	0.07000000	2.79434284
+die	landwirtschaftliche produktion	5	0.05000000	3.04565727
+die	landwirtschaftlichen	5	0.05000000	3.04565727
+die	lkerung	13	0.13000000	2.29642062
+die	methodisch	8	0.08000000	0.95071154
+die	mit	11	0.11000000	1.54157987
+die	nach	5	0.05000000	2.57565364
+die	nahmen	7	0.07000000	2.64019216
+die	nationalsozialistischen	9	0.09000000	2.24714957
+die	nicht	7	0.07000000	2.46583877
+die	nur	8	0.08000000	2.29188547
+die	oder	5	0.05000000	3.04565727
+die	politische	5	0.05000000	2.95034709
+die	politischen	5	0.05000000	3.04565727
+die	polnischen	6	0.06000000	2.23472705
+die	produktion	8	0.08000000	2.56014945
+die	quantitative	5	0.05000000	0.55245182
+die	reiches	8	0.08000000	2.01158350
+die	rolle	6	0.06000000	2.12936654
+die	sich	17	0.17000000	1.15148280
+die	sich auf	12	0.12000000	1.89297776
+die	sich auf eine	8	0.08000000	2.77372355
+die	sowie	16	0.16000000	1.24353501
+die	sowie der	6	0.06000000	2.53483165
+die	ssische	5	0.05000000	1.32289067
+die	stellte	5	0.05000000	3.04565727
+die	struktur	5	0.05000000	3.73880445
+die	strukturellen	6	0.06000000	3.13266865
+die	studie	20	0.20000000	1.61057274
+die	studie ist	6	0.06000000	2.16326809
+die	trotz	7	0.07000000	2.59367215
+die	tzt	16	0.16000000	1.14075514
+die	tzt sich	16	0.16000000	1.32960962
+die	tzt sich auf	12	0.12000000	2.01901848
+die	und	23	0.23000000	0.00000000
+die	und der	8	0.08000000	2.56014945
+die	und die	8	0.08000000	2.59937017
+die	und ern	6	0.06000000	1.25389780
+die	untersucht	13	0.13000000	2.35251009
+die	untersuchung	18	0.18000000	2.00420340
+die	untersuchung ist	12	0.12000000	2.04932383
+die	verbindet	6	0.06000000	2.16326809
+die	verdeutlicht	9	0.09000000	2.32511112
+die	versorgung	5	0.05000000	2.95034709
+die	von	16	0.16000000	1.83856434
+die	vor	9	0.09000000	1.73133641
+die	vorliegende	5	0.05000000	2.51502902
+die	vorliegende beitrag	5	0.05000000	2.95034709
+die	war	7	0.07000000	0.29108705
+die	weltkrieg	9	0.09000000	1.76164176
+die	wird	5	0.05000000	3.04565727
+die	wurde	6	0.06000000	2.53483165
+die	wurden	9	0.09000000	3.10281568
+die	zeigen	14	0.14000000	1.98341263
+die	zeigen dass	13	0.13000000	2.31476976
+die	zeigen dass die	9	0.09000000	2.50204182
+die	zeigt	5	0.05000000	3.04565727
+die	zeitgen	9	0.09000000	0.68375560
+die	zeitgen ssische	6	0.06000000	1.45302648
+die	ziel	18	0.18000000	1.55400239
+die	ziel der	18	0.18000000	1.86700227
+die	ziel der studie	5	0.05000000	2.64019216
+die	ziel der untersuchung	12	0.12000000	2.33189080
+die	zur	12	0.12000000	1.62859125
+die	zweiten	7	0.07000000	0.81718015
+die analyse	und	5	0.05000000	3.62350836
+die entwicklung	und	6	0.06000000	2.93036118
+die ergebnisse	und	8	0.08000000	1.59207604
+die ergebnisse	zeigen	11	0.11000000	4.83329302
+die ergebnisse	zeigen dass	10	0.10000000	5.14344795
+die ergebnisse	zeigen dass die	7	0.07000000	5.34176985
+die ergebnisse zeigen	und	8	0.08000000	2.20644234
+die landwirtschaft	und	5	0.05000000	2.93036118
+die studie	eine	8	0.08000000	2.73714303
+die studie	insgesamt	5	0.05000000	3.51990237
+die studie	sich	12	0.12000000	3.25150223
+die studie	sich auf	8	0.08000000	3.93583878
+die studie	tzt	11	0.11000000	3.21438782
+die studie	tzt sich	11	0.11000000	3.40324230
+die studie	tzt sich auf	7	0.07000000	3.92834811
+die studie	und	5	0.05000000	0.47935608
+die studie	zeitgen	6	0.06000000	2.72661662
+die untersuchung	und	5	0.05000000	2.93036118
+diese	und	6	0.06000000	2.19639200
+digital	findings	5	0.05000000	4.29070049
+digital	governance	5	0.05000000	7.20305115
+digital	research	7	0.07000000	3.02866388
+digital	study	6	0.06000000	2.50105678
+digital	transformation	8	0.08000000	6.57444249
+directly	holder	5	0.05000000	4.04909487
+directly	need	5	0.05000000	4.13832600
+directly	obtain	5	0.05000000	4.36146956
+directly	obtain permission	5	0.05000000	4.54379111
+directly	permission	5	0.05000000	4.46683007
+directly	permitted	5	0.05000000	3.85064393
+directly	permitted use	5	0.05000000	4.36146956
+directly	use	5	0.05000000	3.17769946
+directly	view	5	0.05000000	3.51417170
+discover	latest	5	0.05000000	4.38964043
+discover	latest articles	5	0.05000000	4.32064756
+discover	latest articles books	5	0.05000000	4.25610904
+discover	news	5	0.05000000	3.93765531
+discover	related	5	0.05000000	3.98417533
+discover	related subjects	5	0.05000000	4.13832600
+discover	related subjects suggested	5	0.05000000	4.38964043
+distribution	format	5	0.05000000	3.59664792
+distribution	international	5	0.05000000	3.17948677
+distribution	international license	5	0.05000000	3.19511209
+distribution	license	5	0.05000000	3.19511209
+distribution	medium	5	0.05000000	3.43412899
+distribution	permits	5	0.05000000	3.38533882
+distribution	permits use	5	0.05000000	3.48542228
+distribution	permits use sharing	5	0.05000000	3.65727254
+distribution	production	5	0.05000000	4.18915157
+distribution	reproduction	5	0.05000000	3.48542228
+distribution	sharing	5	0.05000000	3.13402440
+distribution	sharing adaptation	5	0.05000000	3.72181106
+distribution	use	6	0.06000000	2.94350607
+distribution	use sharing	5	0.05000000	3.65727254
+distribution	use sharing adaptation	5	0.05000000	3.72181106
+documents	statistical	6	0.06000000	5.03445107
+doi	doi https	8	0.08000000	3.71797228
+doi	doi org	8	0.08000000	1.30452460
+doi	econ	5	0.05000000	3.39638866
+doi	futur	5	0.05000000	3.05991642
+doi	futur bus	5	0.05000000	3.21406710
+doi	historiae	29	0.29000000	2.63655011
+doi	historiae oeconomicae	29	0.29000000	2.73476773
+doi	https	38	0.38000000	2.58897339
+doi	https doi	8	0.08000000	1.20753233
+doi	https doi org	8	0.08000000	1.32007701
+doi	journal	6	0.06000000	2.99092355
+doi	manag	5	0.05000000	3.21406710
+doi	oeconomicae	29	0.29000000	2.52957799
+doi	org	38	0.38000000	2.66199852
+doi	res	5	0.05000000	3.21406710
+doi	review	5	0.05000000	2.87759487
+doi	s43093	5	0.05000000	2.92638503
+doi	sho	29	0.29000000	3.21406710
+doi	studia	29	0.29000000	2.45692034
+doi	studia historiae	29	0.29000000	2.78213542
+doi	studia historiae oeconomicae	29	0.29000000	2.89665885
+doi	war studia	7	0.07000000	2.52091992
+doi	war studia historiae	7	0.07000000	2.60793130
+doi	world war studia	7	0.07000000	2.70324148
+doi https	doi org	8	0.08000000	3.87212296
+doi https	org	8	0.08000000	3.67145227
+doi https	s43093	5	0.05000000	5.49398340
+doi https doi	org	8	0.08000000	4.47379874
+doi https doi	s43093	5	0.05000000	6.29632987
+doi org	econ	5	0.05000000	3.55053934
+doi org	futur	5	0.05000000	3.21406710
+doi org	futur bus	5	0.05000000	3.36821778
+doi org	historiae	29	0.29000000	2.79070078
+doi org	historiae oeconomicae	29	0.29000000	2.88891841
+doi org	https	38	0.38000000	2.74312407
+doi org	journal	6	0.06000000	3.14507423
+doi org	manag	5	0.05000000	3.36821778
+doi org	oeconomicae	29	0.29000000	2.68372867
+doi org	res	5	0.05000000	3.36821778
+doi org	review	5	0.05000000	3.03174555
+doi org	s43093	5	0.05000000	3.08053571
+doi org	sho	29	0.29000000	3.36821778
+doi org	studia	29	0.29000000	2.61107102
+doi org	studia historiae	29	0.29000000	2.93628610
+doi org	studia historiae oeconomicae	29	0.29000000	3.05080953
+doi org	war studia	7	0.07000000	2.67507060
+doi org	war studia historiae	7	0.07000000	2.76208198
+doi org	world war studia	7	0.07000000	2.85739216
+download	pdf	5	0.05000000	3.25786973
+download	references	5	0.05000000	5.85312443
+download	yet	29	0.29000000	4.45824633
+download	yet available	29	0.29000000	4.75451214
+download data	yet	29	0.29000000	5.07993454
+download data	yet available	29	0.29000000	5.37620036
+downloads	number	29	0.29000000	6.72121306
+duncker	humblot	5	0.05000000	9.33128286
+durch	und	7	0.07000000	2.47837606
+during	food	6	0.06000000	3.20128901
+during	historiae	9	0.09000000	2.21398724
+during	historiae oeconomicae	9	0.09000000	2.31220487
+during	occupation	6	0.06000000	4.04858687
+during	oeconomicae	9	0.09000000	2.10701512
+during	period	7	0.07000000	5.75333496
+during	second	12	0.12000000	3.26842831
+during	second world	12	0.12000000	3.52871141
+during	second world war	12	0.12000000	3.57480252
+during	studia	9	0.09000000	2.03435748
+during	studia historiae	9	0.09000000	2.35957256
+during	studia historiae oeconomicae	9	0.09000000	2.47409599
+during	study	5	0.05000000	0.86901903
+during	war	11	0.11000000	2.75760269
+during	war studia	7	0.07000000	3.26842831
+during	war studia historiae	7	0.07000000	3.35543969
+during	world	11	0.11000000	3.29919997
+during	world war	11	0.11000000	3.31494833
+during	world war studia	7	0.07000000	3.45074987
+dziej	studia	5	0.05000000	5.02451871
+dzielnia	ludowa	5	0.05000000	6.50990397
+dzielnia	warszawa	5	0.05000000	4.64582384
+dzielnia	warszawa ludowa	5	0.05000000	6.79758604
+dzielnia	wydawnicza	6	0.06000000	6.64343536
+dzielnia wydawnicza	ludowa	5	0.05000000	6.84637621
+dzielnia wydawnicza	warszawa	5	0.05000000	4.98229608
+dzielnia wydawnicza	warszawa ludowa	5	0.05000000	7.13405828
+econ	https	5	0.05000000	3.27684351
+econ	https doi	5	0.05000000	3.45354707
+econ	https doi org	5	0.05000000	3.56609175
+economic	exploitation	6	0.06000000	5.14162811
+economic	germany	5	0.05000000	5.14162811
+economic	historical	9	0.09000000	2.83904302
+economic	history	29	0.29000000	2.30841477
+economic	literature	5	0.05000000	3.03749396
+economic	methodologically	7	0.07000000	2.41470943
+economic	national	6	0.06000000	4.04301583
+economic	new	5	0.05000000	4.04301583
+economic	only	5	0.05000000	5.14162811
+economic	particular	5	0.05000000	2.87986502
+economic	poland	8	0.08000000	3.26982594
+economic	policy	8	0.08000000	3.39242826
+economic	polish	9	0.09000000	4.69979536
+economic	political	11	0.11000000	4.44848093
+economic	quantitative	8	0.08000000	2.42527911
+economic	relations	5	0.05000000	5.14162811
+economic	research	7	0.07000000	0.96724084
+economic	shaped	5	0.05000000	5.14162811
+economic	social	20	0.20000000	2.60002612
+economic	social history	5	0.05000000	5.14162811
+economic	sources	5	0.05000000	2.33222542
+economic	structural	6	0.06000000	2.40078809
+economic	studies	5	0.05000000	3.31707882
+economic	study	12	0.12000000	1.13278092
+economic	system	5	0.05000000	3.75533375
+economic	university	5	0.05000000	1.32172040
+economic	war	5	0.05000000	1.35743848
+economic	well	7	0.07000000	4.52258891
+economics	statistics	29	0.29000000	7.32980286
+economy	emerging	5	0.05000000	6.41459379
+economy	policy	5	0.05000000	5.67699485
+economy	war	6	0.06000000	4.29433025
+economy	wartime	5	0.05000000	7.89619833
+ecze	spo	5	0.05000000	7.64488390
+eczne	spo	7	0.07000000	7.64488390
+edited	pwn	5	0.05000000	5.69897375
+edited	warszawa	5	0.05000000	4.98229608
+edited	warszawa pwn	5	0.05000000	6.25858954
+eds	und	7	0.07000000	3.62350836
+effect	positive	9	0.09000000	6.20647354
+effect	significant	7	0.07000000	5.79655408
+effects	evidence	5	0.05000000	3.97281157
+effects	fixed	16	0.16000000	5.54993817
+effects	level	6	0.06000000	4.93683370
+effects	show	5	0.05000000	4.55384145
+effects	two	5	0.05000000	4.31267939
+effects	two way	5	0.05000000	5.34229881
+effects	two way fixed	5	0.05000000	6.44091110
+effects	way	5	0.05000000	5.05461674
+effects	way fixed	5	0.05000000	5.74776392
+effects	year	7	0.07000000	4.74923509
+effects	year fixed	7	0.07000000	6.44091110
+ein	nationalsozialistischen	5	0.05000000	4.81822796
+ein	und	12	0.12000000	2.06536374
+eine	methodisch	12	0.12000000	3.02866388
+eine	mit	5	0.05000000	2.42560974
+eine	sich	15	0.15000000	2.69880688
+eine	sich auf	8	0.08000000	3.15999988
+eine	sowie	9	0.09000000	2.34065810
+eine	ssischer	8	0.08000000	3.44768195
+eine	statistischer	6	0.06000000	3.53948950
+eine	studie	9	0.09000000	2.48455228
+eine	tzt	14	0.14000000	2.67971098
+eine	tzt sich	14	0.14000000	2.86856546
+eine	tzt sich auf	8	0.08000000	3.28604060
+eine	und	12	0.12000000	0.57898592
+eine	verwaltungsakten	5	0.05000000	3.58674239
+eine	zeitgen	9	0.09000000	2.35624283
+eine	zeitgen ssischer	8	0.08000000	3.57871022
+eine	zur	6	0.06000000	2.60793130
+eine breite	sich	6	0.06000000	3.64838359
+eine breite	sich auf	5	0.05000000	4.55586369
+eine breite	tzt	6	0.06000000	3.69828056
+eine breite	tzt sich	6	0.06000000	3.88713504
+eine breite	tzt sich auf	5	0.05000000	4.68190442
+einem	und	7	0.07000000	2.62497953
+einen	und	8	0.08000000	2.56745569
+einer	mit	6	0.06000000	4.42378832
+einer	quantitative	5	0.05000000	4.04079607
+einer	und	12	0.12000000	2.39484294
+einschl	gige	6	0.06000000	6.21038744
+einschl	methodisch	8	0.08000000	4.46374841
+einschl	sowie	9	0.09000000	4.18120773
+einschl	und	5	0.05000000	1.54406682
+einschl gige	methodisch	5	0.05000000	5.28472896
+einschl gige	sowie	6	0.06000000	5.06672681
+ekonomiczna	polityka	5	0.05000000	5.93008547
+ekonomiczna	pozna	5	0.05000000	3.44240490
+ekonomiczna	pozna wydawnictwo	5	0.05000000	6.19578864
+ekonomiczna	pozna wydawnictwo pozna	5	0.05000000	6.93338758
+ekonomiczna	uczak	5	0.05000000	7.02869776
+email	gmail	5	0.05000000	4.29433025
+email	gmail com	5	0.05000000	4.44848093
+email	research	11	0.11000000	2.51783826
+email	research article	12	0.12000000	3.61315926
+emerging	evidence	6	0.06000000	5.56390034
+emerging	research	5	0.05000000	3.33881881
+emerging	study	6	0.06000000	3.14768394
+empirical	evidence	12	0.12000000	5.56390034
+empirical	findings	6	0.06000000	4.42650203
+empirical	framework	5	0.05000000	5.47013218
+empirical	provides	5	0.05000000	5.99338032
+empirical	research	5	0.05000000	2.64567163
+empirical	study	6	0.06000000	2.45453676
+empirical	theoretical	5	0.05000000	5.99338032
+endnote	mendeley	31	0.31000000	4.32867973
+endnote	mendeley ris	31	0.31000000	4.61636181
+endnote	ris	31	0.31000000	3.92321463
+endnote	zotero	31	0.31000000	4.32867973
+endnote	zotero mendeley	31	0.31000000	5.02182691
+endnote	zotero mendeley ris	31	0.31000000	5.71497409
+endnote zotero	mendeley	31	0.31000000	5.02182691
+endnote zotero	mendeley ris	31	0.31000000	5.30950899
+endnote zotero	ris	31	0.31000000	4.61636181
+endnote zotero mendeley	ris	31	0.31000000	5.71497409
+eng	mit	5	0.05000000	6.34560092
+entre	les	6	0.06000000	6.69222553
+entstehung	und	5	0.05000000	3.62350836
+entwicklung	und	14	0.14000000	2.33074006
+entwicklung	von	7	0.07000000	4.28197645
+environmental	performance	6	0.06000000	6.49806951
+equation	modeling	6	0.06000000	6.70661426
+equation	sem	5	0.05000000	6.41893219
+equation	structural	7	0.07000000	5.21853721
+equation	using	5	0.05000000	4.09165449
+equation modeling	structural	6	0.06000000	6.40812128
+ergebnisse	und	13	0.13000000	1.59333787
+ergebnisse	zeigen	15	0.15000000	4.65920196
+ergebnisse	zeigen dass	14	0.14000000	4.99567420
+ergebnisse	zeigen dass die	9	0.09000000	5.10883829
+ergebnisse zeigen	und	11	0.11000000	2.01407045
+ergebnisse zeigen dass	und	11	0.11000000	2.62020625
+ern	hrend	6	0.06000000	3.11321409
+ern	hrend des	6	0.06000000	3.77858170
+ern	hrend des zweiten	6	0.06000000	4.43145498
+ern	hrung	9	0.09000000	3.74711843
+ern	landwirtschaft	9	0.09000000	3.52574636
+ern	landwirtschaft und	6	0.06000000	4.57253358
+ern	und	9	0.09000000	1.15729384
+ern	zweiten	7	0.07000000	3.35565737
+ern	zweiten weltkrieges	5	0.05000000	4.01551858
+ern hrung	landwirtschaft	8	0.08000000	4.40784077
+ern hrung	landwirtschaft und	5	0.05000000	5.39008947
+ern hrung	und	9	0.09000000	2.15717129
+ern hrung	zweiten	6	0.06000000	4.20138414
+errors	standard	6	0.06000000	9.14896130
+ersten	und	6	0.06000000	2.37074539
+ersten	weltkrieg	5	0.05000000	5.33124897
+est	objectif	7	0.07000000	6.48970126
+est	objectif principal	6	0.06000000	7.11570914
+est	principal	6	0.06000000	6.68039107
+est	tude	6	0.06000000	6.42256196
+evidence	financial	5	0.05000000	3.99528442
+evidence	findings	5	0.05000000	3.95083266
+evidence	provides	6	0.06000000	5.88235407
+evidence	research	5	0.05000000	2.35232382
+evidence	study	10	0.10000000	2.67201458
+examine	research	5	0.05000000	4.12727617
+examine	whether	5	0.05000000	6.69222553
+examines	relationship	7	0.07000000	3.82247306
+examines	relationship between	7	0.07000000	4.62098075
+examines	research	7	0.07000000	1.79652020
+examines	research article	6	0.06000000	2.65067915
+examines	research article abstractthis	5	0.05000000	4.24814087
+examines	role	6	0.06000000	3.48600082
+examines	study	23	0.23000000	2.61264784
+examines	type	5	0.05000000	2.22848725
+examines	whether	5	0.05000000	4.02499732
+exceeds	intended use	5	0.05000000	4.44848093
+exceeds	need	5	0.05000000	4.22533738
+exceeds	obtain	5	0.05000000	4.44848093
+exceeds	obtain permission	5	0.05000000	4.63080249
+exceeds	obtain permission directly	5	0.05000000	4.63080249
+exceeds	permitted	5	0.05000000	3.93765531
+exceeds	permitted use	5	0.05000000	4.44848093
+exceeds	regulation	5	0.05000000	4.85394604
+exceeds	statutory	5	0.05000000	4.98747743
+exceeds	statutory regulation	5	0.05000000	4.98747743
+exceeds	use	5	0.05000000	3.26471084
+existing	research	6	0.06000000	4.21428755
+existing	studies	5	0.05000000	6.71827620
+existing studies	research	5	0.05000000	4.82042335
+explore	related	5	0.05000000	5.18814813
+explore	related subjects	5	0.05000000	5.34229881
+explore	subjects	5	0.05000000	5.28823159
+explore related	subjects	5	0.05000000	6.38684388
+external	internal	6	0.06000000	8.16813205
+faculty	history	29	0.29000000	2.53916292
+faculty	history pozna	29	0.29000000	3.17515169
+faculty	mickiewicz	29	0.29000000	3.42646612
+faculty	mickiewicz university	29	0.29000000	3.76293835
+faculty	pozna	29	0.29000000	2.85079414
+faculty	university	30	0.30000000	3.34422802
+final	sample	5	0.05000000	8.63813568
+financial	information	5	0.05000000	4.46190395
+financial	institutions	5	0.05000000	6.46338395
+financial	market	6	0.06000000	4.82115622
+financial	more	7	0.07000000	3.09117411
+financial	performance	6	0.06000000	3.81249217
+financial	research	5	0.05000000	1.95252445
+financial	risk	5	0.05000000	6.46338395
+financial	role	6	0.06000000	3.97847730
+financial	social	5	0.05000000	2.53548760
+financial	study	8	0.08000000	2.04907166
+financial	through	5	0.05000000	4.22267426
+findings	highlight	5	0.05000000	6.41893219
+findings	indicate	16	0.16000000	4.71418410
+findings	main	7	0.07000000	4.49364133
+findings	research	7	0.07000000	2.24454492
+findings	significant	7	0.07000000	4.04735423
+findings	study	8	0.08000000	2.00461989
+findings	suggest	6	0.06000000	6.41893219
+first	study	8	0.08000000	3.39091425
+first	war	5	0.05000000	4.02103692
+first	world	5	0.05000000	4.56263420
+first	world war	5	0.05000000	4.57838256
+first world	war	5	0.05000000	5.54709322
+fixed	two	6	0.06000000	5.33124897
+fixed	two way	5	0.05000000	6.17854683
+fixed	way	5	0.05000000	5.89086476
+fixed	year	7	0.07000000	5.58548311
+fixed effects	two	5	0.05000000	5.72144661
+fixed effects	two way	5	0.05000000	6.75106603
+fixed effects	way	5	0.05000000	6.46338395
+fixed effects	year	7	0.07000000	6.15800230
+folgen	sowie	5	0.05000000	4.23777808
+folgen	und	9	0.09000000	2.77621050
+following	link	5	0.05000000	3.83002465
+following	read	5	0.05000000	6.11240703
+following	share	5	0.05000000	5.93008547
+following link	read	5	0.05000000	6.11240703
+following link	share	5	0.05000000	5.93008547
+food	key	5	0.05000000	5.43376454
+food	reich	8	0.08000000	5.14999636
+food	second	6	0.06000000	3.41886152
+food	second world	5	0.05000000	3.49682306
+food	second world war	6	0.06000000	3.72523572
+food	supply	8	0.08000000	5.73191791
+food	war	7	0.07000000	3.14919795
+food	world	5	0.05000000	3.35432299
+food	world war	6	0.06000000	3.55239291
+food supply	war	6	0.06000000	4.56626397
+food supply	world war	5	0.05000000	4.94128805
+forgot	password	29	0.29000000	7.57342494
+format	give	5	0.05000000	4.10017424
+format	give appropriate	5	0.05000000	4.30084493
+format	give appropriate credit	5	0.05000000	4.19548442
+format	long	5	0.05000000	3.56421264
+format	medium	5	0.05000000	3.50233724
+format	reproduction	5	0.05000000	3.55363053
+format	sharing adaptation	5	0.05000000	3.79001931
+format	sharing adaptation distribution	5	0.05000000	3.85901218
+format	use sharing adaptation	5	0.05000000	3.79001931
+formats	more	31	0.31000000	4.52398849
+formats	more citation	31	0.31000000	6.40812128
+framework	research	5	0.05000000	3.13402440
+framework	study	5	0.05000000	2.76056797
+framework	within	6	0.06000000	5.60800197
+fran	france	7	0.07000000	5.81675679
+fran	pdf	7	0.07000000	5.34973379
+fran ais	france	7	0.07000000	6.50990397
+fran ais	pdf	7	0.07000000	6.04288097
+fran ais france	pdf	7	0.07000000	6.73602815
+france	pdf	7	0.07000000	4.94426868
+france	pdf fran	7	0.07000000	6.10443886
+france	pdf fran ais	7	0.07000000	7.20305115
+full	open	5	0.05000000	4.28914889
+full	open access	5	0.05000000	4.63262233
+full	open access article	5	0.05000000	6.03544599
+full	size	5	0.05000000	6.44091110
+full	size table	5	0.05000000	7.13405828
+full	table	5	0.05000000	6.03544599
+full access	open	5	0.05000000	4.69461400
+full access	open access	5	0.05000000	5.03808743
+full access	open access article	5	0.05000000	6.44091110
+full size	table	5	0.05000000	8.23267057
+futur	https	5	0.05000000	2.94037127
+futur	https doi	5	0.05000000	3.11707484
+futur	https doi org	5	0.05000000	3.22961952
+futur	org	5	0.05000000	3.01339641
+futur bus	https	5	0.05000000	3.09452195
+futur bus	https doi	5	0.05000000	3.27122552
+futur bus	https doi org	5	0.05000000	3.38377020
+futur bus	org	5	0.05000000	3.16754709
+future	journal	5	0.05000000	5.41129168
+future	research	8	0.08000000	3.56766038
+future	studies	5	0.05000000	5.78396697
+future business	journal	5	0.05000000	7.13405828
+gebiete	und	5	0.05000000	2.74803962
+german	occupation	7	0.07000000	6.02282753
+german	reich	5	0.05000000	5.65650233
+german	war	5	0.05000000	3.78923530
+geschichte	zur	5	0.05000000	5.24698863
+get	link	5	0.05000000	4.34085027
+get	shareable	5	0.05000000	6.03544599
+get	shareable link	5	0.05000000	6.15322903
+get shareable	link	5	0.05000000	5.43946256
+gige	methodisch	5	0.05000000	4.84941089
+gige	sowie	6	0.06000000	4.63140873
+gilt	und	10	0.10000000	1.46018533
+gilt dabei	und	6	0.06000000	1.88890730
+give	long	5	0.05000000	3.99953071
+give	medium	5	0.05000000	3.93765531
+give	original	5	0.05000000	4.44848093
+give	original author	5	0.05000000	4.53549231
+give appropriate	long	5	0.05000000	4.20020141
+give appropriate	medium	5	0.05000000	4.13832600
+give appropriate	original	5	0.05000000	4.64915163
+give appropriate	original author	5	0.05000000	4.73616301
+give appropriate credit	long	5	0.05000000	4.09484089
+give appropriate credit	medium	5	0.05000000	4.03296549
+give appropriate credit	original	5	0.05000000	4.54379111
+give appropriate credit	original author	5	0.05000000	4.63080249
+give appropriate credit	source	5	0.05000000	4.38964043
+give appropriate credit	source provide	5	0.05000000	4.46374841
+gleichzeitig	und	5	0.05000000	2.39973293
+google	pubmed	5	0.05000000	5.89086476
+google	scholar	6	0.06000000	6.04039649
+google	search	5	0.05000000	5.73671408
+google	search author	5	0.05000000	5.89086476
+google scholar	pubmed	5	0.05000000	6.15322903
+google scholar	search	5	0.05000000	5.99907835
+google scholar	search author	5	0.05000000	6.15322903
+government	study	5	0.05000000	4.44696693
+gro	und	6	0.06000000	2.64267911
+held	now	9	0.09000000	6.78183768
+herauszuarbeiten	und	6	0.06000000	2.37074539
+here	register	29	0.29000000	7.57342494
+higher	show	5	0.05000000	6.75106603
+higher	while	5	0.05000000	6.63665567
+highlights	overall	5	0.05000000	6.82005890
+highlights	study	6	0.06000000	3.84083112
+hintergrund	hrend	6	0.06000000	3.54254668
+hintergrund	hrend des	5	0.05000000	4.02559273
+hintergrund	und	9	0.09000000	1.58662643
+hintergrund	vor	8	0.08000000	4.58136319
+hintergrund	vor dem	6	0.06000000	6.01346708
+hintergrund	zweiten	6	0.06000000	3.63083928
+historiae	https	29	0.29000000	2.51700495
+historiae	https doi	29	0.29000000	2.69370852
+historiae	https doi org	29	0.29000000	2.80625320
+historiae	oeconomicae	29	0.29000000	2.72789988
+historiae	org	29	0.29000000	2.59003009
+historiae	poland	7	0.07000000	3.19881490
+historiae	second	8	0.08000000	2.31377671
+historiae	second world	8	0.08000000	2.57405981
+historiae	second world war	8	0.08000000	2.62015092
+historiae	studia	29	0.29000000	2.65524224
+historiae	war	8	0.08000000	1.88996247
+historiae	war studia	7	0.07000000	2.71924182
+historiae	world	8	0.08000000	2.43155975
+historiae	world war	8	0.08000000	2.44730811
+historiae	world war studia	7	0.07000000	2.90156338
+historiae oeconomicae	https	29	0.29000000	2.61522258
+historiae oeconomicae	https doi	29	0.29000000	2.79192615
+historiae oeconomicae	https doi org	29	0.29000000	2.90447083
+historiae oeconomicae	org	29	0.29000000	2.68824772
+historiae oeconomicae	poland	7	0.07000000	3.29703253
+historiae oeconomicae	second	8	0.08000000	2.41199434
+historiae oeconomicae	second world	8	0.08000000	2.67227744
+historiae oeconomicae	second world war	8	0.08000000	2.71836855
+historiae oeconomicae	studia	29	0.29000000	2.75345987
+historiae oeconomicae	war	8	0.08000000	1.98818009
+historiae oeconomicae	war studia	7	0.07000000	2.81745945
+historiae oeconomicae	world	8	0.08000000	2.52977738
+historiae oeconomicae	world war	8	0.08000000	2.54552573
+historiae oeconomicae	world war studia	7	0.07000000	2.99978101
+historical	literature	5	0.05000000	4.33677694
+historical	methodologically	12	0.12000000	4.25298891
+historical	quantitative	8	0.08000000	3.72456209
+historical	quantitative data	5	0.05000000	6.44091110
+historical	structural	5	0.05000000	3.51774952
+historical	study	9	0.09000000	2.14438184
+historisch	methodisch	5	0.05000000	5.38003914
+history	humanities	29	0.29000000	2.94845212
+history	methodology	29	0.29000000	3.13077368
+history	mickiewicz	29	0.29000000	2.79430145
+history	mickiewicz university	29	0.29000000	3.13077368
+history	mickiewicz university faculty	29	0.29000000	3.35391723
+history	pozna	29	0.29000000	2.21862947
+history	sciences	29	0.29000000	2.90901039
+history	social	29	0.29000000	2.57017316
+history	social sciences	29	0.29000000	3.13077368
+history	theory	29	0.29000000	2.87639881
+history	university	29	0.29000000	2.67816180
+history	university faculty	29	0.29000000	2.94845212
+history pozna	mickiewicz	29	0.29000000	3.43029021
+history pozna	mickiewicz university	29	0.29000000	3.76676245
+history pozna	mickiewicz university faculty	29	0.29000000	3.98990600
+history pozna	university	29	0.29000000	3.31415056
+history pozna	university faculty	29	0.29000000	3.58444089
+hitlerowskich	komisji	5	0.05000000	4.91003551
+hitlerowskich	komisji badania	5	0.05000000	5.38003914
+hitlerowskich	komisji badania zbrodni	5	0.05000000	5.89086476
+hitlerowskich	polsce	7	0.07000000	3.96557390
+hitlerowskich	wnej	5	0.05000000	4.68689196
+hitlerowskich	wnej komisji	5	0.05000000	5.04356690
+hitlerowskich	wnej komisji badania	5	0.05000000	5.60318269
+hitlerowskich	zbrodni	5	0.05000000	4.91003551
+hitlerowskiej	okupacji	5	0.05000000	9.33128286
+holder	licence	5	0.05000000	2.77280141
+holder	licence visit	5	0.05000000	3.89494419
+holder	licence visit http	5	0.05000000	4.13610625
+holder	need	5	0.05000000	3.82595132
+holder	obtain	5	0.05000000	4.04909487
+holder	obtain permission	5	0.05000000	4.23141643
+holder	obtain permission directly	5	0.05000000	4.23141643
+holder	permission	6	0.06000000	4.33677694
+holder	permission directly	5	0.05000000	4.23141643
+holder	view	5	0.05000000	3.20179701
+holder	visit	5	0.05000000	3.89494419
+holder	visit http	5	0.05000000	4.13610625
+holder	visit http creativecommons	5	0.05000000	4.45455998
+hrend	hrung	5	0.05000000	2.86694380
+hrend	landwirtschaft	7	0.07000000	2.98204397
+hrend	und	10	0.10000000	0.97026640
+hrend	und ern	6	0.06000000	3.49998706
+hrend	vor	5	0.05000000	3.38963900
+hrend	vor dem hintergrund	5	0.05000000	5.29174653
+hrend	weltkrieges	8	0.08000000	3.92120053
+hrend	zweiten	11	0.11000000	3.51525453
+hrend	zweiten weltkrieges	7	0.07000000	4.05960285
+hrend des	hrung	5	0.05000000	3.53231142
+hrend des	landwirtschaft	6	0.06000000	3.49326091
+hrend des	und	9	0.09000000	1.53027350
+hrend des	und ern	6	0.06000000	4.16535468
+hrend des	weltkrieges	8	0.08000000	4.58656814
+hrend des	zweiten	9	0.09000000	3.97995145
+hrend des	zweiten weltkrieges	7	0.07000000	4.72497047
+hrend des zweiten	hrung	5	0.05000000	4.18518470
+hrend des zweiten	landwirtschaft	5	0.05000000	3.96381263
+hrend des zweiten	und	8	0.08000000	2.06536374
+hrend des zweiten	und ern	7	0.07000000	4.97237864
+hrend des zweiten	weltkrieges	7	0.07000000	5.10591003
+hrte	und	5	0.05000000	3.62350836
+hrung	landwirtschaft	9	0.09000000	3.46179764
+hrung	landwirtschaft und	5	0.05000000	4.32626330
+hrung	landwirtschaft und ern	5	0.05000000	5.52018577
+hrung	und	11	0.11000000	1.29401581
+hrung	und ern	5	0.05000000	3.54610474
+hrung	weltkrieges	6	0.06000000	3.86195769
+hrung	zweiten	7	0.07000000	3.29170865
+hrung	zweiten weltkrieges	5	0.05000000	3.95156985
+http	licence	5	0.05000000	3.17218747
+http	licence visit	5	0.05000000	4.29433025
+http	licenses	5	0.05000000	4.36843823
+http	org	5	0.05000000	2.56141128
+http	org licenses	5	0.05000000	4.63080249
+http	view	5	0.05000000	3.60118307
+http	visit	5	0.05000000	4.29433025
+http creativecommons	licence	5	0.05000000	3.49064120
+http creativecommons	licence visit	5	0.05000000	4.61278398
+http creativecommons	licenses	5	0.05000000	4.68689196
+http creativecommons	org	5	0.05000000	2.87986502
+http creativecommons	org licenses	5	0.05000000	4.94925622
+http creativecommons	view	5	0.05000000	3.91963680
+http creativecommons	visit	5	0.05000000	4.61278398
+http creativecommons org	licence	5	0.05000000	3.77832327
+http creativecommons org	licence visit	5	0.05000000	4.90046606
+http creativecommons org	licenses	5	0.05000000	4.97457403
+http creativecommons org	view	5	0.05000000	4.20731888
+http creativecommons org	visit	5	0.05000000	4.90046606
+https	int	5	0.05000000	3.78766913
+https	journal	6	0.06000000	2.87137840
+https	manag	5	0.05000000	3.09452195
+https	management	6	0.06000000	2.87137840
+https	methods	5	0.05000000	3.78766913
+https	oeconomicae	29	0.29000000	2.41003283
+https	org	38	0.38000000	2.54245337
+https	res	5	0.05000000	3.09452195
+https	research	5	0.05000000	0.37542192
+https	review	5	0.05000000	2.75804972
+https	s43093	5	0.05000000	2.80683988
+https	second world war	7	0.07000000	2.16875248
+https	sho	29	0.29000000	3.09452195
+https	studia	29	0.29000000	2.33737519
+https	studia historiae	29	0.29000000	2.66259027
+https	studia historiae oeconomicae	29	0.29000000	2.77711370
+https	war	7	0.07000000	1.43856402
+https	war studia	7	0.07000000	2.40137477
+https	war studia historiae	7	0.07000000	2.48838615
+https	world war	7	0.07000000	1.99590966
+https	world war studia	7	0.07000000	2.58369633
+https doi	int	5	0.05000000	3.96437270
+https doi	journal	6	0.06000000	3.04808197
+https doi	manag	5	0.05000000	3.27122552
+https doi	management	5	0.05000000	2.86576041
+https doi	methods	5	0.05000000	3.96437270
+https doi	oeconomicae	29	0.29000000	2.58673640
+https doi	org	38	0.38000000	2.71915693
+https doi	res	5	0.05000000	3.27122552
+https doi	research	5	0.05000000	0.55212548
+https doi	review	5	0.05000000	2.93475328
+https doi	s43093	5	0.05000000	2.98354344
+https doi	second world war	7	0.07000000	2.34545604
+https doi	sho	29	0.29000000	3.27122552
+https doi	studia	29	0.29000000	2.51407875
+https doi	studia historiae	29	0.29000000	2.83929384
+https doi	studia historiae oeconomicae	29	0.29000000	2.95381726
+https doi	war	7	0.07000000	1.61526759
+https doi	war studia	7	0.07000000	2.57807834
+https doi	war studia historiae	7	0.07000000	2.66508971
+https doi	world war	7	0.07000000	2.17261323
+https doi	world war studia	7	0.07000000	2.76039989
+https doi org	int	5	0.05000000	4.07691738
+https doi org	journal	6	0.06000000	3.16062664
+https doi org	manag	5	0.05000000	3.38377020
+https doi org	management	5	0.05000000	2.97830509
+https doi org	methods	5	0.05000000	4.07691738
+https doi org	oeconomicae	29	0.29000000	2.69928108
+https doi org	res	5	0.05000000	3.38377020
+https doi org	research	5	0.05000000	0.66467016
+https doi org	review	5	0.05000000	3.04729796
+https doi org	s43093	5	0.05000000	3.09608812
+https doi org	second world war	7	0.07000000	2.45800072
+https doi org	sho	29	0.29000000	3.38377020
+https doi org	studia	29	0.29000000	2.62662343
+https doi org	studia historiae	29	0.29000000	2.95183851
+https doi org	studia historiae oeconomicae	29	0.29000000	3.06636194
+https doi org	war	7	0.07000000	1.72781227
+https doi org	war studia	7	0.07000000	2.69062302
+https doi org	war studia historiae	7	0.07000000	2.77763439
+https doi org	world war	7	0.07000000	2.28515791
+https doi org	world war studia	7	0.07000000	2.87294457
+humanities	methodology	29	0.29000000	4.17222756
+humanities	sciences	29	0.29000000	3.95046427
+humanities	social	29	0.29000000	3.61162703
+humanities	social sciences	29	0.29000000	4.17222756
+humanities	theory	29	0.29000000	3.91785268
+identifies	research	5	0.05000000	4.03196599
+identifies	study	6	0.06000000	3.84083112
+identify	study	8	0.08000000	4.44696693
+iii	pwn	5	0.05000000	5.22897012
+iii	vol	5	0.05000000	5.10942497
+iii	warszawa	8	0.08000000	4.98229608
+iii	warszawa pwn	6	0.06000000	5.97090747
+images	indicate	5	0.05000000	3.64200507
+images	licence	5	0.05000000	2.74870385
+images	made	5	0.05000000	3.61953221
+images	material	6	0.06000000	3.54807325
+images	other	5	0.05000000	4.00846802
+images	other third	5	0.05000000	4.31267939
+images	other third party	5	0.05000000	4.56399382
+images	party	6	0.06000000	4.36983781
+images	party material	5	0.05000000	4.43046243
+images	third	6	0.06000000	4.25861217
+images	third party	6	0.06000000	4.66407728
+images	third party material	5	0.05000000	4.71814450
+impact	performance	5	0.05000000	6.49806951
+implications	research	5	0.05000000	4.82042335
+included	licence	5	0.05000000	2.36733630
+included	licence unless	5	0.05000000	3.73064114
+included	licence unless indicated	5	0.05000000	3.82595132
+included	line	5	0.05000000	3.29532307
+included	material	6	0.06000000	3.16670569
+included	other	5	0.05000000	3.62710046
+included	other third	5	0.05000000	3.93131184
+included	other third party	5	0.05000000	4.18262626
+included	party	6	0.06000000	3.98847025
+included	party material	5	0.05000000	4.04909487
+included	third	5	0.05000000	3.69492306
+included	third party	6	0.06000000	4.28270972
+included	third party material	5	0.05000000	4.33677694
+included	unless	5	0.05000000	3.48947908
+included	unless indicated	5	0.05000000	3.56358706
+included	unless indicated otherwise	5	0.05000000	3.64362976
+including	sources	7	0.07000000	5.33229609
+indicate	licence	5	0.05000000	2.70218384
+indicate	link	5	0.05000000	2.57156366
+indicate	made	5	0.05000000	3.57301220
+indicate	other	5	0.05000000	3.96194800
+indicate	other third	5	0.05000000	4.26615938
+indicate	other third party	5	0.05000000	4.51747380
+indicate	results	7	0.07000000	4.36624283
+indicated	licence	5	0.05000000	2.86203254
+indicated	licence unless	5	0.05000000	4.22533738
+indicated	line	5	0.05000000	3.79001931
+indicated	material	5	0.05000000	3.47908038
+indicated	otherwise	5	0.05000000	3.79001931
+indicated	unless	5	0.05000000	3.98417533
+indicated otherwise	licence	5	0.05000000	2.93102541
+indicated otherwise	licence unless	5	0.05000000	4.29433025
+indicated otherwise	line	5	0.05000000	3.85901218
+indicated otherwise	material	5	0.05000000	3.54807325
+indicated otherwise	unless	5	0.05000000	4.05316820
+information	management	7	0.07000000	5.46905051
+information	research	5	0.05000000	2.81894335
+information	through	5	0.05000000	5.08909317
+initiative	nature	5	0.05000000	3.15541559
+initiative	nature sharedit	5	0.05000000	4.68689196
+initiative	nature sharedit content	5	0.05000000	5.15689559
+initiative	provided	5	0.05000000	4.05828330
+initiative	sharedit	5	0.05000000	4.46374841
+initiative	sharedit content	5	0.05000000	4.82042335
+initiative	sharedit content sharing	5	0.05000000	5.15689559
+initiative	sharing	5	0.05000000	3.47049663
+initiative	springer	5	0.05000000	3.00513338
+initiative	springer nature	5	0.05000000	3.18281456
+initiative	springer nature sharedit	5	0.05000000	4.82042335
+insbesondere	und	10	0.10000000	2.46035755
+insgesamt	studie	5	0.05000000	3.14952858
+insgesamt	und	8	0.08000000	1.42628378
+insgesamt	verdeutlicht	9	0.09000000	5.25036131
+insgesamt	verdeutlicht die	8	0.08000000	5.52462037
+insgesamt verdeutlicht	und	5	0.05000000	1.90074176
+insgesamt verdeutlicht die	und	5	0.05000000	2.39973293
+insights	into	5	0.05000000	8.23267057
+institutional	jurisdictional	5	0.05000000	4.39393536
+institutional	jurisdictional claims	5	0.05000000	4.45455998
+institutional	maps	5	0.05000000	4.82925343
+institutional	published	6	0.06000000	4.68817483
+institutional	published maps	5	0.05000000	4.66219934
+institutional	regard	5	0.05000000	4.39393536
+institutional affiliations	jurisdictional	5	0.05000000	4.55215936
+institutional affiliations	jurisdictional claims	5	0.05000000	4.61278398
+institutional affiliations	maps	5	0.05000000	4.98747743
+institutional affiliations	published	5	0.05000000	4.66407728
+institutional affiliations	published maps	5	0.05000000	4.82042335
+institutional affiliations	regard	5	0.05000000	4.55215936
+instytut	pozna	5	0.05000000	4.35869563
+instytut	zachodni	5	0.05000000	7.53952339
+instytut zachodni	pozna	5	0.05000000	5.05184281
+intended	licence	5	0.05000000	3.08517609
+intended	permitted	5	0.05000000	3.85064393
+intended	regulation	5	0.05000000	4.76693466
+intended	statutory	5	0.05000000	4.90046606
+intended	statutory regulation	5	0.05000000	4.90046606
+intended	use	5	0.05000000	3.17769946
+intended use	licence	5	0.05000000	3.08517609
+intended use	permitted	5	0.05000000	3.85064393
+intended use	regulation	5	0.05000000	4.76693466
+intended use	statutory	5	0.05000000	4.90046606
+intended use	statutory regulation	5	0.05000000	4.90046606
+internal	structural	5	0.05000000	5.24497047
+internal	study	5	0.05000000	3.28381612
+international	license	7	0.07000000	3.18263143
+international	licensed	6	0.06000000	3.47821868
+international	licensed under	7	0.07000000	3.62009927
+international	permits	5	0.05000000	3.03638593
+international	permits use	5	0.05000000	3.13646938
+international	permits use sharing	5	0.05000000	3.30831964
+international	sharing	5	0.05000000	2.78507150
+international	sharing adaptation	5	0.05000000	3.37285816
+international	sharing adaptation distribution	5	0.05000000	3.44185103
+international	under	7	0.07000000	3.44185103
+international	use	5	0.05000000	2.41223162
+international	use sharing	5	0.05000000	3.30831964
+international	use sharing adaptation	5	0.05000000	3.37285816
+international license	licensed	6	0.06000000	3.49384400
+international license	licensed under	7	0.07000000	3.63572458
+international license	permits	5	0.05000000	3.05201124
+international license	permits use	5	0.05000000	3.15209470
+international license	permits use sharing	5	0.05000000	3.32394496
+international license	reproduction	5	0.05000000	3.15209470
+international license	sharing	5	0.05000000	2.80069682
+international license	sharing adaptation	5	0.05000000	3.38848348
+international license	sharing adaptation distribution	5	0.05000000	3.45747635
+international license	under	7	0.07000000	3.45747635
+international license	use	5	0.05000000	2.42785693
+international license	use sharing	5	0.05000000	3.32394496
+international license	use sharing adaptation	5	0.05000000	3.38848348
+interpretation	study	6	0.06000000	4.44696693
+intervention	state	5	0.05000000	9.33128286
+into	offers	5	0.05000000	8.23267057
+into	within	5	0.05000000	6.01346708
+ist	studie	6	0.06000000	2.52091992
+ist	und	16	0.16000000	1.30850075
+ist	untersuchung	14	0.14000000	3.86720895
+ist	ziel	20	0.20000000	3.77368289
+ist	ziel der	20	0.20000000	4.08668277
+ist	ziel der studie	5	0.05000000	4.75451214
+ist	ziel der untersuchung	14	0.14000000	4.60036146
+jedoch	und	5	0.05000000	3.62350836
+journals	learn	5	0.05000000	3.54315923
+journals	learn more	5	0.05000000	3.72548079
+journals	learn more about	5	0.05000000	3.93312015
+journals	link	5	0.05000000	2.60624921
+journals	link learn	5	0.05000000	3.72548079
+journals	link learn more	5	0.05000000	3.93312015
+journals	more	5	0.05000000	2.78938743
+journals	more about	5	0.05000000	3.79001931
+journals	more about website	5	0.05000000	3.93312015
+journals	moved	5	0.05000000	3.36257530
+journals	nature	5	0.05000000	2.88715160
+journals	nature link	5	0.05000000	3.66485617
+journals	nature link learn	5	0.05000000	3.85901218
+journals	springer	5	0.05000000	2.73686940
+journals	springer nature	5	0.05000000	2.91455057
+journals	springer nature link	5	0.05000000	3.72548079
+journals	springeropen	5	0.05000000	3.85901218
+jurisdictional	maps	5	0.05000000	4.10017424
+jurisdictional	nature	5	0.05000000	2.88715160
+jurisdictional	nature remains	5	0.05000000	4.41862797
+jurisdictional	nature remains neutral	5	0.05000000	4.41862797
+jurisdictional	neutral	5	0.05000000	3.93312015
+jurisdictional	published	5	0.05000000	3.77677408
+jurisdictional	published maps	5	0.05000000	3.93312015
+jurisdictional	regard	5	0.05000000	3.66485617
+jurisdictional	remains	5	0.05000000	4.19548442
+jurisdictional	remains neutral	5	0.05000000	4.19548442
+jurisdictional	springer	5	0.05000000	2.73686940
+jurisdictional	springer nature	5	0.05000000	2.91455057
+jurisdictional	springer nature remains	5	0.05000000	4.55215936
+jurisdictional claims	maps	5	0.05000000	4.16079886
+jurisdictional claims	nature	5	0.05000000	2.94777622
+jurisdictional claims	nature remains	5	0.05000000	4.47925259
+jurisdictional claims	nature remains neutral	5	0.05000000	4.47925259
+jurisdictional claims	neutral	5	0.05000000	3.99374478
+jurisdictional claims	published	5	0.05000000	3.83739871
+jurisdictional claims	published maps	5	0.05000000	3.99374478
+jurisdictional claims	regard	5	0.05000000	3.72548079
+jurisdictional claims	remains	5	0.05000000	4.25610904
+jurisdictional claims	remains neutral	5	0.05000000	4.25610904
+jurisdictional claims	springer	5	0.05000000	2.79749402
+jurisdictional claims	springer nature	5	0.05000000	2.97517520
+jurisdictional claims	springer nature remains	5	0.05000000	4.61278398
+keep	logged	29	0.29000000	7.57342494
+key	study	6	0.06000000	3.46613768
+komisji	polsce	5	0.05000000	3.89146593
+komisji	wnej	5	0.05000000	4.94925622
+komisji	zbrodni	5	0.05000000	5.17239977
+komisji	zbrodni hitlerowskich	5	0.05000000	5.30593117
+komisji badania	polsce	5	0.05000000	4.36146956
+komisji badania	wnej	5	0.05000000	5.41925985
+komisji badania	zbrodni	5	0.05000000	5.64240340
+komisji badania	zbrodni hitlerowskich	5	0.05000000	5.77593479
+komisji badania zbrodni	polsce	5	0.05000000	4.87229518
+komisji badania zbrodni	wnej	5	0.05000000	5.93008547
+konomischen	und	5	0.05000000	2.28850729
+kontext	und	5	0.05000000	2.93036118
+kontrolle	und	5	0.05000000	3.62350836
+krieg	und	5	0.05000000	3.62350836
+kriegswirtschaft	und	5	0.05000000	2.93036118
+ksi	warszawa	8	0.08000000	5.38776118
+ksi	wiedza	8	0.08000000	7.02869776
+labor	market	5	0.05000000	6.81358638
+labor	system	5	0.05000000	7.25184131
+land	production	5	0.05000000	6.39742599
+landwirtschaft	und	14	0.14000000	1.31380580
+landwirtschaft	und ern	6	0.06000000	3.50705423
+landwirtschaft	und ern hrung	5	0.05000000	5.29881370
+landwirtschaft	von	5	0.05000000	2.92856996
+landwirtschaft	weltkrieg	5	0.05000000	3.42701152
+landwirtschaft	zweiten	5	0.05000000	2.73386434
+landwirtschaft und ern	zweiten	5	0.05000000	5.38003914
+landwirtschaftliche	produktion	6	0.06000000	6.58401194
+landwirtschaftliche	und	5	0.05000000	2.34257451
+landwirtschaftliche produktion	und	5	0.05000000	2.93036118
+large	scale	6	0.06000000	9.14896130
+latest	news	5	0.05000000	3.60118307
+latest	related	5	0.05000000	3.64770309
+latest	related subjects	5	0.05000000	3.80185377
+latest	related subjects suggested	5	0.05000000	4.05316820
+latest	subjects	5	0.05000000	3.74778655
+latest	subjects suggested	5	0.05000000	4.05316820
+latest	subjects suggested using	5	0.05000000	4.29433025
+latest	suggested	5	0.05000000	3.91963680
+latest	suggested using	5	0.05000000	4.12727617
+latest	suggested using machine	5	0.05000000	4.29433025
+latest articles	news	5	0.05000000	3.53219020
+latest articles	related	5	0.05000000	3.57871022
+latest articles	related subjects	5	0.05000000	3.73286090
+latest articles	related subjects suggested	5	0.05000000	3.98417533
+latest articles	subjects	5	0.05000000	3.67879368
+latest articles	subjects suggested	5	0.05000000	3.98417533
+latest articles	subjects suggested using	5	0.05000000	4.22533738
+latest articles	suggested	5	0.05000000	3.85064393
+latest articles	suggested using	5	0.05000000	4.05828330
+latest articles	suggested using machine	5	0.05000000	4.22533738
+latest articles	using	5	0.05000000	2.90966059
+latest articles	using machine	5	0.05000000	4.05828330
+latest articles	using machine learning	5	0.05000000	4.13832600
+latest articles books	machine	5	0.05000000	3.85064393
+latest articles books	machine learning	5	0.05000000	3.97847730
+latest articles books	news	5	0.05000000	3.46765168
+latest articles books	related	5	0.05000000	3.51417170
+latest articles books	related subjects	5	0.05000000	3.66832238
+latest articles books	related subjects suggested	5	0.05000000	3.91963680
+latest articles books	subjects	5	0.05000000	3.61425515
+latest articles books	subjects suggested	5	0.05000000	3.91963680
+latest articles books	subjects suggested using	5	0.05000000	4.16079886
+latest articles books	suggested	5	0.05000000	3.78610541
+latest articles books	suggested using	5	0.05000000	3.99374478
+latest articles books	suggested using machine	5	0.05000000	4.16079886
+latest articles books	using	5	0.05000000	2.84512207
+latest articles books	using machine	5	0.05000000	3.99374478
+latest articles books	using machine learning	5	0.05000000	4.07378748
+learn	link	5	0.05000000	2.48455228
+learn	more	6	0.06000000	2.85001205
+learn	more about	5	0.05000000	3.66832238
+learn	more about website	5	0.05000000	3.81142322
+learn	moved	5	0.05000000	3.24087836
+learn	nature	5	0.05000000	2.76545466
+learn	nature link	5	0.05000000	3.54315923
+learn	springer	5	0.05000000	2.61517246
+learn	springer nature	5	0.05000000	2.79285364
+learn	springer nature link	5	0.05000000	3.60378385
+learn	springeropen	5	0.05000000	3.73731525
+learn	springeropen journals	5	0.05000000	3.60378385
+learn	website	5	0.05000000	3.54315923
+learn	website changes	5	0.05000000	3.60378385
+learn more	link	5	0.05000000	2.66687384
+learn more	moved	5	0.05000000	3.42319992
+learn more	nature	5	0.05000000	2.94777622
+learn more	nature link	5	0.05000000	3.72548079
+learn more	springer	5	0.05000000	2.79749402
+learn more	springer nature	5	0.05000000	2.97517520
+learn more	springer nature link	5	0.05000000	3.78610541
+learn more	springeropen	5	0.05000000	3.91963680
+learn more	springeropen journals	5	0.05000000	3.78610541
+learn more	website	5	0.05000000	3.72548079
+learn more	website changes	5	0.05000000	3.78610541
+learn more about	link	5	0.05000000	2.87451320
+learn more about	moved	5	0.05000000	3.63083928
+learn more about	nature	5	0.05000000	3.15541559
+learn more about	nature link	5	0.05000000	3.93312015
+learn more about	springer	5	0.05000000	3.00513338
+learn more about	springer nature	5	0.05000000	3.18281456
+learn more about	springer nature link	5	0.05000000	3.99374478
+learn more about	springeropen	5	0.05000000	4.12727617
+learn more about	springeropen journals	5	0.05000000	3.99374478
+learn more about	website	5	0.05000000	3.93312015
+learn more about	website changes	5	0.05000000	3.99374478
+learning	machine	9	0.09000000	4.57196199
+learning	news	5	0.05000000	3.60118307
+learning	related	5	0.05000000	3.64770309
+learning	related subjects	5	0.05000000	3.80185377
+learning	related subjects suggested	5	0.05000000	4.05316820
+learning	subjects	5	0.05000000	3.74778655
+learning	subjects suggested	5	0.05000000	4.05316820
+learning	subjects suggested using	5	0.05000000	4.29433025
+learning	suggested	5	0.05000000	3.91963680
+learning	suggested using	5	0.05000000	4.12727617
+learning	suggested using machine	5	0.05000000	4.29433025
+learning	using	6	0.06000000	3.16097502
+learning	using machine	5	0.05000000	4.12727617
+least	squares	6	0.06000000	7.76963561
+least	using	7	0.07000000	4.99867158
+least squares	using	5	0.05000000	5.61771079
+les	montrent	6	0.06000000	5.65077165
+les	montrent que	6	0.06000000	6.08608972
+les	notamment	5	0.05000000	6.69222553
+les	paysans	5	0.05000000	6.69222553
+les	que	7	0.07000000	5.30593117
+les	sultats	6	0.06000000	5.43946256
+les	sultats montrent	5	0.05000000	5.99907835
+les	sultats montrent que	5	0.05000000	6.69222553
+les	une	6	0.06000000	4.92863693
+level	positive	5	0.05000000	5.09543873
+level	study	5	0.05000000	2.76056797
+licence	licenses	5	0.05000000	3.00513338
+licence	line	5	0.05000000	2.73686940
+licence	link	5	0.05000000	1.67826244
+licence	made	5	0.05000000	2.67971098
+licence	org	5	0.05000000	1.19810644
+licence	org licenses	5	0.05000000	3.26749765
+licence	otherwise	5	0.05000000	2.73686940
+licence	permitted	5	0.05000000	2.57435047
+licence	provide	5	0.05000000	3.17218747
+licence	source	5	0.05000000	2.93102541
+licence	source provide	5	0.05000000	3.00513338
+licence	unless	5	0.05000000	2.93102541
+licence	unless indicated	5	0.05000000	3.00513338
+licence	unless indicated otherwise	5	0.05000000	3.08517609
+licence	use	5	0.05000000	1.90140599
+licence	view	5	0.05000000	2.23787823
+licence	visit	5	0.05000000	2.93102541
+licence	visit http	5	0.05000000	3.17218747
+licence	visit http creativecommons	5	0.05000000	3.49064120
+licence unless	line	5	0.05000000	4.10017424
+licence unless	otherwise	5	0.05000000	4.10017424
+licence unless indicated	line	5	0.05000000	4.19548442
+licence unless indicated	material	5	0.05000000	3.88454548
+licence unless indicated	otherwise	5	0.05000000	4.19548442
+licence visit	licenses	5	0.05000000	4.12727617
+licence visit	org	5	0.05000000	2.32024923
+licence visit	org licenses	5	0.05000000	4.38964043
+licence visit	view	5	0.05000000	3.36002102
+licence visit http	licenses	5	0.05000000	4.36843823
+licence visit http	org	5	0.05000000	2.56141128
+licence visit http	org licenses	5	0.05000000	4.63080249
+licence visit http	view	5	0.05000000	3.60118307
+license	licensed under	6	0.06000000	3.48157390
+license	permits	5	0.05000000	3.05201124
+license	permits use	5	0.05000000	3.15209470
+license	permits use sharing	5	0.05000000	3.32394496
+license	reproduction	5	0.05000000	3.15209470
+license	sharing	5	0.05000000	2.80069682
+license	sharing adaptation	5	0.05000000	3.38848348
+license	sharing adaptation distribution	5	0.05000000	3.45747635
+license	under	7	0.07000000	3.45747635
+license	use	5	0.05000000	2.42785693
+license	use sharing	5	0.05000000	3.32394496
+license	use sharing adaptation	5	0.05000000	3.38848348
+licensed	open	5	0.05000000	3.70136223
+licensed	open access	5	0.05000000	4.04483566
+licensed	under	7	0.07000000	3.90721428
+licensed under	open	5	0.05000000	3.68909214
+licensed under	open access	5	0.05000000	4.03256557
+licenses	org	5	0.05000000	2.39435720
+licenses	visit	5	0.05000000	4.12727617
+licenses	visit http	5	0.05000000	4.36843823
+licenses	visit http creativecommons	5	0.05000000	4.68689196
+limitations	research	5	0.05000000	4.12727617
+limitations	study	5	0.05000000	3.75381975
+line	material	5	0.05000000	3.35391723
+line	otherwise	5	0.05000000	3.66485617
+line	unless	5	0.05000000	3.85901218
+line	unless indicated	5	0.05000000	3.93312015
+line	unless indicated otherwise	5	0.05000000	4.01316286
+link	more	5	0.05000000	1.73078048
+link	more about	5	0.05000000	2.73141236
+link	more about website	5	0.05000000	2.87451320
+link	moved	5	0.05000000	2.30396834
+link	nature	5	0.05000000	1.82854465
+link	original	5	0.05000000	2.95455591
+link	original author	5	0.05000000	3.04156728
+link	provide	5	0.05000000	3.04156728
+link	read	5	0.05000000	3.83002465
+link	share	5	0.05000000	3.64770309
+link	shareable	5	0.05000000	3.24223798
+link	sorry	5	0.05000000	3.64770309
+link	source	5	0.05000000	2.80040523
+link	source provide	5	0.05000000	2.87451320
+link	springer	5	0.05000000	1.67826244
+link	springer nature	5	0.05000000	1.85594362
+link	springeropen	5	0.05000000	2.80040523
+link	springeropen journals	5	0.05000000	2.66687384
+link	website	5	0.05000000	2.60624921
+link	website changes	5	0.05000000	2.66687384
+link learn	more	5	0.05000000	2.85001205
+link learn	more about	5	0.05000000	3.85064393
+link learn	more about website	5	0.05000000	3.99374478
+link learn	moved	5	0.05000000	3.42319992
+link learn	nature	5	0.05000000	2.94777622
+link learn	springer	5	0.05000000	2.79749402
+link learn	springer nature	5	0.05000000	2.97517520
+link learn	springeropen	5	0.05000000	3.91963680
+link learn	springeropen journals	5	0.05000000	3.78610541
+link learn	website	5	0.05000000	3.72548079
+link learn	website changes	5	0.05000000	3.78610541
+link learn more	moved	5	0.05000000	3.63083928
+link learn more	nature	5	0.05000000	3.15541559
+link learn more	springer	5	0.05000000	3.00513338
+link learn more	springer nature	5	0.05000000	3.18281456
+link learn more	springeropen	5	0.05000000	4.12727617
+link learn more	springeropen journals	5	0.05000000	3.99374478
+link learn more	website	5	0.05000000	3.93312015
+link learn more	website changes	5	0.05000000	3.99374478
+literature	methodologically	5	0.05000000	4.16375778
+literature	relevant	5	0.05000000	5.40259941
+literature	research	7	0.07000000	3.05276143
+literature	review	7	0.07000000	5.43538923
+literature	study	7	0.07000000	2.67930501
+literature review	research	5	0.05000000	4.82042335
+livestock	production	5	0.05000000	6.39742599
+lkerung	sowie	5	0.05000000	3.27496734
+lkerung	sowie der	5	0.05000000	5.54709322
+lkerung	und	9	0.09000000	1.81339975
+long	medium	5	0.05000000	3.40169371
+long	original	5	0.05000000	3.91251934
+long	original author	5	0.05000000	3.99953071
+long	reproduction	5	0.05000000	3.45298701
+long	study	5	0.05000000	1.51311006
+long	term	18	0.18000000	5.85381054
+ludno	okupowanej polsce	5	0.05000000	7.53952339
+ludno	polityka	5	0.05000000	6.44091110
+ludno	polsce	5	0.05000000	4.87229518
+ludowa	warszawa	5	0.05000000	4.69461400
+ludowa	wydawnicza	5	0.05000000	6.50990397
+machine	news	5	0.05000000	3.53219020
+machine	related	5	0.05000000	3.57871022
+machine	related subjects	5	0.05000000	3.73286090
+machine	related subjects suggested	5	0.05000000	3.98417533
+machine	subjects	5	0.05000000	3.67879368
+machine	subjects suggested	5	0.05000000	3.98417533
+machine	subjects suggested using	5	0.05000000	4.22533738
+machine	suggested	5	0.05000000	3.85064393
+machine	suggested using	5	0.05000000	4.05828330
+machine	using	6	0.06000000	3.09198214
+machine learning	news	5	0.05000000	3.66002357
+machine learning	related	5	0.05000000	3.70654359
+machine learning	related subjects	5	0.05000000	3.86069427
+machine learning	related subjects suggested	5	0.05000000	4.11200870
+machine learning	subjects	5	0.05000000	3.80662705
+machine learning	subjects suggested	5	0.05000000	4.11200870
+machine learning	subjects suggested using	5	0.05000000	4.35317075
+machine learning	suggested	5	0.05000000	3.97847730
+machine learning	suggested using	5	0.05000000	4.18611667
+machine learning	using	6	0.06000000	3.21981552
+made	material	5	0.05000000	3.29675882
+made	other	5	0.05000000	3.93947515
+made	other third	5	0.05000000	4.24368652
+made	other third party	5	0.05000000	4.49500095
+made	party	5	0.05000000	4.11852338
+made	party material	5	0.05000000	4.36146956
+made	third	5	0.05000000	4.00729774
+made	third party	5	0.05000000	4.41276285
+made	third party material	5	0.05000000	4.64915163
+main	objective	12	0.12000000	6.25858954
+main	skip	6	0.06000000	5.97090747
+main	study	12	0.12000000	3.06067257
+main content	skip	6	0.06000000	8.05034901
+main objective	study	8	0.08000000	3.96145911
+manag	org	5	0.05000000	3.16754709
+management	organization	5	0.05000000	7.13405828
+management	performance	6	0.06000000	4.48316649
+management	practices	5	0.05000000	7.13405828
+management	research	6	0.06000000	2.80552033
+manuscript	submit	5	0.05000000	9.33128286
+maps	nature remains neutral	5	0.05000000	4.85394604
+maps	neutral	5	0.05000000	4.36843823
+maps	published	5	0.05000000	4.21209216
+maps	regard	5	0.05000000	4.10017424
+maps	remains neutral	5	0.05000000	4.63080249
+market	production	5	0.05000000	5.26602387
+market	role	6	0.06000000	5.02182691
+market	study	9	0.09000000	3.21020430
+materia	studia	5	0.05000000	5.02451871
+material	other	5	0.05000000	3.68569463
+material	other third	5	0.05000000	3.98990600
+material	other third party	5	0.05000000	4.24122043
+material	otherwise	5	0.05000000	3.35391723
+material	party	6	0.06000000	4.04706441
+material	third	6	0.06000000	3.93583878
+material	third party	6	0.06000000	4.34130389
+material	unless indicated	5	0.05000000	3.62218122
+material	unless indicated otherwise	5	0.05000000	3.70222393
+materials	methodologically	5	0.05000000	4.58149298
+materials	raw	5	0.05000000	7.64488390
+mechanisms	study	6	0.06000000	4.44696693
+medium	permits use	5	0.05000000	3.39111160
+medium	permits use sharing	5	0.05000000	3.56296186
+medium	reproduction	5	0.05000000	3.39111160
+medium	sharing	5	0.05000000	3.03971372
+medium	sharing adaptation	5	0.05000000	3.62750038
+medium	sharing adaptation distribution	5	0.05000000	3.69649325
+medium	use	5	0.05000000	2.66687384
+medium	use sharing	5	0.05000000	3.56296186
+medium	use sharing adaptation	5	0.05000000	3.62750038
+mendeley	ris	31	0.31000000	4.32867973
+mendeley	zotero	31	0.31000000	4.73414484
+mendeley ris	zotero	31	0.31000000	5.02182691
+methodisch	mit	5	0.05000000	3.08750438
+methodisch	sich	8	0.08000000	2.73209286
+methodisch	sie	5	0.05000000	5.28472896
+methodisch	sowie	8	0.08000000	2.88476970
+methodisch	tzt	5	0.05000000	2.31198620
+methodisch	tzt sich	5	0.05000000	2.50084068
+methodisch	und	13	0.13000000	1.32092327
+methodisch	verbindet	5	0.05000000	4.31532840
+methodologically	quantitative	8	0.08000000	3.55154293
+methodologically	relevant	6	0.06000000	4.62566420
+methodologically	structural	5	0.05000000	3.34473035
+methodologically	study	8	0.08000000	1.85357964
+methodology	social	29	0.29000000	3.79394859
+methodology	social sciences	29	0.29000000	4.35454911
+methodology	theory	29	0.29000000	4.10017424
+mickiewicz	pozna	29	0.29000000	3.10593266
+mickiewicz	university	29	0.29000000	3.56546499
+mickiewicz	university faculty	29	0.29000000	3.83575532
+mickiewicz university	pozna	29	0.29000000	3.44240490
+mickiewicz university faculty	pozna	29	0.29000000	3.66554845
+milit	und	6	0.06000000	2.93036118
+mit	qualitativen	5	0.05000000	6.34560092
+mit	quantitative	7	0.07000000	3.49572052
+mit	und	12	0.12000000	1.51329516
+mit	verbindet	8	0.08000000	5.05774663
+mit	verbindet die	5	0.05000000	6.34560092
+mit	zur	5	0.05000000	3.35991898
+mit einer	und	5	0.05000000	3.62350836
+model	structural	5	0.05000000	4.52105163
+model	study	5	0.05000000	2.55989728
+model	using	7	0.07000000	4.06711338
+model	variance	5	0.05000000	7.44421321
+modeling	structural	6	0.06000000	5.30950899
+modeling	structural equation	6	0.06000000	7.06951976
+moderating	role	8	0.08000000	6.66405465
+montrent	que	6	0.06000000	6.56706238
+montrent	sultats	5	0.05000000	6.67242290
+montrent que	sultats	5	0.05000000	7.10774097
+more	moved	5	0.05000000	2.48710656
+more	nature	5	0.05000000	2.01168286
+more	nature link	5	0.05000000	2.78938743
+more	nature link learn	5	0.05000000	2.98354344
+more	research	6	0.06000000	1.29406282
+more	springer	5	0.05000000	1.86140066
+more	springer nature	5	0.05000000	2.03908184
+more	springer nature link	5	0.05000000	2.85001205
+more	springeropen journals	5	0.05000000	2.85001205
+more	website	5	0.05000000	2.78938743
+more	website changes	5	0.05000000	2.85001205
+more about	moved	5	0.05000000	3.48773844
+more about	nature	5	0.05000000	3.01231474
+more about	nature link	5	0.05000000	3.79001931
+more about	nature link learn	5	0.05000000	3.98417533
+more about	springer	5	0.05000000	2.86203254
+more about	springer nature	5	0.05000000	3.03971372
+more about	springer nature link	5	0.05000000	3.85064393
+more about	springeropen journals	5	0.05000000	3.85064393
+more about	website	5	0.05000000	3.79001931
+more about	website changes	5	0.05000000	3.85064393
+more about website	moved	5	0.05000000	3.63083928
+more about website	nature	5	0.05000000	3.15541559
+more about website	nature link	5	0.05000000	3.93312015
+more about website	nature link learn	5	0.05000000	4.12727617
+more about website	springer	5	0.05000000	3.00513338
+more about website	springer nature	5	0.05000000	3.18281456
+more about website	springer nature link	5	0.05000000	3.99374478
+more about website	springeropen journals	5	0.05000000	3.99374478
+most	research	5	0.05000000	4.82042335
+moved	nature	5	0.05000000	2.58487073
+moved	nature link	5	0.05000000	3.36257530
+moved	nature link learn	5	0.05000000	3.55673131
+moved	springer	5	0.05000000	2.43458852
+moved	springer nature	5	0.05000000	2.61226970
+moved	springer nature link	5	0.05000000	3.42319992
+moved	springeropen	5	0.05000000	3.55673131
+moved	springeropen journals	5	0.05000000	3.42319992
+moved	website	5	0.05000000	3.36257530
+moved	website changes	5	0.05000000	3.42319992
+nach	und	6	0.06000000	2.64267911
+nad	studia	6	0.06000000	5.02451871
+nahmen	und	9	0.09000000	2.77621050
+narodowy	ossoli	10	0.10000000	4.38465289
+narodowy	ossoli skich	10	0.10000000	4.69752521
+narodowy	ossoli skich wydawnictwo	8	0.08000000	5.18814813
+narodowy	polsce	5	0.05000000	2.92638503
+narodowy	skich	10	0.10000000	4.52890250
+narodowy	skich wydawnictwo	8	0.08000000	4.90046606
+narodowy	studia	5	0.05000000	1.97999627
+narodowy	wieku	6	0.06000000	3.44379090
+narodowy	wieku studia	5	0.05000000	5.59361324
+narodowy	wieku wroc	5	0.05000000	4.49500095
+narodowy	wroc	10	0.10000000	4.00437803
+narodowy	wydawnictwo	8	0.08000000	3.99675411
+narodowy	xvi	5	0.05000000	4.00437803
+narodowy	zak	10	0.10000000	3.85314706
+national	policy	7	0.07000000	6.16761776
+national	socialist	5	0.05000000	7.35720183
+national socialist	policy	5	0.05000000	7.11207937
+nationalsozialistischen	und	9	0.09000000	2.13185348
+nature	neutral	5	0.05000000	3.15541559
+nature	provided	5	0.05000000	3.01231474
+nature	regard	5	0.05000000	2.88715160
+nature	remains	5	0.05000000	3.41777985
+nature	remains neutral	5	0.05000000	3.41777985
+nature	sharedit	5	0.05000000	3.41777985
+nature	sharedit content	5	0.05000000	3.77445479
+nature	sharedit content sharing	5	0.05000000	4.11092703
+nature	sharing	5	0.05000000	2.42452808
+nature	sharing initiative	5	0.05000000	3.41777985
+nature	springer	5	0.05000000	1.95916483
+nature	springeropen	5	0.05000000	3.08130761
+nature	springeropen journals	5	0.05000000	2.94777622
+nature	website	5	0.05000000	2.88715160
+nature	website changes	5	0.05000000	2.94777622
+nature link	springer	5	0.05000000	2.73686940
+nature link	springeropen	5	0.05000000	3.85901218
+nature link	springeropen journals	5	0.05000000	3.72548079
+nature link	website	5	0.05000000	3.66485617
+nature link	website changes	5	0.05000000	3.72548079
+nature link learn	springer	5	0.05000000	2.93102541
+nature link learn	springeropen	5	0.05000000	4.05316820
+nature link learn	springeropen journals	5	0.05000000	3.91963680
+nature link learn	website	5	0.05000000	3.85901218
+nature link learn	website changes	5	0.05000000	3.91963680
+nature remains	neutral	5	0.05000000	4.68689196
+nature remains	published	5	0.05000000	4.53054589
+nature remains	published maps	5	0.05000000	4.68689196
+nature remains	regard	5	0.05000000	4.41862797
+nature remains	springer	5	0.05000000	3.49064120
+nature remains neutral	published	5	0.05000000	4.53054589
+nature remains neutral	published maps	5	0.05000000	4.68689196
+nature remains neutral	regard	5	0.05000000	4.41862797
+nature remains neutral	springer	5	0.05000000	3.49064120
+nature sharedit	provided	5	0.05000000	4.54379111
+nature sharedit	sharing	5	0.05000000	3.95600445
+nature sharedit	sharing initiative	5	0.05000000	4.94925622
+nature sharedit	springer	5	0.05000000	3.49064120
+nature sharedit content	provided	5	0.05000000	5.01379474
+nature sharedit content	sharing	5	0.05000000	4.42600808
+nature sharedit content	sharing initiative	5	0.05000000	5.41925985
+nature sharedit content	springer	5	0.05000000	3.96064483
+naukowe	uniwersytetu	5	0.05000000	9.33128286
+nazi	occupation	5	0.05000000	7.44421321
+need	obtain	5	0.05000000	4.13832600
+need	obtain permission	5	0.05000000	4.32064756
+need	obtain permission directly	5	0.05000000	4.32064756
+need	permission	5	0.05000000	4.24368652
+need	permission directly	5	0.05000000	4.32064756
+need	permitted	5	0.05000000	3.62750038
+need	permitted use	5	0.05000000	4.13832600
+need	regulation	5	0.05000000	4.54379111
+need	statutory regulation	5	0.05000000	4.67732251
+need	use	5	0.05000000	2.95455591
+negative	positive	7	0.07000000	6.01969763
+negative	significant	8	0.08000000	5.99462400
+neutral	published	5	0.05000000	4.04503807
+neutral	published maps	5	0.05000000	4.20138414
+neutral	regard	5	0.05000000	3.93312015
+neutral	remains	5	0.05000000	4.46374841
+neutral	springer	5	0.05000000	3.00513338
+neutral	springer nature	5	0.05000000	3.18281456
+neutral	springer nature remains	5	0.05000000	4.82042335
+new	press	5	0.05000000	6.47481265
+new	york	5	0.05000000	8.23267057
+news	related	5	0.05000000	3.19571796
+news	related subjects	5	0.05000000	3.34986864
+news	related subjects suggested	5	0.05000000	3.60118307
+news	subjects	5	0.05000000	3.29580142
+news	subjects suggested	5	0.05000000	3.60118307
+news	subjects suggested using	5	0.05000000	3.84234513
+news	suggested	5	0.05000000	3.46765168
+news	suggested using	5	0.05000000	3.67529104
+news	suggested using machine	5	0.05000000	3.84234513
+news	using	5	0.05000000	2.52666834
+news	using machine	5	0.05000000	3.67529104
+news	using machine learning	5	0.05000000	3.75533375
+nicht	nur	6	0.06000000	5.98724389
+nicht	sondern	6	0.06000000	6.56916543
+non	performing	5	0.05000000	9.33128286
+note	publisher	5	0.05000000	9.33128286
+number	views	29	0.29000000	6.72121306
+number	volume	5	0.05000000	5.62260077
+objectif	principal	6	0.06000000	6.72121306
+objectif	tude	6	0.06000000	6.46338395
+objectif	tude est	5	0.05000000	7.76266694
+objectif principal	tude	5	0.05000000	7.06122095
+objective	study	9	0.09000000	3.34835464
+observations	year	7	0.07000000	6.41583141
+obtain	permission	5	0.05000000	4.46683007
+obtain	permission directly	5	0.05000000	4.54379111
+obtain	permitted	5	0.05000000	3.85064393
+obtain	permitted use	5	0.05000000	4.36146956
+obtain	use	5	0.05000000	3.17769946
+obtain	view	5	0.05000000	3.51417170
+obtain permission	permitted	5	0.05000000	4.03296549
+obtain permission	permitted use	5	0.05000000	4.54379111
+obtain permission	use	5	0.05000000	3.36002102
+obtain permission	view	5	0.05000000	3.69649325
+obtain permission directly	permitted	5	0.05000000	4.03296549
+obtain permission directly	permitted use	5	0.05000000	4.54379111
+obtain permission directly	use	5	0.05000000	3.36002102
+obtain permission directly	view	5	0.05000000	3.69649325
+occupation	policies	5	0.05000000	7.44421321
+occupation	policy	5	0.05000000	5.22500972
+occupation	population	5	0.05000000	6.75106603
+occupied	territories	8	0.08000000	8.37577141
+oeconomicae	org	29	0.29000000	2.48305797
+oeconomicae	poland	6	0.06000000	2.93769210
+oeconomicae	second	8	0.08000000	2.20680459
+oeconomicae	second world	8	0.08000000	2.46708769
+oeconomicae	second world war	8	0.08000000	2.51317880
+oeconomicae	studia	29	0.29000000	2.54827012
+oeconomicae	studia historiae	29	0.29000000	2.87348520
+oeconomicae	war	8	0.08000000	1.78299035
+oeconomicae	war studia	7	0.07000000	2.61226970
+oeconomicae	war studia historiae	7	0.07000000	2.69928108
+oeconomicae	world	8	0.08000000	2.32458763
+oeconomicae	world war	8	0.08000000	2.34033599
+oeconomicae	world war studia	7	0.07000000	2.79459126
+official	sources	5	0.05000000	5.35872935
+official	statistical	6	0.06000000	5.62915817
+okupowanej	polityka	5	0.05000000	6.75106603
+okupowanej	polsce	6	0.06000000	5.36477167
+okupowanej polsce	polityka	5	0.05000000	6.84637621
+open	under	5	0.05000000	3.51084391
+open access	under	5	0.05000000	3.85431734
+openjournaltheme	themes	29	0.29000000	5.78166547
+openjournaltheme com	themes	29	0.29000000	6.47481265
+org	res	5	0.05000000	3.16754709
+org	s43093	5	0.05000000	2.87986502
+org	sho	29	0.29000000	3.16754709
+org	studia historiae	29	0.29000000	2.73561541
+org	studia historiae oeconomicae	29	0.29000000	2.85013883
+org	visit	5	0.05000000	2.32024923
+org	visit http	5	0.05000000	2.56141128
+org	visit http creativecommons	5	0.05000000	2.87986502
+org	war studia historiae	7	0.07000000	2.56141128
+org licenses	visit	5	0.05000000	4.38964043
+org licenses	visit http	5	0.05000000	4.63080249
+org licenses	visit http creativecommons	5	0.05000000	4.94925622
+organizational	role	5	0.05000000	6.66405465
+original	provide	5	0.05000000	4.44848093
+original	source	5	0.05000000	4.20731888
+original	source provide	5	0.05000000	4.28142685
+original author	provide	5	0.05000000	4.53549231
+original author	source	5	0.05000000	4.29433025
+original author	source provide	5	0.05000000	4.36843823
+ossoli	skich	10	0.10000000	4.97817023
+ossoli	skich wydawnictwo	8	0.08000000	5.34973379
+ossoli	wieku	6	0.06000000	3.89305863
+ossoli	wieku wroc	5	0.05000000	4.94426868
+ossoli	wroc	10	0.10000000	4.45364576
+ossoli	wydawnictwo	8	0.08000000	4.44602184
+ossoli	zak	10	0.10000000	4.30241479
+ossoli skich	wieku	6	0.06000000	4.20593095
+ossoli skich	wieku wroc	5	0.05000000	5.25714100
+ossoli skich	wroc	10	0.10000000	4.76651808
+ossoli skich	wydawnictwo	8	0.08000000	4.75889416
+ossoli skich	zak	10	0.10000000	4.61528711
+ossoli skich wydawnictwo	wroc	8	0.08000000	5.25714100
+ossoli skich wydawnictwo	zak	8	0.08000000	5.10591003
+other	party	5	0.05000000	4.50745918
+other	party material	5	0.05000000	4.75040536
+other	third	5	0.05000000	4.39623355
+other	third party	5	0.05000000	4.80169866
+other	third party material	5	0.05000000	5.03808743
+other third	party	5	0.05000000	4.81167056
+other third	party material	5	0.05000000	5.05461674
+others	similar	5	0.05000000	6.84637621
+others	similar content	5	0.05000000	7.25184131
+others	viewed	5	0.05000000	6.55869413
+otherwise	unless	5	0.05000000	3.85901218
+otherwise	unless indicated	5	0.05000000	3.93312015
+over	time	5	0.05000000	8.05034901
+overall	shows	6	0.06000000	6.26478151
+overall	study	12	0.12000000	3.59966907
+owie	wieku	5	0.05000000	6.30599178
+paid	particular	11	0.11000000	5.70621491
+paid	particular attention	11	0.11000000	6.74420258
+panel	using	9	0.09000000	3.92311507
+par	une	5	0.05000000	6.69222553
+particular	role	5	0.05000000	4.40229155
+party	third	8	0.08000000	5.04528541
+party material	third	5	0.05000000	4.81822796
+performance	relationship	5	0.05000000	4.01316286
+performance	role	6	0.06000000	4.01316286
+performance	sector	5	0.05000000	5.33491870
+performance	significant	5	0.05000000	3.79001931
+performance	social	5	0.05000000	2.57017316
+performance	study	6	0.06000000	1.79607514
+performance	through	6	0.06000000	4.43968138
+performance	using	5	0.05000000	2.78449744
+permission	permitted	5	0.05000000	3.95600445
+permission	permitted use	5	0.05000000	4.46683007
+permission	use	6	0.06000000	3.46538153
+permission	view	5	0.05000000	3.61953221
+permission directly	permitted	5	0.05000000	4.03296549
+permission directly	permitted use	5	0.05000000	4.54379111
+permission directly	use	5	0.05000000	3.36002102
+permission directly	view	5	0.05000000	3.69649325
+permissions	reprints	5	0.05000000	8.63813568
+permissions	rights	5	0.05000000	8.63813568
+permits	reproduction	5	0.05000000	3.34232144
+permits	sharing	5	0.05000000	2.99092355
+permits	sharing adaptation	5	0.05000000	3.57871022
+permits	sharing adaptation distribution	5	0.05000000	3.64770309
+permits	use	5	0.05000000	2.61808367
+permits	use sharing	5	0.05000000	3.51417170
+permits	use sharing adaptation	5	0.05000000	3.57871022
+permits use	reproduction	5	0.05000000	3.44240490
+permits use	sharing	5	0.05000000	3.09100701
+permits use	sharing adaptation	5	0.05000000	3.67879368
+permits use	sharing adaptation distribution	5	0.05000000	3.74778655
+permits use sharing	reproduction	5	0.05000000	3.61425515
+permitted	permitted use	5	0.05000000	3.85064393
+permitted	regulation	5	0.05000000	4.25610904
+permitted	statutory	5	0.05000000	4.38964043
+permitted	statutory regulation	5	0.05000000	4.38964043
+permitted	use	5	0.05000000	2.66687384
+permitted use	regulation	5	0.05000000	4.76693466
+permitted use	statutory	5	0.05000000	4.90046606
+permitted use	statutory regulation	5	0.05000000	4.90046606
+played	role	6	0.06000000	6.66405465
+poland	studia	8	0.08000000	3.15271653
+poland	studia historiae	8	0.08000000	3.47793161
+poland	studia historiae oeconomicae	8	0.08000000	3.59245504
+polen	und	8	0.08000000	2.61190745
+policy	socialist	5	0.05000000	6.41893219
+political	social	6	0.06000000	4.10410352
+politik	und	5	0.05000000	3.62350836
+politische	und	6	0.06000000	3.01737256
+politischen	und	5	0.05000000	2.93036118
+politischer	und	7	0.07000000	3.62350836
+polityka	uczak	5	0.05000000	6.84637621
+polnische	und	5	0.05000000	3.62350836
+polnischen	und	8	0.08000000	2.40711304
+polsce	pwn	5	0.05000000	3.43721065
+polsce	ski	5	0.05000000	4.80775666
+polsce	spo	5	0.05000000	4.28450852
+polsce	studia	7	0.07000000	2.00061556
+polsce	vol	5	0.05000000	3.31766550
+polsce	warszawa	10	0.10000000	3.41368016
+polsce	warszawa pwn	6	0.06000000	4.17914800
+polsce	wieku	6	0.06000000	3.12793795
+polsce	wnej	5	0.05000000	3.66832238
+polsce	wnej komisji	5	0.05000000	4.02499732
+polsce	wnej komisji badania	5	0.05000000	4.58461311
+polsce	wydawnictwo	5	0.05000000	3.21089753
+polsce	xvi	5	0.05000000	3.68852508
+polsce	zak	6	0.06000000	3.02646849
+polsce	zbrodni	5	0.05000000	3.89146593
+polsce	zbrodni hitlerowskich	5	0.05000000	4.02499732
+polskiej	warszawa	6	0.06000000	6.08090836
+population	rural	5	0.05000000	8.63813568
+positive	results	5	0.05000000	4.34822433
+positive	show	6	0.06000000	5.07708959
+positive	significant	11	0.11000000	4.86224484
+positive	statistically	5	0.05000000	5.44683662
+positive	while	5	0.05000000	4.78035768
+post	war	5	0.05000000	5.54709322
+pozna	pozna skie	8	0.08000000	4.13555208
+pozna	pozna wydawnictwo	6	0.06000000	3.70810806
+pozna	pwn	5	0.05000000	2.51814600
+pozna	skie	8	0.08000000	3.66554845
+pozna	university	29	0.29000000	2.98979301
+pozna	university faculty	29	0.29000000	3.26008334
+pozna	warszawa	5	0.05000000	1.80146832
+pozna	wydawnictwo	7	0.07000000	2.62830511
+pozna	wydawnictwo pozna	6	0.06000000	4.35869563
+pozna	wydawnictwo pozna skie	6	0.06000000	5.05184281
+pozna	zachodni	5	0.05000000	3.95323052
+pozna instytut	zachodni	5	0.05000000	8.23267057
+pozna skie	pozna wydawnictwo	6	0.06000000	6.60125375
+pozna skie	wydawnictwo	6	0.06000000	5.36730011
+pozna wydawnictwo	skie	6	0.06000000	6.13125012
+pozna wydawnictwo pozna	skie	6	0.06000000	6.86884906
+press	stanford	5	0.05000000	5.96398703
+press	stanford university	5	0.05000000	6.88027776
+press	university	9	0.09000000	4.34130389
+primary	study	6	0.06000000	4.44696693
+principal	tude	5	0.05000000	6.62590288
+prior	research	5	0.05000000	4.82042335
+produktion	und	7	0.07000000	2.31132197
+provide	source	5	0.05000000	4.29433025
+provided	sharedit	5	0.05000000	4.32064756
+provided	sharedit content	5	0.05000000	4.67732251
+provided	sharedit content sharing	5	0.05000000	5.01379474
+provided	sharing	5	0.05000000	3.32739579
+provided	sharing initiative	5	0.05000000	4.32064756
+provided	springer	5	0.05000000	2.86203254
+provided	springer nature	5	0.05000000	3.03971372
+provided	springer nature sharedit	5	0.05000000	4.67732251
+provides	study	5	0.05000000	3.28381612
+publications	view	5	0.05000000	4.90046606
+publications	view author	5	0.05000000	8.23267057
+published	regard	5	0.05000000	3.77677408
+published	remains	5	0.05000000	4.30740233
+published	remains neutral	5	0.05000000	4.30740233
+published	springer nature remains	5	0.05000000	4.66407728
+published maps	regard	5	0.05000000	3.93312015
+published maps	remains	5	0.05000000	4.46374841
+published maps	remains neutral	5	0.05000000	4.46374841
+published maps	springer nature remains	5	0.05000000	4.82042335
+pubmed	scholar	5	0.05000000	5.71497409
+pubmed	search	5	0.05000000	5.59361324
+pubmed	search author	5	0.05000000	5.74776392
+pubmed google	scholar	5	0.05000000	6.12043920
+pubmed google	search	5	0.05000000	5.99907835
+pubmed google	search author	5	0.05000000	6.15322903
+pubmed google scholar	search	5	0.05000000	6.28676042
+pubmed google scholar	search author	5	0.05000000	6.44091110
+pwn	studia	5	0.05000000	2.49082189
+pwn	vol	8	0.08000000	4.61434771
+pwn	warszawa	13	0.13000000	4.50272299
+pwn	wieku	6	0.06000000	3.95461652
+pwn	wieku warszawa	6	0.06000000	6.79758604
+pwn	xviii	5	0.05000000	5.69897375
+qualitative	quantitative	7	0.07000000	5.14640139
+quality	study	5	0.05000000	4.44696693
+quantitative	research	5	0.05000000	1.63407072
+quantitative	sources	7	0.07000000	3.67199976
+quantitative	study	5	0.05000000	1.26061430
+quantitative	und	6	0.06000000	0.61947728
+quantitative	using	5	0.05000000	2.43135816
+quantitative	verbindet	5	0.05000000	4.38707231
+que	sultats	5	0.05000000	6.17343173
+que	sultats montrent	5	0.05000000	6.91536908
+quellen	und	5	0.05000000	3.62350836
+recent	research	5	0.05000000	4.82042335
+record	version	5	0.05000000	7.94498849
+regard	remains	5	0.05000000	4.19548442
+regard	remains neutral	5	0.05000000	4.19548442
+regard	springer	5	0.05000000	2.73686940
+regard	springer nature	5	0.05000000	2.91455057
+regard	springer nature remains	5	0.05000000	4.55215936
+regression	results	5	0.05000000	6.10921214
+regulation	statutory	5	0.05000000	5.30593117
+regulation	use	5	0.05000000	3.58316457
+reich	territories	5	0.05000000	6.45884880
+reich	third	6	0.06000000	5.16306844
+reich	und	5	0.05000000	1.70658575
+reiches	und	7	0.07000000	1.76275602
+related	subjects	5	0.05000000	3.34232144
+related	subjects suggested	5	0.05000000	3.64770309
+related	subjects suggested using	5	0.05000000	3.88886515
+related	suggested	5	0.05000000	3.51417170
+related	suggested using	5	0.05000000	3.72181106
+related	suggested using machine	5	0.05000000	3.88886515
+related	using	5	0.05000000	2.57318835
+related	using machine	5	0.05000000	3.72181106
+related	using machine learning	5	0.05000000	3.80185377
+related subjects	suggested	5	0.05000000	3.66832238
+related subjects	suggested using	5	0.05000000	3.87596174
+related subjects	suggested using machine	5	0.05000000	4.04301583
+related subjects	using	5	0.05000000	2.72733903
+related subjects	using machine	5	0.05000000	3.87596174
+related subjects	using machine learning	5	0.05000000	3.95600445
+related subjects suggested	using	5	0.05000000	2.97865346
+related subjects suggested	using machine	5	0.05000000	4.12727617
+related subjects suggested	using machine learning	5	0.05000000	4.20731888
+relationship	research	6	0.06000000	2.51783826
+relationship	significant	6	0.06000000	4.32064756
+relationship	study	13	0.13000000	2.91757172
+relationship	study examines	6	0.06000000	4.40402917
+relationship between	research	5	0.05000000	3.13402440
+relationship between	study	9	0.09000000	3.34835464
+relationship between	study examines	6	0.06000000	5.20253687
+relationships	research	5	0.05000000	3.17176472
+relationships	studies	5	0.05000000	5.85807494
+relationships	study	5	0.05000000	2.79830830
+relationships	while	5	0.05000000	5.68114423
+relevant	sources	5	0.05000000	4.69733087
+remains	springer	5	0.05000000	3.26749765
+remains	springer nature	5	0.05000000	3.44517882
+remains neutral	springer	5	0.05000000	3.26749765
+remains neutral	springer nature	5	0.05000000	3.44517882
+repose	sur	5	0.05000000	7.25184131
+reproduction	sharing	5	0.05000000	3.09100701
+reproduction	sharing adaptation	5	0.05000000	3.67879368
+reproduction	sharing adaptation distribution	5	0.05000000	3.74778655
+reproduction	use	5	0.05000000	2.71816713
+reproduction	use sharing	5	0.05000000	3.61425515
+reproduction	use sharing adaptation	5	0.05000000	3.67879368
+research	review	5	0.05000000	2.69219164
+research	saved	5	0.05000000	4.12727617
+research	studies	6	0.06000000	3.17819561
+research	study	16	0.16000000	1.09925823
+research	study examines	6	0.06000000	2.37807631
+research	theoretical	6	0.06000000	3.83959410
+research	type	28	0.28000000	2.80076973
+research	view	5	0.05000000	1.48821884
+research	view saved	5	0.05000000	4.82042335
+research	within	6	0.06000000	2.78354142
+research article	study	9	0.09000000	1.53220372
+research article	study examines	6	0.06000000	3.38638594
+research article	type	28	0.28000000	3.80907936
+research article abstractthis	study	6	0.06000000	2.90652189
+research article abstractthis	study examines	5	0.05000000	4.98384767
+research article abstractthis	type	6	0.06000000	4.04841759
+results	robustness	5	0.05000000	6.89766950
+results	show	12	0.12000000	5.88606859
+results	significant	6	0.06000000	4.37194086
+ris	zotero	31	0.31000000	4.32867973
+ris	zotero mendeley	31	0.31000000	5.02182691
+role	study	6	0.06000000	1.96206028
+role	transformation	7	0.07000000	5.90191460
+rolle	und	8	0.08000000	2.30175252
+same	time	13	0.13000000	8.05034901
+sample	study	5	0.05000000	3.75381975
+saved	view	5	0.05000000	5.30593117
+saved research	view	5	0.05000000	5.99907835
+scholar	search	5	0.05000000	5.56082341
+scholar	search author	5	0.05000000	5.71497409
+sciences	social	31	0.31000000	3.63887667
+sciences	sociology	29	0.29000000	4.64361145
+sciences	sociology social	29	0.29000000	5.74222374
+sciences	theory	29	0.29000000	3.87841095
+second	studia	8	0.08000000	2.13414695
+second	studia historiae	8	0.08000000	2.45936203
+second	studia historiae oeconomicae	8	0.08000000	2.57388546
+second	war	13	0.13000000	3.14222928
+second	war studia	7	0.07000000	3.48600082
+second	war studia historiae	7	0.07000000	3.57301220
+second	world	13	0.13000000	3.68382656
+second	world war	13	0.13000000	3.69957492
+second	world war studia	7	0.07000000	3.66832238
+second world	studia	8	0.08000000	2.39443005
+second world	studia historiae	8	0.08000000	2.71964513
+second world	studia historiae oeconomicae	8	0.08000000	2.83416856
+second world	war	13	0.13000000	3.40251238
+second world	war studia	7	0.07000000	3.74628392
+second world	war studia historiae	7	0.07000000	3.83329529
+second world war	studia	8	0.08000000	2.44052115
+second world war	studia historiae	8	0.08000000	2.76573624
+second world war	studia historiae oeconomicae	8	0.08000000	2.88025966
+sector	study	6	0.06000000	3.46613768
+sem	structural	5	0.05000000	5.02182691
+sem	structural equation	5	0.05000000	6.78183768
+sem	using	5	0.05000000	4.23141643
+shareable	sorry	5	0.05000000	5.34229881
+shareable link	sorry	5	0.05000000	5.46008184
+sharedit	sharing	5	0.05000000	3.73286090
+sharedit	sharing initiative	5	0.05000000	4.72611267
+sharedit	springer	5	0.05000000	3.26749765
+sharedit	springer nature	5	0.05000000	3.44517882
+sharedit content	sharing	5	0.05000000	4.08953584
+sharedit content	sharing initiative	5	0.05000000	5.08278761
+sharedit content	springer	5	0.05000000	3.62417259
+sharedit content	springer nature	5	0.05000000	3.80185377
+sharedit content sharing	springer	5	0.05000000	3.96064483
+sharedit content sharing	springer nature	5	0.05000000	4.13832600
+sharing	springer	5	0.05000000	2.27424587
+sharing	springer nature	5	0.05000000	2.45192705
+sharing	springer nature sharedit	5	0.05000000	4.08953584
+sharing	use	5	0.05000000	2.36676924
+sharing adaptation	use	5	0.05000000	2.95455591
+sharing adaptation distribution	use	5	0.05000000	3.02354878
+sharing initiative	springer	5	0.05000000	3.26749765
+sharing initiative	springer nature	5	0.05000000	3.44517882
+sharing initiative	springer nature sharedit	5	0.05000000	5.08278761
+short	term	7	0.07000000	7.50673356
+shows	study	6	0.06000000	3.10323218
+sich	ssische	6	0.06000000	3.28659355
+sich	ssischer	7	0.07000000	3.42304465
+sich	studie	12	0.12000000	2.88112844
+sich	tzt	20	0.20000000	3.14528001
+sich	und	10	0.10000000	0.50555845
+sich	zeitgen	13	0.13000000	2.83286170
+sich	zeitgen ssische	6	0.06000000	3.23440779
+sich	zeitgen ssischer	7	0.07000000	3.55407291
+sich auf	studie	8	0.08000000	3.56546499
+sich auf	tzt	12	0.12000000	3.72425605
+sich auf	verwaltungsakten	5	0.05000000	4.78543814
+sich auf	zeitgen	8	0.08000000	3.43715554
+sich auf	zeitgen ssische	5	0.05000000	4.14188790
+sich auf eine	tzt	8	0.08000000	4.60500184
+sie	und	6	0.06000000	3.01737256
+significant	statistically	9	0.09000000	5.87601825
+significant	through	5	0.05000000	4.38252297
+significant	while	6	0.06000000	4.80407421
+similar	viewed	5	0.05000000	6.84637621
+similar content	viewed	5	0.05000000	7.25184131
+size	table	5	0.05000000	7.53952339
+ski	spo	5	0.05000000	6.48173309
+ski	wycza	6	0.06000000	8.16813205
+skich	wieku	5	0.05000000	3.85498668
+skich	wieku wroc	5	0.05000000	5.08851829
+skich	wroc	10	0.10000000	4.59789537
+skich	wydawnictwo	8	0.08000000	4.59027145
+skich	zak	10	0.10000000	4.44666440
+skich wydawnictwo	wroc	8	0.08000000	4.96945893
+skich wydawnictwo	zak	8	0.08000000	4.81822796
+skie	wydawnictwo	6	0.06000000	4.89729648
+skie	wydawnictwo pozna	6	0.06000000	6.78183768
+social	sociology	29	0.29000000	4.30477421
+social	structural	6	0.06000000	2.66254648
+social	structure	5	0.05000000	5.40338650
+social	study	7	0.07000000	0.85554281
+social	theory	31	0.31000000	3.60626509
+social sciences	sociology	29	0.29000000	4.86537474
+social sciences	theory	29	0.29000000	4.10017424
+sondern	und	7	0.07000000	2.62497953
+sources	statistical	5	0.05000000	3.80058473
+sources	sur	6	0.06000000	4.62476018
+sowie	ssische	8	0.08000000	3.72695246
+sowie	statistischer	6	0.06000000	3.80106043
+sowie	und	19	0.19000000	1.30008918
+sowie	zeitgen	10	0.10000000	2.72317427
+sowie	zeitgen ssische	8	0.08000000	3.67476671
+sowie auf	ssische	5	0.05000000	5.02829943
+sowie auf	und	7	0.07000000	2.07291095
+sowie auf	zeitgen	6	0.06000000	3.98369925
+sowie auf	zeitgen ssische	5	0.05000000	4.97611368
+sowie deren	und	5	0.05000000	3.62350836
+soziale	und	6	0.06000000	3.01737256
+soziale	wirtschaftliche	5	0.05000000	7.15653113
+sozialer	und	5	0.05000000	3.62350836
+spo	wieku	5	0.05000000	4.61959283
+springer	springeropen	5	0.05000000	2.93102541
+springer	springeropen journals	5	0.05000000	2.79749402
+springer	website	5	0.05000000	2.73686940
+springer	website changes	5	0.05000000	2.79749402
+springer nature	springeropen	5	0.05000000	3.10870659
+springer nature	springeropen journals	5	0.05000000	2.97517520
+springer nature	website	5	0.05000000	2.91455057
+springer nature	website changes	5	0.05000000	2.97517520
+springer nature link	springeropen	5	0.05000000	3.91963680
+springer nature link	springeropen journals	5	0.05000000	3.78610541
+springer nature link	website	5	0.05000000	3.72548079
+springer nature link	website changes	5	0.05000000	3.78610541
+squares	using	5	0.05000000	4.82925343
+ssische	statistische	5	0.05000000	5.52907472
+ssische	tzt	5	0.05000000	3.15416896
+ssische	tzt sich	6	0.06000000	3.52534500
+ssische	zeitgen	10	0.10000000	3.96568074
+ssischer	statistischer	5	0.05000000	4.84354577
+ssischer	tzt	5	0.05000000	3.13646938
+ssischer	tzt sich	7	0.07000000	3.66179610
+ssischer	zeitgen	9	0.09000000	3.84262065
+staatlicher	und	6	0.06000000	3.62350836
+stanford	stanford university	5	0.05000000	7.02869776
+stanford	stanford university press	5	0.05000000	7.72184494
+stanford	university	5	0.05000000	3.90193723
+stanford	university press	5	0.05000000	7.02869776
+states	united	7	0.07000000	8.99481062
+statistische	zeitgen	5	0.05000000	4.30215298
+statistische	zeitgen ssische	5	0.05000000	5.47688896
+statistischer	zeitgen	5	0.05000000	3.63432361
+statistischer	zeitgen ssischer	5	0.05000000	4.97457403
+statutory	use	5	0.05000000	3.71669596
+statutory regulation	use	5	0.05000000	3.71669596
+structural	study	7	0.07000000	1.86027758
+structural	using	6	0.06000000	2.87687077
+structural equation	using	5	0.05000000	4.45455998
+studia	vol	5	0.05000000	2.37127674
+studia	war	8	0.08000000	1.71033270
+studia	warszawa	6	0.06000000	1.95646577
+studia	warszawa pwn	6	0.06000000	3.23275924
+studia	wieku	7	0.07000000	2.33569987
+studia	world	8	0.08000000	2.25192998
+studia	world war	8	0.08000000	2.26767834
+studia	wroc	6	0.06000000	2.23131070
+studia	xvi	5	0.05000000	2.74213632
+studia	zak	6	0.06000000	2.08007973
+studia historiae	war	8	0.08000000	2.03554778
+studia historiae	world	8	0.08000000	2.57714507
+studia historiae	world war	8	0.08000000	2.59289342
+studia historiae oeconomicae	war	8	0.08000000	2.15007121
+studia historiae oeconomicae	world	8	0.08000000	2.69166849
+studia historiae oeconomicae	world war	8	0.08000000	2.70741685
+studie	tzt	11	0.11000000	2.84401403
+studie	tzt sich	11	0.11000000	3.03286851
+studie	tzt sich auf	7	0.07000000	3.55797432
+studie	und	8	0.08000000	0.57898592
+studie	zeitgen	6	0.06000000	2.35624283
+studie	ziel	6	0.06000000	2.53334244
+studie	ziel der	6	0.06000000	2.84634232
+studie ist	und	5	0.05000000	1.86565044
+studie ist	ziel	6	0.06000000	4.29001059
+studie ist	ziel der	6	0.06000000	4.60301047
+studies	while	5	0.05000000	5.50525356
+study	system	5	0.05000000	3.06067257
+study	theoretical	5	0.05000000	3.28381612
+study	theory	6	0.06000000	1.00761778
+study	through	5	0.05000000	2.20625724
+study	two	6	0.06000000	2.50105678
+study	type	7	0.07000000	1.04101894
+study	whether	12	0.12000000	3.37652552
+study	within	7	0.07000000	2.56423568
+study	year	5	0.05000000	2.41881868
+study examines	type	6	0.06000000	3.14651560
+subjects	suggested	5	0.05000000	3.61425515
+subjects	suggested using	5	0.05000000	3.82189452
+subjects	suggested using machine	5	0.05000000	3.98894860
+subjects	using	5	0.05000000	2.67327181
+subjects	using machine	5	0.05000000	3.82189452
+subjects	using machine learning	5	0.05000000	3.90193723
+subjects suggested	using	5	0.05000000	2.97865346
+subjects suggested	using machine	5	0.05000000	4.12727617
+subjects suggested	using machine learning	5	0.05000000	4.20731888
+suggested	using	5	0.05000000	2.84512207
+suggested	using machine	5	0.05000000	3.99374478
+suggested	using machine learning	5	0.05000000	4.07378748
+supply	war	6	0.06000000	4.39441371
+sur	une	6	0.06000000	5.48825272
+systematisch	und	6	0.06000000	3.62350836
+szkice	warszawa	5	0.05000000	6.08090836
+through	using	6	0.06000000	3.55932266
+through	while	5	0.05000000	5.08909317
+trotz	und	7	0.07000000	2.47837606
+two	way	5	0.05000000	5.81675679
+two	way fixed	5	0.05000000	6.50990397
+two	way fixed effects	5	0.05000000	7.20305115
+tzt	und	6	0.06000000	0.04462980
+tzt	zeitgen	13	0.13000000	2.88275867
+tzt	zeitgen ssische	6	0.06000000	3.28430477
+tzt	zeitgen ssischer	7	0.07000000	3.60396988
+tzt sich	und	6	0.06000000	0.23348428
+tzt sich	zeitgen	13	0.13000000	3.07161315
+tzt sich	zeitgen ssische	6	0.06000000	3.47315924
+tzt sich	zeitgen ssischer	7	0.07000000	3.79282436
+tzt sich auf	verwaltungsakten	5	0.05000000	4.91147886
+tzt sich auf	zeitgen	8	0.08000000	3.56319626
+tzt sich auf	zeitgen ssische	5	0.05000000	4.26792862
+und	und die	7	0.07000000	2.35054268
+und	unter	5	0.05000000	2.39973293
+und	untersucht	6	0.06000000	1.46402411
+und	untersucht die	5	0.05000000	1.76721037
+und	untersuchung	14	0.14000000	1.63759288
+und	untersuchung ist	11	0.11000000	1.84701636
+und	verbindet	5	0.05000000	1.86565044
+und	verdeutlicht	5	0.05000000	1.62202836
+und	verdeutlicht die	5	0.05000000	2.01407045
+und	verlag	5	0.05000000	2.34257451
+und	vom	6	0.06000000	3.62350836
+und	von	17	0.17000000	1.78389287
+und	vor	11	0.11000000	1.81671101
+und	vor dem	6	0.06000000	2.93036118
+und	vor dem hintergrund	5	0.05000000	2.93036118
+und	war	11	0.11000000	0.62777609
+und	wehrmacht	5	0.05000000	2.93036118
+und	weltkrieg	11	0.11000000	1.84701636
+und	weltkrieges	6	0.06000000	1.27213310
+und	werden	7	0.07000000	3.62350836
+und	wirtschaftliche	9	0.09000000	2.82500066
+und	wirtschafts	7	0.07000000	3.08451186
+und	wurde	9	0.09000000	2.82500066
+und	zeigen	11	0.11000000	1.62695448
+und	zeigen dass	11	0.11000000	2.03241959
+und	zeigen dass die	6	0.06000000	1.98128062
+und	zeitgen	6	0.06000000	0.16299440
+und	zentralen	6	0.06000000	3.62350836
+und	zentrales	5	0.05000000	2.83505100
+und	ziel	14	0.14000000	1.18739187
+und	ziel der	16	0.16000000	1.63392315
+und	ziel der studie	5	0.05000000	2.52489607
+und	ziel der untersuchung	11	0.11000000	2.12958333
+und	zum	6	0.06000000	3.62350836
+und	zur	14	0.14000000	1.66744584
+und	zweiten	10	0.10000000	1.05855900
+und	zweiten weltkrieg	7	0.07000000	3.08451186
+und	zweiten weltkrieges	7	0.07000000	1.69821750
+und	zwischen	10	0.10000000	3.15350473
+und ern	zweiten	7	0.07000000	3.74243035
+und ern	zweiten weltkrieges	5	0.05000000	4.40229155
+und ern hrung	zweiten	5	0.05000000	5.38003914
+untersuchung	ziel	14	0.14000000	3.87963147
+untersuchung	ziel der	14	0.14000000	4.19263135
+untersuchung ist	ziel	14	0.14000000	4.33021701
+untersuchung ist	ziel der	14	0.14000000	4.64321689
+verwaltungsakten	zeitgen	5	0.05000000	3.86389805
+view	visit	5	0.05000000	3.36002102
+view	visit http	5	0.05000000	3.60118307
+view	visit http creativecommons	5	0.05000000	3.91963680
+vol	warszawa	9	0.09000000	4.01545306
+vol	warszawa pwn	7	0.07000000	5.04043210
+von	zur	8	0.08000000	3.75221363
+vor	zweiten	5	0.05000000	3.47793161
+war	world	15	0.15000000	3.40311316
+war studia	world	7	0.07000000	3.60378385
+war studia historiae	world	7	0.07000000	3.69079523
+warszawa	wiedza	9	0.09000000	5.05925712
+warszawa	wieku	8	0.08000000	3.52562092
+warszawa	wydawnictwo	7	0.07000000	3.65737066
+warszawa	wydawnicza	5	0.05000000	4.64582384
+warszawa	xvi	5	0.05000000	3.79852598
+warszawa	xvii	5	0.05000000	5.29245100
+warszawa ksi	wiedza	8	0.08000000	7.72184494
+warszawa ludowa	wydawnicza	5	0.05000000	6.79758604
+warszawa pwn	wieku	6	0.06000000	4.51423231
+weltkrieg	zweite	5	0.05000000	6.07318632
+weltkrieg	zweiten	8	0.08000000	3.97824059
+weltkrieges	zweiten	7	0.07000000	3.87596174
+wieku	wroc	7	0.07000000	3.66693445
+wieku	xix	5	0.05000000	5.20737949
+wieku	xvi	7	0.07000000	4.36008163
+wieku	xvii	6	0.06000000	5.69985598
+wieku	xviii	5	0.05000000	5.20737949
+wieku	zak	7	0.07000000	3.51570348
+wieku studia	zak	5	0.05000000	5.51137514
+wieku wroc	xvi	5	0.05000000	5.25714100
+wieku wroc	zak	5	0.05000000	4.41276285
+wnej	zbrodni	5	0.05000000	4.94925622
+wnej	zbrodni hitlerowskich	5	0.05000000	5.08278761
+wnej komisji	zbrodni	5	0.05000000	5.30593117
+wnej komisji	zbrodni hitlerowskich	5	0.05000000	5.43946256
+wnej komisji badania	zbrodni	5	0.05000000	5.86554695
+wnej komisji badania	zbrodni hitlerowskich	5	0.05000000	5.99907835
+wroc	wydawnictwo	8	0.08000000	4.06574698
+wroc	xix	5	0.05000000	5.25714100
+wroc	xvi	6	0.06000000	4.25569246
+wroc	zak	10	0.10000000	3.92213993
+wydawnictwo	zak	8	0.08000000	3.91451601
+xix	zak	5	0.05000000	5.10591003
+xvi	xviii	5	0.05000000	5.95028818
+xvi	zak	6	0.06000000	4.10446149
