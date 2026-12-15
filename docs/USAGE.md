@@ -119,7 +119,16 @@ val gap = graph.findStructuralGaps("loss of trust", NodeRole.DOMAIN_VEHICLE).fir
 val prompt = synthesisPrompt(gap, SynthesisMode.PROBLEM_SOLVING)
 ~~~
 
-Details, including bundled data on the JVM: [kotlin/README.md](../kotlin/README.md).
+An app that builds its own graph (notes, tags as hubs) ranks it in one call, stores the chosen pair as a line, and builds the prompt from that line:
+
+~~~kotlin
+val ranked = graph.rankCandidates(CandidateOptions(anchorRole = NodeRole.PROBLEM_TENSION, topK = 5))  // least used first, then novelty
+val line = ranked.first().toPairRecord().format()                  // "anchor × remote via hub"
+val record = PairLine.parse(line) as PairRecord                    // or NoPair for "none: reason"
+val prompt = synthesisPrompt(record, SynthesisMode.CREATIVE_WRITING, PromptOptions(untrustedText = true))
+~~~
+
+Details, including bundled data on the JVM, the pair-line format, evidence and mechanism suggestions: [kotlin/README.md](../kotlin/README.md). Without SWOW: [DATASETS.md](DATASETS.md#using-the-engine-without-swow).
 
 ## As a Claude skill
 

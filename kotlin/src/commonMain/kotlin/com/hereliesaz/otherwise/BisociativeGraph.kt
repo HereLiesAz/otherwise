@@ -151,9 +151,25 @@ class BisociativeGraph {
         remotenessWeight: Double = 0.0
     ): List<StructuralGap> {
         require(topK >= 0 && maxCooccurrence >= 0 && !maxCooccurrence.isNaN())
+        if (sourceId !in nodes) return emptyList()
+        return gapsFrom(sourceId, targetRole, topK, maxCooccurrence, requireBridge, requireCrossDomain, remotenessWeight, detectCommunities())
+    }
+
+    /** The ranking behind [findStructuralGaps] with the communities supplied, so a caller that ranks many anchors
+     * (see [rankCandidates]) computes them once. Same results as the public function for the same graph state.
+     */
+    internal fun gapsFrom(
+        sourceId: String,
+        targetRole: NodeRole?,
+        topK: Int,
+        maxCooccurrence: Double,
+        requireBridge: Boolean,
+        requireCrossDomain: Boolean,
+        remotenessWeight: Double,
+        communities: Map<String, String>
+    ): List<StructuralGap> {
         val source = nodes[sourceId] ?: return emptyList()
         val sourceBridges = mechanisms[sourceId].orEmpty()
-        val communities = detectCommunities()
         val candidates = nodes.values.asSequence().filter { candidate ->
             candidate.id != sourceId && candidate.role != NodeRole.MECHANISM_BRIDGE &&
                 (targetRole == null || candidate.role == targetRole)
