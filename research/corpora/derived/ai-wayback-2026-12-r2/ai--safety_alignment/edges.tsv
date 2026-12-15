@@ -1,0 +1,1001 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+able	make	5	0.15555556	4.77652021
+about	ago	6	0.21111111	2.52274408
+about	alignment	6	0.21111111	0.42431724
+about	all	11	0.36666667	0.81931918
+about	any	5	0.18611111	0.77533687
+about	anything	6	0.21111111	2.65057745
+about	arguments	5	0.18611111	3.20264603
+about	bad	7	0.32777778	2.14733055
+about	beliefs	5	0.15555556	3.20264603
+about	care	10	0.34166667	3.20264603
+about	comment	6	0.21111111	2.14430764
+about	don	9	0.31666667	0.35967651
+about	even	7	0.29722222	1.10468544
+about	example	5	0.12500000	2.02570190
+about	future	8	0.32222222	2.69874085
+about	having	6	0.15000000	3.20264603
+about	here	6	0.24166667	1.44399572
+about	just	6	0.24166667	0.99273093
+about	know	6	0.21111111	1.71033348
+about	less	9	0.31666667	1.84527471
+about	like	9	0.31666667	0.00000000
+about	little	5	0.18611111	2.39670336
+about	lot	5	0.15555556	1.19731246
+about	make	9	0.31666667	0.82814836
+about	many	5	0.18611111	1.03401886
+about	model	7	0.26666667	1.11413119
+about	models	6	0.24166667	0.79953970
+about	more	12	0.48333333	0.00000000
+about	most	5	0.18611111	1.16511539
+about	much	9	0.28611111	0.59600874
+about	one	7	0.26666667	0.01037089
+about	other	5	0.18611111	0.54249087
+about	particular	6	0.24166667	2.56260868
+about	past	5	0.15555556	3.20264603
+about	people	11	0.33611111	0.15930493
+about	pretty	5	0.21666667	2.21224733
+about	question	6	0.21111111	1.81635167
+about	real	5	0.15555556	2.34519580
+about	really	5	0.15555556	1.21428257
+about	reason	6	0.18055556	2.26504551
+about	results	5	0.15555556	3.20264603
+about	risk	5	0.18611111	3.20264603
+about	say	7	0.29722222	1.89658910
+about	seems	5	0.18611111	0.60161610
+about	since	5	0.15555556	3.20264603
+about	some	11	0.39722222	0.21993523
+about	something	9	0.28611111	1.03943461
+about	specifically	5	0.18611111	3.20264603
+about	strategy	5	0.15555556	3.20264603
+about	talk	8	0.29166667	2.72080795
+about	talking	7	0.26666667	3.20264603
+about	term	5	0.15555556	2.41581337
+about	there	8	0.26111111	0.00000000
+about	things	10	0.37222222	1.34355344
+about	think	16	0.58333333	0.01826307
+about	thinking	15	0.55833333	3.20264603
+about	thought	6	0.18055556	3.20264603
+about	thoughts	5	0.24722222	2.64142640
+about	very	7	0.26666667	0.90528288
+about	want	6	0.21111111	1.16176753
+about	way	9	0.28611111	1.48474562
+about	whether	5	0.15555556	2.50949885
+about	why	7	0.20555556	0.94709589
+about	without	5	0.18611111	2.44449402
+about	work	5	0.21666667	0.92999161
+about	world	5	0.15555556	0.00000000
+about	wrote	7	0.29722222	3.20264603
+about	years	5	0.15555556	1.61122663
+account	best	7	0.17500000	2.71291773
+account	best posts	7	0.17500000	3.64025830
+account	best posts emailed	7	0.17500000	3.23479319
+account	create	8	0.20000000	2.37860638
+account	emailed	7	0.17500000	2.94711112
+account	per	7	0.17500000	2.54164601
+account	per week	7	0.17500000	2.72396757
+account	per week selected	7	0.17500000	2.82932808
+account	posts	7	0.17500000	1.36870532
+account	posts emailed	7	0.17500000	3.08064251
+account	posts per	7	0.17500000	2.38749533
+account	posts per week	7	0.17500000	2.54164601
+account	selected	7	0.17500000	2.38749533
+account	week	7	0.17500000	2.47018705
+account	week selected	7	0.17500000	2.62865739
+actually	good	5	0.18611111	4.55681112
+actually	pretty	5	0.18611111	5.84696162
+acx	meetup	5	0.12500000	8.08055384
+agi	even	5	0.18611111	3.52506178
+agi	like	6	0.21111111	2.12409930
+agi	more	6	0.18055556	1.42438688
+agi	safety	6	0.18055556	4.33595671
+agi	seems	5	0.15555556	3.31078772
+ago	years	7	0.20555556	5.56387503
+agree	all	5	0.15555556	4.62108755
+aiaiworld	modeling	5	0.12500000	2.52673330
+aiaiworld	modeling world	5	0.12500000	2.80243918
+aiaiworld	modeling world modeling	5	0.12500000	3.04360124
+aiaiworld	optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.60828317
+aiaiworld	optimizationworld	5	0.12500000	2.73344631
+aiaiworld	optimizationworld optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.80243918
+aiaiworld	rationality	5	0.12500000	2.17573710
+aiaiworld	rationality rationality	5	0.12500000	2.73344631
+aiaiworld	rationality rationality world	5	0.12500000	2.80243918
+aiaiworld	rationality world	5	0.12500000	2.73344631
+aiaiworld	rationality world modeling	5	0.12500000	2.87654716
+aiaiworld	world	5	0.12500000	1.91972165
+aiaiworld	world modeling	5	0.12500000	2.66890779
+aiaiworld	world modeling world	5	0.12500000	3.04360124
+aiaiworld optimizationworld	modeling	5	0.12500000	2.68088398
+aiaiworld optimizationworld	modeling world	5	0.12500000	2.95658986
+aiaiworld optimizationworld	modeling world modeling	5	0.12500000	3.19775192
+aiaiworld optimizationworld	optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.76243385
+aiaiworld optimizationworld	rationality	5	0.12500000	2.32988778
+aiaiworld optimizationworld	rationality rationality	5	0.12500000	2.88759699
+aiaiworld optimizationworld	rationality rationality world	5	0.12500000	2.95658986
+aiaiworld optimizationworld	rationality world	5	0.12500000	2.88759699
+aiaiworld optimizationworld	rationality world modeling	5	0.12500000	3.03069784
+aiaiworld optimizationworld	world	5	0.12500000	2.07387233
+aiaiworld optimizationworld	world modeling	5	0.12500000	2.82305847
+aiaiworld optimizationworld	world modeling world	5	0.12500000	3.19775192
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	modeling	5	0.12500000	2.76789536
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	modeling world	5	0.12500000	3.04360124
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	modeling world modeling	5	0.12500000	3.28476330
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality	5	0.12500000	2.41689916
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality rationality	5	0.12500000	2.97460837
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality rationality world	5	0.12500000	3.04360124
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality world	5	0.12500000	2.97460837
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality world modeling	5	0.12500000	3.11770921
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	world	5	0.12500000	2.16088371
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	world modeling	5	0.12500000	2.91006985
+aiaiworld optimizationworld optimizationpracticalpracticalcommunitycommunity	world modeling world	5	0.12500000	3.28476330
+ais	misaligned	5	0.15555556	7.00441441
+ais	think	6	0.21111111	2.80365725
+alexander	scott	7	0.17500000	7.74408161
+alignment	forum	10	0.52500000	4.77815420
+alignment	get	5	0.15555556	2.03962098
+alignment	human	5	0.18611111	2.86695469
+alignment	one	7	0.29722222	1.69435970
+alignment	only	5	0.15555556	2.51750779
+alignment	posts	9	0.50000000	2.17012898
+alignment	problem	9	0.28611111	3.53235020
+alignment	research	5	0.15555556	3.34392037
+alignment	safety	6	0.18055556	3.02295232
+alignment	seems	6	0.24166667	2.43833976
+alignment	think	8	0.29166667	0.90062405
+alignment	work	6	0.21111111	2.47952428
+all	almost	5	0.18611111	4.62108755
+all	doesn	5	0.18611111	2.62730146
+all	down	5	0.15555556	4.62108755
+all	enough	5	0.15555556	4.62108755
+all	human	5	0.21666667	2.86190426
+all	like	5	0.18611111	0.52798755
+all	most	6	0.24166667	2.84477241
+all	need	5	0.15555556	4.62108755
+all	over	5	0.15555556	3.04432042
+all	people	7	0.20555556	1.08602100
+all	posts	9	0.31666667	1.55630393
+all	research	5	0.18611111	3.36619466
+all	safety	5	0.18611111	2.89619103
+all	same	5	0.15555556	3.56503488
+all	think	7	0.23611111	0.53224831
+all	time	8	0.26111111	2.32383581
+all	work	7	0.26666667	2.55607249
+already	there	5	0.18611111	4.09321724
+amount	more	5	0.15555556	3.04605736
+another	one	5	0.12500000	4.13059300
+answer	question	7	0.29722222	5.74926727
+answer	there	5	0.15555556	3.02481873
+any	don	5	0.18611111	1.88073921
+any	idea	6	0.15000000	4.39216834
+any	just	5	0.18611111	2.78408395
+any	know	5	0.15555556	3.45752035
+any	more	6	0.21111111	0.74478892
+any	much	5	0.15555556	2.03919996
+any	one	5	0.15555556	1.52394291
+any	out	5	0.15555556	3.41978002
+any	point	5	0.15555556	3.71222174
+any	there	7	0.20555556	1.76528056
+any	time	7	0.20555556	2.71873312
+anything	like	5	0.15555556	2.73197348
+approach	one	5	0.21666667	3.39355162
+approach	think	7	0.23611111	2.70462689
+argument	like	5	0.18611111	2.89627653
+argument	there	5	0.18611111	3.40007006
+around	think	6	0.27222222	2.83474784
+around	time	5	0.18611111	4.14541695
+arxiv	paper	5	0.21666667	6.26319883
+background	listen	5	0.12500000	5.30796512
+bad	good	6	0.24166667	3.88986631
+bad	models	5	0.18611111	3.39689439
+bad	people	5	0.18611111	2.42677720
+bar	part	5	0.12500000	6.10031895
+because	don	5	0.18611111	2.03423134
+because	like	5	0.18611111	1.31560668
+because	likely	6	0.21111111	3.61914261
+because	more	7	0.20555556	0.87161281
+because	one	5	0.15555556	1.67743505
+because	only	8	0.26111111	3.66600338
+because	some	6	0.21111111	1.79388460
+because	there	5	0.15555556	1.64005929
+because	think	7	0.23611111	1.31986745
+ben	habryka	5	0.12500000	3.36549563
+ben	pace	9	0.25555556	4.75845892
+ben	pace raemon	5	0.12500000	4.33655509
+ben	raemon	5	0.12500000	3.44729303
+ben	ruby	5	0.12500000	3.24662234
+ben	ruby habryka	5	0.12500000	4.33655509
+ben pace	habryka	5	0.12500000	3.93144055
+ben pace	raemon	5	0.12500000	4.01323795
+ben pace	ruby	5	0.12500000	3.81256726
+ben pace	ruby habryka	5	0.12500000	4.90250001
+ben pace raemon	habryka	5	0.12500000	4.21912262
+ben pace raemon	ruby	5	0.12500000	4.10024933
+ben pace raemon	ruby habryka	5	0.12500000	5.19018209
+best	create	7	0.17500000	2.64896901
+best	emailed	7	0.17500000	3.35100514
+best	get	8	0.20000000	2.94322789
+best	just	5	0.15555556	2.77997515
+best	lesswrong	12	0.48333333	3.33179430
+best	posts	8	0.23055556	2.04830521
+best	posts emailed	7	0.17500000	3.48453653
+best posts	create	7	0.17500000	3.57630958
+best posts	emailed	7	0.17500000	4.27834570
+best posts	get	7	0.17500000	3.73703706
+best posts emailed	create	7	0.17500000	3.17084447
+best posts emailed	get	7	0.17500000	3.33157196
+best posts emailed	posts	7	0.17500000	2.29447479
+best posts emailed	posts per	7	0.17500000	3.31326481
+best posts emailed	posts per week	7	0.17500000	3.46741549
+better	get	5	0.18611111	3.74829422
+better	more	6	0.27222222	2.05129501
+better	think	5	0.27777778	2.38116620
+between	more	6	0.18055556	2.51996426
+between	people	5	0.12500000	3.15426681
+big	think	5	0.18611111	3.35572584
+bit	little	8	0.23055556	6.87658104
+blog	personal	6	0.15000000	6.81831213
+blog	post	8	0.29166667	4.41265485
+bloghidden	modelingworld	5	0.12500000	4.90250001
+bloghidden	modelingworld optimizationpracticalcommunitypersonal	5	0.12500000	5.59564719
+bloghidden	optimizationpracticalcommunitypersonal	5	0.12500000	4.90250001
+bloghidden	rationalityaiworld	5	0.12500000	4.49703491
+bloghidden	rationalityaiworld modelingworld	5	0.12500000	5.19018209
+bloghidden	rationalityaiworld modelingworld optimizationpracticalcommunitypersonal	5	0.12500000	6.28879437
+bound	lower	5	0.15555556	7.86186464
+byrnes	steven	5	0.21666667	7.53050751
+chris	leong	7	0.29722222	7.21438750
+codex	first	6	0.15000000	4.59012533
+codex	first post	6	0.15000000	5.00786053
+codex	post	6	0.15000000	3.72898642
+com	https	20	0.68333333	3.32193628
+com	https www	11	0.33611111	3.55083576
+com	https www lesswrong	8	0.23055556	3.96391612
+com	lesswrong	10	0.28055556	2.34490607
+com	linkpost	11	0.42777778	3.83208334
+com	posts	7	0.20555556	1.49057625
+com	www	12	0.36111111	3.00067317
+com	www lesswrong	8	0.23055556	3.65694085
+com posts	https	7	0.20555556	2.92456839
+com posts	https www	7	0.20555556	3.86300885
+com posts	https www lesswrong	7	0.20555556	4.65303915
+com posts	lesswrong	7	0.20555556	2.83774919
+com posts	www	7	0.20555556	3.24110236
+com posts	www lesswrong	7	0.20555556	4.34606388
+comment	more	5	0.15555556	1.68233732
+comment	post	6	0.24166667	3.90443509
+comments	popular	11	0.48888889	6.71673234
+community	events	14	0.35000000	6.62452614
+community	safety	5	0.18611111	4.89962962
+compute	more	5	0.24722222	2.48483772
+compute	training	5	0.18611111	4.84154377
+continue	more	16	0.61388889	1.65976300
+continue	more words	16	0.61388889	3.59416719
+continue	reading	16	0.61388889	3.70633539
+continue	words	16	0.61388889	3.39104251
+continue reading	more	16	0.61388889	1.94744507
+continue reading	more words	16	0.61388889	3.88184927
+continue reading	words	16	0.61388889	3.67872458
+control	over	5	0.12500000	6.28509751
+create	emailed	7	0.17500000	2.88316240
+create	get	7	0.17500000	2.34185376
+create	per	7	0.17500000	2.47769729
+create	per week	7	0.17500000	2.66001884
+create	per week selected	7	0.17500000	2.76537936
+create	posts	7	0.17500000	1.30475659
+create	posts emailed	7	0.17500000	3.01669379
+create	posts per	7	0.17500000	2.32354661
+create	posts per week	7	0.17500000	2.47769729
+create	selected	7	0.17500000	2.32354661
+create	week	7	0.17500000	2.40623832
+create	week selected	7	0.17500000	2.56470866
+cup	world	5	0.12500000	4.55877898
+curated	posts	9	0.22500000	3.51087012
+curated	subscribe	7	0.17500000	4.72017846
+curated posts	subscribe	7	0.17500000	5.54685703
+current	models	7	0.26666667	5.01820188
+daniel	kokotajlo	9	0.28611111	7.25248735
+data	training	6	0.27222222	5.68670716
+day	low	7	0.17500000	4.70660260
+day	low probability	7	0.17500000	5.21265494
+day	probability	9	0.22500000	4.66903949
+day	very	7	0.17500000	3.18722551
+day	very low	7	0.17500000	5.21265494
+day	very low probability	7	0.17500000	5.90580212
+despite	part	5	0.12500000	6.10031895
+different	many	6	0.21111111	3.65636576
+different	more	5	0.24722222	1.34642960
+different	one	6	0.18055556	2.11671615
+different	people	5	0.18611111	2.06451318
+different	things	5	0.15555556	2.96737151
+different	two	5	0.15555556	4.60033992
+different	very	5	0.21666667	3.19394970
+discussion	recent	20	0.74444444	5.95232214
+discussion	relevant	5	0.15555556	5.95232214
+discussion	there	6	0.15000000	2.14730709
+doesn	know	5	0.15555556	3.89104341
+doesn	like	5	0.15555556	1.41629668
+doesn	mean	5	0.18611111	5.08124588
+doesn	much	5	0.24722222	2.93600770
+doesn	one	5	0.15555556	1.95746597
+doesn	problem	5	0.12500000	3.61486712
+doesn	work	5	0.15555556	3.08472605
+doing	some	7	0.23611111	3.13728809
+doing	something	8	0.29166667	4.49621220
+don	even	6	0.18055556	1.71164621
+don	feel	6	0.18055556	3.47180034
+don	get	7	0.23611111	1.98681471
+don	just	5	0.15555556	1.65757684
+don	know	13	0.41666667	3.49563776
+don	like	7	0.23611111	0.45290700
+don	models	7	0.29722222	2.11186275
+don	more	6	0.21111111	0.00000000
+don	people	8	0.29166667	1.12287707
+don	really	6	0.18055556	2.46872048
+don	reason	5	0.12500000	3.00272307
+don	see	6	0.18055556	2.08884488
+don	some	5	0.21666667	0.71920176
+don	there	6	0.21111111	0.84478262
+don	think	17	0.60833333	1.16562960
+don	time	6	0.18055556	1.64188911
+don	understand	5	0.12500000	4.30804837
+don	very	6	0.24166667	1.91224514
+don	want	7	0.23611111	2.37908778
+don	why	7	0.23611111	2.19108438
+each	other	8	0.23055556	4.58917890
+each	people	5	0.12500000	3.00271691
+eliezer	yudkowsky	12	0.36111111	7.01968188
+email	rss	13	0.32500000	5.23385715
+email	subscribe	14	0.35000000	4.49703491
+email	subscribe rss	13	0.32500000	6.00111230
+emailed	get	7	0.17500000	3.04388988
+emailed	posts	7	0.17500000	2.00679272
+emailed	posts per	7	0.17500000	3.02558274
+emailed	posts per week	7	0.17500000	3.17973342
+epistemic	status	8	0.23055556	7.46837573
+especially	think	7	0.26666667	3.35572584
+even	human	5	0.18611111	3.20522740
+even	like	9	0.31666667	1.55483273
+even	more	8	0.29166667	0.92922828
+even	one	7	0.23611111	1.80245483
+even	right	5	0.15555556	3.62031768
+even	some	6	0.18055556	1.34525875
+even	think	5	0.15555556	0.61028810
+even	though	7	0.23611111	4.12973254
+evidence	some	5	0.21666667	3.94166091
+example	most	5	0.12500000	4.46804894
+example	one	5	0.15555556	3.17233807
+examples	some	6	0.21111111	3.94166091
+excuses	short	6	0.15000000	5.62381807
+excuses	short studies	6	0.15000000	6.79962000
+excuses	studies	6	0.15000000	6.10647282
+expect	more	5	0.21666667	2.23228219
+expect	why	6	0.27222222	4.74208458
+fabien	roger	5	0.18611111	7.68252371
+faster	much	6	0.24166667	4.64585005
+feel	like	7	0.23611111	3.02143967
+few	only	5	0.12500000	3.95684228
+few	people	5	0.12500000	2.40370872
+few	there	6	0.18055556	2.81656606
+few	years	5	0.21666667	5.17611561
+figure	out	8	0.26111111	6.02643011
+filters	show	6	0.15000000	5.70100771
+filters	show tag	6	0.15000000	6.79962000
+filters	tag	6	0.15000000	6.10647282
+final	voting	6	0.18055556	7.01968188
+find	person	5	0.12500000	7.38740666
+find	single	5	0.12500000	7.38740666
+first	harry	6	0.15000000	3.81693544
+first	harry potter	6	0.15000000	4.01476118
+first	methods	6	0.15000000	3.65185569
+first	one	5	0.15555556	1.95746597
+first	post	10	0.31111111	3.34761886
+first	potter	6	0.15000000	3.81693544
+first	rationality	6	0.15000000	2.60529976
+first post	harry	6	0.15000000	4.23467064
+first post	harry potter	6	0.15000000	4.43249638
+first post	methods	6	0.15000000	4.06959089
+first post	potter	6	0.15000000	4.23467064
+first post	rationality	6	0.15000000	3.02303496
+future	more	6	0.21111111	2.11929533
+generally	more	8	0.29166667	3.04605736
+get	more	9	0.31666667	1.01837090
+get	people	8	0.26111111	1.82749456
+get	posts	7	0.17500000	1.46548408
+get	posts emailed	7	0.17500000	3.17742128
+give	more	6	0.18055556	3.04605736
+good	like	8	0.26111111	1.49546046
+good	more	8	0.26111111	0.95209411
+good	one	7	0.23611111	1.93598622
+good	pretty	6	0.18055556	4.07723804
+good	really	5	0.15555556	3.26159484
+good	seems	7	0.23611111	2.88688701
+good	some	5	0.12500000	1.11106536
+good	something	7	0.23611111	2.89466915
+greenblatt	ryan	7	0.29722222	6.11933352
+greenblatt	shortform	5	0.21666667	5.56824822
+habryka	pace	5	0.12500000	3.23275319
+habryka	pace raemon	5	0.12500000	3.52597544
+habryka	raemon	12	0.30000000	3.51218212
+habryka	raemon robertm	7	0.17500000	4.62458773
+habryka	robertm	7	0.17500000	3.93144055
+habryka	ruby	13	0.35555556	3.48141046
+habryka	ruby raemon	7	0.17500000	4.21912262
+habryka	ruby raemon robertm	7	0.17500000	5.31773491
+habryka ben	pace	5	0.12500000	4.60927776
+habryka ben	pace raemon	5	0.12500000	4.90250001
+habryka ben	raemon	5	0.12500000	4.01323795
+habryka ben	ruby	5	0.12500000	3.81256726
+habryka ben pace	raemon	5	0.12500000	4.70638513
+habryka ben pace	ruby	5	0.12500000	4.50571444
+hacking	reward	5	0.18611111	7.68252371
+hard	very	6	0.15000000	4.23536555
+hard	why	6	0.18055556	4.72286487
+harry	methods	7	0.17500000	4.14369886
+harry	post	6	0.15000000	2.95579653
+harry	potter	7	0.17500000	4.30877861
+harry	rationality	7	0.17500000	3.09714294
+harry potter	methods	7	0.17500000	4.34152461
+harry potter	post	6	0.15000000	3.15362227
+harry potter	rationality	7	0.17500000	3.29496868
+here	more	8	0.29166667	1.47545928
+here	new	5	0.18611111	4.56404562
+here	post	8	0.26111111	3.14633506
+here	some	5	0.15555556	1.74245417
+here	think	7	0.26666667	1.69551560
+highlights	sequence	8	0.20000000	7.61055021
+homeall	postsconceptslibrary	8	0.20000000	7.05093443
+homeall	postsconceptslibrarycommunity	6	0.15000000	7.05093443
+homelibraryquestionsall	posts	7	0.38888889	4.08623426
+https	lesswrong	9	0.25555556	1.98040875
+https	lesswrong com	9	0.25555556	3.43298146
+https	lesswrong com posts	7	0.20555556	3.61771557
+https	linkpost	15	0.55833333	3.82727027
+https	org	10	0.31111111	3.85887762
+https	posts	7	0.20555556	1.21941088
+https	www	14	0.47222222	2.99777179
+https	www lesswrong	8	0.23055556	3.38577548
+https	www lesswrong com	8	0.23055556	4.07892266
+https www	lesswrong	8	0.23055556	2.81590125
+https www	lesswrong com	8	0.23055556	4.26847396
+https www	lesswrong com posts	7	0.20555556	4.55615603
+https www	posts	7	0.20555556	2.15785134
+https www lesswrong	posts	7	0.20555556	2.94788164
+human	level	6	0.27222222	5.77132421
+human	there	5	0.18611111	2.18201774
+human	think	6	0.21111111	1.57056705
+humans	much	5	0.15555556	4.64585005
+idea	like	7	0.20555556	3.04145854
+image	listen	5	0.12500000	4.61481794
+image	thumbnail	5	0.12500000	7.38740666
+important	most	6	0.18055556	4.43030861
+important	one	5	0.21666667	3.09823010
+important	think	6	0.21111111	2.29738745
+internet	listen	5	0.12500000	4.61481794
+internet	news	5	0.12500000	5.02655266
+into	models	5	0.15555556	3.60547426
+into	more	7	0.26666667	2.17232624
+into	people	5	0.21666667	2.96671420
+just	like	9	0.31666667	1.64979893
+just	more	7	0.29722222	1.04306297
+just	one	6	0.24166667	1.92067790
+just	say	5	0.18611111	3.43719997
+just	some	7	0.20555556	1.56990278
+just	still	5	0.21666667	3.42391630
+kind	like	6	0.24166667	2.10991122
+kind	more	5	0.18611111	1.30532937
+kind	one	5	0.18611111	2.38986501
+kind	seems	5	0.18611111	3.34076579
+kind	thing	8	0.26111111	4.41666492
+language	large	5	0.15555556	5.59538268
+language	models	7	0.26666667	4.55866955
+large	number	6	0.21111111	6.59391151
+large	there	5	0.18611111	3.00460504
+last	week	5	0.15555556	5.18771599
+learning	reinforcement	6	0.24166667	7.42130821
+least	think	5	0.18611111	3.35572584
+less	like	5	0.18611111	1.70054656
+less	make	5	0.18611111	2.88764306
+less	much	7	0.23611111	2.99493154
+less	people	6	0.15000000	1.94349896
+less	time	5	0.15555556	2.97845172
+lesswrong	moderation	7	0.17500000	2.21870998
+lesswrong	moderation team	7	0.17500000	2.32692356
+lesswrong	per	7	0.17500000	2.14460201
+lesswrong	per week	7	0.17500000	2.32692356
+lesswrong	per week selected	7	0.17500000	2.43228408
+lesswrong	posts	12	0.33055556	1.60765008
+lesswrong	posts per	7	0.17500000	1.99045133
+lesswrong	posts per week	7	0.17500000	2.14460201
+lesswrong	selected	7	0.17500000	1.99045133
+lesswrong	team	7	0.17500000	2.13276755
+lesswrong	week	7	0.17500000	2.07314304
+lesswrong	week selected	7	0.17500000	2.23161338
+lesswrong	www	8	0.23055556	2.19399476
+lesswrong com	posts	7	0.20555556	2.58516439
+lesswrong com	www	8	0.23055556	3.64656747
+lesswrong com posts	www	7	0.20555556	3.93424954
+lesswrong moderation	per	7	0.17500000	2.95658986
+lesswrong moderation	per week	7	0.17500000	3.13891142
+lesswrong moderation	per week selected	7	0.17500000	3.24427194
+lesswrong moderation	posts	7	0.17500000	1.78364917
+lesswrong moderation	posts per	7	0.17500000	2.80243918
+lesswrong moderation	posts per week	7	0.17500000	2.95658986
+lesswrong moderation	selected	7	0.17500000	2.80243918
+lesswrong moderation	team	7	0.17500000	2.94475541
+lesswrong moderation	week	7	0.17500000	2.88513090
+lesswrong moderation	week selected	7	0.17500000	3.04360124
+lesswrong moderation team	per	7	0.17500000	3.06195038
+lesswrong moderation team	per week	7	0.17500000	3.24427194
+lesswrong moderation team	per week selected	7	0.17500000	3.34963245
+lesswrong moderation team	posts	7	0.17500000	1.88900968
+lesswrong moderation team	posts per	7	0.17500000	2.90779970
+lesswrong moderation team	posts per week	7	0.17500000	3.06195038
+lesswrong moderation team	selected	7	0.17500000	2.90779970
+lesswrong moderation team	week	7	0.17500000	2.99049142
+lesswrong moderation team	week selected	7	0.17500000	3.14896176
+like	look	10	0.31111111	3.58942371
+like	looks	13	0.41666667	3.58942371
+like	lot	6	0.18055556	1.73312572
+like	make	5	0.27777778	1.08389777
+like	many	7	0.23611111	1.65875517
+like	model	6	0.21111111	1.26729402
+like	models	5	0.21666667	1.07711808
+like	more	12	0.42222222	0.00000000
+like	most	5	0.18611111	1.55189306
+like	one	11	0.39722222	0.79564500
+like	only	5	0.21666667	1.66013444
+like	other	9	0.34722222	1.55288967
+like	people	5	0.24722222	0.23892843
+like	post	5	0.21666667	0.88651491
+like	really	5	0.21666667	1.93241738
+like	seems	16	0.55277778	2.07700598
+like	some	7	0.20555556	0.00000000
+like	something	14	0.50277778	1.98998033
+like	sounds	6	0.21111111	3.58942371
+like	still	5	0.18611111	1.64993069
+like	there	6	0.24166667	0.26133274
+like	thing	5	0.15555556	1.54634981
+like	things	12	0.45277778	1.92624152
+like	think	7	0.26666667	0.00000000
+like	very	7	0.29722222	1.40054120
+like	won	5	0.18611111	3.58942371
+like	world	6	0.24166667	0.72689447
+like	wrong	5	0.15555556	3.58942371
+likely	more	11	0.45833333	2.03170541
+likely	seems	5	0.21666667	3.31790519
+likely	think	9	0.37777778	2.14808330
+linkpost	org	5	0.18611111	4.32359736
+linkpost	www	5	0.18611111	3.04519196
+listen	news	5	0.12500000	2.94711112
+listen	news page	5	0.12500000	3.92167076
+listen	news report	5	0.12500000	3.92167076
+listen	news stories	5	0.12500000	4.61481794
+listen	page	5	0.12500000	3.69852721
+listen	part	5	0.12500000	3.32773023
+listen	plz	5	0.12500000	4.61481794
+listen	question	5	0.12500000	3.39759991
+listen	radio	5	0.12500000	4.61481794
+listen	report	5	0.12500000	3.87288060
+listen	see	5	0.12500000	2.72103686
+listen	stories	5	0.12500000	4.61481794
+listen	www	5	0.12500000	2.26027311
+load	more	14	0.59444444	3.04605736
+log	password	7	0.17500000	5.95232214
+log	reset	7	0.17500000	5.95232214
+log	reset password	7	0.17500000	6.64546932
+long	term	5	0.18611111	6.25584408
+long	time	7	0.23611111	4.46544054
+lot	people	5	0.18611111	2.22209204
+lot	there	7	0.17500000	2.20566671
+lot	think	5	0.21666667	1.68174940
+lot	work	6	0.24166667	3.69307594
+low	probability	7	0.17500000	5.05680503
+low	very	8	0.23055556	4.10201135
+low probability	very	7	0.17500000	4.33235781
+made	more	5	0.18611111	3.04605736
+make	more	7	0.26666667	0.49970943
+make	much	5	0.18611111	1.73984655
+make	one	5	0.12500000	0.82655937
+make	out	5	0.15555556	2.94108568
+make	people	7	0.23611111	1.38003982
+make	progress	5	0.21666667	4.77652021
+make	sense	5	0.15555556	3.24119027
+make	some	8	0.29166667	1.48492513
+make	sure	6	0.21111111	4.77652021
+make	there	7	0.20555556	1.28658621
+make	think	8	0.23055556	0.66387032
+make	work	5	0.18611111	2.35184958
+makes	model	5	0.18611111	4.42841063
+makes	sense	8	0.23055556	5.73474002
+many	more	5	0.15555556	0.69808926
+many	people	10	0.34166667	2.48694925
+many	there	9	0.28611111	2.35462644
+many	think	6	0.21111111	1.31313939
+marks	sam	5	0.18611111	7.68252371
+mean	say	5	0.15555556	5.12149790
+methods	post	6	0.15000000	2.79071678
+methods	potter	7	0.17500000	4.14369886
+methods	rationality	7	0.17500000	2.93206319
+model	more	6	0.24166667	0.85910245
+model	only	6	0.21111111	3.27908855
+model	seem	5	0.15555556	5.23435330
+model	sense	5	0.15555556	3.69902336
+model	some	6	0.21111111	1.61953122
+model	think	5	0.21666667	1.05957163
+model	world	7	0.29722222	2.57874479
+modeling	modeling aiaiworld	5	0.12500000	2.60084128
+modeling	modeling aiaiworld optimizationworld	5	0.12500000	2.76789536
+modeling	modeling world	5	0.12500000	2.52673330
+modeling	optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.33257729
+modeling	optimizationworld	5	0.12500000	2.45774043
+modeling	optimizationworld optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.52673330
+modeling	rationality	5	0.12500000	1.90003122
+modeling	rationality rationality	5	0.12500000	2.45774043
+modeling	rationality rationality world	5	0.12500000	2.52673330
+modeling	rationality world	5	0.12500000	2.45774043
+modeling	rationality world modeling	5	0.12500000	2.60084128
+modeling	world	6	0.18055556	2.01174055
+modeling	world modeling	5	0.12500000	2.39320191
+modeling	world modeling aiaiworld	5	0.12500000	2.76789536
+modeling	world modeling world	5	0.12500000	2.76789536
+modeling aiaiworld	modeling world	5	0.12500000	2.87654716
+modeling aiaiworld	optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.68239114
+modeling aiaiworld	optimizationworld	5	0.12500000	2.80755429
+modeling aiaiworld	optimizationworld optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.87654716
+modeling aiaiworld	rationality	5	0.12500000	2.24984508
+modeling aiaiworld	rationality rationality	5	0.12500000	2.80755429
+modeling aiaiworld	rationality rationality world	5	0.12500000	2.87654716
+modeling aiaiworld	rationality world	5	0.12500000	2.80755429
+modeling aiaiworld	rationality world modeling	5	0.12500000	2.95065513
+modeling aiaiworld	world	5	0.12500000	1.99382962
+modeling aiaiworld	world modeling	5	0.12500000	2.74301576
+modeling aiaiworld	world modeling world	5	0.12500000	3.11770921
+modeling aiaiworld optimizationworld	modeling world	5	0.12500000	3.04360124
+modeling aiaiworld optimizationworld	optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.84944523
+modeling aiaiworld optimizationworld	rationality	5	0.12500000	2.41689916
+modeling aiaiworld optimizationworld	rationality rationality	5	0.12500000	2.97460837
+modeling aiaiworld optimizationworld	rationality rationality world	5	0.12500000	3.04360124
+modeling aiaiworld optimizationworld	rationality world	5	0.12500000	2.97460837
+modeling aiaiworld optimizationworld	rationality world modeling	5	0.12500000	3.11770921
+modeling aiaiworld optimizationworld	world	5	0.12500000	2.16088371
+modeling aiaiworld optimizationworld	world modeling	5	0.12500000	2.91006985
+modeling aiaiworld optimizationworld	world modeling world	5	0.12500000	3.28476330
+modeling world	optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.60828317
+modeling world	optimizationworld	5	0.12500000	2.73344631
+modeling world	optimizationworld optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.80243918
+modeling world	rationality	5	0.12500000	2.17573710
+modeling world	rationality rationality	5	0.12500000	2.73344631
+modeling world	rationality rationality world	5	0.12500000	2.80243918
+modeling world	rationality world	5	0.12500000	2.73344631
+modeling world	world	5	0.12500000	1.91972165
+modeling world modeling	optimizationpracticalpracticalcommunitycommunity	5	0.12500000	2.84944523
+modeling world modeling	optimizationworld	5	0.12500000	2.97460837
+modeling world modeling	optimizationworld optimizationpracticalpracticalcommunitycommunity	5	0.12500000	3.04360124
+modeling world modeling	rationality	5	0.12500000	2.41689916
+modeling world modeling	rationality rationality	5	0.12500000	2.97460837
+modeling world modeling	rationality rationality world	5	0.12500000	3.04360124
+modeling world modeling	rationality world	5	0.12500000	2.97460837
+modeling world modeling	world	5	0.12500000	2.16088371
+modelingworld	optimizationpracticalcommunitypersonal	5	0.12500000	5.30796512
+modelingworld	optimizationpracticalcommunitypersonal bloghidden	5	0.12500000	5.59564719
+modelingworld	rationalityaiworld	5	0.12500000	4.90250001
+modelingworld optimizationpracticalcommunitypersonal	rationalityaiworld	5	0.12500000	5.59564719
+modelingworld optimizationpracticalcommunitypersonal bloghidden	rationalityaiworld	5	0.12500000	6.28879437
+models	more	9	0.31666667	0.91324136
+models	much	5	0.21666667	2.13354443
+models	only	6	0.24166667	3.19811191
+models	some	7	0.26666667	1.63699465
+moderation	per	7	0.17500000	2.84837628
+moderation	per week	7	0.17500000	3.03069784
+moderation	per week selected	7	0.17500000	3.13605835
+moderation	posts	7	0.17500000	1.67543558
+moderation	posts per	7	0.17500000	2.69422560
+moderation	posts per week	7	0.17500000	2.84837628
+moderation	selected	7	0.17500000	2.69422560
+moderation	team	8	0.20000000	2.97007321
+moderation	week	7	0.17500000	2.77691732
+moderation	week selected	7	0.17500000	2.93538766
+moderation team	per	7	0.17500000	2.95658986
+moderation team	per week	7	0.17500000	3.13891142
+moderation team	per week selected	7	0.17500000	3.24427194
+moderation team	posts	7	0.17500000	1.78364917
+moderation team	posts per	7	0.17500000	2.80243918
+moderation team	posts per week	7	0.17500000	2.95658986
+moderation team	selected	7	0.17500000	2.80243918
+moderation team	week	7	0.17500000	2.88513090
+moderation team	week selected	7	0.17500000	3.04360124
+more	more words	10	0.31111111	0.85780145
+more	much	14	0.50277778	1.00318811
+more	one	8	0.29166667	0.00000000
+more	other	5	0.21666667	0.53791841
+more	particular	5	0.21666667	2.29682071
+more	people	11	0.36666667	0.08972763
+more	post	5	0.18611111	0.19113235
+more	powerful	6	0.18055556	3.04605736
+more	probably	5	0.18611111	2.43856562
+more	problem	5	0.15555556	1.19087606
+more	read	18	0.63333333	2.82642875
+more	reading	17	0.63888889	1.68955009
+more	say	6	0.24166667	1.53307971
+more	see	11	0.33611111	1.44825715
+more	see more	10	0.31111111	1.94744507
+more	seems	5	0.21666667	0.59704363
+more	some	5	0.21666667	0.00000000
+more	something	5	0.15555556	0.27346864
+more	specific	6	0.18055556	3.04605736
+more	systems	5	0.21666667	2.42603244
+more	there	10	0.28055556	0.00000000
+more	things	7	0.26666667	0.85347316
+more	think	15	0.58888889	0.00000000
+more	though	5	0.18611111	1.82140435
+more	time	10	0.34166667	1.01769518
+more	training	8	0.35277778	1.68973527
+more	want	7	0.26666667	1.23879370
+more	way	5	0.24722222	1.18206433
+more	ways	7	0.29722222	1.79196017
+more	whether	5	0.15555556	2.35291018
+more	words	16	0.61388889	1.33434060
+more	work	5	0.18611111	0.62138672
+more	world	6	0.24166667	0.18352812
+more	years	5	0.18611111	1.63397888
+more words	reading	16	0.61388889	3.58403768
+more words	see	10	0.31111111	3.30536967
+more words	see more	10	0.31111111	3.88184927
+most	people	6	0.24166667	2.27176954
+most	think	7	0.26666667	1.67785076
+much	one	5	0.18611111	1.09391933
+much	people	5	0.18611111	1.01141102
+much	possible	5	0.18611111	4.64585005
+much	post	5	0.18611111	1.79092504
+much	think	8	0.32222222	0.86794975
+much	too	6	0.21111111	4.64585005
+much	training	5	0.15555556	2.47069257
+much	worse	5	0.21666667	4.64585005
+new	paper	5	0.18611111	5.16458654
+new	think	5	0.18611111	2.25711355
+news	news page	5	0.12500000	4.33340548
+news	news report	5	0.12500000	4.33340548
+news	news stories	5	0.12500000	5.02655266
+news	page	5	0.12500000	4.11026193
+news	radio	5	0.12500000	5.02655266
+news	report	6	0.15000000	4.46693687
+news	stories	5	0.12500000	5.02655266
+news	www	7	0.17500000	3.00848007
+news page	news report	5	0.12500000	5.30796512
+news page	report	5	0.12500000	5.25917496
+news report	page	5	0.12500000	5.08482157
+ngo	richard	6	0.21111111	7.55648299
+nomination	voting	6	0.18055556	7.01968188
+non	some	5	0.18611111	3.94166091
+now	right	7	0.26666667	5.78260913
+now	some	6	0.21111111	3.12489977
+off	some	5	0.18611111	3.94166091
+one	other	10	0.37222222	2.16358502
+one	point	5	0.12500000	2.36891098
+one	probably	5	0.15555556	3.34376033
+one	problem	5	0.18611111	2.45475263
+one	seems	5	0.15555556	1.35022214
+one	some	5	0.15555556	0.21038926
+one	there	9	0.28611111	0.97132290
+one	thing	6	0.18055556	2.23655468
+one	think	10	0.34166667	0.41128686
+one	two	10	0.31111111	3.72512789
+one	way	6	0.24166667	2.24387172
+only	people	5	0.15555556	1.78743828
+only	there	5	0.12500000	1.61388164
+open	questions	5	0.12500000	8.08055384
+optimization	world	5	0.12500000	4.55877898
+optimizationpracticalcommunitypersonal	rationalityaiworld	5	0.12500000	4.90250001
+optimizationpracticalcommunitypersonal	rationalityaiworld modelingworld	5	0.12500000	5.59564719
+optimizationpracticalcommunitypersonal bloghidden	rationalityaiworld	5	0.12500000	5.19018209
+optimizationpracticalcommunitypersonal bloghidden	rationalityaiworld modelingworld	5	0.12500000	5.88332927
+optimizationpracticalpracticalcommunitycommunity	optimizationworld	5	0.12500000	2.53929030
+optimizationpracticalpracticalcommunitycommunity	rationality	5	0.12500000	1.98158109
+optimizationpracticalpracticalcommunitycommunity	rationality rationality	5	0.12500000	2.53929030
+optimizationpracticalpracticalcommunitycommunity	rationality rationality world	5	0.12500000	2.60828317
+optimizationpracticalpracticalcommunitycommunity	rationality world	5	0.12500000	2.53929030
+optimizationpracticalpracticalcommunitycommunity	rationality world modeling	5	0.12500000	2.68239114
+optimizationpracticalpracticalcommunitycommunity	world	5	0.12500000	1.72556564
+optimizationpracticalpracticalcommunitycommunity	world modeling	5	0.12500000	2.47475178
+optimizationpracticalpracticalcommunitycommunity	world modeling aiaiworld	5	0.12500000	2.84944523
+optimizationpracticalpracticalcommunitycommunity	world modeling world	5	0.12500000	2.84944523
+optimizationworld	rationality	5	0.12500000	2.10674423
+optimizationworld	rationality rationality	5	0.12500000	2.66445344
+optimizationworld	rationality rationality world	5	0.12500000	2.73344631
+optimizationworld	rationality world	5	0.12500000	2.66445344
+optimizationworld	rationality world modeling	5	0.12500000	2.80755429
+optimizationworld	world	5	0.12500000	1.85072878
+optimizationworld	world modeling	5	0.12500000	2.59991492
+optimizationworld	world modeling aiaiworld	5	0.12500000	2.97460837
+optimizationworld	world modeling world	5	0.12500000	2.97460837
+optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality	5	0.12500000	2.17573710
+optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality rationality	5	0.12500000	2.73344631
+optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality rationality world	5	0.12500000	2.80243918
+optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality world	5	0.12500000	2.73344631
+optimizationworld optimizationpracticalpracticalcommunitycommunity	rationality world modeling	5	0.12500000	2.87654716
+optimizationworld optimizationpracticalpracticalcommunitycommunity	world	5	0.12500000	1.91972165
+optimizationworld optimizationpracticalpracticalcommunitycommunity	world modeling	5	0.12500000	2.66890779
+optimizationworld optimizationpracticalpracticalcommunitycommunity	world modeling aiaiworld	5	0.12500000	3.04360124
+optimizationworld optimizationpracticalpracticalcommunitycommunity	world modeling world	5	0.12500000	3.04360124
+org	www	7	0.23611111	3.89956398
+other	people	7	0.23611111	1.62588816
+other	some	7	0.29722222	1.74964196
+other	there	6	0.21111111	1.55910281
+other	think	6	0.24166667	0.95678618
+other	words	8	0.32222222	2.66607928
+others	some	6	0.21111111	3.94166091
+out	people	5	0.18611111	2.39199108
+out	there	5	0.21666667	2.58913985
+over	time	9	0.31666667	4.18074943
+over	world	5	0.15555556	2.98201185
+pace	raemon	5	0.12500000	3.31455059
+pace	ruby	5	0.12500000	3.11387990
+pace	ruby habryka	5	0.12500000	4.20381265
+pace	ruby habryka ben	5	0.12500000	4.89695983
+pace raemon	ruby	5	0.12500000	3.40710215
+pace raemon	ruby habryka	5	0.12500000	4.49703491
+pace raemon	ruby habryka ben	5	0.12500000	5.19018209
+page	part	5	0.12500000	4.49088104
+page	report	5	0.12500000	5.03603141
+paper	read	5	0.15555556	4.63957628
+paper	some	6	0.21111111	2.64837674
+part	part part	5	0.12500000	6.10031895
+part	plz	5	0.12500000	5.40717177
+part	story	5	0.15555556	6.10031895
+password	reset	7	0.17500000	6.35778725
+people	quite	5	0.12500000	2.46567545
+people	say	5	0.21666667	2.42590775
+people	some	7	0.23611111	0.54518051
+people	talk	6	0.18055556	3.08667352
+people	there	8	0.32222222	1.00767579
+people	things	6	0.21111111	1.62188564
+people	think	10	0.37222222	0.41443399
+people	trying	5	0.18611111	4.04808469
+people	want	5	0.21666667	2.03318166
+people	without	6	0.21111111	3.41597340
+people	work	6	0.18055556	1.59310870
+per	posts	7	0.17500000	1.60132761
+per	selected	7	0.17500000	2.62011763
+per	team	7	0.17500000	2.76243385
+per	week	7	0.17500000	2.70280934
+per	week selected	7	0.17500000	2.86127968
+per week	posts	7	0.17500000	1.78364917
+per week	selected	7	0.17500000	2.80243918
+per week	team	7	0.17500000	2.94475541
+per week selected	posts	7	0.17500000	1.88900968
+per week selected	team	7	0.17500000	3.05011592
+point	some	6	0.24166667	2.83922452
+point	think	7	0.20555556	2.09144643
+post	potter	6	0.15000000	2.95579653
+post	rationality	6	0.15000000	1.74416085
+post	see	5	0.18611111	2.63870057
+post	some	7	0.20555556	1.18610837
+post	think	5	0.24722222	0.78474458
+posts	posts emailed	7	0.17500000	2.14032411
+posts	selected	7	0.17500000	1.44717693
+posts	subscribe	7	0.17500000	1.88900968
+posts	team	7	0.17500000	1.58949315
+posts	week	7	0.17500000	1.52986865
+posts	week selected	7	0.17500000	1.68833899
+posts	www	7	0.20555556	1.53594485
+posts	www lesswrong	7	0.20555556	2.64090637
+posts	www lesswrong com	7	0.20555556	3.33405355
+posts emailed	posts per	7	0.17500000	3.15911413
+posts emailed	posts per week	7	0.17500000	3.31326481
+posts per	selected	7	0.17500000	2.46596695
+posts per	team	7	0.17500000	2.60828317
+posts per	week	7	0.17500000	2.54865866
+posts per	week selected	7	0.17500000	2.70712900
+posts per week	selected	7	0.17500000	2.62011763
+posts per week	team	7	0.17500000	2.76243385
+potter	rationality	7	0.17500000	3.09714294
+probability	very	8	0.20000000	3.67095933
+probability	very low	7	0.17500000	5.56285737
+problem	think	6	0.24166667	1.94110097
+question	why	6	0.21111111	3.94130673
+quick	takes	6	0.15000000	7.89823229
+quite	still	5	0.18611111	4.55865159
+quite	think	7	0.29722222	2.63948294
+raemon	robertm	7	0.17500000	4.01323795
+raemon	robertm habryka	7	0.17500000	4.30092003
+raemon	ruby	12	0.30000000	3.39330883
+raemon	ruby habryka	5	0.12500000	3.60777285
+raemon	ruby habryka ben	5	0.12500000	4.30092003
+raemon robertm	ruby	7	0.17500000	4.50571444
+raemon robertm habryka	ruby	7	0.17500000	5.19886162
+rationality	rationality world	5	0.12500000	2.10674423
+rationality	rationality world modeling	5	0.12500000	2.24984508
+rationality	world	5	0.12500000	1.29301957
+rationality	world modeling	5	0.12500000	2.04220571
+rationality	world modeling aiaiworld	5	0.12500000	2.41689916
+rationality	world modeling world	5	0.12500000	2.41689916
+rationality rationality	world	5	0.12500000	1.85072878
+rationality rationality	world modeling	5	0.12500000	2.59991492
+rationality rationality	world modeling aiaiworld	5	0.12500000	2.97460837
+rationality rationality	world modeling world	5	0.12500000	2.97460837
+rationality rationality world	world	5	0.12500000	1.91972165
+rationality rationality world	world modeling	5	0.12500000	2.66890779
+rationality rationality world	world modeling aiaiworld	5	0.12500000	3.04360124
+rationality world	world	5	0.12500000	1.85072878
+rationality world	world modeling	5	0.12500000	2.59991492
+rationality world	world modeling aiaiworld	5	0.12500000	2.97460837
+rationality world modeling	world	5	0.12500000	1.99382962
+rationality world modeling	world modeling	5	0.12500000	2.74301576
+rationality world modeling	world modeling aiaiworld	5	0.12500000	3.11770921
+reading	words	16	0.61388889	3.38091299
+real	world	6	0.21111111	4.00671040
+really	think	5	0.18611111	1.54670330
+really	want	6	0.24166667	3.96779745
+reason	why	5	0.15555556	4.24096500
+reasons	why	5	0.21666667	5.32760110
+research	safety	5	0.15555556	4.52339337
+research	think	5	0.15555556	1.92149201
+right	think	6	0.27222222	2.41923240
+robertm	ruby	7	0.17500000	3.81256726
+robertm	ruby raemon	7	0.17500000	5.25917496
+robertm habryka	ruby	7	0.17500000	4.10024933
+robertm habryka	ruby raemon	7	0.17500000	5.54685703
+rss	subscribe	15	0.37500000	4.92270272
+rss email	subscribe	13	0.32500000	5.54685703
+ryan	shortform	5	0.21666667	5.56824822
+ryan greenblatt	shortform	5	0.21666667	6.43189522
+safety	technical	5	0.15555556	5.95762719
+same	time	8	0.29166667	4.61922579
+search	world	5	0.15555556	4.55877898
+see	why	6	0.21111111	3.26474368
+see	words	10	0.31111111	3.10224499
+see more	words	10	0.31111111	3.67872458
+seems	still	6	0.21111111	3.26804149
+seems	thing	6	0.15000000	3.00205224
+selected	team	7	0.17500000	2.60828317
+selected	week	7	0.17500000	2.54865866
+sense	some	6	0.18055556	2.55536654
+short	studies	6	0.15000000	6.02928318
+short	timelines	5	0.18611111	6.72243036
+show	tag	6	0.15000000	6.10647282
+show	tag filters	6	0.15000000	6.79962000
+some	there	12	0.42222222	1.17154234
+some	things	7	0.23611111	1.62737977
+some	think	8	0.32222222	0.16376060
+some	thoughts	5	0.18611111	3.09649752
+some	time	5	0.15555556	1.12646607
+some	very	5	0.21666667	1.43665839
+some	way	5	0.15555556	1.61438320
+some	ways	7	0.23611111	2.45738614
+some	work	6	0.24166667	1.77820577
+something	there	6	0.27222222	1.88024431
+something	think	5	0.18611111	0.76247804
+something	very	5	0.21666667	2.58427341
+something	want	5	0.18611111	2.92235669
+something	well	5	0.15555556	5.08927592
+spend	time	7	0.26666667	5.04666980
+states	united	5	0.12500000	8.08055384
+still	there	5	0.24722222	2.43766798
+still	think	5	0.24722222	1.70017657
+systems	training	5	0.18611111	4.91466604
+team	week	7	0.17500000	2.69097489
+team	week selected	7	0.17500000	2.84944523
+there	thing	7	0.23611111	2.46744291
+there	things	6	0.24166667	1.80219297
+there	think	11	0.45833333	0.66767222
+there	way	6	0.18055556	1.91497512
+there	ways	7	0.26666667	2.73063941
+thing	think	5	0.21666667	1.64400908
+things	think	7	0.23611111	1.04144470
+things	training	5	0.21666667	3.28648360
+think	though	6	0.21111111	2.25711355
+think	true	6	0.21111111	3.35572584
+think	useful	5	0.15555556	3.35572584
+think	very	7	0.26666667	1.05836269
+think	want	7	0.26666667	1.54846218
+think	way	12	0.48333333	2.16215174
+think	ways	6	0.24166667	1.89470793
+think	why	6	0.27222222	1.38107808
+think	work	5	0.21666667	1.08307141
+think	world	5	0.21666667	0.38399731
+through	walk	5	0.18611111	7.68252371
+versa	vice	5	0.18611111	7.68252371
+world	world modeling	5	0.12500000	1.78619026
+world	world modeling aiaiworld	5	0.12500000	2.16088371
+world modeling	world modeling aiaiworld	5	0.12500000	2.91006985
