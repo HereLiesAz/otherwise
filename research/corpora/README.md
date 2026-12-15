@@ -256,3 +256,7 @@ python3 research/corpora/filter_terms.py --derived research/corpora/derived --ou
 ~~~
 
 Nothing is removed silently. Edges touching a removed term are dropped (their rates and PPMI are not recomputed); vectors lose removed terms and removed context entries and are re-L2-normalized. `filtered-terms.tsv` lists every removal (term, run, field, reason, evidence) and `filter-report.json` holds parameters, source manifest sha256s, per-field and per-reason counts, the top removed terms and the borderline kept terms. The output directory must not exist, output is deterministic, and files are capped by `--max-mib` (default 95). `provenance.jsonl` is not copied. The heuristic still removes some generic web-register words ("share", "please", "stories"); review `filtered-terms.tsv` before relying on a filtered copy.
+
+## Pinned snapshots
+
+Merged vectors (per field and global), the filtered copy, the removed sets and the lexicon are built from `derived/` and published as GitHub Release assets, not committed. `snapshots/<date>.json` pins each asset by sha256, with the source commit and the `derived/` tree hash. Verify with `sha256sum` against the pin. Current: `snapshots/2026-12-15.json` (release `0.5.0`).
