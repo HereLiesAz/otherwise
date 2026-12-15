@@ -1,0 +1,3286 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+a15e3c7	almaty	12	0.12000000	5.30898031
+a15e3c7	ave	12	0.12000000	5.19565163
+a15e3c7	farabi	12	0.12000000	3.99525665
+a15e3c7	farabi ave	12	0.12000000	5.34980231
+a15e3c7	kazakhstan	12	0.12000000	5.30898031
+a15e3c7 kazakhstan	almaty	12	0.12000000	5.53212387
+a15e3c7 kazakhstan	ave	12	0.12000000	5.41879518
+a15e3c7 kazakhstan	farabi	12	0.12000000	4.21840020
+a15e3c7 kazakhstan	farabi ave	12	0.12000000	5.57294586
+able	content	15	0.15000000	3.77772018
+able	following	15	0.15000000	5.12665876
+able	following link	15	0.15000000	5.12665876
+able	link	15	0.15000000	3.33489929
+able	read	15	0.15000000	4.89026998
+able	share	15	0.15000000	3.99310842
+about	article	16	0.16000000	3.45164120
+about	concerns	6	0.06000000	7.54702689
+about	data	5	0.05000000	3.27314241
+about	information	6	0.06000000	4.77443816
+about	study	7	0.07000000	3.06483176
+abstract	study	5	0.05000000	4.80780107
+accepted	december	6	0.06000000	6.45678285
+accepted	november	8	0.08000000	8.59684901
+access	access article	15	0.15000000	4.16263662
+access	article	15	0.15000000	1.38900678
+access	commons	15	0.15000000	1.36129849
+access	commons attribution	15	0.15000000	2.34347818
+access	commons attribution noncommercial	13	0.13000000	2.35497857
+access	creative	15	0.15000000	1.24847600
+access	creative commons	15	0.15000000	1.33532300
+access	creative commons attribution	15	0.15000000	2.38768427
+access	digital	7	0.07000000	3.00620476
+access	economic	6	0.06000000	2.72556994
+access	education	5	0.05000000	3.32972750
+access	evidence	5	0.05000000	2.45788853
+access	financial	5	0.05000000	3.42069928
+access	formal	5	0.05000000	3.57484996
+access	full	15	0.15000000	3.22002858
+access	full access	15	0.15000000	3.75717152
+access	licensed	15	0.15000000	2.00123114
+access	licensed under	15	0.15000000	2.22389496
+access	open	19	0.19000000	3.33431466
+access	open access	15	0.15000000	2.99429100
+access	open access article	15	0.15000000	4.45031870
+access	participation	5	0.05000000	3.52078274
+access	rural	5	0.05000000	4.38578017
+access	services	5	0.05000000	5.54893098
+access	social	5	0.05000000	1.89051074
+access	under	15	0.15000000	1.83049273
+access article	full	15	0.15000000	4.81265938
+access article	full access	15	0.15000000	5.34980231
+access article	open	15	0.15000000	4.69055668
+accordance	conducted	6	0.06000000	7.32388334
+across	all	8	0.08000000	3.54447785
+across	analysis	5	0.05000000	2.46208840
+across	contexts	7	0.07000000	6.21862650
+across	countries	5	0.05000000	4.73702196
+across	different	6	0.06000000	5.61249070
+across	dimensions	6	0.06000000	5.23779725
+across	distributed	5	0.05000000	6.21862650
+across	education	5	0.05000000	3.99942302
+across	findings	6	0.06000000	3.07591204
+across	five	6	0.06000000	4.71454911
+across	four	7	0.07000000	5.33132331
+across	framework	6	0.06000000	2.87458754
+across	groups	9	0.09000000	6.21862650
+across	health	5	0.05000000	5.43016914
+across	institutional	7	0.07000000	2.73519102
+across	institutions	6	0.06000000	4.67818146
+across	model	5	0.05000000	4.16450277
+across	participation	5	0.05000000	4.19047826
+across	research	6	0.06000000	2.07284977
+across	settings	5	0.05000000	6.21862650
+across	studies	5	0.05000000	3.35072760
+across	technology	5	0.05000000	3.95686341
+across	three	6	0.06000000	4.39946806
+across	through	5	0.05000000	2.29073015
+across	varied	5	0.05000000	6.21862650
+across	within	5	0.05000000	3.51057630
+adapted	article	13	0.13000000	2.06534684
+adapted	derived	13	0.13000000	3.88346524
+adapted	licence	13	0.13000000	2.25497913
+adapted	material	13	0.13000000	2.74917236
+adapted	material derived	13	0.13000000	4.17114731
+adapted	parts	13	0.13000000	3.42393291
+adapted	permission	13	0.13000000	3.12818628
+adapted	permission under	13	0.13000000	3.80342253
+adapted	share	13	0.13000000	3.48228279
+adapted	under	13	0.13000000	2.50683279
+adapted material	article	13	0.13000000	2.28849039
+adapted material	derived	13	0.13000000	4.10660879
+adapted material	licence	13	0.13000000	2.47812268
+adapted material	parts	13	0.13000000	3.64707646
+adapted material	permission	13	0.13000000	3.35132983
+adapted material	permission under	13	0.13000000	4.02656608
+adapted material	share	13	0.13000000	3.70542635
+adapted material	under	13	0.13000000	2.72997634
+adapted material derived	article	13	0.13000000	2.42202178
+adapted material derived	licence	13	0.13000000	2.61165408
+adapted material derived	parts	13	0.13000000	3.78060786
+adapted material derived	permission	13	0.13000000	3.48486122
+adapted material derived	permission under	13	0.13000000	4.16009748
+adapted material derived	share	13	0.13000000	3.83895774
+adapted material derived	under	13	0.13000000	2.86350773
+additional	information	15	0.15000000	6.67155815
+affiliations	authors	15	0.15000000	4.43796593
+affiliations	claims	15	0.15000000	3.61520125
+affiliations	institutional	15	0.15000000	3.72711917
+affiliations	jurisdictional	15	0.15000000	3.61520125
+affiliations	jurisdictional claims	15	0.15000000	3.67582588
+affiliations	maps	15	0.15000000	4.05051933
+affiliations	published	15	0.15000000	3.74036440
+affiliations	published maps	15	0.15000000	3.88346524
+africa	saharan	5	0.05000000	7.54702689
+africa	south	5	0.05000000	8.24017407
+africa	sub	5	0.05000000	7.14156178
+africa	sub saharan	5	0.05000000	8.24017407
+aims	scope	15	0.15000000	8.19138390
+aims	study	6	0.06000000	3.55503810
+all	approved	6	0.06000000	4.32283190
+all	authors	8	0.08000000	3.84325882
+all	before	5	0.05000000	5.04723162
+all	consent	7	0.07000000	4.07151747
+all	data	5	0.05000000	2.20843167
+all	final	6	0.06000000	4.46741313
+all	final manuscript	5	0.05000000	5.00071161
+all	five	5	0.05000000	4.79591720
+all	informed	7	0.07000000	4.69055668
+all	informed consent	7	0.07000000	5.17012976
+all	manuscript	7	0.07000000	4.28509157
+all	obtained	7	0.07000000	4.53640600
+all	participants	7	0.07000000	3.84325882
+all	research	7	0.07000000	2.49069009
+all	social	5	0.05000000	2.82389590
+all	study	8	0.08000000	2.13365242
+all	three	6	0.06000000	4.66315771
+all authors	approved	6	0.06000000	5.94092788
+all authors	final	6	0.06000000	6.08550910
+all authors	final manuscript	5	0.05000000	6.61880758
+all authors	manuscript	6	0.06000000	5.74903687
+all participants	consent	5	0.05000000	5.49290315
+all participants	informed	5	0.05000000	6.11194236
+all participants	informed consent	5	0.05000000	6.59151544
+all participants	obtained	5	0.05000000	5.95779168
+almaty	ave	12	0.12000000	4.97250808
+almaty	farabi	13	0.13000000	3.85215580
+almaty	farabi ave	12	0.12000000	5.12665876
+almaty	kazakhstan	14	0.14000000	5.23998744
+almaty a15e3c7	ave	12	0.12000000	5.41879518
+almaty a15e3c7	farabi	12	0.12000000	4.21840020
+almaty a15e3c7	farabi ave	12	0.12000000	5.57294586
+almaty a15e3c7	kazakhstan	12	0.12000000	5.53212387
+almaty a15e3c7 kazakhstan	ave	12	0.12000000	5.70647725
+almaty a15e3c7 kazakhstan	farabi	12	0.12000000	4.50608227
+almaty a15e3c7 kazakhstan	farabi ave	12	0.12000000	5.86062793
+alone	cannot	6	0.06000000	8.06482118
+alone	rather	7	0.07000000	5.98213814
+among	data	5	0.05000000	3.74314604
+among	relationships	5	0.05000000	6.91841823
+among	study	5	0.05000000	3.19836316
+among	through	5	0.05000000	4.08913416
+among	within	5	0.05000000	5.30898031
+analysed	current	6	0.06000000	5.73057480
+analysed	current study	6	0.06000000	5.97841097
+analysed	datasets	6	0.06000000	5.59399927
+analysed	during	6	0.06000000	5.47385496
+analysed	generated	6	0.06000000	5.65995724
+analysed	study	6	0.06000000	3.01604160
+analysed during	current	6	0.06000000	5.91289636
+analysed during	current study	6	0.06000000	6.16073253
+analysed during	datasets	6	0.06000000	5.77632083
+analysed during	generated	6	0.06000000	5.84227879
+analysed during	study	6	0.06000000	3.19836316
+analysis	analyzed	5	0.05000000	4.70677952
+analysis	based	5	0.05000000	2.58152844
+analysis	comparative	8	0.08000000	5.17678315
+analysis	comparison	5	0.05000000	5.86993033
+analysis	conducted	8	0.08000000	4.03734886
+analysis	content	5	0.05000000	1.81294155
+analysis	contributed	5	0.05000000	5.86993033
+analysis	data	16	0.16000000	2.75919666
+analysis	design	5	0.05000000	3.84178208
+analysis	empirical	5	0.05000000	3.32048515
+analysis	exploratory	5	0.05000000	4.99446159
+analysis	five	6	0.06000000	4.36585293
+analysis	formal	8	0.08000000	4.36585293
+analysis	framework	6	0.06000000	2.52589136
+analysis	identifies	5	0.05000000	5.08147297
+analysis	integrating	5	0.05000000	5.17678315
+analysis	interviews	5	0.05000000	3.74169862
+analysis	literature	5	0.05000000	3.32048515
+analysis	methodology	6	0.06000000	4.05077188
+analysis	rather	5	0.05000000	2.84463925
+analysis	research	5	0.05000000	1.54183203
+analysis	results	5	0.05000000	4.14716373
+analysis	review	8	0.08000000	3.17868724
+analysis	specific	6	0.06000000	4.71725082
+analysis	statistical	5	0.05000000	5.86993033
+analysis	study	12	0.12000000	1.92673170
+analysis	table	6	0.06000000	3.34420168
+analysis	thematic	7	0.07000000	5.86993033
+analysis	therefore	5	0.05000000	4.01363234
+analysis	three	5	0.05000000	3.86845033
+analysis	through	8	0.08000000	2.41203760
+analysis	using	14	0.14000000	2.60909030
+analytical	data	5	0.05000000	4.65943677
+analytical	rather	5	0.05000000	5.90803017
+analyzed	data	5	0.05000000	4.18943314
+analyzed	using	6	0.06000000	4.35517973
+another	one	5	0.05000000	7.54702689
+any	any non	13	0.13000000	2.05581901
+any	any non commercial	13	0.13000000	2.15112919
+any	attribution noncommercial	13	0.13000000	1.87992835
+any	attribution noncommercial noderivatives	13	0.13000000	2.20242249
+any	commercial	13	0.13000000	2.25648971
+any	commercial use	13	0.13000000	2.43881126
+any	commercial use sharing	13	0.13000000	2.50780414
+any	commons attribution noncommercial	13	0.13000000	1.95290905
+any	distribution	15	0.15000000	2.16793631
+any	format	15	0.15000000	2.35365346
+any	give	15	0.15000000	2.74896619
+any	give appropriate	15	0.15000000	2.94963689
+any	give appropriate credit	15	0.15000000	2.84427637
+any	international	14	0.14000000	1.34816715
+any	international license	13	0.13000000	1.34019898
+any	license	13	0.13000000	1.34019898
+any	long	15	0.15000000	2.52703550
+any	medium	15	0.15000000	2.15446809
+any	noderivatives	13	0.13000000	1.96880763
+any	non	13	0.13000000	2.13208100
+any	non commercial	13	0.13000000	2.25648971
+any	non commercial use	13	0.13000000	2.43881126
+any	noncommercial	13	0.13000000	1.68112556
+any	noncommercial noderivatives	13	0.13000000	2.05581901
+any	permits	15	0.15000000	1.89390633
+any	permits any non	13	0.13000000	1.96880763
+any	reproduction	15	0.15000000	2.13132656
+any	sharing	15	0.15000000	1.74566408
+any	sharing distribution	13	0.13000000	2.20242249
+any	use	15	0.15000000	1.49706940
+any	use sharing	15	0.15000000	2.37844811
+any	use sharing distribution	13	0.13000000	2.37427274
+any medium	any non	13	0.13000000	2.36721156
+any medium	any non commercial	13	0.13000000	2.46252174
+any medium	appropriate	15	0.15000000	3.26102944
+any medium	appropriate credit	15	0.15000000	3.15566892
+any medium	commercial	13	0.13000000	2.56788226
+any medium	commercial use	13	0.13000000	2.75020382
+any medium	commercial use sharing	13	0.13000000	2.81919669
+any medium	distribution	15	0.15000000	2.47932886
+any medium	format	15	0.15000000	2.66504601
+any medium	give	15	0.15000000	3.06035874
+any medium	give appropriate	15	0.15000000	3.26102944
+any medium	give appropriate credit	15	0.15000000	3.15566892
+any medium	long	15	0.15000000	2.83842805
+any medium	non	13	0.13000000	2.44347355
+any medium	non commercial	13	0.13000000	2.56788226
+any medium	non commercial use	13	0.13000000	2.75020382
+any medium	permits any non	13	0.13000000	2.28020019
+any medium	reproduction	15	0.15000000	2.44271912
+any medium	sharing	15	0.15000000	2.05705664
+any medium	sharing distribution	13	0.13000000	2.51381504
+any medium	use	15	0.15000000	1.80846195
+any medium	use sharing	15	0.15000000	2.68984067
+any medium	use sharing distribution	13	0.13000000	2.68566530
+any non	attribution noncommercial	13	0.13000000	2.31298141
+any non	attribution noncommercial noderivatives	13	0.13000000	2.63547555
+any non	commercial	13	0.13000000	2.68954277
+any non	commercial use	13	0.13000000	2.87186433
+any non	commercial use sharing	13	0.13000000	2.94085720
+any non	commons attribution noncommercial	13	0.13000000	2.38596211
+any non	distribution	13	0.13000000	2.45788853
+any non	international	13	0.13000000	1.70711224
+any non	international license	13	0.13000000	1.77325204
+any non	license	13	0.13000000	1.77325204
+any non	noderivatives	13	0.13000000	2.40186070
+any non	noncommercial	13	0.13000000	2.11417863
+any non	noncommercial noderivatives	13	0.13000000	2.48887208
+any non	permits	13	0.13000000	2.18385855
+any non	reproduction	13	0.13000000	2.42127879
+any non	sharing	13	0.13000000	2.03561630
+any non	sharing distribution	13	0.13000000	2.63547555
+any non	use	13	0.13000000	1.78702162
+any non	use sharing	13	0.13000000	2.66840034
+any non	use sharing distribution	13	0.13000000	2.80732581
+any non commercial	attribution noncommercial	13	0.13000000	2.40829159
+any non commercial	attribution noncommercial noderivatives	13	0.13000000	2.73078573
+any non commercial	commons attribution noncommercial	13	0.13000000	2.48127229
+any non commercial	distribution	13	0.13000000	2.55319871
+any non commercial	international	13	0.13000000	1.80242242
+any non commercial	international license	13	0.13000000	1.86856222
+any non commercial	license	13	0.13000000	1.86856222
+any non commercial	medium	13	0.13000000	2.53973049
+any non commercial	noderivatives	13	0.13000000	2.49717088
+any non commercial	noncommercial	13	0.13000000	2.20948881
+any non commercial	noncommercial noderivatives	13	0.13000000	2.58418226
+any non commercial	permits	13	0.13000000	2.27916873
+any non commercial	reproduction	13	0.13000000	2.51658897
+any non commercial	sharing	13	0.13000000	2.13092648
+any non commercial	sharing distribution	13	0.13000000	2.73078573
+any non commercial	use	13	0.13000000	1.88233180
+any non commercial	use sharing	13	0.13000000	2.76371052
+any non commercial	use sharing distribution	13	0.13000000	2.90263599
+anyone	following	15	0.15000000	5.53212387
+anyone	following link	15	0.15000000	5.53212387
+anyone	link	15	0.15000000	3.74036440
+anyone	share	15	0.15000000	4.39857353
+appl	res	5	0.05000000	7.42924385
+applicable	study	7	0.07000000	4.80780107
+applied	framework	5	0.05000000	5.40696072
+applied	research	5	0.05000000	4.60522296
+applies	study	5	0.05000000	4.80780107
+approach	assessment	5	0.05000000	8.14486389
+approach	using	6	0.06000000	4.72987318
+appropriate	author	15	0.15000000	3.12788512
+appropriate	credit	15	0.15000000	3.03479470
+appropriate	format	15	0.15000000	3.53742355
+appropriate	give	15	0.15000000	3.93273629
+appropriate	long	15	0.15000000	3.71080559
+appropriate	medium	15	0.15000000	3.33823819
+appropriate	original	15	0.15000000	3.84572491
+appropriate	original author	15	0.15000000	3.93273629
+appropriate credit	author	15	0.15000000	3.02252460
+appropriate credit	format	15	0.15000000	3.43206304
+appropriate credit	give	15	0.15000000	3.82737577
+appropriate credit	long	15	0.15000000	3.60544508
+appropriate credit	medium	15	0.15000000	3.23287767
+appropriate credit	original	15	0.15000000	3.74036440
+appropriate credit	original author	15	0.15000000	3.82737577
+appropriate credit	source	15	0.15000000	3.55804284
+appropriate credit	source provide	15	0.15000000	3.66032169
+approval	committee	5	0.05000000	6.80508954
+approval	ethical	9	0.09000000	6.89210092
+approval	ethics	7	0.07000000	6.55377511
+approved	authors	7	0.07000000	4.51207390
+approved	authors read	5	0.05000000	6.18605033
+approved	final	8	0.08000000	5.55744167
+approved	final manuscript	6	0.06000000	5.98537964
+approved	manuscript	9	0.09000000	5.33875247
+approved	read	5	0.05000000	4.34022364
+areas	urban	6	0.06000000	8.40269300
+arrangements	governance	5	0.05000000	6.25229972
+article	attribution	15	0.15000000	1.07953004
+article	attribution noncommercial	13	0.13000000	1.10099881
+article	attribution noncommercial noderivatives	13	0.13000000	1.42349295
+article	available	15	0.15000000	2.02612613
+article	cite	15	0.15000000	4.36793193
+article	commons	15	0.15000000	0.18029944
+article	commons attribution	15	0.15000000	1.16247913
+article	commons attribution noncommercial	13	0.13000000	1.17397952
+article	commons licence	15	0.15000000	1.17062028
+article	commons licence unless	15	0.15000000	2.17070735
+article	creative	15	0.15000000	0.06747695
+article	creative commons	15	0.15000000	0.15432395
+article	creative commons attribution	15	0.15000000	1.20668522
+article	creative commons licence	15	0.15000000	1.20668522
+article	currently	15	0.15000000	2.57617246
+article	currently available	15	0.15000000	2.75849402
+article	derived	13	0.13000000	1.88302528
+article	examines	5	0.05000000	3.14415650
+article	full	15	0.15000000	2.03902953
+article	full access	15	0.15000000	2.57617246
+article	https	5	0.05000000	0.00000000
+article	images	15	0.15000000	1.98223193
+article	included	15	0.15000000	1.18987810
+article	indicated	15	0.15000000	1.65988173
+article	indicated otherwise	15	0.15000000	1.72887460
+article	intended	15	0.15000000	1.88302528
+article	intended use	15	0.15000000	1.88302528
+article	licence	15	0.15000000	0.39764002
+article	licence unless	15	0.15000000	1.97003666
+article	licence unless indicated	15	0.15000000	2.06534684
+article	licensed	15	0.15000000	0.82023209
+article	licensed under	15	0.15000000	1.04289591
+article	link	15	0.15000000	0.96673455
+article	material	16	0.16000000	0.95637176
+article	material derived	13	0.13000000	2.17070735
+article	noncommercial	13	0.13000000	0.90219603
+article	noncommercial noderivatives	13	0.13000000	1.27688948
+article	number	15	0.15000000	3.67478475
+article	open	15	0.15000000	1.91692683
+article	open access	15	0.15000000	1.81329194
+article	other	15	0.15000000	2.01338710
+article	other third	15	0.15000000	2.44125314
+article	other third party	15	0.15000000	2.78552269
+article	otherwise	15	0.15000000	1.53471859
+article	parts	13	0.13000000	1.42349295
+article	party	15	0.15000000	2.30529751
+article	party material	15	0.15000000	2.44125314
+article	save	15	0.15000000	4.36793193
+article	share	15	0.15000000	1.62494368
+article	share adapted	13	0.13000000	2.17070735
+article	share adapted material	13	0.13000000	2.42202178
+article	shareable	15	0.15000000	2.17070735
+article	shareable link	15	0.15000000	2.28849039
+article	third	15	0.15000000	2.30529751
+article	third party	15	0.15000000	2.59864532
+article	third party material	15	0.15000000	2.78552269
+article	under	15	0.15000000	0.64949368
+article	unless	15	0.15000000	1.72887460
+article	unless indicated	15	0.15000000	1.80298257
+article	unless indicated otherwise	15	0.15000000	1.88302528
+article	use	15	0.15000000	0.71813987
+article	volume	15	0.15000000	3.26931964
+article number	volume	15	0.15000000	7.42924385
+articles	books	15	0.15000000	2.81082844
+articles	discover	15	0.15000000	3.19031806
+articles	latest	15	0.15000000	3.11621009
+articles	news	15	0.15000000	2.66119924
+articles	related	15	0.15000000	2.69499662
+articles	related subjects	15	0.15000000	2.86489566
+articles	related subjects suggested	15	0.15000000	3.11621009
+articles	subjects	15	0.15000000	2.80732581
+articles	subjects suggested	15	0.15000000	3.11621009
+articles	subjects suggested using	15	0.15000000	3.35737214
+articles	suggested	15	0.15000000	2.98267870
+articles	suggested using	15	0.15000000	3.19031806
+articles	suggested using machine	15	0.15000000	3.35737214
+articles	using	15	0.15000000	2.56342026
+articles	using machine	15	0.15000000	3.19031806
+articles	using machine learning	15	0.15000000	3.27036077
+articles books	discover	15	0.15000000	3.12969344
+articles books	latest	15	0.15000000	3.05558547
+articles books	machine	15	0.15000000	3.04140083
+articles books	machine learning	15	0.15000000	3.12457834
+articles books	news	15	0.15000000	2.60057462
+articles books	related	15	0.15000000	2.63437200
+articles books	related subjects	15	0.15000000	2.80427104
+articles books	related subjects suggested	15	0.15000000	3.05558547
+articles books	subjects	15	0.15000000	2.74670119
+articles books	subjects suggested	15	0.15000000	3.05558547
+articles books	subjects suggested using	15	0.15000000	3.29674752
+articles books	suggested	15	0.15000000	2.92205407
+articles books	suggested using	15	0.15000000	3.12969344
+articles books	suggested using machine	15	0.15000000	3.29674752
+articles books	using	15	0.15000000	2.50279564
+articles books	using machine	15	0.15000000	3.12969344
+articles books	using machine learning	15	0.15000000	3.20973615
+artificial	intelligence	5	0.05000000	9.62646843
+artigo	este	5	0.05000000	5.92270036
+assessment	criteria	5	0.05000000	8.93332125
+association	between	5	0.05000000	6.55377511
+atribui	com	9	0.09000000	2.31832759
+atribui	com uma	9	0.09000000	2.73606279
+atribui	com uma licen	9	0.09000000	2.73606279
+atribui	commons	9	0.09000000	1.08212710
+atribui	creative	9	0.09000000	0.96930462
+atribui	creative commons	9	0.09000000	1.05615162
+atribui	est	9	0.09000000	2.89021347
+atribui	est licenciado	9	0.09000000	3.07253502
+atribui	est licenciado com	9	0.09000000	3.29567858
+atribui	este trabalho est	9	0.09000000	3.07253502
+atribui	internacional	9	0.09000000	2.94737188
+atribui	internacional creative	9	0.09000000	3.29567858
+atribui	internacional creative commons	9	0.09000000	3.47800013
+atribui	licen	9	0.09000000	2.25422470
+atribui	licenciado	9	0.09000000	2.89021347
+atribui	licenciado com	9	0.09000000	3.07253502
+atribui	licenciado com uma	9	0.09000000	3.21563587
+atribui	licenciados	9	0.09000000	2.94737188
+atribui	licenciados com	9	0.09000000	3.14152790
+atribui	licenciados com uma	9	0.09000000	3.29567858
+atribui	publicado	9	0.09000000	2.94737188
+atribui	publicado com	9	0.09000000	3.00799650
+atribui	trabalho est	9	0.09000000	3.00799650
+atribui	trabalho est licenciado	9	0.09000000	3.21563587
+atribui	uma	9	0.09000000	2.62122353
+atribui	uma licen	9	0.09000000	2.64509101
+attention	particular	5	0.05000000	9.62646843
+attribution	commons	31	0.31000000	1.77775876
+attribution	creative	31	0.31000000	1.66493627
+attribution	creative commons	31	0.31000000	1.75178327
+attribution	international	31	0.31000000	2.23568981
+attribution	international license	31	0.31000000	2.30182961
+attribution	license	31	0.31000000	2.30182961
+attribution	licensed	31	0.31000000	2.41769141
+attribution	licensed under	31	0.31000000	2.64035523
+attribution	noderivatives	13	0.13000000	2.06140042
+attribution	noncommercial	25	0.25000000	2.42764482
+attribution	noncommercial noderivatives	13	0.13000000	2.14841180
+attribution	permits	15	0.15000000	1.98649911
+attribution	permits any	13	0.13000000	2.02057843
+attribution	permits any non	13	0.13000000	2.06140042
+attribution	under	31	0.31000000	2.24695300
+attribution	work	16	0.16000000	2.81908612
+attribution noncommercial	commons	25	0.25000000	1.72721699
+attribution noncommercial	creative	25	0.25000000	1.61439451
+attribution noncommercial	creative commons	25	0.25000000	1.70124150
+attribution noncommercial	international	25	0.25000000	2.18514804
+attribution noncommercial	international license	25	0.25000000	2.25128784
+attribution noncommercial	license	25	0.25000000	2.25128784
+attribution noncommercial	licensed	25	0.25000000	2.36714965
+attribution noncommercial	licensed under	25	0.25000000	2.58981347
+attribution noncommercial	noderivatives	13	0.13000000	2.22597003
+attribution noncommercial	permits	13	0.13000000	2.00796788
+attribution noncommercial	permits any	13	0.13000000	2.18514804
+attribution noncommercial	permits any non	13	0.13000000	2.22597003
+attribution noncommercial	under	25	0.25000000	2.19641123
+attribution noncommercial	work	12	0.12000000	2.69597366
+attribution noncommercial noderivatives	commons	13	0.13000000	1.39578466
+attribution noncommercial noderivatives	creative	13	0.13000000	1.28296218
+attribution noncommercial noderivatives	creative commons	13	0.13000000	1.36980918
+attribution noncommercial noderivatives	international	13	0.13000000	1.85371571
+attribution noncommercial noderivatives	international license	13	0.13000000	1.91985551
+attribution noncommercial noderivatives	license	13	0.13000000	1.91985551
+attribution noncommercial noderivatives	licensed	13	0.13000000	2.03571732
+attribution noncommercial noderivatives	licensed under	13	0.13000000	2.25838114
+attribution noncommercial noderivatives	non	13	0.13000000	2.71173754
+attribution noncommercial noderivatives	non commercial	13	0.13000000	2.83614625
+attribution noncommercial noderivatives	non commercial use	13	0.13000000	3.01846780
+attribution noncommercial noderivatives	permits	13	0.13000000	2.33046202
+attribution noncommercial noderivatives	permits any	13	0.13000000	2.50764218
+attribution noncommercial noderivatives	permits any non	13	0.13000000	2.54846417
+attribution noncommercial noderivatives	under	13	0.13000000	1.86497890
+author	available	6	0.06000000	2.06701316
+author	corresponding	14	0.14000000	4.38064809
+author	credit	15	0.15000000	2.02927283
+author	give	15	0.15000000	2.92721442
+author	give appropriate	15	0.15000000	3.12788512
+author	give appropriate credit	15	0.15000000	3.02252460
+author	google	15	0.15000000	3.67645107
+author	google scholar	15	0.15000000	3.92228603
+author	information	15	0.15000000	3.46881171
+author	link	15	0.15000000	1.92391231
+author	original	15	0.15000000	2.84020305
+author	profile	12	0.12000000	4.22649741
+author	provide	15	0.15000000	2.72985499
+author	publications	15	0.15000000	4.22649741
+author	pubmed	15	0.15000000	3.50056040
+author	pubmed google	15	0.15000000	3.93881534
+author	pubmed google scholar	15	0.15000000	4.22649741
+author	reasonable	5	0.05000000	3.71567178
+author	reasonable request	5	0.05000000	3.93881534
+author	request	6	0.06000000	3.71567178
+author	scholar	15	0.15000000	3.50056040
+author	search	15	0.15000000	3.37919955
+author	source	15	0.15000000	2.65788149
+author	source provide	15	0.15000000	2.76016034
+author	study	6	0.06000000	0.68876389
+author	view	15	0.15000000	1.93733534
+author profile	view	12	0.12000000	5.14008178
+author publications	view	15	0.15000000	5.14008178
+authors	competing	14	0.14000000	5.13111311
+authors	competing interests	14	0.14000000	5.41879518
+authors	declare	14	0.14000000	5.13111311
+authors	final	7	0.07000000	4.65665513
+authors	final manuscript	6	0.06000000	5.21812449
+authors	interests	14	0.14000000	5.13111311
+authors	manuscript	8	0.08000000	4.45371428
+authors	read	5	0.05000000	3.57296849
+authors declare	competing	14	0.14000000	6.11194236
+authors declare	competing interests	14	0.14000000	6.39962443
+authors declare	interests	14	0.14000000	6.11194236
+authors read	final	5	0.05000000	6.33063156
+authors read	manuscript	5	0.05000000	5.99415933
+autor	autores	9	0.09000000	4.09703934
+autor	biografias	5	0.05000000	6.29426392
+autor	comunicando	9	0.09000000	3.20322146
+autor	concedem	9	0.09000000	3.80935727
+autor	concedem revista	9	0.09000000	3.89636865
+autor	concedem revista comunicando	9	0.09000000	3.99167883
+autor	direito	9	0.09000000	3.40389216
+autor	direitos	9	0.09000000	3.58621372
+autor	mant	9	0.09000000	3.72931456
+autor	mas	9	0.09000000	3.65520659
+autor	mas concedem	9	0.09000000	3.89636865
+autor	mas concedem revista	9	0.09000000	3.99167883
+autor	primeira	9	0.09000000	3.34982494
+autor	primeira publica	9	0.09000000	3.24974148
+autor	revista	9	0.09000000	3.29853164
+autor	revista comunicando	9	0.09000000	3.34982494
+autor mas	autores	9	0.09000000	4.27650783
+autor mas	comunicando	9	0.09000000	3.38268995
+autor mas	concedem	9	0.09000000	3.98882576
+autor mas	concedem revista	9	0.09000000	4.07583713
+autor mas	concedem revista comunicando	9	0.09000000	4.17114731
+autor mas	direito	9	0.09000000	3.58336065
+autor mas	direitos	9	0.09000000	3.76568220
+autor mas	mant	9	0.09000000	3.90878305
+autor mas	primeira	9	0.09000000	3.52929343
+autor mas	primeira publica	9	0.09000000	3.42920997
+autor mas	publica	9	0.09000000	3.17789554
+autor mas	revista	9	0.09000000	3.47800013
+autor mas	revista comunicando	9	0.09000000	3.52929343
+autor mas concedem	autores	9	0.09000000	4.53887209
+autor mas concedem	comunicando	9	0.09000000	3.64505422
+autor mas concedem	direito	9	0.09000000	3.84572491
+autor mas concedem	direitos	9	0.09000000	4.02804647
+autor mas concedem	mant	9	0.09000000	4.17114731
+autor mas concedem	primeira	9	0.09000000	3.79165769
+autor mas concedem	primeira publica	9	0.09000000	3.69157423
+autor mas concedem	publica	9	0.09000000	3.44025980
+autor mas concedem	revista	9	0.09000000	3.74036440
+autor mas concedem	revista comunicando	9	0.09000000	3.79165769
+autores	direitos	9	0.09000000	4.13340698
+autores	mant	9	0.09000000	4.27650783
+autores	mas	9	0.09000000	4.20239986
+autores	mas concedem	9	0.09000000	4.44356191
+autores	mas concedem revista	9	0.09000000	4.53887209
+autores	para	9	0.09000000	5.01333007
+availability	data	14	0.14000000	5.35258395
+available	corresponding	6	0.06000000	4.39429086
+available	corresponding author	6	0.06000000	4.88676735
+available	currently	15	0.15000000	4.39429086
+available	data	6	0.06000000	2.09448741
+available	during	5	0.05000000	3.82519633
+available	evidence	5	0.05000000	3.09500788
+available	link	15	0.15000000	2.78485295
+available	publicly	6	0.06000000	5.57991453
+available	reasonable	5	0.05000000	4.57661242
+available	reasonable request	5	0.05000000	4.79975597
+available	request	7	0.07000000	4.73076310
+available	shareable	15	0.15000000	3.98882576
+available	shareable link	15	0.15000000	4.10660879
+available	sorry	15	0.15000000	4.39429086
+available	study	9	0.09000000	1.95516964
+ave	farabi	12	0.12000000	3.65878441
+ave	kazakhstan	12	0.12000000	4.97250808
+bank	https	5	0.05000000	4.27783825
+bank	world	6	0.06000000	7.79655719
+based	between	5	0.05000000	3.26537323
+based	community	5	0.05000000	5.54960918
+based	data	5	0.05000000	2.06418206
+based	development	6	0.06000000	3.48543511
+based	evidence	6	0.06000000	3.42934564
+based	findings	8	0.08000000	3.48303415
+based	framework	7	0.07000000	3.14817825
+based	governance	6	0.06000000	3.14621939
+based	important	5	0.05000000	5.64491936
+based	institutional	5	0.05000000	2.51815882
+based	literature	5	0.05000000	3.78862137
+based	mechanisms	5	0.05000000	4.39215639
+based	model	8	0.08000000	4.75394644
+based	research	6	0.06000000	2.19228980
+based	resource	6	0.06000000	5.23945425
+based	review	5	0.05000000	3.17681983
+based	studies	5	0.05000000	3.47016764
+based	study	11	0.11000000	2.30785654
+based	therefore	5	0.05000000	4.48176855
+based	through	5	0.05000000	2.41017019
+based	trust	5	0.05000000	4.85646200
+based	using	5	0.05000000	2.04760710
+basis	provides	5	0.05000000	7.94006947
+before	consent	5	0.05000000	5.44411299
+before	participants	5	0.05000000	5.21585434
+before	study	6	0.06000000	3.55503810
+between	distinction	6	0.06000000	6.55377511
+between	empirical	5	0.05000000	4.00432994
+between	evidence	6	0.06000000	3.64505422
+between	findings	5	0.05000000	3.22873909
+between	interactions	5	0.05000000	6.55377511
+between	level	7	0.07000000	5.40864281
+between	model	5	0.05000000	4.49965138
+between	outcomes	6	0.06000000	5.45516282
+between	relationship	13	0.13000000	6.55377511
+between	relationships	5	0.05000000	5.45516282
+between	research	5	0.05000000	2.22567682
+between	studies	5	0.05000000	3.68587621
+between	study	8	0.08000000	2.20511138
+between	theoretical	5	0.05000000	4.63685250
+between	trust	7	0.07000000	5.40864281
+between	within	5	0.05000000	3.84572491
+bibliotec	para	9	0.09000000	6.51740747
+bibliotec	rios	9	0.09000000	7.24692229
+bibliotec rios	para	9	0.09000000	7.21055465
+books	discover	15	0.15000000	3.01846780
+books	latest	15	0.15000000	2.94435983
+books	latest articles	15	0.15000000	2.87536696
+books	machine	15	0.15000000	2.93017520
+books	machine learning	15	0.15000000	3.01335270
+books	news	15	0.15000000	2.48934899
+books	related	15	0.15000000	2.52314637
+books	related subjects	15	0.15000000	2.69304540
+books	related subjects suggested	15	0.15000000	2.94435983
+books	subjects	15	0.15000000	2.63547555
+books	subjects suggested	15	0.15000000	2.94435983
+books	subjects suggested using	15	0.15000000	3.18552189
+books	suggested	15	0.15000000	2.81082844
+books	suggested using	15	0.15000000	3.01846780
+books	suggested using machine	15	0.15000000	3.18552189
+books	using	15	0.15000000	2.39157001
+books	using machine	15	0.15000000	3.01846780
+books	using machine learning	15	0.15000000	3.09851051
+both	economic	5	0.05000000	5.92763864
+both	study	5	0.05000000	4.11465389
+brasil	grande	5	0.05000000	6.24547375
+brasil	rio	6	0.06000000	5.99415933
+brasil	rio grande	5	0.05000000	6.39962443
+brasil	sul	5	0.05000000	5.99415933
+broader	within	5	0.05000000	6.91841823
+bus	doi	5	0.05000000	3.77288759
+bus	int	6	0.06000000	6.50263615
+bus	manage	5	0.05000000	6.04072973
+bus	res	6	0.06000000	6.12996087
+cannot	establish	5	0.05000000	8.04955371
+capacity	institutional	10	0.10000000	5.80656071
+capital	human	5	0.05000000	7.49823672
+capital	social	5	0.05000000	5.27490100
+case	data	6	0.06000000	4.05330097
+case	study	16	0.16000000	4.48934734
+central	study	5	0.05000000	4.80780107
+centre	research	5	0.05000000	5.29837014
+challenges	development	5	0.05000000	6.59151544
+characteristics	study	5	0.05000000	4.80780107
+chave	palavras	9	0.09000000	9.03868176
+cita	descarregar	9	0.09000000	8.34553458
+cita	formatos	9	0.09000000	8.34553458
+citar	como	9	0.09000000	8.59684901
+citation	download	15	0.15000000	7.42924385
+claims	institutional	15	0.15000000	2.97334737
+claims	institutional affiliations	15	0.15000000	3.74873265
+claims	jurisdictional	15	0.15000000	2.86142945
+claims	maps	15	0.15000000	3.29674752
+claims	nature	15	0.15000000	2.80427104
+claims	nature remains	15	0.15000000	3.61520125
+claims	nature remains neutral	15	0.15000000	3.61520125
+claims	neutral	15	0.15000000	3.12969344
+claims	published	15	0.15000000	2.98659259
+claims	published maps	15	0.15000000	3.12969344
+claims	regard	15	0.15000000	2.86142945
+claims	remains	15	0.15000000	3.39205770
+claims	remains neutral	15	0.15000000	3.39205770
+claims	springer	15	0.15000000	2.60360034
+claims	springer nature	15	0.15000000	2.86142945
+claims	springer nature remains	15	0.15000000	3.74873265
+clipboard	copy	15	0.15000000	3.47800013
+clipboard	copy shareable	15	0.15000000	6.04294949
+clipboard	copy shareable link	15	0.15000000	6.73609667
+clipboard	link	15	0.15000000	3.33489929
+clipboard	shareable	15	0.15000000	4.53887209
+clipboard	shareable link	15	0.15000000	4.65665513
+coding	using	5	0.05000000	5.33600899
+collected	data	9	0.09000000	4.60536955
+collected	structured	5	0.05000000	6.37454475
+collected	through	5	0.05000000	4.36357101
+collection	data	9	0.09000000	4.91075120
+collection	participants	5	0.05000000	5.62131944
+com	commons	9	0.09000000	0.87796600
+com	commons atribui	9	0.09000000	2.35754830
+com	comunica	5	0.05000000	2.59074219
+com	creative	9	0.09000000	0.76514352
+com	creative commons	9	0.09000000	0.85199052
+com	creative commons atribui	9	0.09000000	2.24421961
+com	encontra	9	0.09000000	3.01147477
+com	est	9	0.09000000	2.68605237
+com	est licenciado	9	0.09000000	2.86837392
+com	este	9	0.09000000	2.46044272
+com	este trabalho	9	0.09000000	2.44092991
+com	este trabalho encontra	9	0.09000000	3.27383903
+com	este trabalho est	9	0.09000000	2.86837392
+com	gmail	7	0.07000000	5.03742762
+com	internacional	9	0.09000000	2.74321078
+com	internacional creative	9	0.09000000	3.09151748
+com	internacional creative commons	9	0.09000000	3.27383903
+com	licen	9	0.09000000	2.05006360
+com	licenciado	9	0.09000000	2.68605237
+com	licenciados	9	0.09000000	2.74321078
+com	mail	5	0.05000000	4.19012976
+com	primeira publica	9	0.09000000	2.53190169
+com	publica	9	0.09000000	2.28058726
+com	publicado	9	0.09000000	2.74321078
+com	todos	9	0.09000000	2.58069185
+com	trabalho	9	0.09000000	2.39837029
+com	trabalho encontra	9	0.09000000	3.17852885
+com	trabalho est	9	0.09000000	2.80383540
+com	trabalho est licenciado	9	0.09000000	3.01147477
+com	trabalhos	9	0.09000000	2.74321078
+com	uma	9	0.09000000	2.41706243
+com	uma licen	9	0.09000000	2.44092991
+com uma	commons	9	0.09000000	1.29570121
+com uma	commons atribui	9	0.09000000	2.77528350
+com uma	creative	9	0.09000000	1.18287872
+com uma	creative commons	9	0.09000000	1.26972572
+com uma	creative commons atribui	9	0.09000000	2.66195482
+com uma	est	9	0.09000000	3.10378757
+com uma	est licenciado	9	0.09000000	3.28610912
+com uma	este	9	0.09000000	2.87817792
+com uma	este trabalho	9	0.09000000	2.85866511
+com uma	este trabalho est	9	0.09000000	3.28610912
+com uma	licen	9	0.09000000	2.46779880
+com uma	licenciado	9	0.09000000	3.10378757
+com uma	licenciados	9	0.09000000	3.16094598
+com uma	primeira publica	9	0.09000000	2.94963689
+com uma	publica	9	0.09000000	2.69832246
+com uma	todos	9	0.09000000	2.99842705
+com uma	trabalho	9	0.09000000	2.81610550
+com uma	trabalho est	9	0.09000000	3.22157060
+com uma	trabalho est licenciado	9	0.09000000	3.42920997
+com uma	trabalhos	9	0.09000000	3.16094598
+com uma licen	commons	9	0.09000000	1.29570121
+com uma licen	commons atribui	9	0.09000000	2.77528350
+com uma licen	creative	9	0.09000000	1.18287872
+com uma licen	creative commons	9	0.09000000	1.26972572
+com uma licen	creative commons atribui	9	0.09000000	2.66195482
+com uma licen	est	9	0.09000000	3.10378757
+com uma licen	est licenciado	9	0.09000000	3.28610912
+com uma licen	este	9	0.09000000	2.87817792
+com uma licen	este trabalho	9	0.09000000	2.85866511
+com uma licen	este trabalho est	9	0.09000000	3.28610912
+com uma licen	internacional	9	0.09000000	3.16094598
+com uma licen	licenciado	9	0.09000000	3.10378757
+com uma licen	licenciados	9	0.09000000	3.16094598
+com uma licen	primeira publica	9	0.09000000	2.94963689
+com uma licen	publica	9	0.09000000	2.69832246
+com uma licen	todos	9	0.09000000	2.99842705
+com uma licen	trabalho	9	0.09000000	2.81610550
+com uma licen	trabalho est	9	0.09000000	3.22157060
+com uma licen	trabalho est licenciado	9	0.09000000	3.42920997
+com uma licen	trabalhos	9	0.09000000	3.16094598
+commercial	distribution	13	0.13000000	2.65855923
+commercial	international	13	0.13000000	1.90778293
+commercial	international license	13	0.13000000	1.97392274
+commercial	license	13	0.13000000	1.97392274
+commercial	medium	13	0.13000000	2.64509101
+commercial	non	13	0.13000000	2.76580476
+commercial	permits	13	0.13000000	2.38452924
+commercial	permits any	13	0.13000000	2.56170940
+commercial	permits any non	13	0.13000000	2.60253139
+commercial	reproduction	13	0.13000000	2.62194948
+commercial	sharing	13	0.13000000	2.23628700
+commercial	sharing distribution	13	0.13000000	2.83614625
+commercial	use	13	0.13000000	1.98769232
+commercial	use sharing	13	0.13000000	2.86907103
+commercial	use sharing distribution	13	0.13000000	3.00799650
+commercial use	distribution	13	0.13000000	2.84088078
+commercial use	international	13	0.13000000	2.09010449
+commercial use	international license	13	0.13000000	2.15624429
+commercial use	license	13	0.13000000	2.15624429
+commercial use	medium	13	0.13000000	2.82741257
+commercial use	non	13	0.13000000	2.94812631
+commercial use	permits	13	0.13000000	2.56685080
+commercial use	permits any	13	0.13000000	2.74403096
+commercial use	permits any non	13	0.13000000	2.78485295
+commercial use	reproduction	13	0.13000000	2.80427104
+commercial use	sharing	13	0.13000000	2.41860856
+commercial use	sharing distribution	13	0.13000000	3.01846780
+commercial use sharing	distribution	13	0.13000000	2.90987365
+commercial use sharing	format	13	0.13000000	3.09559080
+commercial use sharing	international	13	0.13000000	2.15909736
+commercial use sharing	international license	13	0.13000000	2.22523716
+commercial use sharing	license	13	0.13000000	2.22523716
+commercial use sharing	medium	13	0.13000000	2.89640544
+commercial use sharing	non	13	0.13000000	3.01711919
+commercial use sharing	permits	13	0.13000000	2.63584367
+commercial use sharing	permits any	13	0.13000000	2.81302383
+commercial use sharing	permits any non	13	0.13000000	2.85384582
+commercial use sharing	reproduction	13	0.13000000	2.87326391
+committee	ethical	5	0.05000000	6.35310442
+committee	ethics	5	0.05000000	6.26609304
+committee	research	5	0.05000000	3.91207577
+commons	creative	40	0.40000000	1.02059791
+commons	credit	15	0.15000000	1.04438678
+commons	credit line	15	0.15000000	1.50701030
+commons	est	9	0.09000000	1.44985189
+commons	est licenciado	9	0.09000000	1.63217344
+commons	est licenciado com	9	0.09000000	1.85531699
+commons	este trabalho	9	0.09000000	1.20472943
+commons	este trabalho est	9	0.09000000	1.63217344
+commons	included	15	0.15000000	1.16216981
+commons	indicate	15	0.15000000	1.91247541
+commons	indicated	15	0.15000000	1.63217344
+commons	indicated otherwise	15	0.15000000	1.70116631
+commons	intended	15	0.15000000	1.85531699
+commons	intended use	15	0.15000000	1.85531699
+commons	internacional	9	0.09000000	1.50701030
+commons	internacional creative	9	0.09000000	1.85531699
+commons	international	31	0.31000000	1.33645920
+commons	international license	31	0.31000000	1.40259900
+commons	licen	9	0.09000000	0.81386312
+commons	licence	15	0.15000000	0.36993173
+commons	licence unless	15	0.15000000	1.94232837
+commons	licence unless indicated	15	0.15000000	2.03763855
+commons	licenciado	9	0.09000000	1.44985189
+commons	licenciado com	9	0.09000000	1.63217344
+commons	licenciado com uma	9	0.09000000	1.77527429
+commons	licenciados	9	0.09000000	1.50701030
+commons	licenciados com	9	0.09000000	1.70116631
+commons	licenciados com uma	9	0.09000000	1.85531699
+commons	license	31	0.31000000	1.40259900
+commons	licensed	31	0.31000000	1.51846081
+commons	licensed material	13	0.13000000	2.03763855
+commons	licensed under	31	0.31000000	1.74112463
+commons	line	15	0.15000000	1.50701030
+commons	link	15	0.15000000	0.93902626
+commons	modified	13	0.13000000	1.85531699
+commons	noderivatives	13	0.13000000	1.16216981
+commons	noncommercial	25	0.25000000	1.52841421
+commons	noncommercial noderivatives	13	0.13000000	1.24918119
+commons	open access	15	0.15000000	1.78558366
+commons	otherwise	15	0.15000000	1.50701030
+commons	permitted	15	0.15000000	1.34449137
+commons	provide	15	0.15000000	1.74496894
+commons	publicado	9	0.09000000	1.50701030
+commons	publicado com	9	0.09000000	1.56763492
+commons	source	15	0.15000000	1.67299544
+commons	source provide	15	0.15000000	1.77527429
+commons	trabalho	9	0.09000000	1.16216981
+commons	trabalho est	9	0.09000000	1.56763492
+commons	trabalho est licenciado	9	0.09000000	1.77527429
+commons	uma	9	0.09000000	1.18086195
+commons	uma licen	9	0.09000000	1.20472943
+commons	under	31	0.31000000	1.34772239
+commons	unless	15	0.15000000	1.70116631
+commons	unless indicated	15	0.15000000	1.77527429
+commons	unless indicated otherwise	15	0.15000000	1.85531699
+commons	use	15	0.15000000	0.69043158
+commons	work	16	0.16000000	1.91985551
+commons atribui	creative	9	0.09000000	1.00852533
+commons atribui	est	9	0.09000000	2.92943418
+commons atribui	est licenciado	9	0.09000000	3.11175574
+commons atribui	est licenciado com	9	0.09000000	3.33489929
+commons atribui	este trabalho	9	0.09000000	2.68431172
+commons atribui	este trabalho est	9	0.09000000	3.11175574
+commons atribui	internacional	9	0.09000000	2.98659259
+commons atribui	internacional creative	9	0.09000000	3.33489929
+commons atribui	licen	9	0.09000000	2.29344541
+commons atribui	licenciado	9	0.09000000	2.92943418
+commons atribui	licenciado com	9	0.09000000	3.11175574
+commons atribui	licenciado com uma	9	0.09000000	3.25485658
+commons atribui	licenciados	9	0.09000000	2.98659259
+commons atribui	licenciados com	9	0.09000000	3.18074861
+commons atribui	licenciados com uma	9	0.09000000	3.33489929
+commons atribui	publicado	9	0.09000000	2.98659259
+commons atribui	publicado com	9	0.09000000	3.04721722
+commons atribui	trabalho	9	0.09000000	2.64175211
+commons atribui	trabalho est	9	0.09000000	3.04721722
+commons atribui	trabalho est licenciado	9	0.09000000	3.25485658
+commons atribui	uma	9	0.09000000	2.66044424
+commons atribui	uma licen	9	0.09000000	2.68431172
+commons attribution	creative	31	0.31000000	1.74788536
+commons attribution	international	31	0.31000000	2.31863889
+commons attribution	international license	31	0.31000000	2.38477869
+commons attribution	license	31	0.31000000	2.38477869
+commons attribution	licensed	31	0.31000000	2.50064050
+commons attribution	licensed under	31	0.31000000	2.72330432
+commons attribution	noderivatives	13	0.13000000	2.14434950
+commons attribution	noncommercial	25	0.25000000	2.51059390
+commons attribution	noncommercial noderivatives	13	0.13000000	2.23136088
+commons attribution	open access	15	0.15000000	2.76776335
+commons attribution	permits	15	0.15000000	2.06944820
+commons attribution	permits any	13	0.13000000	2.10352751
+commons attribution	permits any non	13	0.13000000	2.14434950
+commons attribution	under	31	0.31000000	2.32990208
+commons attribution	work	16	0.16000000	2.90203521
+commons attribution noncommercial	creative	25	0.25000000	1.68737521
+commons attribution noncommercial	international	25	0.25000000	2.25812874
+commons attribution noncommercial	international license	25	0.25000000	2.32426854
+commons attribution noncommercial	license	25	0.25000000	2.32426854
+commons attribution noncommercial	licensed	25	0.25000000	2.44013035
+commons attribution noncommercial	licensed under	25	0.25000000	2.66279417
+commons attribution noncommercial	noderivatives	13	0.13000000	2.29895074
+commons attribution noncommercial	open access	13	0.13000000	2.77926374
+commons attribution noncommercial	permits	13	0.13000000	2.08094858
+commons attribution noncommercial	permits any	13	0.13000000	2.25812874
+commons attribution noncommercial	permits any non	13	0.13000000	2.29895074
+commons attribution noncommercial	under	25	0.25000000	2.26939193
+commons attribution noncommercial	work	12	0.12000000	2.76895437
+commons licence	creative	15	0.15000000	1.03008951
+commons licence	credit	15	0.15000000	2.03470763
+commons licence	credit line	15	0.15000000	2.49733115
+commons licence	included	15	0.15000000	2.15249066
+commons licence	indicate	15	0.15000000	2.90279626
+commons licence	indicated	15	0.15000000	2.62249429
+commons licence	indicated otherwise	15	0.15000000	2.69148716
+commons licence	intended	15	0.15000000	2.84563784
+commons licence	intended use	15	0.15000000	2.84563784
+commons licence	licensed	13	0.13000000	1.63974381
+commons licence	licensed material	13	0.13000000	3.02795940
+commons licence	line	15	0.15000000	2.49733115
+commons licence	link	15	0.15000000	1.92934711
+commons licence	material	13	0.13000000	1.71134496
+commons licence	modified	13	0.13000000	2.84563784
+commons licence	otherwise	15	0.15000000	2.49733115
+commons licence	permitted	15	0.15000000	2.33481222
+commons licence	provide	15	0.15000000	2.73528979
+commons licence	source	15	0.15000000	2.66331629
+commons licence	source provide	15	0.15000000	2.76559514
+commons licence	unless	15	0.15000000	2.69148716
+commons licence	unless indicated	15	0.15000000	2.76559514
+commons licence	unless indicated otherwise	15	0.15000000	2.84563784
+commons licence	use	15	0.15000000	1.68075243
+commons licence unless	creative	15	0.15000000	2.03017658
+commons licence unless	credit	15	0.15000000	3.03479470
+commons licence unless	credit line	15	0.15000000	3.49741822
+commons licence unless	included	15	0.15000000	3.15257773
+commons licence unless	indicated	15	0.15000000	3.62258136
+commons licence unless	indicated otherwise	15	0.15000000	3.69157423
+commons licence unless	line	15	0.15000000	3.49741822
+commons licence unless	otherwise	15	0.15000000	3.49741822
+community	local	6	0.06000000	8.23187526
+como	comunica	5	0.05000000	5.61116707
+comparative	study	8	0.08000000	4.11465389
+competing	declare	14	0.14000000	5.82426029
+competing	interests	14	0.14000000	5.82426029
+competing interests	declare	14	0.14000000	6.11194236
+comunica	crise	9	0.09000000	5.94763931
+comunica	dos	5	0.05000000	6.64078649
+comunica	mestre	5	0.05000000	6.64078649
+comunica	ncia	5	0.05000000	5.85232913
+comunica	ncias	6	0.06000000	6.64078649
+comunica	para	6	0.06000000	4.40719427
+comunica	pela	7	0.07000000	4.82549652
+comunica	pela universidade	5	0.05000000	5.25449213
+comunica	que	5	0.05000000	5.94763931
+comunica	rio	7	0.07000000	4.59771259
+comunica	risco	9	0.09000000	5.54217420
+comunica	social	5	0.05000000	2.98236624
+comunica	universidade	6	0.06000000	4.79495980
+comunica	vol	9	0.09000000	5.94763931
+comunicando	concedem	9	0.09000000	3.46273266
+comunicando	concedem revista	9	0.09000000	3.54974404
+comunicando	direito	9	0.09000000	3.05726755
+comunicando	direitos	9	0.09000000	3.23958911
+comunicando	doi	9	0.09000000	2.16344968
+comunicando	doi org	9	0.09000000	2.41152261
+comunicando	https	9	0.09000000	1.97525315
+comunicando	https doi	9	0.09000000	2.40507098
+comunicando	https doi org	9	0.09000000	2.54274507
+comunicando	mas	9	0.09000000	3.30858198
+comunicando	mas concedem	9	0.09000000	3.54974404
+comunicando	mas concedem revista	9	0.09000000	3.64505422
+comunicando	org	9	0.09000000	1.78183578
+comunicando	primeira	9	0.09000000	3.00320033
+comunicando	primeira publica	9	0.09000000	2.90311687
+comunicando	publica	9	0.09000000	2.65180244
+comunicando	revista	9	0.09000000	2.95190704
+comunicando	todos	9	0.09000000	2.95190704
+comunicando	v15i2	9	0.09000000	4.00172916
+comunicando v15i2	doi	9	0.09000000	3.46273266
+comunicando v15i2	doi org	9	0.09000000	3.71080559
+comunicando v15i2	https	9	0.09000000	3.27453614
+comunicando v15i2	https doi	9	0.09000000	3.70435396
+comunicando v15i2	https doi org	9	0.09000000	3.84202805
+comunicando v15i2	org	9	0.09000000	3.08111877
+concedem	direito	9	0.09000000	3.66340336
+concedem	direitos	9	0.09000000	3.84572491
+concedem	mant	9	0.09000000	3.98882576
+concedem	mas	9	0.09000000	3.91471778
+concedem	primeira	9	0.09000000	3.60933613
+concedem	primeira publica	9	0.09000000	3.50925268
+concedem	publica	9	0.09000000	3.25793825
+concedem	revista	9	0.09000000	3.55804284
+concedem	revista comunicando	9	0.09000000	3.60933613
+concedem revista	direito	9	0.09000000	3.75041473
+concedem revista	direitos	9	0.09000000	3.93273629
+concedem revista	mant	9	0.09000000	4.07583713
+concedem revista	mas	9	0.09000000	4.00172916
+concedem revista	primeira	9	0.09000000	3.69634751
+concedem revista	primeira publica	9	0.09000000	3.59626405
+concedem revista	publica	9	0.09000000	3.34494962
+concedem revista	todos	9	0.09000000	3.64505422
+concedem revista comunicando	direito	9	0.09000000	3.84572491
+concedem revista comunicando	direitos	9	0.09000000	4.02804647
+concedem revista comunicando	mant	9	0.09000000	4.17114731
+concedem revista comunicando	mas	9	0.09000000	4.09703934
+concedem revista comunicando	primeira	9	0.09000000	3.79165769
+concedem revista comunicando	primeira publica	9	0.09000000	3.69157423
+concedem revista comunicando	publica	9	0.09000000	3.44025980
+concedem revista comunicando	todos	9	0.09000000	3.74036440
+conceptual	framework	9	0.09000000	5.11927865
+conceptual	model	5	0.05000000	6.00372878
+conceptual	research	5	0.05000000	3.72975422
+conceptual	theoretical	5	0.05000000	6.14092990
+conceptualization	methodology	5	0.05000000	7.62498843
+conditions	framework	5	0.05000000	3.99597375
+conditions	governance	6	0.06000000	4.33048712
+conditions	health	6	0.06000000	6.91619847
+conditions	institutional	6	0.06000000	3.88474811
+conditions	performance	6	0.06000000	7.52233427
+conditions	under	12	0.12000000	3.58075247
+conducted	guidelines	5	0.05000000	6.22527105
+conducted	participants	5	0.05000000	4.34835377
+conducted	research	6	0.06000000	3.17810660
+conducted	review	5	0.05000000	4.16263662
+conducted	study	10	0.10000000	3.19836316
+conducted	using	5	0.05000000	3.03342389
+conference	international	5	0.05000000	4.79815469
+consent	data	6	0.06000000	2.78763459
+consent	ethics	5	0.05000000	4.90511649
+consent	informed	9	0.09000000	5.33875247
+consent	obtained	8	0.08000000	5.06681876
+consent	participants	7	0.07000000	4.24014018
+consent	participate	14	0.14000000	6.57381586
+consent	publication	12	0.12000000	6.87919751
+cont	nua	9	0.09000000	5.14686147
+cont	peridiocidade	9	0.09000000	5.30101215
+cont	peridiocidade semestral	9	0.09000000	5.70647725
+cont	peridiocidade semestral publica	9	0.09000000	5.99415933
+cont	publica	9	0.09000000	3.79693475
+cont	semestral	9	0.09000000	5.48333370
+cont	semestral publica	9	0.09000000	5.70647725
+cont nua	peridiocidade	9	0.09000000	5.45516282
+cont nua	peridiocidade semestral	9	0.09000000	5.86062793
+cont nua	peridiocidade semestral publica	9	0.09000000	6.14831001
+cont nua	publica	9	0.09000000	3.95108543
+cont nua	semestral	9	0.09000000	5.63748438
+cont nua	semestral publica	9	0.09000000	5.86062793
+content	following link	15	0.15000000	3.96004174
+content	initiative	15	0.15000000	3.00453030
+content	link	15	0.15000000	2.16828227
+content	main	16	0.16000000	4.87633247
+content	nature	15	0.15000000	2.67910789
+content	nature sharedit	15	0.15000000	3.49003811
+content	others	14	0.14000000	4.18318529
+content	provided	15	0.15000000	2.83945054
+content	read	15	0.15000000	3.72365296
+content	sharedit	15	0.15000000	3.26689456
+content	sharing	15	0.15000000	2.16828227
+content	sharing initiative	15	0.15000000	3.26689456
+content	similar	14	0.14000000	4.47086736
+content	skip	16	0.16000000	4.47086736
+content	springer	15	0.15000000	2.47843720
+content	springer nature	15	0.15000000	2.73626631
+content	springer nature sharedit	15	0.15000000	3.62356950
+content	viewed	14	0.14000000	4.18318529
+content sharing	initiative	15	0.15000000	3.88346524
+content sharing	nature	15	0.15000000	3.55804284
+content sharing	nature sharedit	15	0.15000000	4.36897306
+content sharing	provided	15	0.15000000	3.71838549
+content sharing	sharedit	15	0.15000000	4.14582950
+content sharing	springer	15	0.15000000	3.35737214
+content sharing	springer nature	15	0.15000000	3.61520125
+content sharing	springer nature sharedit	15	0.15000000	4.50250445
+content sharing initiative	nature	15	0.15000000	3.69157423
+content sharing initiative	nature sharedit	15	0.15000000	4.50250445
+content sharing initiative	provided	15	0.15000000	3.85191688
+content sharing initiative	sharedit	15	0.15000000	4.27936090
+content sharing initiative	springer	15	0.15000000	3.49090354
+content sharing initiative	springer nature	15	0.15000000	3.74873265
+content sharing initiative	springer nature sharedit	15	0.15000000	4.63603584
+context	evidence	5	0.05000000	3.82737577
+context	findings	6	0.06000000	3.77570376
+context	institutional	7	0.07000000	3.43498275
+context	provide	5	0.05000000	3.22455123
+context	rather	7	0.07000000	4.22959939
+context	relevant	5	0.05000000	6.91841823
+context	research	5	0.05000000	2.59031993
+context	sensitive	8	0.08000000	6.91841823
+context	social	5	0.05000000	3.25999798
+context	specific	8	0.08000000	6.05342079
+context	study	7	0.07000000	2.43622310
+context	within	7	0.07000000	4.54684026
+contribui	para	5	0.05000000	7.21055465
+contributes	study	6	0.06000000	4.80780107
+copy	copyright	15	0.15000000	2.15180970
+copy	copyright holder	15	0.15000000	2.56170940
+copy	creativecommons	15	0.15000000	2.87186433
+copy	creativecommons org	15	0.15000000	3.07253502
+copy	creativecommons org licenses	15	0.15000000	3.19031806
+copy	directly	15	0.15000000	2.78485295
+copy	holder	15	0.15000000	2.49717088
+copy	http	15	0.15000000	2.87186433
+copy	http creativecommons	15	0.15000000	3.19031806
+copy	http creativecommons org	15	0.15000000	3.47800013
+copy	licence	15	0.15000000	1.29946769
+copy	licence visit	15	0.15000000	2.63070227
+copy	licence visit http	15	0.15000000	2.87186433
+copy	licenses	15	0.15000000	2.70481024
+copy	link	15	0.15000000	1.86856222
+copy	obtain permission directly	15	0.15000000	2.96717451
+copy	org	15	0.15000000	1.61478170
+copy	org licenses	15	0.15000000	2.96717451
+copy	permission directly	15	0.15000000	2.96717451
+copy	shareable	15	0.15000000	3.07253502
+copy	shareable link	15	0.15000000	3.19031806
+copy	view	15	0.15000000	1.88198524
+copy	visit	15	0.15000000	2.63070227
+copy	visit http	15	0.15000000	2.87186433
+copy	visit http creativecommons	15	0.15000000	3.19031806
+copy shareable	link	15	0.15000000	4.43351158
+copyright	designed	12	0.12000000	2.57669289
+copyright	directly	15	0.15000000	2.92499958
+copyright	farabi	12	0.12000000	2.26360110
+copyright	farabi kazakh	12	0.12000000	2.84495688
+copyright	farabi kazakh national	12	0.12000000	3.10732114
+copyright	holder	15	0.15000000	2.63731751
+copyright	journalism	12	0.12000000	2.20108074
+copyright	journalism designed	12	0.12000000	2.63731751
+copyright	kazakh	12	0.12000000	2.77084890
+copyright	kazakh national	12	0.12000000	3.01201096
+copyright	kazakh national university	12	0.12000000	3.33046469
+copyright	licence	15	0.15000000	1.43961432
+copyright	licence visit	15	0.15000000	2.77084890
+copyright	licence visit http	15	0.15000000	3.01201096
+copyright	national	12	0.12000000	2.83221785
+copyright	national university	12	0.12000000	3.10732114
+copyright	national university www	12	0.12000000	3.33046469
+copyright	need	15	0.15000000	2.67553872
+copyright	obtain	15	0.15000000	2.92499958
+copyright	obtain permission	15	0.15000000	3.10732114
+copyright	obtain permission directly	15	0.15000000	3.10732114
+copyright	permission	15	0.15000000	2.31282147
+copyright	permission directly	15	0.15000000	3.10732114
+copyright	view	15	0.15000000	2.02213187
+copyright holder	directly	15	0.15000000	3.33489929
+copyright holder	licence	15	0.15000000	1.84951402
+copyright holder	licence visit	15	0.15000000	3.18074861
+copyright holder	licence visit http	15	0.15000000	3.42191067
+copyright holder	need	15	0.15000000	3.08543843
+copyright holder	obtain	15	0.15000000	3.33489929
+copyright holder	obtain permission	15	0.15000000	3.51722085
+copyright holder	obtain permission directly	15	0.15000000	3.51722085
+copyright holder	permission	15	0.15000000	2.72272117
+copyright holder	permission directly	15	0.15000000	3.51722085
+copyright holder	view	15	0.15000000	2.43203158
+copyright holder	visit	15	0.15000000	3.18074861
+copyright holder	visit http	15	0.15000000	3.42191067
+copyright holder	visit http creativecommons	15	0.15000000	3.74036440
+corresponding	reasonable	5	0.05000000	6.04294949
+corresponding	reasonable request	5	0.05000000	6.26609304
+corresponding	request	6	0.06000000	6.04294949
+corresponding author	reasonable	5	0.05000000	6.53542597
+corresponding author	reasonable request	5	0.05000000	6.75856953
+corresponding author	request	6	0.06000000	6.53542597
+countries	developed	5	0.05000000	6.80986282
+countries	developing	7	0.07000000	8.14486389
+countries	other	5	0.05000000	4.69170677
+covid	pandemic	6	0.06000000	9.44414687
+creative	credit	15	0.15000000	0.93156429
+creative	credit line	15	0.15000000	1.39418781
+creative	encontra	9	0.09000000	1.66245180
+creative	est	9	0.09000000	1.33702940
+creative	est licenciado	9	0.09000000	1.51935096
+creative	est licenciado com	9	0.09000000	1.74249451
+creative	este	9	0.09000000	1.11141976
+creative	este trabalho	9	0.09000000	1.09190694
+creative	este trabalho encontra	9	0.09000000	1.92481607
+creative	este trabalho est	9	0.09000000	1.51935096
+creative	included	15	0.15000000	1.04934733
+creative	indicate	15	0.15000000	1.79965292
+creative	indicated	15	0.15000000	1.51935096
+creative	indicated otherwise	15	0.15000000	1.58834383
+creative	intended	15	0.15000000	1.74249451
+creative	intended use	15	0.15000000	1.74249451
+creative	internacional	9	0.09000000	1.39418781
+creative	international	31	0.31000000	1.22363671
+creative	international license	31	0.31000000	1.28977652
+creative	licen	9	0.09000000	0.70104063
+creative	licence	15	0.15000000	0.25710925
+creative	licence unless	15	0.15000000	1.82950589
+creative	licence unless indicated	15	0.15000000	1.92481607
+creative	licenciado	9	0.09000000	1.33702940
+creative	licenciado com	9	0.09000000	1.51935096
+creative	licenciado com uma	9	0.09000000	1.66245180
+creative	licenciados	9	0.09000000	1.39418781
+creative	licenciados com	9	0.09000000	1.58834383
+creative	licenciados com uma	9	0.09000000	1.74249451
+creative	license	31	0.31000000	1.28977652
+creative	licensed	31	0.31000000	1.40563832
+creative	licensed under	31	0.31000000	1.62830214
+creative	link	15	0.15000000	0.82620378
+creative	material	15	0.15000000	0.75130247
+creative	modified	13	0.13000000	1.74249451
+creative	noderivatives	13	0.13000000	1.04934733
+creative	noncommercial	25	0.25000000	1.41559172
+creative	noncommercial noderivatives	13	0.13000000	1.13635871
+creative	open	15	0.15000000	1.77639606
+creative	open access	15	0.15000000	1.67276117
+creative	otherwise	15	0.15000000	1.39418781
+creative	provide	15	0.15000000	1.63214645
+creative	publicado	9	0.09000000	1.39418781
+creative	publicado com	9	0.09000000	1.45481244
+creative	source	15	0.15000000	1.56017295
+creative	source provide	15	0.15000000	1.66245180
+creative	trabalho	9	0.09000000	1.04934733
+creative	trabalho encontra	9	0.09000000	1.82950589
+creative	trabalho est	9	0.09000000	1.45481244
+creative	trabalho est licenciado	9	0.09000000	1.66245180
+creative	trabalhos	9	0.09000000	1.39418781
+creative	uma	9	0.09000000	1.06803946
+creative	uma licen	9	0.09000000	1.09190694
+creative	under	31	0.31000000	1.23489991
+creative	unless	15	0.15000000	1.58834383
+creative	unless indicated	15	0.15000000	1.66245180
+creative	unless indicated otherwise	15	0.15000000	1.74249451
+creative	use	15	0.15000000	0.57760909
+creative	work	16	0.16000000	1.80703303
+creative commons	credit	15	0.15000000	1.01841129
+creative commons	credit line	15	0.15000000	1.48103481
+creative commons	encontra	9	0.09000000	1.74929880
+creative commons	est	9	0.09000000	1.42387640
+creative commons	est licenciado	9	0.09000000	1.60619796
+creative commons	est licenciado com	9	0.09000000	1.82934151
+creative commons	este	9	0.09000000	1.19826675
+creative commons	este trabalho	9	0.09000000	1.17875394
+creative commons	este trabalho encontra	9	0.09000000	2.01166306
+creative commons	este trabalho est	9	0.09000000	1.60619796
+creative commons	included	15	0.15000000	1.13619433
+creative commons	indicate	15	0.15000000	1.88649992
+creative commons	indicated	15	0.15000000	1.60619796
+creative commons	indicated otherwise	15	0.15000000	1.67519083
+creative commons	intended	15	0.15000000	1.82934151
+creative commons	intended use	15	0.15000000	1.82934151
+creative commons	internacional	9	0.09000000	1.48103481
+creative commons	international	31	0.31000000	1.31048371
+creative commons	international license	31	0.31000000	1.37662351
+creative commons	licen	9	0.09000000	0.78788763
+creative commons	licence	15	0.15000000	0.34395624
+creative commons	licence unless	15	0.15000000	1.91635288
+creative commons	licence unless indicated	15	0.15000000	2.01166306
+creative commons	licenciado	9	0.09000000	1.42387640
+creative commons	licenciado com	9	0.09000000	1.60619796
+creative commons	licenciado com uma	9	0.09000000	1.74929880
+creative commons	licenciados	9	0.09000000	1.48103481
+creative commons	licenciados com	9	0.09000000	1.67519083
+creative commons	licenciados com uma	9	0.09000000	1.82934151
+creative commons	license	31	0.31000000	1.37662351
+creative commons	licensed	31	0.31000000	1.49248532
+creative commons	licensed material	13	0.13000000	2.01166306
+creative commons	licensed under	31	0.31000000	1.71514914
+creative commons	line	15	0.15000000	1.48103481
+creative commons	link	15	0.15000000	0.91305077
+creative commons	material	15	0.15000000	0.83814947
+creative commons	modified	13	0.13000000	1.82934151
+creative commons	noderivatives	13	0.13000000	1.13619433
+creative commons	noncommercial	25	0.25000000	1.50243872
+creative commons	noncommercial noderivatives	13	0.13000000	1.22320570
+creative commons	open	15	0.15000000	1.86324306
+creative commons	open access	15	0.15000000	1.75960817
+creative commons	otherwise	15	0.15000000	1.48103481
+creative commons	permitted	15	0.15000000	1.31851588
+creative commons	provide	15	0.15000000	1.71899345
+creative commons	publicado	9	0.09000000	1.48103481
+creative commons	publicado com	9	0.09000000	1.54165943
+creative commons	source	15	0.15000000	1.64701995
+creative commons	source provide	15	0.15000000	1.74929880
+creative commons	trabalho	9	0.09000000	1.13619433
+creative commons	trabalho encontra	9	0.09000000	1.91635288
+creative commons	trabalho est	9	0.09000000	1.54165943
+creative commons	trabalho est licenciado	9	0.09000000	1.74929880
+creative commons	trabalhos	9	0.09000000	1.48103481
+creative commons	uma	9	0.09000000	1.15488646
+creative commons	uma licen	9	0.09000000	1.17875394
+creative commons	under	31	0.31000000	1.32174690
+creative commons	unless	15	0.15000000	1.67519083
+creative commons	unless indicated	15	0.15000000	1.74929880
+creative commons	unless indicated otherwise	15	0.15000000	1.82934151
+creative commons	use	15	0.15000000	0.66445609
+creative commons	work	16	0.16000000	1.89388003
+creative commons atribui	encontra	9	0.09000000	3.14152790
+creative commons atribui	est	9	0.09000000	2.81610550
+creative commons atribui	est licenciado	9	0.09000000	2.99842705
+creative commons atribui	est licenciado com	9	0.09000000	3.22157060
+creative commons atribui	este	9	0.09000000	2.59049585
+creative commons atribui	este trabalho	9	0.09000000	2.57098304
+creative commons atribui	este trabalho encontra	9	0.09000000	3.40389216
+creative commons atribui	este trabalho est	9	0.09000000	2.99842705
+creative commons atribui	internacional	9	0.09000000	2.87326391
+creative commons atribui	licen	9	0.09000000	2.18011673
+creative commons atribui	licenciado	9	0.09000000	2.81610550
+creative commons atribui	licenciado com	9	0.09000000	2.99842705
+creative commons atribui	licenciado com uma	9	0.09000000	3.14152790
+creative commons atribui	licenciados	9	0.09000000	2.87326391
+creative commons atribui	licenciados com	9	0.09000000	3.06741992
+creative commons atribui	licenciados com uma	9	0.09000000	3.22157060
+creative commons atribui	publicado	9	0.09000000	2.87326391
+creative commons atribui	publicado com	9	0.09000000	2.93388853
+creative commons atribui	trabalho	9	0.09000000	2.52842342
+creative commons atribui	trabalho encontra	9	0.09000000	3.30858198
+creative commons atribui	trabalho est	9	0.09000000	2.93388853
+creative commons atribui	trabalho est licenciado	9	0.09000000	3.14152790
+creative commons atribui	trabalhos	9	0.09000000	2.87326391
+creative commons atribui	uma	9	0.09000000	2.54711556
+creative commons atribui	uma licen	9	0.09000000	2.57098304
+creative commons attribution	international	31	0.31000000	2.36284498
+creative commons attribution	international license	31	0.31000000	2.42898478
+creative commons attribution	license	31	0.31000000	2.42898478
+creative commons attribution	licensed	31	0.31000000	2.54484659
+creative commons attribution	licensed under	31	0.31000000	2.76751041
+creative commons attribution	noderivatives	13	0.13000000	2.18855560
+creative commons attribution	noncommercial	25	0.25000000	2.55479999
+creative commons attribution	noncommercial noderivatives	13	0.13000000	2.27556697
+creative commons attribution	open	15	0.15000000	2.91560433
+creative commons attribution	open access	15	0.15000000	2.81196944
+creative commons attribution	permits	15	0.15000000	2.11365429
+creative commons attribution	permits any	13	0.13000000	2.14773360
+creative commons attribution	permits any non	13	0.13000000	2.18855560
+creative commons attribution	under	31	0.31000000	2.37410817
+creative commons attribution	work	16	0.16000000	2.94624130
+creative commons licence	credit	15	0.15000000	2.07077256
+creative commons licence	credit line	15	0.15000000	2.53339608
+creative commons licence	included	15	0.15000000	2.18855560
+creative commons licence	indicate	15	0.15000000	2.93886119
+creative commons licence	indicated	15	0.15000000	2.65855923
+creative commons licence	indicated otherwise	15	0.15000000	2.72755210
+creative commons licence	intended	15	0.15000000	2.88170278
+creative commons licence	intended use	15	0.15000000	2.88170278
+creative commons licence	licensed	13	0.13000000	1.67580874
+creative commons licence	licensed material	13	0.13000000	3.06402433
+creative commons licence	line	15	0.15000000	2.53339608
+creative commons licence	link	15	0.15000000	1.96541205
+creative commons licence	material	15	0.15000000	1.89051074
+creative commons licence	modified	13	0.13000000	2.88170278
+creative commons licence	otherwise	15	0.15000000	2.53339608
+creative commons licence	permitted	15	0.15000000	2.37087715
+creative commons licence	provide	15	0.15000000	2.77135472
+creative commons licence	source	15	0.15000000	2.69938122
+creative commons licence	source provide	15	0.15000000	2.80166007
+creative commons licence	unless	15	0.15000000	2.72755210
+creative commons licence	unless indicated	15	0.15000000	2.80166007
+creative commons licence	unless indicated otherwise	15	0.15000000	2.88170278
+creative commons licence	use	15	0.15000000	1.71681736
+creativecommons	http	15	0.15000000	3.73206559
+creativecommons	licence	15	0.15000000	2.15966895
+creativecommons	licence visit	15	0.15000000	3.49090354
+creativecommons	licence visit http	15	0.15000000	3.73206559
+creativecommons	licenses	15	0.15000000	3.56501151
+creativecommons	org	15	0.15000000	2.47498296
+creativecommons	org licenses	15	0.15000000	3.82737577
+creativecommons	view	15	0.15000000	2.74218651
+creativecommons	visit	15	0.15000000	3.49090354
+creativecommons	visit http	15	0.15000000	3.73206559
+creativecommons org	http	15	0.15000000	3.93273629
+creativecommons org	licence	15	0.15000000	2.36033965
+creativecommons org	licence visit	15	0.15000000	3.69157423
+creativecommons org	licence visit http	15	0.15000000	3.93273629
+creativecommons org	licenses	15	0.15000000	3.76568220
+creativecommons org	view	15	0.15000000	2.94285720
+creativecommons org	visit	15	0.15000000	3.69157423
+creativecommons org	visit http	15	0.15000000	3.93273629
+creativecommons org licenses	http	15	0.15000000	4.05051933
+creativecommons org licenses	licence	15	0.15000000	2.47812268
+creativecommons org licenses	licence visit	15	0.15000000	3.80935727
+creativecommons org licenses	licence visit http	15	0.15000000	4.05051933
+creativecommons org licenses	view	15	0.15000000	3.06064024
+creativecommons org licenses	visit	15	0.15000000	3.80935727
+creativecommons org licenses	visit http	15	0.15000000	4.05051933
+credit	format	15	0.15000000	2.43881126
+credit	give	15	0.15000000	2.83412400
+credit	give appropriate	15	0.15000000	3.03479470
+credit	indicated	15	0.15000000	2.52396907
+credit	indicated otherwise	15	0.15000000	2.59296194
+credit	licence	15	0.15000000	1.26172736
+credit	licence unless	15	0.15000000	2.83412400
+credit	licence unless indicated	15	0.15000000	2.92943418
+credit	line	15	0.15000000	2.39880593
+credit	long	15	0.15000000	2.61219331
+credit	material	15	0.15000000	1.75592058
+credit	original	15	0.15000000	2.74711262
+credit	original author	15	0.15000000	2.83412400
+credit	otherwise	15	0.15000000	2.39880593
+credit	source	15	0.15000000	2.56479107
+credit	source provide	15	0.15000000	2.66706992
+credit	unless	15	0.15000000	2.59296194
+credit	unless indicated	15	0.15000000	2.66706992
+credit	unless indicated otherwise	15	0.15000000	2.74711262
+credit line	included	15	0.15000000	2.51658897
+credit line	indicated	15	0.15000000	2.98659259
+credit line	indicated otherwise	15	0.15000000	3.05558547
+credit line	licence	15	0.15000000	1.72435088
+credit line	licence unless	15	0.15000000	3.29674752
+credit line	licence unless indicated	15	0.15000000	3.39205770
+credit line	material	15	0.15000000	2.21854411
+credit line	otherwise	15	0.15000000	2.86142945
+credit line	unless	15	0.15000000	3.05558547
+credit line	unless indicated	15	0.15000000	3.12969344
+credit line	unless indicated otherwise	15	0.15000000	3.20973615
+crise	risco	9	0.09000000	7.24692229
+cross	data	5	0.05000000	4.18943314
+cross	sectional	5	0.05000000	8.46331762
+cross	study	6	0.06000000	3.82697181
+cultural	social	6	0.06000000	5.96804818
+current	datasets	7	0.07000000	5.61809682
+current	during	7	0.07000000	5.49795251
+current	generated	6	0.06000000	5.52990411
+current	study	9	0.09000000	3.29145358
+current study	datasets	7	0.07000000	5.86593299
+current study	during	7	0.07000000	5.74578867
+current study	generated	6	0.06000000	5.77774027
+currently	link	15	0.15000000	3.33489929
+currently	shareable	15	0.15000000	4.53887209
+currently	shareable link	15	0.15000000	4.65665513
+currently	sorry	15	0.15000000	4.94433720
+currently available	link	15	0.15000000	3.51722085
+currently available	shareable	15	0.15000000	4.72119365
+currently available	shareable link	15	0.15000000	4.83897669
+currently available	sorry	15	0.15000000	5.12665876
+data	design	6	0.06000000	3.50675726
+data	each	7	0.07000000	3.80198654
+data	evidence	6	0.06000000	2.44386306
+data	findings	6	0.06000000	2.20986949
+data	formal	7	0.07000000	3.71497516
+data	formal analysis	5	0.05000000	4.65943677
+data	framework	6	0.06000000	2.00854498
+data	https	5	0.05000000	0.79241113
+data	include	5	0.05000000	5.35258395
+data	individual	5	0.05000000	4.65943677
+data	information	6	0.06000000	2.57999523
+data	interpretation	5	0.05000000	5.35258395
+data	investigation	5	0.05000000	4.65943677
+data	methodology	6	0.06000000	3.53342551
+data	obtained	8	0.08000000	3.54020520
+data	open	5	0.05000000	1.80296657
+data	participant	5	0.05000000	5.35258395
+data	participants	6	0.06000000	2.55937594
+data	potential	5	0.05000000	4.47711521
+data	primary	7	0.07000000	5.35258395
+data	provide	5	0.05000000	1.65871696
+data	research	10	0.10000000	1.71763284
+data	review	5	0.05000000	2.19133724
+data	risk	5	0.05000000	5.35258395
+data	semi	5	0.05000000	3.66618500
+data	semi structured	5	0.05000000	4.39707251
+data	source	6	0.06000000	1.76906501
+data	sources	6	0.06000000	5.35258395
+data	structured	6	0.06000000	3.61798290
+data	studies	6	0.06000000	2.66700661
+data	study	10	0.10000000	1.22706377
+data	support	8	0.08000000	2.84705802
+data	survey	7	0.07000000	4.81358745
+data	table	5	0.05000000	2.64453375
+data	through	8	0.08000000	1.89469123
+data	time	6	0.06000000	4.43629322
+data	use	9	0.09000000	1.19196626
+data	used	7	0.07000000	3.63493246
+data	using	18	0.18000000	2.34305836
+data	without	5	0.05000000	5.35258395
+datasets	during	7	0.07000000	5.36137697
+datasets	generated	7	0.07000000	5.54747925
+datasets	study	7	0.07000000	2.90356362
+december	published	15	0.15000000	4.59603051
+december	record	15	0.15000000	6.61093353
+december	version	15	0.15000000	6.61093353
+decision	making	12	0.12000000	8.10041212
+decision	process	5	0.05000000	7.00179984
+decision	support	6	0.06000000	5.30720412
+declarations	ethics	14	0.14000000	7.65238740
+declare	interests	14	0.14000000	5.82426029
+department	university	5	0.05000000	6.02097058
+depth	interviews	5	0.05000000	7.49823672
+derived	licence	13	0.13000000	2.07265758
+derived	material	13	0.13000000	2.56685080
+derived	parts	13	0.13000000	3.24161135
+derived	permission	13	0.13000000	2.94586472
+derived	permission under	13	0.13000000	3.62110098
+derived	share	13	0.13000000	3.29996124
+derived	share adapted	13	0.13000000	3.98882576
+derived	share adapted material	13	0.13000000	4.24014018
+derived	under	13	0.13000000	2.32451123
+design	qualitative	7	0.07000000	6.77164161
+design	research	6	0.06000000	3.45254345
+design	study	9	0.09000000	3.36743949
+design	using	5	0.05000000	3.30786074
+designed	farabi	12	0.12000000	2.77148121
+designed	farabi kazakh	12	0.12000000	3.35283699
+designed	farabi kazakh national	12	0.12000000	3.61520125
+designed	journalism	12	0.12000000	2.70896086
+designed	kazakh	12	0.12000000	3.27872902
+designed	kazakh national	12	0.12000000	3.51989107
+designed	kazakh national university	12	0.12000000	3.83834481
+designed	kaznu	12	0.12000000	3.27872902
+designed	national	12	0.12000000	3.34009796
+designed	national university	12	0.12000000	3.61520125
+designed	national university www	12	0.12000000	3.83834481
+designed	university	12	0.12000000	3.18775724
+designed	university www	12	0.12000000	3.61520125
+designed	university www kaznu	12	0.12000000	3.72056177
+designed	www	12	0.12000000	3.25519852
+designed	www kaznu	12	0.12000000	3.43287970
+dev	doi	6	0.06000000	3.49090354
+dev	doi org	6	0.06000000	3.73897647
+dev	https	6	0.06000000	3.30270702
+dev	https doi	6	0.06000000	3.73252484
+dev	https doi org	6	0.06000000	3.87019893
+dev	org	5	0.05000000	2.92696809
+developed	framework	6	0.06000000	4.94742839
+developed	study	8	0.08000000	3.94280363
+development	economic	9	0.09000000	4.17361950
+development	governance	5	0.05000000	3.21734673
+development	https	5	0.05000000	2.03134262
+development	https doi	5	0.05000000	2.46116044
+development	https doi org	5	0.05000000	2.59883453
+development	human	5	0.05000000	5.15643092
+development	impact	5	0.05000000	5.89836826
+development	international	5	0.05000000	1.76320170
+development	research	5	0.05000000	2.26341715
+development	resource	6	0.06000000	5.49290315
+development	rev	5	0.05000000	4.09007949
+development	social	5	0.05000000	2.93309519
+development	support	8	0.08000000	4.08598950
+development	sustainable	9	0.09000000	6.59151544
+development	through	5	0.05000000	2.66361909
+development	world	6	0.06000000	5.55006157
+develops	framework	7	0.07000000	5.21280471
+develops	governance	5	0.05000000	5.02852429
+develops	study	5	0.05000000	3.58402564
+different	through	5	0.05000000	4.91011471
+digital	education	5	0.05000000	4.52806649
+digital	financial	5	0.05000000	4.61903827
+digital	into	6	0.06000000	4.62700643
+digital	media	6	0.06000000	4.75483981
+digital	more	5	0.05000000	4.95551050
+digital	research	8	0.08000000	2.88917531
+digital	social	7	0.07000000	3.42532196
+digital	study	6	0.06000000	2.11092417
+digital	systems	7	0.07000000	5.80280836
+digital	technology	7	0.07000000	4.82197911
+digital	through	6	0.06000000	3.00169517
+digital	use	9	0.09000000	2.58665228
+digital	while	5	0.05000000	3.92589108
+dimensions	institutional	5	0.05000000	4.64340990
+dimensions	study	5	0.05000000	3.64465026
+directly	holder	15	0.15000000	3.27036077
+directly	need	15	0.15000000	3.30858198
+directly	obtain	15	0.15000000	3.55804284
+directly	obtain permission	15	0.15000000	3.74036440
+directly	permission	15	0.15000000	2.94586472
+directly	permitted	15	0.15000000	3.04721722
+directly	permitted use	15	0.15000000	3.55804284
+directly	use	15	0.15000000	2.39315742
+directly	view	15	0.15000000	2.65517513
+direito	direitos	9	0.09000000	3.44025980
+direito	mas	9	0.09000000	3.50925268
+direito	mas concedem	9	0.09000000	3.75041473
+direito	mas concedem revista	9	0.09000000	3.84572491
+direito	primeira	9	0.09000000	3.20387103
+direito	primeira publica	9	0.09000000	3.10378757
+direito	publica	9	0.09000000	2.85247314
+direito	revista	9	0.09000000	3.15257773
+direito	revista comunicando	9	0.09000000	3.20387103
+direito	todos	9	0.09000000	3.15257773
+direito	trabalhos	9	0.09000000	3.31509666
+direitos	mant	9	0.09000000	3.76568220
+direitos	mas	9	0.09000000	3.69157423
+direitos	mas concedem	9	0.09000000	3.93273629
+direitos	mas concedem revista	9	0.09000000	4.02804647
+direitos	revista	9	0.09000000	3.33489929
+direitos	revista comunicando	9	0.09000000	3.38619258
+discov	doi	15	0.15000000	3.05726755
+discov	doi org	15	0.15000000	3.30534049
+discov	glob	15	0.15000000	4.25119002
+discov	glob soc	15	0.15000000	4.38472141
+discov	https	15	0.15000000	2.86907103
+discov	https doi	15	0.15000000	3.29888885
+discov	https doi org	15	0.15000000	3.43656294
+discov	org	15	0.15000000	2.67565366
+discov	soc	15	0.15000000	4.13340698
+discov glob	doi	15	0.15000000	3.30858198
+discov glob	doi org	15	0.15000000	3.55665491
+discov glob	https	15	0.15000000	3.12038546
+discov glob	https doi	15	0.15000000	3.55020328
+discov glob	https doi org	15	0.15000000	3.68787737
+discov glob	org	15	0.15000000	2.92696809
+discov glob	soc	15	0.15000000	4.38472141
+discov glob soc	doi	15	0.15000000	3.46273266
+discov glob soc	doi org	15	0.15000000	3.71080559
+discov glob soc	https	15	0.15000000	3.27453614
+discov glob soc	https doi	15	0.15000000	3.70435396
+discov glob soc	https doi org	15	0.15000000	3.84202805
+discov glob soc	org	15	0.15000000	3.08111877
+discover	global	15	0.15000000	5.26975960
+discover	global society	15	0.15000000	5.96290678
+discover	latest	15	0.15000000	3.32384945
+discover	latest articles	15	0.15000000	3.25485658
+discover	latest articles books	15	0.15000000	3.19031806
+discover	news	15	0.15000000	2.86883861
+discover	related	15	0.15000000	2.90263599
+discover	related subjects	15	0.15000000	3.07253502
+discover	related subjects suggested	15	0.15000000	3.32384945
+discover	society	15	0.15000000	4.86429449
+discover global	society	15	0.15000000	7.42924385
+disparities	economic	5	0.05000000	6.62078582
+distinct	findings	5	0.05000000	6.30143241
+distribution	format	15	0.15000000	2.75572297
+distribution	international license	15	0.15000000	1.88536934
+distribution	license	15	0.15000000	1.88536934
+distribution	medium	15	0.15000000	2.55653761
+distribution	non	13	0.13000000	2.53415052
+distribution	non commercial	13	0.13000000	2.65855923
+distribution	non commercial use	13	0.13000000	2.84088078
+distribution	permits	15	0.15000000	2.29597585
+distribution	permits any	13	0.13000000	2.33005516
+distribution	permits any non	13	0.13000000	2.37087715
+distribution	reproduction	15	0.15000000	2.53339608
+distribution	sharing	15	0.15000000	2.14773360
+distribution	use	15	0.15000000	1.89913892
+distribution	use sharing	15	0.15000000	2.78051763
+doi	doi https	17	0.17000000	3.89805073
+doi	doi org	17	0.17000000	2.35436420
+doi	econ	6	0.06000000	3.33267953
+doi	finance	5	0.05000000	3.46273266
+doi	glob	15	0.15000000	3.17505059
+doi	glob soc	15	0.15000000	3.30858198
+doi	herald	12	0.12000000	3.30858198
+doi	https	40	0.40000000	2.77376085
+doi	https doi	17	0.17000000	2.34791256
+doi	https doi org	17	0.17000000	2.48558665
+doi	journal	5	0.05000000	3.46273266
+doi	journalism	15	0.15000000	2.26881019
+doi	manage	6	0.06000000	3.33267953
+doi	media	5	0.05000000	3.07974041
+doi	org	40	0.40000000	2.58034348
+doi	res	5	0.05000000	3.05726755
+doi	research	6	0.06000000	1.10871539
+doi	rev	8	0.08000000	3.22305981
+doi	revista	9	0.09000000	2.25875986
+doi	revista comunicando	9	0.09000000	2.31005315
+doi	s44282	15	0.15000000	3.17505059
+doi	sci	9	0.09000000	3.50047299
+doi	soc	15	0.15000000	3.05726755
+doi	sustain	5	0.05000000	3.64505422
+doi	v15i2	9	0.09000000	3.30858198
+doi https	doi org	17	0.17000000	4.14612367
+doi https	org	17	0.17000000	3.51643684
+doi https	s44282	15	0.15000000	4.96681006
+doi https doi	org	17	0.17000000	4.24035568
+doi https doi	s44282	15	0.15000000	5.69072890
+doi org	econ	6	0.06000000	3.58075247
+doi org	finance	5	0.05000000	3.71080559
+doi org	glob	15	0.15000000	3.42312352
+doi org	glob soc	15	0.15000000	3.55665491
+doi org	herald	12	0.12000000	3.55665491
+doi org	https	40	0.40000000	3.02183379
+doi org	journalism	15	0.15000000	2.51688313
+doi org	manage	6	0.06000000	3.58075247
+doi org	media	5	0.05000000	3.32781334
+doi org	res	5	0.05000000	3.30534049
+doi org	research	5	0.05000000	1.17446677
+doi org	rev	7	0.07000000	3.33760135
+doi org	revista	9	0.09000000	2.50683279
+doi org	revista comunicando	9	0.09000000	2.55812608
+doi org	s44282	15	0.15000000	3.42312352
+doi org	sci	8	0.08000000	3.63076289
+doi org	soc	15	0.15000000	3.30534049
+doi org	sustain	5	0.05000000	3.89312715
+doi org	v15i2	9	0.09000000	3.55665491
+download	pdf	15	0.15000000	7.42924385
+download	references	15	0.15000000	7.42924385
+during	generated	6	0.06000000	5.27318426
+during	period	5	0.05000000	7.26561443
+during	study	10	0.10000000	3.14009425
+each	evidence	5	0.05000000	4.64835633
+each	table	7	0.07000000	5.36782081
+each	used	5	0.05000000	5.68527505
+each	within	9	0.09000000	5.61913524
+econ	finance	5	0.05000000	5.73057480
+econ	https	6	0.06000000	3.14448301
+econ	https doi	6	0.06000000	3.57430083
+econ	https doi org	6	0.06000000	3.71197492
+econ	org	6	0.06000000	2.95106564
+economic	findings	5	0.05000000	3.29574980
+economic	growth	8	0.08000000	6.62078582
+economic	https	5	0.05000000	2.06061300
+economic	impact	5	0.05000000	5.92763864
+economic	levels	5	0.05000000	6.62078582
+economic	participation	5	0.05000000	4.59263758
+economic	political	6	0.06000000	6.62078582
+economic	review	6	0.06000000	3.64186067
+economic	social	7	0.07000000	3.29883781
+economic	socio	8	0.08000000	6.62078582
+economic	study	5	0.05000000	1.80211846
+economic	through	6	0.06000000	2.87521103
+economic	within	5	0.05000000	3.91273562
+education	evidence	6	0.06000000	4.49854405
+education	higher	10	0.10000000	6.71411776
+education	institutions	5	0.05000000	5.68449835
+education	research	5	0.05000000	3.07916665
+education	study	5	0.05000000	2.58859758
+empirical	evidence	11	0.11000000	4.77443816
+empirical	findings	5	0.05000000	3.75198724
+empirical	governance	5	0.05000000	3.70285455
+empirical	provide	7	0.07000000	3.71962850
+empirical	research	5	0.05000000	2.74892496
+empirical	studies	9	0.09000000	4.79691102
+empirical	study	7	0.07000000	2.59482813
+empirical	theoretical	5	0.05000000	5.16010065
+encontra	este	9	0.09000000	3.35775100
+encontra	este trabalho	9	0.09000000	3.33823819
+encontra	internacional	9	0.09000000	3.64051906
+encontra	internacional creative	9	0.09000000	3.98882576
+encontra	internacional creative commons	9	0.09000000	4.17114731
+encontra	licen	9	0.09000000	2.94737188
+encontra	publicado	9	0.09000000	3.64051906
+encontra	publicado com	9	0.09000000	3.70114368
+encontra	trabalho	9	0.09000000	3.29567858
+endnote	mendeley	21	0.21000000	5.01333007
+endnote	mendeley ris	21	0.21000000	5.30101215
+endnote	ris	21	0.21000000	4.60786496
+endnote	zotero	21	0.21000000	5.01333007
+endnote	zotero mendeley	21	0.21000000	5.70647725
+endnote	zotero mendeley ris	21	0.21000000	6.39962443
+endnote zotero	mendeley	21	0.21000000	5.70647725
+endnote zotero	mendeley ris	21	0.21000000	5.99415933
+endnote zotero	ris	21	0.21000000	5.30101215
+endnote zotero mendeley	ris	21	0.21000000	6.39962443
+environmental	social	5	0.05000000	5.96804818
+est	este	9	0.09000000	3.03232860
+est	este trabalho	9	0.09000000	3.01281579
+est	licen	9	0.09000000	2.62194948
+est	licenciado	9	0.09000000	3.25793825
+est	licenciado com	9	0.09000000	3.44025980
+est	licenciado com uma	9	0.09000000	3.58336065
+est	trabalho	9	0.09000000	2.97025618
+est	uma	9	0.09000000	2.98894831
+est	uma licen	9	0.09000000	3.01281579
+est licenciado	este	9	0.09000000	3.21465016
+est licenciado	este trabalho	9	0.09000000	3.19513735
+est licenciado	licen	9	0.09000000	2.80427104
+est licenciado	trabalho	9	0.09000000	3.15257773
+est licenciado	uma	9	0.09000000	3.17126986
+est licenciado	uma licen	9	0.09000000	3.19513735
+est licenciado com	este	9	0.09000000	3.43779371
+est licenciado com	este trabalho	9	0.09000000	3.41828090
+est licenciado com	licen	9	0.09000000	3.02741459
+est licenciado com	trabalho	9	0.09000000	3.37572128
+est licenciado com	uma	9	0.09000000	3.39441342
+est licenciado com	uma licen	9	0.09000000	3.41828090
+establish	whether	6	0.06000000	8.83801107
+established	well	5	0.05000000	8.52785614
+este	licen	9	0.09000000	2.39633984
+este	licenciado	9	0.09000000	3.03232860
+este	licenciado com	9	0.09000000	3.21465016
+este	licenciado com uma	9	0.09000000	3.35775100
+este	publicado	9	0.09000000	3.08948702
+este	publicado com	9	0.09000000	3.15011164
+este	trabalho	9	0.09000000	2.74464653
+este	trabalho encontra	9	0.09000000	3.52480509
+este	trabalho est	9	0.09000000	3.15011164
+este	trabalho est licenciado	9	0.09000000	3.35775100
+este	uma	9	0.09000000	2.76333866
+este	uma licen	9	0.09000000	2.78720615
+este trabalho	internacional	9	0.09000000	3.06997420
+este trabalho	internacional creative	9	0.09000000	3.41828090
+este trabalho	internacional creative commons	9	0.09000000	3.60060245
+este trabalho	licen	9	0.09000000	2.37682702
+este trabalho	licenciado	9	0.09000000	3.01281579
+este trabalho	licenciado com	9	0.09000000	3.19513735
+este trabalho	licenciado com uma	9	0.09000000	3.33823819
+este trabalho	publicado	9	0.09000000	3.06997420
+este trabalho	publicado com	9	0.09000000	3.13059883
+este trabalho	uma	9	0.09000000	2.74382585
+este trabalho	uma licen	9	0.09000000	2.76769333
+este trabalho encontra	internacional	9	0.09000000	3.90288333
+este trabalho encontra	internacional creative	9	0.09000000	4.25119002
+este trabalho encontra	internacional creative commons	9	0.09000000	4.43351158
+este trabalho encontra	licen	9	0.09000000	3.20973615
+este trabalho encontra	publicado	9	0.09000000	3.90288333
+este trabalho encontra	publicado com	9	0.09000000	3.96350795
+este trabalho est	licen	9	0.09000000	2.80427104
+este trabalho est	licenciado	9	0.09000000	3.44025980
+este trabalho est	licenciado com	9	0.09000000	3.62258136
+este trabalho est	licenciado com uma	9	0.09000000	3.76568220
+este trabalho est	uma	9	0.09000000	3.17126986
+este trabalho est	uma licen	9	0.09000000	3.19513735
+ethical	guidelines	5	0.05000000	6.64078649
+ethical	participants	7	0.07000000	5.10034145
+ethical	study	7	0.07000000	3.25720366
+ethical guidelines	participants	5	0.05000000	6.65093886
+ethics	participate	5	0.05000000	6.31738634
+even	though	5	0.05000000	9.62646843
+evidence	interpreted	5	0.05000000	5.74696861
+evidence	market	6	0.06000000	6.53542597
+evidence	outcomes	7	0.07000000	5.59096437
+evidence	provide	6	0.06000000	3.02388054
+evidence	rather	8	0.08000000	3.98013853
+evidence	recent	5	0.05000000	5.84227879
+evidence	study	7	0.07000000	2.05323085
+evidence	support	5	0.05000000	3.55989641
+evidence	through	6	0.06000000	2.78985118
+examine	research	6	0.06000000	5.29837014
+examined	research	5	0.05000000	4.50991278
+examined	study	6	0.06000000	4.20166526
+examines	study	12	0.12000000	4.45949437
+exceeds	intended use	15	0.15000000	3.64505422
+exceeds	need	15	0.15000000	3.39559336
+exceeds	obtain	15	0.15000000	3.64505422
+exceeds	obtain permission	15	0.15000000	3.82737577
+exceeds	obtain permission directly	15	0.15000000	3.82737577
+exceeds	permitted	15	0.15000000	3.13422859
+exceeds	permitted use	15	0.15000000	3.64505422
+exceeds	regulation	15	0.15000000	4.04222052
+exceeds	statutory	15	0.15000000	4.18405072
+exceeds	statutory regulation	15	0.15000000	4.18405072
+exceeds	use	15	0.15000000	2.48016880
+experi	ncia	6	0.06000000	8.83801107
+exploratory	study	7	0.07000000	4.26880457
+explore	related	15	0.15000000	4.36897306
+explore	related subjects	15	0.15000000	4.53887209
+explore	subjects	15	0.15000000	4.48130224
+explore related	subjects	15	0.15000000	5.57991453
+external	internal	6	0.06000000	9.44414687
+factors	influencing	5	0.05000000	8.24017407
+factors	social	5	0.05000000	4.58175382
+factors	study	5	0.05000000	3.42150671
+factors	using	5	0.05000000	3.94971463
+farabi	journalism	12	0.12000000	2.39586907
+farabi	journalism designed	12	0.12000000	2.83210584
+farabi	kazakh	12	0.12000000	2.96563723
+farabi	kazakh national	12	0.12000000	3.20679929
+farabi	kazakh national university	12	0.12000000	3.52525302
+farabi	kazakhstan	13	0.13000000	3.85215580
+farabi	kaznu	12	0.12000000	2.96563723
+farabi	national	12	0.12000000	3.02700618
+farabi	national university	12	0.12000000	3.30210947
+farabi	national university www	12	0.12000000	3.52525302
+farabi	university	13	0.13000000	2.95470816
+farabi	university www	12	0.12000000	3.30210947
+farabi	university www kaznu	12	0.12000000	3.40746998
+farabi	www	12	0.12000000	2.94210673
+farabi	www kaznu	12	0.12000000	3.11978791
+farabi ave	kazakhstan	12	0.12000000	5.12665876
+farabi kazakh	journalism	12	0.12000000	2.97722484
+farabi kazakh	journalism designed	12	0.12000000	3.41346161
+farabi kazakh	kaznu	12	0.12000000	3.54699300
+farabi kazakh	national	12	0.12000000	3.60836195
+farabi kazakh	national university	12	0.12000000	3.88346524
+farabi kazakh	national university www	12	0.12000000	4.10660879
+farabi kazakh	university	12	0.12000000	3.45602123
+farabi kazakh	university www	12	0.12000000	3.88346524
+farabi kazakh	university www kaznu	12	0.12000000	3.98882576
+farabi kazakh	www	12	0.12000000	3.52346251
+farabi kazakh	www kaznu	12	0.12000000	3.70114368
+farabi kazakh national	journalism	12	0.12000000	3.23958911
+farabi kazakh national	journalism designed	12	0.12000000	3.67582588
+farabi kazakh national	kaznu	12	0.12000000	3.80935727
+farabi kazakh national	university	12	0.12000000	3.71838549
+farabi kazakh national	university www	12	0.12000000	4.14582950
+farabi kazakh national	university www kaznu	12	0.12000000	4.25119002
+farabi kazakh national	www	12	0.12000000	3.78582677
+farabi kazakh national	www kaznu	12	0.12000000	3.96350795
+federal	grande	5	0.05000000	5.73464813
+federal	pela	5	0.05000000	5.52879608
+federal	pela universidade	5	0.05000000	6.29426392
+federal	rio	5	0.05000000	5.30101215
+federal	rio grande	5	0.05000000	5.88879881
+federal	sul	5	0.05000000	5.48333370
+federal	universidade	5	0.05000000	5.65241003
+final	manuscript	8	0.08000000	5.36555067
+final	read	5	0.05000000	4.48480487
+finance	https	5	0.05000000	3.27453614
+finance	https doi	5	0.05000000	3.70435396
+finance	https doi org	5	0.05000000	3.84202805
+financial	inclusion	5	0.05000000	7.49823672
+financial	related	5	0.05000000	3.33935364
+financial	research	5	0.05000000	3.17013843
+financial	social	5	0.05000000	3.83981648
+financial	support	7	0.07000000	4.85917939
+financial	while	5	0.05000000	4.67685784
+findings	indicate	8	0.08000000	3.24507551
+findings	need	5	0.05000000	2.46845261
+findings	outcomes	5	0.05000000	5.02049856
+findings	provide	7	0.07000000	2.94403765
+findings	rather	6	0.06000000	3.45846289
+findings	reveal	5	0.05000000	6.30143241
+findings	show	6	0.06000000	5.52824252
+findings	study	13	0.13000000	2.43827649
+findings	suggest	11	0.11000000	6.30143241
+findings	support	11	0.11000000	4.11436020
+findings	trust	5	0.05000000	4.81982787
+findings	using	6	0.06000000	2.19329452
+findings	while	5	0.05000000	3.48005352
+first	online	12	0.12000000	7.70954582
+first	results	5	0.05000000	5.98677922
+first	second	5	0.05000000	7.70954582
+first	study	7	0.07000000	3.22735069
+first	three	5	0.05000000	5.70806582
+five	selected	5	0.05000000	7.24692229
+five	using	5	0.05000000	3.64961003
+following	link	15	0.15000000	3.51722085
+following	read	15	0.15000000	5.07259154
+following	share	15	0.15000000	4.17542997
+following link	read	15	0.15000000	5.07259154
+following link	share	15	0.15000000	4.17542997
+formal	informal	5	0.05000000	7.65238740
+formal	methodology	5	0.05000000	5.65090740
+formal	rather	6	0.06000000	4.80941788
+formal analysis	methodology	5	0.05000000	6.93184125
+format	give	15	0.15000000	3.33675286
+format	give appropriate	15	0.15000000	3.53742355
+format	give appropriate credit	15	0.15000000	3.43206304
+format	long	15	0.15000000	3.11482216
+format	medium	15	0.15000000	2.74225476
+format	reproduction	15	0.15000000	2.71911323
+format	sharing	13	0.13000000	2.19034990
+format	sharing distribution	13	0.13000000	2.79020915
+format	use sharing	13	0.13000000	2.82313394
+format	use sharing distribution	13	0.13000000	2.96205941
+foundation	theoretical	5	0.05000000	7.70954582
+four	into	5	0.05000000	6.10010790
+four	study	5	0.05000000	3.58402564
+framework	governance	9	0.09000000	3.31372586
+framework	integrated	9	0.09000000	5.35289350
+framework	model	5	0.05000000	4.04598417
+framework	offers	6	0.06000000	5.40696072
+framework	proposed	6	0.06000000	5.49397210
+framework	provides	7	0.07000000	4.75018119
+framework	rather	5	0.05000000	3.07481683
+framework	review	5	0.05000000	2.93886119
+framework	study	16	0.16000000	2.44459135
+framework	theoretical	9	0.09000000	4.77097196
+framework	therefore	5	0.05000000	4.24380991
+framework	through	6	0.06000000	2.35453311
+framework	using	10	0.10000000	2.50279564
+framework	while	7	0.07000000	3.61520125
+framework	within	8	0.08000000	3.86206133
+full	image	11	0.11000000	5.10034145
+full	open	15	0.15000000	3.74794864
+full	open access	15	0.15000000	3.64431375
+full	open access article	15	0.15000000	5.10034145
+full	size	14	0.14000000	5.17444942
+full	size image	11	0.11000000	6.19895374
+full	size table	14	0.14000000	6.19895374
+full	table	14	0.14000000	4.52052295
+full access	open	15	0.15000000	4.28509157
+full access	open access	15	0.15000000	4.18145668
+full access	open access article	15	0.15000000	5.63748438
+full size	image	11	0.11000000	6.91841823
+full size	table	14	0.14000000	6.33859973
+funding	received	7	0.07000000	7.83470896
+funding	research	7	0.07000000	4.60522296
+further	research	7	0.07000000	4.60522296
+further	through	7	0.07000000	5.00542489
+future	limitations	6	0.06000000	6.84558090
+future	research	10	0.10000000	4.50991278
+future	studies	6	0.06000000	5.45928654
+gap	study	6	0.06000000	4.80780107
+generated	study	7	0.07000000	2.96952158
+get	link	15	0.15000000	4.02804647
+get	shareable	15	0.15000000	5.23201927
+get	shareable link	15	0.15000000	5.34980231
+get shareable	link	15	0.15000000	5.12665876
+give	long	15	0.15000000	3.51013490
+give	medium	15	0.15000000	3.13756749
+give	original	15	0.15000000	3.64505422
+give	original author	15	0.15000000	3.73206559
+give appropriate	long	15	0.15000000	3.71080559
+give appropriate	medium	15	0.15000000	3.33823819
+give appropriate	original	15	0.15000000	3.84572491
+give appropriate	original author	15	0.15000000	3.93273629
+give appropriate credit	long	15	0.15000000	3.60544508
+give appropriate credit	medium	15	0.15000000	3.23287767
+give appropriate credit	original	15	0.15000000	3.74036440
+give appropriate credit	original author	15	0.15000000	3.82737577
+give appropriate credit	source	15	0.15000000	3.55804284
+give appropriate credit	source provide	15	0.15000000	3.66032169
+glob	https	15	0.15000000	2.98685407
+glob	https doi	15	0.15000000	3.41667189
+glob	https doi org	15	0.15000000	3.55434598
+glob	org	15	0.15000000	2.79343670
+glob	soc	15	0.15000000	4.25119002
+glob soc	https	15	0.15000000	3.12038546
+glob soc	https doi	15	0.15000000	3.55020328
+glob soc	https doi org	15	0.15000000	3.68787737
+glob soc	org	15	0.15000000	2.92696809
+global	society	15	0.15000000	6.73609667
+gmail	mail	5	0.05000000	7.36470533
+gmail com	mail	5	0.05000000	8.24017407
+google	pubmed	16	0.16000000	5.11918674
+google	scholar	17	0.17000000	5.17981136
+google	search	15	0.15000000	4.93328736
+google	search author	15	0.15000000	5.08743804
+google scholar	pubmed	16	0.16000000	5.36502171
+google scholar	search	15	0.15000000	5.17912233
+google scholar	search author	15	0.15000000	5.33327301
+governance	inclusive	5	0.05000000	6.25229972
+governance	institutional	9	0.09000000	3.02017867
+governance	integrated	5	0.05000000	4.91729865
+governance	literature	5	0.05000000	3.70285455
+governance	management	5	0.05000000	4.81721519
+governance	mechanisms	6	0.06000000	4.48871113
+governance	model	6	0.06000000	4.38049754
+governance	policy	5	0.05000000	4.60364109
+governance	research	6	0.06000000	2.10652298
+governance	social	5	0.05000000	2.59387947
+governance	studies	5	0.05000000	3.38440082
+governance	study	8	0.08000000	1.90363599
+governance	support	7	0.07000000	3.61324239
+governance	system	5	0.05000000	5.46384236
+governance	therefore	5	0.05000000	4.39600173
+governance	through	5	0.05000000	2.32440336
+governance	while	8	0.08000000	3.90092446
+governance	within	5	0.05000000	3.54424952
+government	support	5	0.05000000	6.65093886
+grande	pela	5	0.05000000	5.52879608
+grande	rio	5	0.05000000	5.30101215
+grande	sul	5	0.05000000	5.48333370
+grande	universidade	5	0.05000000	5.65241003
+grande	universidade federal	5	0.05000000	6.07112037
+greater	higher	5	0.05000000	8.24017407
+guidelines	participants	5	0.05000000	5.55232657
+hand	other	5	0.05000000	6.17331131
+herald	https	12	0.12000000	3.12038546
+herald	https doi	12	0.12000000	3.55020328
+herald	https doi org	12	0.12000000	3.68787737
+herald	journalism	12	0.12000000	3.59626405
+herald	org	12	0.12000000	2.92696809
+higher	lower	5	0.05000000	8.24017407
+holder	licence	15	0.15000000	1.78497550
+holder	licence visit	15	0.15000000	3.11621009
+holder	licence visit http	15	0.15000000	3.35737214
+holder	need	15	0.15000000	3.02089991
+holder	obtain	15	0.15000000	3.27036077
+holder	obtain permission	15	0.15000000	3.45268232
+holder	obtain permission directly	15	0.15000000	3.45268232
+holder	permission	15	0.15000000	2.65818265
+holder	permission directly	15	0.15000000	3.45268232
+holder	view	15	0.15000000	2.36749306
+holder	visit	15	0.15000000	3.11621009
+holder	visit http	15	0.15000000	3.35737214
+holder	visit http creativecommons	15	0.15000000	3.67582588
+http	licence	15	0.15000000	2.15966895
+http	licence visit	15	0.15000000	3.49090354
+http	licenses	15	0.15000000	3.56501151
+http	org	15	0.15000000	2.47498296
+http	org licenses	15	0.15000000	3.82737577
+http	view	15	0.15000000	2.74218651
+http	visit	15	0.15000000	3.49090354
+http creativecommons	licence	15	0.15000000	2.47812268
+http creativecommons	licence visit	15	0.15000000	3.80935727
+http creativecommons	licenses	15	0.15000000	3.88346524
+http creativecommons	org	15	0.15000000	2.79343670
+http creativecommons	org licenses	15	0.15000000	4.14582950
+http creativecommons	view	15	0.15000000	3.06064024
+http creativecommons	visit	15	0.15000000	3.80935727
+http creativecommons org	licence	15	0.15000000	2.76580476
+http creativecommons org	licence visit	15	0.15000000	4.09703934
+http creativecommons org	licenses	15	0.15000000	4.17114731
+http creativecommons org	view	15	0.15000000	3.34832231
+http creativecommons org	visit	15	0.15000000	4.09703934
+https	int	5	0.05000000	3.24174632
+https	journal	7	0.07000000	3.61100838
+https	journalism	15	0.15000000	2.08061367
+https	manage	6	0.06000000	3.14448301
+https	media	6	0.06000000	3.07386544
+https	orcid	20	0.20000000	4.37314843
+https	orcid org	20	0.20000000	5.06629561
+https	org	40	0.40000000	2.39214696
+https	policy	5	0.05000000	3.41763698
+https	res	6	0.06000000	3.05139259
+https	research	5	0.05000000	0.73819732
+https	rev	7	0.07000000	2.90133189
+https	review	6	0.06000000	2.08737045
+https	revista	9	0.09000000	2.07056333
+https	revista comunicando	9	0.09000000	2.12185663
+https	s44282	15	0.15000000	2.98685407
+https	sci	8	0.08000000	3.19449343
+https	soc	15	0.15000000	2.86907103
+https	social	7	0.07000000	1.74434760
+https	studies	5	0.05000000	2.19839671
+https	sustain	5	0.05000000	3.45685770
+https	university	7	0.07000000	1.79727000
+https	v15i2	9	0.09000000	3.12038546
+https	world	5	0.05000000	3.84252018
+https	www	9	0.09000000	2.11602571
+https doi	journal	6	0.06000000	3.88667552
+https doi	journalism	15	0.15000000	2.51043149
+https doi	manage	6	0.06000000	3.57430083
+https doi	media	5	0.05000000	3.32136171
+https doi	org	40	0.40000000	2.82196478
+https doi	res	6	0.06000000	3.48121041
+https doi	research	5	0.05000000	1.16801514
+https doi	rev	7	0.07000000	3.33114971
+https doi	revista	9	0.09000000	2.50038115
+https doi	revista comunicando	9	0.09000000	2.55167445
+https doi	s44282	15	0.15000000	3.41667189
+https doi	sci	8	0.08000000	3.62431125
+https doi	soc	15	0.15000000	3.29888885
+https doi	social	7	0.07000000	2.17416542
+https doi	sustain	5	0.05000000	3.88667552
+https doi	v15i2	9	0.09000000	3.55020328
+https doi org	journal	6	0.06000000	4.02434961
+https doi org	journalism	15	0.15000000	2.64810558
+https doi org	manage	6	0.06000000	3.71197492
+https doi org	media	5	0.05000000	3.45903580
+https doi org	res	6	0.06000000	3.61888450
+https doi org	research	5	0.05000000	1.30568923
+https doi org	rev	7	0.07000000	3.46882380
+https doi org	revista	9	0.09000000	2.63805525
+https doi org	revista comunicando	9	0.09000000	2.68934854
+https doi org	s44282	15	0.15000000	3.55434598
+https doi org	sci	8	0.08000000	3.76198534
+https doi org	soc	15	0.15000000	3.43656294
+https doi org	social	7	0.07000000	2.31183951
+https doi org	sustain	5	0.05000000	4.02434961
+https doi org	v15i2	9	0.09000000	3.68787737
+https orcid	org	20	0.20000000	4.87287824
+https www	org	5	0.05000000	4.87287824
+human	participants	6	0.06000000	5.39817589
+human	rights	5	0.05000000	6.80508954
+humanities	sciences	7	0.07000000	7.04625160
+humanities	social	7	0.07000000	4.86943589
+humanities	social sciences	7	0.07000000	8.19138390
+identified	through	5	0.05000000	5.69857207
+identifies	research	6	0.06000000	4.69223433
+image	size	11	0.11000000	6.47373241
+images	material	15	0.15000000	2.66605745
+images	other	15	0.15000000	3.78761131
+images	other third	15	0.15000000	4.21547735
+images	other third party	15	0.15000000	4.55974690
+images	parts	13	0.13000000	3.19771716
+images	party	15	0.15000000	4.07952172
+images	party material	15	0.15000000	4.21547735
+images	third	15	0.15000000	4.07952172
+images	third party	15	0.15000000	4.37286953
+images	third party material	15	0.15000000	4.55974690
+implications	practical	5	0.05000000	9.62646843
+important	particularly	5	0.05000000	8.24017407
+included	licence	15	0.15000000	1.37951040
+included	licence unless	15	0.15000000	2.95190704
+included	licence unless indicated	15	0.15000000	3.04721722
+included	line	15	0.15000000	2.51658897
+included	material	15	0.15000000	1.87370362
+included	other	15	0.15000000	2.99525748
+included	other third	15	0.15000000	3.42312352
+included	other third party	15	0.15000000	3.76739307
+included	party	15	0.15000000	3.28716789
+included	party material	15	0.15000000	3.42312352
+included	third	15	0.15000000	3.28716789
+included	third party	15	0.15000000	3.58051570
+included	third party material	15	0.15000000	3.76739307
+included	unless	15	0.15000000	2.71074498
+included	unless indicated	15	0.15000000	2.78485295
+included	unless indicated otherwise	15	0.15000000	2.86489566
+including	social	5	0.05000000	5.96804818
+independent	rather	5	0.05000000	6.60117735
+indicate	licence	15	0.15000000	2.12981599
+indicate	licensed	13	0.13000000	2.40930722
+indicate	licensed material	13	0.13000000	3.79752281
+indicate	link	15	0.15000000	2.69891052
+indicate	material	13	0.13000000	2.48090837
+indicate	modified	13	0.13000000	3.61520125
+indicate	results	5	0.05000000	4.37734131
+indicated	licence	15	0.15000000	1.84951402
+indicated	licence unless	15	0.15000000	3.42191067
+indicated	line	15	0.15000000	2.98659259
+indicated	material	15	0.15000000	2.34370725
+indicated	otherwise	15	0.15000000	2.98659259
+indicated	unless	15	0.15000000	3.18074861
+indicated otherwise	licence	15	0.15000000	1.91850690
+indicated otherwise	licence unless	15	0.15000000	3.49090354
+indicated otherwise	line	15	0.15000000	3.05558547
+indicated otherwise	material	15	0.15000000	2.41270012
+indicated otherwise	unless	15	0.15000000	3.24974148
+indicators	through	5	0.05000000	5.00542489
+indicators	used	5	0.05000000	6.87919751
+individual	level	5	0.05000000	7.45171671
+influence	social	5	0.05000000	5.96804818
+information	provide	6	0.06000000	3.16001271
+information	provided	5	0.05000000	2.84291675
+information	sharing	5	0.05000000	2.17174848
+information	social	5	0.05000000	3.01313790
+information	study	5	0.05000000	1.85289079
+information	supplementary	5	0.05000000	6.67155815
+information	system	6	0.06000000	6.06542235
+information	systems	6	0.06000000	5.57294586
+information	technology	6	0.06000000	4.59211661
+information	through	5	0.05000000	2.74366179
+informed	obtained	7	0.07000000	5.55232657
+informed	participants	7	0.07000000	4.85917939
+informed	study	7	0.07000000	3.01604160
+informed consent	obtained	7	0.07000000	6.03189965
+informed consent	participants	7	0.07000000	5.33875247
+infrastructure	policy	5	0.05000000	7.97780980
+initiative	nature	15	0.15000000	3.07253502
+initiative	nature sharedit	15	0.15000000	3.88346524
+initiative	nature sharedit content	15	0.15000000	4.35346887
+initiative	provided	15	0.15000000	3.23287767
+initiative	sharedit	15	0.15000000	3.66032169
+initiative	sharedit content	15	0.15000000	4.01699663
+initiative	sharedit content sharing	15	0.15000000	4.35346887
+initiative	sharing	15	0.15000000	2.56170940
+initiative	springer	15	0.15000000	2.87186433
+initiative	springer nature	15	0.15000000	3.12969344
+initiative	springer nature sharedit	15	0.15000000	4.01699663
+innovation	technology	7	0.07000000	7.36470533
+institute	university	5	0.05000000	6.02097058
+institutional	institutions	5	0.05000000	4.08379411
+institutional	jurisdictional	15	0.15000000	2.97334737
+institutional	jurisdictional claims	15	0.15000000	3.03397199
+institutional	limited	5	0.05000000	5.80656071
+institutional	maps	15	0.15000000	3.40866544
+institutional	mechanisms	7	0.07000000	4.19712280
+institutional	more	5	0.05000000	4.01480124
+institutional	policy	6	0.06000000	4.34022364
+institutional	practices	5	0.05000000	5.11341353
+institutional	published	15	0.15000000	3.09851051
+institutional	published maps	15	0.15000000	3.24161135
+institutional	rather	5	0.05000000	2.78126964
+institutional	regard	15	0.15000000	2.97334737
+institutional	regulatory	5	0.05000000	5.80656071
+institutional	study	5	0.05000000	0.98789335
+institutional	support	6	0.06000000	3.01335270
+institutional	while	5	0.05000000	2.98518183
+institutional affiliations	jurisdictional	15	0.15000000	3.74873265
+institutional affiliations	jurisdictional claims	15	0.15000000	3.80935727
+institutional affiliations	maps	15	0.15000000	4.18405072
+institutional affiliations	published	15	0.15000000	3.87389579
+institutional affiliations	published maps	15	0.15000000	4.01699663
+institutional affiliations	regard	15	0.15000000	3.74873265
+institutions	role	6	0.06000000	6.60441885
+institutions	through	6	0.06000000	4.15812703
+int	manag	7	0.07000000	7.80191914
+int	res	6	0.06000000	5.78701612
+int	rev	7	0.07000000	5.63695542
+integrated	theoretical	5	0.05000000	6.37454475
+integrating	study	5	0.05000000	4.11465389
+intended	licence	15	0.15000000	2.07265758
+intended	permitted	15	0.15000000	3.04721722
+intended	regulation	15	0.15000000	3.95520915
+intended	statutory	15	0.15000000	4.09703934
+intended	statutory regulation	15	0.15000000	4.09703934
+intended	use	15	0.15000000	2.39315742
+intended use	licence	15	0.15000000	2.07265758
+intended use	permitted	15	0.15000000	3.04721722
+intended use	regulation	15	0.15000000	3.95520915
+intended use	statutory	15	0.15000000	4.09703934
+intended use	statutory regulation	15	0.15000000	4.09703934
+internacional	licen	9	0.09000000	2.67910789
+internacional	publicado	9	0.09000000	3.37225508
+internacional	publicado com	9	0.09000000	3.43287970
+internacional	trabalho	9	0.09000000	3.02741459
+internacional	trabalho encontra	9	0.09000000	3.80757315
+internacional	uma licen	9	0.09000000	3.06997420
+internacional creative	licen	9	0.09000000	3.02741459
+internacional creative	publicado	9	0.09000000	3.72056177
+internacional creative	publicado com	9	0.09000000	3.78118639
+internacional creative	trabalho	9	0.09000000	3.37572128
+internacional creative	trabalho encontra	9	0.09000000	4.15587984
+internacional creative commons	licen	9	0.09000000	3.20973615
+internacional creative commons	publicado	9	0.09000000	3.90288333
+internacional creative commons	publicado com	9	0.09000000	3.96350795
+internacional creative commons	trabalho	9	0.09000000	3.55804284
+internacional creative commons	trabalho encontra	9	0.09000000	4.33820140
+international	journal	6	0.06000000	3.18871678
+international	license	31	0.31000000	1.86053005
+international	licensed	5	0.05000000	0.15184256
+international	licensed under	18	0.18000000	1.65544023
+international	noderivatives	13	0.13000000	1.62010086
+international	non	13	0.13000000	1.78337422
+international	non commercial	13	0.13000000	1.90778293
+international	non commercial use	13	0.13000000	2.09010449
+international	noncommercial	25	0.25000000	1.98634526
+international	noncommercial noderivatives	13	0.13000000	1.70711224
+international	permits	15	0.15000000	1.54519955
+international	permits any	13	0.13000000	1.57927887
+international	permits any non	13	0.13000000	1.62010086
+international	research	5	0.05000000	0.47005640
+international	sharing	15	0.15000000	1.39695731
+international	sharing distribution	13	0.13000000	1.85371571
+international	under	20	0.20000000	1.36739851
+international	use	15	0.15000000	1.14836263
+international	use sharing	15	0.15000000	2.02974134
+international	use sharing distribution	13	0.13000000	2.02556597
+international license	licensed	5	0.05000000	0.21798236
+international license	licensed under	18	0.18000000	1.72158003
+international license	noderivatives	13	0.13000000	1.68624066
+international license	non	13	0.13000000	1.84951402
+international license	non commercial	13	0.13000000	1.97392274
+international license	non commercial use	13	0.13000000	2.15624429
+international license	noncommercial	25	0.25000000	2.05248506
+international license	noncommercial noderivatives	13	0.13000000	1.77325204
+international license	permits	15	0.15000000	1.61133935
+international license	permits any	13	0.13000000	1.64541867
+international license	permits any non	13	0.13000000	1.68624066
+international license	sharing	15	0.15000000	1.46309711
+international license	sharing distribution	13	0.13000000	1.91985551
+international license	under	18	0.18000000	1.32817779
+international license	use	15	0.15000000	1.21450243
+international license	use sharing	15	0.15000000	2.09588114
+international license	use sharing distribution	13	0.13000000	2.09170577
+interpreted	rather	6	0.06000000	5.99504155
+interviews	semi	8	0.08000000	6.28184140
+interviews	semi structured	8	0.08000000	7.01272891
+interviews	structured	9	0.09000000	6.16910078
+interviews	through	7	0.07000000	3.90681260
+into	mechanisms	5	0.05000000	5.37797319
+into	research	6	0.06000000	3.17810660
+into	study	6	0.06000000	2.68753753
+into	three	5	0.05000000	5.32240334
+into	through	5	0.05000000	3.39598698
+into	translate	7	0.07000000	7.32388334
+into	while	5	0.05000000	4.50250445
+investigation	methodology	5	0.05000000	6.93184125
+journalism	kazakh	12	0.12000000	2.90311687
+journalism	kazakh national	12	0.12000000	3.14427893
+journalism	kazakh national university	12	0.12000000	3.46273266
+journalism	national	13	0.13000000	3.04452853
+journalism	national university	12	0.12000000	3.23958911
+journalism	national university www	12	0.12000000	3.46273266
+journalism	org	15	0.15000000	1.88719630
+journalism	university	13	0.13000000	2.89218780
+journalism	university www	12	0.12000000	3.23958911
+journalism	university www kaznu	12	0.12000000	3.34494962
+journalism	www	13	0.13000000	2.95962908
+journalism	www kaznu	12	0.12000000	3.05726755
+journalism designed	kazakh	12	0.12000000	3.33935364
+journalism designed	kazakh national	12	0.12000000	3.58051570
+journalism designed	kazakh national university	12	0.12000000	3.89896943
+journalism designed	kaznu	12	0.12000000	3.33935364
+journalism designed	national	12	0.12000000	3.40072259
+journalism designed	national university	12	0.12000000	3.67582588
+journalism designed	national university www	12	0.12000000	3.89896943
+journalism designed	university	12	0.12000000	3.24838186
+journalism designed	university www	12	0.12000000	3.67582588
+journalism designed	university www kaznu	12	0.12000000	3.78118639
+journalism designed	www	12	0.12000000	3.31582314
+journalism designed	www kaznu	12	0.12000000	3.49350432
+jurisdictional	maps	15	0.15000000	3.29674752
+jurisdictional	nature	15	0.15000000	2.80427104
+jurisdictional	nature remains	15	0.15000000	3.61520125
+jurisdictional	nature remains neutral	15	0.15000000	3.61520125
+jurisdictional	neutral	15	0.15000000	3.12969344
+jurisdictional	published	15	0.15000000	2.98659259
+jurisdictional	published maps	15	0.15000000	3.12969344
+jurisdictional	regard	15	0.15000000	2.86142945
+jurisdictional	remains	15	0.15000000	3.39205770
+jurisdictional	remains neutral	15	0.15000000	3.39205770
+jurisdictional	springer	15	0.15000000	2.60360034
+jurisdictional	springer nature	15	0.15000000	2.86142945
+jurisdictional	springer nature remains	15	0.15000000	3.74873265
+jurisdictional claims	maps	15	0.15000000	3.35737214
+jurisdictional claims	nature	15	0.15000000	2.86489566
+jurisdictional claims	nature remains	15	0.15000000	3.67582588
+jurisdictional claims	nature remains neutral	15	0.15000000	3.67582588
+jurisdictional claims	neutral	15	0.15000000	3.19031806
+jurisdictional claims	published	15	0.15000000	3.04721722
+jurisdictional claims	published maps	15	0.15000000	3.19031806
+jurisdictional claims	regard	15	0.15000000	2.92205407
+jurisdictional claims	remains	15	0.15000000	3.45268232
+jurisdictional claims	remains neutral	15	0.15000000	3.45268232
+jurisdictional claims	springer	15	0.15000000	2.66422496
+jurisdictional claims	springer nature	15	0.15000000	2.92205407
+jurisdictional claims	springer nature remains	15	0.15000000	3.80935727
+kazakh	kaznu	12	0.12000000	3.47288503
+kazakh	national	12	0.12000000	3.53425398
+kazakh	national university	12	0.12000000	3.80935727
+kazakh	national university www	12	0.12000000	4.03250082
+kazakh	university	12	0.12000000	3.38191325
+kazakh	university www	12	0.12000000	3.80935727
+kazakh	university www kaznu	12	0.12000000	3.91471778
+kazakh	www	12	0.12000000	3.44935453
+kazakh	www kaznu	12	0.12000000	3.62703571
+kazakh national	kaznu	12	0.12000000	3.71404709
+kazakh national	university	12	0.12000000	3.62307531
+kazakh national	university www	12	0.12000000	4.05051933
+kazakh national	university www kaznu	12	0.12000000	4.15587984
+kazakh national	www	12	0.12000000	3.69051659
+kazakh national	www kaznu	12	0.12000000	3.86819777
+kazakh national university	kaznu	12	0.12000000	4.03250082
+kazakh national university	www	12	0.12000000	4.00897032
+kazakh national university	www kaznu	12	0.12000000	4.18665150
+kaznu	national	12	0.12000000	3.53425398
+kaznu	national university	12	0.12000000	3.80935727
+kaznu	national university www	12	0.12000000	4.03250082
+kaznu	university	12	0.12000000	3.38191325
+kaznu	university www	12	0.12000000	3.80935727
+kaznu	www	12	0.12000000	3.44935453
+knowledge	research	5	0.05000000	5.29837014
+latest	news	15	0.15000000	2.79473064
+latest	related	15	0.15000000	2.82852802
+latest	related subjects	15	0.15000000	2.99842705
+latest	related subjects suggested	15	0.15000000	3.24974148
+latest	subjects	15	0.15000000	2.94085720
+latest	subjects suggested	15	0.15000000	3.24974148
+latest	subjects suggested using	15	0.15000000	3.49090354
+latest	suggested	15	0.15000000	3.11621009
+latest	suggested using	15	0.15000000	3.32384945
+latest	suggested using machine	15	0.15000000	3.49090354
+latest articles	news	15	0.15000000	2.72573776
+latest articles	related	15	0.15000000	2.75953514
+latest articles	related subjects	15	0.15000000	2.92943418
+latest articles	related subjects suggested	15	0.15000000	3.18074861
+latest articles	subjects	15	0.15000000	2.87186433
+latest articles	subjects suggested	15	0.15000000	3.18074861
+latest articles	subjects suggested using	15	0.15000000	3.42191067
+latest articles	suggested	15	0.15000000	3.04721722
+latest articles	suggested using	15	0.15000000	3.25485658
+latest articles	suggested using machine	15	0.15000000	3.42191067
+latest articles	using	15	0.15000000	2.62795879
+latest articles	using machine	15	0.15000000	3.25485658
+latest articles	using machine learning	15	0.15000000	3.33489929
+latest articles books	machine	15	0.15000000	3.10202545
+latest articles books	machine learning	15	0.15000000	3.18520296
+latest articles books	news	15	0.15000000	2.66119924
+latest articles books	related	15	0.15000000	2.69499662
+latest articles books	related subjects	15	0.15000000	2.86489566
+latest articles books	related subjects suggested	15	0.15000000	3.11621009
+latest articles books	subjects	15	0.15000000	2.80732581
+latest articles books	subjects suggested	15	0.15000000	3.11621009
+latest articles books	subjects suggested using	15	0.15000000	3.35737214
+latest articles books	suggested	15	0.15000000	2.98267870
+latest articles books	suggested using	15	0.15000000	3.19031806
+latest articles books	suggested using machine	15	0.15000000	3.35737214
+latest articles books	using	15	0.15000000	2.56342026
+latest articles books	using machine	15	0.15000000	3.19031806
+latest articles books	using machine learning	15	0.15000000	3.27036077
+learning	machine	17	0.17000000	3.41956049
+learning	news	15	0.15000000	2.85357114
+learning	related	15	0.15000000	2.88736852
+learning	related subjects	15	0.15000000	3.05726755
+learning	related subjects suggested	15	0.15000000	3.30858198
+learning	subjects	15	0.15000000	2.99969770
+learning	subjects suggested	15	0.15000000	3.30858198
+learning	subjects suggested using	15	0.15000000	3.54974404
+learning	suggested	15	0.15000000	3.17505059
+learning	suggested using	15	0.15000000	3.38268995
+learning	suggested using machine	15	0.15000000	3.54974404
+learning	using	16	0.16000000	2.82033068
+learning	using machine	15	0.15000000	3.38268995
+least	one	5	0.05000000	7.54702689
+leitores	para	9	0.09000000	7.21055465
+lens	through	5	0.05000000	5.69857207
+less	more	5	0.05000000	7.83470896
+level	local	5	0.05000000	7.35640653
+level	through	5	0.05000000	4.21696753
+licen	licenciado	9	0.09000000	2.62194948
+licen	licenciado com	9	0.09000000	2.80427104
+licen	licenciado com uma	9	0.09000000	2.94737188
+licen	licenciados	9	0.09000000	2.67910789
+licen	licenciados com	9	0.09000000	2.87326391
+licen	licenciados com uma	9	0.09000000	3.02741459
+licen	publicado	9	0.09000000	2.67910789
+licen	publicado com	9	0.09000000	2.73973252
+licen	todos	9	0.09000000	2.51658897
+licen	trabalho	9	0.09000000	2.33426741
+licen	trabalho encontra	9	0.09000000	3.11442597
+licen	trabalho est	9	0.09000000	2.73973252
+licen	trabalho est licenciado	9	0.09000000	2.94737188
+licen	trabalhos	9	0.09000000	2.67910789
+licen	uma	9	0.09000000	2.35295954
+licence	licensed	13	0.13000000	0.86676354
+licence	licensed material	13	0.13000000	2.25497913
+licence	licenses	15	0.15000000	1.99261487
+licence	line	15	0.15000000	1.72435088
+licence	link	15	0.15000000	1.15636684
+licence	material	13	0.13000000	0.93836469
+licence	material derived	13	0.13000000	2.36033965
+licence	modified	13	0.13000000	2.07265758
+licence	org	15	0.15000000	0.90258632
+licence	org licenses	15	0.15000000	2.25497913
+licence	otherwise	15	0.15000000	1.72435088
+licence	permission	13	0.13000000	1.31737861
+licence	permission under	13	0.13000000	1.99261487
+licence	permitted	15	0.15000000	1.56183195
+licence	provide	15	0.15000000	1.96230952
+licence	share	13	0.13000000	1.67147513
+licence	share adapted	13	0.13000000	2.36033965
+licence	share adapted material	13	0.13000000	2.61165408
+licence	source	15	0.15000000	1.89033602
+licence	source provide	15	0.15000000	1.99261487
+licence	under	13	0.13000000	0.69602513
+licence	unless	15	0.15000000	1.91850690
+licence	unless indicated	15	0.15000000	1.99261487
+licence	unless indicated otherwise	15	0.15000000	2.07265758
+licence	use	15	0.15000000	0.90777216
+licence	view	15	0.15000000	1.16978986
+licence	visit	15	0.15000000	1.91850690
+licence	visit http	15	0.15000000	2.15966895
+licence	visit http creativecommons	15	0.15000000	2.47812268
+licence unless	line	15	0.15000000	3.29674752
+licence unless	otherwise	15	0.15000000	3.29674752
+licence unless indicated	line	15	0.15000000	3.39205770
+licence unless indicated	material	15	0.15000000	2.74917236
+licence unless indicated	otherwise	15	0.15000000	3.39205770
+licence visit	licenses	15	0.15000000	3.32384945
+licence visit	org	15	0.15000000	2.23382091
+licence visit	org licenses	15	0.15000000	3.58621372
+licence visit	view	15	0.15000000	2.50102445
+licence visit http	licenses	15	0.15000000	3.56501151
+licence visit http	org	15	0.15000000	2.47498296
+licence visit http	org licenses	15	0.15000000	3.82737577
+licence visit http	view	15	0.15000000	2.74218651
+licenciado	trabalho	9	0.09000000	2.97025618
+licenciado	trabalho est	9	0.09000000	3.37572128
+licenciado	uma	9	0.09000000	2.98894831
+licenciado	uma licen	9	0.09000000	3.01281579
+licenciado com	trabalho	9	0.09000000	3.15257773
+licenciado com	trabalho est	9	0.09000000	3.55804284
+licenciado com	uma	9	0.09000000	3.17126986
+licenciado com	uma licen	9	0.09000000	3.19513735
+licenciado com uma	trabalho	9	0.09000000	3.29567858
+licenciado com uma	trabalho est	9	0.09000000	3.70114368
+licenciados	primeira	9	0.09000000	3.26102944
+licenciados	primeira publica	9	0.09000000	3.16094598
+licenciados	publica	9	0.09000000	2.90963155
+licenciados	todos	9	0.09000000	3.20973615
+licenciados	trabalhos	9	0.09000000	3.37225508
+licenciados	uma	9	0.09000000	3.04610672
+licenciados	uma licen	9	0.09000000	3.06997420
+licenciados com	primeira	9	0.09000000	3.45518545
+licenciados com	primeira publica	9	0.09000000	3.35510200
+licenciados com	publica	9	0.09000000	3.10378757
+licenciados com	todos	9	0.09000000	3.40389216
+licenciados com	trabalhos	9	0.09000000	3.56641109
+licenciados com	uma	9	0.09000000	3.24026274
+licenciados com	uma licen	9	0.09000000	3.26413022
+licenciados com uma	primeira	9	0.09000000	3.60933613
+licenciados com uma	primeira publica	9	0.09000000	3.50925268
+licenciados com uma	publica	9	0.09000000	3.25793825
+licenciados com uma	todos	9	0.09000000	3.55804284
+licenciados com uma	trabalhos	9	0.09000000	3.72056177
+license	licensed under	5	0.05000000	0.44064618
+license	noderivatives	13	0.13000000	1.68624066
+license	non	13	0.13000000	1.84951402
+license	non commercial	13	0.13000000	1.97392274
+license	non commercial use	13	0.13000000	2.15624429
+license	noncommercial	25	0.25000000	2.05248506
+license	noncommercial noderivatives	13	0.13000000	1.77325204
+license	permits	15	0.15000000	1.61133935
+license	permits any	13	0.13000000	1.64541867
+license	permits any non	13	0.13000000	1.68624066
+license	sharing	15	0.15000000	1.46309711
+license	sharing distribution	13	0.13000000	1.91985551
+license	under	5	0.05000000	0.04724395
+license	use	15	0.15000000	1.21450243
+license	use sharing	15	0.15000000	2.09588114
+license	use sharing distribution	13	0.13000000	2.09170577
+licensed	material	13	0.13000000	1.36095677
+licensed	modified	13	0.13000000	2.49524965
+licensed	noderivatives	13	0.13000000	1.80210247
+licensed	noncommercial	25	0.25000000	2.16834686
+licensed	noncommercial noderivatives	13	0.13000000	1.88911385
+licensed	open	15	0.15000000	2.52915120
+licensed	open access	15	0.15000000	2.42551631
+licensed	permission	13	0.13000000	1.73997069
+licensed	permission under	13	0.13000000	2.41520694
+licensed	under	31	0.31000000	1.98765505
+licensed	work	16	0.16000000	2.55978817
+licensed material	modified	13	0.13000000	3.88346524
+licensed material	permission	13	0.13000000	3.12818628
+licensed material	permission under	13	0.13000000	3.80342253
+licensed material	under	13	0.13000000	2.50683279
+licensed under	noderivatives	13	0.13000000	2.02476629
+licensed under	noncommercial	25	0.25000000	2.39101068
+licensed under	noncommercial noderivatives	13	0.13000000	2.11177767
+licensed under	open	15	0.15000000	2.75181502
+licensed under	open access	15	0.15000000	2.64818013
+licensed under	work	16	0.16000000	2.78245199
+licenses	org	15	0.15000000	2.30792888
+licenses	visit	15	0.15000000	3.32384945
+licenses	visit http	15	0.15000000	3.56501151
+licenses	visit http creativecommons	15	0.15000000	3.88346524
+likely	more	5	0.05000000	7.83470896
+limitations	research	6	0.06000000	3.99908715
+limitations	study	10	0.10000000	4.01934371
+line	material	15	0.15000000	2.21854411
+line	otherwise	15	0.15000000	2.86142945
+line	unless	15	0.15000000	3.05558547
+line	unless indicated	15	0.15000000	3.12969344
+line	unless indicated otherwise	15	0.15000000	3.20973615
+link	original	15	0.15000000	2.64175211
+link	original author	15	0.15000000	2.72876349
+link	provide	15	0.15000000	2.53140405
+link	read	15	0.15000000	3.28083207
+link	share	15	0.15000000	2.38367051
+link	shareable	15	0.15000000	2.92943418
+link	sorry	15	0.15000000	3.33489929
+link	source	15	0.15000000	2.45943055
+link	source provide	15	0.15000000	2.56170940
+links	social	5	0.05000000	5.96804818
+literature	present	6	0.06000000	6.09619400
+literature	review	15	0.15000000	5.01438883
+literature	section	7	0.07000000	6.53802676
+literature	study	9	0.09000000	2.84614256
+literature	systematic	7	0.07000000	5.55719750
+literature	through	5	0.05000000	3.14912690
+literature review	systematic	7	0.07000000	7.77017044
+long	medium	15	0.15000000	2.91563680
+long	original	15	0.15000000	3.42312352
+long	original author	15	0.15000000	3.51013490
+long	reproduction	15	0.15000000	2.89249527
+long	term	11	0.11000000	5.90803017
+machine	news	15	0.15000000	2.78054600
+machine	related	15	0.15000000	2.81434338
+machine	related subjects	15	0.15000000	2.98424242
+machine	related subjects suggested	15	0.15000000	3.23555685
+machine	subjects	15	0.15000000	2.92667257
+machine	subjects suggested	15	0.15000000	3.23555685
+machine	subjects suggested using	15	0.15000000	3.47671890
+machine	suggested	15	0.15000000	3.10202545
+machine	suggested using	15	0.15000000	3.30966482
+machine	using	16	0.16000000	2.74730554
+machine learning	news	15	0.15000000	2.86372351
+machine learning	related	15	0.15000000	2.89752089
+machine learning	related subjects	15	0.15000000	3.06741992
+machine learning	related subjects suggested	15	0.15000000	3.31873435
+machine learning	subjects	15	0.15000000	3.00985007
+machine learning	subjects suggested	15	0.15000000	3.31873435
+machine learning	subjects suggested using	15	0.15000000	3.55989641
+machine learning	suggested	15	0.15000000	3.18520296
+machine learning	suggested using	15	0.15000000	3.39284232
+machine learning	using	16	0.16000000	2.83048305
+mail	phd	5	0.05000000	8.24017407
+main	skip	16	0.16000000	6.67155815
+main content	skip	16	0.16000000	7.36470533
+maintaining	while	5	0.05000000	6.80508954
+manage	rev	6	0.06000000	5.20321988
+management	practices	5	0.05000000	7.49823672
+management	research	5	0.05000000	3.86328561
+management	resource	6	0.06000000	7.09277161
+mant	mas	9	0.09000000	3.83467508
+mant	mas concedem	9	0.09000000	4.07583713
+mant	mas concedem revista	9	0.09000000	4.17114731
+mant	revista	9	0.09000000	3.47800013
+mant	revista comunicando	9	0.09000000	3.52929343
+manuscript	read	5	0.05000000	4.14833264
+manuscript	submit	15	0.15000000	7.09277161
+maps	nature remains neutral	15	0.15000000	4.05051933
+maps	neutral	15	0.15000000	3.56501151
+maps	published	15	0.15000000	3.42191067
+maps	regard	15	0.15000000	3.29674752
+maps	remains neutral	15	0.15000000	3.82737577
+mas	primeira	9	0.09000000	3.45518545
+mas	primeira publica	9	0.09000000	3.35510200
+mas	publica	9	0.09000000	3.10378757
+mas	revista	9	0.09000000	3.40389216
+mas	revista comunicando	9	0.09000000	3.45518545
+mas concedem	primeira	9	0.09000000	3.69634751
+mas concedem	primeira publica	9	0.09000000	3.59626405
+mas concedem	publica	9	0.09000000	3.34494962
+mas concedem	revista	9	0.09000000	3.64505422
+mas concedem	revista comunicando	9	0.09000000	3.69634751
+mas concedem revista	primeira	9	0.09000000	3.79165769
+mas concedem revista	primeira publica	9	0.09000000	3.69157423
+mas concedem revista	publica	9	0.09000000	3.44025980
+mas concedem revista	todos	9	0.09000000	3.74036440
+material	modified	13	0.13000000	2.56685080
+material	other	15	0.15000000	2.69721262
+material	other third	15	0.15000000	3.12507866
+material	other third party	15	0.15000000	3.46934821
+material	otherwise	15	0.15000000	2.21854411
+material	parts	13	0.13000000	2.10731847
+material	party	15	0.15000000	2.98912303
+material	permission	13	0.13000000	1.81157184
+material	permission under	13	0.13000000	2.48680809
+material	share	13	0.13000000	2.16566835
+material	share adapted	13	0.13000000	2.85453287
+material	third	15	0.15000000	2.98912303
+material	third party	15	0.15000000	3.28247084
+material	under	13	0.13000000	1.19021835
+material	unless indicated	15	0.15000000	2.48680809
+material	unless indicated otherwise	15	0.15000000	2.56685080
+material derived	parts	13	0.13000000	3.52929343
+material derived	permission	13	0.13000000	3.23354679
+material derived	permission under	13	0.13000000	3.90878305
+material derived	share	13	0.13000000	3.58764331
+material derived	share adapted	13	0.13000000	4.27650783
+material derived	under	13	0.13000000	2.61219331
+mechanisms	support	5	0.05000000	4.70502871
+mechanisms	through	7	0.07000000	4.08913416
+media	org	5	0.05000000	2.69812652
+media	social	7	0.07000000	4.12976870
+mediating	role	5	0.05000000	8.14486389
+medium	non commercial	13	0.13000000	2.64509101
+medium	non commercial use	13	0.13000000	2.82741257
+medium	reproduction	15	0.15000000	2.51992787
+medium	sharing	15	0.15000000	2.13426539
+medium	sharing distribution	13	0.13000000	2.59102379
+medium	use	15	0.15000000	1.88567070
+medium	use sharing	15	0.15000000	2.76704942
+medium	use sharing distribution	13	0.13000000	2.76287405
+mendeley	ris	21	0.21000000	5.01333007
+mendeley	zotero	21	0.21000000	5.41879518
+mendeley ris	zotero	21	0.21000000	5.70647725
+method	research	5	0.05000000	5.29837014
+methodology	review	5	0.05000000	4.46374172
+methods	mixed	5	0.05000000	8.40269300
+methods	study	6	0.06000000	3.76634719
+methods	using	6	0.06000000	4.29455511
+model	study	5	0.05000000	2.75367733
+modified	permission	13	0.13000000	2.94586472
+modified	permission under	13	0.13000000	3.62110098
+more	one	5	0.05000000	5.75526742
+more	urban	5	0.05000000	6.61093353
+most	one	5	0.05000000	6.75856953
+most	studies	6	0.06000000	6.15243372
+national	university	12	0.12000000	3.44328220
+national	university www	12	0.12000000	3.87072621
+national	university www kaznu	12	0.12000000	3.97608673
+national	www	13	0.13000000	3.59076619
+national	www kaznu	12	0.12000000	3.68840466
+national university	www	12	0.12000000	3.78582677
+national university	www kaznu	12	0.12000000	3.96350795
+nations	united	6	0.06000000	8.67095698
+nature	neutral	15	0.15000000	3.07253502
+nature	provided	15	0.15000000	2.90745527
+nature	regard	15	0.15000000	2.80427104
+nature	remains	15	0.15000000	3.33489929
+nature	remains neutral	15	0.15000000	3.33489929
+nature	sharedit	15	0.15000000	3.33489929
+nature	sharedit content	15	0.15000000	3.69157423
+nature	sharedit content sharing	15	0.15000000	4.02804647
+nature	sharing	15	0.15000000	2.23628700
+nature	sharing initiative	15	0.15000000	3.33489929
+nature	springer	15	0.15000000	2.54644193
+nature remains	neutral	15	0.15000000	3.88346524
+nature remains	published	15	0.15000000	3.74036440
+nature remains	published maps	15	0.15000000	3.88346524
+nature remains	regard	15	0.15000000	3.61520125
+nature remains	springer	15	0.15000000	3.35737214
+nature remains neutral	published	15	0.15000000	3.74036440
+nature remains neutral	published maps	15	0.15000000	3.88346524
+nature remains neutral	regard	15	0.15000000	3.61520125
+nature remains neutral	springer	15	0.15000000	3.35737214
+nature sharedit	provided	15	0.15000000	3.71838549
+nature sharedit	sharing	15	0.15000000	3.04721722
+nature sharedit	sharing initiative	15	0.15000000	4.14582950
+nature sharedit	springer	15	0.15000000	3.35737214
+nature sharedit content	provided	15	0.15000000	4.18838912
+nature sharedit content	sharing	15	0.15000000	3.51722085
+nature sharedit content	sharing initiative	15	0.15000000	4.61583313
+nature sharedit content	springer	15	0.15000000	3.82737577
+need	obtain	15	0.15000000	3.30858198
+need	obtain permission	15	0.15000000	3.49090354
+need	obtain permission directly	15	0.15000000	3.49090354
+need	permission	15	0.15000000	2.69640386
+need	permission directly	15	0.15000000	3.49090354
+need	permitted	15	0.15000000	2.79775636
+need	permitted use	15	0.15000000	3.30858198
+need	regulation	16	0.16000000	3.77028681
+need	statutory regulation	15	0.15000000	3.84757848
+need	use	15	0.15000000	2.14369656
+neither	nor	7	0.07000000	9.28999619
+neutral	published	15	0.15000000	3.25485658
+neutral	published maps	15	0.15000000	3.39795742
+neutral	regard	15	0.15000000	3.12969344
+neutral	remains	15	0.15000000	3.66032169
+neutral	springer	15	0.15000000	2.87186433
+neutral	springer nature	15	0.15000000	3.12969344
+neutral	springer nature remains	15	0.15000000	4.01699663
+new	study	5	0.05000000	4.80780107
+news	related	15	0.15000000	2.37351717
+news	related subjects	15	0.15000000	2.54341621
+news	related subjects suggested	15	0.15000000	2.79473064
+news	subjects	16	0.16000000	2.55038488
+news	subjects suggested	15	0.15000000	2.79473064
+news	subjects suggested using	15	0.15000000	3.03589269
+news	suggested	15	0.15000000	2.66119924
+news	suggested using	15	0.15000000	2.86883861
+news	suggested using machine	15	0.15000000	3.03589269
+news	using	15	0.15000000	2.24194081
+news	using machine	15	0.15000000	2.86883861
+news	using machine learning	15	0.15000000	2.94888132
+noderivatives	non	13	0.13000000	2.47812268
+noderivatives	non commercial	13	0.13000000	2.60253139
+noderivatives	non commercial use	13	0.13000000	2.78485295
+noderivatives	noncommercial	13	0.13000000	2.02716725
+noderivatives	permits	13	0.13000000	2.09684717
+noderivatives	permits any	13	0.13000000	2.27402733
+noderivatives	permits any non	13	0.13000000	2.31484932
+noderivatives	under	13	0.13000000	1.63136405
+non	noncommercial noderivatives	13	0.13000000	2.56513406
+non	permits	13	0.13000000	2.26012053
+non	permits any	13	0.13000000	2.43730069
+non	reproduction	13	0.13000000	2.49754077
+non	sharing	13	0.13000000	2.11187829
+non	sharing distribution	13	0.13000000	2.71173754
+non	use	13	0.13000000	1.86328361
+non	use sharing	13	0.13000000	2.74466232
+non	use sharing distribution	13	0.13000000	2.88358779
+non	using	5	0.05000000	1.36571707
+non commercial	noncommercial noderivatives	13	0.13000000	2.68954277
+non commercial	permits	13	0.13000000	2.38452924
+non commercial	permits any	13	0.13000000	2.56170940
+non commercial	reproduction	13	0.13000000	2.62194948
+non commercial	sharing	13	0.13000000	2.23628700
+non commercial	sharing distribution	13	0.13000000	2.83614625
+non commercial	use	13	0.13000000	1.98769232
+non commercial	use sharing	13	0.13000000	2.86907103
+non commercial	use sharing distribution	13	0.13000000	3.00799650
+non commercial use	noncommercial noderivatives	13	0.13000000	2.87186433
+non commercial use	permits	13	0.13000000	2.56685080
+non commercial use	permits any	13	0.13000000	2.74403096
+non commercial use	reproduction	13	0.13000000	2.80427104
+non commercial use	sharing	13	0.13000000	2.41860856
+non commercial use	sharing distribution	13	0.13000000	3.01846780
+noncommercial	permits	13	0.13000000	1.80916510
+noncommercial	permits any	13	0.13000000	1.98634526
+noncommercial	permits any non	13	0.13000000	2.02716725
+noncommercial	under	25	0.25000000	1.99760845
+noncommercial	work	12	0.12000000	2.49717088
+noncommercial noderivatives	permits	13	0.13000000	2.18385855
+noncommercial noderivatives	permits any	13	0.13000000	2.36103870
+noncommercial noderivatives	permits any non	13	0.13000000	2.40186070
+noncommercial noderivatives	under	13	0.13000000	1.71837543
+note	publisher	15	0.15000000	8.52785614
+nova	submiss	9	0.09000000	9.03868176
+nua	peridiocidade	9	0.09000000	5.30101215
+nua	peridiocidade semestral	9	0.09000000	5.70647725
+nua	peridiocidade semestral publica	9	0.09000000	5.99415933
+nua	publica	9	0.09000000	3.79693475
+nua	semestral	9	0.09000000	5.48333370
+nua	semestral publica	9	0.09000000	5.70647725
+number	volume	15	0.15000000	6.73609667
+objectives	research	7	0.07000000	5.29837014
+obtain	permission	15	0.15000000	2.94586472
+obtain	permission directly	15	0.15000000	3.74036440
+obtain	permitted	15	0.15000000	3.04721722
+obtain	permitted use	15	0.15000000	3.55804284
+obtain	use	15	0.15000000	2.39315742
+obtain	view	15	0.15000000	2.65517513
+obtain permission	permitted	15	0.15000000	3.22953877
+obtain permission	permitted use	15	0.15000000	3.74036440
+obtain permission	use	15	0.15000000	2.57547898
+obtain permission	view	15	0.15000000	2.83749669
+obtain permission directly	permitted	15	0.15000000	3.22953877
+obtain permission directly	permitted use	15	0.15000000	3.74036440
+obtain permission directly	use	15	0.15000000	2.57547898
+obtain permission directly	view	15	0.15000000	2.83749669
+obtained	participants	7	0.07000000	4.70502871
+offers	study	6	0.06000000	4.11465389
+one	rather	5	0.05000000	4.52173581
+one	three	5	0.05000000	5.54554689
+one	through	5	0.05000000	3.61913053
+one	two	5	0.05000000	7.54702689
+only	study	5	0.05000000	4.80780107
+open	under	15	0.15000000	2.35841279
+open access	under	15	0.15000000	2.25477790
+orcid	org	20	0.20000000	4.17973106
+org	rev	7	0.07000000	2.70791452
+org	revista	9	0.09000000	1.87714596
+org	revista comunicando	9	0.09000000	1.92843926
+org	s44282	15	0.15000000	2.79343670
+org	sci	6	0.06000000	2.71339399
+org	soc	15	0.15000000	2.67565366
+org	studies	5	0.05000000	2.00497934
+org	v15i2	9	0.09000000	2.92696809
+org	visit	15	0.15000000	2.23382091
+org	visit http	15	0.15000000	2.47498296
+org	visit http creativecommons	15	0.15000000	2.79343670
+org	www	5	0.05000000	1.33482167
+org licenses	visit	15	0.15000000	3.58621372
+org licenses	visit http	15	0.15000000	3.82737577
+org licenses	visit http creativecommons	15	0.15000000	4.14582950
+original	provide	15	0.15000000	3.44769478
+original	source	15	0.15000000	3.37572128
+original	source provide	15	0.15000000	3.47800013
+original author	provide	15	0.15000000	3.53470616
+original author	source	15	0.15000000	3.46273266
+original author	source provide	15	0.15000000	3.56501151
+other	parts	13	0.13000000	3.22887233
+other	party	15	0.15000000	4.11067688
+other	party material	15	0.15000000	4.24663252
+other	third	15	0.15000000	4.11067688
+other	third party	15	0.15000000	4.40402469
+other	third party material	15	0.15000000	4.59090207
+other third	parts	13	0.13000000	3.65673837
+other third	party	15	0.15000000	4.53854293
+other third	party material	15	0.15000000	4.67449857
+other third party	parts	13	0.13000000	4.00100792
+others	similar	14	0.14000000	6.11194236
+others	similar content	14	0.14000000	6.51740747
+others	viewed	14	0.14000000	5.82426029
+otherwise	unless	15	0.15000000	3.05558547
+otherwise	unless indicated	15	0.15000000	3.12969344
+over	time	9	0.09000000	8.52785614
+para	rios	9	0.09000000	6.11194236
+para bibliotec	rios	9	0.09000000	7.94006947
+participants	purpose	5	0.05000000	5.77547012
+participants	research	5	0.05000000	2.32284057
+participants	study	9	0.09000000	2.42005817
+participation	research	7	0.07000000	3.60669412
+participation	study	5	0.05000000	2.77965282
+participation	through	6	0.06000000	3.85274538
+participation	voluntary	5	0.05000000	7.59832018
+particularly	well	5	0.05000000	7.83470896
+parts	party	13	0.13000000	3.52078274
+parts	party material	13	0.13000000	3.65673837
+parts	share	13	0.13000000	2.84042891
+parts	share adapted	13	0.13000000	3.52929343
+parts	share adapted material	13	0.13000000	3.78060786
+parts	third	13	0.13000000	3.52078274
+parts	third party	13	0.13000000	3.81413055
+parts	third party material	13	0.13000000	4.00100792
+party	third	15	0.15000000	4.40258729
+party material	third	15	0.15000000	4.53854293
+pela	rio	5	0.05000000	5.09516009
+pela	rio grande	5	0.05000000	5.68294676
+pela	sul	5	0.05000000	5.27748165
+pela	universidade	6	0.06000000	5.62887953
+pela	universidade federal	5	0.05000000	5.86526831
+pela universidade	rio	5	0.05000000	5.86062793
+pela universidade	sul	5	0.05000000	6.04294949
+pela universidade federal	rio	5	0.05000000	7.24692229
+peridiocidade	publica	9	0.09000000	3.95108543
+peridiocidade	semestral	9	0.09000000	5.63748438
+peridiocidade	semestral publica	9	0.09000000	5.86062793
+peridiocidade semestral	publica	9	0.09000000	4.35655054
+permission	permitted	15	0.15000000	2.43503910
+permission	permitted use	15	0.15000000	2.94586472
+permission	share	13	0.13000000	2.54468228
+permission	share adapted	13	0.13000000	3.23354679
+permission	share adapted material	13	0.13000000	3.48486122
+permission	under	13	0.13000000	1.56923227
+permission	use	15	0.15000000	1.78097931
+permission	view	15	0.15000000	2.04299701
+permission directly	permitted	15	0.15000000	3.22953877
+permission directly	permitted use	15	0.15000000	3.74036440
+permission directly	use	15	0.15000000	2.57547898
+permission directly	view	15	0.15000000	2.83749669
+permission under	share	13	0.13000000	3.21991853
+permission under	share adapted	13	0.13000000	3.90878305
+permission under	share adapted material	13	0.13000000	4.16009748
+permissions	reprints	15	0.15000000	7.83470896
+permissions	rights	15	0.15000000	7.54702689
+permits	reproduction	15	0.15000000	2.25936610
+permits	sharing	15	0.15000000	1.87370362
+permits	sharing distribution	13	0.13000000	2.33046202
+permits	use	15	0.15000000	1.62510894
+permits	use sharing	15	0.15000000	2.50648765
+permits	use sharing distribution	13	0.13000000	2.50231228
+permits any	reproduction	13	0.13000000	2.29344541
+permits any	sharing	13	0.13000000	1.90778293
+permits any	sharing distribution	13	0.13000000	2.50764218
+permits any	use	13	0.13000000	1.65918825
+permits any	use sharing	13	0.13000000	2.54056696
+permits any	use sharing distribution	13	0.13000000	2.67949244
+permits any non	reproduction	13	0.13000000	2.33426741
+permits any non	sharing	13	0.13000000	1.94860493
+permits any non	sharing distribution	13	0.13000000	2.54846417
+permits any non	use	13	0.13000000	1.70001024
+permits any non	use sharing	13	0.13000000	2.58138896
+permits any non	use sharing distribution	13	0.13000000	2.72031443
+permitted	permitted use	15	0.15000000	3.04721722
+permitted	regulation	15	0.15000000	3.44438352
+permitted	statutory	15	0.15000000	3.58621372
+permitted	statutory regulation	15	0.15000000	3.58621372
+permitted	use	15	0.15000000	1.88233180
+permitted use	regulation	15	0.15000000	3.95520915
+permitted use	statutory	15	0.15000000	4.09703934
+permitted use	statutory regulation	15	0.15000000	4.09703934
+play	role	5	0.05000000	8.14486389
+policy	research	5	0.05000000	3.64971151
+portugal	portugu	9	0.09000000	9.03868176
+potential	while	7	0.07000000	6.26609304
+present	study	10	0.10000000	4.33779744
+presents	table	5	0.05000000	6.91841823
+press	university	7	0.07000000	6.02097058
+previous	research	6	0.06000000	5.29837014
+primeira	publica	9	0.09000000	2.79840592
+primeira	revista	9	0.09000000	3.09851051
+primeira	revista comunicando	9	0.09000000	3.14980381
+primeira	todos	9	0.09000000	3.09851051
+primeira	trabalhos	9	0.09000000	3.26102944
+primeira publica	revista	9	0.09000000	2.99842705
+primeira publica	revista comunicando	9	0.09000000	3.04972035
+primeira publica	todos	9	0.09000000	2.99842705
+primeira publica	trabalhos	9	0.09000000	3.16094598
+process	study	5	0.05000000	3.70918878
+process	through	5	0.05000000	4.59995979
+processes	through	5	0.05000000	5.69857207
+profile	view	12	0.12000000	4.04146949
+profile	view author	12	0.12000000	6.84145719
+proposed	through	5	0.05000000	4.91011471
+provide	source	15	0.15000000	3.26537323
+provided	sharedit	15	0.15000000	3.49524194
+provided	sharedit content	15	0.15000000	3.85191688
+provided	sharedit content sharing	15	0.15000000	4.18838912
+provided	sharing	15	0.15000000	2.39662965
+provided	sharing initiative	15	0.15000000	3.49524194
+provided	springer	15	0.15000000	2.70678458
+provided	springer nature	15	0.15000000	2.96461369
+provided	springer nature sharedit	15	0.15000000	3.85191688
+provides	research	5	0.05000000	3.61197118
+provides	study	5	0.05000000	3.12140211
+provides	understanding	5	0.05000000	7.94006947
+publica	revista	9	0.09000000	2.74711262
+publica	revista comunicando	9	0.09000000	2.79840592
+publica	semestral	9	0.09000000	4.13340698
+publica	todos	9	0.09000000	2.74711262
+publica	trabalhos	9	0.09000000	2.90963155
+publicado	trabalho	9	0.09000000	3.02741459
+publicado	trabalho encontra	9	0.09000000	3.80757315
+publicado com	trabalho	9	0.09000000	3.08803921
+publicado com	trabalho encontra	9	0.09000000	3.86819777
+publications	view	15	0.15000000	4.04146949
+publications	view author	15	0.15000000	6.84145719
+publicly	study	5	0.05000000	4.01934371
+published	regard	15	0.15000000	2.98659259
+published	remains	15	0.15000000	3.51722085
+published	remains neutral	15	0.15000000	3.51722085
+published	springer nature remains	15	0.15000000	3.87389579
+published maps	regard	15	0.15000000	3.12969344
+published maps	remains	15	0.15000000	3.66032169
+published maps	remains neutral	15	0.15000000	3.66032169
+published maps	springer nature remains	15	0.15000000	4.01699663
+pubmed	scholar	16	0.16000000	4.94329608
+pubmed	search	15	0.15000000	4.75739670
+pubmed	search author	15	0.15000000	4.91154738
+pubmed google	scholar	15	0.15000000	5.31701249
+pubmed google	search	15	0.15000000	5.19565163
+pubmed google	search author	15	0.15000000	5.34980231
+pubmed google scholar	search	15	0.15000000	5.48333370
+pubmed google scholar	search author	15	0.15000000	5.63748438
+purpose	study	7	0.07000000	4.26880457
+purposively	selected	5	0.05000000	8.93332125
+qualitative	study	9	0.09000000	4.23243692
+que	uma	5	0.05000000	5.18617289
+questions	research	5	0.05000000	5.29837014
+rather	single	5	0.05000000	6.60117735
+rather	study	7	0.07000000	2.11898223
+rather	support	5	0.05000000	3.62564779
+rather	test	5	0.05000000	5.90803017
+rather	through	6	0.06000000	2.85560255
+rather	validated	5	0.05000000	6.60117735
+reasonable	request	5	0.05000000	6.22527105
+received	research	8	0.08000000	4.66976148
+recent	research	5	0.05000000	4.60522296
+record	version	15	0.15000000	7.14156178
+regard	remains	15	0.15000000	3.39205770
+regard	remains neutral	15	0.15000000	3.39205770
+regard	springer	15	0.15000000	2.60360034
+regard	springer nature	15	0.15000000	2.86142945
+regard	springer nature remains	15	0.15000000	3.74873265
+regulation	statutory	15	0.15000000	4.49420565
+regulation	use	15	0.15000000	2.79032373
+related	subjects	15	0.15000000	2.51964374
+related	subjects suggested	15	0.15000000	2.82852802
+related	subjects suggested using	15	0.15000000	3.06969007
+related	suggested	15	0.15000000	2.69499662
+related	suggested using	15	0.15000000	2.90263599
+related	suggested using machine	15	0.15000000	3.06969007
+related	using	15	0.15000000	2.27573819
+related	using machine	15	0.15000000	2.90263599
+related	using machine learning	15	0.15000000	2.98267870
+related subjects	suggested	15	0.15000000	2.86489566
+related subjects	suggested using	15	0.15000000	3.07253502
+related subjects	suggested using machine	15	0.15000000	3.23958911
+related subjects	using	15	0.15000000	2.44563723
+related subjects	using machine	15	0.15000000	3.07253502
+related subjects	using machine learning	15	0.15000000	3.15257773
+related subjects suggested	using	15	0.15000000	2.69695166
+related subjects suggested	using machine	15	0.15000000	3.32384945
+related subjects suggested	using machine learning	15	0.15000000	3.40389216
+relationships	through	5	0.05000000	4.59995979
+remains	springer	15	0.15000000	3.13422859
+remains	springer nature	15	0.15000000	3.39205770
+remains neutral	springer	15	0.15000000	3.13422859
+remains neutral	springer nature	15	0.15000000	3.39205770
+reported	table	5	0.05000000	6.22527105
+reported	through	5	0.05000000	5.00542489
+reproduction	sharing	15	0.15000000	2.11112386
+reproduction	sharing distribution	13	0.13000000	2.56788226
+reproduction	use	15	0.15000000	1.86252917
+reproduction	use sharing	15	0.15000000	2.74390789
+reproduction	use sharing distribution	13	0.13000000	2.73973252
+research	review	9	0.09000000	2.72491009
+research	saved	15	0.15000000	4.60522296
+research	social	9	0.09000000	2.22773655
+research	specific	5	0.05000000	3.96336907
+research	study	12	0.12000000	1.35517151
+research	support	5	0.05000000	2.32284057
+research	systematic	5	0.05000000	3.44207215
+research	technology	7	0.07000000	3.37307927
+research	through	6	0.06000000	1.55279534
+research	university	8	0.08000000	2.16287592
+research	used	6	0.06000000	3.42656796
+research	view	15	0.15000000	1.91059577
+research	view saved	15	0.15000000	5.29837014
+resources	social	7	0.07000000	5.96804818
+responsibility	social	6	0.06000000	5.96804818
+results	show	7	0.07000000	7.28466262
+results	using	6	0.06000000	3.79556395
+review	section	5	0.05000000	5.58975298
+review	studies	6	0.06000000	3.77964437
+review	study	6	0.06000000	1.82887591
+review	systematic	13	0.13000000	5.56443517
+review	systematic literature	7	0.07000000	6.46522172
+review	through	6	0.06000000	2.71964692
+review	using	6	0.06000000	2.35708383
+revista	todos	9	0.09000000	3.04721722
+revista comunicando	todos	9	0.09000000	3.09851051
+rio	sul	5	0.05000000	5.04969772
+rio	universidade	6	0.06000000	5.40109560
+rio	universidade federal	5	0.05000000	5.63748438
+rio grande	sul	5	0.05000000	5.63748438
+rio grande	universidade	5	0.05000000	5.80656071
+rio grande	universidade federal	5	0.05000000	6.22527105
+ris	zotero	21	0.21000000	5.01333007
+ris	zotero mendeley	21	0.21000000	5.70647725
+risco	vol	9	0.09000000	7.24692229
+role	shaping	6	0.06000000	8.14486389
+rural	study	5	0.05000000	3.64465026
+rural	urban	6	0.06000000	7.42186374
+saharan	sub	5	0.05000000	7.83470896
+saharan africa	sub	5	0.05000000	8.52785614
+saved	view	15	0.15000000	4.44693460
+saved research	view	15	0.15000000	5.14008178
+scale	small	5	0.05000000	9.62646843
+scholar	search	15	0.15000000	4.75739670
+scholar	search author	15	0.15000000	4.91154738
+sci	social	5	0.05000000	3.62624238
+science	technology	6	0.06000000	7.36470533
+sciences	social	9	0.09000000	5.07423031
+sciences	university	6	0.06000000	4.72168760
+semi	structured	9	0.09000000	6.61093353
+semi	structured interviews	5	0.05000000	7.94006947
+several	studies	5	0.05000000	5.97011217
+several	through	6	0.06000000	5.09243627
+share	under	13	0.13000000	1.92332879
+share adapted	under	13	0.13000000	2.61219331
+share adapted material	under	13	0.13000000	2.86350773
+shareable	sorry	15	0.15000000	4.53887209
+shareable link	sorry	15	0.15000000	4.65665513
+sharedit	sharing	15	0.15000000	2.82407366
+sharedit	sharing initiative	15	0.15000000	3.92268595
+sharedit	springer	15	0.15000000	3.13422859
+sharedit	springer nature	15	0.15000000	3.39205770
+sharedit content	sharing	15	0.15000000	3.18074861
+sharedit content	sharing initiative	15	0.15000000	4.27936090
+sharedit content	springer	15	0.15000000	3.49090354
+sharedit content	springer nature	15	0.15000000	3.74873265
+sharedit content sharing	springer	15	0.15000000	3.82737577
+sharedit content sharing	springer nature	15	0.15000000	4.08520488
+sharing	springer	15	0.15000000	2.03561630
+sharing	springer nature	15	0.15000000	2.29344541
+sharing	springer nature sharedit	15	0.15000000	3.18074861
+sharing	use	15	0.15000000	1.47686669
+sharing distribution	use	13	0.13000000	1.93362510
+sharing initiative	springer	15	0.15000000	3.13422859
+sharing initiative	springer nature	15	0.15000000	3.39205770
+sharing initiative	springer nature sharedit	15	0.15000000	4.27936090
+shows	study	6	0.06000000	4.80780107
+significant	statistically	8	0.08000000	9.15646480
+similar	viewed	14	0.14000000	6.11194236
+similar content	viewed	14	0.14000000	6.51740747
+size	table	14	0.14000000	5.89391391
+social	study	10	0.10000000	1.84252800
+social	through	7	0.07000000	2.37662406
+social	trust	5	0.05000000	4.48644364
+social	while	6	0.06000000	3.32899085
+social	within	5	0.05000000	3.25999798
+states	united	7	0.07000000	8.67095698
+statutory	use	15	0.15000000	2.93215393
+statutory regulation	use	15	0.15000000	2.93215393
+structured	through	5	0.05000000	3.78164946
+studies	technology	5	0.05000000	4.49680643
+studies	through	5	0.05000000	2.83067317
+studies	used	5	0.05000000	4.70444579
+studies	while	5	0.05000000	3.93719064
+study	support	9	0.09000000	2.42005817
+study	technology	5	0.05000000	2.54603797
+study	theory	5	0.05000000	4.11465389
+study	therefore	7	0.07000000	3.28797531
+study	three	5	0.05000000	2.80632107
+study	through	9	0.09000000	1.46769138
+study	used	11	0.11000000	3.54213469
+study	uses	7	0.07000000	4.80780107
+study	using	8	0.08000000	0.98734526
+study	while	5	0.05000000	1.98642218
+study	within	6	0.06000000	2.28207242
+subjects	suggested	15	0.15000000	2.80732581
+subjects	suggested using	15	0.15000000	3.01496517
+subjects	suggested using machine	15	0.15000000	3.18201926
+subjects	using	15	0.15000000	2.38806738
+subjects	using machine	15	0.15000000	3.01496517
+subjects	using machine learning	15	0.15000000	3.09500788
+subjects suggested	using	15	0.15000000	2.69695166
+subjects suggested	using machine	15	0.15000000	3.32384945
+subjects suggested	using machine learning	15	0.15000000	3.40389216
+suggested	using	15	0.15000000	2.56342026
+suggested	using machine	15	0.15000000	3.19031806
+suggested	using machine learning	15	0.15000000	3.27036077
+sul	universidade	5	0.05000000	5.40109560
+sul	universidade federal	5	0.05000000	5.81980594
+support	systems	5	0.05000000	5.37000502
+support	while	6	0.06000000	4.01188153
+survey	using	5	0.05000000	4.46054025
+table	test	5	0.05000000	6.22527105
+taken	together	7	0.07000000	9.28999619
+theory	through	5	0.05000000	5.00542489
+therefore	through	5	0.05000000	3.84227408
+through	use	5	0.05000000	0.95016772
+through	using	6	0.06000000	1.59043419
+through	well	5	0.05000000	4.59995979
+through	while	5	0.05000000	2.87719319
+todos	trabalhos	9	0.09000000	3.20973615
+todos	uma	9	0.09000000	2.88358779
+todos	uma licen	9	0.09000000	2.90745527
+trabalho	uma	9	0.09000000	2.70126624
+trabalho	uma licen	9	0.09000000	2.72513372
+trabalho est	uma	9	0.09000000	3.10673134
+trabalho est	uma licen	9	0.09000000	3.13059883
+trabalho est licenciado	uma	9	0.09000000	3.31437071
+trabalho est licenciado	uma licen	9	0.09000000	3.33823819
+trabalhos	uma	9	0.09000000	3.04610672
+trabalhos	uma licen	9	0.09000000	3.06997420
+under	work	16	0.16000000	2.38904975
+university	www	12	0.12000000	3.35838276
+university	www kaznu	12	0.12000000	3.53606393
+using	within	5	0.05000000	2.62795879
+view	visit	15	0.15000000	2.50102445
+view	visit http	15	0.15000000	2.74218651
+view	visit http creativecommons	15	0.15000000	3.06064024
+while	within	5	0.05000000	4.09703934
