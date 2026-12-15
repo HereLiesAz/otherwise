@@ -1,0 +1,63 @@
+{
+  "documents": 417,
+  "fields": [
+    {
+      "sector": "invention",
+      "field": "crowdfunding",
+      "documents": 100,
+      "nodes": 2450,
+      "edges": 4280,
+      "nonempty_vectors": 1152
+    },
+    {
+      "sector": "invention",
+      "field": "diy",
+      "documents": 67,
+      "nodes": 1985,
+      "edges": 1343,
+      "nonempty_vectors": 513
+    },
+    {
+      "sector": "invention",
+      "field": "emerging_tech",
+      "documents": 100,
+      "nodes": 4992,
+      "edges": 10447,
+      "nonempty_vectors": 1906
+    },
+    {
+      "sector": "invention",
+      "field": "foss",
+      "documents": 100,
+      "nodes": 6769,
+      "edges": 20894,
+      "nonempty_vectors": 2866
+    },
+    {
+      "sector": "invention",
+      "field": "startups",
+      "documents": 50,
+      "nodes": 3854,
+      "edges": 9919,
+      "nonempty_vectors": 1726
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "invention",
+  "cross_shard_duplicates": 85,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
