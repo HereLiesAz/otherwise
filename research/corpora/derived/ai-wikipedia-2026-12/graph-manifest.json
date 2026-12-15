@@ -1,0 +1,119 @@
+{
+  "documents": 4506,
+  "fields": [
+    {
+      "sector": "ai",
+      "field": "agents_orchestration",
+      "documents": 99,
+      "nodes": 2093,
+      "edges": 1365,
+      "nonempty_vectors": 476
+    },
+    {
+      "sector": "ai",
+      "field": "automation",
+      "documents": 865,
+      "nodes": 12190,
+      "edges": 36214,
+      "nonempty_vectors": 4013
+    },
+    {
+      "sector": "ai",
+      "field": "computer_vision",
+      "documents": 628,
+      "nodes": 9553,
+      "edges": 29714,
+      "nonempty_vectors": 3584
+    },
+    {
+      "sector": "ai",
+      "field": "fiction",
+      "documents": 257,
+      "nodes": 7210,
+      "edges": 9380,
+      "nonempty_vectors": 1895
+    },
+    {
+      "sector": "ai",
+      "field": "hypothetical",
+      "documents": 80,
+      "nodes": 2924,
+      "edges": 1878,
+      "nonempty_vectors": 659
+    },
+    {
+      "sector": "ai",
+      "field": "llm",
+      "documents": 621,
+      "nodes": 8409,
+      "edges": 22610,
+      "nonempty_vectors": 3025
+    },
+    {
+      "sector": "ai",
+      "field": "neural_nets",
+      "documents": 344,
+      "nodes": 7148,
+      "edges": 18375,
+      "nonempty_vectors": 2581
+    },
+    {
+      "sector": "ai",
+      "field": "nonfiction",
+      "documents": 400,
+      "nodes": 4548,
+      "edges": 9642,
+      "nonempty_vectors": 1747
+    },
+    {
+      "sector": "ai",
+      "field": "prompting",
+      "documents": 93,
+      "nodes": 1890,
+      "edges": 657,
+      "nonempty_vectors": 362
+    },
+    {
+      "sector": "ai",
+      "field": "research_experimental",
+      "documents": 595,
+      "nodes": 8948,
+      "edges": 27605,
+      "nonempty_vectors": 3340
+    },
+    {
+      "sector": "ai",
+      "field": "robotics",
+      "documents": 413,
+      "nodes": 6670,
+      "edges": 9869,
+      "nonempty_vectors": 2109
+    },
+    {
+      "sector": "ai",
+      "field": "safety_alignment",
+      "documents": 111,
+      "nodes": 3581,
+      "edges": 2810,
+      "nonempty_vectors": 954
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "ai",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
