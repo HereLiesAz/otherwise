@@ -5,10 +5,10 @@
 - [x] npm package (selection and feedback layer, CLI, compiled engine), 9 tests plus CLI regression
 - [x] Python port, 67 tests
 - [x] Skill builder, data package builder
-- [x] .azp package built and verified (docs/AZP.md); store submission awaits Az
+- [x] .azp package built and verified (docs/AZP.md); the store already lists 0.1.1 (HereLiesAz/azphalt submissions); the update pull request awaits Az
 - [x] SWOW and idioms in every distribution (hard deps; scripts/verify-fresh-install.sh; BundledDataTest)
 - [x] IMAGE_PREMISE mode in Kotlin, JS CLI and Python (meanings only; goldens in tests/fixtures/prompt-image-premise-golden.txt)
-- [ ] Version bump (minor, additive) before tagging, after Az confirms the tag plan
+- [x] Version bump to 0.6.0 in every file that carries it (Az chose v0.6.0, 2026-12-15); tag `v0.6.0` itself waits for Az
 - [ ] CI: central workflows requested in .github/workflow-request.yml; first central run unverified
 - [ ] Publish (needs Az's go-ahead and accounts, docs/PUBLISHING.md)
 - [ ] Python parity for the JS CLI's select/swow subcommands (not ported)
@@ -83,6 +83,14 @@ Build order: USPTO, Gutenberg, Kickstarter dumps, Hacker News, Reddit, StackExch
 - noaa.gov: 500 rows at `--from 2018`, all `http` (CDX `original` is the crawl URL, not what the site serves), so 0 survived the https-only rule. Fix: `archived_key` treats http (port 80/none) as its https equivalent; refused: other ports, userinfo, non-http(s). Test `test_http_originals_count_as_their_https_equivalent`.
 - [ ] Rerun the science Wayback crawl in the crawler repo and confirm noaa.gov yields documents.
 - [ ] GitLab is out of compute minutes; crawls now run in `azcamehere/otherwise-crawler` (Actions > Acquire).
+
+## Release 0.6.0 (Az: "Use v0.6.0", 2026-12-15)
+
+- [x] Versions aligned at 0.6.0 (`version.properties`, `kotlin/build.gradle.kts`, `kotlin/data/build.gradle.kts`, `js/package.json` and its data dependency, `python/pyproject.toml` and its data pin, `python/otherwise/__init__.py`, `azp/manifest.json`, `azp/package.json` and lock, `scripts/build_data_packages.py`); docs/PUBLISHING.md and docs/AZP.md state what was checked
+- [ ] Az: confirm npm scope `@hereliesaz` and the central `NPM_AUTH_TOKEN`; register PyPI trusted publishers for `otherwise-engine` and `otherwise-engine-data`; first central run is unverified
+- [ ] Az: merge the PRs that should be in the release, then tag `v0.6.0` (publishes data packages and engine through the central workflows; data packages must land before the engine)
+- [ ] Az: store update PR to HereLiesAz/azphalt (skill 0.6.0) and, if wanted, the seed pack as a new submission (this session has read access only)
+- [ ] `scripts/verify-fresh-install.sh` before tagging (needs network installs)
 
 ## Aive consumption (request relayed 2026-12-15; HereLiesAz/aive uses the Kotlin module for bisociation)
 

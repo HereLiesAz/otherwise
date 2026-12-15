@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "otherwise-engine"
-version = "0.2.1"
+version = "0.6.0"
 description = "Make AI fight the slop for you. Python port of the otherwise engine: bisociative ranking, word-association remoteness and synthesis prompts."
 readme = "README.md"
 requires-python = ">=3.9"
 # The data installs with the engine so SWOW and the idioms work out of the box. The code is MIT; the data packages carry their
 # own licences (SWOW is CC BY-NC-ND 3.0, non-commercial); see their NOTICE.md.
-dependencies = ["otherwise-engine-data==0.2.1"]
+dependencies = ["otherwise-engine-data==0.6.0"]
 license = { text = "MIT" }
 classifiers = [
     "Programming Language :: Python :: 3",

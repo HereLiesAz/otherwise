@@ -1,6 +1,6 @@
 # .azp package for the azphalt store
 
-Status: **built, not submitted.** `azp/` holds the package source; nothing has been sent to the store.
+Status: **built; the store already lists an earlier version.** `azp/` holds the package source. `HereLiesAz/azphalt` has `submissions/com.hereliesaz.azphalt.otherwise` at version 0.1.1 (checked 2026-12-15); updating it to the current skill is a pull request to that repository (the manifest version and the rebuilt skill files), which CI packages and validates and a maintainer reviews. The registry sync signs the result with the store's key.
 
 ~~~sh
 python3 scripts/build_skill.py      # assembles build/otherwise
