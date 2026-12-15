@@ -234,5 +234,137 @@ class FilterTests(unittest.TestCase):
         self.assertIn("boilerplate", r.stdout)
 
 
+class RemovedSetTests(unittest.TestCase):
+    """Complement set (--removed-output) and induced own-co-occurrence graphs."""
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.root = Path(self._tmp.name)
+        self.derived = self.root / "derived"
+        self.derived.mkdir()
+        self.params = dict(ft.DEFAULTS, min_runs=3, min_sectors=3, min_web_runs=3, min_web_sectors=3,
+                           web_decile=0.9, scholarly_max=0.5)
+        # three web runs, three sectors; n1 n2 n3 are top-rate furniture; r is an ordinary term.
+        mean_rates = [(0.4, 0.1, 0.4), (0.2, 0.1, 0.4), (0.3, 0.1, 0.4)]
+        for (run, key), (r12, r13, r23) in zip([("wayback-a", "science--physics"), ("wayback-b", "business--finance"),
+                                                ("commoncrawl-c", "creative--music")], mean_rates):
+            make_run(self.derived, run, {key: spec(
+                ranked(["n1", "n2", "n3", "n4", "r"], n=80),
+                edges={("n1", "n2"): (2, r12, 1.0), ("n1", "n3"): (3, r13, 1.0), ("n2", "n3"): (4, r23, 1.0),
+                       ("n1", "r"): (5, 0.5, 1.0), ("filler0", "n2"): (6, 0.5, 1.0), ("filler0", "r"): (7, 0.5, 1.0)},
+                vectors={"n1": {"n2": 0.6, "r": 0.8}, "n2": {"n1": 0.6, "n3": 0.8}, "n3": {"n1": 0.6, "n2": 0.8},
+                         "n4": {}, "r": {"n1": 1.0}, "filler0": {"r": 1.0}})})
+        make_run(self.derived, "arxiv", {"science--physics": spec(
+            ranked(["r"], n=80) | {"n1": 0.0004, "n2": 0.0005, "n3": 0.0006, "n4": 0.0007},
+            edges={("n1", "r"): (2, 0.5, 1.0)}, vectors={"n1": {"r": 1.0}, "r": {"n1": 1.0}})})
+
+    def out(self, name):
+        return self.root / name
+
+    def go(self, name="f", removed=None, own=None, own_global=None, removed_global=False, scope="web", **kw):
+        return ft.run_derived(self.derived, self.out(name), None, (), self.params, ft.WEB_PREFIXES, (), set(),
+                              False, 0, 0, 50, 95, scope, removed and self.out(removed), removed_global,
+                              own and self.out(own), own_global and self.out(own_global))
+
+    def rows(self, path):
+        return [l for l in Path(path).read_text().splitlines()[1:]]
+
+    def test_partition_nodes_edges(self):
+        r = self.go(removed="rem")
+        self.assertEqual(r["fields"][0]["nodes_removed"], 4)
+        for run, key in [("wayback-a", "science--physics"), ("wayback-b", "business--finance"),
+                         ("commoncrawl-c", "creative--music")]:
+            for name in ("nodes.tsv", "edges.tsv"):
+                orig = self.rows(self.derived / run / key / name)
+                kept = self.rows(self.out("f") / run / key / name)
+                gone = self.rows(self.out("rem") / run / key / name)
+                self.assertEqual(sorted(kept + gone), sorted(orig))
+                self.assertEqual(len(set(kept) & set(gone)), 0)
+            self.assertEqual((self.out("rem") / run / key / "nodes.tsv").read_text().splitlines()[0],
+                             "term\tdocument_frequency\tbalanced_rate")
+            self.assertEqual(len(self.rows(self.out("rem") / run / key / "edges.tsv")), 5)  # edges with a removed endpoint
+        m = json.loads((self.out("rem") / "removed-manifest.json").read_text())
+        self.assertEqual(m["kind"], "removed_terms")
+        self.assertFalse(m["raw_text_retained"])
+        self.assertIn("equal the source", m["partition"])
+        self.assertEqual(json.loads((self.out("rem") / "wayback-a" / "graph-manifest.json").read_text())["kind"], "removed_terms")
+        self.assertTrue((self.out("rem") / "removed-terms.tsv").is_file())
+
+    def test_removed_vectors_are_source_bytes(self):
+        self.go(removed="rem")
+        src = (self.derived / "wayback-a" / "science--physics" / "vectors.jsonl").read_text().splitlines(True)
+        want = [l for l in src if json.loads(l)["term"] in {"n1", "n2", "n3", "n4"}]
+        got = (self.out("rem") / "wayback-a" / "science--physics" / "vectors.jsonl").read_text().splitlines(True)
+        self.assertEqual(got, want)
+
+    def test_removed_refusals_scope_determinism_untouched(self):
+        before = tree_hash(self.derived)
+        self.out("rem").mkdir()
+        with self.assertRaises(ValueError):
+            self.go("f0", removed="rem")
+        self.assertFalse(self.out("f0").exists())
+        self.go("f1", removed="r1", own="o1", own_global="g1", removed_global=True)
+        self.go("f2", removed="r2", own="o2", own_global="g2", removed_global=True)
+        for a, b in (("f1", "f2"), ("r1", "r2"), ("o1", "o2"), ("g1", "g2")):
+            self.assertEqual(tree_hash(self.out(a)), tree_hash(self.out(b)), a)
+        self.assertEqual(tree_hash(self.derived), before)
+        self.assertFalse((self.out("r1") / "arxiv").exists())  # scope web: non-web runs left out
+        self.assertFalse((self.out("o1") / "arxiv").exists())
+        self.go("f3", removed="r3", scope="all")
+        self.assertTrue((self.out("r3") / "arxiv" / "science--physics" / "nodes.tsv").is_file())
+        for name in ("o1", "g1"):
+            with self.assertRaises(ValueError):
+                self.go("f4", own=name)
+
+    def test_removed_global_sums_and_renormalizes(self):
+        self.go(removed="rem", removed_global=True)
+        g = self.out("rem") / "global"
+        nodes = {l.split("\t")[0]: l.split("\t") for l in self.rows(g / "nodes.tsv")}
+        self.assertEqual(nodes["n1"][1], str(3 * 3))
+        vec = {json.loads(l)["term"]: json.loads(l)["context"] for l in (g / "vectors.jsonl").read_text().splitlines()}
+        self.assertAlmostEqual(vec["n1"]["n2"], 0.6, places=6)  # three identical unit vectors -> same direction
+        self.assertAlmostEqual(sum(v * v for v in vec["n1"].values()), 1.0, places=6)
+        src = json.loads((g / "vector-sources.jsonl").read_text().splitlines()[0])
+        self.assertEqual(src["n_contributions"], 3)
+        self.assertEqual({c["run"] for c in src["contributions"]}, {"wayback-a", "wayback-b", "commoncrawl-c"})
+
+    def test_own_induced_subgraph_and_ppmi(self):
+        self.go(own="own")
+        d = self.out("own") / "wayback-a" / "science--physics"
+        edges = [l.split("\t") for l in self.rows(d / "edges.tsv")]
+        self.assertEqual({(e[0], e[1]) for e in edges}, {("n1", "n2"), ("n1", "n3"), ("n2", "n3")})
+        self.assertEqual({e[2] for e in edges}, {"2", "3", "4"})
+        r12, r13, r23 = 0.4, 0.1, 0.4
+        marg = {"n1": r12 + r13, "n2": r12 + r23, "n3": r13 + r23}
+        total = sum(marg.values())
+        want = {"n1 n2": r12, "n1 n3": r13, "n2 n3": r23}
+        for a, b, _df, _r, ppmi in edges:
+            p = math.log(want[f"{a} {b}"] * total / (marg[a] * marg[b]))
+            self.assertAlmostEqual(float(ppmi), max(p, 0.0), places=6)
+        vec = {json.loads(l)["term"]: json.loads(l)["context"] for l in (d / "vectors.jsonl").read_text().splitlines()}
+        self.assertEqual(vec["n4"], {})  # isolated removed term
+        self.assertNotIn("r", vec)
+        for ctx in vec.values():
+            if ctx:
+                self.assertAlmostEqual(sum(v * v for v in ctx.values()), 1.0, places=6)
+        m = json.loads((self.out("own") / "removed-own-manifest.json").read_text())
+        self.assertEqual(m["kind"], "removed_terms_own_cooccurrence")
+        self.assertIn("pair counts", m["method"])
+
+    def test_own_global_sums_and_means(self):
+        self.go(own_global="og")
+        g = self.out("og")
+        edges = {(l.split("\t")[0], l.split("\t")[1]): l.split("\t") for l in self.rows(g / "edges.tsv")}
+        self.assertEqual(edges["n1", "n2"][2], str(2 * 3))  # df summed over three graphs
+        self.assertAlmostEqual(float(edges["n1", "n2"][3]), (0.4 + 0.2 + 0.3) / 3)  # rate averaged
+        nodes = {l.split("\t")[0]: l.split("\t") for l in self.rows(g / "nodes.tsv")}
+        self.assertEqual(nodes["n1"][1], "9")
+        self.assertNotIn("r", nodes)
+        vec = {json.loads(l)["term"]: json.loads(l)["context"] for l in (g / "vectors.jsonl").read_text().splitlines()}
+        self.assertEqual(vec["n4"], {})
+        self.assertGreater(len(vec["n1"]), 0)
+
+
 if __name__ == "__main__":
     unittest.main()

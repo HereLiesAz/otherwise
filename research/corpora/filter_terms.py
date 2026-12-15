@@ -29,7 +29,12 @@ Reasons, in priority order:
   conditions are replaced by: contributed by at least W web runs and by no non-web run.
 - empty_vector: with --drop-empty-vectors, or small_context with --min-context-size N: the term's vector has fewer than N
   non-zero context entries after boilerplate terms are removed from contexts. Evaluated once; no cascade.
-Edges touching a removed term are dropped (their balanced_rate and context_ppmi are NOT recomputed). Vectors drop removed
+With --removed-output DIR (new dir) the complement is also written in the same layout: the removed terms' original node
+rows, exactly the edges that were dropped, and the removed terms' original vector lines byte for byte, plus
+removed-terms.tsv, removed-manifest.json and per-run graph-manifest.json (kind removed_terms), so filtered + removed ==
+original per run and field. --removed-global adds global/: one cross-run set (summed document_frequency, one vector
+per term summed from its unit vectors with equal weights and re-normalized, vector-sources.jsonl with where each term
+was removed). Scope applies. Edges touching a removed term are dropped (their balanced_rate and context_ppmi are NOT recomputed). Vectors drop removed
 terms and removed context entries, then are re-L2-normalized. Fields with fewer than --degenerate-below terms are listed
 in the report and, if fewer than --min-field-terms, omitted (recorded).
 """
@@ -46,6 +51,12 @@ from pathlib import Path
 
 import merge_derived as md
 
+OWN_NOTE = ("Induced subgraph on the removed terms: nodes are removed terms, edges are source edges with both endpoints "
+            "removed (document_frequency and balanced_rate unchanged). Source graphs hold pair counts, not text, so own "
+            "co-occurrence means pairs of removed terms that co-occurred within the source window. context_ppmi and vectors "
+            "are RECOMPUTED on this subgraph with corpus_graph.render_graph's formula (marginals over the subgraph's edges "
+            "from balanced_rate, positive PMI only, L2-normalized); they differ from the complement set's originals, which "
+            "keep the source PPMI and vectors computed against all terms. Terms with no removed neighbour get an empty vector.")
 DEFAULTS = {"min_runs": 3, "min_sectors": 3, "min_web_runs": 2, "min_web_sectors": 3, "web_decile": 0.9, "scholarly_max": 0.8}
 SCHOLARLY = None  # default: every selected run that is not web-crawled
 WEB_PREFIXES = ("wayback-", "commoncrawl-")
@@ -168,8 +179,9 @@ def write_vector_file(path_in, path_out, removed):
     return count_in, count_out, empty
 
 
-def filter_field(src_dir, out_dir, boiler, stop, drop_empty, min_context, max_bytes, run, field, terms_writer):
-    """Rewrite one field; returns its report row."""
+def filter_field(src_dir, out_dir, boiler, stop, drop_empty, min_context, max_bytes, run, field, terms_writer,
+                 removed_dir=None, removed_terms_writer=None, gacc=None, own_dir=None, own_total=None):
+    """Rewrite one field; returns its report row. With removed_dir, also write the complement (original rows)."""
     nodes = list(md.read_tsv(src_dir / "nodes.tsv", md.NODE_HEADER))
     reasons = {}
     for term, _df, _r in nodes:
@@ -209,19 +221,137 @@ def filter_field(src_dir, out_dir, boiler, stop, drop_empty, min_context, max_by
     for term in sorted(reasons):
         kind, ev = reasons[term]
         terms_writer.writerow([term, run, field, kind, ev])
+        if removed_terms_writer:
+            removed_terms_writer.writerow([term, run, field, kind, ev])
     by_reason = Counter(k for k, _ in reasons.values())
-    return {"run": run, "field": field, "nodes_in": len(nodes), "nodes_out": len(nodes) - len(removed),
-            "edges_in": edges_in, "edges_out": edges_out, "empty_vectors_out": empty,
-            "removed_by_reason": dict(sorted(by_reason.items()))}
+    row = {"run": run, "field": field, "nodes_in": len(nodes), "nodes_out": len(nodes) - len(removed),
+           "edges_in": edges_in, "edges_out": edges_out, "empty_vectors_out": empty,
+           "removed_by_reason": dict(sorted(by_reason.items()))}
+    if removed_dir is not None:
+        row.update(write_removed(src_dir, removed_dir, nodes, removed, reasons, max_bytes, run, field, gacc))
+    if own_dir is not None or own_total is not None:
+        row.update(write_own(src_dir, own_dir, nodes, removed, max_bytes, own_total))
+    return row
+
+
+def induced_raw(src_dir, nodes, removed):
+    """Raw sums (as merge_derived.finalize takes) of the subgraph induced on the removed terms of one field."""
+    nd, nr, nw = defaultdict(int), defaultdict(float), defaultdict(float)
+    ed, er, ew = defaultdict(int), defaultdict(float), defaultdict(float)
+    for term, df, rate in nodes:
+        if term in removed:
+            nd[term] += int(df)
+            nr[term] += float(rate)
+            nw[term] += 1.0
+    for a, b, df, rate, _ppmi in md.read_tsv(src_dir / "edges.tsv", md.EDGE_HEADER):
+        if a in removed and b in removed:
+            edge = (a, b) if a <= b else (b, a)
+            ed[edge] += int(df)
+            er[edge] += float(rate)
+            ew[edge] += 1.0
+    return nd, nr, nw, ed, er, ew
+
+
+def write_own(src_dir, own_dir, nodes, removed, max_bytes, own_total):
+    """Induced subgraph on removed terms with PPMI and vectors recomputed as render_graph does (min_df 1)."""
+    raw = induced_raw(src_dir, nodes, removed)
+    if own_total is not None:
+        md.add_raw(own_total, raw)
+    out = {}
+    if own_dir is not None:
+        n, e, v = md.finalize(raw, 1)
+        own_dir.parent.mkdir(parents=True, exist_ok=True)
+        md.write_field(own_dir, n, e, v, max_bytes)
+        out = {"own_nodes": len(n), "own_edges": len(e), "own_nonempty_vectors": sum(bool(x) for x in v.values())}
+    return out
+
+
+def write_removed(src_dir, removed_dir, nodes, removed, reasons, max_bytes, run, field, gacc):
+    """Complement of the filtered copy: original node rows, dropped edges and original vector lines."""
+    removed_dir.mkdir(parents=True)
+    rates = {}
+    with (removed_dir / "nodes.tsv").open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(md.NODE_HEADER)
+        for r in nodes:
+            if r[0] in removed:
+                w.writerow(r)
+                rates[r[0]] = (int(r[1]), float(r[2]))
+    edges_removed = 0
+    with (removed_dir / "edges.tsv").open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(md.EDGE_HEADER)
+        for row in md.read_tsv(src_dir / "edges.tsv", md.EDGE_HEADER):
+            if row[0] in removed or row[1] in removed:
+                edges_removed += 1
+                w.writerow(row)
+    nonempty = 0
+    with (src_dir / "vectors.jsonl").open(encoding="utf-8") as fin, \
+            (removed_dir / "vectors.jsonl").open("w", encoding="utf-8", newline="") as fout:
+        for line in fin:
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            if row["term"] not in removed:
+                continue
+            fout.write(line if line.endswith("\n") else line + "\n")  # original bytes
+            ctx = row.get("context") or {}
+            nonempty += bool(ctx)
+            if gacc is not None:
+                entry = gacc.setdefault(row["term"], {"ctx": {}, "df": 0, "rate": 0.0, "contrib": []})
+                norm = math.sqrt(sum(v * v for v in ctx.values()))
+                for k, v in ctx.items():
+                    entry["ctx"][k] = entry["ctx"].get(k, 0.0) + v / norm
+                df, rate = rates[row["term"]]
+                entry["df"] += df
+                entry["rate"] += rate
+                entry["contrib"].append({"run": run, "field": field, "document_frequency": df,
+                                         "reason": reasons[row["term"]][0]})
+    for name in ("nodes.tsv", "edges.tsv", "vectors.jsonl"):
+        md.check_size(removed_dir / name, max_bytes)
+    return {"nodes_removed": len(removed), "edges_removed": edges_removed, "removed_nonempty_vectors": nonempty}
+
+
+def write_removed_global(directory, gacc, max_bytes):
+    """One cross-run set: summed df, one renormalized summed vector per term, and where it was removed from."""
+    directory.mkdir(parents=True)
+    with (directory / "nodes.tsv").open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(md.NODE_HEADER)
+        w.writerows((t, e["df"], f"{e['rate'] / len(e['contrib']):.8f}") for t, e in sorted(gacc.items()))
+    with (directory / "vectors.jsonl").open("w", encoding="utf-8") as f, \
+            (directory / "vector-sources.jsonl").open("w", encoding="utf-8") as g:
+        for term, e in sorted(gacc.items()):
+            f.write(json.dumps({"term": term, "context": md.unit(e["ctx"])}) + "\n")
+            g.write(json.dumps({"term": term, "document_frequency": e["df"], "n_contributions": len(e["contrib"]),
+                                "contributions": e["contrib"]}) + "\n")
+    for name in ("nodes.tsv", "vectors.jsonl", "vector-sources.jsonl"):
+        md.check_size(directory / name, max_bytes)
 
 
 def run_derived(derived, output, includes, superseded, params, web_prefixes, scholarly, stop, drop_empty, min_context,
-                min_field_terms, degenerate_below, max_mib, scope="web"):
+                min_field_terms, degenerate_below, max_mib, scope="web", removed_output=None, removed_global=False,
+                removed_own_output=None, removed_own_global=None):
     if scope not in ("web", "all"):
         raise ValueError("scope must be web or all")
     output = Path(output)
     if output.exists():
         raise ValueError(f"Output {output} already exists")
+    removed_output = Path(removed_output) if removed_output else None
+    if removed_global and not removed_output:
+        raise ValueError("--removed-global needs --removed-output")
+    if removed_output and (removed_output.exists() or removed_output.resolve() == output.resolve()
+                           or output.resolve() in removed_output.resolve().parents):
+        raise ValueError(f"Removed output {removed_output} already exists or lies inside the output")
+    own_output = Path(removed_own_output) if removed_own_output else None
+    own_global = Path(removed_own_global) if removed_own_global else None
+    extra = [p for p in (removed_output, own_output, own_global) if p]
+    for p in extra:
+        if p.exists():
+            raise ValueError(f"{p} already exists")
+    if len({p.resolve() for p in extra + [output]}) != len(extra) + 1 or any(
+            output.resolve() in p.resolve().parents for p in extra):
+        raise ValueError("Output directories must be distinct and not nested in the filtered output")
     names = md.select_sources(derived, includes, superseded)
     if not names:
         raise ValueError("No sources selected")
@@ -236,7 +366,20 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
               "borderline_kept": borderline({t: f for t, f in feats.items() if t not in boiler and t not in stop}, params),
               "boilerplate_terms": len(boiler), "raw_text_retained": False}
     output.mkdir(parents=True)
+    gacc = {} if removed_global else None
+    own_total = tuple(defaultdict(int if i in (0, 3) else float) for i in range(6)) if own_global else None
+    for p in (own_output,):
+        if p:
+            p.mkdir(parents=True)
+    rf = None
     try:
+        if removed_output:
+            removed_output.mkdir(parents=True)
+            rf = (removed_output / "removed-terms.tsv").open("w", encoding="utf-8", newline="")
+            rw = csv.writer(rf, delimiter="\t", lineterminator="\n")
+            rw.writerow(["term", "run", "field", "reason", "evidence"])
+        else:
+            rw = None
         with (output / "filtered-terms.tsv").open("w", encoding="utf-8", newline="") as tf:
             tw = csv.writer(tf, delimiter="\t", lineterminator="\n")
             tw.writerow(["term", "run", "field", "reason", "evidence"])
@@ -258,7 +401,9 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
                         report["omitted_fields"].append({"run": name, "field": key, "terms": n_in})
                         continue
                     row = filter_field(directory, output / name / key, boiler, stop, drop_empty, min_context,
-                                       max_bytes, name, key, tw)
+                                       max_bytes, name, key, tw,
+                                       removed_output / name / key if removed_output else None, rw, gacc,
+                                       own_output / name / key if own_output else None, own_total)
                     row["web"] = is_web(name, web_prefixes)
                     rows[key] = row
                     report["fields"].append(row)
@@ -271,9 +416,76 @@ def run_derived(derived, output, includes, superseded, params, web_prefixes, sch
                 manifest["filtered_by"] = "filter_terms.py"
                 (output / name).mkdir(exist_ok=True)
                 (output / name / "graph-manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+                if removed_output:
+                    rm = json.loads((Path(derived) / name / "graph-manifest.json").read_text(encoding="utf-8"))
+                    for entry in rm.get("fields", []):
+                        key = md.field_key(entry)
+                        if key in rows:
+                            entry.update(nodes=rows[key]["nodes_removed"], edges=rows[key]["edges_removed"],
+                                         nonempty_vectors=rows[key]["removed_nonempty_vectors"])
+                    rm["fields"] = [e for e in rm.get("fields", []) if md.field_key(e) in rows]
+                    rm.update(kind="removed_terms", filtered_by="filter_terms.py", raw_text_retained=False)
+                    (removed_output / name).mkdir(exist_ok=True)
+                    (removed_output / name / "graph-manifest.json").write_text(json.dumps(rm, indent=2) + "\n", encoding="utf-8")
+        if own_output:
+            for name in sorted({r["run"] for r in report["fields"]}):
+                rm = json.loads((Path(derived) / name / "graph-manifest.json").read_text(encoding="utf-8"))
+                rows_ = {r["field"]: r for r in report["fields"] if r["run"] == name}
+                for entry in rm.get("fields", []):
+                    key = md.field_key(entry)
+                    if key in rows_:
+                        entry.update(nodes=rows_[key]["own_nodes"], edges=rows_[key]["own_edges"],
+                                     nonempty_vectors=rows_[key]["own_nonempty_vectors"])
+                rm["fields"] = [e for e in rm.get("fields", []) if md.field_key(e) in rows_]
+                rm.update(kind="removed_terms_own_cooccurrence", filtered_by="filter_terms.py", raw_text_retained=False)
+                (own_output / name / "graph-manifest.json").write_text(json.dumps(rm, indent=2) + "\n", encoding="utf-8")
+            own_manifest = {"kind": "removed_terms_own_cooccurrence", "raw_text_retained": False,
+                            "thresholds": report["params"], "scope": scope, "sources": report["sources"],
+                            "method": OWN_NOTE, "fields": [{k: r[k] for k in ("run", "field", "own_nodes", "own_edges",
+                                                                          "own_nonempty_vectors")} for r in report["fields"]],
+                            "nodes_total": sum(r["own_nodes"] for r in report["fields"]),
+                            "edges_total": sum(r["own_edges"] for r in report["fields"])}
+            (own_output / "removed-own-manifest.json").write_text(json.dumps(own_manifest, indent=2) + "\n", encoding="utf-8")
+        if own_global:
+            n, e, v = md.finalize(own_total, 1)
+            own_global.mkdir(parents=True)
+            md.write_field(own_global, n, e, v, max_bytes)
+            gm = {"kind": "removed_terms_own_cooccurrence", "scope_of_union": "every run and field processed",
+                  "raw_text_retained": False, "thresholds": report["params"], "scope": scope, "sources": report["sources"],
+                  "method": OWN_NOTE + " Global: document_frequency summed per node and edge; balanced_rate is the mean "
+                            "over contributing (run, field) graphs; PPMI and vectors recomputed on the combined subgraph "
+                            "as merge_derived graph mode does.",
+                  "nodes": len(n), "edges": len(e), "nonempty_vectors": sum(bool(x) for x in v.values()),
+                  "vector_method": md.VECTOR_METHOD}
+            (own_global / "removed-own-manifest.json").write_text(json.dumps(gm, indent=2) + "\n", encoding="utf-8")
+        if removed_output:
+            rf.close()
+            rf = None
+            if removed_global:
+                write_removed_global(removed_output / "global", gacc, max_bytes)
+            removed_manifest = {
+                "kind": "removed_terms", "raw_text_retained": False, "thresholds": report["params"],
+                "scope": scope, "sources": report["sources"], "untouched_runs": report["untouched_runs"],
+                "partition": "For every run and field processed, filtered nodes/edges plus these nodes/edges equal the "
+                             "source nodes/edges exactly (no row lost or duplicated). Vectors here are the removed terms' "
+                             "original source lines, unchanged; the filtered copy holds the re-normalized rest.",
+                "removed_global": bool(removed_global),
+                "fields": [{k: r[k] for k in ("run", "field", "nodes_in", "nodes_removed", "edges_in", "edges_removed",
+                                              "removed_nonempty_vectors", "removed_by_reason")} for r in report["fields"]],
+                "nodes_removed_total": sum(r["nodes_removed"] for r in report["fields"]),
+                "edges_removed_total": sum(r["edges_removed"] for r in report["fields"]),
+            }
+            if removed_global:
+                removed_manifest["global_terms"] = len(gacc)
+            (removed_output / "removed-manifest.json").write_text(json.dumps(removed_manifest, indent=2) + "\n", encoding="utf-8")
+            report["removed_output_written"] = True
         finish_report(output, report)
     except BaseException:
+        if rf:
+            rf.close()
         shutil.rmtree(output, ignore_errors=True)
+        for p in extra:
+            shutil.rmtree(p, ignore_errors=True)
         raise
     return report
 
@@ -392,6 +604,13 @@ def main():
                    help="WS: distinct sectors among the web runs where the term is top-decile (default 3)")
     p.add_argument("--scope", choices=["web", "all"], default="web",
                    help="web (default): remove only from web runs, leave other runs untouched; all: remove everywhere")
+    p.add_argument("--removed-output", type=Path,
+                   help="new dir: the complement of the filtered copy (removed terms' own graphs and vectors)")
+    p.add_argument("--removed-own-output", type=Path,
+                   help="new dir: per run and field, the subgraph induced on the removed terms with PPMI/vectors recomputed")
+    p.add_argument("--removed-own-global", type=Path,
+                   help="new dir: one cross-run induced graph of the removed terms (the boilerplate co-occurrence graph)")
+    p.add_argument("--removed-global", action="store_true", help="with --removed-output: also one cross-run set under global/")
     p.add_argument("--min-web-runs", type=int, default=DEFAULTS["min_web_runs"],
                    help="W: web runs where the term is in a field's top decile (default 3)")
     p.add_argument("--web-decile", type=float, default=DEFAULTS["web_decile"], help="rate fraction for 'top decile' (default 0.9)")
@@ -417,8 +636,11 @@ def main():
             superseded = md.read_superseded(a.superseded) if a.superseded.is_file() else []
             r = run_derived(a.derived, a.output, a.include, superseded, params, web_prefixes, scholarly, stop,
                             a.drop_empty_vectors, a.min_context_size, a.min_field_terms, a.degenerate_below, a.max_mib,
-                            a.scope)
+                            a.scope, a.removed_output, a.removed_global,
+                            a.removed_own_output, a.removed_own_global)
         else:
+            if a.removed_output or a.removed_own_output or a.removed_own_global:
+                raise ValueError("--removed-output, --removed-own-output and --removed-own-global are not supported with --merged")
             r = run_merged(a.merged, a.output, params, web_prefixes, scholarly, stop, a.drop_empty_vectors,
                            a.min_context_size, a.max_mib)
     except ValueError as exc:
