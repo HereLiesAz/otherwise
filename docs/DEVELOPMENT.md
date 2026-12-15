@@ -4,7 +4,7 @@
 
 | Need | For |
 | --- | --- |
-| JDK 17 or 21 | Kotlin build (Gradle wrapper, 8.10.2, Kotlin 2.1.21; no global Gradle needed) |
+| JDK 17 or 21 | Kotlin build (Gradle wrapper, 9.8.1, Kotlin 2.5.0; no global Gradle needed) |
 | Node 18+ and npm | JS package, CLI tests, `.azp` build |
 | Python 3.9+ | Python port and its tests; `pip install build` for the fresh-install check |
 | numpy, scipy | only to regenerate `data/swow/word-vectors.tsv` |
