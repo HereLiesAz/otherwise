@@ -1,0 +1,1879 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+1980s	1990s	5	0.06250000	6.12818478
+1980s	early	6	0.07500000	5.74252230
+1980s	late	5	0.06250000	6.65881303
+1990s	early	7	0.08750000	5.83604836
+1990s	late	5	0.06250000	6.59818841
+19th	century	5	0.06250000	6.86645240
+20th	century	11	0.13750000	6.86645240
+21st	century	5	0.06250000	6.86645240
+ability	human	5	0.06250000	2.26590828
+ability	intelligence	5	0.06250000	2.36921012
+able	computer	7	0.08750000	2.18615435
+able	human	8	0.10000000	0.94415244
+able	machine	5	0.06250000	1.50624424
+able	own	5	0.06250000	4.50414807
+able	people	6	0.07500000	2.55410569
+able	robots	5	0.06250000	3.11785371
+able	system	6	0.07500000	2.35813204
+able	systems	6	0.07500000	1.97841943
+able	turing	7	0.08750000	2.73436751
+able	understand	5	0.06250000	6.03020438
+about	all	6	0.07500000	0.70103455
+about	any	6	0.07500000	0.92057881
+about	artificial	11	0.13750000	0.00000000
+about	artificial intelligence	7	0.08750000	0.00000000
+about	assumptions	6	0.07500000	4.24681316
+about	based	5	0.06250000	1.12005262
+about	between	5	0.06250000	0.59875570
+about	book	5	0.06250000	2.09505095
+about	care	5	0.06250000	4.24681316
+about	concerns	14	0.17500000	3.70781666
+about	development	5	0.06250000	1.65155845
+about	disagree	5	0.06250000	4.24681316
+about	ethical	5	0.06250000	1.62214456
+about	ethics	6	0.07500000	1.32007375
+about	future	9	0.11250000	2.63737524
+about	human	15	0.18750000	0.00000000
+about	ideas	7	0.08750000	4.24681316
+about	information	8	0.10000000	1.78295992
+about	intelligence	12	0.15000000	0.00000000
+about	into	5	0.06250000	0.87264445
+about	lack	6	0.07500000	4.24681316
+about	like	5	0.06250000	0.60397764
+about	machine	9	0.11250000	0.31063969
+about	machines	10	0.12500000	1.01996916
+about	make	6	0.07500000	1.81906492
+about	making	5	0.06250000	1.71311634
+about	moral	7	0.08750000	1.72681519
+about	more	8	0.10000000	0.11164660
+about	nature	5	0.06250000	2.96587931
+about	often	5	0.06250000	2.86051879
+about	one	6	0.07500000	0.21552673
+about	only	6	0.07500000	1.30237418
+about	other	5	0.06250000	0.05111610
+about	people	6	0.07500000	0.77071447
+about	possible	5	0.06250000	1.84891788
+about	questions	11	0.13750000	2.81606703
+about	raised	6	0.07500000	3.64067735
+about	rather	5	0.06250000	2.09505095
+about	research	6	0.07500000	0.26402108
+about	risks	5	0.06250000	3.08366235
+about	robots	7	0.08750000	1.67093473
+about	said	5	0.06250000	3.55366598
+about	singularity	5	0.06250000	1.86726702
+about	some	6	0.07500000	0.34147914
+about	systems	5	0.06250000	0.01270665
+about	there	11	0.13750000	1.34639106
+about	think	10	0.12500000	2.91181209
+about	thinking	11	0.13750000	3.55366598
+about	transparency	5	0.06250000	3.55366598
+about	use	5	0.06250000	1.10266088
+about	whether	6	0.07500000	1.12591774
+about	world	7	0.08750000	1.97321560
+according	formal	5	0.06250000	4.93604644
+according	human	7	0.08750000	1.57276110
+according	information	5	0.06250000	3.85848756
+according	mind	5	0.06250000	2.60268969
+according	rules	6	0.07500000	5.08759634
+account	into	7	0.08750000	5.14094232
+accountability	transparency	5	0.06250000	7.82196384
+accuracy	some	5	0.06250000	4.42745545
+achieved	intelligence	6	0.07500000	2.45622150
+achieved	some	5	0.06250000	3.63899809
+acm	communications	5	0.06250000	8.51511103
+act	artificial	5	0.06250000	2.55513715
+act	like	5	0.06250000	4.17912833
+action	general	6	0.07500000	4.38154575
+action	general intelligent	5	0.06250000	7.35196022
+action	intelligent	5	0.06250000	4.12511622
+actions	all	5	0.06250000	4.78701086
+address	issues	5	0.06250000	7.23417718
+addresses	human	6	0.07500000	2.95905546
+advanced	artificial	7	0.08750000	1.89835761
+advanced	artificial intelligence	7	0.08750000	2.54021149
+advanced	capabilities	5	0.06250000	6.82871207
+advanced	intelligence	8	0.10000000	1.84596198
+advanced artificial	intelligence	7	0.08750000	3.06235731
+advancement	artificial	6	0.07500000	2.26745507
+advancement	artificial intelligence	5	0.06250000	2.72698740
+advancement	intelligence	5	0.06250000	1.89920650
+after	one	6	0.07500000	4.30150304
+against	argument	5	0.06250000	4.66411272
+against	arguments	8	0.10000000	6.79234443
+against	made	5	0.06250000	4.79086443
+against	robots	5	0.06250000	3.87999376
+against	similar	5	0.06250000	6.79234443
+agent	intelligent	5	0.06250000	5.28826703
+agents	artificial	5	0.06250000	2.14967204
+agents	human	5	0.06250000	1.86044317
+agents	intelligent	5	0.06250000	4.18965474
+agi	artificial	5	0.06250000	1.45652486
+agi	artificial general	5	0.06250000	5.15473564
+agi	artificial general intelligence	5	0.06250000	6.72335156
+agi	general	5	0.06250000	3.57061553
+agi	general intelligence	5	0.06250000	5.38835049
+agi	intelligence	5	0.06250000	1.27059784
+alan	computing	6	0.07500000	4.36669924
+alan	computing machinery	6	0.07500000	4.98288538
+alan	intelligence	6	0.07500000	1.21653061
+alan	machinery	6	0.07500000	4.69520331
+alan	turing	14	0.17500000	3.88427309
+alan turing	intelligence	5	0.06250000	2.36921012
+alan turing	turing	5	0.06250000	4.18965474
+algorithm	used	6	0.07500000	4.97125734
+algorithmic	bias	6	0.07500000	6.74582441
+algorithmic	systems	5	0.06250000	3.49254716
+algorithms	based	5	0.06250000	3.36020224
+algorithms	data	7	0.08750000	4.19876642
+algorithms	decisions	5	0.06250000	4.83830415
+algorithms	learning	6	0.07500000	3.62476190
+algorithms	machine	5	0.06250000	1.96300265
+algorithms	machine learning	5	0.06250000	6.48696278
+algorithms	use	5	0.06250000	3.34281050
+all	almost	5	0.06250000	4.78701086
+all	any	7	0.08750000	1.61492719
+all	based	6	0.07500000	1.84257188
+all	beings	7	0.08750000	2.78167729
+all	computer	5	0.06250000	0.60648860
+all	considered	5	0.06250000	3.56323543
+all	even	7	0.08750000	2.57403792
+all	form	7	0.08750000	3.59742679
+all	formal	5	0.06250000	2.93071287
+all	human	15	0.18750000	0.32956758
+all	intelligence	5	0.06250000	0.00000000
+all	into	5	0.06250000	1.41284215
+all	just	5	0.06250000	3.40071650
+all	knowledge	5	0.06250000	2.46462314
+all	machine	7	0.08750000	0.59952296
+all	make	6	0.07500000	2.35926262
+all	more	6	0.07500000	0.36416223
+all	most	6	0.07500000	2.02489344
+all	nothing	6	0.07500000	4.78701086
+all	one	8	0.10000000	1.04340650
+all	only	5	0.06250000	1.66025032
+all	other	10	0.12500000	1.28446098
+all	people	7	0.08750000	1.46506285
+all	possible	5	0.06250000	2.38911559
+all	problems	6	0.07500000	2.53571906
+all	systems	5	0.06250000	0.55290435
+all	theory	5	0.06250000	2.05264335
+all	things	6	0.07500000	4.78701086
+all	time	7	0.08750000	1.97074707
+all	whether	6	0.07500000	1.66611544
+all	without	7	0.08750000	3.12200309
+allen	herbert	7	0.08750000	5.49120787
+allen	newell	10	0.12500000	6.03020438
+allen	simon	7	0.08750000	5.30888632
+allen newell	herbert	7	0.08750000	6.03020438
+allen newell	simon	7	0.08750000	5.84788282
+already	exist	5	0.06250000	8.51511103
+among	most	5	0.06250000	4.04461574
+among	one	5	0.06250000	2.77544674
+among	other	8	0.10000000	3.26336129
+among	others	5	0.06250000	5.55397020
+animal	human	6	0.07500000	2.95905546
+another	example	6	0.07500000	4.83628191
+another	one	11	0.13750000	3.40356145
+another	study	5	0.06250000	4.31101560
+another	towards	5	0.06250000	6.82871207
+answer	before	5	0.06250000	5.59194944
+answer	machines	6	0.07500000	2.95289211
+answer	question	9	0.11250000	4.17825611
+answer	questions	6	0.07500000	4.65367981
+answer	turing	5	0.06250000	3.05825263
+answers	questions	8	0.10000000	6.29590754
+any	artificial	6	0.07500000	0.00000000
+any	brain	5	0.06250000	1.76396277
+any	change	5	0.06250000	5.00655513
+any	enough	5	0.06250000	5.00655513
+any	form	5	0.06250000	3.48049882
+any	given	8	0.10000000	4.31340794
+any	human	12	0.15000000	0.32596830
+any	humans	5	0.06250000	1.58555512
+any	individual	5	0.06250000	5.00655513
+any	intelligence	7	0.08750000	0.00000000
+any	knowledge	5	0.06250000	2.68416740
+any	learning	7	0.08750000	2.29850492
+any	machine	7	0.08750000	0.81906723
+any	machines	6	0.07500000	1.26888551
+any	more	7	0.08750000	0.73785718
+any	other	8	0.10000000	1.28086170
+any	research	5	0.06250000	0.84144149
+any	system	8	0.10000000	1.62216486
+any	time	6	0.07500000	2.03614066
+any	turing	6	0.07500000	1.55656758
+any	use	6	0.07500000	2.04472440
+any	way	5	0.06250000	2.59064135
+any	whether	8	0.10000000	2.17334178
+any	without	7	0.08750000	3.34154736
+applications	artificial	5	0.06250000	3.24828433
+applied	ethics	5	0.06250000	5.40605007
+approach	artificial	11	0.13750000	1.44148698
+approach	artificial intelligence	8	0.10000000	1.76488713
+approach	human	6	0.07500000	0.54612231
+approach	intelligence	11	0.13750000	1.25555996
+approach	modern	7	0.08750000	3.69137920
+approach	new	8	0.10000000	2.61022613
+approach	norvig	5	0.06250000	3.21180612
+approach	norvig peter	5	0.06250000	3.72263174
+approach	peter	6	0.07500000	3.46312055
+approaches	based	6	0.07500000	3.62476190
+approaches	include	5	0.06250000	4.74465158
+approaches	learning	7	0.08750000	3.86115068
+approaches	other	6	0.07500000	2.55582538
+approaches	several	5	0.06250000	4.71290289
+approaches	symbolic	6	0.07500000	5.52774700
+archived	machine	10	0.12500000	2.79722843
+archived	original	5	0.06250000	6.62804138
+archived	wayback	9	0.11250000	5.93489420
+archived	wayback machine	9	0.11250000	6.62804138
+argue	artificial	5	0.06250000	1.45652486
+argue	human	7	0.08750000	1.50376823
+argue	intelligence	6	0.07500000	1.45291939
+argue	some	12	0.15000000	3.51116472
+argued	human	7	0.08750000	1.64686907
+argued	intelligence	9	0.11250000	2.00148534
+argued	others	5	0.06250000	5.43136787
+argued	researchers	5	0.06250000	3.47867804
+argues	consciousness	5	0.06250000	4.43960955
+argues	human	5	0.06250000	1.79590465
+argues	there	6	0.07500000	3.84540232
+argument	chinese	9	0.11250000	4.67208089
+argument	chinese room	9	0.11250000	5.87605370
+argument	room	9	0.11250000	5.32600736
+argument	searle	5	0.06250000	4.21212760
+argument	turing	5	0.06250000	2.75457022
+article	published	6	0.07500000	6.48696278
+artificial	artificial intelligence	10	0.12500000	0.00000000
+artificial	basicbooks	5	0.06250000	0.68333497
+artificial	basicbooks isbn	5	0.06250000	0.76337768
+artificial	beings	7	0.08750000	1.24295076
+artificial	between	7	0.08750000	0.00000000
+artificial	book	6	0.07500000	1.27884368
+artificial	brain	5	0.06250000	0.00569197
+artificial	cambridge	5	0.06250000	0.85038905
+artificial	cognitive	9	0.11250000	0.99116161
+artificial	computer	12	0.15000000	0.00000000
+artificial	computing	5	0.06250000	0.94569923
+artificial	concept	6	0.07500000	2.20683045
+artificial	consciousness	5	0.06250000	0.33593366
+artificial	create	5	0.06250000	0.90647852
+artificial	creating	5	0.06250000	2.14967204
+artificial	crevier	5	0.06250000	1.27420330
+artificial	crevier daniel	5	0.06250000	1.05105975
+artificial	daniel	6	0.07500000	0.96250635
+artificial	development	12	0.15000000	1.52849836
+artificial	discussions	5	0.06250000	3.24828433
+artificial	doi	5	0.06250000	0.98652123
+artificial	ethical	6	0.07500000	0.80593729
+artificial	ethics	14	0.17500000	1.16884278
+artificial	even	6	0.07500000	0.88116071
+artificial	field	10	0.12500000	1.42373503
+artificial	first	14	0.17500000	0.96736073
+artificial	general	17	0.21250000	1.31932374
+artificial	general intelligence	14	0.17500000	2.94290268
+artificial	general intelligence agi	5	0.06250000	3.24828433
+artificial	generation	6	0.07500000	2.55513715
+artificial	history	7	0.08750000	2.19846220
+artificial	human	20	0.25000000	0.00000000
+artificial	humans	7	0.08750000	0.16375655
+artificial	idea	6	0.07500000	1.57430789
+artificial	include	7	0.08750000	1.76020727
+artificial	institute	6	0.07500000	0.77736392
+artificial	intelligence	64	0.80000000	0.34497578
+artificial	intelligence agi	5	0.06250000	2.14967204
+artificial	intelligence new	5	0.06250000	0.94569923
+artificial	intelligence new york	5	0.06250000	1.05105975
+artificial	intelligence research	15	0.18750000	2.55513715
+artificial	intelligent	8	0.10000000	0.49144396
+artificial	into	5	0.06250000	0.00000000
+artificial	isbn	7	0.08750000	0.27421355
+artificial	john	6	0.07500000	1.03271061
+artificial	known	7	0.08750000	1.32299346
+artificial	level	8	0.10000000	1.20059148
+artificial	life	6	0.07500000	2.04431152
+artificial	like	7	0.08750000	0.00000000
+artificial	machine	10	0.12500000	0.00000000
+artificial	machines	7	0.08750000	0.00000000
+artificial	major	5	0.06250000	3.24828433
+artificial	many	7	0.08750000	1.06706009
+artificial	mind	11	0.13750000	0.00000000
+artificial	mit	6	0.07500000	1.18989619
+artificial	mit press	5	0.06250000	1.86198996
+artificial	modern	9	0.11250000	1.27112163
+artificial	modern approach	6	0.07500000	1.27884368
+artificial	moral	6	0.07500000	0.57413568
+artificial	more	7	0.08750000	0.00000000
+artificial	most	7	0.08750000	0.64031758
+artificial	networks	5	0.06250000	1.67966841
+artificial	neural	7	0.08750000	1.72845857
+artificial	neural networks	5	0.06250000	3.24828433
+artificial	new	11	0.13750000	0.25710787
+artificial	new york	5	0.06250000	0.52698890
+artificial	norvig	8	0.10000000	1.01023775
+artificial	norvig peter	5	0.06250000	1.05105975
+artificial	only	10	0.12500000	0.81467097
+artificial	other	9	0.11250000	0.00000000
+artificial	out	6	0.07500000	1.10821816
+artificial	part	6	0.07500000	1.74420693
+artificial	people	9	0.11250000	0.17765074
+artificial	peter	7	0.08750000	0.94569923
+artificial	philosophy	18	0.22500000	0.69623837
+artificial	possible	6	0.07500000	1.03271061
+artificial	press	6	0.07500000	0.50744430
+artificial	published	5	0.06250000	1.22013608
+artificial	question	5	0.06250000	0.14819204
+artificial	related	5	0.06250000	1.22013608
+artificial	research	23	0.28750000	0.60922700
+artificial	researchers	10	0.12500000	0.55365714
+artificial	risk	6	0.07500000	2.14967204
+artificial	robotics	7	0.08750000	1.34404687
+artificial	robots	5	0.06250000	0.33593366
+artificial	russell	8	0.10000000	1.05105975
+artificial	russell stuart	5	0.06250000	1.16884278
+artificial	science	9	0.11250000	0.37033509
+artificial	search	6	0.07500000	0.59739254
+artificial	since	6	0.07500000	1.23338131
+artificial	singularity	5	0.06250000	0.86873819
+artificial	society	6	0.07500000	2.20683045
+artificial	some	13	0.16250000	0.11614020
+artificial	stuart	6	0.07500000	0.64559464
+artificial	study	8	0.10000000	1.20059148
+artificial	superintelligence	6	0.07500000	2.26745507
+artificial	system	11	0.13750000	0.18234779
+artificial	systems	7	0.08750000	0.00000000
+artificial	technologies	6	0.07500000	2.09560482
+artificial	term	6	0.07500000	1.06975188
+artificial	theory	6	0.07500000	0.69623837
+artificial	there	6	0.07500000	0.00000000
+artificial	tumultuous	5	0.06250000	0.54023412
+artificial	tumultuous search	5	0.06250000	0.54023412
+artificial	university	5	0.06250000	0.07023050
+artificial	use	8	0.10000000	0.57413568
+artificial	used	10	0.12500000	0.39757782
+artificial	very	6	0.07500000	2.26745507
+artificial	whether	8	0.10000000	0.41507098
+artificial	while	8	0.10000000	0.37896598
+artificial	within	5	0.06250000	1.52551773
+artificial	work	5	0.06250000	0.92589661
+artificial	world	5	0.06250000	0.63821453
+artificial	york	5	0.06250000	0.17559101
+artificial	yudkowsky	5	0.06250000	1.56188537
+artificial general	intelligence	14	0.17500000	2.52336080
+artificial general	intelligence agi	5	0.06250000	5.84788282
+artificial intelligence	basicbooks	5	0.06250000	1.32518885
+artificial intelligence	basicbooks isbn	5	0.06250000	1.40523156
+artificial intelligence	between	7	0.08750000	0.57855299
+artificial intelligence	book	5	0.06250000	1.73837601
+artificial intelligence	cognitive	5	0.06250000	1.04522883
+artificial intelligence	computer	7	0.08750000	0.04608819
+artificial intelligence	crevier	5	0.06250000	1.91605719
+artificial intelligence	crevier daniel	5	0.06250000	1.69291363
+artificial intelligence	daniel	5	0.06250000	1.42203868
+artificial intelligence	data	5	0.06250000	1.26546962
+artificial intelligence	development	11	0.13750000	2.08334087
+artificial intelligence	doi	5	0.06250000	1.62837511
+artificial intelligence	ethical	5	0.06250000	1.26546962
+artificial intelligence	ethics	15	0.18750000	1.87968954
+artificial intelligence	even	5	0.06250000	1.34069304
+artificial intelligence	field	7	0.08750000	1.70891398
+artificial intelligence	first	8	0.10000000	1.04959883
+artificial intelligence	general	6	0.07500000	0.91972375
+artificial intelligence	history	7	0.08750000	2.84031609
+artificial intelligence	human	15	0.18750000	0.00000000
+artificial intelligence	humans	5	0.06250000	0.46913820
+artificial intelligence	idea	6	0.07500000	2.21616178
+artificial intelligence	institute	6	0.07500000	1.41921780
+artificial intelligence	intelligence	15	0.18750000	0.00000000
+artificial intelligence	isbn	7	0.08750000	0.91606744
+artificial intelligence	john	6	0.07500000	1.67456450
+artificial intelligence	level	6	0.07500000	1.55476330
+artificial intelligence	like	7	0.08750000	0.58377493
+artificial intelligence	machine	9	0.11250000	0.00000000
+artificial intelligence	machines	7	0.08750000	0.30661927
+artificial intelligence	mind	11	0.13750000	0.48894083
+artificial intelligence	modern	9	0.11250000	1.91297552
+artificial intelligence	modern approach	6	0.07500000	1.92069757
+artificial intelligence	more	5	0.06250000	0.00000000
+artificial intelligence	most	5	0.06250000	0.94569923
+artificial intelligence	new	11	0.13750000	0.89896175
+artificial intelligence	new york	5	0.06250000	1.16884278
+artificial intelligence	norvig	7	0.08750000	1.51856025
+artificial intelligence	norvig peter	5	0.06250000	1.69291363
+artificial intelligence	only	9	0.11250000	1.35116434
+artificial intelligence	other	6	0.07500000	0.00000000
+artificial intelligence	out	5	0.06250000	1.56775049
+artificial intelligence	people	6	0.07500000	0.41403952
+artificial intelligence	peter	6	0.07500000	1.43340244
+artificial intelligence	philosophy	20	0.25000000	1.44345277
+artificial intelligence	question	5	0.06250000	0.79004592
+artificial intelligence	research	20	0.25000000	1.11131894
+artificial intelligence	researchers	6	0.07500000	0.68468541
+artificial intelligence	robotics	6	0.07500000	1.83175008
+artificial intelligence	russell	7	0.08750000	1.55938224
+artificial intelligence	russell stuart	5	0.06250000	1.81069667
+artificial intelligence	science	6	0.07500000	0.60672387
+artificial intelligence	search	5	0.06250000	1.05692487
+artificial intelligence	since	5	0.06250000	1.69291363
+artificial intelligence	some	8	0.10000000	0.27248627
+artificial intelligence	stuart	6	0.07500000	1.28744853
+artificial intelligence	study	7	0.08750000	1.70891398
+artificial intelligence	system	7	0.08750000	0.37221656
+artificial intelligence	technologies	6	0.07500000	2.73745870
+artificial intelligence	tumultuous	5	0.06250000	1.18208801
+artificial intelligence	tumultuous search	5	0.06250000	1.18208801
+artificial intelligence	university	5	0.06250000	0.71208438
+artificial intelligence	use	9	0.11250000	1.33377260
+artificial intelligence	whether	6	0.07500000	0.76924280
+artificial intelligence	while	6	0.07500000	0.73313779
+artificial intelligence	york	5	0.06250000	0.81744490
+artificial intelligence	yudkowsky	5	0.06250000	2.20373926
+artificial intelligence new	basicbooks	5	0.06250000	3.64757657
+artificial intelligence new	basicbooks isbn	5	0.06250000	3.72761928
+artificial intelligence new	crevier	5	0.06250000	4.23844491
+artificial intelligence new	crevier daniel	5	0.06250000	4.01530135
+artificial intelligence new	daniel	5	0.06250000	3.74442640
+artificial intelligence new	isbn	5	0.06250000	2.90198292
+artificial intelligence new	search	5	0.06250000	3.37931259
+artificial intelligence new	tumultuous	5	0.06250000	3.50447573
+artificial intelligence new	tumultuous search	5	0.06250000	3.50447573
+artificial intelligence new	york	5	0.06250000	3.13983262
+artificial neural	networks	5	0.06250000	6.94649511
+asking	questions	5	0.06250000	6.29590754
+aspects	human	5	0.06250000	1.79590465
+aspects	social	5	0.06250000	5.01015441
+aspects	some	6	0.07500000	3.44662620
+assumption	dreyfus	5	0.06250000	6.06410593
+assumption	psychological	5	0.06250000	7.03350648
+attention	more	9	0.11250000	3.90994084
+authors	some	6	0.07500000	4.42745545
+automated	decision	5	0.06250000	7.03350648
+autonomous	machines	5	0.06250000	3.26011878
+autonomous	robots	5	0.06250000	4.26775929
+autonomous	systems	9	0.11250000	3.53379012
+awareness	self	6	0.07500000	6.75725311
+based	computer	7	0.08750000	1.54430047
+based	human	11	0.13750000	0.62075229
+based	humans	5	0.06250000	1.96735048
+based	knowledge	5	0.06250000	3.06596277
+based	language	8	0.10000000	2.74040421
+based	learning	5	0.06250000	2.34382805
+based	model	6	0.07500000	3.65374943
+based	models	7	0.08750000	2.45145872
+based	new	5	0.06250000	1.60871667
+based	often	5	0.06250000	4.00205613
+based	processing	5	0.06250000	2.82340113
+based	research	5	0.06250000	1.22323686
+based	rules	5	0.06250000	3.50128084
+based	systems	8	0.10000000	1.62424761
+based	through	5	0.06250000	3.16914701
+basicbooks	intelligence	5	0.06250000	0.49740795
+basicbooks	intelligence new	5	0.06250000	3.64757657
+basicbooks	intelligence new york	5	0.06250000	3.75293709
+basicbooks	isbn	5	0.06250000	2.63961865
+basicbooks	new	5	0.06250000	2.17052785
+basicbooks	new york	5	0.06250000	3.22886624
+basicbooks	search	5	0.06250000	3.11694832
+basicbooks	tumultuous	5	0.06250000	3.24211147
+basicbooks	tumultuous search	5	0.06250000	3.24211147
+basicbooks	york	5	0.06250000	2.87746835
+basicbooks isbn	intelligence	5	0.06250000	0.57745066
+basicbooks isbn	intelligence new	5	0.06250000	3.72761928
+basicbooks isbn	intelligence new york	5	0.06250000	3.83297980
+basicbooks isbn	new	5	0.06250000	2.25057056
+basicbooks isbn	new york	5	0.06250000	3.30890895
+basicbooks isbn	search	5	0.06250000	3.19699103
+basicbooks isbn	tumultuous	5	0.06250000	3.32215417
+basicbooks isbn	tumultuous search	5	0.06250000	3.32215417
+basicbooks isbn	york	5	0.06250000	2.95751106
+because	human	11	0.13750000	0.78223976
+because	humans	5	0.06250000	2.12883795
+because	intelligence	7	0.08750000	0.43355648
+because	intelligent	6	0.07500000	2.50531552
+because	machines	7	0.08750000	1.96631902
+because	more	6	0.07500000	1.12698933
+because	now	5	0.06250000	4.85669078
+because	one	9	0.11250000	1.92401664
+because	only	5	0.06250000	2.42307742
+because	other	8	0.10000000	1.82414453
+because	problems	5	0.06250000	3.11622460
+because	research	5	0.06250000	1.38472433
+because	system	7	0.08750000	2.03191630
+because	systems	5	0.06250000	1.31573145
+because	there	6	0.07500000	2.04328006
+become	more	10	0.12500000	3.16800349
+become	robots	5	0.06250000	4.16767584
+become	systems	6	0.07500000	3.02824155
+becoming	more	7	0.08750000	3.90994084
+before	need	5	0.06250000	6.31788645
+before	question	5	0.06250000	4.31640645
+behavior	between	5	0.06250000	2.43344021
+behavior	create	5	0.06250000	3.73969186
+behavior	human	14	0.17500000	1.55506152
+behavior	intelligent	7	0.08750000	3.19112591
+behavior	machine	6	0.07500000	1.73985910
+behavior	moral	5	0.06250000	3.22502746
+behavior	more	5	0.06250000	1.47632748
+behavior	set	5	0.06250000	4.91834686
+behavior	system	5	0.06250000	2.22710378
+behaviour	human	5	0.06250000	2.95905546
+beings	human	17	0.21250000	1.84102509
+beings	mind	5	0.06250000	1.98365048
+beings	more	5	0.06250000	1.56813503
+beings	same	6	0.07500000	3.40071650
+beings	sentient	5	0.06250000	6.17330522
+best	machine	5	0.06250000	3.99115089
+between	computer	6	0.07500000	0.86885286
+between	difference	6	0.07500000	4.86705357
+between	different	7	0.08750000	2.53629760
+between	distinction	16	0.20000000	4.59511985
+between	distinguish	6	0.07500000	4.86705357
+between	human	11	0.13750000	0.09945536
+between	humans	6	0.07500000	1.62837511
+between	intelligence	8	0.10000000	0.00000000
+between	language	6	0.07500000	1.93142522
+between	mind	7	0.08750000	1.01387106
+between	more	6	0.07500000	0.44420494
+between	one	8	0.10000000	1.12344921
+between	people	6	0.07500000	1.39095488
+between	physical	5	0.06250000	2.31760839
+between	relations	5	0.06250000	4.86705357
+between	relationship	12	0.15000000	4.86705357
+between	relationships	6	0.07500000	4.86705357
+between	research	5	0.06250000	0.70193993
+between	system	5	0.06250000	1.01265967
+between	systems	10	0.12500000	1.32609424
+between	there	9	0.11250000	1.76596078
+between	time	5	0.06250000	1.71431754
+between	two	7	0.08750000	2.39412311
+bias	data	5	0.06250000	4.72729162
+bias	human	5	0.06250000	1.79590465
+biological	brain	6	0.07500000	4.29168942
+biological	human	5	0.06250000	1.79590465
+biological	systems	5	0.06250000	3.11785371
+bits	information	5	0.06250000	5.58125416
+block	ned	5	0.06250000	8.51511103
+blue	deep	5	0.06250000	7.23417718
+body	mind	7	0.08750000	4.32545628
+book	fiction	5	0.06250000	4.60549090
+book	first	5	0.06250000	3.05280581
+book	intelligence	6	0.07500000	1.09291666
+book	near	6	0.07500000	5.01961408
+book	science	5	0.06250000	2.89761292
+books	isbn	5	0.06250000	3.59513010
+books	new	5	0.06250000	3.12603930
+books	new york	5	0.06250000	4.18437768
+books	series	5	0.06250000	6.90567311
+books	york	5	0.06250000	3.83297980
+bostrom	nick	10	0.12500000	7.41649874
+bostrom	superintelligence	5	0.06250000	6.25334793
+both	computer	6	0.07500000	2.79414373
+both	human	10	0.12500000	1.92943605
+both	intelligence	7	0.08750000	1.67606294
+both	used	5	0.06250000	3.24849075
+brain	computer	7	0.08750000	1.42846865
+brain	consciousness	6	0.07500000	2.54248957
+brain	hardware	6	0.07500000	4.42522081
+brain	human	12	0.15000000	0.59193185
+brain	idea	5	0.06250000	3.41622068
+brain	information	5	0.06250000	2.33866180
+brain	mind	8	0.10000000	1.55286756
+brain	model	7	0.08750000	3.69206830
+brain	neurons	6	0.07500000	5.27251867
+brain	one	5	0.06250000	1.05891069
+brain	other	6	0.07500000	1.25914317
+brain	physical	5	0.06250000	2.72307350
+brain	processes	8	0.10000000	3.61429060
+brain	same	5	0.06250000	2.31760839
+brain	synapses	5	0.06250000	5.27251867
+brain	theory	6	0.07500000	2.72047272
+brain	way	5	0.06250000	2.85660490
+brain	whole	5	0.06250000	5.27251867
+brains	human	6	0.07500000	2.95905546
+broadly	more	6	0.07500000	3.90994084
+brooks	rodney	7	0.08750000	7.55959958
+california	university	5	0.06250000	5.33705719
+called	machine	7	0.08750000	3.29800371
+called	research	7	0.08750000	3.65685021
+cambridge	isbn	5	0.06250000	2.80667274
+cambridge	massachusetts	5	0.06250000	5.32875839
+cambridge	mit	8	0.10000000	4.34650969
+cambridge	mit press	8	0.10000000	5.20092502
+cambridge	mit press isbn	5	0.06250000	6.11721575
+cambridge	press	8	0.10000000	3.66405780
+cambridge	press isbn	5	0.06250000	4.20029314
+cambridge	university	6	0.07500000	3.12148348
+cannot	computer	7	0.08750000	2.94829441
+cannot	consciousness	5	0.06250000	3.87999376
+cannot	experience	5	0.06250000	4.81826340
+cannot	human	6	0.07500000	1.41861042
+cannot	therefore	5	0.06250000	5.40605007
+capable	intelligence	5	0.06250000	1.62727278
+capable	language	5	0.06250000	3.96207659
+capable	models	5	0.06250000	3.80666249
+capable	more	6	0.07500000	2.65717787
+capacity	human	5	0.06250000	2.95905546
+carried	out	5	0.06250000	6.19272330
+century	first	5	0.06250000	3.55590939
+chalmers	david	6	0.07500000	8.33278947
+chess	play	5	0.06250000	7.41649874
+chinese	experiment	5	0.06250000	5.18290652
+chinese	room	11	0.13750000	5.35232467
+chinese	room argument	8	0.10000000	6.21252593
+chinese	searle	6	0.07500000	4.22009577
+chinese	thought	6	0.07500000	3.96123413
+chinese	thought experiment	5	0.06250000	6.21252593
+chinese room	searle	6	0.07500000	5.42406857
+church	thesis	5	0.06250000	6.31788645
+church	turing	5	0.06250000	3.78418963
+church	turing thesis	5	0.06250000	7.41649874
+church turing	thesis	5	0.06250000	7.41649874
+claim	some	6	0.07500000	4.42745545
+closely	related	11	0.13750000	6.48696278
+cognition	cognitive	5	0.06250000	4.18859710
+cognition	embodied	6	0.07500000	7.03350648
+cognition	human	6	0.07500000	1.65977248
+cognition	theory	5	0.06250000	4.29913897
+cognitive	human	7	0.08750000	0.45061832
+cognitive	intelligence	7	0.08750000	0.55392016
+cognitive	philosophy	5	0.06250000	1.83722184
+cognitive	processes	7	0.08750000	3.87844217
+cognitive	psychology	11	0.13750000	4.43051075
+cognitive	research	5	0.06250000	1.50508801
+cognitive	science	20	0.25000000	3.59076010
+cognitive	systems	5	0.06250000	1.43609514
+cognitive science	psychology	7	0.08750000	6.48696278
+coined	term	10	0.12500000	6.15425702
+common	knowledge	6	0.07500000	5.58658750
+common	sense	5	0.06250000	6.04025471
+commonsense	knowledge	5	0.06250000	6.19272330
+complex	human	5	0.06250000	2.08358673
+complex	more	7	0.08750000	3.37094434
+computational	general	5	0.06250000	3.12166531
+computational	human	8	0.10000000	1.18834940
+computational	intelligence	7	0.08750000	1.15811985
+computational	mind	8	0.10000000	2.55475022
+computational	model	5	0.06250000	4.35747872
+computational	other	5	0.06250000	2.07870428
+computational	theory	9	0.11250000	4.12782049
+computational theory	mind	7	0.08750000	4.32545628
+computer	computers	6	0.07500000	2.11901505
+computer	created	6	0.07500000	4.33458877
+computer	digital	11	0.13750000	2.82046103
+computer	expertise	5	0.06250000	3.45912003
+computer	first	7	0.08750000	1.36051799
+computer	game	6	0.07500000	3.03530578
+computer	human	15	0.18750000	0.00000000
+computer	intelligence	11	0.13750000	0.00000000
+computer	known	5	0.06250000	2.07282567
+computer	like	7	0.08750000	1.02822549
+computer	machine	5	0.06250000	0.00000000
+computer	mind	6	0.07500000	0.32725558
+computer	more	5	0.06250000	0.00000000
+computer	new	6	0.07500000	0.73727651
+computer	noted	5	0.06250000	4.33458877
+computer	one	11	0.13750000	0.90943814
+computer	other	5	0.06250000	0.13889171
+computer	person	5	0.06250000	3.64144159
+computer	philosophy	5	0.06250000	0.50160897
+computer	power	5	0.06250000	2.38867862
+computer	program	8	0.10000000	2.27089558
+computer	programmed	5	0.06250000	2.89950424
+computer	programs	8	0.10000000	3.32298786
+computer	question	5	0.06250000	1.23449648
+computer	research	6	0.07500000	0.35179669
+computer	science	19	0.23750000	2.20385393
+computer	scientist	8	0.10000000	4.33458877
+computer	scientists	8	0.10000000	3.84908095
+computer	simulation	5	0.06250000	4.33458877
+computer	software	6	0.07500000	3.48729091
+computer	some	8	0.10000000	0.71693682
+computer	system	11	0.13750000	1.26865223
+computer	turing	8	0.10000000	1.17228329
+computer	under	5	0.06250000	3.64144159
+computer	used	5	0.06250000	0.79073508
+computer	vision	6	0.07500000	4.33458877
+computer	world	5	0.06250000	1.72451897
+computers	digital	6	0.07500000	3.99695222
+computers	dreyfus	5	0.06250000	4.35935783
+computers	humans	5	0.06250000	2.69621574
+computers	intelligence	5	0.06250000	0.66446203
+computers	mind	5	0.06250000	1.92756101
+computers	new	7	0.08750000	2.67405417
+computers	robots	6	0.07500000	3.38718664
+computers	still	5	0.06250000	4.73092139
+computers	turing	5	0.06250000	2.48490665
+computing	intelligence	12	0.15000000	1.63524095
+computing	machinery	8	0.10000000	4.70844854
+computing	paper	5	0.06250000	4.13308439
+computing	power	6	0.07500000	4.44893734
+computing	turing	8	0.10000000	3.05022046
+computing machinery	intelligence	8	0.10000000	1.84596198
+computing machinery	paper	5	0.06250000	4.74927053
+computing machinery	turing	8	0.10000000	3.66640660
+concept	first	5	0.06250000	3.98079258
+concept	intelligence	6	0.07500000	2.02090343
+concerns	raised	5	0.06250000	6.15803775
+concerns	there	5	0.06250000	3.25761565
+consciousness	experience	7	0.08750000	3.96515157
+consciousness	human	8	0.10000000	0.51670843
+consciousness	intelligence	7	0.08750000	0.48647888
+consciousness	machine	5	0.06250000	1.07880023
+consciousness	mind	11	0.13750000	2.20156298
+consciousness	other	5	0.06250000	1.40706330
+consciousness	problem	6	0.07500000	3.52331882
+consciousness	same	5	0.06250000	2.64785008
+consciousness	there	7	0.08750000	2.25035314
+consciousness	understanding	5	0.06250000	3.47452865
+consciousness	whether	5	0.06250000	2.29954339
+consider	human	5	0.06250000	2.26590828
+consider	intelligence	5	0.06250000	2.36921012
+consideration	moral	6	0.07500000	5.65864082
+considered	intelligent	5	0.06250000	4.06449160
+considered	some	7	0.08750000	3.54015226
+construct	systems	6	0.07500000	4.28100452
+content	generated	5	0.06250000	8.51511103
+continental	philosophy	5	0.06250000	4.68213123
+control	human	8	0.10000000	2.14812525
+control	out	5	0.06250000	4.91178946
+control	systems	5	0.06250000	3.00007068
+create	digital	5	0.06250000	3.87072013
+create	human	5	0.06250000	0.61724966
+create	machines	5	0.06250000	2.25331404
+create	more	5	0.06250000	1.56813503
+create	new	5	0.06250000	2.39367140
+create	one	5	0.06250000	1.95969724
+create	there	5	0.06250000	2.48442576
+create	used	7	0.08750000	2.96592377
+creating	more	5	0.06250000	2.81132855
+creating	systems	5	0.06250000	3.18239223
+creation	intelligence	5	0.06250000	3.06235731
+crevier	daniel	6	0.07500000	4.25525202
+crevier	search	5	0.06250000	3.70781666
+crevier	tumultuous	5	0.06250000	3.83297980
+crevier	tumultuous search	5	0.06250000	3.83297980
+crevier daniel	intelligence	5	0.06250000	0.86513273
+crevier daniel	intelligence new	5	0.06250000	4.01530135
+crevier daniel	intelligence new york	5	0.06250000	4.12066187
+crevier daniel	search	5	0.06250000	3.48467310
+crevier daniel	tumultuous	5	0.06250000	3.60983625
+crevier daniel	tumultuous search	5	0.06250000	3.60983625
+culture	popular	7	0.08750000	8.17863879
+current	models	5	0.06250000	4.54859983
+current	research	5	0.06250000	3.65685021
+daniel	dennett	7	0.08750000	6.04701149
+daniel	intelligence	5	0.06250000	0.59425777
+daniel	intelligence new	5	0.06250000	3.74442640
+daniel	intelligence new york	5	0.06250000	3.84978692
+daniel	search	5	0.06250000	3.21379815
+daniel	tumultuous	5	0.06250000	3.33896129
+daniel	tumultuous search	5	0.06250000	3.33896129
+data	driven	6	0.07500000	5.89044243
+data	human	9	0.11250000	0.92217354
+data	models	6	0.07500000	2.79939998
+data	more	5	0.06250000	1.28527225
+data	new	5	0.06250000	2.11080862
+data	present	5	0.06250000	5.89044243
+data	systems	5	0.06250000	1.65633593
+data	training	6	0.07500000	4.90961318
+data	used	5	0.06250000	2.34658875
+debate	subject	7	0.08750000	8.17863879
+decision	making	17	0.21250000	5.72358510
+decisions	human	6	0.07500000	1.49271839
+decisions	make	10	0.12500000	4.94952979
+decisions	making	5	0.06250000	4.33275559
+deep	learning	13	0.16250000	5.14516619
+describe	term	8	0.10000000	5.52564836
+describe	used	7	0.08750000	4.20911729
+described	machine	6	0.07500000	3.99115089
+design	machine	5	0.06250000	2.50954635
+design	system	6	0.07500000	3.36143415
+design	systems	5	0.06250000	2.79939998
+design	use	6	0.07500000	4.07167576
+designed	human	6	0.07500000	2.35291966
+designed	systems	5	0.06250000	3.49254716
+determine	whether	6	0.07500000	5.21189405
+develop	systems	5	0.06250000	4.28100452
+developed	researchers	5	0.06250000	4.02872438
+developed	system	5	0.06250000	3.56210484
+developed	systems	5	0.06250000	3.18239223
+development	ethical	5	0.06250000	3.29518773
+development	human	8	0.10000000	0.83380438
+development	intelligence	14	0.17500000	1.49672202
+development	research	6	0.07500000	1.93706424
+development	systems	6	0.07500000	1.86807137
+different	each	7	0.08750000	4.39259559
+different	human	6	0.07500000	0.47414881
+different	many	6	0.07500000	3.51250790
+different	number	7	0.08750000	5.84788282
+different	one	8	0.10000000	2.10427846
+different	other	5	0.06250000	1.65218576
+different	people	7	0.08750000	2.52593481
+different	several	5	0.06250000	3.99158483
+different	two	7	0.08750000	3.37495236
+different	ways	7	0.08750000	5.22884361
+difficult	human	6	0.07500000	2.11175760
+difficult	more	8	0.10000000	3.35032505
+digital	ethics	5	0.06250000	3.10346497
+digital	human	6	0.07500000	0.83879193
+digital	minds	5	0.06250000	4.21104593
+digital	one	6	0.07500000	2.18123951
+digital	turing	6	0.07500000	2.76253839
+directed	research	5	0.06250000	4.34999739
+distinction	there	5	0.06250000	3.39114705
+divided	into	5	0.06250000	5.14094232
+doi	intelligence	6	0.07500000	0.98291576
+doi	isbn	6	0.07500000	3.12512647
+doi	issn	5	0.06250000	4.27926690
+doi	machines	5	0.06250000	2.33335675
+doi	minds	5	0.06250000	4.25186793
+doi	pmid	5	0.06250000	6.25334793
+doi	s2cid	6	0.07500000	6.25334793
+dreyfus	hubert	9	0.11250000	6.75725311
+dreyfus	human	5	0.06250000	1.20119755
+dreyfus	intelligence	5	0.06250000	1.30449939
+during	several	5	0.06250000	5.87035567
+during	time	6	0.07500000	4.75623920
+each	one	7	0.08750000	2.84621581
+each	other	11	0.13750000	3.31611186
+each	time	5	0.06250000	3.57061553
+early	research	5	0.06250000	2.55823792
+early	researchers	6	0.07500000	3.51789875
+early	some	6	0.07500000	2.81801754
+edward	encyclopedia	8	0.10000000	4.19995897
+edward	philosophy	6	0.07500000	2.76031863
+edward	stanford	9	0.11250000	4.34552157
+edward	stanford encyclopedia	9	0.11250000	4.65695773
+edward	zalta	9	0.11250000	4.97061529
+eliezer	intelligence	5	0.06250000	1.89920650
+eliezer	yudkowsky	11	0.13750000	6.45401862
+eliezer yudkowsky	intelligence	5	0.06250000	3.06235731
+eliza	weizenbaum	5	0.06250000	7.63964229
+elon	musk	5	0.06250000	8.51511103
+encyclopedia	internet	5	0.06250000	5.14094232
+encyclopedia	issn	7	0.08750000	4.19648071
+encyclopedia	oclc	6	0.07500000	4.09948844
+encyclopedia	philosophy	13	0.16250000	2.95662114
+encyclopedia	philosophy issn	7	0.08750000	4.64450543
+encyclopedia	stanford	11	0.13750000	3.96930489
+encyclopedia	zalta	8	0.10000000	4.27594488
+encyclopedia	zalta edward	8	0.10000000	4.44779514
+english	language	5	0.06250000	5.39716112
+especially	use	6	0.07500000	5.37095875
+ethical	human	6	0.07500000	0.51670843
+ethical	intelligence	7	0.08750000	0.77416095
+ethical	issues	8	0.10000000	5.07951222
+ethical	moral	6	0.07500000	3.21629378
+ethical	principles	6	0.07500000	5.28430663
+ethical	social	7	0.08750000	3.88510886
+ethical	systems	8	0.10000000	2.12633956
+ethics	field	5	0.06250000	2.88835359
+ethics	information	5	0.06250000	2.47219320
+ethics	intelligence	16	0.20000000	1.11644716
+ethics	machine	7	0.08750000	1.21856217
+ethics	philosophy	6	0.07500000	1.75539183
+ethics	related	5	0.06250000	3.37790182
+ethics	researchers	6	0.07500000	2.20059726
+ethics	science	5	0.06250000	1.94031416
+ethics	social	5	0.06250000	3.06424426
+ethics	technology	7	0.08750000	3.38166830
+even	human	9	0.11250000	0.99739696
+even	intelligence	7	0.08750000	0.84938437
+even	like	5	0.06250000	2.32283034
+even	more	12	0.15000000	2.23596441
+even	own	6	0.07500000	4.62193111
+even	though	7	0.08750000	5.96566585
+every	human	5	0.06250000	2.95905546
+evolution	human	7	0.08750000	2.95905546
+exactly	same	5	0.06250000	5.56020075
+example	human	6	0.07500000	0.96662530
+example	humans	5	0.06250000	2.91935929
+example	learning	5	0.06250000	3.29583687
+example	like	5	0.06250000	2.69752379
+example	machine	5	0.06250000	1.81639917
+example	one	7	0.08750000	2.46322356
+example	time	5	0.06250000	3.18762328
+examples	include	6	0.07500000	6.69056173
+existential	risk	7	0.08750000	7.23417718
+experience	mind	6	0.07500000	2.53369681
+experience	people	6	0.07500000	3.06493131
+experience	subjective	7	0.08750000	6.54103000
+experience	use	5	0.06250000	3.39687772
+experiment	thought	9	0.11250000	5.63966492
+expertise	human	7	0.08750000	2.42005896
+experts	some	5	0.06250000	4.42745545
+explosion	intelligence	5	0.06250000	3.06235731
+external	links	40	0.50000000	6.43566948
+few	years	5	0.06250000	7.23417718
+fiction	robots	6	0.07500000	4.02722400
+fiction	science	18	0.22500000	4.57245105
+field	founding	5	0.06250000	5.99741455
+field	intelligence	8	0.10000000	1.01466446
+field	like	5	0.06250000	2.35457904
+field	research	7	0.08750000	2.16877316
+field	researchers	5	0.06250000	2.60964019
+field	within	5	0.06250000	4.27464795
+field	work	5	0.06250000	3.67502683
+fields	science	6	0.07500000	5.04937512
+first	intelligence	12	0.15000000	0.62728303
+first	introduced	5	0.06250000	5.20456801
+first	new	8	0.10000000	1.89493782
+first	one	8	0.10000000	1.46096366
+first	paper	6	0.07500000	3.30744803
+first	published	8	0.10000000	3.64642339
+first	research	6	0.07500000	1.22177594
+first	second	7	0.08750000	5.20456801
+first	theory	5	0.06250000	2.47020050
+first	three	6	0.07500000	4.59843221
+first	time	6	0.07500000	2.23415355
+first	two	11	0.13750000	3.18362268
+first	while	5	0.06250000	1.86524603
+floridi	luciano	7	0.08750000	8.17863879
+fodor	jerry	5	0.06250000	8.51511103
+form	human	5	0.06250000	1.43299916
+form	some	6	0.07500000	3.08372070
+formal	information	6	0.07500000	3.90727772
+formal	logic	5	0.06250000	6.65881303
+formal	operating	5	0.06250000	5.56020075
+formal	rules	6	0.07500000	4.95406494
+forms	new	5	0.06250000	4.04233003
+forms	some	5	0.06250000	3.73430827
+found	people	5	0.06250000	3.69353997
+found	research	5	0.06250000	3.18684658
+found	study	6	0.07500000	5.01658530
+four	main	5	0.06250000	7.12881666
+four	one	5	0.06250000	3.60835586
+further	human	5	0.06250000	1.20119755
+further	reading	24	0.30000000	6.75725311
+future	human	5	0.06250000	0.76183089
+future	humanity	6	0.07500000	5.33705719
+future	intelligence	5	0.06250000	0.86513273
+future	into	5	0.06250000	2.94371774
+future	near	5	0.06250000	4.79183014
+future	research	5	0.06250000	2.15277281
+future	singularity	5	0.06250000	3.93834031
+futurist	kurzweil	5	0.06250000	5.47058859
+futurist	ray	5	0.06250000	5.93489420
+futurist	ray kurzweil	5	0.06250000	7.41649874
+futurist ray	kurzweil	5	0.06250000	6.56920088
+game	imitation	6	0.07500000	6.05267723
+game	machine	5	0.06250000	2.50954635
+game	turing	5	0.06250000	3.40119738
+games	video	6	0.07500000	8.33278947
+gender	race	5	0.06250000	8.51511103
+general	intelligence	22	0.27500000	1.39122582
+general	intelligence agi	5	0.06250000	4.26376271
+general	intelligent	5	0.06250000	2.13553101
+general	intelligent action	5	0.06250000	5.36237500
+general	level	6	0.07500000	3.02700009
+general	methods	5	0.06250000	4.19922419
+general	more	9	0.11250000	1.34499148
+general	one	6	0.07500000	1.33108858
+general	other	5	0.06250000	1.16667795
+general	problem	5	0.06250000	3.10061190
+general	system	5	0.06250000	1.50798111
+generation	next	6	0.07500000	7.63964229
+give	impression	5	0.06250000	7.72665366
+give	rise	6	0.07500000	7.72665366
+given	time	8	0.10000000	4.66922782
+goal	human	5	0.06250000	2.95905546
+good	intelligence	5	0.06250000	3.06235731
+greater	human	5	0.06250000	2.95905546
+group	research	7	0.08750000	4.34999739
+hand	one	5	0.06250000	3.13835223
+hand	other	11	0.13750000	3.94472052
+hans	moravec	8	0.10000000	7.55959958
+hardware	software	8	0.10000000	6.92587582
+harnad	stevan	6	0.07500000	8.33278947
+harvard	university	5	0.06250000	5.33705719
+haugeland	john	7	0.08750000	6.11721575
+herbert	newell	7	0.08750000	5.45038588
+herbert	simon	9	0.11250000	5.33705719
+high	level	10	0.12500000	5.99741455
+higher	level	5	0.06250000	5.99741455
+hilary	putnam	5	0.06250000	8.51511103
+history	intelligence	6	0.07500000	1.85838450
+however	other	7	0.08750000	3.78041747
+however	theory	5	0.06250000	4.90527478
+human	human beings	5	0.06250000	1.86044317
+human	human intelligence	6	0.07500000	2.18586557
+human	humanity	5	0.06250000	1.79590465
+human	humans	7	0.08750000	0.00000000
+human	increasingly	5	0.06250000	2.26590828
+human	information	6	0.07500000	0.20752015
+human	instead	5	0.06250000	1.86044317
+human	intelligence	29	0.36250000	0.00000000
+human	intelligent	8	0.10000000	0.20221510
+human	interaction	8	0.10000000	2.95905546
+human	into	13	0.16250000	0.54039820
+human	intuition	5	0.06250000	2.95905546
+human	knowledge	8	0.10000000	1.10667137
+human	language	8	0.10000000	0.31110919
+human	large	5	0.06250000	0.50805036
+human	law	5	0.06250000	2.95905546
+human	level	12	0.15000000	1.31682773
+human	life	8	0.10000000	2.04276473
+human	like	23	0.28750000	0.84227625
+human	likely	6	0.07500000	1.41861042
+human	machine	21	0.26250000	0.00000000
+human	machine intelligence	7	0.08750000	1.57276110
+human	machines	13	0.16250000	0.00000000
+human	made	6	0.07500000	1.13989702
+human	make	7	0.08750000	0.68545791
+human	making	8	0.10000000	0.89536228
+human	manipulation	6	0.07500000	2.11175760
+human	means	5	0.06250000	1.86044317
+human	mental	5	0.06250000	1.31039684
+human	methods	6	0.07500000	1.97822621
+human	mind	11	0.13750000	0.00000000
+human	model	5	0.06250000	1.04213285
+human	models	7	0.08750000	0.02216369
+human	moral	7	0.08750000	0.43905749
+human	more	11	0.13750000	0.00000000
+human	most	8	0.10000000	0.48462011
+human	much	5	0.06250000	1.31039684
+human	must	6	0.07500000	2.26590828
+human	nature	8	0.10000000	2.14812525
+human	new	6	0.07500000	0.00000000
+human	non	9	0.11250000	2.51722271
+human	one	11	0.13750000	0.00000000
+human	only	7	0.08750000	0.16876716
+human	other	7	0.08750000	0.00000000
+human	over	10	0.12500000	1.01314531
+human	over machine	5	0.06250000	2.95905546
+human	part	7	0.08750000	1.60912875
+human	people	12	0.15000000	0.17610395
+human	physical	5	0.06250000	0.40961029
+human	point	5	0.06250000	1.57276110
+human	possible	5	0.06250000	0.56116019
+human	post	5	0.06250000	2.95905546
+human	potential	7	0.08750000	1.81392316
+human	power	8	0.10000000	1.48314894
+human	principles	5	0.06250000	2.17059810
+human	problem	7	0.08750000	1.03376460
+human	process	6	0.07500000	1.41861042
+human	processes	10	0.12500000	1.52397094
+human	program	10	0.12500000	1.11850583
+human	programmed	5	0.06250000	1.52397094
+human	programs	6	0.07500000	1.65977248
+human	psychological	6	0.07500000	2.35291966
+human	question	7	0.08750000	0.19543541
+human	rather	9	0.11250000	1.39507992
+human	reason	6	0.07500000	2.95905546
+human	reasoning	5	0.06250000	2.26590828
+human	required	5	0.06250000	2.95905546
+human	research	11	0.13750000	0.00000000
+human	researchers	6	0.07500000	0.00000000
+human	right	5	0.06250000	1.79590465
+human	rights	7	0.08750000	2.95905546
+human	robots	9	0.11250000	0.63449146
+human	role	5	0.06250000	1.43299916
+human	same	11	0.13750000	0.79260254
+human	same way	5	0.06250000	2.95905546
+human	self	5	0.06250000	1.20119755
+human	sense	6	0.07500000	1.45497807
+human	since	6	0.07500000	0.94415244
+human	social	6	0.07500000	0.79957121
+human	some	13	0.16250000	0.00000000
+human	species	5	0.06250000	2.95905546
+human	states	5	0.06250000	0.85492131
+human	still	5	0.06250000	1.57276110
+human	strong	5	0.06250000	2.95905546
+human	stuart	6	0.07500000	0.35636578
+human	study	6	0.07500000	0.62368055
+human	suggested	5	0.06250000	2.95905546
+human	superintelligence	5	0.06250000	1.79590465
+human	system	6	0.07500000	0.00000000
+human	systems	13	0.16250000	0.00000000
+human	technology	5	0.06250000	0.59820146
+human	theory	6	0.07500000	0.40700951
+human	there	8	0.10000000	0.00000000
+human	therefore	5	0.06250000	1.57276110
+human	thinking	5	0.06250000	1.47745092
+human	thought	8	0.10000000	0.99544574
+human	through	8	0.10000000	1.20985561
+human	thus	5	0.06250000	2.17059810
+human	too	5	0.06250000	2.95905546
+human	turing	5	0.06250000	0.00000000
+human	two	8	0.10000000	0.61965640
+human	understanding	11	0.13750000	1.61928112
+human	use	10	0.12500000	0.50805036
+human	used	6	0.07500000	0.00000000
+human	users	6	0.07500000	2.95905546
+human	value	5	0.06250000	2.95905546
+human	values	6	0.07500000	2.95905546
+human	very	5	0.06250000	1.79590465
+human	way	11	0.13750000	1.33159904
+human	whether	9	0.11250000	0.24362515
+human	while	8	0.10000000	0.08973711
+human	within	6	0.07500000	1.41861042
+human	without	11	0.13750000	1.74603282
+human	world	5	0.06250000	0.34898567
+human beings	mind	5	0.06250000	3.22684399
+human beings	same	5	0.06250000	4.46158846
+human intelligence	intelligence	7	0.08750000	2.44331810
+human level	intelligence	6	0.07500000	3.06235731
+humanity	intelligence	5	0.06250000	1.89920650
+humans	intelligence	9	0.11250000	0.22914396
+humans	intelligent	6	0.07500000	2.04958858
+humans	life	6	0.07500000	3.89013821
+humans	like	6	0.07500000	1.63359706
+humans	machines	10	0.12500000	1.86726702
+humans	moral	5	0.06250000	2.23764081
+humans	more	8	0.10000000	0.95894446
+humans	only	5	0.06250000	1.96735048
+humans	other	6	0.07500000	1.08073552
+humans	people	5	0.06250000	1.43569077
+humans	risk	5	0.06250000	3.81317717
+humans	robots	5	0.06250000	2.18176035
+humans	some	6	0.07500000	1.18877700
+humans	suggests	5	0.06250000	5.09411102
+humans	themselves	6	0.07500000	5.09411102
+humans	theory	5	0.06250000	2.35974351
+humans	work	5	0.06250000	2.77172330
+hypothesis	physical	6	0.07500000	4.17390639
+hypothesis	physical symbol	6	0.07500000	5.49957612
+hypothesis	physical symbol system	5	0.06250000	6.54103000
+hypothesis	symbol	8	0.10000000	4.83628191
+hypothesis	symbol system	5	0.06250000	5.75257264
+hypothesis	system	6	0.07500000	2.86895766
+idea	intelligence	8	0.10000000	1.67606294
+idea	mind	7	0.08750000	2.80563053
+imitation	machine	5	0.06250000	2.82800008
+imitation	turing	5	0.06250000	3.71965111
+imitation game	machine	5	0.06250000	3.29800371
+imitation game	turing	5	0.06250000	4.18965474
+important	most	5	0.06250000	4.78221469
+important	some	6	0.07500000	3.82131965
+improvement	self	6	0.07500000	6.75725311
+include	other	8	0.10000000	2.96486831
+include	systems	5	0.06250000	2.45645523
+including	machines	5	0.06250000	3.37134442
+including	models	6	0.07500000	4.20029314
+including	several	6	0.07500000	5.61735916
+increasing	intelligence	5	0.06250000	3.06235731
+increasingly	systems	5	0.06250000	3.58785734
+influence	one	5	0.06250000	4.30150304
+information	known	5	0.06250000	3.31949106
+information	operating	5	0.06250000	4.48264187
+information	people	5	0.06250000	1.92283391
+information	process	5	0.06250000	3.85848756
+information	processing	11	0.13750000	3.80476216
+information	rules	5	0.06250000	3.69418451
+information	technology	7	0.08750000	3.55687239
+information	theory	6	0.07500000	3.02920820
+information	viewed	5	0.06250000	4.41810335
+input	into	5	0.06250000	5.14094232
+inputs	outputs	7	0.08750000	8.17863879
+instead	more	5	0.06250000	2.81132855
+instead	question	5	0.06250000	4.31640645
+institute	intelligence	10	0.12500000	1.10226252
+institute	intelligence research	8	0.10000000	4.54011322
+institute	machine	8	0.10000000	1.80791256
+institute	machine intelligence	7	0.08750000	4.47557470
+institute	machine intelligence research	7	0.08750000	5.86186906
+institute	research	12	0.15000000	2.57222416
+institute	technology	7	0.08750000	3.83748730
+intelligence	intelligent	9	0.11250000	0.42329998
+intelligence	into	5	0.06250000	0.00000000
+intelligence	involves	5	0.06250000	3.06235731
+intelligence	isbn	7	0.08750000	0.08828653
+intelligence	john	7	0.08750000	1.00093427
+intelligence	knowledge	6	0.07500000	0.92229114
+intelligence	known	7	0.08750000	1.13706644
+intelligence	learning	6	0.07500000	0.20015642
+intelligence	level	10	0.12500000	1.23780801
+intelligence	like	9	0.11250000	0.00730845
+intelligence	machine	20	0.25000000	0.00000000
+intelligence	machinery	8	0.10000000	1.55827991
+intelligence	machines	11	0.13750000	0.00000000
+intelligence	made	5	0.06250000	1.06087731
+intelligence	make	5	0.06250000	0.45228751
+intelligence	making	7	0.08750000	0.86513273
+intelligence	many	8	0.10000000	1.01466446
+intelligence	mccarthy	5	0.06250000	1.96374502
+intelligence	mind	16	0.20000000	0.03585337
+intelligence	modern	10	0.12500000	1.19055513
+intelligence	modern approach	6	0.07500000	1.09291666
+intelligence	more	10	0.12500000	0.00000000
+intelligence	most	10	0.12500000	0.81106551
+intelligence	nature	5	0.06250000	1.78142346
+intelligence	new	14	0.17500000	0.31234291
+intelligence	new york	6	0.07500000	0.52338343
+intelligence	norvig	9	0.11250000	0.94209377
+intelligence	norvig peter	5	0.06250000	0.86513273
+intelligence	one	7	0.08750000	0.00000000
+intelligence	only	15	0.18750000	1.03420906
+intelligence	other	12	0.15000000	0.00000000
+intelligence	out	7	0.08750000	1.07644182
+intelligence	paper	7	0.08750000	1.31938800
+intelligence	part	9	0.11250000	1.96374502
+intelligence	people	11	0.13750000	0.19239442
+intelligence	peter	7	0.08750000	0.75977221
+intelligence	philosophy	20	0.25000000	0.61567187
+intelligence	possible	6	0.07500000	0.84678359
+intelligence	problem	5	0.06250000	0.80059421
+intelligence	proposed	5	0.06250000	1.67606294
+intelligence	provide	5	0.06250000	3.06235731
+intelligence	published	7	0.08750000	1.37068129
+intelligence	question	6	0.07500000	0.14458657
+intelligence	questions	6	0.07500000	1.02547538
+intelligence	rather	6	0.07500000	1.09291666
+intelligence	research	22	0.27500000	0.37884821
+intelligence	research institute	8	0.10000000	2.00630463
+intelligence	researchers	9	0.11250000	0.26236961
+intelligence	robotics	7	0.08750000	1.15811985
+intelligence	russell	9	0.11250000	0.98291576
+intelligence	russell stuart	5	0.06250000	0.98291576
+intelligence	same	5	0.06250000	0.10744703
+intelligence	science	6	0.07500000	0.00000000
+intelligence	search	5	0.06250000	0.22914396
+intelligence	self	7	0.08750000	1.64097162
+intelligence	since	7	0.08750000	1.20160496
+intelligence	singularity	5	0.06250000	0.68281117
+intelligence	society	6	0.07500000	2.02090343
+intelligence	some	10	0.12500000	0.00000000
+intelligence	stuart	7	0.08750000	0.61381830
+intelligence	study	7	0.08750000	0.88113307
+intelligence	system	9	0.11250000	0.00000000
+intelligence	systems	5	0.06250000	0.00000000
+intelligence	technologies	7	0.08750000	2.06382848
+intelligence	technology	5	0.06250000	0.70150330
+intelligence	term	6	0.07500000	0.88382486
+intelligence	test	6	0.07500000	1.02547538
+intelligence	there	7	0.08750000	0.00000000
+intelligence	through	5	0.06250000	0.84315382
+intelligence	tumultuous	5	0.06250000	0.35430710
+intelligence	tumultuous search	5	0.06250000	0.35430710
+intelligence	turing	9	0.11250000	0.01783487
+intelligence	turing test	5	0.06250000	1.89920650
+intelligence	two	6	0.07500000	0.43527617
+intelligence	university	6	0.07500000	0.06662503
+intelligence	use	11	0.13750000	0.70666239
+intelligence	used	6	0.07500000	0.00000000
+intelligence	very	5	0.06250000	1.89920650
+intelligence	well	5	0.06250000	1.49374139
+intelligence	whether	8	0.10000000	0.22914396
+intelligence	while	8	0.10000000	0.19303896
+intelligence	work	6	0.07500000	0.92229114
+intelligence	york	6	0.07500000	0.17198555
+intelligence	yudkowsky	6	0.07500000	1.55827991
+intelligence new	isbn	5	0.06250000	2.90198292
+intelligence new	search	5	0.06250000	3.37931259
+intelligence new	tumultuous	5	0.06250000	3.50447573
+intelligence new	tumultuous search	5	0.06250000	3.50447573
+intelligence new	york	5	0.06250000	3.13983262
+intelligence new york	isbn	5	0.06250000	3.00734343
+intelligence new york	search	5	0.06250000	3.48467310
+intelligence new york	tumultuous	5	0.06250000	3.60983625
+intelligence new york	tumultuous search	5	0.06250000	3.60983625
+intelligence research	machine	7	0.08750000	2.53586366
+intelligence research institute	machine	7	0.08750000	3.99115089
+intelligent	machine	7	0.08750000	1.10077914
+intelligent	machines	12	0.15000000	2.24374459
+intelligent	means	5	0.06250000	4.18965474
+intelligent	more	6	0.07500000	0.86541840
+intelligent	sufficient	5	0.06250000	5.28826703
+intelligent	system	6	0.07500000	1.61619469
+intelligent	systems	11	0.13750000	1.84261789
+intelligent	whether	5	0.06250000	1.98505006
+internal	representations	5	0.06250000	7.82196384
+internal	states	5	0.06250000	5.71782969
+internet	philosophy	5	0.06250000	3.98898405
+internet encyclopedia	philosophy	5	0.06250000	4.68213123
+into	machine	6	0.07500000	0.79930374
+into	making	5	0.06250000	2.60724550
+into	more	9	0.11250000	1.12355879
+into	one	8	0.10000000	1.39733796
+into	over	5	0.06250000	2.50188499
+into	people	5	0.06250000	1.48252207
+into	process	5	0.06250000	3.41817572
+into	program	5	0.06250000	2.60724550
+into	programmed	5	0.06250000	3.70585779
+into	research	9	0.11250000	1.56361535
+into	rules	6	0.07500000	3.43619422
+into	system	5	0.06250000	1.28654842
+into	systems	8	0.10000000	1.37683944
+into	take	5	0.06250000	5.14094232
+into	there	5	0.06250000	1.45206286
+isbn	massachusetts	6	0.07500000	4.59843221
+isbn	mit	7	0.08750000	3.30033056
+isbn	mit press	7	0.08750000	4.15474589
+isbn	new	8	0.10000000	1.89493782
+isbn	new york	8	0.10000000	2.95327621
+isbn	press	11	0.13750000	3.06986379
+isbn	search	5	0.06250000	2.37135467
+isbn	tumultuous search	5	0.06250000	2.49651781
+isbn	university	8	0.10000000	2.49651781
+isbn	university press	7	0.08750000	4.37788944
+isbn	york	8	0.10000000	2.60187833
+issn	oclc	6	0.07500000	4.80642894
+issn	philosophy	7	0.08750000	3.04452244
+issn	stanford	6	0.07500000	4.07010959
+issn	stanford encyclopedia	5	0.06250000	4.19922419
+issues	related	5	0.06250000	5.20602893
+itself	system	7	0.08750000	4.66071713
+john	mccarthy	10	0.12500000	5.71175064
+john	philosopher	8	0.10000000	5.30628554
+john	searle	11	0.13750000	4.73092139
+john searle	philosopher	5	0.06250000	7.23417718
+joseph	weizenbaum	7	0.08750000	7.63964229
+just	like	5	0.06250000	3.48598115
+just	machines	5	0.06250000	3.20882549
+just	other	5	0.06250000	2.93311961
+kind	some	5	0.06250000	4.42745545
+kingdom	united	6	0.07500000	7.23417718
+knowledge	processing	5	0.06250000	3.62777395
+knowledge	without	6	0.07500000	4.37356486
+known	now	5	0.06250000	5.56020075
+known	test	6	0.07500000	4.21646600
+known	turing	5	0.06250000	2.62103882
+known	well	8	0.10000000	5.15473564
+kurzweil	near	5	0.06250000	5.04314457
+kurzweil	ray	12	0.15000000	5.96306507
+kurzweil	singularity	8	0.10000000	4.65965837
+language	large	15	0.18750000	4.04476831
+language	like	7	0.08750000	2.09079784
+language	models	18	0.22500000	3.40473095
+language	natural	12	0.15000000	4.41633187
+language	processing	8	0.10000000	3.30221539
+language	study	5	0.06250000	2.87946465
+language	use	5	0.06250000	2.25300884
+language	used	5	0.06250000	1.85330744
+language	work	6	0.07500000	3.25709496
+language models	large	15	0.18750000	6.06410593
+language processing	natural	7	0.08750000	6.65881303
+large	models	15	0.18750000	3.88935421
+large	scale	8	0.10000000	6.06410593
+large language	models	15	0.18750000	5.24174702
+laws	physics	6	0.07500000	8.33278947
+learn	world	6	0.07500000	5.90504123
+learning	machine	17	0.21250000	2.17040389
+learning	machines	6	0.07500000	1.73291897
+learning	methods	5	0.06250000	4.30743778
+learning	other	7	0.08750000	1.61136377
+learning	specific	5	0.06250000	4.37197630
+learning	system	6	0.07500000	1.79851625
+learning	understanding	5	0.06250000	3.34235688
+learning	use	5	0.06250000	2.32643631
+least	one	5	0.06250000	3.60835586
+least	two	5	0.06250000	5.01256115
+led	researchers	5	0.06250000	5.12733666
+less	likely	6	0.07500000	5.94504657
+less	more	8	0.10000000	3.35032505
+level	research	5	0.06250000	1.83230092
+like	look	5	0.06250000	4.87227551
+like	looks	7	0.08750000	4.87227551
+like	machine	8	0.10000000	0.81831901
+like	machines	7	0.08750000	1.28875657
+like	mind	7	0.08750000	1.01909300
+like	models	7	0.08750000	1.93538374
+like	more	8	0.10000000	0.73710895
+like	often	5	0.06250000	3.48598115
+like	other	6	0.07500000	0.85890001
+like	researchers	5	0.06250000	1.48450115
+like	some	7	0.08750000	1.12109217
+like	something	5	0.06250000	4.87227551
+like	systems	5	0.06250000	0.63816901
+like	while	8	0.10000000	2.00295716
+like	world	5	0.06250000	2.26220572
+likely	more	8	0.10000000	2.65717787
+likely	most	8	0.10000000	4.31790908
+long	term	7	0.08750000	6.15425702
+machine	machines	9	0.11250000	0.65894638
+machine	made	6	0.07500000	2.17199245
+machine	make	5	0.06250000	1.38108110
+machine	mind	10	0.12500000	0.49464333
+machine	more	6	0.07500000	0.00000000
+machine	most	5	0.06250000	1.04671192
+machine	neural	5	0.06250000	2.13485290
+machine	one	8	0.10000000	0.24754654
+machine	only	7	0.08750000	1.20086260
+machine	other	9	0.11250000	0.38324050
+machine	out	6	0.07500000	1.85108473
+machine	over	6	0.07500000	1.53441512
+machine	person	5	0.06250000	3.29800371
+machine	possible	5	0.06250000	1.59325562
+machine	program	5	0.06250000	1.45745408
+machine	programmed	6	0.07500000	2.73838793
+machine	question	5	0.06250000	0.89105861
+machine	rather	6	0.07500000	2.02171025
+machine	research	11	0.13750000	0.61449462
+machine	research institute	8	0.10000000	2.93509822
+machine	researchers	8	0.10000000	1.07338016
+machine	right	5	0.06250000	2.82800008
+machine	since	5	0.06250000	1.79392632
+machine	some	7	0.08750000	0.23996756
+machine	stuart	5	0.06250000	1.20613965
+machine	system	8	0.10000000	0.60676063
+machine	therefore	5	0.06250000	2.60485653
+machine	time	6	0.07500000	1.02073643
+machine	turing	11	0.13750000	1.14729915
+machine	understanding	5	0.06250000	1.86291919
+machine	use	5	0.06250000	0.84699862
+machine	using	6	0.07500000	2.60485653
+machine	wayback	9	0.11250000	3.29800371
+machine	whether	9	0.11250000	1.27572059
+machine	world	5	0.06250000	1.38108110
+machine intelligence	research	7	0.08750000	2.96370303
+machine intelligence	research institute	7	0.08750000	5.60276036
+machinery	paper	5	0.06250000	4.46158846
+machinery	turing	9	0.11250000	3.49650756
+machines	make	6	0.07500000	2.16737161
+machines	making	5	0.06250000	2.06142304
+machines	minds	8	0.10000000	3.06364348
+machines	moral	7	0.08750000	2.07512188
+machines	only	5	0.06250000	1.46835931
+machines	people	6	0.07500000	1.11902116
+machines	point	5	0.06250000	3.20882549
+machines	possible	6	0.07500000	2.37954613
+machines	question	6	0.07500000	1.67734912
+machines	questions	5	0.06250000	2.37591637
+machines	some	9	0.11250000	1.09525094
+machines	test	5	0.06250000	2.37591637
+machines	think	12	0.15000000	3.44244034
+machines	thinking	6	0.07500000	3.29583687
+machines	turing	9	0.11250000	1.55059741
+machines	used	5	0.06250000	1.05126617
+machines	various	5	0.06250000	3.90197267
+machines	whether	6	0.07500000	1.47422443
+machines think	question	5	0.06250000	5.41501874
+made	more	5	0.06250000	1.90846084
+made	progress	5	0.06250000	6.51363103
+made	same	5	0.06250000	3.55872075
+main	two	5	0.06250000	5.01256115
+make	more	5	0.06250000	1.29987105
+make	own	7	0.08750000	4.71545717
+make	predictions	5	0.06250000	5.90504123
+make	use	6	0.07500000	2.94321051
+making	more	6	0.07500000	1.55856558
+making	while	5	0.06250000	2.64209223
+man	out	5	0.06250000	6.19272330
+manipulating	symbols	5	0.06250000	8.51511103
+manipulation	symbol	8	0.10000000	5.78074352
+many	other	5	0.06250000	1.80171750
+many	people	6	0.07500000	2.52131586
+many	researchers	11	0.13750000	3.39809755
+many	still	5	0.06250000	4.61112019
+many	there	9	0.11250000	2.89632176
+many	used	5	0.06250000	2.45356087
+marvin	minsky	8	0.10000000	8.04510740
+means	system	5	0.06250000	3.56210484
+media	social	8	0.10000000	6.17330522
+men	women	5	0.06250000	8.51511103
+mental	mind	8	0.10000000	3.14680129
+mental	processes	5	0.06250000	4.73822069
+mental	states	8	0.10000000	5.23232187
+mind	minds	5	0.06250000	2.32397628
+mind	modern	5	0.06250000	1.76050693
+mind	more	7	0.08750000	0.05675833
+mind	new	8	0.10000000	1.01582610
+mind	one	6	0.07500000	0.29416986
+mind	only	5	0.06250000	1.19869575
+mind	over	6	0.07500000	1.86872051
+mind	philosophers	6	0.07500000	3.28400241
+mind	philosophy	14	0.17500000	1.52209590
+mind	power	5	0.06250000	2.37954613
+mind	program	5	0.06250000	1.79175947
+mind	same	8	0.10000000	1.84054963
+mind	same sense	5	0.06250000	4.32545628
+mind	science	8	0.10000000	1.32972401
+mind	sense	5	0.06250000	2.63905733
+mind	some	6	0.07500000	0.42012227
+mind	states	6	0.07500000	2.40364369
+mind	study	5	0.06250000	1.80775981
+mind	system	6	0.07500000	0.65338395
+mind	systems	6	0.07500000	0.27367134
+mind	theory	9	0.11250000	2.17887544
+mind	there	6	0.07500000	0.81889839
+mind	thought	5	0.06250000	1.89184293
+mind	turing	6	0.07500000	0.87546874
+mind	used	5	0.06250000	0.78160260
+mind	viewed	6	0.07500000	3.34462703
+mind	way	5	0.06250000	1.90954250
+minds	other	9	0.11250000	2.90572063
+minds	philosophical	5	0.06250000	4.86497240
+mit	press	14	0.17500000	4.38085917
+mit	press isbn	7	0.08750000	4.69395096
+mit	still	5	0.06250000	4.88810697
+model	training	5	0.06250000	5.43503760
+model	used	6	0.07500000	3.23665629
+models	more	7	0.08750000	0.97304907
+models	new	6	0.07500000	1.64443475
+models	research	5	0.06250000	1.07663338
+models	researchers	7	0.08750000	2.19044489
+models	systems	6	0.07500000	1.18996207
+models	training	5	0.06250000	4.07859621
+models	training data	5	0.06250000	5.24174702
+modern	norvig	5	0.06250000	3.24211147
+modern	norvig peter	5	0.06250000	3.75293709
+modern	peter	5	0.06250000	3.31110434
+modern	russell stuart	5	0.06250000	3.87072013
+modern	stuart	5	0.06250000	3.16515043
+modern approach	norvig	5	0.06250000	3.65529862
+modern approach	norvig peter	5	0.06250000	4.16612424
+modern approach	peter	5	0.06250000	3.72429149
+modern approach	russell stuart	5	0.06250000	4.28390728
+modern approach	stuart	5	0.06250000	3.57833758
+moral	more	5	0.06250000	1.05347063
+moral	people	7	0.08750000	2.33669281
+moral	philosophy	6	0.07500000	2.00798258
+moral	research	5	0.06250000	1.49352719
+moral	robots	5	0.06250000	2.74629015
+moral	whether	5	0.06250000	2.35542385
+moral	why	5	0.06250000	5.65864082
+moravec	paradox	5	0.06250000	7.55959958
+more	much	11	0.13750000	3.04973957
+more	one	15	0.18750000	0.79494514
+more	only	6	0.07500000	0.96550186
+more	other	9	0.11250000	0.30203045
+more	others	6	0.07500000	2.65717787
+more	people	10	0.12500000	0.94466777
+more	power	6	0.07500000	2.14635225
+more	problem	5	0.06250000	1.64817774
+more	problems	5	0.06250000	1.47632748
+more	process	6	0.07500000	2.36949580
+more	processes	7	0.08750000	2.11818137
+more	processing	5	0.06250000	1.34499148
+more	program	7	0.08750000	1.71271626
+more	question	5	0.06250000	0.80984855
+more	rather	6	0.07500000	1.94050019
+more	reasoning	5	0.06250000	3.21679366
+more	recently	6	0.07500000	3.90994084
+more	research	6	0.07500000	0.00000000
+more	researchers	7	0.08750000	0.85863871
+more	robots	8	0.10000000	1.46759380
+more	society	5	0.06250000	2.68616541
+more	some	10	0.12500000	0.51543245
+more	system	8	0.10000000	0.52555058
+more	systems	9	0.11250000	0.26362100
+more	thought	6	0.07500000	1.65864904
+more	thus	6	0.07500000	3.30380504
+more	time	5	0.06250000	0.75720482
+more	times	6	0.07500000	2.20519275
+more	used	8	0.10000000	0.83609079
+more	well	6	0.07500000	2.52364648
+more	while	10	0.12500000	1.26376604
+more	work	8	0.10000000	2.05755675
+more	world	9	0.11250000	1.88765771
+most	one	10	0.12500000	2.05021124
+most	people	6	0.07500000	2.09457336
+most	researchers	5	0.06250000	2.18289768
+most	system	5	0.06250000	1.71627815
+most	time	5	0.06250000	2.41793602
+most	world	5	0.06250000	2.96060225
+much	while	5	0.06250000	3.52713042
+much	work	5	0.06250000	4.54406468
+must	some	6	0.07500000	3.73430827
+natural	processing	7	0.08750000	4.43033591
+natural	selection	6	0.07500000	6.65881303
+natural language	processing	7	0.08750000	5.95016167
+near	singularity	7	0.08750000	4.94598082
+need	there	5	0.06250000	3.72761928
+need	while	5	0.06250000	4.07717676
+neither	nor	7	0.08750000	8.17863879
+network	neural	6	0.07500000	6.65881303
+networks	neural	14	0.17500000	6.11981653
+new	philosophy	5	0.06250000	0.90249741
+new	press	7	0.08750000	2.14878786
+new	press isbn	5	0.06250000	2.81855460
+new	science	6	0.07500000	1.45206286
+new	search	7	0.08750000	2.23873610
+new	thought	6	0.07500000	2.48418541
+new	times	9	0.11250000	3.43619422
+new	tumultuous	5	0.06250000	2.02742701
+new	tumultuous search	5	0.06250000	2.02742701
+new	used	5	0.06250000	1.19162353
+new	york	22	0.27500000	3.14438843
+new	york times	9	0.11250000	4.73547721
+new york	press	7	0.08750000	3.20712625
+new york	press isbn	5	0.06250000	3.87689299
+new york	search	6	0.07500000	3.14292381
+new york	times	9	0.11250000	4.49453261
+new york	tumultuous	5	0.06250000	3.08576540
+new york	tumultuous search	5	0.06250000	3.08576540
+newell	simon	8	0.10000000	5.40159572
+non	while	5	0.06250000	4.14616963
+norvig	peter	11	0.13750000	3.95646085
+norvig	russell	11	0.13750000	3.92828998
+norvig	russell stuart	5	0.06250000	3.72761928
+norvig	stuart	9	0.11250000	3.60983625
+norvig peter	russell	5	0.06250000	3.65065824
+norvig peter	russell stuart	5	0.06250000	4.23844491
+norvig peter	stuart	5	0.06250000	3.53287521
+oclc	philosophy	6	0.07500000	2.94753017
+oclc	philosophy issn	6	0.07500000	5.25445367
+oclc	stanford	5	0.06250000	3.94494645
+oclc	stanford encyclopedia	5	0.06250000	4.25638261
+official	website	10	0.12500000	7.82196384
+often	other	5	0.06250000	2.93311961
+old	year	5	0.06250000	7.41649874
+one	only	8	0.10000000	1.64474614
+one	other	12	0.15000000	0.98127472
+one	over	6	0.07500000	1.84476727
+one	participants	5	0.06250000	4.30150304
+one	possible	7	0.08750000	2.24008001
+one	question	7	0.08750000	1.53788299
+one	research	5	0.06250000	0.13638941
+one	robots	5	0.06250000	1.38915238
+one	several	5	0.06250000	2.44520505
+one	system	7	0.08750000	0.78358139
+one	systems	9	0.11250000	0.65518320
+one	there	9	0.11250000	1.20041025
+one	thought	5	0.06250000	1.86788969
+one	through	7	0.08750000	2.41877179
+one	two	8	0.10000000	1.96210398
+one	used	7	0.08750000	1.09412160
+one	using	6	0.07500000	2.91520868
+one	ways	6	0.07500000	3.52831315
+one	whether	5	0.06250000	0.99828607
+one	while	8	0.10000000	1.43218469
+only	system	5	0.06250000	1.53395660
+only	systems	6	0.07500000	1.33656554
+only	there	5	0.06250000	1.69947104
+only	way	5	0.06250000	2.97243671
+operating	viewed	5	0.06250000	6.25334793
+other	people	9	0.11250000	1.24878039
+other	principle	5	0.06250000	4.31941397
+other	problem	5	0.06250000	2.05765087
+other	question	6	0.07500000	1.40164324
+other	related	7	0.08750000	2.62773796
+other	robots	5	0.06250000	1.40706330
+other	same	5	0.06250000	1.36450369
+other	social	5	0.06250000	1.97760816
+other	some	7	0.08750000	0.56823063
+other	system	6	0.07500000	0.64734163
+other	systems	6	0.07500000	0.26762902
+other	there	5	0.06250000	0.63053451
+other	through	5	0.06250000	2.10021048
+other	two	7	0.08750000	1.84648351
+other	used	5	0.06250000	0.77556029
+other	whether	5	0.06250000	1.01619700
+other	while	6	0.07500000	1.16241355
+other	words	8	0.10000000	4.31941397
+other	works	5	0.06250000	4.31941397
+others	while	5	0.06250000	3.74070452
+out	points	6	0.07500000	6.19272330
+out	set	6	0.07500000	5.21189405
+over	people	5	0.06250000	2.21763345
+over	power	5	0.06250000	3.93014355
+over	time	15	0.18750000	3.82192996
+over	year	5	0.06250000	4.77744141
+over	years	7	0.08750000	4.93159209
+own	self	5	0.06250000	5.23119680
+oxford	press	9	0.11250000	4.42187819
+oxford	university	11	0.13750000	4.36765664
+oxford	university press	9	0.11250000	6.18188896
+oxford university	press	9	0.11250000	5.59194944
+paper	published	7	0.08750000	4.74399347
+paper	turing	5	0.06250000	2.80336038
+part	system	5	0.06250000	2.97431818
+pass	test	6	0.07500000	5.25445367
+pass	turing	6	0.07500000	3.84134805
+pass	turing test	5	0.06250000	6.12818478
+penrose	roger	6	0.07500000	8.33278947
+people	said	5	0.06250000	4.16354360
+people	same	6	0.07500000	2.08410206
+people	some	8	0.10000000	1.23903883
+people	systems	5	0.06250000	0.62258427
+people	thought	5	0.06250000	2.42307742
+people	understanding	5	0.06250000	2.72845907
+people	use	5	0.06250000	1.71253850
+people	way	5	0.06250000	2.44077700
+people	while	5	0.06250000	1.51736880
+perception	processes	5	0.06250000	5.69373214
+perception	skills	5	0.06250000	7.12881666
+peter	russell	9	0.11250000	3.79661215
+peter	russell stuart	5	0.06250000	3.79661215
+peter	stuart	9	0.11250000	3.67882912
+peter norvig	russell	6	0.07500000	5.15473564
+peter norvig	stuart	6	0.07500000	5.03695260
+philosopher	searle	5	0.06250000	5.05942546
+philosopher john	searle	5	0.06250000	6.34035930
+philosophers	researchers	6	0.07500000	4.08588279
+philosophers	scientists	5	0.06250000	6.33582415
+philosophical	question	5	0.06250000	3.76636011
+philosophical	questions	5	0.06250000	4.64724892
+philosophical	science	6	0.07500000	3.58303805
+philosophical	work	5	0.06250000	4.54406468
+philosophy	psychology	7	0.08750000	2.99045522
+philosophy	research	6	0.07500000	0.69933915
+philosophy	robotics	5	0.06250000	2.44142154
+philosophy	science	11	0.13750000	2.00485268
+philosophy	stanford	11	0.13750000	2.81734662
+philosophy	stanford encyclopedia	11	0.13750000	3.12878278
+philosophy	studies	5	0.06250000	4.68213123
+philosophy	technology	5	0.06250000	2.32127723
+philosophy	theory	5	0.06250000	1.94776372
+philosophy	university	8	0.10000000	1.97408103
+philosophy	zalta	5	0.06250000	2.65398298
+philosophy	zalta edward	6	0.07500000	3.00815479
+philosophy issn	stanford	5	0.06250000	4.33581276
+philosophy issn	stanford encyclopedia	5	0.06250000	4.64724892
+physical	symbol	6	0.07500000	3.97323569
+physical	symbol system	6	0.07500000	5.35953005
+physical	symbol system hypothesis	5	0.06250000	5.96566585
+physical	system	7	0.08750000	2.44774420
+physical	system hypothesis	5	0.06250000	4.86705357
+physical	systems	8	0.10000000	2.20156298
+physical	world	6	0.07500000	3.53791762
+physical symbol	system	6	0.07500000	3.61926326
+physical symbol	system hypothesis	5	0.06250000	6.19272330
+pinker	steven	5	0.06250000	8.51511103
+place	takes	5	0.06250000	8.51511103
+play	role	10	0.12500000	6.58358961
+plays	role	8	0.10000000	6.98905472
+point	singularity	5	0.06250000	4.74927053
+point	some	5	0.06250000	3.04116109
+political	social	5	0.06250000	6.17330522
+possible	therefore	5	0.06250000	4.73092139
+possible	while	5	0.06250000	2.77789377
+potential	risks	5	0.06250000	5.87035567
+potential	robots	5	0.06250000	4.12115582
+potential	there	5	0.06250000	3.34462703
+practical	theoretical	5	0.06250000	8.51511103
+press	university	15	0.18750000	3.51250790
+press	york	7	0.08750000	2.85572837
+press isbn	university	7	0.08750000	3.75660682
+press isbn	york	5	0.06250000	3.52549510
+problem	solve	7	0.08750000	5.20352580
+problem	solving	8	0.10000000	5.62473927
+problems	research	5	0.06250000	1.91638404
+problems	solve	13	0.16250000	5.65071475
+problems	solved	5	0.06250000	6.08149767
+problems	solving	7	0.08750000	5.31935762
+problems	specific	5	0.06250000	4.98288538
+problems	using	6	0.07500000	4.69520331
+process	system	6	0.07500000	3.12027209
+processing	system	6	0.07500000	2.27808933
+processing	systems	6	0.07500000	1.89837672
+processing	used	5	0.06250000	2.40630799
+professor	university	7	0.08750000	5.33705719
+program	research	6	0.07500000	1.99862213
+program	running	5	0.06250000	5.98141421
+program	simulates	5	0.06250000	5.98141421
+program	thought	7	0.08750000	3.88427309
+programs	used	8	0.10000000	3.95965643
+proposed	researchers	5	0.06250000	3.74104230
+proposed	test	5	0.06250000	4.90961318
+proposed	turing	5	0.06250000	3.49650756
+psychology	research	6	0.07500000	2.50417070
+psychology	science	7	0.08750000	3.35769911
+published	since	5	0.06250000	4.28973820
+question	raises	6	0.07500000	5.41501874
+question	think	6	0.07500000	3.56919205
+question	whether	13	0.16250000	3.06731321
+questioned	some	5	0.06250000	4.42745545
+range	wide	8	0.10000000	8.04510740
+rather	symbolic	6	0.07500000	5.32189495
+rather	system	5	0.06250000	2.50895493
+ray	singularity	5	0.06250000	4.65396035
+real	time	8	0.10000000	4.55144479
+real	world	10	0.12500000	5.31725457
+regardless	whether	7	0.08750000	5.21189405
+related	theory	5	0.06250000	3.75259527
+research	risks	6	0.07500000	3.36916814
+research	robotics	5	0.06250000	2.10928770
+research	science	7	0.08750000	1.22073373
+research	systems	8	0.10000000	0.58589452
+research	technology	5	0.06250000	1.98914339
+research	there	5	0.06250000	0.66111794
+research	topics	5	0.06250000	4.34999739
+research	two	8	0.10000000	2.01059833
+research	university	8	0.10000000	1.64194719
+research	while	6	0.07500000	1.19299697
+researchers	russell	5	0.06250000	2.46010846
+researchers	some	11	0.13750000	1.82813845
+researchers	systems	5	0.06250000	0.89323016
+researchers	time	5	0.06250000	1.97460064
+researchers	university	5	0.06250000	1.94928283
+right	wrong	6	0.07500000	7.35196022
+robot	robots	6	0.07500000	4.62193111
+robot	social	5	0.06250000	5.01015441
+robot	some	5	0.06250000	3.26430464
+robotics	rodney	6	0.07500000	5.50121145
+robotics	systems	6	0.07500000	2.22261639
+robotics	well	5	0.06250000	4.70578542
+room	searle	6	0.07500000	4.87402223
+rules	set	5	0.06250000	5.46489057
+russell	stuart	12	0.15000000	3.93834031
+same	sense	6	0.07500000	4.05612335
+same	system	5	0.06250000	1.70580685
+same	thing	5	0.06250000	5.56020075
+same	way	9	0.11250000	3.73207363
+same	year	5	0.06250000	4.46158846
+scholars	some	6	0.07500000	4.42745545
+science	technology	6	0.07500000	2.87084268
+science	there	5	0.06250000	1.36049567
+science	university	5	0.06250000	1.87132129
+science	used	5	0.06250000	1.50552144
+search	tumultuous	5	0.06250000	2.97384748
+search	york	6	0.07500000	2.79152592
+sense	thereby	5	0.06250000	6.82871207
+several	there	6	0.07500000	3.15225514
+short	story	6	0.07500000	8.33278947
+simon	symbol	5	0.06250000	4.36627828
+since	there	5	0.06250000	2.62900699
+since	years	6	0.07500000	5.21927416
+single	there	6	0.07500000	4.82623157
+singularity	technological	9	0.11250000	6.13556489
+skills	unconscious	5	0.06250000	7.82196384
+social	systems	6	0.07500000	2.12152027
+some	systems	7	0.08750000	0.52982118
+some	there	9	0.11250000	1.32636266
+some	threat	5	0.06250000	4.42745545
+some	time	5	0.06250000	1.27471943
+some	use	5	0.06250000	1.28330317
+some	used	5	0.06250000	0.88360177
+some	various	5	0.06250000	3.73430827
+some	way	6	0.07500000	2.19386323
+some	whether	6	0.07500000	1.30656003
+some	while	9	0.11250000	1.67592014
+specific	systems	5	0.06250000	3.18239223
+stanford	university	7	0.08750000	3.02028747
+stanford	zalta	8	0.10000000	4.30372444
+stanford	zalta edward	9	0.11250000	4.59335774
+stanford encyclopedia	zalta	8	0.10000000	4.61516060
+stanford encyclopedia	zalta edward	9	0.11250000	4.90479389
+states	system	5	0.06250000	2.55658298
+states	united	12	0.15000000	6.00551176
+study	university	7	0.08750000	3.15583296
+study	using	6	0.07500000	4.61112019
+symbol	system	7	0.08750000	2.82243765
+symbol	system hypothesis	5	0.06250000	5.24174702
+symbol	systems	5	0.06250000	2.10625280
+symbolic	systems	5	0.06250000	3.05722909
+system	systems	7	0.08750000	0.76308286
+system	there	6	0.07500000	1.15415924
+systems	through	6	0.07500000	2.24412259
+systems	under	5	0.06250000	3.58785734
+systems	understanding	5	0.06250000	2.15277281
+systems	use	8	0.10000000	1.60685587
+systems	used	11	0.13750000	1.52560820
+systems	within	6	0.07500000	2.74055948
+systems	work	6	0.07500000	2.14093836
+technology	used	6	0.07500000	2.79272490
+term	use	6	0.07500000	3.19242630
+term	used	10	0.12500000	3.30355052
+test	turing	12	0.15000000	3.53906718
+test	turing test	6	0.07500000	5.31507829
+there	think	5	0.06250000	2.79808332
+there	two	6	0.07500000	2.19915043
+there	whether	8	0.10000000	1.99301823
+there	while	9	0.11250000	2.07469626
+there	within	6	0.07500000	3.28578653
+thesis	turing	5	0.06250000	3.78418963
+think	way	5	0.06250000	4.07104900
+three	two	5	0.06250000	4.91725097
+through	time	5	0.06250000	3.14317152
+through	used	5	0.06250000	2.75205386
+time	turing	5	0.06250000	1.73006590
+time	used	5	0.06250000	1.81852132
+time	while	5	0.06250000	2.02305302
+times	york	9	0.11250000	4.14313473
+tumultuous	york	5	0.06250000	2.73436751
+tumultuous search	york	5	0.06250000	2.73436751
+understanding	without	6	0.07500000	4.56772088
+used	while	5	0.06250000	1.63193537
+whether	while	5	0.06250000	1.87257207

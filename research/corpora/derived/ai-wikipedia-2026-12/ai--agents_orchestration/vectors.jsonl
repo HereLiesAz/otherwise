@@ -1,0 +1,2093 @@
+{"term": "1980s", "context": {}}
+{"term": "1990s", "context": {}}
+{"term": "abilities", "context": {}}
+{"term": "ability", "context": {}}
+{"term": "able", "context": {"agents": 1.0}}
+{"term": "abm", "context": {}}
+{"term": "about", "context": {"agent": 0.11744466, "agents": 0.12386873, "beliefs": 0.60655432, "information": 0.58881458, "world": 0.50621392}}
+{"term": "above", "context": {}}
+{"term": "absence", "context": {}}
+{"term": "abstract", "context": {}}
+{"term": "abstraction", "context": {}}
+{"term": "academic", "context": {}}
+{"term": "acceptable", "context": {}}
+{"term": "accepted", "context": {}}
+{"term": "access", "context": {"data": 1.0}}
+{"term": "accomplish", "context": {}}
+{"term": "according", "context": {}}
+{"term": "account", "context": {"into": 1.0}}
+{"term": "accuracy", "context": {}}
+{"term": "accurate", "context": {}}
+{"term": "achieve", "context": {"agent": 0.07836893, "agents": 0.11599135, "goal": 0.45877785, "goals": 0.51714906, "order": 0.70886109}}
+{"term": "achieved", "context": {}}
+{"term": "achieving", "context": {}}
+{"term": "acl", "context": {"agent": 0.03064966, "agent communication": 0.44419797, "agent communication language": 0.53851486, "communication": 0.29328422, "communication language": 0.44419797, "fipa": 0.42315397, "language": 0.22217956}}
+{"term": "across", "context": {"agents": 0.2212059, "multiple": 0.60948174, "platforms": 0.76131462}}
+{"term": "act", "context": {"agents": 1.0}}
+{"term": "acting", "context": {}}
+{"term": "action", "context": {"agent": 0.64021274, "agents": 0.76819766}}
+{"term": "actions", "context": {"agent": 0.10623308, "agents": 0.09759462, "environment": 0.37624805, "goals": 0.41050377, "other": 0.2184638, "perform": 0.53178989, "plans": 0.51961104, "using": 0.26189948}}
+{"term": "active", "context": {"agents": 1.0}}
+{"term": "actively", "context": {}}
+{"term": "activities", "context": {}}
+{"term": "activity", "context": {}}
+{"term": "actor", "context": {}}
+{"term": "acts", "context": {"agent": 1.0}}
+{"term": "actual", "context": {}}
+{"term": "actually", "context": {}}
+{"term": "adapt", "context": {}}
+{"term": "adaptation", "context": {}}
+{"term": "adapted", "context": {}}
+{"term": "adapting", "context": {}}
+{"term": "adaptive", "context": {"systems": 1.0}}
+{"term": "add", "context": {}}
+{"term": "added", "context": {"new": 1.0}}
+{"term": "adding", "context": {}}
+{"term": "addition", "context": {}}
+{"term": "additional", "context": {}}
+{"term": "additionally", "context": {}}
+{"term": "address", "context": {}}
+{"term": "addressed", "context": {}}
+{"term": "addresses", "context": {}}
+{"term": "adds", "context": {}}
+{"term": "adjacent", "context": {}}
+{"term": "administrative", "context": {}}
+{"term": "adopted", "context": {}}
+{"term": "adoption", "context": {}}
+{"term": "advanced", "context": {}}
+{"term": "advances", "context": {}}
+{"term": "aerial", "context": {"unmanned": 1.0}}
+{"term": "affect", "context": {}}
+{"term": "after", "context": {}}
+{"term": "against", "context": {}}
+{"term": "age", "context": {}}
+{"term": "agencies", "context": {}}
+{"term": "agency", "context": {}}
+{"term": "agent", "context": {"about": 0.04308694, "achieve": 0.03613004, "acl": 0.01860003, "action": 0.08676342, "actions": 0.04648067, "acts": 0.12287599, "agent based modeling": 0.05065084, "agent system": 0.03566277, "agent systems": 0.00558497, "allow": 0.07726457, "allows": 0.02535617, "analysis": 0.0622765, "another": 0.02781801, "any": 0.05211853, "application": 0.08676342, "applications": 0.01619236, "approach": 0.02636784, "architecture": 0.03902519, "artificial intelligence": 0.04169754, "autonomous": 0.04200311, "autonomous agents": 0.12287599, "available": 0.08676342, "based model": 0.12287599, "based modeling": 0.07434234, "based models": 0.09838907, "based simulation": 0.12287599, "based social": 0.08676342, "based social simulation": 0.12287599, "basis": 0.12287599, "beliefs": 0.04308694, "both": 0.12287599, "called": 0.08259324, "code": 0.09129666, "cognitive": 0.04705636, "communication": 0.0312926, "communication language": 0.10175149, "communications": 0.12287599, "complex": 0.00840185, "computational": 0.02952634, "computer": 0.00291262, "concept": 0.09372032, "conference": 0.03501557, "consists": 0.12287599, "context": 0.12287599, "control": 0.04451442, "create": 0.0481089, "created": 0.0906244, "current": 0.0622765, "defined": 0.07017216, "design": 0.02952634, "desires": 0.06563892, "developed": 0.00133373, "developing": 0.08394654, "development framework": 0.12287599, "distributed multi": 0.03731686, "dynamics": 0.02456074, "each": 0.02217623, "engineering": 0.03755751, "entity": 0.09129666, "environment": 0.03268485, "event": 0.12287599, "example": 0.01721063, "execution": 0.08676342, "field": 0.08676342, "fipa": 0.05286818, "first": 0.05065084, "following": 0.12287599, "framework": 0.01336745, "given": 0.12287599, "goal": 0.04369394, "goals": 0.03902519, "having": 0.12287599, "implementation": 0.0481089, "implemented": 0.076648, "implementing": 0.08676342, "important": 0.12287599, "include": 0.01036809, "independent": 0.0906244, "individual": 0.01907152, "intelligent": 0.02436377, "intelligent agents": 0.07726457, "intentions": 0.0481089, "interacting": 0.02952634, "interaction": 0.03698182, "interactions": 0.02670947, "internal": 0.12287599, "international": 0.03501557, "into": 0.01563514, "itself": 0.12287599, "java": 0.041152, "knowledge": 0.03773872, "known": 0.09479458, "languages": 0.07177534, "learning": 0.01336745, "logic": 0.08676342, "main": 0.12287599, "management": 0.07177534, "means": 0.12287599, "message": 0.12287599, "method": 0.12287599, "methods": 0.0481089, "modelling": 0.12287599, "multi": 0.01393596, "multi agent system": 0.08259324, "multi agent systems": 0.03149259, "multiple": 0.03405959, "network": 0.00725676, "networks": 0.05065084, "new": 0.0206747, "often": 0.07085321, "only": 0.03501557, "open": 0.01222236, "open source": 0.03648325, "oriented": 0.05614007, "other agents": 0.12287599, "own": 0.07085321, "paradigm": 0.12287599, "part": 0.08179781, "perform": 0.03698182, "plan": 0.08676342, "planning": 0.05760775, "plans": 0.06563892, "platform": 0.02602843, "platforms": 0.06861684, "problem": 0.0249931, "problem solving": 0.0906244, "proceedings": 0.06282204, "process": 0.02275065, "processes": 0.08179781, "program": 0.09985675, "programming": 0.00751878, "programming language": 0.06563892, "proposed": 0.12287599, "provides": 0.04568524, "rational": 0.12287599, "reasoning system": 0.0132518, "related": 0.0906244, "represented": 0.09129666, "rules": 0.01907152, "runs": 0.12287599, "science": 0.0132518, "self": 0.00366227, "set": 0.0622765, "several": 0.04387515, "simulating": 0.09129666, "simulations": 0.08676342, "single": 0.12287599, "social": 0.00633823, "social simulation": 0.06563892, "software agent": 0.12287599, "software agents": 0.06321525, "software engineering": 0.12287599, "solve": 0.05065084, "solving": 0.02739954, "some": 0.05614007, "source": 0.0131108, "specific": 0.06563892, "standard": 0.09479458, "state": 0.0794819, "structure": 0.12287599, "study": 0.06563892, "technology": 0.02952634, "test": 0.08179781, "tools": 0.05286818, "two": 0.00188092, "type": 0.12287599, "understanding": 0.12287599, "use": 0.00120429, "user": 0.03250427, "uses": 0.07513776, "virtual": 0.06563892, "well": 0.05614007, "whether": 0.12287599, "wide": 0.05065084, "within": 0.04261968, "without": 0.08676342, "work": 0.02830042, "workshop": 0.06861684, "world": 0.03156972}}
+{"term": "agent based", "context": {"applications": 0.31141293, "based": 0.04948232, "behavior": 0.21741064, "developed": 0.23538587, "development": 0.20099838, "individual": 0.30333447, "model": 0.19266904, "modeling": 0.33055872, "models": 0.21574335, "other": 0.10725892, "simulation": 0.26266147, "social": 0.30655568, "social simulation": 0.49477759, "software": 0.15594779, "systems": 0.03590756, "used": 0.16633095}}
+{"term": "agent based model", "context": {}}
+{"term": "agent based modeling", "context": {"agent": 0.17623832, "modeling": 0.64586359, "simulation": 0.56511785, "used": 0.48212249}}
+{"term": "agent based models", "context": {"used": 1.0}}
+{"term": "agent based simulation", "context": {}}
+{"term": "agent based social", "context": {"simulation": 1.0}}
+{"term": "agent communication", "context": {"acl": 0.79102423, "language": 0.61178482}}
+{"term": "agent communication language", "context": {"acl": 1.0}}
+{"term": "agent development", "context": {"framework": 1.0}}
+{"term": "agent development framework", "context": {}}
+{"term": "agent oriented", "context": {"development": 0.77408158, "software": 0.63308586}}
+{"term": "agent platform", "context": {}}
+{"term": "agent programming", "context": {"language": 1.0}}
+{"term": "agent programming language", "context": {}}
+{"term": "agent reasoning", "context": {"distributed": 0.48698672, "distributed multi": 0.70584517, "multi": 0.36873648, "system": 0.35869197}}
+{"term": "agent reasoning system", "context": {"distributed": 0.52671811, "distributed multi": 0.74542185, "multi": 0.40855147}}
+{"term": "agent simulation", "context": {"multi": 1.0}}
+{"term": "agent system", "context": {"agent": 0.18189522, "agents": 0.31132372, "multi": 0.93273344}}
+{"term": "agent systems", "context": {"agent": 0.01965156, "agents": 0.08068206, "development": 0.39975537, "intelligence": 0.35698912, "multi": 0.53520711, "multi agent": 0.33807343, "programming": 0.47030513, "software": 0.27045503, "systems": 0.10385327}}
+{"term": "agentic", "context": {}}
+{"term": "agents", "context": {"able": 0.14396866, "about": 0.04665836, "achieve": 0.05490418, "across": 0.09150221, "act": 0.14396866, "action": 0.10689088, "actions": 0.04384235, "active": 0.14396866, "agent system": 0.06267024, "agent systems": 0.02354271, "all": 0.08801778, "allow": 0.1151367, "allows": 0.04384235, "among": 0.10059044, "any": 0.0496309, "application": 0.10689088, "architecture": 0.02643487, "artificial": 0.01929202, "artificial intelligence": 0.05347764, "autonomous": 0.06918005, "available": 0.10689088, "behavior": 0.01173643, "behaviors": 0.14396866, "beliefs": 0.05490418, "between": 0.04312109, "building": 0.10179255, "built": 0.10689088, "called": 0.08092013, "capabilities": 0.14396866, "cognitive": 0.07326539, "common": 0.14396866, "communicate": 0.0698131, "communication": 0.04624688, "complex": 0.01570061, "computer": 0.01006467, "concept": 0.09864506, "considered": 0.1151367, "consist": 0.14396866, "control": 0.05375992, "coordination": 0.11799791, "create": 0.07695595, "created": 0.10260924, "defined": 0.09615661, "design": 0.04812398, "different": 0.01618912, "each": 0.01639986, "each other": 0.09285651, "environment": 0.03701695, "environments": 0.14396866, "example": 0.07255687, "execution": 0.10689088, "fipa": 0.07208969, "framework": 0.02643487, "game": 0.14396866, "generate": 0.10689088, "goal": 0.05442443, "goals": 0.0110462, "group": 0.08092013, "human": 0.03126969, "humans": 0.14396866, "implementation": 0.07695595, "include": 0.02845368, "independent": 0.10260924, "individual": 0.03738972, "initial": 0.14396866, "intelligent": 0.06223594, "intelligent software": 0.14396866, "intention": 0.00435098, "interact": 0.14396866, "interacting": 0.10320032, "interaction": 0.08722057, "interactions": 0.07255687, "into": 0.03814314, "jack": 0.08520177, "jack intelligent": 0.14396866, "java": 0.02298258, "knowledge": 0.04116719, "large": 0.00408941, "learning": 0.00735564, "level": 0.03568057, "like": 0.03837125, "make": 0.08174948, "management": 0.06006036, "many": 0.00855776, "messages": 0.14396866, "more": 0.00984409, "multi agent": 0.01699588, "multi agent system": 0.11085506, "multi agent systems": 0.04384235, "multiple": 0.07077694, "need": 0.14396866, "network": 0.02525918, "objects": 0.14396866, "only": 0.08520177, "over": 0.07890132, "own": 0.07255687, "part": 0.11154528, "perform": 0.07377727, "physical": 0.14396866, "platform": 0.03477984, "possible": 0.1151367, "problems": 0.0244895, "programming": 0.0058579, "provides": 0.02763699, "real": 0.00958058, "reasoning": 0.00958058, "rules": 0.05277839, "run": 0.09713815, "services": 0.14396866, "set": 0.08174948, "several": 0.03141446, "simulated": 0.14396866, "since": 0.09150221, "social": 0.01921778, "specific": 0.08520177, "specified": 0.14396866, "state": 0.08033551, "structures": 0.10179255, "support": 0.0698131, "tasks": 0.05014279, "there": 0.03408961, "three": 0.14396866, "through": 0.05885825, "together": 0.11154528, "traffic": 0.05787672, "two": 0.0511815, "typically": 0.14396866, "use": 0.02468088, "users": 0.07544903, "well": 0.10059044, "while": 0.08271332, "within": 0.05526684, "work": 0.05400814, "world": 0.01710837}}
+{"term": "agentspeak", "context": {}}
+{"term": "aggregate", "context": {}}
+{"term": "aggregation", "context": {}}
+{"term": "aid", "context": {}}
+{"term": "aimed", "context": {}}
+{"term": "aims", "context": {}}
+{"term": "air", "context": {}}
+{"term": "algorithm", "context": {"based": 0.25523189, "search": 0.721155, "uses": 0.64404359}}
+{"term": "algorithmic", "context": {}}
+{"term": "algorithms", "context": {"data": 0.47285944, "learning": 0.61718712, "self": 0.6288752}}
+{"term": "aligned", "context": {}}
+{"term": "all", "context": {"agents": 0.19759509, "data": 0.34482532, "other": 0.30159387, "possible": 0.64813111, "same": 0.57534241}}
+{"term": "allocation", "context": {}}
+{"term": "allow", "context": {"agent": 0.5673697, "agents": 0.82346319}}
+{"term": "allowed", "context": {}}
+{"term": "allowing", "context": {}}
+{"term": "allows", "context": {"agent": 0.06436668, "agents": 0.10839668, "communication": 0.44484585, "information": 0.41503042, "model": 0.25232689, "system": 0.25197279, "users": 0.69771761}}
+{"term": "alone", "context": {}}
+{"term": "along", "context": {}}
+{"term": "alongside", "context": {}}
+{"term": "already", "context": {}}
+{"term": "alternative", "context": {}}
+{"term": "although", "context": {}}
+{"term": "always", "context": {}}
+{"term": "amazon", "context": {}}
+{"term": "american", "context": {}}
+{"term": "among", "context": {"agents": 0.24374379, "considered": 0.74041473, "interactions": 0.59100677, "systems": 0.20757167}}
+{"term": "amount", "context": {}}
+{"term": "amounts", "context": {"data": 0.60984427, "large": 0.79252127}}
+{"term": "analyses", "context": {}}
+{"term": "analysis", "context": {"agent": 0.19405622, "systems": 0.37452464, "tools": 0.90668268}}
+{"term": "analyze", "context": {}}
+{"term": "analyzed", "context": {}}
+{"term": "animal", "context": {}}
+{"term": "animals", "context": {}}
+{"term": "announced", "context": {}}
+{"term": "annual", "context": {}}
+{"term": "another", "context": {"agent": 0.1064023, "based": 0.3125302, "one": 0.74649435, "using": 0.57771067}}
+{"term": "answer", "context": {}}
+{"term": "ant", "context": {}}
+{"term": "ants", "context": {}}
+{"term": "any", "context": {"agent": 0.20271037, "agents": 0.18800985, "other": 0.45199404, "system": 0.50323221, "time": 0.68265624}}
+{"term": "any time", "context": {}}
+{"term": "api", "context": {}}
+{"term": "appears", "context": {}}
+{"term": "apple", "context": {}}
+{"term": "application", "context": {"agent": 0.64021274, "agents": 0.76819766}}
+{"term": "applications", "context": {"agent": 0.03484763, "agent based": 0.27022479, "based": 0.11856958, "include": 0.38286203, "including": 0.34330252, "many": 0.38977931, "other": 0.18598841, "systems": 0.15225234, "there": 0.4151179, "variety": 0.51501675}}
+{"term": "applied", "context": {}}
+{"term": "apply", "context": {}}
+{"term": "applying", "context": {}}
+{"term": "approach", "context": {"agent": 0.08587646, "based": 0.28137588, "model": 0.33530563, "modeling": 0.44570539, "one": 0.39567493, "system": 0.27775846, "use": 0.51389575, "used": 0.32337661}}
+{"term": "approaches", "context": {"based": 1.0}}
+{"term": "appropriate", "context": {}}
+{"term": "april", "context": {}}
+{"term": "arbitrary", "context": {}}
+{"term": "architecture", "context": {"agent": 0.09262764, "agents": 0.06111072, "bdi": 0.38478663, "cognitive": 0.61561749, "desire": 0.42164279, "desire intention": 0.47438597, "system": 0.24044805}}
+{"term": "architectures", "context": {}}
+{"term": "archived", "context": {"machine": 0.48751068, "wayback": 0.58100894, "wayback machine": 0.65173764}}
+{"term": "area", "context": {}}
+{"term": "areas", "context": {"research": 0.86495267, "systems": 0.50185344}}
+{"term": "around", "context": {"world": 1.0}}
+{"term": "art", "context": {}}
+{"term": "article", "context": {}}
+{"term": "artificial", "context": {"agents": 0.03830852, "based": 0.02281748, "biological": 0.41257501, "data": 0.12492611, "distributed": 0.21130042, "human": 0.25508419, "institute": 0.35098673, "intelligence": 0.33614123, "intelligent": 0.23328538, "life": 0.52194111, "multi agent": 0.12800516, "simulation": 0.12144318, "swarm": 0.26251518, "systems": 0.11584195, "using": 0.16117318}}
+{"term": "artificial agents", "context": {}}
+{"term": "artificial intelligence", "context": {"agent": 0.13070336, "agents": 0.16326503, "distributed": 0.52062289, "institute": 0.75719153, "systems": 0.33447566}}
+{"term": "artificial life", "context": {}}
+{"term": "aspect", "context": {}}
+{"term": "aspects", "context": {}}
+{"term": "assembly", "context": {}}
+{"term": "assistant", "context": {}}
+{"term": "associated", "context": {}}
+{"term": "association", "context": {}}
+{"term": "assume", "context": {}}
+{"term": "assumed", "context": {}}
+{"term": "assumption", "context": {}}
+{"term": "assumptions", "context": {}}
+{"term": "asynchronous", "context": {}}
+{"term": "attack", "context": {}}
+{"term": "attacks", "context": {}}
+{"term": "attempt", "context": {}}
+{"term": "attempts", "context": {}}
+{"term": "attention", "context": {}}
+{"term": "attributes", "context": {}}
+{"term": "august", "context": {}}
+{"term": "australian", "context": {}}
+{"term": "authority", "context": {}}
+{"term": "authors", "context": {}}
+{"term": "automated", "context": {"based": 0.69669687, "systems": 0.71736565}}
+{"term": "automatic", "context": {}}
+{"term": "automatically", "context": {}}
+{"term": "automation", "context": {}}
+{"term": "autonomous", "context": {"agent": 0.12075239, "agents": 0.19370453, "entity": 0.69683816, "multi": 0.20676763, "multi agent": 0.28676129, "other": 0.20119151, "software": 0.20420727, "systems": 0.19921421, "tasks": 0.46418118}}
+{"term": "autonomous agent", "context": {}}
+{"term": "autonomous agents", "context": {"agent": 1.0}}
+{"term": "autonomous entity", "context": {}}
+{"term": "autonomously", "context": {}}
+{"term": "autonomy", "context": {}}
+{"term": "available", "context": {"agent": 0.64021274, "agents": 0.76819766}}
+{"term": "average", "context": {"each": 1.0}}
+{"term": "avoid", "context": {}}
+{"term": "award", "context": {}}
+{"term": "awareness", "context": {}}
+{"term": "back", "context": {}}
+{"term": "background", "context": {}}
+{"term": "bacteria", "context": {}}
+{"term": "balance", "context": {}}
+{"term": "base", "context": {"knowledge": 1.0}}
+{"term": "based", "context": {"agent based": 0.02808096, "algorithm": 0.16823296, "another": 0.11500151, "applications": 0.07754373, "approach": 0.12159723, "approaches": 0.24879192, "artificial": 0.01575183, "automated": 0.19097598, "based modeling": 0.11041702, "behavior": 0.04828643, "communication": 0.05270215, "comparison": 0.19796488, "complex": 0.04322732, "computational": 0.10403666, "computer": 0.03550146, "data": 0.03253231, "develop": 0.19796488, "developed": 0.06547618, "developing": 0.15089906, "development": 0.04103827, "dynamics": 0.12378628, "example": 0.12474483, "first": 0.12246502, "framework": 0.07131135, "goal": 0.0618464, "goals": 0.06657887, "group": 0.14126847, "human": 0.0512005, "include": 0.07707216, "including": 0.07587331, "individual": 0.07295924, "information": 0.08699817, "into": 0.0583311, "java": 0.09631079, "language": 0.05052239, "learning": 0.05021622, "logic": 0.19796488, "model": 0.03048447, "modeling": 0.0750396, "models": 0.04599474, "more": 0.00711505, "multi agent": 0.00151477, "new": 0.10494757, "one": 0.00444828, "open": 0.03523529, "oriented": 0.07430474, "population": 0.16823296, "process": 0.11917294, "programming": 0.05946663, "programming language": 0.1498046, "protocol": 0.19097598, "provides": 0.12378628, "reasoning": 0.0512005, "research": 0.0341802, "rule": 0.24879192, "rules": 0.1139947, "search": 0.19796488, "simulation": 0.06624018, "simulations": 0.19796488, "social": 0.061418, "social simulation": 0.16823296, "software": 0.01485867, "supports": 0.24879192, "swarm": 0.08100323, "tasks": 0.07707216, "tools": 0.13688938, "use": 0.09863886, "used": 0.01929897, "user": 0.12159723, "using": 0.00953077, "web": 0.24879192, "work": 0.10437693, "world": 0.06358548}}
+{"term": "based model", "context": {"agent": 1.0}}
+{"term": "based modeling", "context": {"agent": 0.28432616, "based": 0.30004072, "modeling": 0.61013432, "simulation": 0.52138059, "used": 0.43015415}}
+{"term": "based models", "context": {"agent": 0.52456345, "used": 0.85137136}}
+{"term": "based simulation", "context": {"agent": 1.0}}
+{"term": "based social", "context": {"agent": 0.40046134, "simulation": 0.91631365}}
+{"term": "based social simulation", "context": {"agent": 1.0}}
+{"term": "based software", "context": {}}
+{"term": "based systems", "context": {}}
+{"term": "basic", "context": {}}
+{"term": "basis", "context": {"agent": 1.0}}
+{"term": "bdi", "context": {"architecture": 0.310816, "belief": 0.29918805, "belief desire": 0.34948412, "belief desire intention": 0.41727853, "desire": 0.33310529, "desire intention": 0.38522955, "intention": 0.34833503, "model": 0.13317141, "software": 0.12299593, "software model": 0.32258108}}
+{"term": "became", "context": {}}
+{"term": "because", "context": {}}
+{"term": "become", "context": {}}
+{"term": "becomes", "context": {}}
+{"term": "before", "context": {}}
+{"term": "began", "context": {}}
+{"term": "begin", "context": {}}
+{"term": "beginning", "context": {}}
+{"term": "behalf", "context": {}}
+{"term": "behavior", "context": {"agent based": 0.17846292, "agents": 0.02327139, "based": 0.0698442, "collective": 0.37001151, "emergent": 0.51406173, "human": 0.27810564, "individual": 0.24038941, "model": 0.10654307, "modeling": 0.18072775, "models": 0.14720542, "more": 0.16448673, "real": 0.22825441, "rules": 0.28339533, "self": 0.23567461, "social": 0.21252039, "swarm": 0.23567461, "system": 0.1062591, "systems": 0.02087032, "used": 0.13910432, "using": 0.11812974}}
+{"term": "behavioral", "context": {}}
+{"term": "behaviors", "context": {"agents": 1.0}}
+{"term": "behaviour", "context": {}}
+{"term": "behaviours", "context": {}}
+{"term": "behind", "context": {}}
+{"term": "belief", "context": {"bdi": 0.23261373, "desire": 0.26394259, "desire intention": 0.29706645, "desire intention bdi": 0.4172517, "desire intention software": 0.3634212, "intention": 0.26838157, "intention bdi": 0.33193237, "intention software": 0.30959069, "intention software model": 0.33193237, "model": 0.10849732, "software": 0.10058606, "software model": 0.26773168}}
+{"term": "belief desire", "context": {"bdi": 0.32459113, "intention": 0.36731897, "intention bdi": 0.44323598, "intention software": 0.41654689, "intention software model": 0.44323598, "model": 0.17632318, "software": 0.16687248, "software model": 0.36654262}}
+{"term": "belief desire intention", "context": {"bdi": 0.5927571, "model": 0.35103545, "software": 0.33658087, "software model": 0.64197075}}
+{"term": "beliefs", "context": {"about": 0.46080155, "agent": 0.08922314, "agents": 0.11073422, "desires": 0.55820825, "goals": 0.42831655, "intentions": 0.52190764}}
+{"term": "beliefs desires", "context": {"intentions": 1.0}}
+{"term": "below", "context": {"see": 1.0}}
+{"term": "benefit", "context": {}}
+{"term": "benefits", "context": {}}
+{"term": "best", "context": {}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {"agents": 0.07178005, "communication": 0.27577481, "data": 0.12710271, "different": 0.26344866, "distinguish": 0.45991794, "human": 0.26182965, "intelligent": 0.18797895, "interaction": 0.32935014, "interactions": 0.30928517, "more": 0.16644505, "relationship": 0.45991794, "system": 0.0757114, "systems": 0.06825507, "two": 0.25312438}}
+{"term": "between agents", "context": {}}
+{"term": "between different", "context": {}}
+{"term": "between human", "context": {}}
+{"term": "beyond", "context": {}}
+{"term": "bias", "context": {}}
+{"term": "biases", "context": {}}
+{"term": "big", "context": {}}
+{"term": "billion", "context": {}}
+{"term": "biological", "context": {"artificial": 0.80664311, "systems": 0.59103882}}
+{"term": "biological systems", "context": {}}
+{"term": "biology", "context": {}}
+{"term": "birds", "context": {}}
+{"term": "block", "context": {}}
+{"term": "blocks", "context": {"building": 1.0}}
+{"term": "board", "context": {}}
+{"term": "body", "context": {}}
+{"term": "book", "context": {}}
+{"term": "books", "context": {}}
+{"term": "both", "context": {"agent": 1.0}}
+{"term": "bots", "context": {}}
+{"term": "bottom", "context": {}}
+{"term": "bounded", "context": {}}
+{"term": "branch", "context": {}}
+{"term": "bring", "context": {}}
+{"term": "brings", "context": {}}
+{"term": "broader", "context": {}}
+{"term": "brought", "context": {}}
+{"term": "build", "context": {}}
+{"term": "building", "context": {"agents": 0.2463755, "blocks": 0.96917445}}
+{"term": "building blocks", "context": {}}
+{"term": "built", "context": {"agents": 0.46085248, "using": 0.88747676}}
+{"term": "business", "context": {}}
+{"term": "california", "context": {}}
+{"term": "call", "context": {}}
+{"term": "called", "context": {"agent": 0.47762489, "agents": 0.45576784, "system": 0.75109929}}
+{"term": "cambridge", "context": {"press": 1.0}}
+{"term": "camera", "context": {}}
+{"term": "cannot", "context": {}}
+{"term": "capabilities", "context": {"agents": 1.0}}
+{"term": "capability", "context": {}}
+{"term": "capable", "context": {}}
+{"term": "capture", "context": {}}
+{"term": "car", "context": {}}
+{"term": "carry", "context": {}}
+{"term": "cars", "context": {}}
+{"term": "case", "context": {"special": 1.0}}
+{"term": "cases", "context": {}}
+{"term": "categories", "context": {}}
+{"term": "cell", "context": {}}
+{"term": "cells", "context": {}}
+{"term": "center", "context": {"research": 1.0}}
+{"term": "centers", "context": {}}
+{"term": "central", "context": {}}
+{"term": "centre", "context": {}}
+{"term": "centric", "context": {}}
+{"term": "certain", "context": {}}
+{"term": "chain", "context": {"supply": 1.0}}
+{"term": "challenge", "context": {}}
+{"term": "challenges", "context": {}}
+{"term": "change", "context": {}}
+{"term": "changes", "context": {}}
+{"term": "changing", "context": {}}
+{"term": "channels", "context": {}}
+{"term": "characteristics", "context": {}}
+{"term": "characterized", "context": {}}
+{"term": "check", "context": {}}
+{"term": "checking", "context": {}}
+{"term": "chemical", "context": {}}
+{"term": "children", "context": {}}
+{"term": "choice", "context": {}}
+{"term": "choose", "context": {}}
+{"term": "chooses", "context": {}}
+{"term": "choosing", "context": {}}
+{"term": "chosen", "context": {}}
+{"term": "cited", "context": {}}
+{"term": "cities", "context": {}}
+{"term": "city", "context": {}}
+{"term": "claims", "context": {}}
+{"term": "class", "context": {}}
+{"term": "classes", "context": {}}
+{"term": "classic", "context": {}}
+{"term": "classical", "context": {}}
+{"term": "client", "context": {}}
+{"term": "clinical", "context": {}}
+{"term": "close", "context": {}}
+{"term": "closely", "context": {}}
+{"term": "cloud", "context": {}}
+{"term": "cluster", "context": {}}
+{"term": "clustering", "context": {}}
+{"term": "clusters", "context": {}}
+{"term": "code", "context": {"agent": 0.34349932, "source": 0.93915293}}
+{"term": "coding", "context": {}}
+{"term": "cognitive", "context": {"agent": 0.1541843, "agents": 0.23381123, "architecture": 0.8498402, "language": 0.44646517}}
+{"term": "cognitive agents", "context": {}}
+{"term": "cognitive architecture", "context": {}}
+{"term": "collaboration", "context": {}}
+{"term": "collaborative", "context": {}}
+{"term": "collection", "context": {}}
+{"term": "collective", "context": {"behavior": 0.34532552, "group": 0.4632286, "intelligence": 0.26952253, "motion": 0.55781398, "self": 0.38466197, "swarm": 0.36661409}}
+{"term": "collective behavior", "context": {}}
+{"term": "colonies", "context": {}}
+{"term": "combination", "context": {}}
+{"term": "combined", "context": {}}
+{"term": "combines", "context": {}}
+{"term": "combining", "context": {}}
+{"term": "come", "context": {}}
+{"term": "comes", "context": {}}
+{"term": "command", "context": {}}
+{"term": "commands", "context": {}}
+{"term": "commercial", "context": {}}
+{"term": "committed", "context": {}}
+{"term": "common", "context": {"agents": 1.0}}
+{"term": "commonly", "context": {}}
+{"term": "communicate", "context": {"agents": 0.17484408, "each": 0.44954874, "each other": 0.77896777, "other": 0.40068028}}
+{"term": "communicating", "context": {}}
+{"term": "communication", "context": {"acl": 0.36776458, "agent": 0.06465988, "agents": 0.0930723, "allows": 0.36209732, "based": 0.07737225, "between": 0.33340996, "coordination": 0.48036626, "language": 0.26979664, "other": 0.17832538, "protocol": 0.51797761}}
+{"term": "communication between", "context": {}}
+{"term": "communication language", "context": {"acl": 0.9355689, "agent": 0.3531442}}
+{"term": "communications", "context": {"agent": 1.0}}
+{"term": "communities", "context": {}}
+{"term": "community", "context": {}}
+{"term": "companies", "context": {}}
+{"term": "company", "context": {}}
+{"term": "compared", "context": {}}
+{"term": "comparison", "context": {"based": 0.6487322, "software": 0.76101678}}
+{"term": "compete", "context": {}}
+{"term": "competing", "context": {}}
+{"term": "competition", "context": {}}
+{"term": "complete", "context": {}}
+{"term": "completely", "context": {}}
+{"term": "complex", "context": {"agent": 0.01980022, "agents": 0.03603764, "based": 0.07237976, "computer": 0.26980063, "models": 0.15248279, "more": 0.31682448, "multi": 0.12839201, "problems": 0.39400515, "self": 0.32706209, "simple": 0.48433535, "system": 0.11954529, "systems": 0.14458557, "tasks": 0.43396057, "time": 0.24465594}}
+{"term": "complex systems", "context": {}}
+{"term": "complex tasks", "context": {}}
+{"term": "complexity", "context": {}}
+{"term": "compliance", "context": {}}
+{"term": "component", "context": {}}
+{"term": "components", "context": {}}
+{"term": "composed", "context": {}}
+{"term": "comprehensive", "context": {}}
+{"term": "computation", "context": {}}
+{"term": "computational", "context": {"agent": 0.08442565, "based": 0.21135606, "intelligence": 0.40140967, "modeling": 0.44318996, "multi": 0.30647629, "multi agent": 0.38603835, "multi agent systems": 0.58966138}}
+{"term": "computer", "context": {"agent": 0.00728652, "agents": 0.02452339, "based": 0.06310241, "complex": 0.28640718, "intelligence": 0.20562198, "modeling": 0.24217665, "models": 0.19199079, "network": 0.38630801, "science": 0.54449615, "simulation": 0.22797623, "software": 0.22478153, "systems": 0.08690529, "university": 0.44476401, "used": 0.14821184}}
+{"term": "computer science", "context": {}}
+{"term": "computer simulation", "context": {}}
+{"term": "computers", "context": {}}
+{"term": "computing", "context": {"distributed": 1.0}}
+{"term": "concept", "context": {"agent": 0.69827248, "agents": 0.71583206}}
+{"term": "concepts", "context": {}}
+{"term": "concern", "context": {}}
+{"term": "concerned", "context": {}}
+{"term": "concerning", "context": {}}
+{"term": "concerns", "context": {}}
+{"term": "concurrent", "context": {}}
+{"term": "condition", "context": {}}
+{"term": "conditions", "context": {}}
+{"term": "conducted", "context": {}}
+{"term": "conference", "context": {"agent": 0.08804595, "international": 0.61285963, "proceedings": 0.74969814, "systems": 0.23367433}}
+{"term": "configuration", "context": {}}
+{"term": "configurations", "context": {}}
+{"term": "conjunction", "context": {}}
+{"term": "connect", "context": {}}
+{"term": "connected", "context": {}}
+{"term": "connection", "context": {}}
+{"term": "connections", "context": {}}
+{"term": "consensus", "context": {}}
+{"term": "consider", "context": {}}
+{"term": "consideration", "context": {}}
+{"term": "considered", "context": {"agents": 0.35260307, "among": 0.93577298}}
+{"term": "considering", "context": {}}
+{"term": "considers", "context": {}}
+{"term": "consist", "context": {"agents": 1.0}}
+{"term": "consistently", "context": {}}
+{"term": "consisting", "context": {}}
+{"term": "consists", "context": {"agent": 1.0}}
+{"term": "constant", "context": {}}
+{"term": "constraint", "context": {}}
+{"term": "constraints", "context": {}}
+{"term": "constructed", "context": {}}
+{"term": "contain", "context": {}}
+{"term": "contained", "context": {}}
+{"term": "containing", "context": {}}
+{"term": "contains", "context": {}}
+{"term": "content", "context": {}}
+{"term": "context", "context": {"agent": 1.0}}
+{"term": "contexts", "context": {}}
+{"term": "continually", "context": {}}
+{"term": "continue", "context": {}}
+{"term": "continued", "context": {}}
+{"term": "continues", "context": {}}
+{"term": "continuous", "context": {}}
+{"term": "continuously", "context": {}}
+{"term": "contrast", "context": {}}
+{"term": "contribute", "context": {}}
+{"term": "contributed", "context": {}}
+{"term": "contributions", "context": {}}
+{"term": "control", "context": {"agent": 0.18785951, "agents": 0.22097126, "distributed": 0.70209808, "systems": 0.39218891, "used": 0.51877418}}
+{"term": "controlled", "context": {}}
+{"term": "controlling", "context": {}}
+{"term": "controls", "context": {}}
+{"term": "conventional", "context": {}}
+{"term": "convergence", "context": {}}
+{"term": "convert", "context": {}}
+{"term": "cooperation", "context": {}}
+{"term": "cooperative", "context": {}}
+{"term": "coordinate", "context": {}}
+{"term": "coordinated", "context": {}}
+{"term": "coordinates", "context": {}}
+{"term": "coordinating", "context": {}}
+{"term": "coordination", "context": {"agents": 0.44316138, "communication": 0.89644185}}
+{"term": "core", "context": {}}
+{"term": "corresponding", "context": {}}
+{"term": "cost", "context": {}}
+{"term": "costs", "context": {}}
+{"term": "course", "context": {}}
+{"term": "coverage", "context": {}}
+{"term": "create", "context": {"agent": 0.19557262, "agents": 0.30469789, "more": 0.75043845, "used": 0.55294908}}
+{"term": "created", "context": {"agent": 0.67174522, "agents": 0.74078226}}
+{"term": "creates", "context": {}}
+{"term": "creating", "context": {}}
+{"term": "creation", "context": {}}
+{"term": "creative", "context": {}}
+{"term": "criterion", "context": {}}
+{"term": "critical", "context": {}}
+{"term": "criticized", "context": {}}
+{"term": "cross", "context": {}}
+{"term": "crowd", "context": {"simulation": 1.0}}
+{"term": "crowd simulation", "context": {}}
+{"term": "crowds", "context": {}}
+{"term": "cultural", "context": {}}
+{"term": "culture", "context": {}}
+{"term": "current", "context": {"agent": 0.16786596, "research": 0.56200752, "state": 0.80991886}}
+{"term": "current state", "context": {}}
+{"term": "currently", "context": {}}
+{"term": "custom", "context": {}}
+{"term": "customers", "context": {}}
+{"term": "cycle", "context": {}}
+{"term": "darpa", "context": {}}
+{"term": "data", "context": {"access": 0.30384005, "algorithms": 0.2259357, "all": 0.19232283, "amounts": 0.25103154, "artificial": 0.07877219, "based": 0.02971469, "between": 0.09560447, "different": 0.10963432, "information": 0.09742297, "into": 0.11955047, "large": 0.14796597, "large amounts": 0.30384005, "learning": 0.12246297, "level": 0.15792848, "machine": 0.15544757, "machine learning": 0.30384005, "model": 0.01502581, "models": 0.06429344, "network": 0.15520446, "new": 0.13308586, "one": 0.04917955, "other": 0.02939025, "real": 0.15484144, "real world": 0.30384005, "structures": 0.26324289, "systems": 0.00134921, "through": 0.14446519, "training": 0.30384005, "use": 0.13059136, "using": 0.09319004, "while": 0.20460662, "world": 0.13467432}}
+{"term": "database", "context": {}}
+{"term": "databases", "context": {}}
+{"term": "david", "context": {}}
+{"term": "deal", "context": {}}
+{"term": "dealing", "context": {}}
+{"term": "debugging", "context": {}}
+{"term": "december", "context": {}}
+{"term": "decentralized", "context": {}}
+{"term": "decide", "context": {}}
+{"term": "decides", "context": {}}
+{"term": "decision", "context": {"making": 1.0}}
+{"term": "decision making", "context": {}}
+{"term": "decisions", "context": {"make": 1.0}}
+{"term": "default", "context": {}}
+{"term": "defense", "context": {}}
+{"term": "define", "context": {"models": 1.0}}
+{"term": "defined", "context": {"agent": 0.26434541, "agents": 0.35280178, "network": 0.89758142}}
+{"term": "defines", "context": {}}
+{"term": "defining", "context": {}}
+{"term": "definition", "context": {}}
+{"term": "definitions", "context": {}}
+{"term": "degree", "context": {}}
+{"term": "degrees", "context": {}}
+{"term": "deliberation", "context": {}}
+{"term": "deliberative", "context": {}}
+{"term": "delivery", "context": {}}
+{"term": "demand", "context": {}}
+{"term": "demonstrate", "context": {}}
+{"term": "demonstrated", "context": {}}
+{"term": "density", "context": {}}
+{"term": "department", "context": {}}
+{"term": "depend", "context": {}}
+{"term": "dependent", "context": {}}
+{"term": "depending", "context": {}}
+{"term": "depends", "context": {}}
+{"term": "deployed", "context": {}}
+{"term": "deployment", "context": {}}
+{"term": "derived", "context": {}}
+{"term": "describe", "context": {}}
+{"term": "described", "context": {}}
+{"term": "describes", "context": {}}
+{"term": "describing", "context": {}}
+{"term": "description", "context": {}}
+{"term": "descriptions", "context": {}}
+{"term": "design", "context": {"agent": 0.08116826, "agents": 0.12884952, "implementation": 0.69677288, "intelligent": 0.46490851, "programming": 0.44833997, "systems": 0.27233879}}
+{"term": "designated", "context": {}}
+{"term": "designed", "context": {}}
+{"term": "desire", "context": {"architecture": 0.30418992, "bdi": 0.29750774, "belief": 0.30320413, "intention": 0.33769944, "intention bdi": 0.40220053, "intention software": 0.37653552, "intention software model": 0.40220053, "model": 0.14552945, "software": 0.13644138, "software model": 0.32844997}}
+{"term": "desire intention", "context": {"architecture": 0.46129531, "bdi": 0.46374942, "belief": 0.4599666, "model": 0.24744209, "software": 0.23519259, "software model": 0.49399463}}
+{"term": "desire intention bdi", "context": {"belief": 1.0}}
+{"term": "desire intention software", "context": {"belief": 0.81979477, "model": 0.57265743}}
+{"term": "desires", "context": {"agent": 0.16090114, "beliefs": 0.66078808, "intentions": 0.73312341}}
+{"term": "desktop", "context": {}}
+{"term": "despite", "context": {}}
+{"term": "detailed", "context": {}}
+{"term": "details", "context": {}}
+{"term": "detect", "context": {}}
+{"term": "detection", "context": {}}
+{"term": "determine", "context": {}}
+{"term": "determined", "context": {}}
+{"term": "determines", "context": {}}
+{"term": "determining", "context": {}}
+{"term": "develop", "context": {"based": 0.4988329, "framework": 0.86669818}}
+{"term": "developed", "context": {"agent": 0.00259312, "agent based": 0.18452687, "based": 0.09044835, "language": 0.11332095, "model": 0.10231603, "models": 0.1136039, "multi": 0.0937288, "multi agent": 0.14782852, "originally": 0.50503013, "research": 0.23770763, "robot": 0.34543666, "simulation": 0.1231026, "software": 0.1281265, "swarm": 0.25763333, "system": 0.13817411, "team": 0.50503013, "university": 0.29652633}}
+{"term": "developer", "context": {}}
+{"term": "developers", "context": {}}
+{"term": "developing", "context": {"agent": 0.49386414, "based": 0.63074639, "systems": 0.5985459}}
+{"term": "development", "context": {"agent based": 0.1623005, "agent oriented": 0.40402331, "agent systems": 0.22752037, "based": 0.05839214, "environment": 0.21707804, "framework": 0.22381174, "implementation": 0.32661243, "java": 0.24035998, "language": 0.1079793, "model": 0.02643152, "modeling": 0.12942219, "models": 0.0541418, "multi": 0.0827083, "multi agent": 0.1384324, "multi agent systems": 0.26711485, "oriented": 0.22807095, "platform": 0.24008863, "research": 0.24329922, "simulation": 0.10197116, "software": 0.08812318, "swarm": 0.20249582, "system": 0.06125838, "systems": 0.02840818, "tools": 0.352227, "using": 0.08686762}}
+{"term": "development environment", "context": {}}
+{"term": "development framework", "context": {"agent": 1.0}}
+{"term": "developments", "context": {}}
+{"term": "device", "context": {}}
+{"term": "devices", "context": {}}
+{"term": "difference", "context": {}}
+{"term": "different", "context": {"agents": 0.0274422, "between": 0.26827338, "data": 0.14842419, "each": 0.16120068, "including": 0.22646939, "many": 0.24126747, "models": 0.12041635, "process": 0.28001189, "systems": 0.04917922, "two": 0.27675379, "types": 0.47080264, "use": 0.22227908, "used": 0.15025606, "users": 0.37118681, "very": 0.40795205}}
+{"term": "different types", "context": {}}
+{"term": "differential", "context": {}}
+{"term": "difficult", "context": {}}
+{"term": "digital", "context": {}}
+{"term": "dimensional", "context": {"two": 1.0}}
+{"term": "dimensions", "context": {}}
+{"term": "direct", "context": {}}
+{"term": "directed", "context": {}}
+{"term": "direction", "context": {}}
+{"term": "directions", "context": {}}
+{"term": "directly", "context": {}}
+{"term": "director", "context": {}}
+{"term": "discovered", "context": {}}
+{"term": "discovery", "context": {}}
+{"term": "discrete", "context": {"time": 1.0}}
+{"term": "discrete time", "context": {}}
+{"term": "discussed", "context": {}}
+{"term": "discussion", "context": {}}
+{"term": "disease", "context": {}}
+{"term": "display", "context": {}}
+{"term": "displaying", "context": {}}
+{"term": "distinguish", "context": {"between": 1.0}}
+{"term": "distinguished", "context": {}}
+{"term": "distributed", "context": {"agent reasoning": 0.27611837, "agent reasoning system": 0.29885709, "artificial": 0.15723439, "artificial intelligence": 0.25198066, "computing": 0.38569265, "control": 0.25239776, "intelligence": 0.14716933, "multi": 0.10512686, "multi agent": 0.14734135, "multi agent reasoning": 0.33090551, "networks": 0.27611837, "problem": 0.18928281, "problem solving": 0.32457885, "reasoning": 0.20985588, "reasoning system": 0.2193795, "solving": 0.23028886, "system": 0.07123969, "systems": 0.04635361}}
+{"term": "distributed artificial", "context": {"intelligence": 1.0}}
+{"term": "distributed artificial intelligence", "context": {}}
+{"term": "distributed computing", "context": {}}
+{"term": "distributed multi", "context": {"agent": 0.07454457, "agent reasoning": 0.52696081, "agent reasoning system": 0.55690114, "reasoning": 0.39079687, "reasoning system": 0.45225207, "system": 0.22217652}}
+{"term": "distributed multi agent", "context": {"reasoning": 0.60987966, "reasoning system": 0.69024936, "system": 0.38936182}}
+{"term": "distributed problem", "context": {"solving": 1.0}}
+{"term": "distributed problem solving", "context": {}}
+{"term": "distribution", "context": {}}
+{"term": "diverse", "context": {}}
+{"term": "divided", "context": {"into": 1.0}}
+{"term": "divided into", "context": {}}
+{"term": "document", "context": {}}
+{"term": "documentation", "context": {}}
+{"term": "documents", "context": {}}
+{"term": "doi", "context": {}}
+{"term": "doing", "context": {}}
+{"term": "domain", "context": {"specific": 1.0}}
+{"term": "domains", "context": {"many": 1.0}}
+{"term": "done", "context": {}}
+{"term": "douglas", "context": {}}
+{"term": "down", "context": {}}
+{"term": "drawn", "context": {}}
+{"term": "driven", "context": {"model": 1.0}}
+{"term": "driving", "context": {"self": 1.0}}
+{"term": "drones", "context": {}}
+{"term": "drop", "context": {}}
+{"term": "due", "context": {}}
+{"term": "during", "context": {}}
+{"term": "dynamic", "context": {"systems": 1.0}}
+{"term": "dynamically", "context": {}}
+{"term": "dynamics", "context": {"agent": 0.09197986, "based": 0.32937256, "model": 0.40484653, "social": 0.65592647, "system": 0.43989729, "systems": 0.30887467}}
+{"term": "each", "context": {"agent": 0.03361102, "agents": 0.02420911, "average": 0.38374019, "communicate": 0.26497284, "different": 0.14038151, "individual": 0.19439377, "into": 0.16646908, "level": 0.19731868, "more": 0.12348907, "multiple": 0.19439377, "number": 0.3290068, "one": 0.1457636, "other": 0.17716608, "own": 0.30489277, "set": 0.30629039, "some": 0.28259306, "step": 0.38374019, "time": 0.16990282}}
+{"term": "each agent", "context": {}}
+{"term": "each other", "context": {"agents": 0.28606679, "communicate": 0.95820968}}
+{"term": "early", "context": {}}
+{"term": "easier", "context": {}}
+{"term": "easily", "context": {}}
+{"term": "eclipse", "context": {}}
+{"term": "economic", "context": {}}
+{"term": "economics", "context": {}}
+{"term": "edition", "context": {}}
+{"term": "editor", "context": {}}
+{"term": "education", "context": {}}
+{"term": "educational", "context": {}}
+{"term": "effect", "context": {}}
+{"term": "effective", "context": {}}
+{"term": "effectively", "context": {}}
+{"term": "effectiveness", "context": {}}
+{"term": "effects", "context": {}}
+{"term": "efficiency", "context": {}}
+{"term": "efficient", "context": {}}
+{"term": "efficiently", "context": {}}
+{"term": "effort", "context": {}}
+{"term": "efforts", "context": {}}
+{"term": "eight", "context": {}}
+{"term": "either", "context": {}}
+{"term": "electronic", "context": {}}
+{"term": "elements", "context": {}}
+{"term": "embedded", "context": {}}
+{"term": "emerge", "context": {}}
+{"term": "emerged", "context": {}}
+{"term": "emergence", "context": {}}
+{"term": "emergent", "context": {"behavior": 1.0}}
+{"term": "emerging", "context": {}}
+{"term": "emphasis", "context": {}}
+{"term": "empirical", "context": {}}
+{"term": "employ", "context": {}}
+{"term": "employed", "context": {}}
+{"term": "enable", "context": {}}
+{"term": "enabled", "context": {}}
+{"term": "enables", "context": {}}
+{"term": "enabling", "context": {}}
+{"term": "end", "context": {}}
+{"term": "energy", "context": {}}
+{"term": "engine", "context": {}}
+{"term": "engineering", "context": {"agent": 0.15433671, "multi": 0.44045812, "multi agent": 0.55480222, "software": 0.59122849, "systems": 0.35329902}}
+{"term": "engines", "context": {}}
+{"term": "enhance", "context": {}}
+{"term": "enhancing", "context": {}}
+{"term": "enough", "context": {}}
+{"term": "ensure", "context": {}}
+{"term": "ensures", "context": {}}
+{"term": "enterprise", "context": {}}
+{"term": "entire", "context": {}}
+{"term": "entirely", "context": {}}
+{"term": "entities", "context": {}}
+{"term": "entity", "context": {"agent": 0.35247627, "autonomous": 0.93582075}}
+{"term": "environment", "context": {"actions": 0.44404956, "agent": 0.08816397, "agents": 0.09725008, "development": 0.29238743, "goals": 0.39831706, "information": 0.31441854, "multi": 0.21733135, "multi agent": 0.29238743, "other": 0.23772155, "simulation": 0.28370569, "systems": 0.04678337, "through": 0.41312366}}
+{"term": "environmental", "context": {}}
+{"term": "environments", "context": {"agents": 1.0}}
+{"term": "equations", "context": {}}
+{"term": "equilibrium", "context": {}}
+{"term": "equipment", "context": {}}
+{"term": "eric", "context": {}}
+{"term": "error", "context": {}}
+{"term": "errors", "context": {}}
+{"term": "especially", "context": {"intelligence": 1.0}}
+{"term": "essential", "context": {}}
+{"term": "established", "context": {}}
+{"term": "etc", "context": {}}
+{"term": "european", "context": {}}
+{"term": "evaluate", "context": {}}
+{"term": "evaluated", "context": {}}
+{"term": "evaluation", "context": {}}
+{"term": "even", "context": {"though": 1.0}}
+{"term": "even though", "context": {}}
+{"term": "event", "context": {"agent": 1.0}}
+{"term": "events", "context": {}}
+{"term": "eventually", "context": {}}
+{"term": "ever", "context": {}}
+{"term": "every", "context": {}}
+{"term": "evolution", "context": {}}
+{"term": "evolutionary", "context": {}}
+{"term": "evolve", "context": {}}
+{"term": "evolved", "context": {}}
+{"term": "evolving", "context": {}}
+{"term": "exactly", "context": {}}
+{"term": "example", "context": {"agent": 0.07167185, "agents": 0.29428981, "based": 0.36909496, "language": 0.55570654, "one": 0.68059959}}
+{"term": "examples", "context": {"include": 1.0}}
+{"term": "except", "context": {}}
+{"term": "exchange", "context": {"information": 1.0}}
+{"term": "exchanges", "context": {}}
+{"term": "execute", "context": {}}
+{"term": "executed", "context": {}}
+{"term": "executing", "context": {}}
+{"term": "execution", "context": {"agent": 0.64021274, "agents": 0.76819766}}
+{"term": "exhibit", "context": {"systems": 1.0}}
+{"term": "exist", "context": {}}
+{"term": "existence", "context": {}}
+{"term": "existing", "context": {}}
+{"term": "expected", "context": {}}
+{"term": "experience", "context": {}}
+{"term": "experiences", "context": {}}
+{"term": "experiment", "context": {}}
+{"term": "experimental", "context": {}}
+{"term": "experiments", "context": {}}
+{"term": "expert", "context": {}}
+{"term": "explain", "context": {}}
+{"term": "explained", "context": {}}
+{"term": "explicit", "context": {}}
+{"term": "explicitly", "context": {}}
+{"term": "exploration", "context": {}}
+{"term": "explore", "context": {}}
+{"term": "explored", "context": {}}
+{"term": "exploring", "context": {}}
+{"term": "expressed", "context": {}}
+{"term": "expression", "context": {}}
+{"term": "extend", "context": {}}
+{"term": "extended", "context": {}}
+{"term": "extensible", "context": {}}
+{"term": "extension", "context": {}}
+{"term": "extensions", "context": {}}
+{"term": "extensive", "context": {}}
+{"term": "extensively", "context": {}}
+{"term": "external", "context": {"links": 1.0}}
+{"term": "external links", "context": {}}
+{"term": "extra", "context": {}}
+{"term": "extremely", "context": {}}
+{"term": "facebook", "context": {}}
+{"term": "facilitate", "context": {}}
+{"term": "facilitates", "context": {}}
+{"term": "fact", "context": {}}
+{"term": "factor", "context": {}}
+{"term": "factors", "context": {}}
+{"term": "failure", "context": {}}
+{"term": "famous", "context": {}}
+{"term": "far", "context": {}}
+{"term": "faster", "context": {}}
+{"term": "fault", "context": {}}
+{"term": "feature", "context": {}}
+{"term": "features", "context": {}}
+{"term": "february", "context": {}}
+{"term": "feedback", "context": {}}
+{"term": "few", "context": {"one": 1.0}}
+{"term": "fiction", "context": {}}
+{"term": "field", "context": {"agent": 0.29091683, "science": 0.95674835}}
+{"term": "fields", "context": {}}
+{"term": "file", "context": {}}
+{"term": "files", "context": {}}
+{"term": "filter", "context": {}}
+{"term": "final", "context": {}}
+{"term": "finally", "context": {}}
+{"term": "financial", "context": {}}
+{"term": "find", "context": {"solution": 1.0}}
+{"term": "finding", "context": {}}
+{"term": "finite", "context": {}}
+{"term": "fipa", "context": {"acl": 0.82794342, "agent": 0.17045458, "agents": 0.22637693, "language": 0.48395084}}
+{"term": "fire", "context": {}}
+{"term": "firm", "context": {}}
+{"term": "firms", "context": {}}
+{"term": "first", "context": {"agent": 0.15334266, "based": 0.26342194, "social": 0.55616455, "software": 0.33712451, "two": 0.69578945}}
+{"term": "fitness", "context": {}}
+{"term": "five", "context": {}}
+{"term": "fixed", "context": {}}
+{"term": "flash", "context": {}}
+{"term": "flexibility", "context": {}}
+{"term": "flexible", "context": {}}
+{"term": "flocking", "context": {}}
+{"term": "flow", "context": {}}
+{"term": "fluid", "context": {}}
+{"term": "flying", "context": {}}
+{"term": "focus", "context": {}}
+{"term": "focused", "context": {}}
+{"term": "focuses", "context": {}}
+{"term": "focusing", "context": {}}
+{"term": "follow", "context": {}}
+{"term": "followed", "context": {}}
+{"term": "following", "context": {"agent": 1.0}}
+{"term": "follows", "context": {}}
+{"term": "food", "context": {}}
+{"term": "force", "context": {}}
+{"term": "forces", "context": {}}
+{"term": "form", "context": {}}
+{"term": "formal", "context": {}}
+{"term": "formally", "context": {}}
+{"term": "format", "context": {}}
+{"term": "formation", "context": {}}
+{"term": "forms", "context": {}}
+{"term": "formulation", "context": {}}
+{"term": "forward", "context": {}}
+{"term": "found", "context": {}}
+{"term": "foundation", "context": {}}
+{"term": "foundations", "context": {}}
+{"term": "four", "context": {}}
+{"term": "framework", "context": {"agent": 0.0248363, "agent development": 0.52114507, "agents": 0.04783658, "based": 0.09413703, "develop": 0.45404906, "development": 0.20764398, "intelligent": 0.22552057, "java": 0.31985704, "multi": 0.11044936, "open": 0.25688076, "open source": 0.3151342, "provides": 0.3106311, "system": 0.12112323, "using": 0.15980414}}
+{"term": "frameworks", "context": {}}
+{"term": "free", "context": {"gnu": 0.60143293, "open": 0.40256583, "open source": 0.4853899, "software": 0.24395022, "source": 0.42556329}}
+{"term": "frequency", "context": {}}
+{"term": "frequently", "context": {}}
+{"term": "front", "context": {}}
+{"term": "full", "context": {}}
+{"term": "fully", "context": {}}
+{"term": "function", "context": {"objective": 1.0}}
+{"term": "functional", "context": {}}
+{"term": "functionality", "context": {}}
+{"term": "functions", "context": {}}
+{"term": "fundamental", "context": {}}
+{"term": "funded", "context": {}}
+{"term": "funding", "context": {}}
+{"term": "further", "context": {"model": 0.35405554, "reading": 0.9352244}}
+{"term": "further reading", "context": {}}
+{"term": "furthermore", "context": {}}
+{"term": "future", "context": {}}
+{"term": "gain", "context": {}}
+{"term": "gained", "context": {}}
+{"term": "game", "context": {"agents": 1.0}}
+{"term": "games", "context": {}}
+{"term": "general", "context": {"problem": 0.57368411, "public": 0.81907664}}
+{"term": "general public", "context": {}}
+{"term": "generalized", "context": {}}
+{"term": "generally", "context": {}}
+{"term": "generate", "context": {"agents": 0.49215581, "models": 0.87050713}}
+{"term": "generated", "context": {}}
+{"term": "generating", "context": {}}
+{"term": "generation", "context": {}}
+{"term": "generative", "context": {}}
+{"term": "genetic", "context": {}}
+{"term": "george", "context": {}}
+{"term": "get", "context": {}}
+{"term": "gis", "context": {}}
+{"term": "github", "context": {}}
+{"term": "give", "context": {}}
+{"term": "given", "context": {"agent": 1.0}}
+{"term": "global", "context": {"local": 1.0}}
+{"term": "globally", "context": {}}
+{"term": "gnu", "context": {"free": 0.64726752, "license": 0.76226292}}
+{"term": "goal", "context": {"achieve": 0.46852333, "agent": 0.09678889, "agents": 0.11742021, "based": 0.09733798, "goals": 0.37390015, "language": 0.21439206, "planning": 0.4950584, "programming": 0.31591236, "programming language": 0.46605461}}
+{"term": "goals", "context": {"achieve": 0.48801528, "actions": 0.36764017, "agent": 0.07988004, "agents": 0.0220217, "based": 0.09682628, "beliefs": 0.42337606, "environment": 0.3022578, "goal": 0.3454972, "plans": 0.46953733}}
+{"term": "good", "context": {}}
+{"term": "google", "context": {}}
+{"term": "government", "context": {}}
+{"term": "gradient", "context": {}}
+{"term": "graph", "context": {}}
+{"term": "graphical", "context": {}}
+{"term": "graphs", "context": {}}
+{"term": "greater", "context": {}}
+{"term": "grid", "context": {}}
+{"term": "group", "context": {"agents": 0.24578128, "based": 0.31300868, "collective": 0.76030493, "one": 0.51337466}}
+{"term": "groups", "context": {"into": 1.0}}
+{"term": "grow", "context": {}}
+{"term": "growing", "context": {}}
+{"term": "growth", "context": {}}
+{"term": "guaranteed", "context": {}}
+{"term": "guide", "context": {}}
+{"term": "hand", "context": {}}
+{"term": "handle", "context": {}}
+{"term": "handling", "context": {}}
+{"term": "happen", "context": {}}
+{"term": "hard", "context": {}}
+{"term": "hardware", "context": {}}
+{"term": "having", "context": {"agent": 1.0}}
+{"term": "health", "context": {}}
+{"term": "healthcare", "context": {}}
+{"term": "held", "context": {}}
+{"term": "help", "context": {}}
+{"term": "helping", "context": {}}
+{"term": "helps", "context": {}}
+{"term": "hence", "context": {}}
+{"term": "here", "context": {}}
+{"term": "heterogeneity", "context": {}}
+{"term": "heterogeneous", "context": {}}
+{"term": "hierarchical", "context": {}}
+{"term": "hierarchies", "context": {}}
+{"term": "high", "context": {"level": 1.0}}
+{"term": "high level", "context": {}}
+{"term": "higher", "context": {"level": 1.0}}
+{"term": "higher level", "context": {}}
+{"term": "highest", "context": {}}
+{"term": "highlighting", "context": {}}
+{"term": "highly", "context": {}}
+{"term": "history", "context": {}}
+{"term": "home", "context": {}}
+{"term": "homepage", "context": {}}
+{"term": "host", "context": {}}
+{"term": "hosted", "context": {}}
+{"term": "hours", "context": {}}
+{"term": "however", "context": {"other": 1.0}}
+{"term": "http", "context": {}}
+{"term": "human", "context": {"agents": 0.06959193, "artificial": 0.28589142, "based": 0.08312438, "behavior": 0.31214668, "between": 0.35005809, "interactions": 0.42278584, "like": 0.45092755, "machine": 0.37876805, "real": 0.36514768, "system": 0.15056147, "systems": 0.07061752}}
+{"term": "humans", "context": {"agents": 1.0}}
+{"term": "hundreds", "context": {}}
+{"term": "hybrid", "context": {}}
+{"term": "hypotheses", "context": {}}
+{"term": "hypothesis", "context": {}}
+{"term": "hypothetical", "context": {}}
+{"term": "idea", "context": {}}
+{"term": "ideas", "context": {}}
+{"term": "identified", "context": {}}
+{"term": "identify", "context": {}}
+{"term": "identity", "context": {}}
+{"term": "ieee", "context": {}}
+{"term": "illustrate", "context": {}}
+{"term": "image", "context": {}}
+{"term": "images", "context": {}}
+{"term": "impact", "context": {}}
+{"term": "implement", "context": {}}
+{"term": "implementation", "context": {"agent": 0.15307444, "agents": 0.23848665, "design": 0.8064768, "development": 0.51892919}}
+{"term": "implementations", "context": {}}
+{"term": "implemented", "context": {"agent": 0.25988624, "java": 0.84591221, "software": 0.4657163}}
+{"term": "implementing", "context": {"agent": 0.46541876, "software": 0.8850906}}
+{"term": "implements", "context": {}}
+{"term": "implications", "context": {}}
+{"term": "importance", "context": {}}
+{"term": "important", "context": {"agent": 1.0}}
+{"term": "impossible", "context": {}}
+{"term": "improve", "context": {"performance": 1.0}}
+{"term": "improvement", "context": {}}
+{"term": "improvements", "context": {}}
+{"term": "improving", "context": {}}
+{"term": "inc", "context": {}}
+{"term": "inception", "context": {}}
+{"term": "include", "context": {"agent": 0.02365332, "agents": 0.06322317, "applications": 0.40585646, "based": 0.12492643, "examples": 0.70510329, "models": 0.22414047, "other": 0.27392806, "problems": 0.41795409, "systems": 0.1341099}}
+{"term": "included", "context": {}}
+{"term": "includes", "context": {}}
+{"term": "including", "context": {"applications": 0.35810557, "based": 0.12101794, "different": 0.29211626, "many": 0.37211728, "model": 0.14823091, "other": 0.19463866, "several": 0.40647501, "social": 0.2987383, "use": 0.31068316, "used": 0.19739074, "user": 0.4283709}}
+{"term": "incorporate", "context": {}}
+{"term": "incorporated", "context": {}}
+{"term": "incorporates", "context": {}}
+{"term": "increase", "context": {}}
+{"term": "increased", "context": {}}
+{"term": "increases", "context": {}}
+{"term": "increasing", "context": {}}
+{"term": "increasingly", "context": {}}
+{"term": "incremental", "context": {}}
+{"term": "indeed", "context": {}}
+{"term": "independent", "context": {"agent": 0.67174522, "agents": 0.74078226}}
+{"term": "independent agents", "context": {}}
+{"term": "independently", "context": {}}
+{"term": "index", "context": {}}
+{"term": "indicate", "context": {}}
+{"term": "indicates", "context": {}}
+{"term": "individual", "context": {"agent": 0.05871651, "agent based": 0.37654963, "agents": 0.1121171, "based": 0.15959484, "behavior": 0.36353699, "each": 0.39487839, "models": 0.26424229, "system": 0.22121239, "systems": 0.11349894, "used": 0.26433579, "within": 0.57194369}}
+{"term": "individual agent", "context": {}}
+{"term": "individual agents", "context": {}}
+{"term": "individuals", "context": {}}
+{"term": "induced", "context": {}}
+{"term": "industrial", "context": {}}
+{"term": "industry", "context": {}}
+{"term": "inference", "context": {}}
+{"term": "influence", "context": {}}
+{"term": "inform", "context": {}}
+{"term": "information", "context": {"about": 0.38543458, "allows": 0.29171723, "based": 0.11028929, "data": 0.13521606, "environment": 0.20798078, "exchange": 0.48266703, "international": 0.2614662, "into": 0.20993789, "large": 0.22263385, "network": 0.27637154, "other": 0.13302868, "support": 0.37074662, "systems": 0.03608883, "use": 0.2546233}}
+{"term": "information about", "context": {}}
+{"term": "infrared", "context": {}}
+{"term": "infrastructure", "context": {}}
+{"term": "initial", "context": {"agents": 1.0}}
+{"term": "initially", "context": {}}
+{"term": "inner", "context": {}}
+{"term": "innovation", "context": {}}
+{"term": "input", "context": {"output": 1.0}}
+{"term": "inputs", "context": {}}
+{"term": "insects", "context": {}}
+{"term": "inside", "context": {}}
+{"term": "insight", "context": {}}
+{"term": "inspired", "context": {}}
+{"term": "instance", "context": {"one": 1.0}}
+{"term": "instances", "context": {}}
+{"term": "instead", "context": {}}
+{"term": "institute", "context": {"artificial": 0.31514332, "artificial intelligence": 0.44220123, "intelligence": 0.29176537, "santa": 0.63563092, "technology": 0.46474623}}
+{"term": "integrate", "context": {}}
+{"term": "integrated", "context": {}}
+{"term": "integration", "context": {}}
+{"term": "intelligence", "context": {"agent systems": 0.17941554, "artificial": 0.29156114, "collective": 0.25085389, "computational": 0.24825843, "computer": 0.14534974, "distributed": 0.17154498, "distributed artificial": 0.43013588, "especially": 0.43013588, "institute": 0.28185399, "learning": 0.16383808, "many": 0.16590856, "multi": 0.03923846, "multi agent": 0.08844493, "multi agent systems": 0.21437895, "other": 0.0526062, "software": 0.04025896, "swarm": 0.26096075, "system": 0.06360009, "systems": 0.07194873, "university": 0.22369321, "using": 0.12951671}}
+{"term": "intelligent", "context": {"agent": 0.05631394, "agents": 0.14010622, "artificial": 0.26447583, "between": 0.25422098, "design": 0.39089711, "framework": 0.28055589, "jack": 0.49632247, "platform": 0.29934218, "software": 0.18054685, "software agents": 0.45020192, "system": 0.16562038, "systems": 0.11162559}}
+{"term": "intelligent agent", "context": {}}
+{"term": "intelligent agents", "context": {"agent": 0.22913472, "jack": 0.97339472}}
+{"term": "intelligent software", "context": {"agents": 1.0}}
+{"term": "intelligent systems", "context": {}}
+{"term": "intended", "context": {}}
+{"term": "intention", "context": {"agents": 0.00949006, "bdi": 0.40686936, "belief": 0.40319898, "belief desire": 0.46194682, "desire": 0.44164309, "model": 0.19699214, "software": 0.18510678, "software model": 0.43621547}}
+{"term": "intention bdi", "context": {"belief": 0.5453756, "belief desire": 0.60962532, "desire": 0.57525857}}
+{"term": "intention software", "context": {"belief": 0.51251789, "belief desire": 0.57725396, "desire": 0.54262706, "model": 0.33114824}}
+{"term": "intention software model", "context": {"belief": 0.5453756, "belief desire": 0.60962532, "desire": 0.57525857}}
+{"term": "intentions", "context": {"agent": 0.0905558, "beliefs": 0.47440875, "beliefs desires": 0.67068828, "desires": 0.56295045}}
+{"term": "inter", "context": {}}
+{"term": "interact", "context": {"agents": 1.0}}
+{"term": "interacting", "context": {"agent": 0.11061787, "agents": 0.37656616, "multiple": 0.79723666, "system": 0.45866691}}
+{"term": "interacting agents", "context": {}}
+{"term": "interaction", "context": {"agent": 0.11468517, "agents": 0.26344052, "between": 0.59759577, "rules": 0.74854906}}
+{"term": "interaction between", "context": {}}
+{"term": "interactions", "context": {"agent": 0.07157769, "agents": 0.18938065, "among": 0.63660876, "between": 0.48495576, "human": 0.49584069, "system": 0.26963087}}
+{"term": "interactions among", "context": {}}
+{"term": "interactions between", "context": {}}
+{"term": "interactive", "context": {}}
+{"term": "interest", "context": {}}
+{"term": "interested", "context": {}}
+{"term": "interesting", "context": {}}
+{"term": "interface", "context": {"user": 1.0}}
+{"term": "internal", "context": {"agent": 1.0}}
+{"term": "internally", "context": {}}
+{"term": "international", "context": {"agent": 0.06277356, "conference": 0.43694663, "information": 0.26270689, "multi": 0.15428266, "proceedings": 0.42586881, "sri": 0.55055838, "systems": 0.1495724, "workshop": 0.45328622}}
+{"term": "international conference", "context": {"systems": 1.0}}
+{"term": "international workshop", "context": {}}
+{"term": "internet", "context": {}}
+{"term": "interoperability", "context": {}}
+{"term": "interpreted", "context": {}}
+{"term": "intervention", "context": {}}
+{"term": "into", "context": {"account": 0.4623559, "agent": 0.02598244, "agents": 0.06173611, "based": 0.06887186, "data": 0.15453848, "divided": 0.4623559, "each": 0.18252306, "groups": 0.4623559, "information": 0.19552814, "local": 0.40234411, "model": 0.08901638, "other": 0.12336992, "problem": 0.24721591, "system": 0.08878457}}
+{"term": "into account", "context": {}}
+{"term": "introduce", "context": {}}
+{"term": "introduced", "context": {"model": 1.0}}
+{"term": "introduces", "context": {}}
+{"term": "introduction", "context": {}}
+{"term": "investigated", "context": {}}
+{"term": "involve", "context": {}}
+{"term": "involved", "context": {}}
+{"term": "involves", "context": {}}
+{"term": "involving", "context": {}}
+{"term": "isbn", "context": {"press": 0.93771503, "systems": 0.34740541}}
+{"term": "issue", "context": {}}
+{"term": "issues", "context": {}}
+{"term": "iteration", "context": {}}
+{"term": "iterations", "context": {}}
+{"term": "iterative", "context": {}}
+{"term": "itself", "context": {"agent": 1.0}}
+{"term": "jack", "context": {"agents": 0.20698766, "intelligent": 0.53560376, "intelligent agents": 0.81870918}}
+{"term": "jack intelligent", "context": {"agents": 1.0}}
+{"term": "jack intelligent agents", "context": {}}
+{"term": "jade", "context": {}}
+{"term": "james", "context": {}}
+{"term": "january", "context": {}}
+{"term": "jason", "context": {}}
+{"term": "java", "context": {"agent": 0.08699311, "agents": 0.0473192, "based": 0.14465467, "development": 0.25371976, "framework": 0.36392474, "implemented": 0.52739592, "language": 0.23628053, "written": 0.6621769}}
+{"term": "java agent", "context": {}}
+{"term": "john", "context": {}}
+{"term": "joint", "context": {}}
+{"term": "journal", "context": {"systems": 1.0}}
+{"term": "july", "context": {}}
+{"term": "june", "context": {}}
+{"term": "just", "context": {}}
+{"term": "keep", "context": {}}
+{"term": "key", "context": {}}
+{"term": "kind", "context": {}}
+{"term": "kit", "context": {}}
+{"term": "know", "context": {}}
+{"term": "knowledge", "context": {"agent": 0.0729966, "agents": 0.07755527, "base": 0.6217773, "language": 0.23208177, "level": 0.38386467, "representation": 0.6217773, "systems": 0.11928376}}
+{"term": "knowledge base", "context": {}}
+{"term": "knowledge representation", "context": {}}
+{"term": "known", "context": {"agent": 0.28507147, "well": 0.95850626}}
+{"term": "lab", "context": {}}
+{"term": "laboratory", "context": {}}
+{"term": "labs", "context": {}}
+{"term": "lack", "context": {}}
+{"term": "land", "context": {}}
+{"term": "language", "context": {"acl": 0.20451712, "agent communication": 0.3162358, "agent programming": 0.34827813, "based": 0.0544484, "cognitive": 0.20668235, "communication": 0.19805276, "developed": 0.08840852, "development": 0.08178551, "example": 0.20240963, "fipa": 0.22767984, "goal": 0.1468054, "java": 0.16953979, "knowledge": 0.18199659, "large": 0.15380996, "like": 0.21886428, "model": 0.03409653, "modeling": 0.12265603, "models": 0.09080344, "natural": 0.28245656, "one": 0.04780441, "oriented": 0.16023186, "processing": 0.29350141, "programming": 0.18970949, "provides": 0.17641596, "standard": 0.27909324, "use": 0.13168021, "used": 0.02854078, "using": 0.09042441}}
+{"term": "language models", "context": {"large": 1.0}}
+{"term": "language processing", "context": {}}
+{"term": "languages", "context": {"agent": 0.26755952, "other": 0.58522753, "programming": 0.76545453}}
+{"term": "large", "context": {"agents": 0.00657256, "amounts": 0.41875196, "data": 0.18993212, "information": 0.20590213, "language": 0.16733089, "language models": 0.47086329, "models": 0.18256073, "numbers": 0.47086329, "scale": 0.42963294, "systems": 0.09270608, "use": 0.21955021}}
+{"term": "large amounts", "context": {"data": 1.0}}
+{"term": "large language", "context": {"models": 1.0}}
+{"term": "large language models", "context": {}}
+{"term": "large numbers", "context": {}}
+{"term": "large scale", "context": {}}
+{"term": "larger", "context": {}}
+{"term": "largest", "context": {}}
+{"term": "last", "context": {}}
+{"term": "late", "context": {}}
+{"term": "later", "context": {}}
+{"term": "latest", "context": {}}
+{"term": "latter", "context": {}}
+{"term": "launch", "context": {}}
+{"term": "launched", "context": {}}
+{"term": "law", "context": {}}
+{"term": "layer", "context": {}}
+{"term": "lead", "context": {}}
+{"term": "leading", "context": {}}
+{"term": "leads", "context": {}}
+{"term": "learn", "context": {}}
+{"term": "learning", "context": {"agent": 0.02511312, "agents": 0.01345914, "algorithms": 0.43095209, "based": 0.06702853, "data": 0.17896336, "intelligence": 0.1740548, "machine": 0.37794164, "methods": 0.40433576, "multi": 0.11168042, "reinforcement": 0.52695368, "through": 0.32698172, "used": 0.13094218, "using": 0.1615853}}
+{"term": "learning algorithms", "context": {}}
+{"term": "learns", "context": {}}
+{"term": "least", "context": {"one": 1.0}}
+{"term": "least one", "context": {}}
+{"term": "led", "context": {}}
+{"term": "legal", "context": {}}
+{"term": "less", "context": {"more": 1.0}}
+{"term": "level", "context": {"agents": 0.05592541, "data": 0.19769718, "each": 0.20951108, "high": 0.49578746, "higher": 0.49578746, "knowledge": 0.31937099, "low": 0.49578746, "more": 0.21945532, "system": 0.16223188}}
+{"term": "levels", "context": {}}
+{"term": "libraries", "context": {}}
+{"term": "library", "context": {}}
+{"term": "license", "context": {"gnu": 0.74253524, "under": 0.669807}}
+{"term": "life", "context": {"artificial": 1.0}}
+{"term": "light", "context": {}}
+{"term": "like", "context": {"agents": 0.12412629, "human": 0.65543448, "language": 0.47923705, "other": 0.43932598, "systems": 0.36376206}}
+{"term": "likely", "context": {}}
+{"term": "limit", "context": {}}
+{"term": "limitations", "context": {}}
+{"term": "limited", "context": {}}
+{"term": "line", "context": {}}
+{"term": "linear", "context": {}}
+{"term": "link", "context": {}}
+{"term": "linked", "context": {}}
+{"term": "links", "context": {"external": 1.0}}
+{"term": "linux", "context": {}}
+{"term": "list", "context": {}}
+{"term": "lists", "context": {}}
+{"term": "literature", "context": {}}
+{"term": "live", "context": {}}
+{"term": "living", "context": {}}
+{"term": "load", "context": {}}
+{"term": "local", "context": {"global": 0.84681455, "into": 0.53188826}}
+{"term": "locally", "context": {}}
+{"term": "located", "context": {}}
+{"term": "location", "context": {}}
+{"term": "logic", "context": {"agent": 0.52500645, "based": 0.85109825}}
+{"term": "logical", "context": {}}
+{"term": "logistics", "context": {}}
+{"term": "long", "context": {"term": 1.0}}
+{"term": "long term", "context": {}}
+{"term": "longer", "context": {}}
+{"term": "loss", "context": {}}
+{"term": "lot", "context": {}}
+{"term": "low", "context": {"level": 1.0}}
+{"term": "low level", "context": {}}
+{"term": "lower", "context": {}}
+{"term": "mac", "context": {}}
+{"term": "machine", "context": {"archived": 0.46481029, "data": 0.22579798, "human": 0.30953628, "learning": 0.37566567, "used": 0.16032818, "virtual": 0.46481029, "wayback": 0.50425741}}
+{"term": "machine learning", "context": {"data": 1.0}}
+{"term": "machines", "context": {}}
+{"term": "made", "context": {}}
+{"term": "main", "context": {"agent": 1.0}}
+{"term": "mainly", "context": {}}
+{"term": "mainstream", "context": {}}
+{"term": "maintain", "context": {}}
+{"term": "maintained", "context": {}}
+{"term": "major", "context": {}}
+{"term": "make", "context": {"agents": 0.18209047, "decisions": 0.84726905, "use": 0.49897717}}
+{"term": "makes", "context": {}}
+{"term": "making", "context": {"decision": 0.9380192, "model": 0.3465833}}
+{"term": "manage", "context": {}}
+{"term": "management", "context": {"agent": 0.23338663, "agents": 0.19020999, "system": 0.4050067, "traffic": 0.86331942}}
+{"term": "managing", "context": {}}
+{"term": "manipulation", "context": {}}
+{"term": "manner", "context": {}}
+{"term": "manufacturing", "context": {}}
+{"term": "many", "context": {"agents": 0.01704854, "applications": 0.37045733, "different": 0.28355044, "domains": 0.57611856, "including": 0.33905111, "intelligence": 0.19189796, "models": 0.18075296, "more": 0.22489704, "other": 0.18953531, "systems": 0.08060419, "there": 0.37664959, "used": 0.17561575}}
+{"term": "many different", "context": {}}
+{"term": "map", "context": {}}
+{"term": "mapping", "context": {}}
+{"term": "maps", "context": {}}
+{"term": "march", "context": {}}
+{"term": "market", "context": {}}
+{"term": "markets", "context": {}}
+{"term": "mas", "context": {}}
+{"term": "mason", "context": {}}
+{"term": "mass", "context": {}}
+{"term": "match", "context": {}}
+{"term": "matches", "context": {}}
+{"term": "matching", "context": {}}
+{"term": "material", "context": {}}
+{"term": "mathematical", "context": {}}
+{"term": "matrix", "context": {}}
+{"term": "matter", "context": {}}
+{"term": "maximum", "context": {}}
+{"term": "mean", "context": {}}
+{"term": "meaning", "context": {}}
+{"term": "means", "context": {"agent": 1.0}}
+{"term": "measure", "context": {}}
+{"term": "measures", "context": {}}
+{"term": "mechanism", "context": {}}
+{"term": "mechanisms", "context": {}}
+{"term": "media", "context": {}}
+{"term": "medical", "context": {}}
+{"term": "member", "context": {}}
+{"term": "members", "context": {}}
+{"term": "memory", "context": {}}
+{"term": "mental", "context": {}}
+{"term": "mentioned", "context": {}}
+{"term": "message", "context": {"agent": 1.0}}
+{"term": "messages", "context": {"agents": 1.0}}
+{"term": "messaging", "context": {}}
+{"term": "met", "context": {}}
+{"term": "meta", "context": {}}
+{"term": "metaphor", "context": {}}
+{"term": "method", "context": {"agent": 1.0}}
+{"term": "methodologies", "context": {}}
+{"term": "methodology", "context": {}}
+{"term": "methods", "context": {"agent": 0.10866898, "learning": 0.48614987, "other": 0.32261522, "traditional": 0.80484084}}
+{"term": "metrics", "context": {}}
+{"term": "michael", "context": {}}
+{"term": "micro", "context": {}}
+{"term": "microscopic", "context": {}}
+{"term": "microsoft", "context": {}}
+{"term": "mid", "context": {}}
+{"term": "migration", "context": {}}
+{"term": "military", "context": {}}
+{"term": "million", "context": {}}
+{"term": "minimal", "context": {}}
+{"term": "minimizing", "context": {}}
+{"term": "minimum", "context": {}}
+{"term": "mining", "context": {}}
+{"term": "mit", "context": {}}
+{"term": "mixed", "context": {}}
+{"term": "mobile", "context": {"robot": 1.0}}
+{"term": "mobile robot", "context": {}}
+{"term": "mode", "context": {}}
+{"term": "model", "context": {"agent based": 0.10404598, "allows": 0.13312938, "approach": 0.13788884, "based": 0.02900882, "bdi": 0.09302934, "behavior": 0.07009248, "belief": 0.0974848, "belief desire": 0.13262004, "belief desire intention": 0.1726272, "data": 0.01565428, "desire": 0.11382643, "desire intention": 0.1435882, "desire intention software": 0.22809611, "developed": 0.07048194, "development": 0.01767699, "driven": 0.27646279, "dynamics": 0.14478614, "further": 0.18330859, "including": 0.08843609, "intention": 0.11781485, "intention software": 0.17972943, "into": 0.07174303, "introduced": 0.27646279, "language": 0.03010651, "making": 0.17632493, "models": 0.04246752, "one": 0.05951757, "parameters": 0.27646279, "population": 0.19980341, "programming": 0.05528729, "provides": 0.13743425, "real": 0.08843609, "represented": 0.22144552, "same": 0.18580094, "simple": 0.18269917, "simulation": 0.02608836, "social": 0.078085, "software": 0.01682706, "used": 0.06258219, "uses": 0.20320791, "using": 0.06435404, "version": 0.27646279, "within": 0.16075433, "without": 0.22809611, "world": 0.11097794}}
+{"term": "modeled", "context": {}}
+{"term": "modeler", "context": {}}
+{"term": "modeling", "context": {"agent based": 0.27544045, "agent based modeling": 0.38360191, "approach": 0.28281463, "based": 0.11018125, "based modeling": 0.32968444, "behavior": 0.18345804, "computational": 0.32031611, "computer": 0.20005513, "development": 0.13355512, "language": 0.16711093, "models": 0.09717714, "simulating": 0.44796981, "simulation": 0.19018948, "social": 0.25773879, "software": 0.05761392, "system": 0.08792389, "systems": 0.01562219, "used": 0.113837, "using": 0.13094802}}
+{"term": "modeling language", "context": {}}
+{"term": "modelling", "context": {"agent": 1.0}}
+{"term": "models", "context": {"agent based": 0.1377608, "based": 0.05175288, "behavior": 0.11451037, "complex": 0.10246802, "computer": 0.12153657, "data": 0.0792021, "define": 0.34881046, "developed": 0.09253419, "development": 0.04281477, "different": 0.10957142, "generate": 0.29162032, "include": 0.1555929, "individual": 0.1359221, "language": 0.09480416, "large": 0.1752027, "large language": 0.34881046, "many": 0.13994768, "model": 0.0502148, "modeling": 0.07446861, "more": 0.09192075, "one": 0.0501411, "other": 0.08955726, "phenomena": 0.34881046, "platform": 0.12320345, "population": 0.25816623, "real": 0.12648234, "results": 0.29162032, "several": 0.1752027, "simulation": 0.03771765, "social": 0.12696158, "systems": 0.00245163, "through": 0.15247903, "use": 0.10762644, "used": 0.04843985, "using": 0.11305002, "within": 0.18825744, "world": 0.12537484}}
+{"term": "models include", "context": {}}
+{"term": "modern", "context": {}}
+{"term": "modified", "context": {}}
+{"term": "modify", "context": {}}
+{"term": "modifying", "context": {}}
+{"term": "modular", "context": {}}
+{"term": "module", "context": {}}
+{"term": "modules", "context": {}}
+{"term": "moment", "context": {}}
+{"term": "monitor", "context": {}}
+{"term": "monitoring", "context": {}}
+{"term": "more", "context": {"agents": 0.01430556, "based": 0.00754269, "behavior": 0.1205519, "between": 0.14530697, "complex": 0.2005896, "create": 0.27543391, "each": 0.12156806, "less": 0.38699053, "level": 0.20346901, "many": 0.16405376, "models": 0.08660356, "much": 0.38699053, "one": 0.15271593, "over": 0.25589793, "recently": 0.38699053, "research": 0.14530697, "since": 0.29657274, "systems": 0.02553181, "there": 0.22731276, "through": 0.20201597, "time": 0.13078791}}
+{"term": "more complex", "context": {}}
+{"term": "more recently", "context": {}}
+{"term": "moreover", "context": {}}
+{"term": "most", "context": {"one": 0.87238342, "systems": 0.48882223}}
+{"term": "motion", "context": {"collective": 0.68631973, "particles": 0.72729996}}
+{"term": "motivation", "context": {}}
+{"term": "move", "context": {"particles": 1.0}}
+{"term": "movement", "context": {}}
+{"term": "moves", "context": {}}
+{"term": "moving", "context": {}}
+{"term": "much", "context": {"more": 1.0}}
+{"term": "much more", "context": {}}
+{"term": "multi", "context": {"agent": 0.02557005, "agent reasoning": 0.2528533, "agent reasoning system": 0.28035378, "agent simulation": 0.38537377, "agent system": 0.33554127, "agent systems": 0.27908763, "autonomous": 0.13196625, "complex": 0.09996255, "computational": 0.19666483, "developed": 0.08845327, "development": 0.07577777, "distributed": 0.12714171, "engineering": 0.19666483, "environment": 0.14783331, "framework": 0.10907356, "intelligence": 0.04071229, "international": 0.15790507, "learning": 0.10907356, "multi agent": 0.04827729, "multiple": 0.15615102, "planning": 0.24818929, "platform": 0.12398652, "problem": 0.14783331, "problems": 0.17185729, "programming": 0.12730223, "reasoning": 0.12778543, "reasoning system": 0.18423262, "research": 0.08816834, "robot": 0.23476303, "simulation": 0.08113154, "software": 0.0296842, "system": 0.11453752, "systems": 0.07339773, "used": 0.02610649}}
+{"term": "multi agent", "context": {"agent systems": 0.23585372, "agents": 0.04063458, "artificial": 0.15412105, "autonomous": 0.24485772, "based": 0.00264192, "computational": 0.33141583, "developed": 0.18664314, "development": 0.16968501, "distributed": 0.23840313, "engineering": 0.33141583, "environment": 0.26608575, "intelligence": 0.12277206, "multi": 0.0645886, "problem": 0.26608575, "programming": 0.22154041, "reasoning": 0.23926435, "reasoning system": 0.31478318, "research": 0.18626194, "simulation": 0.17684764, "software": 0.12020727, "system": 0.22154041, "systems": 0.1520071}}
+{"term": "multi agent reasoning", "context": {"distributed": 0.78843655, "system": 0.61511609}}
+{"term": "multi agent simulation", "context": {}}
+{"term": "multi agent system", "context": {"agent": 0.60758239, "agents": 0.79425666}}
+{"term": "multi agent systems", "context": {"agent": 0.09362735, "agents": 0.12695, "computational": 0.61310127, "development": 0.39654318, "intelligence": 0.36040889, "programming": 0.45615248, "software": 0.28729403, "systems": 0.14652795}}
+{"term": "multi robot", "context": {}}
+{"term": "multiagent", "context": {"systems": 1.0}}
+{"term": "multiagent systems", "context": {}}
+{"term": "multiple", "context": {"across": 0.63230499, "agent": 0.08770528, "agents": 0.17751, "each": 0.33027428, "interacting": 0.54797157, "multi": 0.21914756, "system": 0.23394102, "used": 0.22108911}}
+{"term": "multiple agents", "context": {}}
+{"term": "must", "context": {}}
+{"term": "name", "context": {}}
+{"term": "named", "context": {}}
+{"term": "nasa", "context": {}}
+{"term": "national", "context": {"science": 1.0}}
+{"term": "nations", "context": {}}
+{"term": "natural", "context": {"language": 0.70813376, "other": 0.59177201, "systems": 0.38516551}}
+{"term": "natural language", "context": {}}
+{"term": "nature", "context": {}}
+{"term": "navigation", "context": {}}
+{"term": "necessarily", "context": {}}
+{"term": "necessary", "context": {}}
+{"term": "need", "context": {"agents": 1.0}}
+{"term": "needed", "context": {}}
+{"term": "needs", "context": {}}
+{"term": "net", "context": {}}
+{"term": "netlogo", "context": {}}
+{"term": "network", "context": {"agent": 0.01557927, "agents": 0.05281636, "computer": 0.33151418, "data": 0.25918868, "defined": 0.51153045, "information": 0.33253565, "neural": 0.59971972, "system": 0.21502715, "used": 0.20431231}}
+{"term": "networking", "context": {}}
+{"term": "networks", "context": {"agent": 0.11926984, "distributed": 0.42856729, "neural": 0.75997267, "social": 0.4738632}}
+{"term": "neural", "context": {"network": 0.65444614, "networks": 0.75610862}}
+{"term": "neural network", "context": {}}
+{"term": "neural networks", "context": {}}
+{"term": "never", "context": {}}
+{"term": "new", "context": {"added": 0.57202276, "agent": 0.03965211, "based": 0.14300888, "data": 0.19854832, "process": 0.36177402, "research": 0.26135999, "systems": 0.09199663, "technologies": 0.57202276, "used": 0.14952442, "using": 0.23264616}}
+{"term": "new technologies", "context": {}}
+{"term": "news", "context": {}}
+{"term": "next", "context": {}}
+{"term": "node", "context": {}}
+{"term": "nodes", "context": {}}
+{"term": "non", "context": {"systems": 1.0}}
+{"term": "norm", "context": {}}
+{"term": "north", "context": {}}
+{"term": "notable", "context": {}}
+{"term": "note", "context": {}}
+{"term": "notes", "context": {}}
+{"term": "notion", "context": {}}
+{"term": "novel", "context": {}}
+{"term": "november", "context": {}}
+{"term": "now", "context": {}}
+{"term": "number", "context": {"each": 0.77909041, "used": 0.62691159}}
+{"term": "numbers", "context": {"large": 1.0}}
+{"term": "numerical", "context": {}}
+{"term": "numerous", "context": {}}
+{"term": "object", "context": {"oriented": 1.0}}
+{"term": "object oriented", "context": {}}
+{"term": "objective", "context": {"function": 1.0}}
+{"term": "objective function", "context": {}}
+{"term": "objectives", "context": {}}
+{"term": "objects", "context": {"agents": 1.0}}
+{"term": "observed", "context": {}}
+{"term": "obtained", "context": {}}
+{"term": "occur", "context": {}}
+{"term": "occurs", "context": {}}
+{"term": "october", "context": {}}
+{"term": "off", "context": {}}
+{"term": "offer", "context": {}}
+{"term": "offering", "context": {}}
+{"term": "offers", "context": {}}
+{"term": "official", "context": {"website": 1.0}}
+{"term": "official website", "context": {}}
+{"term": "often", "context": {"agent": 0.35375888, "systems": 0.55539925, "used": 0.75258643}}
+{"term": "once", "context": {}}
+{"term": "one", "context": {"another": 0.28267172, "approach": 0.1759623, "based": 0.00457759, "data": 0.05540801, "each": 0.13929511, "example": 0.23671208, "few": 0.33745053, "group": 0.23843366, "instance": 0.33745053, "language": 0.04564688, "least": 0.33745053, "model": 0.06436326, "models": 0.04585766, "more": 0.14824504, "most": 0.30411007, "only": 0.245662, "other": 0.05363241, "process": 0.17867371, "several": 0.17867371, "study": 0.24079196, "system": 0.03724673, "there": 0.19620536, "time": 0.13310253, "two": 0.19767063, "used": 0.03214376, "using": 0.08115821}}
+{"term": "one another", "context": {}}
+{"term": "one example", "context": {}}
+{"term": "ones", "context": {}}
+{"term": "online", "context": {}}
+{"term": "only", "context": {"agent": 0.15108776, "agents": 0.35806458, "one": 0.73185554, "other": 0.55977649}}
+{"term": "only one", "context": {}}
+{"term": "onto", "context": {}}
+{"term": "open", "context": {"agent": 0.02402539, "based": 0.04921038, "framework": 0.27177442, "free": 0.39031075, "platform": 0.31721294, "software": 0.17781176, "source": 0.44199049, "source software": 0.54910957, "under": 0.37640313}}
+{"term": "open source", "context": {"agent": 0.08289505, "framework": 0.38538277, "free": 0.54398147, "platform": 0.42543282, "software": 0.29835417, "under": 0.52790567}}
+{"term": "open source software", "context": {}}
+{"term": "operate", "context": {}}
+{"term": "operates", "context": {}}
+{"term": "operating", "context": {}}
+{"term": "operation", "context": {}}
+{"term": "operations", "context": {}}
+{"term": "operator", "context": {}}
+{"term": "operators", "context": {}}
+{"term": "opposed", "context": {}}
+{"term": "optimal", "context": {"solution": 1.0}}
+{"term": "optimization", "context": {}}
+{"term": "optimized", "context": {}}
+{"term": "optimizing", "context": {}}
+{"term": "option", "context": {}}
+{"term": "order", "context": {"achieve": 1.0}}
+{"term": "orders", "context": {}}
+{"term": "org", "context": {}}
+{"term": "organisms", "context": {}}
+{"term": "organization", "context": {}}
+{"term": "organizational", "context": {}}
+{"term": "organizations", "context": {}}
+{"term": "organize", "context": {}}
+{"term": "organized", "context": {"self": 1.0}}
+{"term": "organizing", "context": {}}
+{"term": "orientation", "context": {}}
+{"term": "oriented", "context": {"agent": 0.14054092, "based": 0.13216302, "development": 0.28510053, "language": 0.26444848, "object": 0.76880758, "programming": 0.39928406, "software": 0.21688716, "systems": 0.1184609}}
+{"term": "oriented programming", "context": {}}
+{"term": "original", "context": {}}
+{"term": "originally", "context": {"developed": 1.0}}
+{"term": "other", "context": {"actions": 0.14755178, "agent based": 0.06675923, "all": 0.20198254, "any": 0.17939126, "applications": 0.13340596, "autonomous": 0.10803085, "communicate": 0.2405365, "communication": 0.13322086, "data": 0.03529091, "each": 0.18044257, "environment": 0.13604304, "however": 0.33588902, "include": 0.18535132, "including": 0.13383951, "information": 0.11509011, "intelligence": 0.04592069, "into": 0.11459972, "languages": 0.24234385, "like": 0.20418607, "many": 0.14304084, "methods": 0.22047387, "models": 0.08729521, "natural": 0.24021799, "one": 0.05716089, "only": 0.20026218, "related": 0.27370605, "simulation": 0.04731684, "some": 0.27067082, "system": 0.03614649, "tasks": 0.16221479, "through": 0.14451655, "time": 0.10862438, "while": 0.21673255, "world": 0.11809696}}
+{"term": "other agent", "context": {}}
+{"term": "other agents", "context": {"agent": 1.0}}
+{"term": "other applications", "context": {}}
+{"term": "others", "context": {"while": 1.0}}
+{"term": "otherwise", "context": {}}
+{"term": "out", "context": {}}
+{"term": "outcome", "context": {}}
+{"term": "outcomes", "context": {}}
+{"term": "output", "context": {"input": 1.0}}
+{"term": "outputs", "context": {}}
+{"term": "outside", "context": {}}
+{"term": "over", "context": {"agents": 0.26202828, "more": 0.58479151, "time": 0.7676979}}
+{"term": "over time", "context": {}}
+{"term": "overall", "context": {}}
+{"term": "overcome", "context": {}}
+{"term": "overview", "context": {}}
+{"term": "own", "context": {"agent": 0.31534993, "agents": 0.31452593, "each": 0.89533673}}
+{"term": "package", "context": {}}
+{"term": "page", "context": {}}
+{"term": "pages", "context": {}}
+{"term": "paper", "context": {}}
+{"term": "papers", "context": {}}
+{"term": "paradigm", "context": {"agent": 1.0}}
+{"term": "parallel", "context": {"processing": 1.0}}
+{"term": "parameter", "context": {}}
+{"term": "parameters", "context": {"model": 1.0}}
+{"term": "part", "context": {"agent": 0.60148922, "agents": 0.79888092}}
+{"term": "partial", "context": {}}
+{"term": "partially", "context": {}}
+{"term": "particle", "context": {}}
+{"term": "particles", "context": {"motion": 0.44951376, "move": 0.50169088, "propelled": 0.44951376, "self": 0.3041172, "self propelled": 0.50169088}}
+{"term": "particular", "context": {}}
+{"term": "particularly", "context": {}}
+{"term": "parts", "context": {}}
+{"term": "party", "context": {}}
+{"term": "passes", "context": {}}
+{"term": "past", "context": {}}
+{"term": "path", "context": {}}
+{"term": "pattern", "context": {}}
+{"term": "patterns", "context": {}}
+{"term": "pdf", "context": {}}
+{"term": "pedestrians", "context": {}}
+{"term": "peer", "context": {}}
+{"term": "people", "context": {}}
+{"term": "per", "context": {}}
+{"term": "perceive", "context": {}}
+{"term": "perception", "context": {}}
+{"term": "perform", "context": {"actions": 0.66613142, "agent": 0.10587551, "agents": 0.20571907, "tasks": 0.70904088}}
+{"term": "performance", "context": {"improve": 1.0}}
+{"term": "performed", "context": {}}
+{"term": "performing", "context": {}}
+{"term": "period", "context": {}}
+{"term": "personal", "context": {}}
+{"term": "perspective", "context": {}}
+{"term": "peter", "context": {}}
+{"term": "phase", "context": {}}
+{"term": "phases", "context": {}}
+{"term": "phenomena", "context": {"models": 1.0}}
+{"term": "phenomenon", "context": {}}
+{"term": "philosophy", "context": {}}
+{"term": "physical", "context": {"agents": 1.0}}
+{"term": "physics", "context": {}}
+{"term": "piece", "context": {}}
+{"term": "pieces", "context": {}}
+{"term": "place", "context": {}}
+{"term": "plan", "context": {"agent": 0.26693468, "plans": 0.96371462}}
+{"term": "planet", "context": {}}
+{"term": "planning", "context": {"agent": 0.12929418, "goal": 0.50159146, "multi": 0.30358933, "scheduling": 0.79970153}}
+{"term": "plans", "context": {"actions": 0.50001425, "agent": 0.14436198, "goals": 0.50450832, "plan": 0.68892432}}
+{"term": "platform", "context": {"agent": 0.06970238, "agents": 0.09071351, "development": 0.32104764, "intelligent": 0.34681358, "models": 0.20833384, "multi": 0.18095877, "open": 0.43215082, "open source": 0.50141308, "software": 0.20401106, "source": 0.42239028, "system": 0.17090598}}
+{"term": "platforms", "context": {"across": 0.74351571, "agent": 0.1663325, "several": 0.64770201}}
+{"term": "play", "context": {}}
+{"term": "playing", "context": {}}
+{"term": "plug", "context": {}}
+{"term": "point", "context": {}}
+{"term": "points", "context": {}}
+{"term": "policy", "context": {}}
+{"term": "poor", "context": {}}
+{"term": "popular", "context": {}}
+{"term": "population", "context": {"based": 0.47577334, "model": 0.59380035, "models": 0.64887663}}
+{"term": "populations", "context": {}}
+{"term": "position", "context": {}}
+{"term": "positions", "context": {}}
+{"term": "possibility", "context": {}}
+{"term": "possible", "context": {"agents": 0.37043067, "all": 0.92886012}}
+{"term": "possibly", "context": {}}
+{"term": "post", "context": {}}
+{"term": "potential", "context": {}}
+{"term": "potentially", "context": {}}
+{"term": "power", "context": {}}
+{"term": "powerful", "context": {}}
+{"term": "practical", "context": {"reasoning": 1.0}}
+{"term": "practical reasoning", "context": {}}
+{"term": "practice", "context": {}}
+{"term": "practices", "context": {}}
+{"term": "pre", "context": {}}
+{"term": "precise", "context": {}}
+{"term": "predict", "context": {}}
+{"term": "predicted", "context": {}}
+{"term": "prediction", "context": {}}
+{"term": "preferences", "context": {}}
+{"term": "presence", "context": {}}
+{"term": "present", "context": {}}
+{"term": "presented", "context": {}}
+{"term": "press", "context": {"cambridge": 0.65676952, "isbn": 0.60655994, "university": 0.44803888}}
+{"term": "press isbn", "context": {}}
+{"term": "prevent", "context": {}}
+{"term": "previous", "context": {}}
+{"term": "previously", "context": {}}
+{"term": "primarily", "context": {}}
+{"term": "primitive", "context": {}}
+{"term": "principal", "context": {}}
+{"term": "principle", "context": {}}
+{"term": "principles", "context": {}}
+{"term": "prior", "context": {}}
+{"term": "privacy", "context": {}}
+{"term": "private", "context": {}}
+{"term": "pro", "context": {}}
+{"term": "probabilistic", "context": {}}
+{"term": "probability", "context": {}}
+{"term": "problem", "context": {"agent": 0.04290384, "distributed": 0.2141741, "general": 0.43094107, "into": 0.25537261, "multi": 0.13831006, "multi agent": 0.18607588, "problems": 0.28538902, "solutions": 0.50145699, "solve": 0.39377932, "solving": 0.39955134}}
+{"term": "problem solving", "context": {"agent": 0.39004025, "distributed": 0.92079781}}
+{"term": "problems", "context": {"agents": 0.05094691, "complex": 0.35710832, "include": 0.39131694, "multi": 0.20006297, "problem": 0.35510318, "solve": 0.56305877, "solving": 0.44798462, "used": 0.18138428}}
+{"term": "procedural", "context": {"prs": 0.40192612, "reasoning": 0.33849207, "reasoning system": 0.39047675, "reasoning system prs": 0.55966558, "system": 0.20942766, "system prs": 0.46294807}}
+{"term": "procedural reasoning", "context": {"prs": 0.62123277, "system": 0.34785881, "system prs": 0.70218522}}
+{"term": "procedural reasoning system", "context": {"prs": 1.0}}
+{"term": "procedure", "context": {}}
+{"term": "proceedings", "context": {"agent": 0.16260045, "conference": 0.77169895, "international": 0.61485106}}
+{"term": "process", "context": {"agent": 0.07055955, "based": 0.26260511, "different": 0.49898501, "new": 0.58502212, "one": 0.38259728, "systems": 0.19126162, "used": 0.38969387}}
+{"term": "processes", "context": {"agent": 0.50524441, "systems": 0.8629763}}
+{"term": "processing", "context": {"language": 0.43994717, "parallel": 0.89802366}}
+{"term": "produce", "context": {}}
+{"term": "produced", "context": {}}
+{"term": "produces", "context": {}}
+{"term": "producing", "context": {}}
+{"term": "product", "context": {}}
+{"term": "production", "context": {}}
+{"term": "products", "context": {}}
+{"term": "profile", "context": {}}
+{"term": "program", "context": {"agent": 0.56068887, "software": 0.82802656}}
+{"term": "programmed", "context": {}}
+{"term": "programmer", "context": {}}
+{"term": "programming", "context": {"agent": 0.01572347, "agent systems": 0.27951476, "agents": 0.01193129, "based": 0.08835635, "design": 0.34106076, "goal": 0.29823813, "language": 0.26154853, "languages": 0.42941295, "model": 0.08632533, "multi": 0.14509162, "multi agent": 0.18873232, "multi agent systems": 0.32086078, "oriented": 0.33354388, "programming language": 0.39226844, "systems": 0.03273413, "using": 0.14943493}}
+{"term": "programming language", "context": {"agent": 0.21286202, "based": 0.34516399, "goal": 0.6822904, "programming": 0.60830205}}
+{"term": "programs", "context": {}}
+{"term": "progress", "context": {}}
+{"term": "project", "context": {"software": 1.0}}
+{"term": "projects", "context": {}}
+{"term": "prominent", "context": {}}
+{"term": "propelled", "context": {"particles": 0.76948529, "self": 0.63866453}}
+{"term": "propelled particles", "context": {"self": 1.0}}
+{"term": "properties", "context": {}}
+{"term": "propose", "context": {}}
+{"term": "proposed", "context": {"agent": 1.0}}
+{"term": "protocol", "context": {"based": 0.47602246, "communication": 0.87943312}}
+{"term": "protocols", "context": {}}
+{"term": "prototype", "context": {}}
+{"term": "proven", "context": {}}
+{"term": "provide", "context": {}}
+{"term": "provided", "context": {}}
+{"term": "providers", "context": {}}
+{"term": "provides", "context": {"agent": 0.17793963, "agents": 0.10484125, "based": 0.34255702, "framework": 0.65118359, "language": 0.45299876, "model": 0.39967214, "systems": 0.22586441}}
+{"term": "providing", "context": {}}
+{"term": "prs", "context": {"procedural": 0.40138586, "procedural reasoning": 0.46765577, "procedural reasoning system": 0.56991735, "reasoning": 0.33301183, "reasoning system": 0.38492664, "system": 0.19056834}}
+{"term": "public", "context": {"general": 0.75089762, "released": 0.66041863}}
+{"term": "publications", "context": {}}
+{"term": "publicly", "context": {}}
+{"term": "published", "context": {}}
+{"term": "purpose", "context": {}}
+{"term": "python", "context": {}}
+{"term": "quality", "context": {}}
+{"term": "quantitative", "context": {}}
+{"term": "query", "context": {}}
+{"term": "question", "context": {}}
+{"term": "questions", "context": {}}
+{"term": "quickly", "context": {}}
+{"term": "raised", "context": {}}
+{"term": "random", "context": {}}
+{"term": "randomly", "context": {}}
+{"term": "range", "context": {"wide": 1.0}}
+{"term": "rate", "context": {}}
+{"term": "rather", "context": {}}
+{"term": "rational", "context": {"agent": 1.0}}
+{"term": "reach", "context": {}}
+{"term": "reached", "context": {}}
+{"term": "react", "context": {}}
+{"term": "reactive", "context": {}}
+{"term": "read", "context": {}}
+{"term": "reading", "context": {"further": 1.0}}
+{"term": "ready", "context": {}}
+{"term": "real", "context": {"agents": 0.02556281, "behavior": 0.30714934, "data": 0.32996401, "human": 0.43777407, "model": 0.18088966, "models": 0.21879595, "systems": 0.1517451, "time": 0.4919559, "world": 0.50876667}}
+{"term": "real time", "context": {}}
+{"term": "real world", "context": {"data": 1.0}}
+{"term": "realistic", "context": {}}
+{"term": "reality", "context": {}}
+{"term": "realized", "context": {}}
+{"term": "reason", "context": {}}
+{"term": "reasoning", "context": {"agents": 0.01571212, "based": 0.06125426, "distributed": 0.23291606, "distributed multi": 0.32941145, "distributed multi agent": 0.39309546, "multi": 0.11726956, "multi agent": 0.16412282, "practical": 0.48947301, "procedural": 0.3373023, "prs": 0.33228799, "system": 0.14046615, "system prs": 0.39309546}}
+{"term": "reasoning system", "context": {"agent": 0.02531125, "distributed": 0.27619412, "distributed multi": 0.43242249, "distributed multi agent": 0.50466129, "multi": 0.19178321, "multi agent": 0.24493035, "procedural": 0.44137334, "prs": 0.43568545}}
+{"term": "reasoning system prs", "context": {"procedural": 1.0}}
+{"term": "reasons", "context": {}}
+{"term": "receive", "context": {}}
+{"term": "received", "context": {}}
+{"term": "receives", "context": {}}
+{"term": "receiving", "context": {}}
+{"term": "recent", "context": {"systems": 0.41270298, "work": 0.91086566}}
+{"term": "recent work", "context": {}}
+{"term": "recently", "context": {"more": 1.0}}
+{"term": "recognition", "context": {}}
+{"term": "recommendations", "context": {}}
+{"term": "record", "context": {}}
+{"term": "records", "context": {}}
+{"term": "red", "context": {}}
+{"term": "reduce", "context": {}}
+{"term": "reduced", "context": {}}
+{"term": "reduction", "context": {}}
+{"term": "reference", "context": {}}
+{"term": "references", "context": {}}
+{"term": "referred", "context": {}}
+{"term": "refers", "context": {}}
+{"term": "refinement", "context": {}}
+{"term": "regarding", "context": {}}
+{"term": "regardless", "context": {}}
+{"term": "region", "context": {}}
+{"term": "regions", "context": {}}
+{"term": "regulation", "context": {}}
+{"term": "regulations", "context": {}}
+{"term": "reinforcement", "context": {"learning": 1.0}}
+{"term": "reinforcement learning", "context": {}}
+{"term": "related", "context": {"agent": 0.45510924, "other": 0.89043561}}
+{"term": "relationship", "context": {"between": 1.0}}
+{"term": "relationship between", "context": {}}
+{"term": "relative", "context": {}}
+{"term": "relatively", "context": {}}
+{"term": "release", "context": {}}
+{"term": "released", "context": {"public": 0.64819192, "software": 0.27932433, "source": 0.44398711, "under": 0.55199693}}
+{"term": "relevant", "context": {}}
+{"term": "relies", "context": {}}
+{"term": "rely", "context": {}}
+{"term": "relying", "context": {}}
+{"term": "remain", "context": {}}
+{"term": "remains", "context": {}}
+{"term": "remote", "context": {}}
+{"term": "removed", "context": {}}
+{"term": "renamed", "context": {}}
+{"term": "repast", "context": {}}
+{"term": "repetitive", "context": {"tasks": 1.0}}
+{"term": "replace", "context": {}}
+{"term": "replaced", "context": {}}
+{"term": "report", "context": {}}
+{"term": "reported", "context": {}}
+{"term": "reports", "context": {}}
+{"term": "represent", "context": {}}
+{"term": "representation", "context": {"knowledge": 1.0}}
+{"term": "represented", "context": {"agent": 0.48337917, "model": 0.87541109}}
+{"term": "representing", "context": {}}
+{"term": "represents", "context": {}}
+{"term": "reproduce", "context": {}}
+{"term": "require", "context": {}}
+{"term": "required", "context": {}}
+{"term": "requirements", "context": {}}
+{"term": "requires", "context": {}}
+{"term": "requiring", "context": {}}
+{"term": "research", "context": {"areas": 0.39931851, "based": 0.0416225, "center": 0.46121249, "current": 0.35734993, "developed": 0.20954602, "development": 0.20822312, "more": 0.16691355, "multi": 0.08235845, "multi agent": 0.13004889, "new": 0.23356196, "software": 0.06706726, "swarm": 0.22684495, "systems": 0.06844719, "technology": 0.30121886, "through": 0.24873295, "university": 0.29117523, "used": 0.08365071}}
+{"term": "researcher", "context": {}}
+{"term": "researchers", "context": {}}
+{"term": "resource", "context": {}}
+{"term": "resources", "context": {}}
+{"term": "respect", "context": {}}
+{"term": "respectively", "context": {}}
+{"term": "respond", "context": {}}
+{"term": "response", "context": {}}
+{"term": "responses", "context": {}}
+{"term": "responsible", "context": {}}
+{"term": "result", "context": {}}
+{"term": "resulted", "context": {}}
+{"term": "resulting", "context": {}}
+{"term": "results", "context": {"models": 0.68004675, "simulation": 0.73316875}}
+{"term": "retrieval", "context": {}}
+{"term": "retrieve", "context": {}}
+{"term": "retrieved", "context": {}}
+{"term": "returns", "context": {}}
+{"term": "review", "context": {}}
+{"term": "reward", "context": {}}
+{"term": "reynolds", "context": {}}
+{"term": "rich", "context": {}}
+{"term": "risk", "context": {}}
+{"term": "risks", "context": {}}
+{"term": "road", "context": {}}
+{"term": "robot", "context": {"developed": 0.35332209, "mobile": 0.67513373, "multi": 0.25444345, "robotics": 0.56845796, "systems": 0.17740356}}
+{"term": "robotic", "context": {}}
+{"term": "robotics", "context": {"robot": 0.72530896, "swarm": 0.68842349}}
+{"term": "robots", "context": {"swarm": 1.0}}
+{"term": "robust", "context": {}}
+{"term": "robustness", "context": {}}
+{"term": "role", "context": {}}
+{"term": "roles", "context": {}}
+{"term": "room", "context": {}}
+{"term": "rule", "context": {"based": 1.0}}
+{"term": "rule based", "context": {}}
+{"term": "rules", "context": {"agent": 0.04677672, "agents": 0.12607975, "based": 0.19865193, "behavior": 0.34142516, "interaction": 0.59203286, "simple": 0.60769952, "using": 0.32570001}}
+{"term": "run", "context": {"agents": 0.37860692, "time": 0.92555756}}
+{"term": "run time", "context": {}}
+{"term": "running", "context": {}}
+{"term": "runs", "context": {"agent": 1.0}}
+{"term": "s2cid", "context": {}}
+{"term": "safety", "context": {}}
+{"term": "said", "context": {}}
+{"term": "same", "context": {"all": 0.68861689, "model": 0.38271224, "time": 0.61590431}}
+{"term": "same time", "context": {}}
+{"term": "sample", "context": {}}
+{"term": "santa", "context": {"institute": 1.0}}
+{"term": "save", "context": {}}
+{"term": "scalability", "context": {}}
+{"term": "scale", "context": {"large": 0.90683179, "systems": 0.42149272}}
+{"term": "scenario", "context": {}}
+{"term": "scenarios", "context": {}}
+{"term": "scheduling", "context": {"planning": 1.0}}
+{"term": "scheme", "context": {}}
+{"term": "school", "context": {"university": 1.0}}
+{"term": "schools", "context": {}}
+{"term": "science", "context": {"agent": 0.02306077, "computer": 0.37875413, "field": 0.49655146, "national": 0.55939449, "technology": 0.3969476, "university": 0.37277416}}
+{"term": "sciences", "context": {}}
+{"term": "scientific", "context": {}}
+{"term": "scientist", "context": {}}
+{"term": "scientists", "context": {}}
+{"term": "search", "context": {"algorithm": 0.92314148, "based": 0.38446041}}
+{"term": "searching", "context": {}}
+{"term": "second", "context": {}}
+{"term": "section", "context": {}}
+{"term": "security", "context": {}}
+{"term": "see", "context": {"below": 1.0}}
+{"term": "see below", "context": {}}
+{"term": "seek", "context": {}}
+{"term": "seen", "context": {}}
+{"term": "select", "context": {}}
+{"term": "selected", "context": {}}
+{"term": "selecting", "context": {}}
+{"term": "selection", "context": {}}
+{"term": "self", "context": {"agent": 0.00513698, "algorithms": 0.32785522, "behavior": 0.16237856, "collective": 0.28397604, "complex": 0.1946671, "driving": 0.41285672, "organized": 0.41285672, "particles": 0.29524116, "propelled": 0.36220246, "propelled particles": 0.41285672, "system": 0.09753563, "systems": 0.09141617}}
+{"term": "self driving", "context": {}}
+{"term": "self organized", "context": {}}
+{"term": "self propelled", "context": {"particles": 1.0}}
+{"term": "self propelled particles", "context": {}}
+{"term": "semantic", "context": {}}
+{"term": "semantics", "context": {}}
+{"term": "send", "context": {}}
+{"term": "sending", "context": {}}
+{"term": "sends", "context": {}}
+{"term": "sense", "context": {}}
+{"term": "sensing", "context": {}}
+{"term": "sensitive", "context": {}}
+{"term": "sensor", "context": {}}
+{"term": "sensors", "context": {}}
+{"term": "sent", "context": {}}
+{"term": "separate", "context": {}}
+{"term": "separation", "context": {}}
+{"term": "september", "context": {}}
+{"term": "sequence", "context": {}}
+{"term": "sequences", "context": {}}
+{"term": "series", "context": {}}
+{"term": "serve", "context": {}}
+{"term": "server", "context": {}}
+{"term": "servers", "context": {}}
+{"term": "serves", "context": {}}
+{"term": "service", "context": {}}
+{"term": "services", "context": {"agents": 1.0}}
+{"term": "set", "context": {"agent": 0.27561024, "agents": 0.35237154, "each": 0.89435636}}
+{"term": "sets", "context": {}}
+{"term": "setting", "context": {}}
+{"term": "settings", "context": {}}
+{"term": "seven", "context": {}}
+{"term": "several", "context": {"agent": 0.11744531, "agents": 0.08190139, "including": 0.4846785, "models": 0.29613865, "one": 0.33021514, "platforms": 0.71523023, "systems": 0.1905022}}
+{"term": "shape", "context": {}}
+{"term": "shapes", "context": {}}
+{"term": "share", "context": {}}
+{"term": "shared", "context": {}}
+{"term": "sharing", "context": {}}
+{"term": "short", "context": {}}
+{"term": "show", "context": {}}
+{"term": "showed", "context": {}}
+{"term": "showing", "context": {}}
+{"term": "shown", "context": {}}
+{"term": "shows", "context": {}}
+{"term": "signal", "context": {}}
+{"term": "significant", "context": {}}
+{"term": "significantly", "context": {}}
+{"term": "similar", "context": {"very": 1.0}}
+{"term": "similarity", "context": {}}
+{"term": "similarly", "context": {}}
+{"term": "simon", "context": {}}
+{"term": "simple", "context": {"complex": 0.53619474, "model": 0.35589369, "rules": 0.64642176, "using": 0.40984605}}
+{"term": "simply", "context": {}}
+{"term": "simulate", "context": {"used": 1.0}}
+{"term": "simulated", "context": {"agents": 1.0}}
+{"term": "simulates", "context": {}}
+{"term": "simulating", "context": {"agent": 0.38815064, "modeling": 0.92159594}}
+{"term": "simulation", "context": {"agent based": 0.18256086, "agent based modeling": 0.27996979, "agent based social": 0.40447119, "artificial": 0.10268, "based": 0.08112802, "based modeling": 0.23499578, "based social": 0.34222049, "computer": 0.15708662, "crowd": 0.40447119, "developed": 0.10914385, "development": 0.08777308, "environment": 0.18130477, "model": 0.03357722, "modeling": 0.15864218, "models": 0.04105515, "multi": 0.07622211, "multi agent": 0.1241874, "other": 0.05283834, "results": 0.34222049, "social": 0.21139828, "software": 0.0608428, "system": 0.01696269, "systems": 0.00944228, "traffic": 0.25992954, "used": 0.0411075, "using": 0.08559843}}
+{"term": "simulation environment", "context": {}}
+{"term": "simulations", "context": {"agent": 0.52500645, "based": 0.85109825}}
+{"term": "simulator", "context": {}}
+{"term": "simultaneously", "context": {}}
+{"term": "since", "context": {"agents": 0.33682497, "more": 0.75123248, "used": 0.5676255}}
+{"term": "single", "context": {"agent": 1.0}}
+{"term": "site", "context": {}}
+{"term": "sites", "context": {}}
+{"term": "situation", "context": {}}
+{"term": "situations", "context": {}}
+{"term": "six", "context": {}}
+{"term": "size", "context": {}}
+{"term": "skills", "context": {}}
+{"term": "small", "context": {}}
+{"term": "smaller", "context": {}}
+{"term": "smart", "context": {}}
+{"term": "social", "context": {"agent": 0.01444638, "agent based": 0.28172526, "agents": 0.04266176, "based": 0.09946039, "behavior": 0.23793034, "dynamics": 0.39920389, "first": 0.41871444, "including": 0.30330858, "model": 0.13288338, "modeling": 0.28426089, "models": 0.18272606, "networks": 0.45866962, "simulation": 0.27951594, "systems": 0.07112865}}
+{"term": "social networks", "context": {}}
+{"term": "social simulation", "context": {"agent": 0.27162825, "agent based": 0.82556075, "based": 0.4946388}}
+{"term": "social systems", "context": {}}
+{"term": "societies", "context": {}}
+{"term": "society", "context": {}}
+{"term": "software", "context": {"agent based": 0.09557986, "agent oriented": 0.25080843, "agent systems": 0.11683713, "autonomous": 0.10797385, "based": 0.01604741, "bdi": 0.09751546, "belief": 0.10257214, "belief desire": 0.14244861, "belief desire intention": 0.18785442, "comparison": 0.25080843, "computer": 0.13657968, "desire": 0.12111895, "desire intention": 0.15489683, "developed": 0.10017212, "development": 0.06688828, "engineering": 0.21869785, "first": 0.16926831, "free": 0.18290315, "implemented": 0.20878563, "implementing": 0.25080843, "intelligence": 0.03460535, "intelligent": 0.11873535, "intention": 0.12564558, "model": 0.01909773, "modeling": 0.04237751, "multi": 0.02459192, "multi agent": 0.07443631, "multi agent systems": 0.14689059, "open": 0.13750132, "open source": 0.19959916, "oriented": 0.13169389, "platform": 0.11580189, "program": 0.2241617, "project": 0.30570182, "released": 0.20648998, "research": 0.05948153, "simulation": 0.05365189, "software agents": 0.188367, "source": 0.1547438, "system": 0.01054174, "user": 0.15389224, "using": 0.03672398, "virtual": 0.21869785}}
+{"term": "software agent", "context": {"agent": 1.0}}
+{"term": "software agents", "context": {"agent": 0.24579432, "intelligent": 0.75733113, "software": 0.48182926, "systems": 0.3658897}}
+{"term": "software development", "context": {}}
+{"term": "software engineering", "context": {"agent": 1.0}}
+{"term": "software model", "context": {"bdi": 0.31850987, "belief": 0.34001077, "belief desire": 0.38967207, "belief desire intention": 0.44621947, "desire": 0.36310856, "desire intention": 0.40517481, "intention": 0.36874593}}
+{"term": "solely", "context": {}}
+{"term": "solution", "context": {"find": 0.70710678, "optimal": 0.70710678}}
+{"term": "solutions", "context": {"problem": 1.0}}
+{"term": "solve", "context": {"agent": 0.14344847, "problem": 0.64965997, "problems": 0.74656845}}
+{"term": "solved", "context": {}}
+{"term": "solving", "context": {"agent": 0.05823337, "distributed": 0.3226126, "distributed problem": 0.66122604, "problem": 0.49468098, "problems": 0.44575726, "systems": 0.10909306}}
+{"term": "some", "context": {"agent": 0.21424793, "each": 0.71155953, "other": 0.6691643}}
+{"term": "sometimes", "context": {}}
+{"term": "sophisticated", "context": {}}
+{"term": "source", "context": {"agent": 0.0247726, "code": 0.47163673, "free": 0.39661104, "open": 0.42485424, "platform": 0.29802762, "released": 0.40798222, "software": 0.19235076, "under": 0.38324262}}
+{"term": "source software", "context": {"open": 1.0}}
+{"term": "sources", "context": {}}
+{"term": "space", "context": {}}
+{"term": "spaces", "context": {}}
+{"term": "spatial", "context": {}}
+{"term": "special", "context": {"case": 1.0}}
+{"term": "special case", "context": {}}
+{"term": "specialized", "context": {}}
+{"term": "species", "context": {}}
+{"term": "specific", "context": {"agent": 0.17300955, "agents": 0.21872676, "domain": 0.96032614}}
+{"term": "specifically", "context": {}}
+{"term": "specification", "context": {}}
+{"term": "specifications", "context": {}}
+{"term": "specified", "context": {"agents": 1.0}}
+{"term": "specifies", "context": {}}
+{"term": "specify", "context": {}}
+{"term": "specifying", "context": {}}
+{"term": "speech", "context": {}}
+{"term": "speed", "context": {}}
+{"term": "spread", "context": {}}
+{"term": "springer", "context": {}}
+{"term": "sri", "context": {"international": 1.0}}
+{"term": "sri international", "context": {}}
+{"term": "stack", "context": {}}
+{"term": "stage", "context": {}}
+{"term": "standard", "context": {"agent": 0.4579873, "language": 0.88895874}}
+{"term": "standardized", "context": {}}
+{"term": "standards", "context": {}}
+{"term": "stanford", "context": {"university": 1.0}}
+{"term": "start", "context": {}}
+{"term": "started", "context": {}}
+{"term": "starting", "context": {}}
+{"term": "state", "context": {"agent": 0.24799067, "agents": 0.24412897, "current": 0.93749756}}
+{"term": "stated", "context": {}}
+{"term": "states", "context": {"united": 1.0}}
+{"term": "statistical", "context": {}}
+{"term": "status", "context": {}}
+{"term": "step", "context": {"each": 1.0}}
+{"term": "steps", "context": {}}
+{"term": "still", "context": {}}
+{"term": "stochastic", "context": {}}
+{"term": "stock", "context": {}}
+{"term": "stop", "context": {}}
+{"term": "store", "context": {}}
+{"term": "stored", "context": {}}
+{"term": "strategic", "context": {}}
+{"term": "strategies", "context": {}}
+{"term": "strategy", "context": {}}
+{"term": "stream", "context": {}}
+{"term": "strong", "context": {}}
+{"term": "structure", "context": {"agent": 1.0}}
+{"term": "structured", "context": {}}
+{"term": "structures", "context": {"agents": 0.43577809, "data": 0.90005414}}
+{"term": "studied", "context": {}}
+{"term": "studies", "context": {}}
+{"term": "study", "context": {"agent": 0.30324516, "one": 0.76805749, "systems": 0.5640302}}
+{"term": "studying", "context": {}}
+{"term": "style", "context": {}}
+{"term": "sub", "context": {}}
+{"term": "subject", "context": {}}
+{"term": "subsequent", "context": {}}
+{"term": "subset", "context": {}}
+{"term": "substrate", "context": {}}
+{"term": "success", "context": {}}
+{"term": "successful", "context": {}}
+{"term": "successfully", "context": {}}
+{"term": "sufficient", "context": {}}
+{"term": "sugarscape", "context": {}}
+{"term": "suggest", "context": {}}
+{"term": "suggested", "context": {}}
+{"term": "suitable", "context": {}}
+{"term": "suite", "context": {}}
+{"term": "sum", "context": {}}
+{"term": "supply", "context": {"chain": 1.0}}
+{"term": "supply chain", "context": {}}
+{"term": "support", "context": {"agents": 0.26748726, "information": 0.81740835, "systems": 0.51019031}}
+{"term": "supported", "context": {}}
+{"term": "supporting", "context": {}}
+{"term": "supports", "context": {"based": 1.0}}
+{"term": "surface", "context": {}}
+{"term": "surveillance", "context": {}}
+{"term": "swarm", "context": {"artificial": 0.23378922, "based": 0.10449825, "behavior": 0.21019105, "collective": 0.35034597, "developed": 0.24059768, "development": 0.18359353, "intelligence": 0.2679399, "research": 0.24031572, "robotics": 0.49262676, "robots": 0.53442269, "used": 0.13444009}}
+{"term": "swarm intelligence", "context": {}}
+{"term": "swarm robotics", "context": {}}
+{"term": "swarming", "context": {}}
+{"term": "swarms", "context": {}}
+{"term": "switch", "context": {}}
+{"term": "switches", "context": {}}
+{"term": "symbolic", "context": {}}
+{"term": "synchronization", "context": {}}
+{"term": "synthesis", "context": {}}
+{"term": "synthetic", "context": {}}
+{"term": "system", "context": {"agent reasoning": 0.22618047, "allows": 0.16747562, "any": 0.2183032, "approach": 0.14389416, "architecture": 0.17092328, "behavior": 0.0880643, "between": 0.07474246, "called": 0.2191444, "complex": 0.08558797, "developed": 0.11990807, "development": 0.05161064, "distributed": 0.07922775, "distributed multi": 0.18765612, "distributed multi agent": 0.25146886, "dynamics": 0.19818712, "framework": 0.1099929, "human": 0.11117283, "individual": 0.12122996, "intelligence": 0.06068094, "intelligent": 0.12089762, "interacting": 0.20656527, "interactions": 0.16975897, "into": 0.0901436, "level": 0.17009006, "management": 0.21015368, "modeling": 0.07178419, "multi": 0.10532433, "multi agent": 0.1522723, "multi agent reasoning": 0.28711085, "multiple": 0.15328353, "network": 0.16899125, "one": 0.04338933, "other": 0.03950838, "platform": 0.1076795, "procedural": 0.20911339, "procedural reasoning": 0.26182246, "prs": 0.19053848, "reasoning": 0.14075008, "self": 0.11732247, "simulation": 0.01660292, "software": 0.01170108, "time": 0.08790136, "used": 0.01767276, "using": 0.06122004}}
+{"term": "system dynamics", "context": {}}
+{"term": "system prs", "context": {"procedural": 0.57417089, "procedural reasoning": 0.65647271, "reasoning": 0.48925594}}
+{"term": "systems", "context": {"adaptive": 0.21370151, "agent based": 0.01806256, "agent systems": 0.03682241, "among": 0.10408874, "analysis": 0.14994945, "applications": 0.08826099, "areas": 0.16864825, "artificial": 0.07088603, "artificial intelligence": 0.13312393, "automated": 0.17430382, "autonomous": 0.08645178, "behavior": 0.01278955, "between": 0.04982341, "biological": 0.18498321, "complex": 0.07654161, "computer": 0.0433389, "conference": 0.1159393, "control": 0.1159393, "data": 0.00130935, "design": 0.12359498, "developing": 0.12692895, "development": 0.0176974, "different": 0.03525321, "distributed": 0.0381181, "dynamic": 0.21370151, "dynamics": 0.10289608, "engineering": 0.10726001, "environment": 0.02163788, "exhibit": 0.21370151, "human": 0.0385558, "include": 0.07333909, "individual": 0.04599226, "information": 0.0252337, "intelligence": 0.05075865, "intelligent": 0.06025043, "international": 0.10408874, "international conference": 0.21370151, "isbn": 0.15679769, "journal": 0.21370151, "knowledge": 0.07693674, "large": 0.0700885, "like": 0.1366382, "many": 0.04916353, "modeling": 0.00943096, "models": 0.00193135, "more": 0.02134836, "most": 0.14677818, "multi": 0.04990637, "multi agent": 0.07725458, "multi agent systems": 0.06148853, "multiagent": 0.21370151, "natural": 0.12636127, "new": 0.05984292, "non": 0.21370151, "often": 0.13877951, "oriented": 0.05903548, "process": 0.07693674, "processes": 0.17430382, "programming": 0.01952845, "provides": 0.07234673, "real": 0.06910515, "recent": 0.16245326, "research": 0.04982341, "robot": 0.1112946, "scale": 0.15097306, "self": 0.08130801, "several": 0.0887873, "simulation": 0.00683375, "social": 0.03893333, "software agents": 0.1174, "solving": 0.0640378, "study": 0.15231328, "support": 0.16180001, "there": 0.08018732, "using": 0.01612352, "vehicle": 0.16864825, "within": 0.087221, "work": 0.073841, "workshop": 0.1341584}}
+{"term": "table", "context": {}}
+{"term": "take", "context": {}}
+{"term": "takes", "context": {}}
+{"term": "taking", "context": {}}
+{"term": "target", "context": {}}
+{"term": "targeted", "context": {}}
+{"term": "targets", "context": {}}
+{"term": "task", "context": {}}
+{"term": "tasks", "context": {"agents": 0.09945097, "autonomous": 0.328798, "based": 0.11151082, "complex": 0.37498242, "other": 0.21399023, "perform": 0.50433591, "repetitive": 0.62938356, "used": 0.18078915}}
+{"term": "team", "context": {"developed": 1.0}}
+{"term": "teams", "context": {}}
+{"term": "technical", "context": {}}
+{"term": "technique", "context": {}}
+{"term": "techniques", "context": {}}
+{"term": "technologies", "context": {"new": 1.0}}
+{"term": "technology", "context": {"agent": 0.06662143, "institute": 0.57283512, "research": 0.39654853, "science": 0.51468163, "use": 0.41840173, "used": 0.26497845}}
+{"term": "telecom", "context": {}}
+{"term": "telecommunications", "context": {}}
+{"term": "temporal", "context": {}}
+{"term": "tend", "context": {}}
+{"term": "term", "context": {"long": 0.9191663, "used": 0.39386966}}
+{"term": "terms", "context": {}}
+{"term": "test", "context": {"agent": 0.41523188, "used": 0.90971561}}
+{"term": "tested", "context": {}}
+{"term": "testing", "context": {}}
+{"term": "tests", "context": {}}
+{"term": "text", "context": {}}
+{"term": "theater", "context": {}}
+{"term": "themselves", "context": {}}
+{"term": "theoretical", "context": {}}
+{"term": "theories", "context": {}}
+{"term": "theory", "context": {}}
+{"term": "there", "context": {"agents": 0.08135158, "applications": 0.47261518, "many": 0.45118462, "more": 0.37328295, "one": 0.33191692, "systems": 0.15748423, "two": 0.5404988}}
+{"term": "thereby", "context": {}}
+{"term": "therefore", "context": {}}
+{"term": "things", "context": {}}
+{"term": "thinking", "context": {}}
+{"term": "third", "context": {}}
+{"term": "though", "context": {"even": 1.0}}
+{"term": "thought", "context": {}}
+{"term": "thousands", "context": {}}
+{"term": "threat", "context": {}}
+{"term": "three", "context": {"agents": 1.0}}
+{"term": "threshold", "context": {}}
+{"term": "through", "context": {"agents": 0.1489685, "data": 0.29202021, "environment": 0.39799527, "learning": 0.45228671, "models": 0.25020145, "more": 0.35183841, "other": 0.2432807, "research": 0.37712534, "time": 0.37652228}}
+{"term": "throughout", "context": {}}
+{"term": "thus", "context": {"used": 1.0}}
+{"term": "tim", "context": {}}
+{"term": "time", "context": {"any": 0.28583309, "complex": 0.16906541, "discrete": 0.42238614, "each": 0.182558, "more": 0.14275026, "one": 0.14965797, "other": 0.11459593, "over": 0.36666156, "real": 0.29244775, "run": 0.37665489, "same": 0.36357595, "system": 0.08484268, "through": 0.23596222, "work": 0.25528859}}
+{"term": "times", "context": {}}
+{"term": "today", "context": {}}
+{"term": "together", "context": {"agents": 0.36410886, "work": 0.9313564}}
+{"term": "too", "context": {}}
+{"term": "tool", "context": {}}
+{"term": "toolkit", "context": {}}
+{"term": "tools", "context": {"agent": 0.14785546, "analysis": 0.81375738, "based": 0.27200466, "development": 0.49188531}}
+{"term": "top", "context": {}}
+{"term": "topic", "context": {}}
+{"term": "topics", "context": {}}
+{"term": "total", "context": {}}
+{"term": "toward", "context": {}}
+{"term": "towards", "context": {}}
+{"term": "trade", "context": {}}
+{"term": "trading", "context": {}}
+{"term": "traditional", "context": {"methods": 1.0}}
+{"term": "traffic", "context": {"agents": 0.10574446, "management": 0.49805795, "simulation": 0.28286479, "vehicle": 0.58362029, "vehicles": 0.56580143}}
+{"term": "trained", "context": {}}
+{"term": "training", "context": {"data": 1.0}}
+{"term": "transactions", "context": {}}
+{"term": "transfer", "context": {}}
+{"term": "transition", "context": {}}
+{"term": "translated", "context": {}}
+{"term": "transmission", "context": {}}
+{"term": "transport", "context": {}}
+{"term": "transportation", "context": {}}
+{"term": "tree", "context": {}}
+{"term": "trend", "context": {}}
+{"term": "trends", "context": {}}
+{"term": "turn", "context": {}}
+{"term": "two", "context": {"agent": 0.00364715, "agents": 0.09665879, "between": 0.28717612, "different": 0.30833749, "dimensional": 0.60126016, "first": 0.44564108, "one": 0.26463368, "there": 0.4277393}}
+{"term": "two different", "context": {}}
+{"term": "two dimensional", "context": {}}
+{"term": "type", "context": {"agent": 1.0}}
+{"term": "types", "context": {"different": 1.0}}
+{"term": "typical", "context": {}}
+{"term": "typically", "context": {"agents": 1.0}}
+{"term": "under", "context": {"license": 0.57234692, "open": 0.34777486, "open source": 0.42196994, "released": 0.48755707, "source": 0.36837634}}
+{"term": "underlying", "context": {}}
+{"term": "understand", "context": {}}
+{"term": "understanding", "context": {"agent": 1.0}}
+{"term": "understood", "context": {}}
+{"term": "undesirable", "context": {}}
+{"term": "unified", "context": {}}
+{"term": "unique", "context": {}}
+{"term": "unit", "context": {}}
+{"term": "united", "context": {"states": 1.0}}
+{"term": "united states", "context": {}}
+{"term": "units", "context": {}}
+{"term": "university", "context": {"computer": 0.27900757, "developed": 0.23934925, "intelligence": 0.1985155, "press": 0.39325167, "research": 0.26661644, "school": 0.49331091, "science": 0.33617823, "stanford": 0.49331091}}
+{"term": "university press", "context": {}}
+{"term": "unlike", "context": {}}
+{"term": "unmanned", "context": {"aerial": 0.73331314, "vehicles": 0.67989105}}
+{"term": "unmanned aerial", "context": {}}
+{"term": "until", "context": {}}
+{"term": "update", "context": {}}
+{"term": "updated", "context": {}}
+{"term": "updates", "context": {}}
+{"term": "upon", "context": {}}
+{"term": "urban", "context": {}}
+{"term": "usa", "context": {}}
+{"term": "usage", "context": {}}
+{"term": "use", "context": {"agent": 0.00261676, "agents": 0.05223213, "approach": 0.34285287, "based": 0.15228039, "data": 0.2207263, "different": 0.27751091, "including": 0.30071353, "information": 0.31007794, "language": 0.18863194, "large": 0.28909257, "make": 0.4740842, "models": 0.14766876, "technology": 0.4029226, "used": 0.12709505}}
+{"term": "used", "context": {"agent based": 0.08818893, "agent based modeling": 0.18220457, "agent based models": 0.27717839, "approach": 0.13056431, "based": 0.01803072, "based modeling": 0.14789689, "based models": 0.20998263, "behavior": 0.08984924, "computer": 0.07790445, "control": 0.16164466, "create": 0.17886199, "different": 0.11352632, "including": 0.11562324, "individual": 0.11290067, "language": 0.02474251, "learning": 0.09165222, "machine": 0.11290067, "many": 0.11290067, "model": 0.06144384, "modeling": 0.07243448, "models": 0.04022125, "multi": 0.01870981, "multiple": 0.11290067, "network": 0.12514268, "new": 0.10251811, "number": 0.22969148, "often": 0.19820932, "one": 0.0291831, "problems": 0.11166623, "process": 0.16522553, "research": 0.06417932, "simulate": 0.27717839, "simulation": 0.03135818, "since": 0.19749194, "swarm": 0.09736462, "system": 0.0137735, "tasks": 0.11674331, "technology": 0.1544265, "term": 0.21720079, "test": 0.23565255, "thus": 0.27717839, "use": 0.07691513, "using": 0.03393159, "variety": 0.19749194, "widely": 0.27717839}}
+{"term": "useful", "context": {}}
+{"term": "user", "context": {"agent": 0.07586358, "based": 0.20164164, "including": 0.44536472, "interface": 0.77302562, "software": 0.23629148, "using": 0.31911341}}
+{"term": "user interface", "context": {}}
+{"term": "users", "context": {"agents": 0.20666691, "allows": 0.77299154, "different": 0.5998107}}
+{"term": "uses", "context": {"agent": 0.21723181, "algorithm": 0.87200732, "model": 0.43864972}}
+{"term": "using", "context": {"actions": 0.24085298, "another": 0.31746094, "artificial": 0.16615925, "based": 0.014233, "behavior": 0.12196138, "built": 0.42139092, "data": 0.15236371, "development": 0.09117188, "framework": 0.18078174, "intelligence": 0.15393937, "language": 0.12530051, "learning": 0.18078174, "model": 0.10099333, "modeling": 0.13318341, "models": 0.15004195, "new": 0.25496094, "one": 0.11777593, "programming": 0.15019521, "rules": 0.27911169, "simple": 0.33018241, "simulation": 0.10437219, "software": 0.05078002, "system": 0.07626459, "systems": 0.02716418, "used": 0.05423673, "user": 0.28738022, "world": 0.20074703}}
+{"term": "usually", "context": {}}
+{"term": "utility", "context": {}}
+{"term": "utilization", "context": {}}
+{"term": "utilized", "context": {}}
+{"term": "validated", "context": {}}
+{"term": "validation", "context": {}}
+{"term": "valuable", "context": {}}
+{"term": "value", "context": {}}
+{"term": "values", "context": {}}
+{"term": "variable", "context": {}}
+{"term": "variables", "context": {}}
+{"term": "variants", "context": {}}
+{"term": "variations", "context": {}}
+{"term": "variety", "context": {"applications": 0.57281569, "used": 0.35949302, "wide": 0.73664575}}
+{"term": "various", "context": {}}
+{"term": "vary", "context": {}}
+{"term": "varying", "context": {}}
+{"term": "vector", "context": {}}
+{"term": "vehicle", "context": {"systems": 0.3985103, "traffic": 0.91716386}}
+{"term": "vehicles", "context": {"traffic": 0.64496105, "unmanned": 0.76421544}}
+{"term": "velocity", "context": {}}
+{"term": "verification", "context": {}}
+{"term": "verified", "context": {}}
+{"term": "version", "context": {"model": 1.0}}
+{"term": "versions", "context": {}}
+{"term": "very", "context": {"different": 0.51036041, "similar": 0.85996061}}
+{"term": "very different", "context": {}}
+{"term": "via", "context": {}}
+{"term": "video", "context": {}}
+{"term": "view", "context": {}}
+{"term": "viewed", "context": {}}
+{"term": "virtual", "context": {"agent": 0.22258061, "machine": 0.84405899, "software": 0.48787528}}
+{"term": "virtual machine", "context": {}}
+{"term": "vision", "context": {}}
+{"term": "visual", "context": {}}
+{"term": "visualization", "context": {}}
+{"term": "vocabulary", "context": {}}
+{"term": "vol", "context": {}}
+{"term": "volume", "context": {}}
+{"term": "wait", "context": {}}
+{"term": "water", "context": {}}
+{"term": "way", "context": {}}
+{"term": "wayback", "context": {"archived": 0.73950002, "machine": 0.67315654}}
+{"term": "wayback machine", "context": {"archived": 1.0}}
+{"term": "ways", "context": {}}
+{"term": "weak", "context": {}}
+{"term": "web", "context": {"based": 1.0}}
+{"term": "website", "context": {"official": 1.0}}
+{"term": "weight", "context": {}}
+{"term": "well", "context": {"agent": 0.16602526, "agents": 0.28973608, "known": 0.94259674}}
+{"term": "well known", "context": {}}
+{"term": "whereas", "context": {}}
+{"term": "whether", "context": {"agent": 1.0}}
+{"term": "while", "context": {"agents": 0.19160884, "data": 0.37854923, "other": 0.33393903, "others": 0.84170735}}
+{"term": "whole", "context": {}}
+{"term": "whose", "context": {}}
+{"term": "why", "context": {}}
+{"term": "wide", "context": {"agent": 0.10653233, "range": 0.75476524, "variety": 0.64728687}}
+{"term": "wide range", "context": {}}
+{"term": "wide variety", "context": {}}
+{"term": "widely", "context": {"used": 1.0}}
+{"term": "widely used", "context": {}}
+{"term": "widespread", "context": {}}
+{"term": "wiley", "context": {}}
+{"term": "william", "context": {}}
+{"term": "windows", "context": {}}
+{"term": "wireless", "context": {}}
+{"term": "within", "context": {"agent": 0.1581221, "agents": 0.19970623, "individual": 0.68922441, "model": 0.44530456, "models": 0.44103367, "systems": 0.25937943}}
+{"term": "without", "context": {"agent": 0.45394136, "model": 0.89103156}}
+{"term": "wooldridge", "context": {}}
+{"term": "word", "context": {}}
+{"term": "words", "context": {}}
+{"term": "work", "context": {"agent": 0.06376729, "agents": 0.11852474, "based": 0.16709873, "recent": 0.6475635, "systems": 0.13336282, "time": 0.35321753, "together": 0.62616043}}
+{"term": "work together", "context": {}}
+{"term": "worked", "context": {}}
+{"term": "working", "context": {}}
+{"term": "works", "context": {}}
+{"term": "workshop", "context": {"agent": 0.24228933, "international": 0.89281306, "systems": 0.37971137}}
+{"term": "world", "context": {"about": 0.42005239, "agent": 0.07140485, "agents": 0.03768862, "around": 0.65590524, "based": 0.10218296, "data": 0.23694578, "model": 0.18741557, "models": 0.17906246, "other": 0.17303871, "real": 0.42005239, "using": 0.21602363}}
+{"term": "world data", "context": {}}
+{"term": "write", "context": {}}
+{"term": "writing", "context": {}}
+{"term": "written", "context": {"java": 1.0}}
+{"term": "year", "context": {}}
+{"term": "years", "context": {}}
+{"term": "yet", "context": {}}
+{"term": "yield", "context": {}}
+{"term": "york", "context": {}}
+{"term": "zero", "context": {}}
