@@ -1,0 +1,288 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	lightspeed	6	0.21428571	4.21762859
+adams	john	6	0.21428571	4.07879215
+adams	john joseph	6	0.21428571	5.17740444
+adams	joseph	6	0.21428571	4.48425726
+aetherian	revolution	5	0.17857143	5.07204392
+aetherian	series	5	0.17857143	2.99260238
+aetherian revolution	series	5	0.17857143	3.68574956
+amazon	kindle	5	0.17857143	6.45833828
+artist	showcase	5	0.17857143	6.45833828
+audible	buy	5	0.17857143	3.66105695
+audiobook	buy	5	0.17857143	1.71514680
+audiobook	lightspeed	5	0.17857143	2.27171845
+audiobook	lightspeed year	5	0.17857143	3.12613377
+audiobook	lightspeed year one	5	0.17857143	3.81928095
+audiobook	one	5	0.17857143	2.90299022
+audiobook	year	5	0.17857143	2.56651799
+audiobook	year one	5	0.17857143	3.41381585
+author	spotlight	5	0.17857143	5.66988092
+author	spotlights	6	0.21428571	5.66988092
+award	fantasy	5	0.17857143	0.79648953
+award	hugo	5	0.17857143	3.31418600
+award	memorial	5	0.17857143	1.92789164
+award	million	5	0.17857143	2.21557372
+award	million writers	5	0.17857143	3.31418600
+award	nebula	5	0.17857143	3.31418600
+award	nominees	6	0.21428571	3.31418600
+award	parsec	5	0.17857143	3.31418600
+award	press	5	0.17857143	1.92789164
+award	small	5	0.17857143	1.92789164
+award	small press	5	0.17857143	2.62103882
+award	stoker	5	0.17857143	3.31418600
+award	sturgeon	5	0.17857143	1.92789164
+award	sturgeon memorial	5	0.17857143	2.62103882
+award	theodore	5	0.17857143	1.52242654
+award	theodore sturgeon	5	0.17857143	2.21557372
+award	theodore sturgeon memorial	5	0.17857143	3.31418600
+award	world	5	0.17857143	2.21557372
+award	world fantasy	5	0.17857143	3.31418600
+award	writers	5	0.17857143	2.62103882
+award	wsfa	5	0.17857143	1.52242654
+award	wsfa small	5	0.17857143	2.21557372
+award	wsfa small press	5	0.17857143	3.31418600
+back	issues	6	0.21428571	5.58286955
+background	listen	5	0.17857143	1.93654971
+background	news	5	0.17857143	2.83133423
+background	news report	5	0.17857143	3.18497427
+background	report	5	0.17857143	3.12613377
+bar	listen	5	0.17857143	2.62969689
+bar	part	5	0.17857143	3.34927732
+best	reprints	5	0.17857143	4.66657881
+best	year	5	0.17857143	3.41381585
+best	year reprints	5	0.17857143	5.35972599
+book	reviews	6	0.21428571	5.58286955
+bundles	buy	5	0.17857143	3.66105695
+buy	downpour	5	0.17857143	3.66105695
+buy	ebooks	6	0.21428571	3.66105695
+buy	lightspeed	5	0.17857143	1.42034726
+buy	lightspeed year	5	0.17857143	2.27476259
+buy	lightspeed year one	5	0.17857143	2.96790977
+buy	one	5	0.17857143	2.05161904
+buy	one audiobook	5	0.17857143	2.27476259
+buy	paperbacks	5	0.17857143	3.66105695
+buy	subscribe	6	0.21428571	1.35847186
+buy	subscriptions	5	0.17857143	3.66105695
+buy	year	5	0.17857143	1.71514680
+buy	year one	5	0.17857143	2.56244466
+buy	year one audiobook	5	0.17857143	2.96790977
+chronicles	kaslo	5	0.17857143	5.07204392
+chronicles	series	5	0.17857143	2.99260238
+colo	destroy	6	0.21428571	2.38419643
+colo	destroy science	6	0.21428571	2.72066867
+colo	destroy science fiction	6	0.21428571	2.94381222
+colo	fiction	6	0.21428571	1.62205638
+colo	people	6	0.21428571	2.38419643
+colo	science	6	0.21428571	1.63322968
+colo	science fiction	6	0.21428571	2.04432860
+connected	stay	6	0.21428571	6.27601673
+content	exclusive	5	0.17857143	4.26111371
+content	exclusive paid	5	0.17857143	5.35972599
+content	paid	5	0.17857143	4.66657881
+cover	gallery	6	0.21428571	6.27601673
+despite	part	7	0.25000000	3.09796290
+despite	part despite	6	0.21428571	4.13595056
+despite	part part	5	0.17857143	3.65134813
+destroy	fiction	6	0.21428571	1.62205638
+destroy	people	6	0.21428571	2.38419643
+destroy	queers	6	0.21428571	2.53834711
+destroy	science	6	0.21428571	1.63322968
+destroy	science fiction	6	0.21428571	2.04432860
+destroy	women	6	0.21428571	2.53834711
+destroy science	fiction	6	0.21428571	1.95852861
+destroy science	people	6	0.21428571	2.72066867
+destroy science	queers	6	0.21428571	2.87481934
+destroy science	women	6	0.21428571	2.87481934
+destroy science fiction	people	6	0.21428571	2.94381222
+destroy science fiction	queers	6	0.21428571	3.09796290
+destroy science fiction	women	6	0.21428571	3.09796290
+direct	epub	6	0.21428571	2.74965620
+direct	epub mobi	6	0.21428571	3.44280338
+direct	epub mobi pdf	6	0.21428571	4.48425726
+direct	mobi	6	0.21428571	2.74965620
+direct	mobi pdf	6	0.21428571	3.38564497
+direct	pdf	6	0.21428571	2.69249779
+direct epub	mobi	6	0.21428571	3.44280338
+direct epub	mobi pdf	6	0.21428571	4.07879215
+direct epub	pdf	6	0.21428571	3.38564497
+direct epub mobi	pdf	6	0.21428571	4.48425726
+dungeonspace	series	5	0.17857143	3.68574956
+ebook	faq	6	0.21428571	3.79111008
+ebook	subscribe	6	0.21428571	2.58713727
+ebook	tips	6	0.21428571	4.19657518
+ebook	tips faq	6	0.21428571	4.88972237
+ebook tips	faq	6	0.21428571	5.17740444
+epub	kobo	5	0.17857143	4.54141567
+epub	mobi	6	0.21428571	2.80681462
+epub	mobi pdf	6	0.21428571	3.44280338
+epub	pdf	6	0.21428571	2.74965620
+epub	weightless	5	0.17857143	3.44280338
+epub mobi	pdf	6	0.21428571	3.44280338
+epub mobi	weightless	5	0.17857143	4.13595056
+excerpt	novel	5	0.17857143	6.45833828
+exclusive	paid	5	0.17857143	4.66657881
+exclusive	paid content	5	0.17857143	5.35972599
+fantasy	fiction	6	0.42857143	1.92573879
+fantasy	magazine	5	0.17857143	2.71686638
+fantasy	podcasts	6	0.21428571	3.94064181
+fantasy	science	6	0.42857143	1.93691209
+fantasy	science fiction	6	0.42857143	2.34801102
+fantasy	stories	5	0.17857143	1.93916181
+fantasy	world	5	0.17857143	2.84202952
+fantasy award	world	5	0.17857143	5.35972599
+faq	tips	6	0.21428571	4.48425726
+feature	interviews	6	0.21428571	6.27601673
+feed	podcast	6	0.21428571	4.07879215
+feed	podcast rss	6	0.21428571	5.17740444
+feed	rss	6	0.21428571	4.48425726
+fiction	people	6	0.21428571	1.62205638
+fiction	queers	6	0.21428571	1.77620706
+fiction	queers destroy	6	0.21428571	2.46935424
+fiction	queers destroy science	6	0.21428571	3.56796653
+fiction	science	7	0.46428571	1.64427951
+fiction	stories	5	0.17857143	1.56648653
+fiction	women	6	0.21428571	1.77620706
+fiction	women destroy	6	0.21428571	2.46935424
+fiction	women destroy science	6	0.21428571	3.56796653
+fiction fantasy	science	6	0.42857143	3.57913983
+fiction stories	science	5	0.17857143	3.57913983
+find	single	6	0.21428571	5.66988092
+find	single single	5	0.17857143	5.66988092
+google	play	5	0.17857143	3.28028445
+google	subscribe	5	0.17857143	2.58713727
+google	subscribe via	5	0.17857143	3.63695940
+google	via	5	0.17857143	3.07056392
+google play	subscribe	5	0.17857143	2.87481934
+google play	subscribe via	5	0.17857143	3.92464147
+google play	via	5	0.17857143	3.35824599
+gorlen	series	5	0.17857143	2.58713727
+gorlen	tales	5	0.17857143	3.97343163
+gorlen	vizenfirthe	5	0.17857143	4.26111371
+gorlen vizenfirthe	series	5	0.17857143	2.99260238
+gorlen vizenfirthe	tales	5	0.17857143	4.37889674
+illustrated	stories	5	0.17857143	4.45685828
+issue	purchase	5	0.17857143	6.45833828
+issues	special	6	0.21428571	5.58286955
+itunes	subscribe	6	0.21428571	2.87481934
+itunes	subscribe via	6	0.21428571	3.92464147
+itunes	via	6	0.21428571	3.35824599
+john	joseph	6	0.21428571	4.48425726
+john	joseph adams	6	0.21428571	5.17740444
+join	newsletter	5	0.17857143	6.45833828
+kaslo	series	5	0.17857143	2.99260238
+kaslo chronicles	series	5	0.17857143	3.68574956
+lightspeed	magazine	6	0.21428571	3.17617472
+lightspeed	one	5	0.17857143	2.60819068
+lightspeed	one audiobook	5	0.17857143	2.83133423
+lightspeed	year	5	0.17857143	2.27171845
+lightspeed	year one	5	0.17857143	3.11901631
+lightspeed	year one audiobook	5	0.17857143	3.52448141
+lightspeed year	one	5	0.17857143	3.46260601
+lightspeed year	one audiobook	5	0.17857143	3.68574956
+listen	news	8	0.28571429	1.55213801
+listen	news page	5	0.17857143	1.93654971
+listen	news report	7	0.25000000	1.77224666
+listen	news stories	6	0.21428571	3.32284407
+listen	page	5	0.17857143	1.93654971
+listen	part	8	0.28571429	1.37693392
+listen	phone	6	0.21428571	3.32284407
+listen	plg	5	0.17857143	2.62969689
+listen	plz	6	0.21428571	2.62969689
+listen	question	8	0.28571429	3.32284407
+listen	radio	5	0.17857143	3.32284407
+listen	report	8	0.28571429	1.84693755
+listen	stitcher	5	0.17857143	2.22423178
+listen	stories	6	0.21428571	1.50368562
+listen	via	5	0.17857143	1.32136407
+listen	via stitcher	5	0.17857143	3.32284407
+listen	wives	7	0.25000000	2.78384757
+listen via	stitcher	5	0.17857143	5.35972599
+lords	principality	5	0.17857143	3.28028445
+lords	series	5	0.17857143	2.29945520
+lords	series sun	5	0.17857143	4.37889674
+lords	sun	5	0.17857143	3.97343163
+magazine	nightmare	6	0.21428571	5.23456285
+media	reviews	6	0.21428571	5.58286955
+memorial	sturgeon	5	0.17857143	3.68574956
+memorial	theodore	5	0.17857143	3.28028445
+memorial	theodore sturgeon	5	0.17857143	3.97343163
+memorial award	sturgeon	5	0.17857143	3.97343163
+memorial award	theodore	5	0.17857143	3.56796653
+memorial award	theodore sturgeon	5	0.17857143	4.26111371
+million	writers	5	0.17857143	4.66657881
+million	writers award	5	0.17857143	5.35972599
+mobi	pdf	6	0.21428571	2.74965620
+mobi	weightless	5	0.17857143	3.44280338
+mobi	weightless epub	5	0.17857143	4.54141567
+news	news page	5	0.17857143	2.83133423
+news	news report	6	0.21428571	2.51288050
+news	page	5	0.17857143	2.83133423
+news	report	7	0.25000000	2.60819068
+news	stories	6	0.21428571	2.39847015
+news	united	5	0.17857143	4.21762859
+news page	news report	5	0.17857143	3.18497427
+news page	report	5	0.17857143	3.12613377
+news report	page	5	0.17857143	3.18497427
+news report	report	5	0.17857143	2.62535849
+one	year	5	0.17857143	2.90299022
+one audiobook	year	5	0.17857143	3.12613377
+page	report	5	0.17857143	3.12613377
+part	part despite	6	0.21428571	3.00097063
+part	part part	7	0.25000000	2.85284044
+part	part part part	7	0.25000000	3.42338530
+part	plg	5	0.17857143	3.34927732
+part	plz	6	0.21428571	3.34927732
+part	wives	5	0.17857143	3.16695577
+part despite	part part	5	0.17857143	3.70850655
+part part	part part part	6	0.21428571	4.15909209
+people	science	6	0.21428571	1.63322968
+people	science fiction	6	0.21428571	2.04432860
+play	subscribe	5	0.17857143	2.18167216
+play	subscribe via	5	0.17857143	3.23149429
+play	subscribe via google	5	0.17857143	4.66657881
+play	via	5	0.17857143	2.66509881
+play	via google	5	0.17857143	3.97343163
+podcast	rss	6	0.21428571	4.48425726
+podcast	rss feed	6	0.21428571	5.17740444
+press	small	5	0.17857143	3.68574956
+press	wsfa	5	0.17857143	3.28028445
+press	wsfa small	5	0.17857143	3.97343163
+press award	small	5	0.17857143	3.97343163
+press award	wsfa	5	0.17857143	3.56796653
+press award	wsfa small	5	0.17857143	4.26111371
+principality	series	5	0.17857143	1.89399009
+principality	series sun	5	0.17857143	3.97343163
+principality	series sun lords	5	0.17857143	4.66657881
+principality	sun	5	0.17857143	3.56796653
+principality	sun lords	5	0.17857143	3.97343163
+queers	science	6	0.21428571	1.78738036
+queers	science fiction	6	0.21428571	2.19847928
+queers destroy	science	6	0.21428571	2.48052754
+queers destroy	science fiction	6	0.21428571	2.89162646
+reprints	year	5	0.17857143	3.81928095
+revolution	series	5	0.17857143	2.99260238
+science	stories	5	0.17857143	1.57765983
+science	women	6	0.21428571	1.78738036
+science	women destroy	6	0.21428571	2.48052754
+science fiction	stories	5	0.17857143	1.98875875
+science fiction	women	6	0.21428571	2.19847928
+science fiction	women destroy	6	0.21428571	2.89162646
+series	sun	5	0.17857143	2.58713727
+series	sun lords	5	0.17857143	2.99260238
+series	tales	5	0.17857143	2.29945520
+series	twinmaker	5	0.17857143	3.68574956
+series	vizenfirthe	5	0.17857143	2.58713727
+small	wsfa	5	0.17857143	3.28028445
+small press	wsfa	5	0.17857143	3.97343163
+small press award	wsfa	5	0.17857143	4.66657881
+stitcher	via	5	0.17857143	3.35824599
+story	submit	6	0.21428571	6.27601673
+sturgeon	theodore	5	0.17857143	3.28028445
+sturgeon memorial	theodore	5	0.17857143	3.97343163
+sturgeon memorial award	theodore	5	0.17857143	4.66657881
+subscribe	support	5	0.17857143	3.97343163
+subscribe	via	6	0.21428571	2.15427319
+subscribe	via google	5	0.17857143	3.28028445
+subscribe	via google play	5	0.17857143	3.97343163
+subscribe	via itunes	6	0.21428571	3.97343163
+tales	vizenfirthe	5	0.17857143	3.97343163

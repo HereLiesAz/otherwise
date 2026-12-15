@@ -1,0 +1,573 @@
+{"term": "about", "context": {"all": 0.25718622, "chatted": 0.13303767, "claire": 0.15178699, "claire chatted": 0.19169631, "impactful": 0.22384623, "impactful stories": 0.25288956, "learn": 0.20574063, "learning": 0.21384238, "like": 0.19323766, "more": 0.3891732, "podcast claire": 0.21195529, "podcast claire chatted": 0.22384623, "robot": 0.06984217, "robots": 0.16880211, "stories": 0.22751778, "system": 0.15492578, "talk podcast claire": 0.23732707, "tell": 0.20131848, "tell impactful": 0.23732707, "tell impactful stories": 0.27129607, "university": 0.18575599}}
+{"term": "about robotics", "context": {}}
+{"term": "across", "context": {"balance": 0.42902651, "cube": 0.44569827, "desk": 0.46541678, "jump": 0.42902651, "walk": 0.46541678}}
+{"term": "adapt", "context": {}}
+{"term": "adults", "context": {"guide": 0.48013888, "quick": 0.48013888, "quick guide": 0.49686414, "robotics": 0.16008047, "teens": 0.51617204}}
+{"term": "aerial", "context": {}}
+{"term": "after", "context": {}}
+{"term": "against", "context": {}}
+{"term": "agricultural", "context": {"cornucopia": 0.57321459, "robotic": 0.50549464, "robotic cornucopia": 0.61211789, "robotics": 0.20300714}}
+{"term": "agricultural robotics", "context": {"cornucopia": 0.58499293, "robotic": 0.52027387, "robotic cornucopia": 0.6221723}}
+{"term": "agriculture", "context": {"enviro": 1.0}}
+{"term": "aihub", "context": {"lucy": 0.55414227, "lucy smith": 0.62117042, "smith": 0.55414227}}
+{"term": "alan", "context": {"robot": 1.0}}
+{"term": "all", "context": {"about": 0.4080205, "chatted": 0.37223827, "learning": 0.52963479, "robot": 0.23624015, "robotics": 0.20117922, "robots": 0.37636292, "university": 0.42013497}}
+{"term": "all about", "context": {"chatted": 0.42361211, "learning": 0.58033439, "robot": 0.25912009, "robotics": 0.18862264, "robots": 0.39864263, "university": 0.47130363}}
+{"term": "andra", "context": {"keay": 1.0}}
+{"term": "andra keay", "context": {}}
+{"term": "archives", "context": {}}
+{"term": "area", "context": {}}
+{"term": "areas", "context": {}}
+{"term": "around", "context": {}}
+{"term": "articles", "context": {"other": 0.49237746, "similar": 0.49237746, "similar topics": 0.52220044, "topics": 0.49237746}}
+{"term": "artificial", "context": {"association": 0.52631175, "intelligence": 0.63707874, "understanding": 0.56313997}}
+{"term": "artificial intelligence", "context": {"association": 0.68578157, "understanding": 0.72780741}}
+{"term": "arts", "context": {"entertainment": 0.64645341, "focus": 0.41454814, "robohub": 0.3432859, "robohub focus": 0.54074265}}
+{"term": "arts entertainment", "context": {}}
+{"term": "asia", "context": {}}
+{"term": "assembly", "context": {"brief": 0.45769942, "brief history": 0.48143274, "evolution": 0.37383987, "history": 0.45769942, "lines": 0.45769942}}
+{"term": "assembly lines", "context": {"brief": 0.51414112, "brief history": 0.53948688, "evolution": 0.42458419, "history": 0.51414112}}
+{"term": "assistant", "context": {}}
+{"term": "assistive", "context": {"robots": 1.0}}
+{"term": "assistive robots", "context": {}}
+{"term": "association", "context": {"artificial": 0.45839243, "artificial intelligence": 0.52341292, "intelligence": 0.45839243, "robots": 0.32053647, "understanding": 0.45060853}}
+{"term": "audience", "context": {"available": 0.24505489, "gen": 0.27356926, "gen now": 0.29847896, "gen now available": 0.31375801, "nao": 0.24505489, "nao next": 0.27356926, "nao next gen": 0.31375801, "next": 0.21150809, "next gen": 0.29847896, "next gen now": 0.33182929, "now": 0.26312618, "now available": 0.27356926, "wider": 0.23712125}}
+{"term": "audrow", "context": {"nash": 1.0}}
+{"term": "audrow nash", "context": {}}
+{"term": "automation", "context": {"industrial": 0.96174357, "robotics": 0.2739513}}
+{"term": "automotive", "context": {}}
+{"term": "autonomous", "context": {"car": 0.77277649, "evolution": 0.60073087, "robotics": 0.20478994}}
+{"term": "autonomous car", "context": {"evolution": 1.0}}
+{"term": "autonomy", "context": {}}
+{"term": "available", "context": {"audience": 0.25343952, "gen": 0.29113461, "gen now": 0.3168966, "nao": 0.26164462, "nao next": 0.29113461, "nao next gen": 0.33269843, "next": 0.22695, "next gen": 0.3168966, "next gen now": 0.35138803, "now": 0.28033421, "wider": 0.25343952, "wider audience": 0.26164462}}
+{"term": "award", "context": {}}
+{"term": "back", "context": {}}
+{"term": "bad", "context": {}}
+{"term": "bair", "context": {"blog": 1.0}}
+{"term": "bair blog", "context": {}}
+{"term": "balance", "context": {"across": 0.37430509, "cube": 0.35710163, "cubli": 0.42250544, "desk": 0.37430509, "jump": 0.34255632, "walk": 0.37430509, "walk across": 0.39536041}}
+{"term": "based", "context": {}}
+{"term": "because", "context": {}}
+{"term": "bee", "context": {}}
+{"term": "before", "context": {}}
+{"term": "best", "context": {}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {}}
+{"term": "beyond", "context": {}}
+{"term": "big", "context": {"deals": 0.37958672, "deals giants": 0.43569205, "deals giants investing": 0.48022536, "giants": 0.37958672, "giants investing": 0.40409516, "investing": 0.34263108, "robotics": 0.10341631}}
+{"term": "big deals", "context": {"giants": 0.56856574, "giants investing": 0.60015997, "investing": 0.52092563, "robotics": 0.21254999}}
+{"term": "big deals giants", "context": {"investing": 0.89375774, "robotics": 0.44855}}
+{"term": "blog", "context": {"bair": 1.0}}
+{"term": "board", "context": {}}
+{"term": "both", "context": {}}
+{"term": "brad", "context": {"com": 0.34420488, "robocars": 0.37807101, "robocars com": 0.4020994, "templeton": 0.37807101, "templeton robocars": 0.43596553, "templeton robocars com": 0.49386006}}
+{"term": "brad templeton", "context": {"com": 0.53573064, "robocars": 0.58085162, "robocars com": 0.61286547}}
+{"term": "brad templeton robocars", "context": {"com": 1.0}}
+{"term": "brain", "context": {"human": 1.0}}
+{"term": "brief", "context": {"assembly": 0.45769942, "assembly lines": 0.48143274, "evolution": 0.37383987, "history": 0.45769942, "lines": 0.45769942}}
+{"term": "brief history", "context": {"assembly": 0.51414112, "assembly lines": 0.53948688, "evolution": 0.42458419, "lines": 0.51414112}}
+{"term": "bristol", "context": {"university": 1.0}}
+{"term": "browse", "context": {"topic": 1.0}}
+{"term": "build", "context": {}}
+{"term": "building", "context": {}}
+{"term": "business", "context": {"finance": 1.0}}
+{"term": "business finance", "context": {}}
+{"term": "california", "context": {}}
+{"term": "campaign", "context": {"crowdfunding": 0.37965774, "crowdfunding page": 0.39794783, "increase": 0.33898237, "page": 0.36419368, "robohub crowdfunding": 0.39794783, "robohub crowdfunding page": 0.4203331, "visibility": 0.33898237}}
+{"term": "car", "context": {"autonomous": 0.77088471, "evolution": 0.6369747}}
+{"term": "cars", "context": {"driving": 0.51609813, "self": 0.47273452, "self driving": 0.55648201, "work": 0.44776396}}
+{"term": "cars work", "context": {"driving": 0.57726514, "self": 0.5313407, "self driving": 0.62003389}}
+{"term": "challenge", "context": {}}
+{"term": "change", "context": {}}
+{"term": "changes", "context": {}}
+{"term": "chatted", "context": {"about": 0.14761091, "all": 0.26033381, "all about": 0.29753789, "claire": 0.24145482, "episode": 0.1948993, "latest": 0.21330375, "latest episode": 0.23057099, "podcast": 0.26279579, "podcast claire": 0.26279579, "robot": 0.10511528, "robot talk": 0.28405143, "robot talk podcast": 0.31461671, "talk": 0.26846866, "talk podcast": 0.29456056, "talk podcast claire": 0.29094685, "university": 0.23372656}}
+{"term": "claire", "context": {"about": 0.18644379, "chatted": 0.26730397, "episode": 0.28907527, "latest": 0.25916944, "latest episode": 0.27828523, "podcast": 0.31395988, "robot": 0.13939875, "robot talk": 0.33749106, "robot talk podcast": 0.37132854, "talk": 0.32024007, "talk podcast": 0.34912526, "university": 0.26717268}}
+{"term": "claire chatted", "context": {"about": 0.23444629, "episode": 0.28657059, "latest": 0.30685716, "latest episode": 0.32589022, "podcast": 0.31134749, "robot": 0.13754189, "robot talk": 0.33477683, "robot talk podcast": 0.36846785, "talk": 0.3176005, "talk podcast": 0.34636067, "university": 0.27930552}}
+{"term": "cmu", "context": {"company": 0.5288795, "human": 0.41294347, "learning": 0.36800224, "multi": 0.49115554, "robot": 0.16960306, "robotics": 0.10197956, "seminar": 0.36597776}}
+{"term": "com", "context": {"brad": 0.34420488, "brad templeton": 0.4020994, "brad templeton robocars": 0.49386006, "robocars": 0.37807101, "templeton": 0.37807101, "templeton robocars": 0.43596553}}
+{"term": "come", "context": {}}
+{"term": "comments", "context": {"disqus": 0.52607723, "powered": 0.56613472, "view": 0.63461345}}
+{"term": "comments powered", "context": {"disqus": 1.0}}
+{"term": "commercializing", "context": {"robotics": 1.0}}
+{"term": "communicators", "context": {"generation": 0.45678156, "next": 0.3441376, "next generation": 0.4878398, "robotics": 0.12971087, "science": 0.46625688, "training": 0.44800878}}
+{"term": "community", "context": {"global": 0.92205684, "robotics": 0.3870545}}
+{"term": "companies", "context": {}}
+{"term": "company", "context": {"cmu": 0.72553015, "seminar": 0.68819038}}
+{"term": "company cmu", "context": {"seminar": 1.0}}
+{"term": "complex", "context": {}}
+{"term": "computational", "context": {}}
+{"term": "computer", "context": {}}
+{"term": "conference", "context": {}}
+{"term": "consumer", "context": {"household": 1.0}}
+{"term": "consumer household", "context": {}}
+{"term": "contribute", "context": {}}
+{"term": "control", "context": {}}
+{"term": "conversation", "context": {}}
+{"term": "cornucopia", "context": {"agricultural": 0.57321459, "agricultural robotics": 0.61211789, "robotic": 0.50549464, "robotics": 0.20300714}}
+{"term": "cornucopia agricultural", "context": {"robotic": 0.89613918, "robotics": 0.44377311}}
+{"term": "cornucopia agricultural robotics", "context": {"robotic": 1.0}}
+{"term": "create", "context": {}}
+{"term": "created", "context": {}}
+{"term": "creatures", "context": {}}
+{"term": "crowdfund", "context": {"planning": 0.52426807, "robot": 0.23462174, "robot startup": 0.60077821, "startup": 0.55602264}}
+{"term": "crowdfunding", "context": {"campaign": 0.45121738, "increase": 0.42125413, "join": 0.43529694, "page": 0.45121738, "robohub": 0.22002783, "visibility": 0.42125413}}
+{"term": "crowdfunding page", "context": {"campaign": 0.50317184, "increase": 0.47129424, "join": 0.48623425, "robohub": 0.25721165, "visibility": 0.47129424}}
+{"term": "cube", "context": {"across": 0.40618047, "balance": 0.37301675, "cubli": 0.456529, "jump": 0.37301675, "walk": 0.40618047, "walk across": 0.42817418}}
+{"term": "cubli", "context": {"balance": 0.57072663, "cube": 0.59037465, "jump": 0.57072663}}
+{"term": "daniel", "context": {}}
+{"term": "data", "context": {}}
+{"term": "day", "context": {}}
+{"term": "deal", "context": {}}
+{"term": "dealing", "context": {"focus": 0.32133649, "jobs": 0.45485875, "jobs question": 0.47627679, "question": 0.45485875, "robohub": 0.25641326, "robohub focus": 0.43630559}}
+{"term": "deals", "context": {"big": 0.46170719, "giants": 0.50665788, "giants investing": 0.53646853, "investing": 0.46170719, "robotics": 0.17074027}}
+{"term": "deals giants", "context": {"big": 0.67368562, "investing": 0.67368562, "robotics": 0.30380155}}
+{"term": "deals giants investing", "context": {"big": 0.89375774, "robotics": 0.44855}}
+{"term": "december", "context": {}}
+{"term": "deep", "context": {}}
+{"term": "defense", "context": {"military": 1.0}}
+{"term": "demand", "context": {}}
+{"term": "design", "context": {"robot": 1.0}}
+{"term": "desk", "context": {"across": 0.4561567, "balance": 0.42049047, "jump": 0.42049047, "walk": 0.4561567, "walk across": 0.47981003}}
+{"term": "developed", "context": {}}
+{"term": "development", "context": {"robotics": 1.0}}
+{"term": "different", "context": {}}
+{"term": "digest", "context": {"robohub": 1.0}}
+{"term": "digital", "context": {}}
+{"term": "director", "context": {"founder": 0.66495005, "managing": 0.74688783}}
+{"term": "disaster", "context": {}}
+{"term": "disqus", "context": {"comments": 0.52607723, "comments powered": 0.63461345, "powered": 0.56613472}}
+{"term": "diversity", "context": {"focus": 0.54720823, "robohub": 0.46214408, "robohub focus": 0.69784382}}
+{"term": "diy", "context": {"education": 1.0}}
+{"term": "drive", "context": {}}
+{"term": "driving", "context": {"cars": 0.51425446, "cars work": 0.54312853, "self": 0.48803319, "work": 0.4498637}}
+{"term": "driving cars", "context": {"self": 0.72319057, "work": 0.69064853}}
+{"term": "driving cars work", "context": {"self": 1.0}}
+{"term": "drone", "context": {}}
+{"term": "drones", "context": {}}
+{"term": "during", "context": {}}
+{"term": "education", "context": {"diy": 0.56936781, "focus": 0.24080062, "getting": 0.38745295, "getting started": 0.41267488, "robotics": 0.12385059, "robotics focus": 0.41267488, "started": 0.33432841}}
+{"term": "education diy", "context": {}}
+{"term": "eldercare", "context": {"robots": 1.0}}
+{"term": "elsewhere", "context": {"reported": 1.0}}
+{"term": "end", "context": {}}
+{"term": "engineering", "context": {"mechanical": 0.84532946, "robotic": 0.53424536}}
+{"term": "entertainment", "context": {"arts": 0.64645341, "focus": 0.41454814, "robohub": 0.3432859, "robohub focus": 0.54074265}}
+{"term": "enviro", "context": {"agriculture": 1.0}}
+{"term": "enviro agriculture", "context": {}}
+{"term": "environments", "context": {}}
+{"term": "episode", "context": {"chatted": 0.19760353, "claire": 0.26474381, "claire chatted": 0.26359081, "latest": 0.23620215, "podcast": 0.28638089, "podcast claire": 0.28638089, "podcast claire chatted": 0.29975745, "robot": 0.12651256, "robot talk": 0.30793145, "robot talk podcast": 0.33892082, "talk": 0.29213248, "talk podcast": 0.3185864, "talk podcast claire": 0.31492255}}
+{"term": "events", "context": {}}
+{"term": "every", "context": {}}
+{"term": "evolution", "context": {"assembly": 0.29638916, "assembly lines": 0.31520551, "autonomous": 0.35153083, "autonomous car": 0.43210333, "brief": 0.29638916, "brief history": 0.31520551, "car": 0.37365442, "history": 0.29638916, "lines": 0.29638916}}
+{"term": "exploration", "context": {"mining": 1.0}}
+{"term": "exploration mining", "context": {}}
+{"term": "facebook", "context": {}}
+{"term": "faced", "context": {}}
+{"term": "farming", "context": {"robots": 1.0}}
+{"term": "features", "context": {"robohub": 1.0}}
+{"term": "federation", "context": {}}
+{"term": "feel", "context": {}}
+{"term": "finance", "context": {"business": 1.0}}
+{"term": "find", "context": {"more": 1.0}}
+{"term": "first", "context": {"robot": 0.40741796, "world": 0.91324181}}
+{"term": "five", "context": {}}
+{"term": "focus", "context": {"arts": 0.25031456, "dealing": 0.21297593, "diversity": 0.27680674, "education": 0.19618623, "entertainment": 0.25031456, "getting": 0.22976563, "getting started": 0.25031456, "jobs": 0.19878044, "jobs question": 0.21297593, "question": 0.19878044, "robohub": 0.06725441, "robots": 0.15306437, "series": 0.27680674, "soft": 0.30127491, "soft robotics": 0.37797617, "started": 0.18648375, "warfare": 0.31842932}}
+{"term": "focus dealing", "context": {"jobs": 0.53761486, "jobs question": 0.56013984, "question": 0.53761486, "robohub": 0.3289132}}
+{"term": "focus series", "context": {"robohub": 1.0}}
+{"term": "follow", "context": {"robohub": 1.0}}
+{"term": "follow robohub", "context": {}}
+{"term": "food", "context": {}}
+{"term": "force", "context": {}}
+{"term": "forces", "context": {"robot": 1.0}}
+{"term": "foundation", "context": {"open": 0.36064947, "open source": 0.43240744, "open source robotics": 0.53903708, "robotics": 0.11415713, "source": 0.39149492, "source robotics": 0.47549413}}
+{"term": "founder", "context": {"director": 0.54776193, "managing": 0.54776193, "managing director": 0.61525933, "robotics": 0.14618377}}
+{"term": "frontier", "context": {"high": 0.24834832, "high rewards": 0.28301633, "high risks": 0.33050814, "high risks high": 0.37799995, "rewards": 0.25951193, "risks": 0.29681216, "risks high": 0.31245259, "risks high rewards": 0.33050814, "robotics": 0.05734596, "robotics high": 0.31245259, "robotics high risks": 0.37799995}}
+{"term": "frontier robotics", "context": {"high": 0.29317825, "high rewards": 0.32876011, "high risks": 0.3775038, "high risks high": 0.42624749, "rewards": 0.30463613, "risks": 0.3429196, "risks high": 0.35897231, "risks high rewards": 0.3775038}}
+{"term": "frontier robotics high", "context": {"high": 0.36157184, "high rewards": 0.40082404, "rewards": 0.37421162, "risks": 0.41644411, "risks high": 0.43415269, "risks high rewards": 0.45459575}}
+{"term": "fully", "context": {}}
+{"term": "future", "context": {}}
+{"term": "gen", "context": {"audience": 0.3200001, "available": 0.32928026, "nao": 0.32928026, "nao next": 0.36263416, "next": 0.29003982, "now": 0.35041865, "now available": 0.36263416, "wider": 0.3200001, "wider audience": 0.32928026}}
+{"term": "gen now", "context": {"audience": 0.3712249, "available": 0.38109215, "nao": 0.38109215, "nao next": 0.4165561, "next": 0.33936925, "wider": 0.3712249, "wider audience": 0.38109215}}
+{"term": "gen now available", "context": {"audience": 0.40188051, "nao": 0.41204241, "nao next": 0.44856536, "next": 0.36907361, "wider": 0.40188051, "wider audience": 0.41204241}}
+{"term": "generation", "context": {"communicators": 0.45693497, "next": 0.38278908, "robotics": 0.12027593, "science": 0.45693497, "science communicators": 0.47852514, "training": 0.43868074}}
+{"term": "get", "context": {"guide": 0.36649194, "into": 0.58590584, "progress": 0.36431628, "quick": 0.36649194, "quick guide": 0.38058161, "robotics": 0.11313412, "started": 0.31259178}}
+{"term": "get started", "context": {"guide": 0.48962512, "progress": 0.48699146, "quick": 0.48962512, "quick guide": 0.50668082, "robotics": 0.16324323}}
+{"term": "getting", "context": {"education": 0.50121513, "focus": 0.36482058, "robotics": 0.18687363, "robotics focus": 0.58715979, "started": 0.48580959}}
+{"term": "getting started", "context": {"education": 0.57061376, "focus": 0.42482434, "robotics": 0.23462038, "robotics focus": 0.6624783}}
+{"term": "giants", "context": {"big": 0.46170719, "big deals": 0.53646853, "deals": 0.50665788, "investing": 0.46170719, "robotics": 0.17074027}}
+{"term": "giants investing", "context": {"big": 0.52092563, "big deals": 0.60015997, "deals": 0.56856574, "robotics": 0.21254999}}
+{"term": "global", "context": {"community": 0.93752007, "robotics": 0.3479312}}
+{"term": "good", "context": {}}
+{"term": "google", "context": {}}
+{"term": "grasping", "context": {}}
+{"term": "group", "context": {}}
+{"term": "guide", "context": {"adults": 0.41321904, "get": 0.37441216, "get started": 0.41321904, "progress": 0.36033182, "quick": 0.3625545, "robotics": 0.08710455, "started": 0.3074895, "teens": 0.39356549}}
+{"term": "guidelines", "context": {"republishing": 1.0}}
+{"term": "hardware", "context": {}}
+{"term": "health", "context": {"medicine": 1.0}}
+{"term": "health medicine", "context": {}}
+{"term": "held", "context": {}}
+{"term": "help", "context": {"need": 0.58810629, "spreading": 0.58810629, "word": 0.55521345}}
+{"term": "help spreading", "context": {"need": 0.73575868, "word": 0.6772438}}
+{"term": "here", "context": {"robotics": 1.0}}
+{"term": "high", "context": {"frontier": 0.25013082, "frontier robotics": 0.28769878, "frontier robotics high": 0.3216366, "high rewards": 0.27380392, "high risks": 0.3216366, "rewards": 0.25013082, "risks": 0.28769878, "risks high": 0.30345146, "risks high rewards": 0.3216366, "robotics": 0.05775755, "robotics high": 0.30345146, "robotics high risks": 0.36946928}}
+{"term": "high rewards", "context": {"frontier": 0.29991805, "frontier robotics": 0.33944585, "frontier robotics high": 0.37515414, "high": 0.28808775, "high risks": 0.37515414, "risks": 0.33944585, "robotics": 0.08567874, "robotics high": 0.35602032, "robotics high risks": 0.42548216}}
+{"term": "high risks", "context": {"frontier": 0.42756451, "frontier robotics": 0.47581826, "high": 0.41312263, "high rewards": 0.45797117, "rewards": 0.42756451, "robotics": 0.16603088}}
+{"term": "high risks high", "context": {"frontier": 0.54046352, "frontier robotics": 0.59379531, "rewards": 0.54046352, "robotics": 0.25140704}}
+{"term": "history", "context": {"assembly": 0.45769942, "assembly lines": 0.48143274, "brief": 0.45769942, "evolution": 0.37383987, "lines": 0.45769942}}
+{"term": "hives", "context": {}}
+{"term": "holiday", "context": {"videos": 1.0}}
+{"term": "home", "context": {}}
+{"term": "horizon", "context": {"magazine": 1.0}}
+{"term": "horizon magazine", "context": {}}
+{"term": "household", "context": {"consumer": 1.0}}
+{"term": "human", "context": {"brain": 0.70026168, "cmu": 0.46363492, "robot": 0.30661512, "robotics": 0.11449821, "seminar": 0.43307455}}
+{"term": "human brain", "context": {}}
+{"term": "human robot", "context": {}}
+{"term": "humanoid", "context": {}}
+{"term": "humans", "context": {"robots": 1.0}}
+{"term": "ieee", "context": {"robotics": 1.0}}
+{"term": "impact", "context": {}}
+{"term": "impactful", "context": {"about": 0.27434042, "learn": 0.3748815, "like": 0.37863117, "robot": 0.17723267, "stories": 0.40157103, "stories about": 0.43266607, "system": 0.33167708, "tell": 0.38853482}}
+{"term": "impactful stories", "context": {"about": 0.34734318, "learn": 0.46001918, "like": 0.46422142, "robot": 0.23851491, "system": 0.41160015, "tell": 0.47532041}}
+{"term": "impactful stories about", "context": {"learn": 0.48868774, "like": 0.49291931, "robot": 0.26563743, "system": 0.43993076, "tell": 0.50409576}}
+{"term": "important", "context": {}}
+{"term": "improve", "context": {}}
+{"term": "include", "context": {}}
+{"term": "increase", "context": {"campaign": 0.33650742, "crowdfunding": 0.35185858, "crowdfunding page": 0.37001513, "join": 0.32320965, "page": 0.33650742, "robohub": 0.14340302, "robohub crowdfunding": 0.37001513, "robohub crowdfunding page": 0.39223697, "visibility": 0.31148019}}
+{"term": "industrial", "context": {"automation": 1.0}}
+{"term": "industrial automation", "context": {}}
+{"term": "industry", "context": {"robotics": 1.0}}
+{"term": "innovation", "context": {"research": 1.0}}
+{"term": "inspired", "context": {}}
+{"term": "institute", "context": {}}
+{"term": "intelligence", "context": {"artificial": 0.63707874, "association": 0.52631175, "understanding": 0.56313997}}
+{"term": "intelligent", "context": {"systems": 1.0}}
+{"term": "intelligent systems", "context": {}}
+{"term": "interact", "context": {}}
+{"term": "interaction", "context": {}}
+{"term": "interactions", "context": {}}
+{"term": "interest", "context": {"robotics": 1.0}}
+{"term": "international", "context": {"robotics": 1.0}}
+{"term": "interview", "context": {}}
+{"term": "into", "context": {"get": 1.0}}
+{"term": "intro", "context": {"operating": 0.40623391, "operating system": 0.43617146, "robot": 0.15621465, "robot operating": 0.43617146, "robot operating system": 0.47914509, "ros": 0.34883728, "system": 0.28073554}}
+{"term": "investing", "context": {"big": 0.34263108, "big deals": 0.40409516, "big deals giants": 0.48022536, "deals": 0.37958672, "deals giants": 0.43569205, "giants": 0.37958672, "robotics": 0.10341631}}
+{"term": "jobs", "context": {"dealing": 0.40248616, "focus": 0.26538573, "focus dealing": 0.45233583, "question": 0.3835342, "robohub": 0.20793779, "robohub focus": 0.36711726, "robohub focus dealing": 0.48770474}}
+{"term": "jobs question", "context": {"dealing": 0.43518989, "focus": 0.2936158, "focus dealing": 0.48666618, "robohub": 0.23429329, "robohub focus": 0.39866688, "robohub focus dealing": 0.52318919}}
+{"term": "john", "context": {}}
+{"term": "join", "context": {"crowdfunding": 0.37479181, "crowdfunding page": 0.39350785, "increase": 0.33316918, "page": 0.35896762, "robohub": 0.15991281, "robohub crowdfunding": 0.39350785, "robohub crowdfunding page": 0.41641443, "visibility": 0.33316918}}
+{"term": "jump", "context": {"across": 0.37430509, "balance": 0.34255632, "cube": 0.35710163, "cubli": 0.42250544, "desk": 0.37430509, "walk": 0.37430509, "walk across": 0.39536041}}
+{"term": "just", "context": {}}
+{"term": "keay", "context": {"andra": 1.0}}
+{"term": "keep", "context": {}}
+{"term": "know", "context": {}}
+{"term": "lab", "context": {}}
+{"term": "laboratory", "context": {}}
+{"term": "large", "context": {}}
+{"term": "last", "context": {}}
+{"term": "latest", "context": {"chatted": 0.20124795, "claire": 0.22087533, "claire chatted": 0.26265367, "episode": 0.21980239, "podcast": 0.24101012, "podcast claire": 0.28386141, "podcast claire chatted": 0.29630922, "posts": 0.41923597, "robot": 0.09224162, "robot talk": 0.2610644, "robot talk podcast": 0.28990215, "talk": 0.24636237, "talk podcast": 0.27097957, "talk podcast claire": 0.31042139}}
+{"term": "latest episode", "context": {"chatted": 0.23241199, "claire": 0.25338126, "claire chatted": 0.29801591, "podcast": 0.27489263, "podcast claire": 0.32067357, "podcast claire chatted": 0.33397242, "robot": 0.11595311, "robot talk": 0.29631798, "robot talk podcast": 0.32712731, "talk": 0.2806108, "talk podcast": 0.30691103, "talk podcast claire": 0.34904941}}
+{"term": "latest posts", "context": {}}
+{"term": "law", "context": {"politics": 0.70710678, "society": 0.70710678}}
+{"term": "law society", "context": {"politics": 1.0}}
+{"term": "learn", "context": {"about": 0.21036207, "impactful": 0.31275292, "impactful stories": 0.34244863, "impactful stories about": 0.3612686, "like": 0.2814568, "robot": 0.1134358, "stories": 0.30059488, "stories about": 0.32653657, "tell": 0.28971914, "tell impactful": 0.32653657, "tell impactful stories": 0.3612686}}
+{"term": "learning", "context": {"about": 0.26222378, "all": 0.40937423, "all about": 0.45049157, "cmu": 0.42063631, "robot": 0.2152583, "robots": 0.32356435, "seminar": 0.38952422, "university": 0.28463087}}
+{"term": "light", "context": {}}
+{"term": "like", "context": {"about": 0.19679768, "impactful": 0.31463321, "impactful stories": 0.3442116, "impactful stories about": 0.36295722, "learn": 0.28034485, "robot": 0.09735791, "stories": 0.3025232, "stories about": 0.3283624, "tell": 0.29169042, "tell impactful": 0.3283624, "tell impactful stories": 0.36295722}}
+{"term": "lines", "context": {"assembly": 0.45769942, "brief": 0.45769942, "brief history": 0.48143274, "evolution": 0.37383987, "history": 0.45769942}}
+{"term": "linkedin", "context": {}}
+{"term": "list", "context": {"mailing": 0.55668965, "robohub": 0.33110146, "robohub mailing": 0.61633167, "subscribe": 0.44788807}}
+{"term": "liu", "context": {}}
+{"term": "london", "context": {}}
+{"term": "look", "context": {}}
+{"term": "lucy", "context": {"aihub": 0.68254716, "smith": 0.73084155}}
+{"term": "lucy smith", "context": {"aihub": 1.0}}
+{"term": "machine", "context": {}}
+{"term": "machines", "context": {}}
+{"term": "made", "context": {}}
+{"term": "magazine", "context": {"horizon": 1.0}}
+{"term": "mailing", "context": {"list": 0.67034797, "robohub": 0.44965825, "subscribe": 0.59028897}}
+{"term": "mailing list", "context": {"robohub": 0.61873783, "subscribe": 0.78559754}}
+{"term": "make", "context": {}}
+{"term": "making", "context": {"robots": 1.0}}
+{"term": "managing", "context": {"director": 0.74688783, "founder": 0.66495005}}
+{"term": "managing director", "context": {"founder": 1.0}}
+{"term": "manipulation", "context": {}}
+{"term": "many", "context": {}}
+{"term": "mapping", "context": {"surveillance": 1.0}}
+{"term": "mapping surveillance", "context": {}}
+{"term": "march", "context": {}}
+{"term": "market", "context": {}}
+{"term": "material", "context": {}}
+{"term": "mean", "context": {}}
+{"term": "mechanical", "context": {"engineering": 1.0}}
+{"term": "mechanical engineering", "context": {}}
+{"term": "medicine", "context": {"health": 1.0}}
+{"term": "member", "context": {}}
+{"term": "michael", "context": {}}
+{"term": "military", "context": {"defense": 1.0}}
+{"term": "military defense", "context": {}}
+{"term": "million", "context": {}}
+{"term": "mining", "context": {"exploration": 1.0}}
+{"term": "mit", "context": {"news": 1.0}}
+{"term": "mit news", "context": {}}
+{"term": "mobile", "context": {}}
+{"term": "model", "context": {}}
+{"term": "more", "context": {"about": 0.50010691, "find": 0.86596367}}
+{"term": "more about", "context": {}}
+{"term": "most", "context": {}}
+{"term": "much", "context": {}}
+{"term": "multi", "context": {"cmu": 0.68250077, "robot": 0.34435938, "seminar": 0.64467768}}
+{"term": "nao", "context": {"audience": 0.25343952, "available": 0.26164462, "gen": 0.29113461, "gen now": 0.3168966, "gen now available": 0.33269843, "next": 0.22695, "next gen": 0.3168966, "next gen now": 0.35138803, "now": 0.28033421, "now available": 0.29113461, "wider": 0.25343952, "wider audience": 0.26164462}}
+{"term": "nao next", "context": {"audience": 0.30119815, "available": 0.30993305, "gen": 0.3413272, "gen now": 0.36875263, "gen now available": 0.38557477, "now": 0.32982942, "now available": 0.3413272, "wider": 0.30119815, "wider audience": 0.30993305}}
+{"term": "nao next gen", "context": {"audience": 0.39160372, "available": 0.40150577, "now": 0.42406067, "now available": 0.43709476, "wider": 0.39160372, "wider audience": 0.40150577}}
+{"term": "nash", "context": {"audrow": 1.0}}
+{"term": "natural", "context": {}}
+{"term": "navigation", "context": {}}
+{"term": "need", "context": {"help": 0.50952996, "help spreading": 0.5565165, "spreading": 0.48564317, "word": 0.44138342}}
+{"term": "need help", "context": {"spreading": 0.73575868, "word": 0.6772438}}
+{"term": "need help spreading", "context": {"word": 1.0}}
+{"term": "network", "context": {}}
+{"term": "neural", "context": {}}
+{"term": "new", "context": {"robot": 0.5134412, "robotics": 0.37453615, "robots": 0.77207565}}
+{"term": "news", "context": {"mit": 1.0}}
+{"term": "newsletter", "context": {"robohub": 0.61873783, "subscribe": 0.78559754}}
+{"term": "next", "context": {"audience": 0.21056826, "available": 0.21846665, "communicators": 0.28686449, "gen": 0.24685432, "gen now": 0.27165333, "gen now available": 0.28686449, "generation": 0.31897626, "nao": 0.21846665, "now": 0.23645763, "now available": 0.24685432, "robotics": 0.03471583, "science": 0.28686449, "science communicators": 0.30485547, "training": 0.27165333, "wider": 0.21056826, "wider audience": 0.21846665}}
+{"term": "next gen", "context": {"audience": 0.36267662, "available": 0.37231666, "nao": 0.37231666, "now": 0.39427476, "now available": 0.40696397, "wider": 0.36267662, "wider audience": 0.37231666}}
+{"term": "next gen now", "context": {"audience": 0.44085953, "available": 0.45139995, "nao": 0.45139995, "wider": 0.44085953, "wider audience": 0.45139995}}
+{"term": "next generation", "context": {"communicators": 0.49307117, "robotics": 0.1529162, "science": 0.49307117, "science communicators": 0.51488554, "training": 0.47462739}}
+{"term": "now", "context": {"audience": 0.29137101, "available": 0.30015628, "gen": 0.33173148, "nao": 0.30015628, "nao next": 0.33173148, "nao next gen": 0.37623422, "next": 0.26300845, "next gen": 0.35931506, "wider": 0.29137101, "wider audience": 0.30015628}}
+{"term": "now available", "context": {"audience": 0.30649406, "gen": 0.34732869, "nao": 0.31538254, "nao next": 0.34732869, "nao next gen": 0.39235426, "next": 0.27779829, "next gen": 0.37523633, "wider": 0.30649406, "wider audience": 0.31538254}}
+{"term": "number", "context": {}}
+{"term": "object", "context": {}}
+{"term": "objects", "context": {}}
+{"term": "october", "context": {}}
+{"term": "office", "context": {}}
+{"term": "oliver", "context": {}}
+{"term": "one", "context": {}}
+{"term": "open", "context": {"foundation": 0.35955682, "robotics": 0.10271945, "robotics foundation": 0.42590409, "source": 0.43293797, "source robotics": 0.46296172, "source robotics foundation": 0.52631215}}
+{"term": "open source", "context": {"foundation": 0.63310291, "robotics": 0.25591555, "robotics foundation": 0.73053948}}
+{"term": "open source robotics", "context": {"foundation": 1.0}}
+{"term": "operating", "context": {"intro": 0.57799811, "robot": 0.30685723, "ros": 0.58092474, "system": 0.48402817}}
+{"term": "operating system", "context": {"intro": 0.65561025, "robot": 0.36917052, "ros": 0.658702}}
+{"term": "org", "context": {"robohub": 1.0}}
+{"term": "other", "context": {"articles": 0.49237746, "similar": 0.49237746, "similar topics": 0.52220044, "topics": 0.49237746}}
+{"term": "other articles", "context": {"similar": 0.56636711, "similar topics": 0.59871246, "topics": 0.56636711}}
+{"term": "others", "context": {}}
+{"term": "out", "context": {}}
+{"term": "over", "context": {}}
+{"term": "page", "context": {"campaign": 0.40297058, "crowdfunding": 0.42008115, "increase": 0.37507494, "join": 0.38814874, "robohub": 0.18773426, "robohub crowdfunding": 0.44031865, "visibility": 0.37507494}}
+{"term": "paper", "context": {}}
+{"term": "part", "context": {}}
+{"term": "path", "context": {}}
+{"term": "people", "context": {"robot": 1.0}}
+{"term": "perception", "context": {}}
+{"term": "permalink", "context": {}}
+{"term": "phd", "context": {}}
+{"term": "physical", "context": {}}
+{"term": "pinterest", "context": {}}
+{"term": "planning", "context": {"crowdfund": 0.52426807, "robot": 0.23462174, "robot startup": 0.60077821, "startup": 0.55602264}}
+{"term": "podcast", "context": {"chatted": 0.30440801, "claire": 0.32850524, "claire chatted": 0.32718794, "episode": 0.32718794, "latest": 0.29589661, "latest episode": 0.31589802, "robot": 0.18424788, "robot talk": 0.39151755, "talk": 0.37346734, "university": 0.26694322}}
+{"term": "podcast claire", "context": {"about": 0.28177996, "chatted": 0.31487661, "episode": 0.33843995, "latest": 0.3604918, "latest episode": 0.38118105, "robot": 0.17644326, "robot talk": 0.39084094, "talk": 0.37216999, "university": 0.3305427}}
+{"term": "podcast claire chatted", "context": {"about": 0.29968387, "episode": 0.35674287, "latest": 0.37895002, "latest episode": 0.39978497, "robot": 0.19360535, "robot talk": 0.40951289, "talk": 0.39071045, "university": 0.34879001}}
+{"term": "policy", "context": {"privacy": 1.0}}
+{"term": "politics", "context": {"law": 0.56488162, "law society": 0.6398957, "society": 0.5210012}}
+{"term": "politics law", "context": {"society": 1.0}}
+{"term": "politics law society", "context": {}}
+{"term": "popular", "context": {}}
+{"term": "posts", "context": {"latest": 0.51481199, "related": 0.8573031}}
+{"term": "powered", "context": {"comments": 0.70710678, "disqus": 0.70710678}}
+{"term": "presented", "context": {}}
+{"term": "print", "context": {}}
+{"term": "privacy", "context": {"policy": 1.0}}
+{"term": "privacy policy", "context": {}}
+{"term": "professor", "context": {}}
+{"term": "progress", "context": {"get": 0.37904007, "get started": 0.41856123, "guide": 0.36696415, "quick": 0.36696415, "quick guide": 0.38162325, "robotics": 0.10336691, "started": 0.31088562, "teens": 0.39854594}}
+{"term": "project", "context": {}}
+{"term": "properties", "context": {}}
+{"term": "question", "context": {"dealing": 0.40248616, "focus": 0.26538573, "focus dealing": 0.45233583, "jobs": 0.3835342, "robohub": 0.20793779, "robohub focus": 0.36711726, "robohub focus dealing": 0.48770474}}
+{"term": "quick", "context": {"adults": 0.41321904, "get": 0.37441216, "get started": 0.41321904, "guide": 0.3625545, "progress": 0.36033182, "robotics": 0.08710455, "started": 0.3074895, "teens": 0.39356549}}
+{"term": "quick guide", "context": {"adults": 0.44160447, "get": 0.40152785, "get started": 0.44160447, "progress": 0.38698681, "robotics": 0.10481969, "started": 0.33241552, "teens": 0.42130787}}
+{"term": "ras", "context": {}}
+{"term": "real", "context": {}}
+{"term": "regulating", "context": {"robotics": 1.0}}
+{"term": "regulating robotics", "context": {}}
+{"term": "related", "context": {"posts": 1.0}}
+{"term": "related posts", "context": {}}
+{"term": "report", "context": {}}
+{"term": "reported", "context": {"elsewhere": 1.0}}
+{"term": "reported elsewhere", "context": {}}
+{"term": "republish", "context": {}}
+{"term": "republishing", "context": {"guidelines": 1.0}}
+{"term": "republishing guidelines", "context": {}}
+{"term": "rescue", "context": {"robots": 1.0}}
+{"term": "research", "context": {"innovation": 1.0}}
+{"term": "research innovation", "context": {}}
+{"term": "researchers", "context": {}}
+{"term": "rewards", "context": {"frontier": 0.25848017, "frontier robotics": 0.2956321, "frontier robotics high": 0.32919411, "high": 0.24736094, "high risks": 0.32919411, "high risks high": 0.3764971, "risks": 0.2956321, "risks high": 0.31121035, "robotics": 0.05711796, "robotics high": 0.31121035, "robotics high risks": 0.3764971}}
+{"term": "risks", "context": {"frontier": 0.34536591, "frontier robotics": 0.38876787, "frontier robotics high": 0.42797597, "high": 0.33237611, "high rewards": 0.37271526, "rewards": 0.34536591, "robotics": 0.1101288, "robotics high": 0.40696682}}
+{"term": "risks high", "context": {"frontier": 0.37316886, "frontier robotics": 0.41771733, "frontier robotics high": 0.45796116, "high": 0.35983592, "rewards": 0.37316886, "robotics": 0.13171768, "robotics high": 0.43639703}}
+{"term": "risks high rewards", "context": {"frontier": 0.40341584, "frontier robotics": 0.44894424, "frontier robotics high": 0.4900733, "high": 0.38978963, "robotics": 0.15665352, "robotics high": 0.46803483}}
+{"term": "robocars", "context": {"brad": 0.47052244, "brad templeton": 0.54257418, "com": 0.47052244, "templeton": 0.51267}}
+{"term": "robocars com", "context": {"brad": 0.53573064, "brad templeton": 0.61286547, "templeton": 0.58085162}}
+{"term": "robohub", "context": {"arts": 0.17277279, "crowdfunding": 0.14165086, "crowdfunding page": 0.15564516, "dealing": 0.14165086, "digest": 0.2791794, "diversity": 0.19485416, "entertainment": 0.17277279, "features": 0.2791794, "focus": 0.05605689, "focus dealing": 0.17277279, "focus series": 0.2791794, "follow": 0.2791794, "increase": 0.11052892, "jobs": 0.12981885, "jobs question": 0.14165086, "join": 0.11956949, "list": 0.17277279, "mailing": 0.19485416, "mailing list": 0.2259761, "newsletter": 0.2259761, "org": 0.2791794, "page": 0.12981885, "question": 0.12981885, "series": 0.19485416, "subscribe": 0.14165086, "supported": 0.2791794, "visibility": 0.11052892}}
+{"term": "robohub crowdfunding", "context": {"campaign": 0.4618347, "increase": 0.43257595, "join": 0.44628859, "page": 0.4618347, "visibility": 0.43257595}}
+{"term": "robohub crowdfunding page", "context": {"campaign": 0.51955551, "increase": 0.48839291, "join": 0.50299782, "visibility": 0.48839291}}
+{"term": "robohub digest", "context": {}}
+{"term": "robohub features", "context": {}}
+{"term": "robohub focus", "context": {"arts": 0.36948595, "dealing": 0.32723325, "diversity": 0.39946472, "entertainment": 0.36948595, "jobs": 0.31116951, "jobs question": 0.32723325, "question": 0.31116951, "series": 0.39946472}}
+{"term": "robohub focus dealing", "context": {"jobs": 0.56987421, "jobs question": 0.59201924, "question": 0.56987421}}
+{"term": "robohub focus series", "context": {}}
+{"term": "robohub mailing", "context": {"list": 0.74620789, "subscribe": 0.66571299}}
+{"term": "robohub mailing list", "context": {"subscribe": 1.0}}
+{"term": "robohub org", "context": {}}
+{"term": "robot", "context": {"about": 0.05052086, "alan": 0.25646249, "all": 0.10771406, "all about": 0.11865448, "chatted": 0.06852909, "claire": 0.08209156, "claire chatted": 0.08135015, "cmu": 0.11435751, "crowdfund": 0.15522486, "design": 0.25646249, "episode": 0.08135015, "first": 0.20584367, "forces": 0.25646249, "human": 0.18413613, "impactful": 0.10460604, "impactful stories": 0.12561475, "impactful stories about": 0.13892924, "intro": 0.11435751, "latest": 0.06373869, "latest episode": 0.07499593, "learn": 0.08025197, "learning": 0.12697979, "like": 0.06915061, "multi": 0.16709321, "new": 0.16853935, "operating": 0.1578807, "operating system": 0.17979659, "people": 0.25646249, "planning": 0.15522486, "podcast": 0.10369885, "podcast claire": 0.09600464, "podcast claire chatted": 0.10460604, "robots": 0.05709524, "ros": 0.11586328, "seminar": 0.09600464, "startup": 0.17623356, "stories": 0.09600464, "stories about": 0.11435751, "system": 0.11662797, "talk": 0.10739724, "talk episode": 0.25646249, "talk podcast": 0.12440765, "talk podcast claire": 0.11435751, "tell": 0.08831042, "tell impactful": 0.11435751, "tell impactful stories": 0.13892924, "trust": 0.25646249, "university": 0.03412858}}
+{"term": "robot learning", "context": {}}
+{"term": "robot operating", "context": {"intro": 0.6052782, "ros": 0.6081326, "system": 0.51362734}}
+{"term": "robot operating system", "context": {"intro": 0.70559065, "ros": 0.70861967}}
+{"term": "robot startup", "context": {"crowdfund": 0.70710678, "planning": 0.70710678}}
+{"term": "robot talk", "context": {"chatted": 0.3068497, "claire": 0.32932254, "claire chatted": 0.32809405, "episode": 0.32809405, "latest": 0.29891205, "latest episode": 0.31756517, "podcast": 0.36512559, "podcast claire": 0.35237636, "podcast claire chatted": 0.36662879}}
+{"term": "robot talk episode", "context": {}}
+{"term": "robot talk podcast", "context": {"chatted": 0.37223079, "claire": 0.39684353, "claire chatted": 0.39549805, "episode": 0.39549805, "latest": 0.36353731, "latest episode": 0.3839666, "university": 0.33396452}}
+{"term": "robotic", "context": {"agricultural": 0.35498671, "agricultural robotics": 0.3823068, "cornucopia": 0.35498671, "cornucopia agricultural": 0.4208123, "cornucopia agricultural robotics": 0.48663789, "engineering": 0.4208123, "robotics": 0.10405751}}
+{"term": "robotic cornucopia", "context": {"agricultural": 0.6612035, "agricultural robotics": 0.70322645, "robotics": 0.26130919}}
+{"term": "robotic cornucopia agricultural", "context": {"robotics": 1.0}}
+{"term": "robotics", "context": {"adults": 0.08468165, "agricultural": 0.09946677, "all": 0.08322537, "all about": 0.07836656, "automation": 0.12231533, "autonomous": 0.09416328, "big": 0.06238757, "big deals": 0.09946677, "big deals giants": 0.14539354, "cmu": 0.06238757, "commercializing": 0.19132032, "communicators": 0.07260133, "community": 0.16445488, "cornucopia": 0.09946677, "cornucopia agricultural": 0.14539354, "deals": 0.08468165, "deals giants": 0.11852811, "deals giants investing": 0.14539354, "development": 0.19132032, "education": 0.07260133, "foundation": 0.08250906, "founder": 0.09946677, "frontier": 0.03243979, "generation": 0.06729784, "get": 0.07104224, "get started": 0.08468165, "getting": 0.08468165, "getting started": 0.09946677, "giants": 0.08468165, "giants investing": 0.09946677, "global": 0.14539354, "guide": 0.05354, "here": 0.19132032, "high": 0.03243979, "high rewards": 0.04573589, "high risks": 0.07260133, "high risks high": 0.09946677, "human": 0.06238757, "ieee": 0.19132032, "industry": 0.19132032, "interest": 0.19132032, "international": 0.19132032, "investing": 0.06238757, "new": 0.11154709, "next": 0.02331047, "next generation": 0.08468165, "open": 0.07446789, "open source": 0.12633221, "progress": 0.06238757, "quick": 0.05354, "quick guide": 0.06238757, "regulating": 0.19132032, "rewards": 0.03243979, "risks": 0.05354, "risks high": 0.06238757, "risks high rewards": 0.07260133, "robotic": 0.07260133, "robotic cornucopia": 0.11852811, "robotic cornucopia agricultural": 0.19132032, "science": 0.07260133, "science communicators": 0.08468165, "seminar": 0.04573589, "silicon": 0.11852811, "silicon valley": 0.19132032, "socially": 0.19132032, "soft": 0.15351697, "source": 0.09676198, "standardizing": 0.19132032, "started": 0.05354, "stories": 0.03365557, "teens": 0.07260133, "training": 0.06238757, "valley": 0.14539354, "women": 0.19132032, "world": 0.14539354}}
+{"term": "robotics cmu", "context": {"seminar": 1.0}}
+{"term": "robotics community", "context": {}}
+{"term": "robotics focus", "context": {"education": 0.47136554, "getting": 0.51844287, "getting started": 0.54725186, "started": 0.45776295}}
+{"term": "robotics foundation", "context": {"open": 0.53347307, "open source": 0.62308237, "source": 0.57199199}}
+{"term": "robotics high", "context": {"frontier": 0.34894732, "high": 0.33647979, "high rewards": 0.37519705, "rewards": 0.34894732, "risks": 0.39060425, "risks high": 0.4080715, "risks high rewards": 0.42823595}}
+{"term": "robotics high risks", "context": {"frontier": 0.49567953, "high": 0.48104045, "high rewards": 0.52650136, "rewards": 0.49567953}}
+{"term": "robots", "context": {"about": 0.11260442, "all": 0.15825234, "all about": 0.16834158, "assistive": 0.29542797, "association": 0.20552113, "eldercare": 0.29542797, "farming": 0.29542797, "focus": 0.11193873, "humans": 0.29542797, "learning": 0.17601917, "making": 0.29542797, "new": 0.23371955, "rescue": 0.29542797, "robot": 0.05265317, "smart": 0.29542797, "time": 0.29542797, "university": 0.09039188, "warfare": 0.24546154, "work": 0.15538612}}
+{"term": "robots association", "context": {}}
+{"term": "ros", "context": {"intro": 0.34726875, "operating": 0.40645497, "operating system": 0.43625791, "robot": 0.15755991, "robot operating": 0.43625791, "robot operating system": 0.47903831, "system": 0.2815209}}
+{"term": "rss", "context": {}}
+{"term": "run", "context": {}}
+{"term": "safe", "context": {}}
+{"term": "same", "context": {}}
+{"term": "science", "context": {"communicators": 0.46625688, "generation": 0.45678156, "next": 0.3441376, "next generation": 0.4878398, "robotics": 0.12971087, "training": 0.44800878}}
+{"term": "science communicators", "context": {"generation": 0.51419156, "next": 0.39311114, "next generation": 0.54757591, "robotics": 0.16262494, "training": 0.50476175}}
+{"term": "scientists", "context": {}}
+{"term": "search", "context": {}}
+{"term": "see", "context": {}}
+{"term": "self", "context": {"cars": 0.37589917, "cars work": 0.39894097, "driving": 0.38945531, "driving cars": 0.44125561, "driving cars work": 0.49784954, "work": 0.32451471}}
+{"term": "self driving", "context": {"cars": 0.58842958, "cars work": 0.61907078, "work": 0.52009806}}
+{"term": "self driving cars", "context": {"work": 1.0}}
+{"term": "seminar", "context": {"cmu": 0.29331199, "company": 0.40205456, "company cmu": 0.46222125, "human": 0.3091379, "learning": 0.27311987, "multi": 0.37182077, "robot": 0.11411332, "robotics": 0.05991663, "robotics cmu": 0.46222125}}
+{"term": "sense", "context": {}}
+{"term": "sensing", "context": {}}
+{"term": "sensitive", "context": {}}
+{"term": "sensor", "context": {}}
+{"term": "sensors", "context": {}}
+{"term": "series", "context": {"focus": 0.54720823, "robohub": 0.46214408, "robohub focus": 0.69784382}}
+{"term": "service", "context": {}}
+{"term": "set", "context": {}}
+{"term": "shape", "context": {}}
+{"term": "share", "context": {}}
+{"term": "silicon", "context": {"robotics": 0.20346435, "valley": 0.6517739, "valley robotics": 0.73061141}}
+{"term": "silicon valley", "context": {"robotics": 1.0}}
+{"term": "silicon valley robotics", "context": {}}
+{"term": "similar", "context": {"articles": 0.49237746, "other": 0.49237746, "other articles": 0.52220044, "topics": 0.49237746}}
+{"term": "similar topics", "context": {"articles": 0.56636711, "other": 0.56636711, "other articles": 0.59871246}}
+{"term": "skills", "context": {}}
+{"term": "small", "context": {}}
+{"term": "smart", "context": {"robots": 1.0}}
+{"term": "smith", "context": {"aihub": 0.68254716, "lucy": 0.73084155}}
+{"term": "social", "context": {}}
+{"term": "socially", "context": {"robotics": 1.0}}
+{"term": "society", "context": {"law": 0.56488162, "politics": 0.5210012, "politics law": 0.6398957}}
+{"term": "soft", "context": {"focus": 0.8160746, "robotics": 0.57794658}}
+{"term": "soft robotics", "context": {"focus": 1.0}}
+{"term": "some", "context": {}}
+{"term": "source", "context": {"foundation": 0.51874263, "open": 0.5753992, "robotics": 0.17739115, "robotics foundation": 0.60692193}}
+{"term": "source robotics", "context": {"foundation": 0.71542696, "open": 0.69868753}}
+{"term": "source robotics foundation", "context": {"open": 1.0}}
+{"term": "space", "context": {}}
+{"term": "spreading", "context": {"help": 0.50952996, "need": 0.48564317, "need help": 0.5565165, "word": 0.44138342}}
+{"term": "stage", "context": {}}
+{"term": "standardizing", "context": {"robotics": 1.0}}
+{"term": "standardizing robotics", "context": {}}
+{"term": "started", "context": {"education": 0.33257664, "focus": 0.2276924, "get": 0.3330984, "getting": 0.37357632, "guide": 0.32073014, "progress": 0.31841175, "quick": 0.32073014, "quick guide": 0.33574412, "robotics": 0.09085531, "robotics focus": 0.39866609}}
+{"term": "startup", "context": {"crowdfund": 0.66972275, "planning": 0.66972275, "robot": 0.32084714}}
+{"term": "startups", "context": {}}
+{"term": "stories", "context": {"about": 0.28653934, "impactful": 0.41265897, "learn": 0.37025687, "like": 0.37411007, "robot": 0.16715068, "robotics": 0.06458312, "system": 0.32585951, "tell": 0.38428718, "tell impactful": 0.42963694}}
+{"term": "stories about", "context": {"impactful": 0.42815856, "learn": 0.38732566, "like": 0.39103626, "robot": 0.19173593, "system": 0.34457133, "tell": 0.40083674, "tell impactful": 0.44450822}}
+{"term": "street", "context": {}}
+{"term": "student", "context": {}}
+{"term": "subscribe", "context": {"list": 0.3296112, "mailing": 0.36075303, "mailing list": 0.40464497, "newsletter": 0.40464497, "robohub": 0.19977328, "robohub mailing": 0.40464497, "robohub mailing list": 0.47967874}}
+{"term": "successful", "context": {}}
+{"term": "support", "context": {}}
+{"term": "supported", "context": {"robohub": 1.0}}
+{"term": "surveillance", "context": {"mapping": 1.0}}
+{"term": "sustainable", "context": {}}
+{"term": "system", "context": {"about": 0.14594942, "impactful": 0.25494948, "impactful stories": 0.28231004, "impactful stories about": 0.29965009, "intro": 0.26764924, "operating": 0.32433141, "robot": 0.15188974, "robot operating": 0.35287344, "ros": 0.26961028, "stories": 0.2437475, "stories about": 0.26764924, "tell": 0.23372698, "tell impactful": 0.26764924, "tell impactful stories": 0.29965009}}
+{"term": "systems", "context": {"intelligent": 1.0}}
+{"term": "talk", "context": {"chatted": 0.30017582, "claire": 0.32343592, "claire chatted": 0.32216439, "episode": 0.32216439, "latest": 0.29196011, "latest episode": 0.31126667, "podcast": 0.36049319, "podcast claire": 0.34729734, "podcast claire chatted": 0.36204904, "robot": 0.18419002}}
+{"term": "talk episode", "context": {"robot": 1.0}}
+{"term": "talk podcast", "context": {"chatted": 0.36146662, "claire": 0.38699498, "claire chatted": 0.38559945, "episode": 0.38559945, "latest": 0.35244973, "latest episode": 0.37363902, "robot": 0.23417016, "university": 0.32177679}}
+{"term": "talk podcast claire", "context": {"about": 0.33943213, "chatted": 0.37503818, "episode": 0.4003881, "latest": 0.42411194, "latest episode": 0.44636986, "robot": 0.22610874, "university": 0.39189208}}
+{"term": "tasks", "context": {}}
+{"term": "team", "context": {}}
+{"term": "teams", "context": {}}
+{"term": "tech", "context": {}}
+{"term": "technology", "context": {}}
+{"term": "teens", "context": {"adults": 0.48450455, "guide": 0.42924669, "progress": 0.4268225, "quick": 0.42924669, "quick guide": 0.44494585, "robotics": 0.12882407}}
+{"term": "tell", "context": {"about": 0.22034573, "impactful": 0.34698519, "impactful stories": 0.37877349, "impactful stories about": 0.39891966, "learn": 0.31013502, "like": 0.3134837, "robot": 0.13362261, "stories": 0.33397039, "stories about": 0.36174014, "system": 0.27155084}}
+{"term": "tell impactful", "context": {"about": 0.30172399, "learn": 0.40601962, "like": 0.40990931, "robot": 0.20098991, "stories": 0.43370583, "stories about": 0.46596205, "system": 0.36120179}}
+{"term": "tell impactful stories", "context": {"about": 0.39848161, "learn": 0.51897642, "like": 0.52347026, "robot": 0.28210153, "system": 0.46719749}}
+{"term": "templeton", "context": {"brad": 0.47052244, "com": 0.47052244, "robocars": 0.51267, "robocars com": 0.54257418}}
+{"term": "templeton robocars", "context": {"brad": 0.70710678, "com": 0.70710678}}
+{"term": "templeton robocars com", "context": {"brad": 1.0}}
+{"term": "thanks", "context": {}}
+{"term": "there", "context": {}}
+{"term": "think", "context": {}}
+{"term": "through", "context": {}}
+{"term": "time", "context": {"robots": 1.0}}
+{"term": "topic", "context": {"browse": 1.0}}
+{"term": "topics", "context": {"articles": 0.49237746, "other": 0.49237746, "other articles": 0.52220044, "similar": 0.49237746}}
+{"term": "touch", "context": {}}
+{"term": "toward", "context": {}}
+{"term": "toyota", "context": {}}
+{"term": "training", "context": {"communicators": 0.41715486, "generation": 0.40833209, "next": 0.30344581, "next generation": 0.43725139, "robotics": 0.10378644, "science": 0.41715486, "science communicators": 0.43725139}}
+{"term": "trust", "context": {"robot": 1.0}}
+{"term": "tweet", "context": {}}
+{"term": "twitter", "context": {}}
+{"term": "two", "context": {}}
+{"term": "understand", "context": {}}
+{"term": "understanding", "context": {"artificial": 0.49225984, "artificial intelligence": 0.55751787, "association": 0.45225471, "intelligence": 0.49225984}}
+{"term": "underwater", "context": {}}
+{"term": "university", "context": {"about": 0.18559163, "all": 0.26458797, "all about": 0.29808932, "bristol": 0.47004214, "chatted": 0.21046495, "claire": 0.21731726, "claire chatted": 0.22817364, "learning": 0.23190988, "podcast": 0.20751664, "podcast claire": 0.24841469, "podcast claire chatted": 0.26029511, "robot": 0.04713904, "robot talk podcast": 0.25418009, "robots": 0.13538402, "talk podcast": 0.23612003, "talk podcast claire": 0.27376402}}
+{"term": "use", "context": {}}
+{"term": "using", "context": {}}
+{"term": "valley", "context": {"robotics": 0.35760454, "silicon": 0.93387312}}
+{"term": "valley robotics", "context": {"silicon": 1.0}}
+{"term": "very", "context": {}}
+{"term": "via", "context": {}}
+{"term": "videos", "context": {"holiday": 1.0}}
+{"term": "view", "context": {"comments": 1.0}}
+{"term": "view comments", "context": {}}
+{"term": "views", "context": {}}
+{"term": "visibility", "context": {"campaign": 0.33650742, "crowdfunding": 0.35185858, "crowdfunding page": 0.37001513, "increase": 0.31148019, "join": 0.32320965, "page": 0.33650742, "robohub": 0.14340302, "robohub crowdfunding": 0.37001513, "robohub crowdfunding page": 0.39223697}}
+{"term": "vision", "context": {}}
+{"term": "walk", "context": {"across": 0.46541678, "balance": 0.42902651, "cube": 0.44569827, "desk": 0.46541678, "jump": 0.42902651}}
+{"term": "walk across", "context": {"balance": 0.48552907, "cube": 0.50339169, "desk": 0.52451868, "jump": 0.48552907}}
+{"term": "want", "context": {}}
+{"term": "warfare", "context": {"focus": 0.68825938, "robots": 0.7254647}}
+{"term": "way", "context": {}}
+{"term": "while", "context": {}}
+{"term": "why", "context": {}}
+{"term": "wider", "context": {"audience": 0.23712125, "available": 0.24505489, "gen": 0.27356926, "gen now": 0.29847896, "gen now available": 0.31375801, "nao": 0.24505489, "nao next": 0.27356926, "nao next gen": 0.31375801, "next": 0.21150809, "next gen": 0.29847896, "next gen now": 0.33182929, "now": 0.26312618, "now available": 0.27356926}}
+{"term": "wider audience", "context": {"available": 0.25329858, "gen": 0.2818479, "gen now": 0.30678812, "gen now available": 0.3220859, "nao": 0.25329858, "nao next": 0.2818479, "nao next gen": 0.3220859, "next": 0.21971067, "next gen": 0.30678812, "next gen now": 0.34017933, "now": 0.27139202, "now available": 0.2818479}}
+{"term": "without", "context": {}}
+{"term": "women", "context": {"robotics": 1.0}}
+{"term": "won", "context": {}}
+{"term": "word", "context": {"help": 0.39462199, "help spreading": 0.42023778, "need": 0.36209574, "need help": 0.42023778, "need help spreading": 0.47837982, "spreading": 0.36209574}}
+{"term": "work", "context": {"cars": 0.36062316, "driving": 0.36361321, "driving cars": 0.42682024, "robots": 0.21039771, "self": 0.32868873, "self driving": 0.39613785, "self driving cars": 0.49631862}}
+{"term": "working", "context": {}}
+{"term": "world", "context": {"first": 0.94465013, "robotics": 0.32807946}}
+{"term": "year", "context": {}}
+{"term": "years", "context": {}}
+{"term": "youku", "context": {}}
+{"term": "youtube", "context": {}}

@@ -1,0 +1,561 @@
+term	document_frequency	balanced_rate
+able	6	0.25000000
+about	22	0.91666667
+about claude	7	0.29166667
+above	12	0.50000000
+above image	6	0.25000000
+access	7	0.29166667
+add	15	0.62500000
+additional	9	0.37500000
+address	5	0.20833333
+admin	7	0.29166667
+admin api	7	0.29166667
+administration	7	0.29166667
+advanced	6	0.25000000
+after	7	0.29166667
+again	5	0.20833333
+against	5	0.20833333
+all	16	0.66666667
+allows	8	0.33333333
+always	6	0.25000000
+analysis	5	0.20833333
+another	6	0.25000000
+answer	13	0.54166667
+answers	6	0.25000000
+anthropic	15	0.62500000
+anthropic cookbook	11	0.45833333
+anthropic courses	7	0.29166667
+anthropic home	15	0.62500000
+anthropic home page	15	0.62500000
+anthropic privacy	7	0.29166667
+anthropic privacy policy	7	0.29166667
+any	18	0.75000000
+any idea	5	0.20833333
+api	12	0.50000000
+api call	6	0.25000000
+api reference	9	0.37500000
+applications	7	0.29166667
+arrive	8	0.33333333
+article	9	0.37500000
+ask	10	0.41666667
+ask claude	5	0.20833333
+asked	7	0.29166667
+assistance	5	0.20833333
+automatically	5	0.20833333
+available	7	0.29166667
+background	10	0.41666667
+background listen	6	0.25000000
+bar	9	0.37500000
+bar bar	7	0.29166667
+bar bar bar	5	0.20833333
+bar downloads	5	0.20833333
+based	7	0.29166667
+batch	7	0.29166667
+batch processing	7	0.29166667
+before	12	0.50000000
+below	8	0.33333333
+best	16	0.66666667
+best practices	6	0.25000000
+beta	7	0.29166667
+better	8	0.33333333
+big	7	0.29166667
+bit	7	0.29166667
+book	6	0.25000000
+both	7	0.29166667
+box	5	0.20833333
+build	9	0.37500000
+button	5	0.20833333
+caching	7	0.29166667
+call	9	0.37500000
+calling	15	0.62500000
+capabilities	11	0.45833333
+card	9	0.37500000
+case	7	0.29166667
+cases	15	0.62500000
+center	7	0.29166667
+chain	5	0.20833333
+change	5	0.20833333
+chat	5	0.20833333
+check	9	0.37500000
+check out	6	0.25000000
+children	5	0.20833333
+choice	5	0.20833333
+claude	15	0.62500000
+clear	10	0.41666667
+code	8	0.33333333
+coding	5	0.20833333
+command	6	0.25000000
+community	7	0.29166667
+complete	5	0.20833333
+complex	8	0.33333333
+compliance	7	0.29166667
+computer	9	0.37500000
+computer use	7	0.29166667
+computer use beta	7	0.29166667
+consider	10	0.41666667
+console	13	0.54166667
+content	13	0.54166667
+content moderation	8	0.33333333
+context	13	0.54166667
+context protocol	7	0.29166667
+context protocol mcp	7	0.29166667
+control	6	0.25000000
+cookbook	11	0.45833333
+copy	10	0.41666667
+cost	5	0.20833333
+counting	7	0.29166667
+country	8	0.33333333
+courses	7	0.29166667
+create	7	0.29166667
+creating	5	0.20833333
+criteria	7	0.29166667
+current	5	0.20833333
+custom	7	0.29166667
+data	6	0.25000000
+dealings	6	0.25000000
+define	7	0.29166667
+define success	7	0.29166667
+define success criteria	7	0.29166667
+demonstrate	5	0.20833333
+deprecations	7	0.29166667
+desired	5	0.20833333
+despite	9	0.37500000
+despite despite	5	0.20833333
+details	7	0.29166667
+develop	8	0.33333333
+develop test	7	0.29166667
+develop test cases	7	0.29166667
+developer	13	0.54166667
+developer console	13	0.54166667
+developer discord	12	0.50000000
+developer newsletter	7	0.29166667
+developers	5	0.20833333
+dhh	5	0.20833333
+different	8	0.33333333
+direct	7	0.29166667
+directly	7	0.29166667
+discord	13	0.54166667
+documentation	6	0.25000000
+doesn	5	0.20833333
+doing	8	0.33333333
+don	10	0.41666667
+downloads	5	0.20833333
+due	5	0.20833333
+each	9	0.37500000
+effective	6	0.25000000
+embeddings	15	0.62500000
+empirical	8	0.33333333
+empirical performance	8	0.33333333
+empirical performance evaluations	8	0.33333333
+eng	8	0.33333333
+eng eng	7	0.29166667
+engineering	15	0.62500000
+english	22	0.91666667
+enhancement	9	0.37500000
+ensure	8	0.33333333
+entire	7	0.29166667
+equal	6	0.25000000
+error	5	0.20833333
+evaluate	8	0.33333333
+evaluation	7	0.29166667
+evaluation tool	7	0.29166667
+evaluations	8	0.33333333
+even	10	0.41666667
+example	11	0.45833333
+examples	9	0.37500000
+exciting	5	0.20833333
+experience	5	0.20833333
+explanation	5	0.20833333
+explore	10	0.41666667
+extract	6	0.25000000
+failed	11	0.45833333
+family	5	0.20833333
+features	5	0.20833333
+file	5	0.20833333
+find	14	0.58333333
+first	12	0.50000000
+follow	9	0.37500000
+following	14	0.58333333
+form	5	0.20833333
+format	6	0.25000000
+full	7	0.29166667
+function	15	0.62500000
+function calling	15	0.62500000
+further	6	0.25000000
+generate	7	0.29166667
+generated	7	0.29166667
+generating	5	0.20833333
+generation	15	0.62500000
+get	24	1.00000000
+get rid	7	0.29166667
+get started	15	0.62500000
+getting	6	0.25000000
+give	7	0.29166667
+give claude	5	0.20833333
+given	9	0.37500000
+glossary	15	0.62500000
+google	15	0.62500000
+google sheets	15	0.62500000
+google sheets add	15	0.62500000
+ground	5	0.20833333
+ground listen	5	0.20833333
+guardrails	7	0.29166667
+guide	11	0.45833333
+guides	15	0.62500000
+guidesapi	8	0.33333333
+guidesapi referenceprompt	8	0.33333333
+guidesapi referenceprompt library	8	0.33333333
+happening	6	0.25000000
+having	7	0.29166667
+heed	7	0.29166667
+help	14	0.58333333
+helpful	8	0.33333333
+here	14	0.58333333
+high	6	0.25000000
+higher	6	0.25000000
+him	5	0.20833333
+home	19	0.79166667
+home page	15	0.62500000
+however	5	0.20833333
+http	10	0.41666667
+http bit	5	0.20833333
+idea	8	0.33333333
+image	13	0.54166667
+images	5	0.20833333
+implement	5	0.20833333
+important	10	0.41666667
+improve	5	0.20833333
+improved	5	0.20833333
+include	6	0.25000000
+including	6	0.25000000
+information	13	0.54166667
+initial	7	0.29166667
+initial setup	7	0.29166667
+input	8	0.33333333
+inputs	6	0.25000000
+instructions	10	0.41666667
+interest	6	0.25000000
+internet	9	0.37500000
+into	10	0.41666667
+intro	10	0.41666667
+issue	7	0.29166667
+jehovah	5	0.20833333
+just	11	0.45833333
+justly	5	0.20833333
+keep	5	0.20833333
+key	13	0.54166667
+know	8	0.33333333
+language	6	0.25000000
+languages	5	0.20833333
+latency	10	0.41666667
+laughter	6	0.25000000
+law	5	0.20833333
+learn	12	0.50000000
+learn about	9	0.37500000
+learn about claude	7	0.29166667
+legal	7	0.29166667
+legal center	7	0.29166667
+length	5	0.20833333
+let	11	0.45833333
+level	7	0.29166667
+library	15	0.62500000
+like	17	0.70833333
+limit	5	0.20833333
+limits	5	0.20833333
+link	8	0.33333333
+list	8	0.33333333
+listen	9	0.37500000
+listen listen	7	0.29166667
+long	8	0.33333333
+long context	5	0.20833333
+make	13	0.54166667
+make sure	5	0.20833333
+married	6	0.25000000
+match	7	0.29166667
+matter	8	0.33333333
+mcp	7	0.29166667
+message	12	0.50000000
+message part	5	0.20833333
+messages	6	0.25000000
+messages api	5	0.20833333
+mighty	6	0.25000000
+model	13	0.54166667
+model card	7	0.29166667
+model context	7	0.29166667
+model context protocol	7	0.29166667
+model deprecations	7	0.29166667
+models	15	0.62500000
+models overview	9	0.37500000
+moderation	8	0.33333333
+more	13	0.54166667
+more information	5	0.20833333
+most	10	0.41666667
+multilingual	8	0.33333333
+multilingual support	7	0.29166667
+multiple	6	0.25000000
+must	5	0.20833333
+name	9	0.37500000
+names	7	0.29166667
+navigation	15	0.62500000
+necessary	5	0.20833333
+need	8	0.33333333
+needed	6	0.25000000
+needs	7	0.29166667
+new	10	0.41666667
+news	12	0.50000000
+news page	8	0.33333333
+news report	9	0.37500000
+news stories	9	0.37500000
+newsletter	7	0.29166667
+next	8	0.33333333
+next steps	5	0.20833333
+note	18	0.75000000
+notes	7	0.29166667
+now	8	0.33333333
+number	6	0.25000000
+offers	5	0.20833333
+one	12	0.50000000
+only	11	0.45833333
+optimize	5	0.20833333
+optional	5	0.20833333
+opus	5	0.20833333
+org	5	0.20833333
+other	14	0.58333333
+out	15	0.62500000
+output	11	0.45833333
+outputs	8	0.33333333
+over	8	0.33333333
+overview	15	0.62500000
+own	9	0.37500000
+page	24	1.00000000
+page helpful	7	0.29166667
+page part	7	0.29166667
+page plz	5	0.20833333
+parameters	6	0.25000000
+part	10	0.41666667
+part bar	6	0.25000000
+part despite	9	0.37500000
+part part	9	0.37500000
+part part part	9	0.37500000
+particularly	5	0.20833333
+past	6	0.25000000
+pdf	7	0.29166667
+pdf support	7	0.29166667
+people	6	0.25000000
+per	8	0.33333333
+performance	14	0.58333333
+performance enhancement	8	0.33333333
+performance evaluations	8	0.33333333
+phone	8	0.33333333
+pix	5	0.20833333
+pixbu	6	0.25000000
+please	9	0.37500000
+plg	9	0.37500000
+plg plg	5	0.20833333
+plo	8	0.33333333
+pls	6	0.25000000
+plz	9	0.37500000
+plz listen	5	0.20833333
+plz part	9	0.37500000
+plz plz	6	0.25000000
+policy	7	0.29166667
+post	8	0.33333333
+practices	6	0.25000000
+pricing	5	0.20833333
+privacy	7	0.29166667
+privacy policy	7	0.29166667
+problem	10	0.41666667
+problems	5	0.20833333
+process	8	0.33333333
+processing	11	0.45833333
+production	9	0.37500000
+production guides	8	0.33333333
+program	7	0.29166667
+prompt	15	0.62500000
+prompt caching	7	0.29166667
+prompt engineering	15	0.62500000
+prompt library	12	0.50000000
+prompting	7	0.29166667
+prompts	13	0.54166667
+protocol	7	0.29166667
+protocol mcp	7	0.29166667
+provide	9	0.37500000
+provided	5	0.20833333
+provides	5	0.20833333
+purpose	5	0.20833333
+quality	8	0.33333333
+queries	5	0.20833333
+question	14	0.58333333
+questions	15	0.62500000
+quickstart	9	0.37500000
+quickstart guide	8	0.33333333
+radio	9	0.37500000
+radio listen	9	0.37500000
+reach	5	0.20833333
+reach out	5	0.20833333
+read	7	0.29166667
+real	6	0.25000000
+really	5	0.20833333
+reasoning	5	0.20833333
+recommend	5	0.20833333
+reduce	6	0.25000000
+reducing	8	0.33333333
+reducing latency	8	0.33333333
+reference	10	0.41666667
+referenceprompt	8	0.33333333
+referenceprompt library	8	0.33333333
+release	7	0.29166667
+release notes	7	0.29166667
+relevant	8	0.33333333
+report	10	0.41666667
+request	7	0.29166667
+requests	6	0.25000000
+require	6	0.25000000
+resources	11	0.45833333
+response	14	0.58333333
+responses	6	0.25000000
+results	9	0.37500000
+review	5	0.20833333
+rid	7	0.29166667
+right	14	0.58333333
+role	7	0.29166667
+run	5	0.20833333
+same	14	0.58333333
+same sex	7	0.29166667
+search	16	0.66666667
+security	7	0.29166667
+see	15	0.62500000
+seg	6	0.25000000
+select	5	0.20833333
+sending	5	0.20833333
+sent	5	0.20833333
+separate	6	0.25000000
+server	5	0.20833333
+set	6	0.25000000
+setup	7	0.29166667
+sex	7	0.29166667
+share	8	0.33333333
+sheets	15	0.62500000
+sheets add	15	0.62500000
+shown	6	0.25000000
+similar	9	0.37500000
+similar problem	6	0.25000000
+simple	5	0.20833333
+single	12	0.50000000
+some	10	0.41666667
+sonnet	6	0.25000000
+special	10	0.41666667
+specific	11	0.45833333
+speed	5	0.20833333
+standard	5	0.20833333
+start	7	0.29166667
+started	15	0.62500000
+state	5	0.20833333
+states	7	0.29166667
+states listen	5	0.20833333
+status	7	0.29166667
+step	7	0.29166667
+steps	8	0.33333333
+still	10	0.41666667
+stories	9	0.37500000
+story	8	0.33333333
+strategies	6	0.25000000
+strengthen	7	0.29166667
+strengthen guardrails	7	0.29166667
+student	8	0.33333333
+success	8	0.33333333
+success criteria	7	0.29166667
+support	15	0.62500000
+sure	9	0.37500000
+switch	8	0.33333333
+switch theme	8	0.33333333
+system	9	0.37500000
+system status	7	0.29166667
+tags	7	0.29166667
+task	6	0.25000000
+tasks	13	0.54166667
+team	5	0.20833333
+techniques	6	0.25000000
+tef	5	0.20833333
+tender	6	0.25000000
+terms	5	0.20833333
+test	10	0.41666667
+test cases	7	0.29166667
+text	17	0.70833333
+text generation	15	0.62500000
+theme	8	0.33333333
+there	9	0.37500000
+thing	6	0.25000000
+think	5	0.20833333
+through	9	0.37500000
+thumbnail	6	0.25000000
+thumbnail image	5	0.20833333
+time	11	0.45833333
+tips	6	0.25000000
+token	9	0.37500000
+token counting	7	0.29166667
+tokens	6	0.25000000
+too	8	0.33333333
+tool	15	0.62500000
+tool use	15	0.62500000
+tool use function	15	0.62500000
+top	6	0.25000000
+troubleshooting	10	0.41666667
+true	6	0.25000000
+try	5	0.20833333
+type	5	0.20833333
+understand	5	0.20833333
+united	7	0.29166667
+united states	7	0.29166667
+united states listen	5	0.20833333
+usage	5	0.20833333
+use	16	0.66666667
+use beta	7	0.29166667
+use case	5	0.20833333
+use cases	15	0.62500000
+use examples	5	0.20833333
+use function	15	0.62500000
+use function calling	15	0.62500000
+use prompt	5	0.20833333
+used	5	0.20833333
+user	16	0.66666667
+user guides	7	0.29166667
+user guidesapi	8	0.33333333
+user guidesapi referenceprompt	8	0.33333333
+users	6	0.25000000
+using	15	0.62500000
+various	7	0.29166667
+various tasks	5	0.20833333
+version	6	0.25000000
+very	6	0.25000000
+via	9	0.37500000
+view	5	0.20833333
+vision	16	0.66666667
+visit	8	0.33333333
+want	10	0.41666667
+way	13	0.54166667
+web	8	0.33333333
+welcome	16	0.66666667
+well	8	0.33333333
+whether	5	0.20833333
+while	10	0.41666667
+whole	5	0.20833333
+why	11	0.45833333
+window	7	0.29166667
+within	6	0.25000000
+without	8	0.33333333
+witnesses	6	0.25000000
+wives	9	0.37500000
+wives bar	5	0.20833333
+word	6	0.25000000
+work	6	0.25000000
+works	7	0.29166667
+world	9	0.37500000
+write	5	0.20833333
+www	7	0.29166667
+xml	7	0.29166667
+xml tags	6	0.25000000
+year	6	0.25000000
+yes	5	0.20833333
+yesno	7	0.29166667
+yet	5	0.20833333

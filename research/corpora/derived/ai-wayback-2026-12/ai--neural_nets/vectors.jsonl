@@ -1,0 +1,928 @@
+{"term": "ability", "context": {}}
+{"term": "able", "context": {}}
+{"term": "about", "context": {"more": 0.27611738, "one": 0.2373522, "reasoning": 0.48088284, "talk": 0.48088284, "think": 0.48088284, "very": 0.41674718}}
+{"term": "above", "context": {}}
+{"term": "accuracy", "context": {}}
+{"term": "acknowledgments", "context": {}}
+{"term": "activation", "context": {}}
+{"term": "actually", "context": {}}
+{"term": "add", "context": {}}
+{"term": "added", "context": {}}
+{"term": "addition", "context": {}}
+{"term": "advantage", "context": {}}
+{"term": "after", "context": {"all": 0.85964506, "layer": 0.51089174}}
+{"term": "after all", "context": {}}
+{"term": "again", "context": {}}
+{"term": "alex", "context": {}}
+{"term": "alexnet", "context": {}}
+{"term": "algebra", "context": {"linear": 1.0}}
+{"term": "algorithm", "context": {}}
+{"term": "algorithms", "context": {}}
+{"term": "aligned", "context": {}}
+{"term": "all", "context": {"after": 0.66446784, "other": 0.74731686}}
+{"term": "allow", "context": {}}
+{"term": "allowing", "context": {}}
+{"term": "allows", "context": {}}
+{"term": "along", "context": {}}
+{"term": "already", "context": {}}
+{"term": "although", "context": {}}
+{"term": "always", "context": {}}
+{"term": "amazon", "context": {}}
+{"term": "amodei", "context": {"dario": 1.0}}
+{"term": "amount", "context": {}}
+{"term": "analysis", "context": {}}
+{"term": "another", "context": {}}
+{"term": "answer", "context": {}}
+{"term": "any", "context": {}}
+{"term": "appendix", "context": {}}
+{"term": "application", "context": {}}
+{"term": "applications", "context": {}}
+{"term": "applied", "context": {}}
+{"term": "applies", "context": {}}
+{"term": "apply", "context": {}}
+{"term": "applying", "context": {}}
+{"term": "approach", "context": {}}
+{"term": "approximate", "context": {}}
+{"term": "arange", "context": {}}
+{"term": "architecture", "context": {}}
+{"term": "architectures", "context": {}}
+{"term": "aren", "context": {}}
+{"term": "around", "context": {}}
+{"term": "array", "context": {}}
+{"term": "artifacts", "context": {}}
+{"term": "asking", "context": {}}
+{"term": "assume", "context": {}}
+{"term": "attention", "context": {"based": 0.46810188, "mechanisms": 0.55203892, "pooling": 0.55203892, "self": 0.41398876}}
+{"term": "attention mechanisms", "context": {}}
+{"term": "attention pooling", "context": {}}
+{"term": "augmentation", "context": {"image": 1.0}}
+{"term": "authors", "context": {}}
+{"term": "automatic", "context": {}}
+{"term": "automatically", "context": {}}
+{"term": "average", "context": {}}
+{"term": "avoid", "context": {}}
+{"term": "aware", "context": {}}
+{"term": "back", "context": {}}
+{"term": "backpropagation", "context": {}}
+{"term": "backward", "context": {}}
+{"term": "based", "context": {"attention": 0.7628225, "model": 0.64660795}}
+{"term": "basic", "context": {}}
+{"term": "basis", "context": {}}
+{"term": "batch", "context": {"size": 1.0}}
+{"term": "batch size", "context": {}}
+{"term": "bayes", "context": {"naive": 1.0}}
+{"term": "because", "context": {}}
+{"term": "becomes", "context": {}}
+{"term": "before", "context": {}}
+{"term": "begin", "context": {"begin split": 0.74742006, "split": 0.66435176}}
+{"term": "begin split", "context": {"begin": 1.0}}
+{"term": "behavior", "context": {}}
+{"term": "behind", "context": {}}
+{"term": "below", "context": {}}
+{"term": "benefit", "context": {}}
+{"term": "bengio", "context": {}}
+{"term": "best", "context": {}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {}}
+{"term": "bias", "context": {}}
+{"term": "big", "context": {}}
+{"term": "bit", "context": {}}
+{"term": "blocks", "context": {"networks": 0.27160558, "networks using": 0.66513236, "using": 0.41066635, "vgg": 0.56141117}}
+{"term": "blocks vgg", "context": {"networks": 0.35039839, "networks using": 0.78862976, "using": 0.50525644}}
+{"term": "blog", "context": {"colah": 0.74926692, "research": 0.66226814}}
+{"term": "book", "context": {}}
+{"term": "bootstrap", "context": {"using": 1.0}}
+{"term": "both", "context": {}}
+{"term": "boxes", "context": {}}
+{"term": "build", "context": {}}
+{"term": "building", "context": {}}
+{"term": "built", "context": {"oinkina": 1.0}}
+{"term": "calculate", "context": {}}
+{"term": "calculus", "context": {}}
+{"term": "call", "context": {}}
+{"term": "called", "context": {}}
+{"term": "care", "context": {}}
+{"term": "case", "context": {}}
+{"term": "cases", "context": {}}
+{"term": "categories", "context": {}}
+{"term": "certain", "context": {}}
+{"term": "chain", "context": {}}
+{"term": "challenging", "context": {}}
+{"term": "change", "context": {}}
+{"term": "changes", "context": {}}
+{"term": "changing", "context": {}}
+{"term": "channels", "context": {}}
+{"term": "chapter", "context": {}}
+{"term": "chapters", "context": {}}
+{"term": "check", "context": {}}
+{"term": "class", "context": {}}
+{"term": "classes", "context": {}}
+{"term": "classification", "context": {"image": 1.0}}
+{"term": "classifier", "context": {}}
+{"term": "close", "context": {}}
+{"term": "closely", "context": {}}
+{"term": "cnns", "context": {}}
+{"term": "code", "context": {}}
+{"term": "colab", "context": {"jax": 0.49410293, "mxnet": 0.29190305, "notebook": 0.30792087, "open": 0.29591252, "pytorch": 0.49410293, "tensorflow": 0.49410293}}
+{"term": "colab jax", "context": {}}
+{"term": "colab mxnet", "context": {}}
+{"term": "colab pytorch", "context": {}}
+{"term": "colab tensorflow", "context": {}}
+{"term": "colah", "context": {"blog": 1.0}}
+{"term": "combine", "context": {}}
+{"term": "come", "context": {}}
+{"term": "comes", "context": {}}
+{"term": "comment", "context": {}}
+{"term": "comments", "context": {}}
+{"term": "common", "context": {}}
+{"term": "community", "context": {}}
+{"term": "comparing", "context": {}}
+{"term": "complex", "context": {}}
+{"term": "complicated", "context": {}}
+{"term": "components", "context": {"key": 1.0}}
+{"term": "computation", "context": {}}
+{"term": "computational", "context": {"graphs": 1.0}}
+{"term": "computational graphs", "context": {}}
+{"term": "computationally", "context": {}}
+{"term": "compute", "context": {}}
+{"term": "computer", "context": {"vision": 1.0}}
+{"term": "computer vision", "context": {}}
+{"term": "computing", "context": {}}
+{"term": "concepts", "context": {}}
+{"term": "concrete", "context": {}}
+{"term": "connected", "context": {"fully": 0.58107749, "layer": 0.39537836, "layers": 0.48576273, "two": 0.51967247}}
+{"term": "connected layer", "context": {"fully": 1.0}}
+{"term": "connected layers", "context": {"fully": 1.0}}
+{"term": "consider", "context": {}}
+{"term": "contains", "context": {}}
+{"term": "content", "context": {}}
+{"term": "contents", "context": {"table": 1.0}}
+{"term": "context", "context": {}}
+{"term": "continuous", "context": {}}
+{"term": "contribute", "context": {}}
+{"term": "control", "context": {}}
+{"term": "conv", "context": {"modular": 0.489621, "modular perspective": 0.52991871, "nets": 0.489621, "perspective": 0.489621}}
+{"term": "conv nets", "context": {"modular": 0.56273337, "modular perspective": 0.60552647, "perspective": 0.56273337}}
+{"term": "convolution", "context": {}}
+{"term": "convolutional", "context": {"deep": 0.19146752, "fully": 0.4946797, "networks": 0.36063789, "neural": 0.43500807, "neural networks": 0.51747461, "using": 0.36271271}}
+{"term": "convolutional networks", "context": {}}
+{"term": "convolutional neural", "context": {"deep": 0.42017872, "networks": 0.61477332, "using": 0.66746057}}
+{"term": "convolutional neural networks", "context": {"deep": 0.57637863, "using": 0.81718276}}
+{"term": "convolutions", "context": {}}
+{"term": "core", "context": {}}
+{"term": "corresponding", "context": {}}
+{"term": "cost", "context": {}}
+{"term": "course", "context": {}}
+{"term": "cpu", "context": {}}
+{"term": "create", "context": {}}
+{"term": "custom", "context": {"layers": 1.0}}
+{"term": "custom layers", "context": {}}
+{"term": "d2l", "context": {"d2l import": 0.32094188, "d2l import mxnet": 0.41676828, "d2l import torch": 0.41676828, "import": 0.26419441, "import mxnet": 0.41676828, "import torch": 0.41676828, "mxnet": 0.21768759, "torch": 0.29159311}}
+{"term": "d2l import", "context": {"d2l": 0.54572719, "mxnet": 0.52635404, "torch": 0.65202243}}
+{"term": "d2l import mxnet", "context": {"d2l": 1.0}}
+{"term": "d2l import torch", "context": {"d2l": 1.0}}
+{"term": "dario", "context": {"amodei": 1.0}}
+{"term": "dario amodei", "context": {}}
+{"term": "data", "context": {}}
+{"term": "dataset", "context": {}}
+{"term": "datasets", "context": {}}
+{"term": "deal", "context": {}}
+{"term": "decay", "context": {"weight": 1.0}}
+{"term": "decision", "context": {}}
+{"term": "deep", "context": {"convolutional": 0.13255651, "convolutional neural": 0.24033314, "convolutional neural networks": 0.33854452, "deep learning": 0.01363915, "dive": 0.16362123, "dive into": 0.24176038, "dive into deep": 0.12245837, "documentation": 0.1285302, "into": 0.19755398, "into deep": 0.07088462, "into deep learning": 0.12245837, "learning": 0.1612443, "learning models": 0.43532865, "models": 0.31590786, "network": 0.11555087, "networks": 0.0464782, "neural": 0.09289175, "neural networks": 0.16012855, "powerful": 0.43532865, "representations": 0.28192942}}
+{"term": "deep convolutional", "context": {"networks": 0.49278174, "neural": 0.54845306, "neural networks": 0.67554822}}
+{"term": "deep convolutional neural", "context": {"networks": 1.0}}
+{"term": "deep learning", "context": {"deep": 0.01718981, "dive": 0.34560452, "dive into": 0.44408556, "documentation": 0.30137828, "into": 0.37532945, "models": 0.45454288, "representations": 0.49471178}}
+{"term": "deep neural", "context": {}}
+{"term": "deeper", "context": {"into": 0.75982364, "networks": 0.65012925}}
+{"term": "def", "context": {"init": 0.5423038, "init self": 0.66819204, "self": 0.50933877}}
+{"term": "def init", "context": {"self": 1.0}}
+{"term": "def init self", "context": {}}
+{"term": "define", "context": {}}
+{"term": "defined", "context": {}}
+{"term": "degree", "context": {}}
+{"term": "dense", "context": {"layers": 1.0}}
+{"term": "depth", "context": {}}
+{"term": "derivative", "context": {}}
+{"term": "derivatives", "context": {}}
+{"term": "descent", "context": {"gradient": 0.57883355, "stochastic": 0.50661829, "stochastic gradient": 0.63897545}}
+{"term": "described", "context": {}}
+{"term": "describing", "context": {}}
+{"term": "design", "context": {}}
+{"term": "designs", "context": {}}
+{"term": "details", "context": {}}
+{"term": "different", "context": {"there": 0.70891821, "very": 0.7052907}}
+{"term": "differentiation", "context": {}}
+{"term": "difficult", "context": {}}
+{"term": "dimensional", "context": {}}
+{"term": "dimensionality", "context": {}}
+{"term": "direction", "context": {}}
+{"term": "directly", "context": {}}
+{"term": "discuss", "context": {}}
+{"term": "discussed", "context": {}}
+{"term": "discussion", "context": {}}
+{"term": "discussions", "context": {}}
+{"term": "disqus", "context": {}}
+{"term": "distribution", "context": {}}
+{"term": "dive", "context": {"deep": 0.23635332, "deep learning": 0.39611156, "documentation": 0.27262028, "into": 0.35737876, "into deep": 0.47880351, "into deep learning": 0.55330256, "learning": 0.22314754}}
+{"term": "dive into", "context": {"deep": 0.43566953, "deep learning": 0.63497228, "documentation": 0.48091355, "learning": 0.41919497}}
+{"term": "dive into deep", "context": {"deep": 0.25289858, "documentation": 0.71857088, "learning": 0.64784118}}
+{"term": "document", "context": {}}
+{"term": "documentation", "context": {"deep": 0.17026671, "deep learning": 0.31677622, "dive": 0.2500119, "dive into": 0.35352451, "dive into deep": 0.46093139, "into": 0.28125553, "into deep": 0.39261053, "into deep learning": 0.46093139, "learning": 0.15815609}}
+{"term": "doesn", "context": {}}
+{"term": "dog", "context": {}}
+{"term": "dogs", "context": {}}
+{"term": "doing", "context": {}}
+{"term": "don", "context": {}}
+{"term": "done", "context": {}}
+{"term": "dot", "context": {}}
+{"term": "down", "context": {}}
+{"term": "dropout", "context": {}}
+{"term": "due", "context": {}}
+{"term": "during", "context": {}}
+{"term": "each", "context": {"layer": 0.600232, "one": 0.79982594}}
+{"term": "each layer", "context": {}}
+{"term": "earlier", "context": {}}
+{"term": "easier", "context": {}}
+{"term": "easily", "context": {}}
+{"term": "easy", "context": {}}
+{"term": "effective", "context": {}}
+{"term": "either", "context": {}}
+{"term": "element", "context": {}}
+{"term": "elements", "context": {}}
+{"term": "else", "context": {}}
+{"term": "embedding", "context": {"vectors": 1.0}}
+{"term": "encoding", "context": {}}
+{"term": "encountered", "context": {}}
+{"term": "end", "context": {"end split": 0.74742006, "split": 0.66435176}}
+{"term": "end split", "context": {"end": 1.0}}
+{"term": "enough", "context": {}}
+{"term": "entire", "context": {}}
+{"term": "environment", "context": {}}
+{"term": "equal", "context": {}}
+{"term": "error", "context": {}}
+{"term": "errors", "context": {}}
+{"term": "especially", "context": {}}
+{"term": "even", "context": {}}
+{"term": "every", "context": {}}
+{"term": "everyone", "context": {}}
+{"term": "everything", "context": {}}
+{"term": "exactly", "context": {}}
+{"term": "example", "context": {"network": 1.0}}
+{"term": "examples", "context": {}}
+{"term": "exciting", "context": {}}
+{"term": "exercises", "context": {}}
+{"term": "expect", "context": {}}
+{"term": "expensive", "context": {}}
+{"term": "experience", "context": {}}
+{"term": "experiments", "context": {}}
+{"term": "explaining", "context": {}}
+{"term": "explicitly", "context": {}}
+{"term": "exploration", "context": {}}
+{"term": "fact", "context": {}}
+{"term": "far", "context": {}}
+{"term": "fashion", "context": {}}
+{"term": "faster", "context": {}}
+{"term": "feature", "context": {}}
+{"term": "features", "context": {}}
+{"term": "feed", "context": {}}
+{"term": "feedback", "context": {}}
+{"term": "feel", "context": {}}
+{"term": "few", "context": {"last": 0.52648611, "only": 0.66755131, "years": 0.52648611}}
+{"term": "few years", "context": {"last": 1.0}}
+{"term": "field", "context": {}}
+{"term": "fig", "context": {}}
+{"term": "file", "context": {}}
+{"term": "final", "context": {"layer": 1.0}}
+{"term": "finally", "context": {}}
+{"term": "find", "context": {}}
+{"term": "finding", "context": {}}
+{"term": "fine", "context": {"tuning": 1.0}}
+{"term": "fine tuning", "context": {}}
+{"term": "first", "context": {"layer": 0.57926529, "two": 0.81513908}}
+{"term": "first two", "context": {}}
+{"term": "flow", "context": {}}
+{"term": "focus", "context": {}}
+{"term": "focused", "context": {}}
+{"term": "follow", "context": {}}
+{"term": "followed", "context": {}}
+{"term": "following", "context": {}}
+{"term": "follows", "context": {}}
+{"term": "footnotes", "context": {}}
+{"term": "form", "context": {}}
+{"term": "forward", "context": {"graphs": 0.6373874, "propagation": 0.77054351}}
+{"term": "forward propagation", "context": {}}
+{"term": "found", "context": {}}
+{"term": "four", "context": {}}
+{"term": "frac", "context": {}}
+{"term": "framework", "context": {}}
+{"term": "free", "context": {}}
+{"term": "fully", "context": {"connected": 0.39595917, "connected layer": 0.52761346, "connected layers": 0.52761346, "convolutional": 0.28003943, "layer": 0.21213924, "layers": 0.27372916, "two": 0.29683601}}
+{"term": "fully connected", "context": {"layer": 0.49704521, "layers": 0.59493614, "two": 0.63166213}}
+{"term": "fully connected layer", "context": {}}
+{"term": "fully connected layers", "context": {}}
+{"term": "function", "context": {}}
+{"term": "functional", "context": {}}
+{"term": "functions", "context": {}}
+{"term": "fundamental", "context": {}}
+{"term": "fundamentally", "context": {}}
+{"term": "further", "context": {}}
+{"term": "gaussian", "context": {}}
+{"term": "general", "context": {"neural": 1.0}}
+{"term": "generally", "context": {}}
+{"term": "generate", "context": {}}
+{"term": "get", "context": {"more": 1.0}}
+{"term": "gets", "context": {}}
+{"term": "getting", "context": {}}
+{"term": "give", "context": {}}
+{"term": "given", "context": {}}
+{"term": "gives", "context": {}}
+{"term": "global", "context": {}}
+{"term": "gluon", "context": {"import": 0.71268842, "mxnet": 0.70148073}}
+{"term": "gluon import", "context": {"mxnet": 1.0}}
+{"term": "going", "context": {}}
+{"term": "good", "context": {}}
+{"term": "google", "context": {}}
+{"term": "gpu", "context": {}}
+{"term": "gpus", "context": {}}
+{"term": "grad", "context": {}}
+{"term": "gradient", "context": {"descent": 0.72187771, "stochastic": 0.69202064}}
+{"term": "gradient descent", "context": {"stochastic": 1.0}}
+{"term": "gradients", "context": {}}
+{"term": "graphs", "context": {"computational": 0.75300287, "forward": 0.65801723}}
+{"term": "grateful", "context": {}}
+{"term": "great", "context": {}}
+{"term": "greater", "context": {}}
+{"term": "group", "context": {}}
+{"term": "groups", "context": {}}
+{"term": "hakyll", "context": {}}
+{"term": "hand", "context": {}}
+{"term": "happen", "context": {}}
+{"term": "happens", "context": {}}
+{"term": "hard", "context": {}}
+{"term": "having", "context": {}}
+{"term": "help", "context": {}}
+{"term": "helped", "context": {}}
+{"term": "helpful", "context": {}}
+{"term": "here", "context": {}}
+{"term": "hidden", "context": {"layer": 0.32648932, "layers": 0.36307068, "output": 0.49972948, "units": 0.71544032}}
+{"term": "high", "context": {}}
+{"term": "higher", "context": {}}
+{"term": "highlight", "context": {}}
+{"term": "however", "context": {}}
+{"term": "human", "context": {}}
+{"term": "hyperparameters", "context": {}}
+{"term": "idea", "context": {}}
+{"term": "ideas", "context": {}}
+{"term": "illustrated", "context": {}}
+{"term": "image", "context": {"augmentation": 0.70710678, "classification": 0.70710678}}
+{"term": "image augmentation", "context": {}}
+{"term": "image classification", "context": {}}
+{"term": "imagenet", "context": {}}
+{"term": "images", "context": {}}
+{"term": "implementation", "context": {"multilayer": 1.0}}
+{"term": "implemented", "context": {}}
+{"term": "import", "context": {"d2l": 0.33809911, "gluon": 0.44845276, "mxnet": 0.34842702, "mxnet gluon": 0.52582525, "npx": 0.37108027, "torch": 0.3859857}}
+{"term": "import mxnet", "context": {"d2l": 1.0}}
+{"term": "import torch", "context": {"d2l": 1.0}}
+{"term": "important", "context": {}}
+{"term": "improve", "context": {}}
+{"term": "including", "context": {}}
+{"term": "increase", "context": {}}
+{"term": "increasing", "context": {}}
+{"term": "indeed", "context": {}}
+{"term": "individual", "context": {}}
+{"term": "inference", "context": {}}
+{"term": "influenced", "context": {}}
+{"term": "information", "context": {"theory": 1.0}}
+{"term": "information theory", "context": {}}
+{"term": "init", "context": {"def": 0.5423038, "self": 0.50933877, "super": 0.66819204}}
+{"term": "init self", "context": {"def": 1.0}}
+{"term": "initialization", "context": {}}
+{"term": "initialize", "context": {"net": 1.0}}
+{"term": "inline", "context": {}}
+{"term": "input", "context": {"layer": 0.53940105, "output": 0.84204899}}
+{"term": "inputs", "context": {}}
+{"term": "insight", "context": {}}
+{"term": "instance", "context": {}}
+{"term": "instances", "context": {}}
+{"term": "instead", "context": {}}
+{"term": "interested", "context": {}}
+{"term": "interesting", "context": {}}
+{"term": "into", "context": {"deep": 0.27983497, "deep learning": 0.42183723, "deeper": 0.58953079, "dive": 0.35044744, "documentation": 0.30074104, "learning": 0.25222782, "one": 0.34542978}}
+{"term": "into deep", "context": {"deep": 0.13605579, "dive": 0.63620967, "documentation": 0.56885602, "learning": 0.50311917}}
+{"term": "into deep learning", "context": {"deep": 0.23028433, "dive": 0.72030518, "documentation": 0.65431611}}
+{"term": "introduce", "context": {}}
+{"term": "introduced", "context": {}}
+{"term": "introduction", "context": {}}
+{"term": "isn", "context": {}}
+{"term": "issue", "context": {}}
+{"term": "issues", "context": {}}
+{"term": "itself", "context": {}}
+{"term": "jax", "context": {"colab": 1.0}}
+{"term": "just", "context": {}}
+{"term": "keep", "context": {}}
+{"term": "kernel", "context": {}}
+{"term": "key", "context": {"components": 1.0}}
+{"term": "key components", "context": {}}
+{"term": "kind", "context": {}}
+{"term": "kinds", "context": {}}
+{"term": "know", "context": {}}
+{"term": "knowledge", "context": {}}
+{"term": "known", "context": {}}
+{"term": "lab", "context": {"notebook": 0.36686554, "open": 0.3514963, "sagemaker": 0.45904895, "sagemaker studio": 0.53722019, "studio": 0.49247189}}
+{"term": "language", "context": {"natural": 0.70710678, "processing": 0.70710678}}
+{"term": "language processing", "context": {"natural": 1.0}}
+{"term": "large", "context": {"scale": 1.0}}
+{"term": "large scale", "context": {}}
+{"term": "larger", "context": {}}
+{"term": "last", "context": {"few": 0.52358778, "few years": 0.66848175, "years": 0.52819313}}
+{"term": "last few", "context": {"years": 1.0}}
+{"term": "last few years", "context": {}}
+{"term": "later", "context": {}}
+{"term": "layer", "context": {"after": 0.32100351, "connected": 0.23946278, "each": 0.28720643, "final": 0.39442818, "first": 0.30634939, "fully": 0.18855141, "fully connected": 0.27795334, "hidden": 0.24932803, "input": 0.29583849, "layers": 0.1509938, "model": 0.19536081, "network": 0.19596889, "one": 0.1629766, "output": 0.26350485, "two": 0.22325707}}
+{"term": "layers", "context": {"connected": 0.3110153, "custom": 0.44649785, "dense": 0.44649785, "fully": 0.25719486, "fully connected": 0.35170521, "hidden": 0.2931067, "layer": 0.15962156, "more": 0.18466157, "network": 0.25413327, "one": 0.17709113, "two": 0.27067992}}
+{"term": "leading", "context": {}}
+{"term": "learn", "context": {}}
+{"term": "learned", "context": {}}
+{"term": "learning", "context": {"deep": 0.14689032, "dive": 0.14072746, "dive into": 0.21191066, "dive into deep": 0.28577185, "documentation": 0.10876024, "into": 0.16221298, "into deep": 0.2387892, "machine": 0.38824747, "model": 0.17140331, "models": 0.23907731, "rate": 0.38824747, "reinforcement": 0.38824747, "representations": 0.24850386, "research": 0.28913037, "time": 0.21813123, "using": 0.07216704}}
+{"term": "learning models", "context": {"deep": 1.0}}
+{"term": "learning rate", "context": {}}
+{"term": "least", "context": {}}
+{"term": "left", "context": {"right": 1.0}}
+{"term": "lenet", "context": {}}
+{"term": "less", "context": {}}
+{"term": "let", "context": {}}
+{"term": "level", "context": {}}
+{"term": "leverage", "context": {}}
+{"term": "like", "context": {"some": 1.0}}
+{"term": "likelihood", "context": {}}
+{"term": "likely", "context": {}}
+{"term": "linear", "context": {"algebra": 1.0}}
+{"term": "linear algebra", "context": {}}
+{"term": "link", "context": {}}
+{"term": "list", "context": {}}
+{"term": "little", "context": {}}
+{"term": "log", "context": {}}
+{"term": "long", "context": {"short": 0.53639587, "short term": 0.6306831, "term": 0.56081931}}
+{"term": "longer", "context": {}}
+{"term": "look", "context": {}}
+{"term": "looking", "context": {}}
+{"term": "loss", "context": {}}
+{"term": "lot", "context": {}}
+{"term": "lots", "context": {}}
+{"term": "lower", "context": {}}
+{"term": "lstm", "context": {"networks": 0.47727941, "understanding": 0.8787516}}
+{"term": "lstm networks", "context": {"understanding": 1.0}}
+{"term": "machine", "context": {"learning": 1.0}}
+{"term": "machine learning", "context": {}}
+{"term": "made", "context": {}}
+{"term": "main", "context": {}}
+{"term": "make", "context": {}}
+{"term": "makes", "context": {"sense": 1.0}}
+{"term": "makes sense", "context": {}}
+{"term": "making", "context": {}}
+{"term": "management", "context": {"parameter": 1.0}}
+{"term": "manifolds", "context": {"networks": 0.35062353, "neural": 0.4304896, "neural networks": 0.5405452, "topology": 0.63210183}}
+{"term": "many", "context": {}}
+{"term": "math", "context": {}}
+{"term": "mathbf", "context": {}}
+{"term": "mathbox", "context": {}}
+{"term": "mathematical", "context": {}}
+{"term": "mathematics", "context": {}}
+{"term": "mathjax", "context": {}}
+{"term": "matrices", "context": {}}
+{"term": "matrix", "context": {}}
+{"term": "matter", "context": {}}
+{"term": "maximum", "context": {}}
+{"term": "mean", "context": {}}
+{"term": "means", "context": {}}
+{"term": "mechanisms", "context": {"attention": 1.0}}
+{"term": "memory", "context": {}}
+{"term": "method", "context": {}}
+{"term": "michael", "context": {"nielsen": 1.0}}
+{"term": "michael nielsen", "context": {}}
+{"term": "minibatch", "context": {}}
+{"term": "mlp", "context": {}}
+{"term": "mnist", "context": {}}
+{"term": "model", "context": {"based": 0.42389484, "layer": 0.20480589, "learning": 0.14335516, "parameters": 0.48378259, "time": 0.34150389, "train": 0.48378259, "training": 0.41605398}}
+{"term": "model parameters", "context": {}}
+{"term": "models", "context": {"deep": 0.57797758, "deep learning": 0.65984431, "learning": 0.48015352}}
+{"term": "modern", "context": {"networks": 0.46698203, "neural": 0.55879989, "neural networks": 0.68532508}}
+{"term": "modify", "context": {}}
+{"term": "modular", "context": {"conv": 0.489621, "conv nets": 0.52991871, "nets": 0.489621, "perspective": 0.489621}}
+{"term": "modular perspective", "context": {"conv": 0.56273337, "conv nets": 0.60552647, "nets": 0.56273337}}
+{"term": "module", "context": {}}
+{"term": "modules", "context": {}}
+{"term": "more", "context": {"about": 0.26235328, "get": 0.42376735, "layers": 0.17086914, "much": 0.42376735, "often": 0.42376735, "one": 0.23159625, "out": 0.42376735, "there": 0.36058645}}
+{"term": "most", "context": {"one": 1.0}}
+{"term": "mostly", "context": {}}
+{"term": "move", "context": {}}
+{"term": "much", "context": {"more": 1.0}}
+{"term": "much more", "context": {}}
+{"term": "multi", "context": {}}
+{"term": "multilayer", "context": {"implementation": 1.0}}
+{"term": "multiple", "context": {}}
+{"term": "multiplication", "context": {}}
+{"term": "must", "context": {}}
+{"term": "mxnet", "context": {"colab": 0.30590989, "d2l": 0.27177279, "d2l import": 0.38645689, "gluon": 0.43061053, "gluon import": 0.50609167, "import": 0.33990983, "npx": 0.35512938}}
+{"term": "mxnet gluon", "context": {"import": 1.0}}
+{"term": "mxnet gluon import", "context": {}}
+{"term": "mxnet import", "context": {"npx": 1.0}}
+{"term": "naive", "context": {"bayes": 1.0}}
+{"term": "naive bayes", "context": {}}
+{"term": "name", "context": {}}
+{"term": "natural", "context": {"language": 0.56432035, "language processing": 0.6422088, "processing": 0.51875853}}
+{"term": "natural language", "context": {"processing": 1.0}}
+{"term": "natural language processing", "context": {}}
+{"term": "need", "context": {}}
+{"term": "needed", "context": {}}
+{"term": "needs", "context": {}}
+{"term": "negative", "context": {}}
+{"term": "net", "context": {"initialize": 1.0}}
+{"term": "net initialize", "context": {}}
+{"term": "nets", "context": {"conv": 0.489621, "modular": 0.489621, "modular perspective": 0.52991871, "perspective": 0.489621}}
+{"term": "network", "context": {"deep": 0.12809261, "example": 0.70018591, "layer": 0.29890972, "layers": 0.36667557, "neural": 0.40401008, "one": 0.32605188}}
+{"term": "networks", "context": {"blocks": 0.16121379, "blocks vgg": 0.1867654, "convolutional": 0.1588196, "convolutional neural": 0.22367706, "deep": 0.02956488, "deep convolutional": 0.19619994, "deep convolutional neural": 0.28434297, "deeper": 0.22651867, "lstm": 0.22277838, "manifolds": 0.16121379, "modern": 0.1867654, "neural": 0.11439123, "recurrent": 0.1867654, "recurrent neural": 0.28434297, "topology": 0.12520081, "training": 0.21745829, "understanding": 0.1935408, "understanding lstm": 0.28434297, "using": 0.09931591, "using blocks": 0.22277838, "using blocks vgg": 0.28434297, "using convolutional": 0.1867654, "using convolutional neural": 0.28434297, "vgg": 0.12520081}}
+{"term": "networks manifolds", "context": {"neural": 0.5931761, "topology": 0.80507274}}
+{"term": "networks using", "context": {"blocks": 0.58128598, "blocks vgg": 0.61890752, "vgg": 0.52826139}}
+{"term": "networks using blocks", "context": {"vgg": 1.0}}
+{"term": "neural", "context": {"convolutional": 0.25797836, "deep": 0.07957143, "deep convolutional": 0.29406067, "general": 0.4323603, "manifolds": 0.26654896, "modern": 0.30095792, "network": 0.31219174, "networks": 0.15404442, "networks manifolds": 0.34945463, "recurrent": 0.30095792, "topology": 0.21805225, "using": 0.14168415, "using convolutional": 0.30095792}}
+{"term": "neural network", "context": {}}
+{"term": "neural networks", "context": {"convolutional": 0.32514201, "deep": 0.1453272, "deep convolutional": 0.38375312, "manifolds": 0.35460466, "modern": 0.39106071, "recurrent": 0.39106071, "topology": 0.30322274, "using": 0.22231126, "using convolutional": 0.39106071}}
+{"term": "neural networks manifolds", "context": {"topology": 1.0}}
+{"term": "neurons", "context": {}}
+{"term": "never", "context": {}}
+{"term": "new", "context": {}}
+{"term": "next", "context": {}}
+{"term": "nice", "context": {}}
+{"term": "nielsen", "context": {"michael": 1.0}}
+{"term": "nlp", "context": {}}
+{"term": "non", "context": {}}
+{"term": "normal", "context": {}}
+{"term": "normalization", "context": {}}
+{"term": "notation", "context": {}}
+{"term": "note", "context": {}}
+{"term": "notebook", "context": {"colab": 0.33700724, "lab": 0.31371687, "open": 0.30057421, "sagemaker": 0.31371687, "sagemaker studio": 0.38056327, "sagemaker studio lab": 0.43865722, "studio": 0.34229776, "studio lab": 0.38056327}}
+{"term": "nothing", "context": {}}
+{"term": "now", "context": {}}
+{"term": "npx", "context": {"import": 0.38863785, "mxnet": 0.38125183, "mxnet import": 0.59313054, "set": 0.59313054}}
+{"term": "npx set", "context": {}}
+{"term": "num", "context": {}}
+{"term": "number", "context": {}}
+{"term": "numerical", "context": {"stability": 1.0}}
+{"term": "numerical stability", "context": {}}
+{"term": "numpy", "context": {}}
+{"term": "object", "context": {}}
+{"term": "objects", "context": {}}
+{"term": "obtain", "context": {}}
+{"term": "obvious", "context": {}}
+{"term": "offer", "context": {}}
+{"term": "often", "context": {"more": 1.0}}
+{"term": "oinkina", "context": {"built": 1.0}}
+{"term": "once", "context": {}}
+{"term": "one", "context": {"about": 0.28734597, "each": 0.47698984, "into": 0.22089208, "layer": 0.20312523, "layers": 0.20878678, "more": 0.29508736, "most": 0.53101595, "network": 0.26642345, "output": 0.34092808}}
+{"term": "ones", "context": {}}
+{"term": "only", "context": {"few": 1.0}}
+{"term": "open", "context": {"colab": 0.29692531, "lab": 0.27557225, "notebook": 0.27557225, "sagemaker": 0.27557225, "sagemaker studio": 0.33685831, "sagemaker studio lab": 0.39011997, "source": 0.46239153, "studio": 0.30177576, "studio lab": 0.33685831}}
+{"term": "open source", "context": {}}
+{"term": "operation", "context": {}}
+{"term": "operations", "context": {}}
+{"term": "optimization", "context": {}}
+{"term": "optimized", "context": {}}
+{"term": "order", "context": {}}
+{"term": "original", "context": {}}
+{"term": "other", "context": {"all": 1.0}}
+{"term": "others", "context": {}}
+{"term": "out", "context": {"more": 1.0}}
+{"term": "output", "context": {"hidden": 0.53798988, "input": 0.6510544, "layer": 0.37147161, "one": 0.38562144}}
+{"term": "output layer", "context": {}}
+{"term": "outputs", "context": {}}
+{"term": "over", "context": {}}
+{"term": "overfitting", "context": {}}
+{"term": "own", "context": {}}
+{"term": "padding", "context": {}}
+{"term": "page", "context": {}}
+{"term": "paper", "context": {}}
+{"term": "papers", "context": {}}
+{"term": "parallel", "context": {}}
+{"term": "parameter", "context": {"management": 1.0}}
+{"term": "parameter management", "context": {}}
+{"term": "parameters", "context": {"model": 1.0}}
+{"term": "params", "context": {}}
+{"term": "part", "context": {}}
+{"term": "particular", "context": {}}
+{"term": "parts", "context": {}}
+{"term": "path", "context": {}}
+{"term": "pattern", "context": {}}
+{"term": "people", "context": {}}
+{"term": "per", "context": {}}
+{"term": "perform", "context": {}}
+{"term": "performance", "context": {}}
+{"term": "perhaps", "context": {}}
+{"term": "person", "context": {}}
+{"term": "personal", "context": {}}
+{"term": "perspective", "context": {"conv": 0.489621, "conv nets": 0.52991871, "modular": 0.489621, "nets": 0.489621}}
+{"term": "place", "context": {}}
+{"term": "please", "context": {}}
+{"term": "point", "context": {}}
+{"term": "pooling", "context": {"attention": 1.0}}
+{"term": "popular", "context": {}}
+{"term": "positive", "context": {}}
+{"term": "possible", "context": {}}
+{"term": "posted", "context": {}}
+{"term": "power", "context": {}}
+{"term": "powerful", "context": {"deep": 1.0}}
+{"term": "practical", "context": {}}
+{"term": "practice", "context": {}}
+{"term": "prediction", "context": {}}
+{"term": "preprocessing", "context": {}}
+{"term": "present", "context": {}}
+{"term": "previous", "context": {}}
+{"term": "previously", "context": {}}
+{"term": "principles", "context": {}}
+{"term": "probability", "context": {}}
+{"term": "probably", "context": {}}
+{"term": "problem", "context": {}}
+{"term": "problems", "context": {}}
+{"term": "process", "context": {}}
+{"term": "processing", "context": {"language": 0.56432035, "natural": 0.51875853, "natural language": 0.6422088}}
+{"term": "product", "context": {}}
+{"term": "program", "context": {}}
+{"term": "programming", "context": {}}
+{"term": "progress", "context": {}}
+{"term": "project", "context": {}}
+{"term": "propagation", "context": {"forward": 1.0}}
+{"term": "proposed", "context": {}}
+{"term": "provide", "context": {}}
+{"term": "provided", "context": {}}
+{"term": "provides", "context": {}}
+{"term": "pytorch", "context": {"colab": 1.0}}
+{"term": "question", "context": {}}
+{"term": "quite", "context": {}}
+{"term": "random", "context": {}}
+{"term": "range", "context": {}}
+{"term": "rate", "context": {"learning": 1.0}}
+{"term": "rather", "context": {}}
+{"term": "read", "context": {}}
+{"term": "reading", "context": {}}
+{"term": "real", "context": {}}
+{"term": "really", "context": {}}
+{"term": "reason", "context": {}}
+{"term": "reasoning", "context": {"about": 1.0}}
+{"term": "reasons", "context": {}}
+{"term": "recall", "context": {}}
+{"term": "recent", "context": {}}
+{"term": "recognition", "context": {}}
+{"term": "recurrent", "context": {"networks": 0.46698203, "neural": 0.55879989, "neural networks": 0.68532508}}
+{"term": "recurrent neural", "context": {"networks": 1.0}}
+{"term": "recurrent neural networks", "context": {}}
+{"term": "reduce", "context": {}}
+{"term": "reduction", "context": {}}
+{"term": "region", "context": {}}
+{"term": "regression", "context": {}}
+{"term": "reinforcement", "context": {"learning": 1.0}}
+{"term": "reinforcement learning", "context": {}}
+{"term": "related", "context": {}}
+{"term": "relative", "context": {}}
+{"term": "relevant", "context": {}}
+{"term": "relu", "context": {}}
+{"term": "remove", "context": {}}
+{"term": "repeat", "context": {}}
+{"term": "representation", "context": {}}
+{"term": "representations", "context": {"deep": 0.50802322, "deep learning": 0.7073127, "learning": 0.49154975}}
+{"term": "require", "context": {}}
+{"term": "required", "context": {}}
+{"term": "requires", "context": {}}
+{"term": "research", "context": {"blog": 0.89926734, "learning": 0.43739942}}
+{"term": "researcher", "context": {}}
+{"term": "researchers", "context": {}}
+{"term": "resnet", "context": {}}
+{"term": "respect", "context": {}}
+{"term": "respectively", "context": {}}
+{"term": "result", "context": {}}
+{"term": "results", "context": {}}
+{"term": "return", "context": {}}
+{"term": "right", "context": {"left": 1.0}}
+{"term": "rule", "context": {}}
+{"term": "rules", "context": {}}
+{"term": "run", "context": {}}
+{"term": "running", "context": {}}
+{"term": "sagemaker", "context": {"lab": 0.45904895, "notebook": 0.36686554, "open": 0.3514963, "studio": 0.49247189, "studio lab": 0.53722019}}
+{"term": "sagemaker studio", "context": {"lab": 0.65569412, "notebook": 0.54318138, "open": 0.52442274}}
+{"term": "sagemaker studio lab", "context": {"notebook": 0.71777773, "open": 0.69627231}}
+{"term": "same", "context": {"time": 1.0}}
+{"term": "save", "context": {}}
+{"term": "say", "context": {}}
+{"term": "scale", "context": {"large": 1.0}}
+{"term": "science", "context": {}}
+{"term": "scratch", "context": {}}
+{"term": "search", "context": {}}
+{"term": "second", "context": {}}
+{"term": "section", "context": {}}
+{"term": "see", "context": {}}
+{"term": "seem", "context": {}}
+{"term": "seems", "context": {}}
+{"term": "seen", "context": {}}
+{"term": "self", "context": {"attention": 0.44435659, "def": 0.47510604, "def init": 0.59253331, "init": 0.47510604}}
+{"term": "self attention", "context": {}}
+{"term": "sense", "context": {"makes": 1.0}}
+{"term": "sequence", "context": {}}
+{"term": "series", "context": {}}
+{"term": "set", "context": {"npx": 1.0}}
+{"term": "sets", "context": {}}
+{"term": "setting", "context": {}}
+{"term": "several", "context": {}}
+{"term": "shape", "context": {}}
+{"term": "share", "context": {}}
+{"term": "shift", "context": {}}
+{"term": "short", "context": {"long": 0.67243877, "term": 0.74015275}}
+{"term": "short term", "context": {"long": 1.0}}
+{"term": "show", "context": {}}
+{"term": "shows", "context": {}}
+{"term": "significantly", "context": {}}
+{"term": "similar", "context": {}}
+{"term": "similarly", "context": {}}
+{"term": "simple", "context": {}}
+{"term": "simpler", "context": {}}
+{"term": "simply", "context": {}}
+{"term": "since", "context": {}}
+{"term": "single", "context": {"variable": 1.0}}
+{"term": "size", "context": {"batch": 0.79236886, "torch": 0.61004228}}
+{"term": "slightly", "context": {}}
+{"term": "small", "context": {}}
+{"term": "smola", "context": {}}
+{"term": "softmax", "context": {}}
+{"term": "solution", "context": {}}
+{"term": "some", "context": {"like": 1.0}}
+{"term": "someone", "context": {}}
+{"term": "something", "context": {}}
+{"term": "sometimes", "context": {}}
+{"term": "sophisticated", "context": {}}
+{"term": "source", "context": {"open": 1.0}}
+{"term": "space", "context": {}}
+{"term": "specifically", "context": {}}
+{"term": "split", "context": {"begin": 0.70710678, "end": 0.70710678}}
+{"term": "stability", "context": {"numerical": 1.0}}
+{"term": "standard", "context": {}}
+{"term": "start", "context": {}}
+{"term": "starting", "context": {}}
+{"term": "state", "context": {}}
+{"term": "statistics", "context": {}}
+{"term": "step", "context": {}}
+{"term": "steps", "context": {}}
+{"term": "still", "context": {}}
+{"term": "stochastic", "context": {"descent": 0.50784592, "gradient": 0.55623744, "gradient descent": 0.65779361}}
+{"term": "stochastic gradient", "context": {"descent": 1.0}}
+{"term": "stochastic gradient descent", "context": {}}
+{"term": "storage", "context": {}}
+{"term": "stories", "context": {}}
+{"term": "stride", "context": {}}
+{"term": "structure", "context": {}}
+{"term": "students", "context": {}}
+{"term": "studio", "context": {"lab": 0.55286798, "notebook": 0.44937933, "open": 0.43212522, "sagemaker": 0.55286798}}
+{"term": "studio lab", "context": {"notebook": 0.54318138, "open": 0.52442274, "sagemaker": 0.65569412}}
+{"term": "study", "context": {}}
+{"term": "success", "context": {}}
+{"term": "sum", "context": {}}
+{"term": "summary", "context": {}}
+{"term": "super", "context": {"init": 1.0}}
+{"term": "support", "context": {}}
+{"term": "suppose", "context": {}}
+{"term": "systems", "context": {}}
+{"term": "table", "context": {"contents": 1.0}}
+{"term": "take", "context": {}}
+{"term": "taken", "context": {}}
+{"term": "takes", "context": {}}
+{"term": "taking", "context": {}}
+{"term": "talk", "context": {"about": 1.0}}
+{"term": "talk about", "context": {}}
+{"term": "tasks", "context": {}}
+{"term": "technical", "context": {}}
+{"term": "technique", "context": {}}
+{"term": "techniques", "context": {}}
+{"term": "tensorflow", "context": {"colab": 1.0}}
+{"term": "tensors", "context": {}}
+{"term": "term", "context": {"long": 0.68870388, "short": 0.72504273}}
+{"term": "terms", "context": {}}
+{"term": "test", "context": {"time": 0.77069706, "using": 0.63720173}}
+{"term": "testing", "context": {}}
+{"term": "text", "context": {}}
+{"term": "thank", "context": {}}
+{"term": "thanks", "context": {}}
+{"term": "theano", "context": {}}
+{"term": "themselves", "context": {}}
+{"term": "theoretical", "context": {}}
+{"term": "theory", "context": {"information": 1.0}}
+{"term": "there", "context": {"different": 0.81360242, "more": 0.58142162}}
+{"term": "therefore", "context": {}}
+{"term": "thing", "context": {}}
+{"term": "things", "context": {}}
+{"term": "think", "context": {"about": 1.0}}
+{"term": "think about", "context": {}}
+{"term": "thinking", "context": {}}
+{"term": "third", "context": {}}
+{"term": "though", "context": {}}
+{"term": "thought", "context": {}}
+{"term": "thousands", "context": {}}
+{"term": "three", "context": {}}
+{"term": "through", "context": {}}
+{"term": "throughout", "context": {}}
+{"term": "thus", "context": {}}
+{"term": "time", "context": {"learning": 0.22684139, "model": 0.42462541, "same": 0.67017527, "test": 0.56489057}}
+{"term": "times", "context": {}}
+{"term": "together", "context": {}}
+{"term": "too", "context": {}}
+{"term": "tools", "context": {}}
+{"term": "top", "context": {}}
+{"term": "topology", "context": {"manifolds": 0.42539671, "networks": 0.18325384, "networks manifolds": 0.51550753, "neural": 0.23700271, "neural networks": 0.31106877, "neural networks manifolds": 0.60561835}}
+{"term": "torch", "context": {"d2l": 0.41301764, "d2l import": 0.54313111, "import": 0.42721075, "size": 0.59322509}}
+{"term": "torch import", "context": {}}
+{"term": "towards", "context": {}}
+{"term": "traditional", "context": {}}
+{"term": "train", "context": {"model": 1.0}}
+{"term": "trained", "context": {}}
+{"term": "training", "context": {"model": 0.84760171, "networks": 0.53063296}}
+{"term": "transformations", "context": {}}
+{"term": "translation", "context": {}}
+{"term": "true", "context": {}}
+{"term": "try", "context": {}}
+{"term": "trying", "context": {}}
+{"term": "tune", "context": {}}
+{"term": "tuning", "context": {"fine": 1.0}}
+{"term": "turn", "context": {}}
+{"term": "two", "context": {"connected": 0.40814071, "first": 0.55901867, "fully": 0.34212156, "fully connected": 0.4580532, "layer": 0.28950782, "layers": 0.33203104}}
+{"term": "type", "context": {}}
+{"term": "types", "context": {}}
+{"term": "typically", "context": {}}
+{"term": "under", "context": {}}
+{"term": "understand", "context": {}}
+{"term": "understanding", "context": {"lstm": 0.62679459, "lstm networks": 0.72087296, "networks": 0.29575447}}
+{"term": "understanding lstm", "context": {"networks": 1.0}}
+{"term": "understanding lstm networks", "context": {}}
+{"term": "uniform", "context": {}}
+{"term": "unit", "context": {}}
+{"term": "units", "context": {"hidden": 1.0}}
+{"term": "university", "context": {}}
+{"term": "until", "context": {}}
+{"term": "update", "context": {}}
+{"term": "upon", "context": {}}
+{"term": "use", "context": {}}
+{"term": "used", "context": {}}
+{"term": "useful", "context": {}}
+{"term": "uses", "context": {}}
+{"term": "using", "context": {"blocks": 0.30625107, "blocks vgg": 0.3383539, "bootstrap": 0.46094953, "convolutional": 0.20068759, "convolutional neural": 0.30511043, "convolutional neural networks": 0.3836003, "learning": 0.0633114, "networks": 0.12477968, "neural": 0.13218831, "neural networks": 0.19576506, "test": 0.39399992, "vgg": 0.26100467}}
+{"term": "using blocks", "context": {"networks": 0.49144426, "vgg": 0.87090903}}
+{"term": "using blocks vgg", "context": {"networks": 1.0}}
+{"term": "using bootstrap", "context": {}}
+{"term": "using convolutional", "context": {"networks": 0.46698203, "neural": 0.55879989, "neural networks": 0.68532508}}
+{"term": "using convolutional neural", "context": {"networks": 1.0}}
+{"term": "usually", "context": {}}
+{"term": "value", "context": {}}
+{"term": "values", "context": {}}
+{"term": "variable", "context": {"single": 1.0}}
+{"term": "variables", "context": {}}
+{"term": "variety", "context": {}}
+{"term": "various", "context": {}}
+{"term": "vector", "context": {}}
+{"term": "vectors", "context": {"embedding": 1.0}}
+{"term": "version", "context": {}}
+{"term": "very", "context": {"about": 0.61931491, "different": 0.78514269}}
+{"term": "vgg", "context": {"blocks": 0.4093338, "networks": 0.15379429, "networks using": 0.44072091, "networks using blocks": 0.56058334, "using": 0.2551857, "using blocks": 0.48495857}}
+{"term": "via", "context": {}}
+{"term": "view", "context": {}}
+{"term": "vision", "context": {"computer": 1.0}}
+{"term": "visual", "context": {}}
+{"term": "visualization", "context": {}}
+{"term": "visualize", "context": {}}
+{"term": "visualizing", "context": {}}
+{"term": "want", "context": {"work": 1.0}}
+{"term": "way", "context": {}}
+{"term": "ways", "context": {}}
+{"term": "weight", "context": {"decay": 1.0}}
+{"term": "weight decay", "context": {}}
+{"term": "weights", "context": {}}
+{"term": "well", "context": {}}
+{"term": "went", "context": {}}
+{"term": "whether", "context": {}}
+{"term": "while", "context": {}}
+{"term": "why", "context": {}}
+{"term": "within", "context": {}}
+{"term": "without", "context": {}}
+{"term": "word", "context": {}}
+{"term": "words", "context": {}}
+{"term": "work", "context": {"want": 1.0}}
+{"term": "working", "context": {}}
+{"term": "works", "context": {}}
+{"term": "world", "context": {}}
+{"term": "worry", "context": {}}
+{"term": "worth", "context": {}}
+{"term": "write", "context": {}}
+{"term": "writing", "context": {}}
+{"term": "written", "context": {}}
+{"term": "xavier", "context": {}}
+{"term": "year", "context": {}}
+{"term": "years", "context": {"few": 0.52358778, "last": 0.52819313, "last few": 0.66848175}}
+{"term": "yet", "context": {}}
+{"term": "yourself", "context": {}}
+{"term": "zero", "context": {}}

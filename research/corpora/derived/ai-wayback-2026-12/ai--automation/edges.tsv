@@ -1,0 +1,1677 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	directory	5	0.38461538	6.42048834
+about	more	6	0.46153846	5.87687289
+add	event	5	0.38461538	8.30755799
+address	email	5	0.38461538	8.30755799
+advancing	automation	8	0.61538462	3.84395137
+all	view	12	0.92307692	7.43208925
+analysis	confidence	6	0.46153846	2.93227958
+analysis	develop	6	0.46153846	2.32614378
+analysis	develop confidence	6	0.46153846	3.01929096
+analysis	instrumentation	6	0.46153846	2.80222645
+analysis	instrumentation systems	6	0.46153846	2.93227958
+analysis	measurement	6	0.46153846	2.60377552
+analysis	measurement uncertainty	6	0.46153846	2.64459751
+analysis	results	6	0.46153846	2.44677177
+analysis	select	6	0.46153846	2.72030933
+analysis	select instrumentation	6	0.46153846	2.93227958
+analysis	select instrumentation systems	6	0.46153846	3.01929096
+analysis	uncertainty	6	0.46153846	2.47274725
+analysis	use	6	0.46153846	2.58397289
+analysis	use measurement	6	0.46153846	2.70913603
+analysis	use measurement uncertainty	6	0.46153846	2.70913603
+analysis results	confidence	6	0.46153846	2.93227958
+analysis results	develop	6	0.46153846	2.32614378
+analysis results	develop confidence	6	0.46153846	3.01929096
+analysis results	instrumentation	6	0.46153846	2.80222645
+analysis results	instrumentation systems	6	0.46153846	2.93227958
+analysis results	measurement	6	0.46153846	2.60377552
+analysis results	measurement uncertainty	6	0.46153846	2.64459751
+analysis results	select	6	0.46153846	2.72030933
+analysis results	select instrumentation	6	0.46153846	2.93227958
+analysis results	select instrumentation systems	6	0.46153846	3.01929096
+analysis results	systems	6	0.46153846	2.21173343
+analysis results	uncertainty	6	0.46153846	2.47274725
+analysis results	use	6	0.46153846	2.58397289
+analysis results	use measurement	6	0.46153846	2.70913603
+analysis results	use measurement uncertainty	6	0.46153846	2.70913603
+analytics	data	5	0.38461538	8.30755799
+analyzer	book	6	0.46153846	3.10135591
+analyzer	execute	6	0.46153846	3.56088824
+analyzer	methods	6	0.46153846	3.00127245
+analyzer	projects	6	0.46153846	3.74320980
+analyzer	smoothly	6	0.46153846	3.27320617
+analyzer	smoothly execute	6	0.46153846	3.48084553
+analyzer	systems	6	0.46153846	2.84034209
+analyzer	systems projects	6	0.46153846	3.96635335
+analyzer systems	book	6	0.46153846	3.38903798
+analyzer systems	execute	6	0.46153846	3.84857031
+analyzer systems	methods	6	0.46153846	3.28895453
+analyzer systems	projects	6	0.46153846	4.03089187
+analyzer systems	smoothly	6	0.46153846	3.56088824
+analyzer systems	smoothly execute	6	0.46153846	3.76852761
+analyzer systems projects	book	6	0.46153846	3.57135954
+analyzer systems projects	execute	6	0.46153846	4.03089187
+analyzer systems projects	methods	6	0.46153846	3.47127608
+analyzer systems projects	smoothly	6	0.46153846	3.74320980
+analyzer systems projects	smoothly execute	6	0.46153846	3.95084916
+appropriate	arthur	6	0.46153846	2.93227958
+appropriate	automation	6	0.46153846	0.95357961
+appropriate	automation problems	6	0.46153846	2.66991532
+appropriate	complex	6	0.46153846	2.52681447
+appropriate	complex automation	6	0.46153846	2.66991532
+appropriate	complex automation problems	6	0.46153846	2.74995803
+appropriate	most	6	0.46153846	2.28169202
+appropriate	platform	6	0.46153846	2.23913240
+appropriate	problems	6	0.46153846	2.44165667
+appropriate	russell	6	0.46153846	2.52681447
+appropriate	russell selects	6	0.46153846	2.46227595
+appropriate	selects	6	0.46153846	2.40165133
+appropriate	solves	6	0.46153846	2.40165133
+appropriate	solves complex	6	0.46153846	2.59580735
+appropriate	solves complex automation	6	0.46153846	2.74995803
+appropriate	technologies	6	0.46153846	1.62394676
+appropriate	technologies solves	6	0.46153846	2.46227595
+appropriate	technologies solves complex	6	0.46153846	2.66991532
+appropriate platform	arthur	6	0.46153846	2.93227958
+appropriate platform	automation	6	0.46153846	0.95357961
+appropriate platform	automation problems	6	0.46153846	2.66991532
+appropriate platform	complex	6	0.46153846	2.52681447
+appropriate platform	complex automation	6	0.46153846	2.66991532
+appropriate platform	complex automation problems	6	0.46153846	2.74995803
+appropriate platform	most	6	0.46153846	2.28169202
+appropriate platform	problems	6	0.46153846	2.44165667
+appropriate platform	provid	6	0.46153846	2.52681447
+appropriate platform	russell	6	0.46153846	2.52681447
+appropriate platform	russell selects	6	0.46153846	2.46227595
+appropriate platform	selects	6	0.46153846	2.40165133
+appropriate platform	solves	6	0.46153846	2.40165133
+appropriate platform	solves complex	6	0.46153846	2.59580735
+appropriate platform	solves complex automation	6	0.46153846	2.74995803
+appropriate platform	technologies	6	0.46153846	1.62394676
+appropriate platform	technologies solves	6	0.46153846	2.46227595
+appropriate platform	technologies solves complex	6	0.46153846	2.66991532
+archive	intech	5	0.38461538	5.12950416
+archive	intech plus	5	0.38461538	5.82265134
+archive	newsletter	5	0.38461538	5.31182572
+archive	plus	5	0.38461538	5.53496927
+archived	articles	5	0.38461538	6.02517560
+archives	newsletter	5	0.38461538	6.69812008
+arthur	inc	6	0.46153846	2.77812890
+arthur	most	6	0.46153846	2.86947868
+arthur	most appropriate	6	0.46153846	2.98943800
+arthur	most appropriate platform	6	0.46153846	2.98943800
+arthur	platform	6	0.46153846	2.82691907
+arthur	russell	6	0.46153846	3.11460114
+arthur	russell selects	6	0.46153846	3.05006262
+arthur	selects	6	0.46153846	2.98943800
+articles	automation	6	0.46153846	1.74389054
+articles	automation news	6	0.46153846	5.33202842
+articles	featured	6	0.46153846	5.17787774
+articles	latest	6	0.46153846	3.19196226
+articles	latest automation	6	0.46153846	3.82795103
+articles	latest automation news	6	0.46153846	6.02517560
+articles	news	8	0.61538462	3.97748276
+artificial	intelligence	5	0.38461538	8.30755799
+asset	management	9	0.69230769	5.89164421
+asset	plant	5	0.38461538	6.17932628
+asset management	plant	5	0.38461538	7.20894570
+automatic	identification	7	0.53846154	7.97108575
+automation	automation com	10	0.76923077	2.19529274
+automation	automation com news	7	0.53846154	2.45765701
+automation	beckhoff	5	0.38461538	3.84395137
+automation	browse	6	0.46153846	2.05219190
+automation	building	7	0.53846154	3.84395137
+automation	com	13	1.00000000	2.49687772
+automation	com news	7	0.53846154	2.45765701
+automation	com news resources	7	0.53846154	2.74533908
+automation	complex	6	0.46153846	1.13590117
+automation	content	8	0.61538462	1.99156728
+automation	content sent	6	0.46153846	1.89804122
+automation	control	9	0.69230769	1.62233534
+automation	early	6	0.46153846	0.95357961
+automation	early pioneer	6	0.46153846	1.01073802
+automation	embedded	5	0.38461538	3.84395137
+automation	factory	5	0.38461538	3.84395137
+automation	form	6	0.46153846	1.27900201
+automation	iiot	8	0.61538462	1.78025818
+automation	inbox	6	0.46153846	1.27900201
+automation	industrial	11	0.84615385	0.13037930
+automation	industrial automation	8	0.61538462	1.07136265
+automation	industrial internet	6	0.46153846	1.06099986
+automation	industry	8	0.61538462	3.03302115
+automation	information	6	0.46153846	2.05219190
+automation	latest	6	0.46153846	1.01073802
+automation	latest information	6	0.46153846	2.45765701
+automation	leading	6	0.46153846	1.27900201
+automation	leading industrial	6	0.46153846	1.54136628
+automation	more	5	0.38461538	2.01940208
+automation	most	7	0.53846154	1.04492939
+automation	most appropriate	6	0.46153846	1.01073802
+automation	most appropriate platform	6	0.46153846	1.01073802
+automation	news	7	0.53846154	1.66272713
+automation	news articles	6	0.46153846	2.74533908
+automation	news resources	7	0.53846154	2.23451346
+automation	pioneer	6	0.46153846	0.95357961
+automation	platform	6	0.46153846	0.84821909
+automation	privacy	5	0.38461538	2.50895030
+automation	problems	8	0.61538462	1.33842543
+automation	process	6	0.46153846	0.71572991
+automation	product	6	0.46153846	3.15080419
+automation	product suppliers	6	0.46153846	3.84395137
+automation	professionals	5	0.38461538	3.84395137
+automation	provid	6	0.46153846	1.13590117
+automation	provider	6	0.46153846	1.12485133
+automation	receive	6	0.46153846	1.54136628
+automation	resources	9	0.69230769	1.91404156
+automation	sent	6	0.46153846	1.54136628
+automation	seqent	6	0.46153846	1.35904472
+automation	software	7	0.53846154	1.35904472
+automation	software provider	6	0.46153846	1.35904472
+automation	solves	6	0.46153846	1.01073802
+automation	solves complex	6	0.46153846	1.20489404
+automation	special	6	0.46153846	3.15080419
+automation	special topics	6	0.46153846	3.84395137
+automation	suppliers	6	0.46153846	2.37761430
+automation	system	5	0.38461538	3.84395137
+automation	technologies	9	0.69230769	0.63849856
+automation	technologies solves	6	0.46153846	1.07136265
+automation	technologies solves complex	6	0.46153846	1.27900201
+automation	topic	6	0.46153846	2.23451346
+automation	topics	6	0.46153846	1.54136628
+automation com	industrial	8	0.61538462	1.93372639
+automation com	industrial automation	8	0.61538462	3.19316346
+automation com	news	7	0.53846154	3.78452795
+automation com	news resources	7	0.53846154	4.35631427
+automation com	privacy	5	0.38461538	4.63075112
+automation com	resources	7	0.53846154	3.78452795
+automation com news	industrial	7	0.53846154	2.41923420
+automation com news	industrial automation	7	0.53846154	3.67867128
+automation com news	resources	7	0.53846154	4.40356716
+automation content	form	6	0.46153846	3.95084916
+automation content	inbox	6	0.46153846	3.95084916
+automation content	latest	6	0.46153846	3.68258518
+automation content	receive	6	0.46153846	4.21321343
+automation content	sent	6	0.46153846	4.21321343
+automation content sent	enewsletters	6	0.46153846	4.21321343
+automation content sent	form	6	0.46153846	3.95084916
+automation content sent	inbox	6	0.46153846	3.95084916
+automation content sent	latest	6	0.46153846	3.68258518
+automation content sent	receive	6	0.46153846	4.21321343
+automation news	latest	6	0.46153846	4.59887591
+automation news articles	latest	6	0.46153846	5.29202309
+automation problems	complex	6	0.46153846	2.85223687
+automation problems	most	6	0.46153846	2.60711442
+automation problems	most appropriate	6	0.46153846	2.72707373
+automation problems	most appropriate platform	6	0.46153846	2.72707373
+automation problems	platform	6	0.46153846	2.56455480
+automation problems	provid	6	0.46153846	2.85223687
+automation problems	solves	6	0.46153846	2.72707373
+automation problems	solves complex	6	0.46153846	2.92122975
+automation problems	technologies	6	0.46153846	1.94936916
+automation problems	technologies solves	6	0.46153846	2.78769835
+automation problems	technologies solves complex	6	0.46153846	2.99533772
+automation product	suppliers	6	0.46153846	6.65889936
+automation software	early	6	0.46153846	2.93227958
+automation software	early pioneer	6	0.46153846	2.98943800
+automation software	industrial	6	0.46153846	1.50294347
+automation software	industrial internet	6	0.46153846	3.03969983
+automation software	internet	6	0.46153846	3.13707400
+automation software	leading	6	0.46153846	3.25770198
+automation software	leading industrial	6	0.46153846	3.52006625
+automation software	pioneer	6	0.46153846	2.93227958
+automation software	provider	6	0.46153846	3.10355130
+automation software	seqent	6	0.46153846	3.33774469
+automation software provider	early	6	0.46153846	3.03764010
+automation software provider	early pioneer	6	0.46153846	3.09479851
+automation software provider	industrial	6	0.46153846	1.60830399
+automation software provider	industrial internet	6	0.46153846	3.14506035
+automation software provider	internet	6	0.46153846	3.24243451
+automation software provider	leading	6	0.46153846	3.36306250
+automation software provider	leading industrial	6	0.46153846	3.62542676
+automation software provider	pioneer	6	0.46153846	3.03764010
+automation software provider	seqent	6	0.46153846	3.44310521
+automation topic	browse	6	0.46153846	4.94718260
+automation topic	information	6	0.46153846	4.94718260
+automation topic	latest	6	0.46153846	3.90572873
+automation topic	latest information	6	0.46153846	5.35264771
+avoid	book	6	0.46153846	2.13627502
+avoid	breakdowns	6	0.46153846	2.77812890
+avoid	breakdowns follow	6	0.46153846	2.59580735
+avoid	defines	6	0.46153846	2.44165667
+avoid	defines each	6	0.46153846	2.44165667
+avoid	defines each phase	6	0.46153846	2.44165667
+avoid	each	6	0.46153846	1.86183817
+avoid	each phase	6	0.46153846	1.78487713
+avoid	follow	6	0.46153846	2.44165667
+avoid	ideal	6	0.46153846	2.44165667
+avoid	ideal reference	6	0.46153846	2.68281872
+avoid	ideal reference defines	6	0.46153846	2.68281872
+avoid	methods	6	0.46153846	2.03619156
+avoid	minimize	6	0.46153846	3.00127245
+avoid	minimize risk	6	0.46153846	3.13480385
+avoid	reference	6	0.46153846	2.59580735
+avoid	reference defines	6	0.46153846	2.59580735
+avoid	reference defines each	6	0.46153846	2.59580735
+avoid	reinventing	6	0.46153846	2.44165667
+avoid	risk	6	0.46153846	3.00127245
+avoid	wheel	6	0.46153846	2.37266379
+avoid breakdowns	book	6	0.46153846	2.98357288
+avoid breakdowns	follow	6	0.46153846	3.28895453
+avoid breakdowns	methods	6	0.46153846	2.88348942
+avoid breakdowns	minimize	6	0.46153846	3.84857031
+avoid breakdowns	minimize risk	6	0.46153846	3.98210171
+avoid breakdowns	risk	6	0.46153846	3.84857031
+avoid breakdowns	smoothly	6	0.46153846	3.15542313
+avoid breakdowns	smoothly execute	6	0.46153846	3.36306250
+avoid breakdowns	smoothly execute analyzer	6	0.46153846	3.62542676
+avoid breakdowns follow	book	6	0.46153846	2.78290218
+avoid breakdowns follow	execute	6	0.46153846	3.24243451
+avoid breakdowns follow	execute analyzer	6	0.46153846	3.53011658
+avoid breakdowns follow	execute analyzer systems	6	0.46153846	3.78143101
+avoid breakdowns follow	methods	6	0.46153846	2.68281872
+avoid breakdowns follow	minimize	6	0.46153846	3.64789962
+avoid breakdowns follow	minimize risk	6	0.46153846	3.78143101
+avoid breakdowns follow	risk	6	0.46153846	3.64789962
+avoid breakdowns follow	smoothly	6	0.46153846	2.95475244
+avoid breakdowns follow	smoothly execute	6	0.46153846	3.16239180
+avoid breakdowns follow	smoothly execute analyzer	6	0.46153846	3.42475607
+avoid reinventing	defines	6	0.46153846	2.92122975
+avoid reinventing	defines each	6	0.46153846	2.92122975
+avoid reinventing	defines each phase	6	0.46153846	2.92122975
+avoid reinventing	each	6	0.46153846	2.34141125
+avoid reinventing	each phase	6	0.46153846	2.26445021
+avoid reinventing	ideal	6	0.46153846	2.92122975
+avoid reinventing	ideal reference	6	0.46153846	3.16239180
+avoid reinventing	ideal reference defines	6	0.46153846	3.16239180
+avoid reinventing	phase	6	0.46153846	2.15908969
+avoid reinventing	reference	6	0.46153846	3.07538043
+avoid reinventing	reference defines	6	0.46153846	3.07538043
+avoid reinventing	reference defines each	6	0.46153846	3.07538043
+avoid reinventing	wheel	6	0.46153846	2.85223687
+batch	controllers	5	0.38461538	4.91978363
+batch	dcs	5	0.38461538	6.51579852
+batch controllers	dcs	5	0.38461538	7.20894570
+best	introduction	6	0.46153846	3.30899528
+best	practical	6	0.46153846	3.04073129
+best	practical introduction	6	0.46153846	3.57135954
+best	principles	6	0.46153846	3.04073129
+best	principles technologies	6	0.46153846	3.10135591
+best	selling	6	0.46153846	3.79450309
+best	selling practical	6	0.46153846	4.08218517
+best	selling practical introduction	6	0.46153846	3.79450309
+best	technologies	9	0.69230769	2.66849183
+best selling	introduction	6	0.46153846	3.61437693
+best selling	practical	6	0.46153846	3.34611294
+best selling	practical introduction	6	0.46153846	3.87674119
+best selling	principles	6	0.46153846	3.34611294
+best selling	principles technologies	6	0.46153846	3.40673756
+best selling	strategies	6	0.46153846	3.32669485
+best selling	technologies	6	0.46153846	2.56840837
+best selling practical	introduction	6	0.46153846	3.95084916
+best selling practical	principles	6	0.46153846	3.68258518
+best selling practical	principles technologies	6	0.46153846	3.74320980
+best selling practical	strategies	6	0.46153846	3.66316709
+best selling practical	technologies	6	0.46153846	2.90488061
+beverage	food	7	0.53846154	7.97108575
+book	breakdowns	6	0.46153846	2.87821236
+book	breakdowns follow	6	0.46153846	2.69589080
+book	execute	6	0.46153846	2.69589080
+book	execute analyzer	6	0.46153846	2.98357288
+book	execute analyzer systems	6	0.46153846	3.23488731
+book	follow	6	0.46153846	2.54174012
+book	methods	6	0.46153846	2.13627502
+book	projects	6	0.46153846	2.87821236
+book	smoothly	6	0.46153846	2.40820873
+book	smoothly execute	6	0.46153846	2.61584810
+book	smoothly execute analyzer	6	0.46153846	2.87821236
+book	systems	6	0.46153846	1.97534465
+book	systems projects	6	0.46153846	3.10135591
+books	isa	6	0.46153846	5.24416707
+breakdowns	follow	6	0.46153846	3.18359401
+breakdowns	methods	6	0.46153846	2.77812890
+breakdowns	minimize	6	0.46153846	3.74320980
+breakdowns	minimize risk	6	0.46153846	3.87674119
+breakdowns	risk	6	0.46153846	3.74320980
+breakdowns	smoothly	6	0.46153846	3.05006262
+breakdowns	smoothly execute	6	0.46153846	3.25770198
+breakdowns	smoothly execute analyzer	6	0.46153846	3.52006625
+breakdowns follow	execute	6	0.46153846	3.15542313
+breakdowns follow	execute analyzer	6	0.46153846	3.44310521
+breakdowns follow	execute analyzer systems	6	0.46153846	3.69441963
+breakdowns follow	methods	6	0.46153846	2.59580735
+breakdowns follow	minimize	6	0.46153846	3.56088824
+breakdowns follow	minimize risk	6	0.46153846	3.69441963
+breakdowns follow	risk	6	0.46153846	3.56088824
+breakdowns follow	smoothly	6	0.46153846	2.86774106
+breakdowns follow	smoothly execute	6	0.46153846	3.07538043
+breakdowns follow	smoothly execute analyzer	6	0.46153846	3.33774469
+browse	information	6	0.46153846	4.54171749
+browse	latest	6	0.46153846	3.50026362
+browse	latest information	6	0.46153846	4.94718260
+browse	topic	6	0.46153846	4.72403905
+buses	field	5	0.38461538	6.51579852
+buses	networks	5	0.38461538	5.52254675
+buses	networks field	5	0.38461538	7.20894570
+calendar	search	5	0.38461538	7.20894570
+caption	comic	6	0.46153846	3.62542676
+caption	contest	6	0.46153846	3.62542676
+caption	contest february	6	0.46153846	3.73078728
+caption	february	6	0.46153846	3.44310521
+caption	mation	6	0.46153846	3.47127608
+caption	mation comic	6	0.46153846	3.93558169
+caption	otto	6	0.46153846	3.21996165
+caption	otto mation	6	0.46153846	3.59263694
+caption	otto mation comic	6	0.46153846	4.13625239
+caption contest	comic	6	0.46153846	3.87674119
+caption contest	february	6	0.46153846	3.69441963
+caption contest	mation	6	0.46153846	3.72259051
+caption contest	mation comic	6	0.46153846	4.18689612
+caption contest	otto	6	0.46153846	3.47127608
+caption contest	otto mation	6	0.46153846	3.84395137
+caption contest	otto mation comic	6	0.46153846	4.38756682
+caption contest february	comic	6	0.46153846	4.03089187
+caption contest february	mation	6	0.46153846	3.87674119
+caption contest february	mation comic	6	0.46153846	4.34104680
+caption contest february	otto	6	0.46153846	3.62542676
+caption contest february	otto mation	6	0.46153846	3.99810205
+caption contest february	otto mation comic	6	0.46153846	4.54171749
+care	ebooks	6	0.46153846	4.43635698
+care	pick	6	0.46153846	4.43635698
+care	rest	6	0.46153846	4.90636061
+care	take	6	0.46153846	4.72403905
+care	topics	6	0.46153846	4.21321343
+case	studies	7	0.53846154	7.97108575
+center	job	5	0.38461538	7.61441081
+cloud	computing	5	0.38461538	8.30755799
+cnc	dnc	5	0.38461538	5.12950416
+cnc	machine	5	0.38461538	4.81712947
+cnc	machine tools	5	0.38461538	5.82265134
+cnc	tools	5	0.38461538	5.53496927
+cnc dnc	machine	5	0.38461538	5.10481155
+cnc dnc	machine tools	5	0.38461538	6.11033341
+cnc dnc	tools	5	0.38461538	5.82265134
+com	industrial	8	0.61538462	1.97294710
+com	industrial automation	8	0.61538462	3.23238417
+com	news	7	0.53846154	3.82374866
+com	news resources	7	0.53846154	4.39553498
+com	resources	7	0.53846154	3.82374866
+com news	industrial	7	0.53846154	2.41923420
+com news	industrial automation	7	0.53846154	3.67867128
+com news	resources	7	0.53846154	4.40356716
+com news resources	industrial	7	0.53846154	2.70691627
+com news resources	industrial automation	7	0.53846154	3.96635335
+comic	contest	6	0.46153846	3.52006625
+comic	contest february	6	0.46153846	3.62542676
+comic	february	6	0.46153846	3.33774469
+comic	mation	8	0.61538462	3.65359764
+comic	otto	8	0.61538462	3.40228321
+comic	otto mation	8	0.61538462	3.77495850
+comic caption	contest	6	0.46153846	4.03089187
+comic caption	contest february	6	0.46153846	4.13625239
+comic caption	february	6	0.46153846	3.84857031
+comic caption	mation	6	0.46153846	3.87674119
+comic caption	otto	6	0.46153846	3.62542676
+comic caption	otto mation	6	0.46153846	3.99810205
+comic caption contest	february	6	0.46153846	4.25403542
+comic caption contest	mation	6	0.46153846	4.28220630
+comic caption contest	otto	6	0.46153846	4.03089187
+comic caption contest	otto mation	6	0.46153846	4.40356716
+comics	mation	6	0.46153846	4.56988837
+comics	otto	6	0.46153846	4.31857394
+comics	otto mation	6	0.46153846	4.69124923
+commercial	designed	6	0.46153846	3.16239180
+commercial	engineering	6	0.46153846	3.24243451
+commercial	engineering solutions	6	0.46153846	3.32944589
+commercial	governme	6	0.46153846	3.53011658
+commercial	implemented	6	0.46153846	3.16239180
+commercial	implemented engineering	6	0.46153846	3.32944589
+commercial	implemented engineering solutions	6	0.46153846	3.42475607
+commercial	industrial	6	0.46153846	1.40763329
+commercial	solutions	6	0.46153846	3.14965278
+commercial	successfully	6	0.46153846	3.16239180
+commercial	successfully designed	6	0.46153846	3.24243451
+commercial industrial	designed	6	0.46153846	3.25770198
+commercial industrial	engineering	6	0.46153846	3.33774469
+commercial industrial	engineering solutions	6	0.46153846	3.42475607
+commercial industrial	governme	6	0.46153846	3.62542676
+commercial industrial	implemented	6	0.46153846	3.25770198
+commercial industrial	implemented engineering	6	0.46153846	3.42475607
+commercial industrial	implemented engineering solutions	6	0.46153846	3.52006625
+commercial industrial	solutions	6	0.46153846	3.24496296
+commercial industrial	successfully	6	0.46153846	3.25770198
+commercial industrial	successfully designed	6	0.46153846	3.33774469
+company	name	5	0.38461538	7.20894570
+complex	most	6	0.46153846	2.46401357
+complex	most appropriate	6	0.46153846	2.58397289
+complex	most appropriate platform	6	0.46153846	2.58397289
+complex	platform	6	0.46153846	2.42145396
+complex	problems	6	0.46153846	2.62397822
+complex	provid	6	0.46153846	2.70913603
+complex	russell selects	6	0.46153846	2.64459751
+complex	selects	6	0.46153846	2.58397289
+complex	solves	6	0.46153846	2.58397289
+complex	technologies	6	0.46153846	1.80626832
+complex	technologies solves	6	0.46153846	2.64459751
+complex automation	most	6	0.46153846	2.60711442
+complex automation	most appropriate	6	0.46153846	2.72707373
+complex automation	most appropriate platform	6	0.46153846	2.72707373
+complex automation	platform	6	0.46153846	2.56455480
+complex automation	problems	6	0.46153846	2.76707907
+complex automation	provid	6	0.46153846	2.85223687
+complex automation	russell selects	6	0.46153846	2.78769835
+complex automation	selects	6	0.46153846	2.72707373
+complex automation	solves	6	0.46153846	2.72707373
+complex automation	technologies	6	0.46153846	1.94936916
+complex automation	technologies solves	6	0.46153846	2.78769835
+complex automation problems	most	6	0.46153846	2.68715712
+complex automation problems	most appropriate	6	0.46153846	2.80711644
+complex automation problems	most appropriate platform	6	0.46153846	2.80711644
+complex automation problems	platform	6	0.46153846	2.64459751
+complex automation problems	provid	6	0.46153846	2.93227958
+complex automation problems	russell selects	6	0.46153846	2.86774106
+complex automation problems	selects	6	0.46153846	2.80711644
+complex automation problems	solves	6	0.46153846	2.80711644
+complex automation problems	technologies	6	0.46153846	2.02941187
+complex automation problems	technologies solves	6	0.46153846	2.86774106
+computers	industrial	6	0.46153846	3.80552856
+conditions	terms	6	0.46153846	8.12523643
+confidence	develop	6	0.46153846	2.54928733
+confidence	measurement	6	0.46153846	2.82691907
+confidence	measurement uncertainty	6	0.46153846	2.86774106
+confidence	results	6	0.46153846	2.66991532
+confidence	uncertainty	6	0.46153846	2.69589080
+confidence	uncertainty analysis	6	0.46153846	2.93227958
+confidence	uncertainty analysis results	6	0.46153846	2.93227958
+confidence	use	6	0.46153846	2.80711644
+confidence	use measurement	6	0.46153846	2.93227958
+confidence	use measurement uncertainty	6	0.46153846	2.93227958
+content	form	6	0.46153846	3.42022091
+content	inbox	6	0.46153846	3.42022091
+content	latest	6	0.46153846	3.15195693
+content	latest automation	6	0.46153846	3.78794569
+content	receive	6	0.46153846	3.68258518
+content	sent	6	0.46153846	3.68258518
+content	submit	7	0.53846154	4.84003797
+content sent	enewsletters	6	0.46153846	3.87674119
+content sent	form	6	0.46153846	3.61437693
+content sent	inbox	6	0.46153846	3.61437693
+content sent	latest	6	0.46153846	3.34611294
+content sent	latest automation	6	0.46153846	3.98210171
+content sent	receive	6	0.46153846	3.87674119
+contest	february	6	0.46153846	3.33774469
+contest	mation	6	0.46153846	3.36591557
+contest	mation comic	6	0.46153846	3.83022118
+contest	mation comic caption	6	0.46153846	4.43635698
+contest	otto	6	0.46153846	3.11460114
+contest	otto mation	6	0.46153846	3.48727642
+contest	otto mation comic	6	0.46153846	4.03089187
+contest february	mation	6	0.46153846	3.47127608
+contest february	mation comic	6	0.46153846	3.93558169
+contest february	mation comic caption	6	0.46153846	4.54171749
+contest february	otto	6	0.46153846	3.21996165
+contest february	otto mation	6	0.46153846	3.59263694
+contest february	otto mation comic	6	0.46153846	4.13625239
+contro	industrial	6	0.46153846	1.32062191
+contro	industrial process	6	0.46153846	2.46227595
+contro	instruments	6	0.46153846	2.46924462
+contro	interface	6	0.46153846	2.54928733
+contro	interface instruments	6	0.46153846	2.59580735
+contro	manufactures	6	0.46153846	2.46227595
+contro	manufactures signal	6	0.46153846	2.59580735
+contro	manufactures signal interface	6	0.46153846	2.69589080
+contro	process	6	0.46153846	2.51210833
+contro	signal	6	0.46153846	2.54928733
+contro	signal interface	6	0.46153846	2.64459751
+contro	signal interface instruments	6	0.46153846	2.69589080
+control	electrical	7	0.53846154	4.61085210
+control	industrial	10	0.76923077	1.68927305
+control	industrial process	6	0.46153846	2.32010146
+control	motion	5	0.38461538	5.49815529
+control	panels	5	0.38461538	4.39954301
+control	principles	6	0.46153846	2.66494195
+control	principles technologies	6	0.46153846	2.72556657
+control	process	9	0.69230769	2.77539895
+control	strategies	8	0.61538462	2.93320594
+control	systems	6	0.46153846	2.29270249
+control	technologies	6	0.46153846	1.88723738
+control panels	electrical	5	0.38461538	7.08378256
+controllers	dcs	5	0.38461538	4.51431852
+controllers	dcs batch	5	0.38461538	5.61293081
+controllers	design	6	0.46153846	2.40074397
+controllers	implement	6	0.46153846	3.53348927
+controllers	implement programmable	6	0.46153846	3.66702066
+controllers	installation	6	0.46153846	3.31034572
+controllers	installation maintenance	6	0.46153846	3.41570623
+controllers	learn	6	0.46153846	2.65110009
+controllers	maintenance	6	0.46153846	3.41570623
+controllers	programmable	11	0.84615385	4.04053417
+controllers	programming	6	0.46153846	3.21503554
+cybersecurity	industrial	10	0.76923077	3.80552856
+cycle	design	6	0.46153846	2.51515432
+cycle	design life	6	0.46153846	3.32944589
+cycle	develop	6	0.46153846	2.63629871
+cycle	fgs	6	0.46153846	2.89412782
+cycle	fgs design	6	0.46153846	2.95475244
+cycle	fgs design life	6	0.46153846	3.16239180
+cycle	isa	6	0.46153846	2.84627180
+cycle	isa tr84	6	0.46153846	2.95475244
+cycle	learn	6	0.46153846	2.76551044
+cycle	life	6	0.46153846	3.53011658
+cycle	tr84	6	0.46153846	2.89412782
+defines	each	6	0.46153846	2.26730328
+defines	each phase	6	0.46153846	2.19034224
+defines	ideal	6	0.46153846	2.84712177
+defines	ideal reference	6	0.46153846	3.08828383
+defines	phase	6	0.46153846	2.08498172
+defines	project	6	0.46153846	2.59580735
+defines	provides	6	0.46153846	2.92122975
+defines	provides practical	6	0.46153846	3.08828383
+defines	provides practical knowledge	6	0.46153846	3.18359401
+defines	reference	6	0.46153846	3.00127245
+defines	reinventing	6	0.46153846	2.84712177
+defines	wheel	6	0.46153846	2.77812890
+defines each	ideal	6	0.46153846	2.84712177
+defines each	ideal reference	6	0.46153846	3.08828383
+defines each	phase	6	0.46153846	2.08498172
+defines each	practical	6	0.46153846	2.65296576
+defines each	practical knowledge	6	0.46153846	3.40673756
+defines each	project	6	0.46153846	2.59580735
+defines each	provides	6	0.46153846	2.92122975
+defines each	provides practical	6	0.46153846	3.08828383
+defines each	provides practical knowledge	6	0.46153846	3.18359401
+defines each	reference	6	0.46153846	3.00127245
+defines each	reinventing	6	0.46153846	2.84712177
+defines each	wheel	6	0.46153846	2.77812890
+defines each phase	ideal	6	0.46153846	2.84712177
+defines each phase	ideal reference	6	0.46153846	3.08828383
+defines each phase	knowledge	6	0.46153846	3.40673756
+defines each phase	practical	6	0.46153846	2.65296576
+defines each phase	practical knowledge	6	0.46153846	3.40673756
+defines each phase	project	6	0.46153846	2.59580735
+defines each phase	provides	6	0.46153846	2.92122975
+defines each phase	provides practical	6	0.46153846	3.08828383
+defines each phase	provides practical knowledge	6	0.46153846	3.18359401
+defines each phase	reference	6	0.46153846	3.00127245
+defines each phase	reinventing	6	0.46153846	2.84712177
+defines each phase	wheel	6	0.46153846	2.77812890
+design	design life cycle	6	0.46153846	2.51515432
+design	develop	6	0.46153846	1.82200714
+design	each phase	6	0.46153846	1.61721273
+design	fgs	6	0.46153846	2.07983625
+design	implement	6	0.46153846	2.83360805
+design	implement programmable	6	0.46153846	2.96713945
+design	implement programmable controllers	6	0.46153846	3.12129013
+design	installation	6	0.46153846	2.61046450
+design	installation maintenance	6	0.46153846	2.71582502
+design	isa	6	0.46153846	2.03198023
+design	isa tr84	6	0.46153846	2.14046087
+design	learn	6	0.46153846	1.95121887
+design	life	6	0.46153846	2.71582502
+design	life cycle	6	0.46153846	2.83360805
+design	maintenance	6	0.46153846	2.71582502
+design	phase	6	0.46153846	1.51185221
+design	programmable	6	0.46153846	2.73451715
+design	programmable controllers	6	0.46153846	2.96713945
+design	programming	6	0.46153846	2.51515432
+design	simulation	5	0.38461538	4.91304960
+design	start	6	0.46153846	3.30361168
+design	tr84	6	0.46153846	2.07983625
+design	understand each phase	6	0.46153846	2.71582502
+design life	develop	6	0.46153846	2.63629871
+design life	each phase	6	0.46153846	2.43150429
+design life	fgs	6	0.46153846	2.89412782
+design life	fgs design	6	0.46153846	2.95475244
+design life	isa	6	0.46153846	2.84627180
+design life	isa tr84	6	0.46153846	2.95475244
+design life	learn	6	0.46153846	2.76551044
+design life	phase	6	0.46153846	2.32614378
+design life	tr84	6	0.46153846	2.89412782
+design life	understand each phase	6	0.46153846	3.53011658
+design life cycle	develop	6	0.46153846	2.63629871
+design life cycle	each phase	6	0.46153846	2.43150429
+design life cycle	fgs	6	0.46153846	2.89412782
+design life cycle	fgs design	6	0.46153846	2.95475244
+design life cycle	isa	6	0.46153846	2.84627180
+design life cycle	isa tr84	6	0.46153846	2.95475244
+design life cycle	learn	6	0.46153846	2.76551044
+design life cycle	phase	6	0.46153846	2.32614378
+design life cycle	tr84	6	0.46153846	2.89412782
+design life cycle	understand each phase	6	0.46153846	3.53011658
+designed	engineering	6	0.46153846	3.07538043
+designed	engineering solutions	6	0.46153846	3.16239180
+designed	implemented	6	0.46153846	2.99533772
+designed	implemented engineering	6	0.46153846	3.16239180
+designed	implemented engineering solutions	6	0.46153846	3.25770198
+designed	industrial	6	0.46153846	1.24057921
+designed	malec	6	0.46153846	3.25770198
+designed	solutions	6	0.46153846	2.98259869
+designed	successfully	6	0.46153846	2.99533772
+designed	wunderlich	6	0.46153846	3.25770198
+designed	wunderlich malec	6	0.46153846	3.36306250
+designs	inc	6	0.46153846	1.94521978
+designs	industrial	6	0.46153846	0.67003435
+designs	industrial process	6	0.46153846	1.81168839
+designs	industrial process contro	6	0.46153846	2.28169202
+designs	industries	6	0.46153846	2.21715350
+designs	industries international	6	0.46153846	2.42479286
+designs	industries international inc	6	0.46153846	2.35068489
+designs	instruments	6	0.46153846	1.81865706
+designs	interface	6	0.46153846	1.89869976
+designs	interface instruments	6	0.46153846	1.94521978
+designs	international	6	0.46153846	2.28169202
+designs	international inc	6	0.46153846	2.21715350
+designs	manufactures	6	0.46153846	1.81168839
+designs	manufactures signal	6	0.46153846	1.94521978
+designs	manufactures signal interface	6	0.46153846	2.04530324
+designs	moore	6	0.46153846	2.15652887
+designs	moore industries	6	0.46153846	2.28169202
+designs	moore industries international	6	0.46153846	2.50483557
+designs	process	6	0.46153846	1.86152076
+designs	process contro	6	0.46153846	2.42479286
+designs	signal	6	0.46153846	1.89869976
+designs	signal interface	6	0.46153846	1.99400994
+designs	signal interface instruments	6	0.46153846	2.04530324
+develop	fgs	6	0.46153846	2.20098064
+develop	fgs design	6	0.46153846	2.26160526
+develop	fgs design life	6	0.46153846	2.46924462
+develop	learn	6	0.46153846	2.07236326
+develop	life	6	0.46153846	2.83696940
+develop	life cycle	6	0.46153846	2.95475244
+develop	measurement	6	0.46153846	2.22078326
+develop	measurement uncertainty	6	0.46153846	2.26160526
+develop	results	6	0.46153846	2.06377951
+develop	uncertainty	6	0.46153846	2.08975500
+develop	uncertainty analysis	6	0.46153846	2.32614378
+develop	uncertainty analysis results	6	0.46153846	2.32614378
+develop	use	6	0.46153846	2.20098064
+develop	use measurement	6	0.46153846	2.32614378
+develop	use measurement uncertainty	6	0.46153846	2.32614378
+develop confidence	measurement	6	0.46153846	2.91393044
+develop confidence	measurement uncertainty	6	0.46153846	2.95475244
+develop confidence	results	6	0.46153846	2.75692669
+develop confidence	uncertainty	6	0.46153846	2.78290218
+develop confidence	uncertainty analysis	6	0.46153846	3.01929096
+develop confidence	uncertainty analysis results	6	0.46153846	3.01929096
+develop confidence	use	6	0.46153846	2.89412782
+develop confidence	use measurement	6	0.46153846	3.01929096
+develop confidence	use measurement uncertainty	6	0.46153846	3.01929096
+digital	transformation	8	0.61538462	7.83755436
+directory	search	5	0.38461538	6.11033341
+directory	supplier	5	0.38461538	7.20894570
+dnc	machine	5	0.38461538	4.41166437
+dnc	machine tools	5	0.38461538	5.41718623
+dnc	machine tools cnc	5	0.38461538	6.51579852
+dnc	tools	5	0.38461538	5.12950416
+dnc	tools cnc	5	0.38461538	5.82265134
+each	fgs	6	0.46153846	2.07314726
+each	fgs design	6	0.46153846	2.13377189
+each	fgs design life	6	0.46153846	2.34141125
+each	ideal	6	0.46153846	2.26730328
+each	ideal reference	6	0.46153846	2.50846534
+each	ideal reference defines	6	0.46153846	2.50846534
+each	isa	6	0.46153846	2.02529124
+each	isa tr84	6	0.46153846	2.13377189
+each	knowledge	6	0.46153846	2.82691907
+each	phase	6	0.46153846	1.50516323
+each	practical	6	0.46153846	2.07314726
+each	practical knowledge	6	0.46153846	2.82691907
+each	project	6	0.46153846	2.01598885
+each	provides	6	0.46153846	2.34141125
+each	provides practical	6	0.46153846	2.50846534
+each	provides practical knowledge	6	0.46153846	2.60377552
+each	reference	6	0.46153846	2.42145396
+each	reference defines	6	0.46153846	2.42145396
+each	reinventing	6	0.46153846	2.26730328
+each	tr84	6	0.46153846	2.07314726
+each	understand	6	0.46153846	3.11460114
+each	wheel	6	0.46153846	2.19831041
+each phase	fgs	6	0.46153846	1.99618622
+each phase	fgs design	6	0.46153846	2.05681085
+each phase	fgs design life	6	0.46153846	2.26445021
+each phase	ideal	6	0.46153846	2.19034224
+each phase	ideal reference	6	0.46153846	2.43150429
+each phase	ideal reference defines	6	0.46153846	2.43150429
+each phase	isa	6	0.46153846	1.94833020
+each phase	isa tr84	6	0.46153846	2.05681085
+each phase	knowledge	6	0.46153846	2.74995803
+each phase	practical	6	0.46153846	1.99618622
+each phase	practical knowledge	6	0.46153846	2.74995803
+each phase	project	6	0.46153846	1.93902781
+each phase	provides	6	0.46153846	2.26445021
+each phase	provides practical	6	0.46153846	2.43150429
+each phase	provides practical knowledge	6	0.46153846	2.52681447
+each phase	reference	6	0.46153846	2.34449292
+each phase	reference defines	6	0.46153846	2.34449292
+each phase	reinventing	6	0.46153846	2.19034224
+each phase	tr84	6	0.46153846	1.99618622
+each phase	understand	6	0.46153846	3.03764010
+each phase	wheel	6	0.46153846	2.12134937
+early	iiot	6	0.46153846	2.88348942
+early	industrial	6	0.46153846	0.91515681
+early	industrial automation	6	0.46153846	2.17459388
+early	industrial automation software	6	0.46153846	3.03764010
+early	industrial internet	6	0.46153846	2.45191317
+early	internet	6	0.46153846	2.54928733
+early	leading	6	0.46153846	2.66991532
+early	leading industrial	6	0.46153846	2.93227958
+early	leading industrial automation	6	0.46153846	3.03764010
+early	pioneer	6	0.46153846	2.34449292
+early	provider	6	0.46153846	2.51576464
+early	software	6	0.46153846	2.59580735
+early	software provider	6	0.46153846	2.74995803
+early	things	6	0.46153846	3.05633223
+early	things iiot	6	0.46153846	3.28895453
+early pioneer	iiot	6	0.46153846	2.94064783
+early pioneer	industrial	6	0.46153846	0.97231522
+early pioneer	industrial automation	6	0.46153846	2.23175229
+early pioneer	industrial automation software	6	0.46153846	3.09479851
+early pioneer	industrial internet	6	0.46153846	2.50907158
+early pioneer	internet	6	0.46153846	2.60644574
+early pioneer	leading	6	0.46153846	2.72707373
+early pioneer	leading industrial	6	0.46153846	2.98943800
+early pioneer	leading industrial automation	6	0.46153846	3.09479851
+early pioneer	provider	6	0.46153846	2.57292305
+early pioneer	software	6	0.46153846	2.65296576
+early pioneer	software provider	6	0.46153846	2.80711644
+early pioneer	things	6	0.46153846	3.11349064
+early pioneer	things iiot	6	0.46153846	3.34611294
+ebook	series	6	0.46153846	8.12523643
+ebooks	enewsletters	6	0.46153846	3.74320980
+ebooks	form	6	0.46153846	3.48084553
+ebooks	inbox	6	0.46153846	3.48084553
+ebooks	pick	6	0.46153846	3.96635335
+ebooks	take	6	0.46153846	4.25403542
+ebooks	take care	6	0.46153846	4.43635698
+ebooks	topics	6	0.46153846	3.74320980
+electrical	panels	5	0.38461538	5.98517027
+electrical control	panels	5	0.38461538	7.20894570
+energy	power	6	0.46153846	5.72734116
+energy	utilities	5	0.38461538	6.23816678
+energy utilities	power	5	0.38461538	6.33347696
+enewsletters	form	6	0.46153846	3.25770198
+enewsletters	inbox	6	0.46153846	3.25770198
+enewsletters	pick	6	0.46153846	3.74320980
+enewsletters	sent	6	0.46153846	3.52006625
+enewsletters	take	6	0.46153846	4.03089187
+enewsletters	take care	6	0.46153846	4.21321343
+enewsletters	topics	6	0.46153846	3.52006625
+engineering	governme	6	0.46153846	3.44310521
+engineering	implemented	6	0.46153846	3.07538043
+engineering	industrial	6	0.46153846	1.32062191
+engineering	malec	6	0.46153846	3.33774469
+engineering	solutions	6	0.46153846	3.06264140
+engineering	successfully	6	0.46153846	3.07538043
+engineering	successfully designed	6	0.46153846	3.15542313
+engineering	wunderlich	6	0.46153846	3.33774469
+engineering	wunderlich malec	6	0.46153846	3.44310521
+engineering solutions	governme	6	0.46153846	3.53011658
+engineering solutions	implemented	6	0.46153846	3.16239180
+engineering solutions	industrial	6	0.46153846	1.40763329
+engineering solutions	malec	6	0.46153846	3.42475607
+engineering solutions	successfully	6	0.46153846	3.16239180
+engineering solutions	successfully designed	6	0.46153846	3.24243451
+engineering solutions	wunderlich	6	0.46153846	3.42475607
+engineering solutions	wunderlich malec	6	0.46153846	3.53011658
+execute	follow	6	0.46153846	3.00127245
+execute	methods	6	0.46153846	2.59580735
+execute	projects	6	0.46153846	3.33774469
+execute	smoothly	6	0.46153846	2.86774106
+execute	systems	6	0.46153846	2.43487698
+execute	systems projects	6	0.46153846	3.56088824
+execute analyzer	follow	6	0.46153846	3.28895453
+execute analyzer	methods	6	0.46153846	2.88348942
+execute analyzer	projects	6	0.46153846	3.62542676
+execute analyzer	smoothly	6	0.46153846	3.15542313
+execute analyzer	systems	6	0.46153846	2.72255905
+execute analyzer	systems projects	6	0.46153846	3.84857031
+execute analyzer systems	follow	6	0.46153846	3.54026895
+execute analyzer systems	methods	6	0.46153846	3.13480385
+execute analyzer systems	projects	6	0.46153846	3.87674119
+execute analyzer systems	smoothly	6	0.46153846	3.40673756
+fci	flow	5	0.38461538	8.30755799
+fdt	technology	5	0.38461538	8.30755799
+featured	suppliers	8	0.61538462	6.09928358
+february	mation	6	0.46153846	3.18359401
+february	mation comic	6	0.46153846	3.64789962
+february	mation comic caption	6	0.46153846	4.25403542
+february	otto	6	0.46153846	2.93227958
+february	otto mation	6	0.46153846	3.30495487
+february	otto mation comic	6	0.46153846	3.84857031
+fgs	fgs design life	6	0.46153846	2.72707373
+fgs	isa	6	0.46153846	2.41095372
+fgs	isa tr84	6	0.46153846	2.51943437
+fgs	learn	6	0.46153846	2.33019237
+fgs	life	6	0.46153846	3.09479851
+fgs	life cycle	6	0.46153846	3.21258155
+fgs	phase	6	0.46153846	1.89082571
+fgs	tr84	6	0.46153846	2.45880975
+fgs	understand each	6	0.46153846	3.34611294
+fgs	understand each phase	6	0.46153846	3.09479851
+fgs design	fgs design life	6	0.46153846	2.78769835
+fgs design	isa	6	0.46153846	2.47157835
+fgs design	isa tr84	6	0.46153846	2.58005899
+fgs design	learn	6	0.46153846	2.39081699
+fgs design	life	6	0.46153846	3.15542313
+fgs design	life cycle	6	0.46153846	3.27320617
+fgs design	phase	6	0.46153846	1.95145033
+fgs design	tr84	6	0.46153846	2.51943437
+fgs design	understand each	6	0.46153846	3.40673756
+fgs design	understand each phase	6	0.46153846	3.15542313
+fgs design life	isa	6	0.46153846	2.67921771
+fgs design life	isa tr84	6	0.46153846	2.78769835
+fgs design life	learn	6	0.46153846	2.59845635
+fgs design life	phase	6	0.46153846	2.15908969
+fgs design life	tr84	6	0.46153846	2.72707373
+fgs design life	understand each	6	0.46153846	3.61437693
+fgs design life	understand each phase	6	0.46153846	3.36306250
+field	networks	5	0.38461538	5.92801186
+field buses	networks	5	0.38461538	6.62115904
+fields	required	5	0.38461538	8.30755799
+first	name	5	0.38461538	7.20894570
+follow	methods	6	0.46153846	2.44165667
+follow	minimize	6	0.46153846	3.40673756
+follow	minimize risk	6	0.46153846	3.54026895
+follow	risk	6	0.46153846	3.40673756
+follow	smoothly	6	0.46153846	2.71359038
+follow	smoothly execute	6	0.46153846	2.92122975
+follow	smoothly execute analyzer	6	0.46153846	3.18359401
+form	inbox	6	0.46153846	2.99533772
+form	latest automation	6	0.46153846	3.36306250
+form	latest automation content	6	0.46153846	4.17399271
+form	pick	6	0.46153846	3.48084553
+form	sent	6	0.46153846	3.25770198
+form	topics	6	0.46153846	3.25770198
+free	listing	5	0.38461538	6.22811645
+free	submit	5	0.38461538	6.13280627
+free listing	submit	5	0.38461538	6.82595345
+gas	generation	5	0.38461538	5.56028708
+gas	oil	10	0.76923077	5.70338792
+gas	power	6	0.46153846	4.86713990
+gas	power generation	5	0.38461538	5.96575218
+generation	oil	5	0.38461538	5.56028708
+generation	power	5	0.38461538	5.23486468
+governme	implemented	6	0.46153846	3.36306250
+governme	implemented engineering	6	0.46153846	3.53011658
+governme	implemented engineering solutions	6	0.46153846	3.62542676
+governme	industrial	6	0.46153846	1.60830399
+governme	solutions	6	0.46153846	3.35032347
+handling	material	6	0.46153846	8.12523643
+hannover	messe	8	0.61538462	7.83755436
+hmi	oits	5	0.38461538	8.30755799
+ideal	phase	6	0.46153846	2.08498172
+ideal	project	6	0.46153846	2.59580735
+ideal	reference	6	0.46153846	3.00127245
+ideal	reference defines	6	0.46153846	3.00127245
+ideal	reference defines each	6	0.46153846	3.00127245
+ideal	reinventing	6	0.46153846	2.84712177
+ideal	wheel	6	0.46153846	2.77812890
+ideal reference	phase	6	0.46153846	2.32614378
+ideal reference	project	6	0.46153846	2.83696940
+ideal reference	reinventing	6	0.46153846	3.08828383
+ideal reference	wheel	6	0.46153846	3.01929096
+ideal reference defines	phase	6	0.46153846	2.32614378
+ideal reference defines	project	6	0.46153846	2.83696940
+ideal reference defines	provides	6	0.46153846	3.16239180
+ideal reference defines	provides practical	6	0.46153846	3.32944589
+ideal reference defines	provides practical knowledge	6	0.46153846	3.42475607
+ideal reference defines	reinventing	6	0.46153846	3.08828383
+ideal reference defines	wheel	6	0.46153846	3.01929096
+iiot	industrial	8	0.61538462	1.74183538
+iiot	industrial internet	8	0.61538462	3.27859174
+iiot	industry	5	0.38461538	4.49292733
+iiot	internet	8	0.61538462	3.37596590
+iiot	pioneer	6	0.46153846	2.88348942
+iiot	things	8	0.61538462	3.88301080
+implement	installation	6	0.46153846	3.74320980
+implement	installation maintenance	6	0.46153846	3.84857031
+implement	learn	6	0.46153846	3.08396417
+implement	programmable	6	0.46153846	3.86726245
+implement	programmable controllers	6	0.46153846	4.09988474
+implement	programming	6	0.46153846	3.64789962
+implement programmable	installation	6	0.46153846	3.87674119
+implement programmable	installation maintenance	6	0.46153846	3.98210171
+implement programmable	learn	6	0.46153846	3.21749556
+implement programmable	maintenance	6	0.46153846	3.98210171
+implement programmable	programming	6	0.46153846	3.78143101
+implement programmable controllers	installation	6	0.46153846	4.03089187
+implement programmable controllers	installation maintenance	6	0.46153846	4.13625239
+implement programmable controllers	learn	6	0.46153846	3.37164624
+implement programmable controllers	maintenance	6	0.46153846	4.13625239
+implement programmable controllers	programming	6	0.46153846	3.93558169
+implemented	industrial	6	0.46153846	1.24057921
+implemented	malec	6	0.46153846	3.25770198
+implemented	solutions	6	0.46153846	2.98259869
+implemented	successfully	6	0.46153846	2.99533772
+implemented	successfully designed	6	0.46153846	3.07538043
+implemented	wunderlich	6	0.46153846	3.25770198
+implemented	wunderlich malec	6	0.46153846	3.36306250
+implemented engineering	industrial	6	0.46153846	1.40763329
+implemented engineering	malec	6	0.46153846	3.42475607
+implemented engineering	solutions	6	0.46153846	3.14965278
+implemented engineering	successfully	6	0.46153846	3.16239180
+implemented engineering	successfully designed	6	0.46153846	3.24243451
+implemented engineering	wunderlich	6	0.46153846	3.42475607
+implemented engineering	wunderlich malec	6	0.46153846	3.53011658
+implemented engineering solutions	industrial	6	0.46153846	1.50294347
+implemented engineering solutions	malec	6	0.46153846	3.52006625
+implemented engineering solutions	successfully	6	0.46153846	3.25770198
+implemented engineering solutions	successfully designed	6	0.46153846	3.33774469
+implemented engineering solutions	wunderlich	6	0.46153846	3.52006625
+implemented engineering solutions	wunderlich malec	6	0.46153846	3.62542676
+inbox	latest	6	0.46153846	2.72707373
+inbox	latest automation	6	0.46153846	3.36306250
+inbox	latest automation content	6	0.46153846	4.17399271
+inbox	receive	6	0.46153846	3.25770198
+inbox	sent	6	0.46153846	3.25770198
+inc	industrial	6	0.46153846	0.76100613
+inc	industrial process	6	0.46153846	1.90266017
+inc	industrial process contro	6	0.46153846	2.37266379
+inc	industries	6	0.46153846	2.30812527
+inc	industries international	6	0.46153846	2.51576464
+inc	instruments	6	0.46153846	1.90962883
+inc	interface	6	0.46153846	1.98967154
+inc	interface instruments	6	0.46153846	2.03619156
+inc	international	6	0.46153846	2.37266379
+inc	manufactures	6	0.46153846	1.90266017
+inc	manufactures signal	6	0.46153846	2.03619156
+inc	manufactures signal interface	6	0.46153846	2.13627502
+inc	moore	6	0.46153846	2.24750065
+inc	moore industries	6	0.46153846	2.37266379
+inc	moore industries international	6	0.46153846	2.59580735
+inc	russell	6	0.46153846	2.37266379
+inc	signal	6	0.46153846	1.98967154
+inc	signal interface	6	0.46153846	2.08498172
+inc	signal interface instruments	6	0.46153846	2.13627502
+inc designs	industrial	6	0.46153846	0.80979629
+inc designs	industrial process	6	0.46153846	1.95145033
+inc designs	industrial process contro	6	0.46153846	2.42145396
+inc designs	industries	6	0.46153846	2.35691544
+inc designs	industries international	6	0.46153846	2.56455480
+inc designs	instruments	6	0.46153846	1.95841900
+inc designs	interface	6	0.46153846	2.03846171
+inc designs	interface instruments	6	0.46153846	2.08498172
+inc designs	international	6	0.46153846	2.42145396
+inc designs	manufactures	6	0.46153846	1.95145033
+inc designs	manufactures signal	6	0.46153846	2.08498172
+inc designs	manufactures signal interface	6	0.46153846	2.18506518
+inc designs	moore	6	0.46153846	2.29629082
+inc designs	moore industries	6	0.46153846	2.42145396
+inc designs	moore industries international	6	0.46153846	2.64459751
+inc designs	process	6	0.46153846	2.00128270
+inc designs	process contro	6	0.46153846	2.56455480
+inc designs	signal	6	0.46153846	2.03846171
+inc designs	signal interface	6	0.46153846	2.13377189
+inc designs	signal interface instruments	6	0.46153846	2.18506518
+industrial	industrial automation	6	0.46153846	0.74525777
+industrial	industrial automation software	6	0.46153846	1.60830399
+industrial	industries international inc	6	0.46153846	1.16647123
+industrial	industry	5	0.38461538	2.52459472
+industrial	instruments	6	0.46153846	0.63444340
+industrial	interface	6	0.46153846	0.71448611
+industrial	interface instruments	6	0.46153846	0.76100613
+industrial	international inc	6	0.46153846	1.03293984
+industrial	international inc designs	6	0.46153846	0.97231522
+industrial	internet	9	0.69230769	1.52541633
+industrial	introduction	6	0.46153846	1.24057921
+industrial	leading	6	0.46153846	1.24057921
+industrial	leading industrial automation	6	0.46153846	1.60830399
+industrial	manufactures	6	0.46153846	0.62747473
+industrial	manufactures signal	6	0.46153846	0.76100613
+industrial	manufactures signal interface	6	0.46153846	0.86108958
+industrial	networks	5	0.38461538	2.11912961
+industrial	news	7	0.53846154	1.62430433
+industrial	news resources	7	0.53846154	2.19609065
+industrial	pioneer	6	0.46153846	0.91515681
+industrial	practical introduction	6	0.46153846	1.50294347
+industrial	principles	6	0.46153846	0.97231522
+industrial	principles technologies	6	0.46153846	1.03293984
+industrial	process	8	0.61538462	0.96498918
+industrial	process contro	6	0.46153846	1.24057921
+industrial	process control	7	0.53846154	2.31745151
+industrial	provider	7	0.53846154	1.24057921
+industrial	resources	9	0.69230769	1.87561876
+industrial	selling practical introduction	6	0.46153846	1.72608702
+industrial	sensors	5	0.38461538	3.80552856
+industrial	seqent	6	0.46153846	1.32062191
+industrial	signal	6	0.46153846	0.71448611
+industrial	signal interface	6	0.46153846	0.80979629
+industrial	signal interface instruments	6	0.46153846	0.86108958
+industrial	software	6	0.46153846	1.16647123
+industrial	software provider	6	0.46153846	1.32062191
+industrial	solutions	7	0.53846154	1.38199086
+industrial	strategies	6	0.46153846	0.95289713
+industrial	successfully	6	0.46153846	1.24057921
+industrial	successfully designed	6	0.46153846	1.32062191
+industrial	technologies	6	0.46153846	0.19461065
+industrial	things	9	0.69230769	2.03246123
+industrial	things iiot	8	0.61538462	2.14730049
+industrial automation	industrial internet	6	0.46153846	2.28201413
+industrial automation	leading	6	0.46153846	2.50001628
+industrial automation	news	7	0.53846154	2.88374140
+industrial automation	news resources	7	0.53846154	3.45552773
+industrial automation	pioneer	6	0.46153846	2.17459388
+industrial automation	provider	6	0.46153846	2.34586560
+industrial automation	resources	9	0.69230769	3.13505583
+industrial automation	seqent	6	0.46153846	2.58005899
+industrial automation	software	6	0.46153846	2.42590831
+industrial automation	software provider	6	0.46153846	2.58005899
+industrial automation software	industrial internet	6	0.46153846	3.14506035
+industrial automation software	internet	6	0.46153846	3.24243451
+industrial automation software	leading	6	0.46153846	3.36306250
+industrial automation software	pioneer	6	0.46153846	3.03764010
+industrial automation software	provider	6	0.46153846	3.20891182
+industrial automation software	seqent	6	0.46153846	3.44310521
+industrial internet	leading industrial automation	6	0.46153846	3.14506035
+industrial internet	pioneer	6	0.46153846	2.45191317
+industrial internet	provider	6	0.46153846	2.62318489
+industrial internet	software	6	0.46153846	2.70322759
+industrial internet	software provider	6	0.46153846	2.85737827
+industrial internet	things	9	0.69230769	3.56921759
+industrial internet	things iiot	8	0.61538462	3.68405685
+industrial process	industries international inc	6	0.46153846	2.30812527
+industrial process	instruments	6	0.46153846	1.77609744
+industrial process	interface	6	0.46153846	1.85614015
+industrial process	interface instruments	6	0.46153846	1.90266017
+industrial process	international inc	6	0.46153846	2.17459388
+industrial process	international inc designs	6	0.46153846	2.11396926
+industrial process	introduction	6	0.46153846	2.38223325
+industrial process	manufactures	6	0.46153846	1.76912877
+industrial process	manufactures signal	6	0.46153846	1.90266017
+industrial process	manufactures signal interface	6	0.46153846	2.00274362
+industrial process	practical introduction	6	0.46153846	2.64459751
+industrial process	principles	6	0.46153846	2.11396926
+industrial process	principles technologies	6	0.46153846	2.17459388
+industrial process	selling practical introduction	6	0.46153846	2.86774106
+industrial process	signal	6	0.46153846	1.85614015
+industrial process	signal interface	6	0.46153846	1.95145033
+industrial process	signal interface instruments	6	0.46153846	2.00274362
+industrial process	strategies	6	0.46153846	2.09455117
+industrial process	technologies	6	0.46153846	1.33626469
+industrial process contro	industries international inc	6	0.46153846	2.77812890
+industrial process contro	instruments	6	0.46153846	2.24610107
+industrial process contro	interface	6	0.46153846	2.32614378
+industrial process contro	interface instruments	6	0.46153846	2.37266379
+industrial process contro	international inc	6	0.46153846	2.64459751
+industrial process contro	international inc designs	6	0.46153846	2.58397289
+industrial process contro	manufactures	6	0.46153846	2.23913240
+industrial process contro	manufactures signal	6	0.46153846	2.37266379
+industrial process contro	manufactures signal interface	6	0.46153846	2.47274725
+industrial process contro	signal	6	0.46153846	2.32614378
+industrial process contro	signal interface	6	0.46153846	2.42145396
+industrial process contro	signal interface instruments	6	0.46153846	2.47274725
+industrial process control	introduction	6	0.46153846	3.61437693
+industrial process control	practical introduction	6	0.46153846	3.87674119
+industrial process control	principles	6	0.46153846	3.34611294
+industrial process control	principles technologies	6	0.46153846	3.40673756
+industrial process control	selling practical introduction	6	0.46153846	4.09988474
+industrial process control	strategies	6	0.46153846	3.32669485
+industrial process control	technologies	6	0.46153846	2.56840837
+industries	instruments	6	0.46153846	2.18156255
+industries	interface	6	0.46153846	2.26160526
+industries	interface instruments	6	0.46153846	2.30812527
+industries	international	6	0.46153846	2.64459751
+industries	international inc	6	0.46153846	2.58005899
+industries	international inc designs	6	0.46153846	2.51943437
+industries	manufactures	6	0.46153846	2.17459388
+industries	manufactures signal	6	0.46153846	2.30812527
+industries	manufactures signal interface	6	0.46153846	2.40820873
+industries	moore	6	0.46153846	2.51943437
+industries	signal	6	0.46153846	2.26160526
+industries	signal interface	6	0.46153846	2.35691544
+industries	signal interface instruments	6	0.46153846	2.40820873
+industries international	instruments	6	0.46153846	2.38920191
+industries international	interface	6	0.46153846	2.46924462
+industries international	interface instruments	6	0.46153846	2.51576464
+industries international	manufactures	6	0.46153846	2.38223325
+industries international	manufactures signal	6	0.46153846	2.51576464
+industries international	manufactures signal interface	6	0.46153846	2.61584810
+industries international	moore	6	0.46153846	2.72707373
+industries international	signal	6	0.46153846	2.46924462
+industries international	signal interface	6	0.46153846	2.56455480
+industries international	signal interface instruments	6	0.46153846	2.61584810
+industries international inc	instruments	6	0.46153846	2.31509394
+industries international inc	interface	6	0.46153846	2.39513665
+industries international inc	interface instruments	6	0.46153846	2.44165667
+industries international inc	manufactures	6	0.46153846	2.30812527
+industries international inc	manufactures signal	6	0.46153846	2.44165667
+industries international inc	manufactures signal interface	6	0.46153846	2.54174012
+industries international inc	moore	6	0.46153846	2.65296576
+industries international inc	signal	6	0.46153846	2.39513665
+industries international inc	signal interface	6	0.46153846	2.49044683
+industries international inc	signal interface instruments	6	0.46153846	2.54174012
+information	latest	6	0.46153846	3.50026362
+information	more	6	0.46153846	4.69124923
+information	topic	6	0.46153846	4.72403905
+installation	maintenance	6	0.46153846	3.62542676
+installation	programmable	6	0.46153846	3.64411890
+installation	programmable controllers	6	0.46153846	3.87674119
+installation	programming	6	0.46153846	3.42475607
+installation	start	6	0.46153846	4.21321343
+installation maintenance	programmable	6	0.46153846	3.74947941
+installation maintenance	programmable controllers	6	0.46153846	3.98210171
+installation maintenance	programming	6	0.46153846	3.53011658
+installation maintenance	start	6	0.46153846	4.31857394
+instrumentation	measurement	8	0.61538462	2.98454801
+instrumentation	measurement uncertainty	6	0.46153846	2.73768793
+instrumentation	results	6	0.46153846	2.53986219
+instrumentation	select	6	0.46153846	2.81339975
+instrumentation	systems	8	0.61538462	2.59250592
+instrumentation	uncertainty	6	0.46153846	2.56583768
+instrumentation	uncertainty analysis	6	0.46153846	2.80222645
+instrumentation	uncertainty analysis results	6	0.46153846	2.80222645
+instrumentation	use	6	0.46153846	2.67706331
+instrumentation	use measurement	6	0.46153846	2.80222645
+instrumentation	use measurement uncertainty	6	0.46153846	2.80222645
+instrumentation systems	measurement	6	0.46153846	2.82691907
+instrumentation systems	measurement uncertainty	6	0.46153846	2.86774106
+instrumentation systems	results	6	0.46153846	2.66991532
+instrumentation systems	select	6	0.46153846	2.94345288
+instrumentation systems	uncertainty	6	0.46153846	2.69589080
+instrumentation systems	uncertainty analysis	6	0.46153846	2.93227958
+instrumentation systems	uncertainty analysis results	6	0.46153846	2.93227958
+instrumentation systems	use	6	0.46153846	2.80711644
+instrumentation systems	use measurement	6	0.46153846	2.93227958
+instrumentation systems	use measurement uncertainty	6	0.46153846	2.93227958
+instruments	interface	6	0.46153846	1.86310882
+instruments	international	6	0.46153846	2.24610107
+instruments	international inc	6	0.46153846	2.18156255
+instruments	international inc designs	6	0.46153846	2.12093793
+instruments	manufactures	6	0.46153846	1.77609744
+instruments	manufactures signal	6	0.46153846	1.90962883
+instruments	manufactures signal interface	6	0.46153846	2.00971229
+instruments	moore industries	6	0.46153846	2.24610107
+instruments	moore industries international	6	0.46153846	2.46924462
+instruments	process	11	0.84615385	2.43206562
+instruments	process contro	6	0.46153846	2.38920191
+instruments	signal	6	0.46153846	1.86310882
+instruments	signal interface	6	0.46153846	1.95841900
+intech	magazine	10	0.76923077	6.51579852
+intech	newsletter	5	0.38461538	4.90636061
+intech	newsletter archive	5	0.38461538	5.41718623
+intech	plus	5	0.38461538	5.12950416
+intech plus	newsletter	5	0.38461538	5.59950779
+intech plus	newsletter archive	5	0.38461538	6.11033341
+integrators	systems	6	0.46153846	4.91978363
+interface	international	6	0.46153846	2.32614378
+interface	international inc	6	0.46153846	2.26160526
+interface	international inc designs	6	0.46153846	2.20098064
+interface	manufactures	6	0.46153846	1.85614015
+interface	manufactures signal	6	0.46153846	1.98967154
+interface	moore	6	0.46153846	2.20098064
+interface	moore industries	6	0.46153846	2.32614378
+interface	moore industries international	6	0.46153846	2.54928733
+interface	process	6	0.46153846	1.90597252
+interface	process contro	6	0.46153846	2.46924462
+interface	signal	6	0.46153846	1.94315153
+interface instruments	international	6	0.46153846	2.37266379
+interface instruments	international inc	6	0.46153846	2.30812527
+interface instruments	international inc designs	6	0.46153846	2.24750065
+interface instruments	manufactures	6	0.46153846	1.90266017
+interface instruments	manufactures signal	6	0.46153846	2.03619156
+interface instruments	moore	6	0.46153846	2.24750065
+interface instruments	moore industries	6	0.46153846	2.37266379
+interface instruments	moore industries international	6	0.46153846	2.59580735
+interface instruments	process	6	0.46153846	1.95249254
+interface instruments	process contro	6	0.46153846	2.51576464
+interface instruments	signal	6	0.46153846	1.98967154
+international	manufactures	6	0.46153846	2.23913240
+international	manufactures signal	6	0.46153846	2.37266379
+international	manufactures signal interface	6	0.46153846	2.47274725
+international	moore	6	0.46153846	2.58397289
+international	moore industries	6	0.46153846	2.70913603
+international	signal	6	0.46153846	2.32614378
+international	signal interface	6	0.46153846	2.42145396
+international	signal interface instruments	6	0.46153846	2.47274725
+international inc	manufactures	6	0.46153846	2.17459388
+international inc	manufactures signal	6	0.46153846	2.30812527
+international inc	manufactures signal interface	6	0.46153846	2.40820873
+international inc	moore	6	0.46153846	2.51943437
+international inc	moore industries	6	0.46153846	2.64459751
+international inc	signal	6	0.46153846	2.26160526
+international inc	signal interface	6	0.46153846	2.35691544
+international inc	signal interface instruments	6	0.46153846	2.40820873
+international inc designs	manufactures	6	0.46153846	2.11396926
+international inc designs	manufactures signal	6	0.46153846	2.24750065
+international inc designs	manufactures signal interface	6	0.46153846	2.34758411
+international inc designs	moore	6	0.46153846	2.45880975
+international inc designs	moore industries	6	0.46153846	2.58397289
+international inc designs	process	6	0.46153846	2.16380163
+international inc designs	process contro	6	0.46153846	2.72707373
+international inc designs	signal	6	0.46153846	2.20098064
+international inc designs	signal interface	6	0.46153846	2.29629082
+international inc designs	signal interface instruments	6	0.46153846	2.34758411
+internet	pioneer	6	0.46153846	2.54928733
+internet	provider	6	0.46153846	2.72055905
+internet	software	6	0.46153846	2.80060176
+internet	software provider	6	0.46153846	2.95475244
+internet	things	9	0.69230769	3.66659175
+internet	things iiot	8	0.61538462	3.78143101
+interstates	systems	6	0.46153846	4.91978363
+introduction	practical	6	0.46153846	2.72707373
+introduction	principles	6	0.46153846	2.72707373
+introduction	principles technologies	6	0.46153846	2.78769835
+introduction	selling	6	0.46153846	3.48084553
+introduction	selling practical	6	0.46153846	3.76852761
+introduction	strategies	6	0.46153846	2.70765565
+introduction	technologies	6	0.46153846	1.94936916
+isa	life	6	0.46153846	3.04694249
+isa	life cycle	6	0.46153846	3.16472553
+isa	phase	6	0.46153846	1.84296969
+isa	technical	5	0.38461538	5.24416707
+isa	tr84	6	0.46153846	2.41095372
+isa	understand	6	0.46153846	3.45240760
+isa	understand each	6	0.46153846	3.29825692
+isa	understand each phase	6	0.46153846	3.04694249
+isa tr84	learn	6	0.46153846	2.39081699
+isa tr84	life	6	0.46153846	3.15542313
+isa tr84	life cycle	6	0.46153846	3.27320617
+isa tr84	phase	6	0.46153846	1.95145033
+isa tr84	understand	6	0.46153846	3.56088824
+isa tr84	understand each	6	0.46153846	3.40673756
+isa tr84	understand each phase	6	0.46153846	3.15542313
+job	post	5	0.38461538	7.61441081
+jobs	search	5	0.38461538	7.20894570
+knowledge	phase	6	0.46153846	2.64459751
+knowledge	practical	6	0.46153846	3.21258155
+knowledge	project	6	0.46153846	3.15542313
+knowledge	provides	6	0.46153846	3.48084553
+knowledge	provides practical	6	0.46153846	3.64789962
+last	name	5	0.38461538	7.20894570
+latest	news	6	0.46153846	2.95664817
+latest	news articles	6	0.46153846	4.19341080
+latest	receive	6	0.46153846	2.98943800
+latest	sent	6	0.46153846	2.98943800
+latest	topic	6	0.46153846	3.68258518
+latest automation	news	6	0.46153846	3.59263694
+latest automation	news articles	6	0.46153846	4.82939957
+latest automation	receive	6	0.46153846	3.62542676
+latest automation	sent	6	0.46153846	3.62542676
+latest automation content	receive	6	0.46153846	4.43635698
+latest automation content	sent	6	0.46153846	4.43635698
+latest information	topic	6	0.46153846	5.12950416
+leading	pioneer	6	0.46153846	2.66991532
+leading	provider	6	0.46153846	2.84118704
+leading	seqent	6	0.46153846	3.07538043
+leading	software	6	0.46153846	2.92122975
+leading	software provider	6	0.46153846	3.07538043
+leading industrial	pioneer	6	0.46153846	2.93227958
+leading industrial	provider	6	0.46153846	3.10355130
+leading industrial	seqent	6	0.46153846	3.33774469
+leading industrial	software	6	0.46153846	3.18359401
+leading industrial	software provider	6	0.46153846	3.33774469
+leading industrial automation	pioneer	6	0.46153846	3.03764010
+leading industrial automation	provider	6	0.46153846	3.20891182
+leading industrial automation	seqent	6	0.46153846	3.44310521
+leading industrial automation	software	6	0.46153846	3.28895453
+leading industrial automation	software provider	6	0.46153846	3.44310521
+learn	life	6	0.46153846	2.96618113
+learn	life cycle	6	0.46153846	3.08396417
+learn	more	8	0.61538462	3.80886005
+learn	programmable	6	0.46153846	2.98487327
+learn	programmable controllers	6	0.46153846	3.21749556
+learn	tr84	6	0.46153846	2.33019237
+life	tr84	6	0.46153846	3.09479851
+life cycle	tr84	6	0.46153846	3.21258155
+listing	options	5	0.38461538	5.82265134
+listing	purchase	5	0.38461538	5.82265134
+listing	submit	5	0.38461538	5.43965909
+listing options	purchase	5	0.38461538	7.20894570
+machine	manufacturers	6	0.46153846	6.20342384
+machine	safety	5	0.38461538	5.32795510
+machine	tools	5	0.38461538	4.81712947
+machine	tools cnc	5	0.38461538	5.51027666
+machine	tools cnc dnc	5	0.38461538	6.20342384
+maintenance	programmable	6	0.46153846	3.74947941
+maintenance	programmable controllers	6	0.46153846	3.98210171
+maintenance	programming	6	0.46153846	3.53011658
+maintenance	start	6	0.46153846	4.31857394
+malec	solutions	6	0.46153846	3.24496296
+malec	successfully	6	0.46153846	3.25770198
+malec	successfully designed	6	0.46153846	3.33774469
+malec	wunderlich	6	0.46153846	3.52006625
+management	manufacturing	5	0.38461538	5.23486468
+management	manufacturing operations	5	0.38461538	6.33347696
+management	operations	7	0.53846154	5.79448046
+management	plant	5	0.38461538	5.23486468
+management	plant asset	5	0.38461538	6.33347696
+manufactures	moore	6	0.46153846	2.11396926
+manufactures	moore industries	6	0.46153846	2.23913240
+manufactures	moore industries international	6	0.46153846	2.46227595
+manufactures	process	6	0.46153846	1.81896115
+manufactures	process contro	6	0.46153846	2.38223325
+manufactures	signal	6	0.46153846	1.85614015
+manufactures	signal interface	6	0.46153846	1.95145033
+manufactures	signal interface instruments	6	0.46153846	2.00274362
+manufactures signal	moore	6	0.46153846	2.24750065
+manufactures signal	moore industries	6	0.46153846	2.37266379
+manufactures signal	moore industries international	6	0.46153846	2.59580735
+manufactures signal	process	6	0.46153846	1.95249254
+manufactures signal	process contro	6	0.46153846	2.51576464
+manufactures signal interface	moore	6	0.46153846	2.34758411
+manufactures signal interface	moore industries	6	0.46153846	2.47274725
+manufactures signal interface	moore industries international	6	0.46153846	2.69589080
+manufactures signal interface	process	6	0.46153846	2.05257600
+manufactures signal interface	process contro	6	0.46153846	2.61584810
+manufacturing	operations	5	0.38461538	6.33347696
+manufacturing	operations management	5	0.38461538	7.20894570
+mation	otto	8	0.61538462	3.24813253
+mation comic	otto	8	0.61538462	3.71243814
+mation comic caption	otto	6	0.46153846	4.03089187
+mation comics	otto	6	0.46153846	5.41718623
+measurement	results	6	0.46153846	2.34141125
+measurement	select	6	0.46153846	2.61494882
+measurement	select instrumentation	6	0.46153846	2.82691907
+measurement	select instrumentation systems	6	0.46153846	2.91393044
+measurement	systems	8	0.61538462	2.39405498
+measurement	uncertainty	6	0.46153846	2.36738674
+measurement	uncertainty analysis	6	0.46153846	2.60377552
+measurement	uncertainty analysis results	6	0.46153846	2.60377552
+measurement	use	6	0.46153846	2.47861237
+measurement uncertainty	results	6	0.46153846	2.38223325
+measurement uncertainty	select	6	0.46153846	2.65577081
+measurement uncertainty	select instrumentation	6	0.46153846	2.86774106
+measurement uncertainty	select instrumentation systems	6	0.46153846	2.95475244
+measurement uncertainty	systems	6	0.46153846	2.14719491
+measurement uncertainty	uncertainty	6	0.46153846	2.40820873
+measurement uncertainty	uncertainty analysis	6	0.46153846	2.64459751
+measurement uncertainty	uncertainty analysis results	6	0.46153846	2.64459751
+measurement uncertainty	use	6	0.46153846	2.51943437
+mes	software	5	0.38461538	5.48617910
+methods	minimize	6	0.46153846	3.00127245
+methods	minimize risk	6	0.46153846	3.13480385
+methods	risk	6	0.46153846	3.00127245
+methods	smoothly	6	0.46153846	2.30812527
+methods	smoothly execute	6	0.46153846	2.51576464
+methods	smoothly execute analyzer	6	0.46153846	2.77812890
+methods	systems	6	0.46153846	1.87526119
+methods	systems projects	6	0.46153846	3.00127245
+minimize	risk	6	0.46153846	3.96635335
+moore	signal	6	0.46153846	2.20098064
+moore	signal interface	6	0.46153846	2.29629082
+moore	signal interface instruments	6	0.46153846	2.34758411
+moore industries	signal	6	0.46153846	2.32614378
+moore industries	signal interface	6	0.46153846	2.42145396
+moore industries	signal interface instruments	6	0.46153846	2.47274725
+moore industries international	signal	6	0.46153846	2.54928733
+moore industries international	signal interface	6	0.46153846	2.64459751
+moore industries international	signal interface instruments	6	0.46153846	2.69589080
+more	read	6	0.46153846	6.48300870
+most	platform	6	0.46153846	2.17633150
+most	problems	6	0.46153846	2.37885576
+most	russell	6	0.46153846	2.46401357
+most	russell selects	6	0.46153846	2.39947505
+most	selects	6	0.46153846	2.33885043
+most	solves	6	0.46153846	2.33885043
+most	solves complex	6	0.46153846	2.53300644
+most	solves complex automation	6	0.46153846	2.68715712
+most	technologies	6	0.46153846	1.56114586
+most	technologies solves	6	0.46153846	2.39947505
+most	technologies solves complex	6	0.46153846	2.60711442
+most appropriate	platform	6	0.46153846	2.29629082
+most appropriate	problems	6	0.46153846	2.49881508
+most appropriate	russell	6	0.46153846	2.58397289
+most appropriate	russell selects	6	0.46153846	2.51943437
+most appropriate	selects	6	0.46153846	2.45880975
+most appropriate	solves	6	0.46153846	2.45880975
+most appropriate	solves complex	6	0.46153846	2.65296576
+most appropriate	solves complex automation	6	0.46153846	2.80711644
+most appropriate	technologies	6	0.46153846	1.68110518
+most appropriate	technologies solves	6	0.46153846	2.51943437
+most appropriate	technologies solves complex	6	0.46153846	2.72707373
+most appropriate platform	problems	6	0.46153846	2.49881508
+most appropriate platform	provid	6	0.46153846	2.58397289
+most appropriate platform	russell	6	0.46153846	2.58397289
+most appropriate platform	russell selects	6	0.46153846	2.51943437
+most appropriate platform	selects	6	0.46153846	2.45880975
+most appropriate platform	solves	6	0.46153846	2.45880975
+most appropriate platform	solves complex	6	0.46153846	2.65296576
+most appropriate platform	solves complex automation	6	0.46153846	2.80711644
+most appropriate platform	technologies	6	0.46153846	1.68110518
+most appropriate platform	technologies solves	6	0.46153846	2.51943437
+most appropriate platform	technologies solves complex	6	0.46153846	2.72707373
+networks	wireless	7	0.53846154	6.62115904
+new	products	6	0.46153846	8.12523643
+news	resources	7	0.53846154	3.60863728
+newsletter	plus	5	0.38461538	5.31182572
+newsletter archive	plus	5	0.38461538	5.82265134
+oil	power	6	0.46153846	4.86713990
+oil	power generation	5	0.38461538	5.96575218
+one	select	5	0.38461538	5.42835953
+online	training	5	0.38461538	8.30755799
+options	purchase	5	0.38461538	6.11033341
+options	purchase listing	5	0.38461538	7.20894570
+paper	white	7	0.53846154	7.27793857
+papers	white	7	0.53846154	7.27793857
+phase	practical	6	0.46153846	1.89082571
+phase	practical knowledge	6	0.46153846	2.64459751
+phase	project	6	0.46153846	1.83366729
+phase	provides	6	0.46153846	2.15908969
+phase	provides practical	6	0.46153846	2.32614378
+phase	provides practical knowledge	6	0.46153846	2.42145396
+phase	reference	6	0.46153846	2.23913240
+phase	reference defines	6	0.46153846	2.23913240
+phase	reference defines each	6	0.46153846	2.23913240
+phase	reinventing	6	0.46153846	2.08498172
+phase	tr84	6	0.46153846	1.89082571
+phase	understand	6	0.46153846	2.93227958
+phase	understand each	6	0.46153846	2.77812890
+phase	wheel	6	0.46153846	2.01598885
+pick	rest	6	0.46153846	4.43635698
+pick	take	6	0.46153846	4.25403542
+pick	take care	6	0.46153846	4.43635698
+pick	topics	6	0.46153846	3.74320980
+pioneer	provider	6	0.46153846	2.51576464
+pioneer	software	6	0.46153846	2.59580735
+pioneer	software provider	6	0.46153846	2.74995803
+pioneer	things	6	0.46153846	3.05633223
+pioneer	things iiot	6	0.46153846	3.28895453
+platform	problems	6	0.46153846	2.33629615
+platform	provid	6	0.46153846	2.42145396
+platform	russell	6	0.46153846	2.42145396
+platform	russell selects	6	0.46153846	2.35691544
+platform	selects	6	0.46153846	2.29629082
+platform	solves	6	0.46153846	2.29629082
+platform	solves complex	6	0.46153846	2.49044683
+platform	solves complex automation	6	0.46153846	2.64459751
+platform	technologies	6	0.46153846	1.51858625
+platform	technologies solves	6	0.46153846	2.35691544
+platform	technologies solves complex	6	0.46153846	2.56455480
+podcasts	videos	5	0.38461538	8.30755799
+policy	privacy	9	0.69230769	6.97255692
+power	utilities	8	0.61538462	5.52254675
+power energy	utilities	5	0.38461538	7.02662414
+practical	principles	6	0.46153846	2.45880975
+practical	principles technologies	6	0.46153846	2.51943437
+practical	project	6	0.46153846	2.40165133
+practical	provides	6	0.46153846	2.72707373
+practical	reference defines each	6	0.46153846	2.80711644
+practical	selling	6	0.46153846	3.21258155
+practical	strategies	6	0.46153846	2.43939166
+practical	technologies	6	0.46153846	1.68110518
+practical introduction	principles	6	0.46153846	2.98943800
+practical introduction	principles technologies	6	0.46153846	3.05006262
+practical introduction	selling	6	0.46153846	3.74320980
+practical introduction	strategies	6	0.46153846	2.97001991
+practical introduction	technologies	6	0.46153846	2.21173343
+practical knowledge	project	6	0.46153846	3.15542313
+practical knowledge	provides	6	0.46153846	3.48084553
+practical knowledge	reference defines each	6	0.46153846	3.56088824
+principles	process	6	0.46153846	2.16380163
+principles	process control	6	0.46153846	3.64979535
+principles	selling	6	0.46153846	3.21258155
+principles	selling practical	6	0.46153846	3.50026362
+principles	selling practical introduction	6	0.46153846	3.21258155
+principles	strategies	6	0.46153846	2.43939166
+principles	technologies	6	0.46153846	1.68110518
+principles technologies	process	6	0.46153846	2.22442625
+principles technologies	process control	6	0.46153846	3.71041998
+principles technologies	selling	6	0.46153846	3.27320617
+principles technologies	selling practical	6	0.46153846	3.56088824
+principles technologies	selling practical introduction	6	0.46153846	3.27320617
+principles technologies	strategies	6	0.46153846	2.50001628
+problems	provid	6	0.46153846	2.62397822
+problems	solves	6	0.46153846	2.49881508
+problems	solves complex	6	0.46153846	2.69297109
+problems	solves complex automation	6	0.46153846	2.84712177
+problems	technologies	6	0.46153846	1.72111051
+problems	technologies solves	6	0.46153846	2.55943970
+problems	technologies solves complex	6	0.46153846	2.76707907
+process	safety	7	0.53846154	4.45801848
+process	signal	6	0.46153846	1.90597252
+process	signal interface	6	0.46153846	2.00128270
+process	signal interface instruments	6	0.46153846	2.05257600
+process	strategies	6	0.46153846	2.14438355
+process	technologies	6	0.46153846	1.38609706
+process contro	signal	6	0.46153846	2.46924462
+process contro	signal interface	6	0.46153846	2.56455480
+process contro	signal interface instruments	6	0.46153846	2.61584810
+process control	strategies	6	0.46153846	3.63037727
+process control	technologies	6	0.46153846	2.87209079
+product	suppliers	6	0.46153846	5.96575218
+programmable	programming	6	0.46153846	3.54880872
+programmable controllers	programming	6	0.46153846	3.78143101
+programming	start	6	0.46153846	4.11790325
+project	provides	6	0.46153846	2.66991532
+project	provides practical	6	0.46153846	2.83696940
+project	provides practical knowledge	6	0.46153846	2.93227958
+project	reference	6	0.46153846	2.74995803
+project	reference defines	6	0.46153846	2.74995803
+project	reference defines each	6	0.46153846	2.74995803
+projects	smoothly	6	0.46153846	3.05006262
+projects	smoothly execute	6	0.46153846	3.25770198
+projects	smoothly execute analyzer	6	0.46153846	3.52006625
+projects	systems	6	0.46153846	2.61719854
+provid	solves	6	0.46153846	2.58397289
+provid	solves complex	6	0.46153846	2.77812890
+provid	solves complex automation	6	0.46153846	2.93227958
+provid	technologies	6	0.46153846	1.80626832
+provid	technologies solves	6	0.46153846	2.64459751
+provid	technologies solves complex	6	0.46153846	2.85223687
+provider	seqent	6	0.46153846	2.92122975
+provider	software	6	0.46153846	2.76707907
+provides	reference defines	6	0.46153846	3.07538043
+provides	reference defines each	6	0.46153846	3.07538043
+provides practical	reference defines	6	0.46153846	3.24243451
+provides practical	reference defines each	6	0.46153846	3.24243451
+provides practical knowledge	reference defines	6	0.46153846	3.33774469
+provides practical knowledge	reference defines each	6	0.46153846	3.33774469
+publications	subscribe	6	0.46153846	8.12523643
+pumps	valves	5	0.38461538	8.30755799
+receive	sent	6	0.46153846	3.52006625
+reference	reinventing	6	0.46153846	3.00127245
+reference	wheel	6	0.46153846	2.93227958
+reference defines	reinventing	6	0.46153846	3.00127245
+reference defines	wheel	6	0.46153846	2.93227958
+reference defines each	reinventing	6	0.46153846	3.00127245
+reference defines each	wheel	6	0.46153846	2.93227958
+reinventing	wheel	6	0.46153846	2.77812890
+rest	take	6	0.46153846	4.72403905
+rest	take care	6	0.46153846	4.90636061
+rest	topics	6	0.46153846	4.21321343
+results	salary	5	0.38461538	3.93104654
+results	salary survey	5	0.38461538	5.15482197
+results	select	6	0.46153846	2.45794507
+results	select instrumentation	6	0.46153846	2.66991532
+results	select instrumentation systems	6	0.46153846	2.75692669
+results	survey	5	0.38461538	4.27935323
+results	systems	6	0.46153846	1.94936916
+results	uncertainty	6	0.46153846	2.21038299
+results	uncertainty analysis	6	0.46153846	2.44677177
+results	use	6	0.46153846	2.32160862
+results	use measurement	6	0.46153846	2.44677177
+results	use measurement uncertainty	6	0.46153846	2.44677177
+rtu	scada	5	0.38461538	8.30755799
+russell	selects	6	0.46153846	2.58397289
+russell	solves	6	0.46153846	2.58397289
+russell	solves complex	6	0.46153846	2.77812890
+russell	solves complex automation	6	0.46153846	2.93227958
+russell	technologies	6	0.46153846	1.80626832
+russell	technologies solves	6	0.46153846	2.64459751
+russell	technologies solves complex	6	0.46153846	2.85223687
+russell selects	solves	6	0.46153846	2.51943437
+russell selects	solves complex	6	0.46153846	2.71359038
+russell selects	solves complex automation	6	0.46153846	2.86774106
+russell selects	technologies	6	0.46153846	1.74172980
+russell selects	technologies solves	6	0.46153846	2.58005899
+russell selects	technologies solves complex	6	0.46153846	2.78769835
+salary	survey	7	0.53846154	6.54478606
+salary	survey results	5	0.38461538	7.08378256
+select	systems	6	0.46153846	2.22290673
+select	uncertainty	6	0.46153846	2.48392055
+select	uncertainty analysis	6	0.46153846	2.72030933
+select	uncertainty analysis results	6	0.46153846	2.72030933
+select	use	6	0.46153846	2.59514619
+select	use measurement	6	0.46153846	2.72030933
+select	use measurement uncertainty	6	0.46153846	2.72030933
+select instrumentation	systems	6	0.46153846	2.43487698
+select instrumentation	uncertainty	6	0.46153846	2.69589080
+select instrumentation	uncertainty analysis	6	0.46153846	2.93227958
+select instrumentation	uncertainty analysis results	6	0.46153846	2.93227958
+select instrumentation	use	6	0.46153846	2.80711644
+select instrumentation	use measurement	6	0.46153846	2.93227958
+select instrumentation	use measurement uncertainty	6	0.46153846	2.93227958
+select instrumentation systems	uncertainty	6	0.46153846	2.78290218
+select instrumentation systems	uncertainty analysis	6	0.46153846	3.01929096
+select instrumentation systems	uncertainty analysis results	6	0.46153846	3.01929096
+select instrumentation systems	use	6	0.46153846	2.89412782
+select instrumentation systems	use measurement	6	0.46153846	3.01929096
+select instrumentation systems	use measurement uncertainty	6	0.46153846	3.01929096
+selects	solves	6	0.46153846	2.45880975
+selects	solves complex	6	0.46153846	2.65296576
+selects	solves complex automation	6	0.46153846	2.80711644
+selects	technologies	6	0.46153846	1.68110518
+selects	technologies solves	6	0.46153846	2.51943437
+selects	technologies solves complex	6	0.46153846	2.72707373
+selling	strategies	6	0.46153846	3.19316346
+selling	technologies	6	0.46153846	2.43487698
+selling practical	strategies	6	0.46153846	3.48084553
+selling practical	technologies	6	0.46153846	2.72255905
+selling practical introduction	strategies	6	0.46153846	3.19316346
+selling practical introduction	technologies	6	0.46153846	2.43487698
+seqent	software	6	0.46153846	3.00127245
+seqent	software provider	6	0.46153846	3.15542313
+smoothly	systems	6	0.46153846	2.14719491
+smoothly	systems projects	6	0.46153846	3.27320617
+smoothly execute	systems	6	0.46153846	2.35483427
+smoothly execute	systems projects	6	0.46153846	3.48084553
+smoothly execute analyzer	systems	6	0.46153846	2.61719854
+smoothly execute analyzer	systems projects	6	0.46153846	3.74320980
+solutions	successfully	6	0.46153846	2.98259869
+solutions	successfully designed	6	0.46153846	3.06264140
+solutions	wunderlich	6	0.46153846	3.24496296
+solutions	wunderlich malec	6	0.46153846	3.35032347
+solves	technologies	6	0.46153846	1.68110518
+solves complex	technologies	6	0.46153846	1.87526119
+solves complex automation	technologies	6	0.46153846	2.02941187
+special	topics	6	0.46153846	5.12950416
+strategies	technologies	6	0.46153846	1.66168709
+successfully	wunderlich	6	0.46153846	3.25770198
+successfully	wunderlich malec	6	0.46153846	3.36306250
+successfully designed	wunderlich	6	0.46153846	3.33774469
+successfully designed	wunderlich malec	6	0.46153846	3.44310521
+systems	uncertainty	6	0.46153846	1.97534465
+systems	uncertainty analysis results	6	0.46153846	2.21173343
+systems	use	6	0.46153846	2.08657028
+systems	use measurement	6	0.46153846	2.21173343
+systems	use measurement uncertainty	6	0.46153846	2.21173343
+take	topics	6	0.46153846	4.03089187
+take care	topics	6	0.46153846	4.21321343
+tr84	understand	6	0.46153846	3.50026362
+tr84	understand each	6	0.46153846	3.34611294
+tr84	understand each phase	6	0.46153846	3.09479851
+uncertainty	uncertainty analysis	6	0.46153846	2.47274725
+uncertainty	uncertainty analysis results	6	0.46153846	2.47274725
+uncertainty	use	6	0.46153846	2.34758411
+uncertainty	use measurement	6	0.46153846	2.47274725
+uncertainty	use measurement uncertainty	6	0.46153846	2.47274725
+uncertainty analysis	use	6	0.46153846	2.58397289
+uncertainty analysis	use measurement	6	0.46153846	2.70913603
+uncertainty analysis	use measurement uncertainty	6	0.46153846	2.70913603
+uncertainty analysis results	use	6	0.46153846	2.58397289
+uncertainty analysis results	use measurement	6	0.46153846	2.70913603
+uncertainty analysis results	use measurement uncertainty	6	0.46153846	2.70913603
+waste	water	5	0.38461538	6.82595345
+waste water	water	5	0.38461538	6.82595345
+wastewater	water	7	0.53846154	6.82595345
+water	water waste	5	0.38461538	6.82595345

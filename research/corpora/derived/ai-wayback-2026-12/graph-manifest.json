@@ -1,0 +1,111 @@
+{
+  "documents": 246,
+  "fields": [
+    {
+      "sector": "ai",
+      "field": "agents_orchestration",
+      "documents": 25,
+      "nodes": 228,
+      "edges": 125,
+      "nonempty_vectors": 69
+    },
+    {
+      "sector": "ai",
+      "field": "automation",
+      "documents": 13,
+      "nodes": 628,
+      "edges": 1676,
+      "nonempty_vectors": 406
+    },
+    {
+      "sector": "ai",
+      "field": "computer_vision",
+      "documents": 21,
+      "nodes": 636,
+      "edges": 1230,
+      "nonempty_vectors": 347
+    },
+    {
+      "sector": "ai",
+      "field": "fiction",
+      "documents": 16,
+      "nodes": 306,
+      "edges": 287,
+      "nonempty_vectors": 188
+    },
+    {
+      "sector": "ai",
+      "field": "llm",
+      "documents": 41,
+      "nodes": 1409,
+      "edges": 1594,
+      "nonempty_vectors": 490
+    },
+    {
+      "sector": "ai",
+      "field": "models_available",
+      "documents": 22,
+      "nodes": 227,
+      "edges": 171,
+      "nonempty_vectors": 84
+    },
+    {
+      "sector": "ai",
+      "field": "neural_nets",
+      "documents": 34,
+      "nodes": 928,
+      "edges": 298,
+      "nonempty_vectors": 217
+    },
+    {
+      "sector": "ai",
+      "field": "nonfiction",
+      "documents": 20,
+      "nodes": 605,
+      "edges": 89,
+      "nonempty_vectors": 80
+    },
+    {
+      "sector": "ai",
+      "field": "prompting",
+      "documents": 24,
+      "nodes": 560,
+      "edges": 379,
+      "nonempty_vectors": 251
+    },
+    {
+      "sector": "ai",
+      "field": "robotics",
+      "documents": 22,
+      "nodes": 573,
+      "edges": 750,
+      "nonempty_vectors": 316
+    },
+    {
+      "sector": "ai",
+      "field": "safety_alignment",
+      "documents": 8,
+      "nodes": 203,
+      "edges": 31,
+      "nonempty_vectors": 31
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "ai",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}

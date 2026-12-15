@@ -1,0 +1,636 @@
+{"term": "59pm", "context": {"due": 0.65032752, "pst": 0.75965394}}
+{"term": "59pm pst", "context": {"due": 1.0}}
+{"term": "able", "context": {}}
+{"term": "about", "context": {}}
+{"term": "above", "context": {}}
+{"term": "activate", "context": {}}
+{"term": "activation", "context": {}}
+{"term": "activations", "context": {}}
+{"term": "actually", "context": {}}
+{"term": "adagrad", "context": {"rmsprop": 1.0}}
+{"term": "adagrad rmsprop", "context": {}}
+{"term": "add", "context": {}}
+{"term": "added", "context": {}}
+{"term": "additional", "context": {}}
+{"term": "additionally", "context": {}}
+{"term": "adversarial", "context": {"generative": 0.87742478, "networks": 0.47971424}}
+{"term": "adversarial networks", "context": {"generative": 1.0}}
+{"term": "after", "context": {"data": 0.54004683, "start": 0.84163497}}
+{"term": "alexnet", "context": {}}
+{"term": "all", "context": {"code": 0.10424625, "colab": 0.05887288, "colab notebooks": 0.11498887, "colab notebooks except": 0.1793511, "collect": 0.11957818, "collect submission": 0.12435486, "collect submission ipynb": 0.13453627, "completed": 0.1022112, "convert": 0.20546166, "except": 0.13997968, "except collect": 0.15801722, "except collect submission": 0.17179929, "file": 0.09191776, "filled": 0.21564307, "filled out": 0.22679554, "into": 0.24204948, "ipynb": 0.06704544, "ipynb proceed": 0.14568874, "necessary": 0.21564307, "necessary code": 0.22679554, "notebooks": 0.01267327, "notebooks except": 0.15801722, "notebooks except collect": 0.1793511, "notebooks into": 0.23912402, "once": 0.14940373, "out": 0.23018744, "pdf": 0.12599142, "pdf file": 0.22679554, "proceed": 0.12933486, "single": 0.22248785, "single pdf": 0.22679554, "single pdf file": 0.23912402, "submission": 0.07636995, "submission ipynb": 0.11957818, "submission ipynb proceed": 0.15801722}}
+{"term": "all colab", "context": {"collect": 0.23307071, "collect submission": 0.23838429, "collect submission ipynb": 0.24971011, "completed": 0.21375165, "except": 0.25576537, "except collect": 0.27583036, "except collect submission": 0.29116156, "ipynb": 0.17463321, "ipynb proceed": 0.26211613, "notebooks": 0.11414952, "notebooks except": 0.27583036, "notebooks except collect": 0.2995622, "once": 0.22880263, "proceed": 0.24392405, "submission": 0.1850058, "submission ipynb": 0.23307071, "submission ipynb proceed": 0.27583036}}
+{"term": "all colab notebooks", "context": {"collect": 0.24693998, "collect submission": 0.25220195, "collect submission ipynb": 0.26341773, "completed": 0.22780861, "except": 0.26941417, "except collect": 0.28928422, "except collect submission": 0.30446648, "ipynb": 0.18907021, "ipynb proceed": 0.27570323, "once": 0.24271337, "proceed": 0.25768789, "submission": 0.19934203, "submission instructions": 0.28928422, "submission ipynb": 0.24693998, "submission ipynb proceed": 0.28928422}}
+{"term": "all notebooks", "context": {"code": 0.14813361, "completed": 0.17608418, "convert": 0.26733151, "file": 0.16698738, "filled": 0.27632931, "filled out": 0.28618528, "into": 0.25773701, "necessary": 0.27632931, "necessary code": 0.28618528, "once": 0.18804142, "out": 0.27324223, "pdf": 0.19709989, "pdf file": 0.28618528, "single": 0.25262933, "single pdf": 0.28618528, "single pdf file": 0.29708054}}
+{"term": "all notebooks into", "context": {"convert": 0.39322622, "file": 0.28138963, "pdf": 0.31495094, "pdf file": 0.41423931, "single": 0.3768402, "single pdf": 0.41423931, "single pdf file": 0.42638242}}
+{"term": "alone", "context": {}}
+{"term": "along", "context": {}}
+{"term": "already", "context": {}}
+{"term": "always", "context": {}}
+{"term": "amount", "context": {}}
+{"term": "analysis", "context": {}}
+{"term": "analytic", "context": {"gradient": 0.41459886, "numerical": 0.6087333, "numerical gradient": 0.67642557}}
+{"term": "another", "context": {}}
+{"term": "any", "context": {"see": 1.0}}
+{"term": "applications", "context": {}}
+{"term": "apply", "context": {"implement": 0.67130644, "layer": 0.58990899, "neural": 0.44872603}}
+{"term": "approach", "context": {"classification": 0.36672046, "data": 0.31034411, "data driven": 0.46696855, "driven": 0.44636974, "image": 0.3335553, "image classification": 0.37788813, "train": 0.31279144}}
+{"term": "arbitrary", "context": {}}
+{"term": "architecture", "context": {"networks": 0.419211, "neural": 0.44003782, "neural networks": 0.54606243, "understand": 0.57658016}}
+{"term": "architectures", "context": {"networks": 0.64289847, "neural networks": 0.7659514}}
+{"term": "around", "context": {}}
+{"term": "arranged", "context": {}}
+{"term": "assignment", "context": {"away": 0.21165552, "before": 0.18729023, "colab": 0.06373884, "convolutional": 0.11532268, "disconnects": 0.23673883, "due": 0.26211011, "follows": 0.28773642, "goals": 0.29548821, "image": 0.13344144, "image classification": 0.16231135, "locally": 0.19556568, "networks": 0.06344746, "neural": 0.06031618, "practice": 0.25201569, "progress": 0.17985219, "softmax": 0.25790474, "step": 0.13551408, "step away": 0.20690716, "submitting": 0.16343464, "svm": 0.21824864, "svm softmax": 0.338734, "tutorial": 0.24808031, "two": 0.2089798}}
+{"term": "assignments", "context": {}}
+{"term": "aware", "context": {}}
+{"term": "away", "context": {"assignment": 0.32189662, "colab": 0.23387176, "disconnects": 0.49697906, "don": 0.37720194, "lose": 0.3926011, "progress": 0.41046292, "step": 0.36027994}}
+{"term": "babysitting", "context": {"learning": 0.38709652, "learning process": 0.72004328, "process": 0.57592878}}
+{"term": "back", "context": {}}
+{"term": "backpropagation", "context": {"code": 0.50949896, "practice": 0.86047127}}
+{"term": "based", "context": {}}
+{"term": "batch", "context": {"fully": 0.45520849, "fully connected": 0.48601851, "loss": 0.52108418, "normalization": 0.53389374}}
+{"term": "batch normalization", "context": {"connected": 0.58502079, "fully": 0.55577829, "fully connected": 0.59064471}}
+{"term": "because", "context": {}}
+{"term": "before", "context": {"assignment": 0.26418309, "gradescope": 0.32891266, "locally": 0.39834669, "pdf": 0.27192621, "pdf locally": 0.4332658, "submitting": 0.35302409, "watch": 0.45642366, "zip": 0.26216787}}
+{"term": "before submitting", "context": {"gradescope": 0.42903635, "locally": 0.50836883, "pdf": 0.36392596, "pdf locally": 0.54826598, "zip": 0.35277649}}
+{"term": "below", "context": {"instructions": 0.46045666, "tutorial": 0.63239215, "work": 0.62294448}}
+{"term": "best", "context": {}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {"differences": 0.83284088, "understand": 0.55351248}}
+{"term": "bias", "context": {}}
+{"term": "both", "context": {}}
+{"term": "bug", "context": {}}
+{"term": "build", "context": {}}
+{"term": "called", "context": {"code": 0.37472565, "file": 0.44430876, "ipynb": 0.3702487, "zip": 0.43090834, "zip file": 0.58258417}}
+{"term": "captioning", "context": {"image": 0.57306355, "rnns": 0.81951093}}
+{"term": "case", "context": {}}
+{"term": "cell", "context": {"notebooks": 0.22509364, "outputs": 0.48165256, "run": 0.37192744, "submitted": 0.38223648, "submitted notebooks": 0.3909318, "visible": 0.52922703}}
+{"term": "cell outputs", "context": {"notebooks": 0.26710582, "run": 0.42622303, "submitted": 0.43739448, "submitted notebooks": 0.4468172, "visible": 0.59668155}}
+{"term": "cells", "context": {"colab": 0.24645482, "collect submission": 0.31874838, "collect submission ipynb": 0.32998889, "execute": 0.39795184, "ipynb": 0.25547752, "notebook": 0.29730571, "open collect submission": 0.49783582, "submission": 0.26577197, "submission ipynb": 0.31347482}}
+{"term": "certain", "context": {}}
+{"term": "change", "context": {}}
+{"term": "changes", "context": {}}
+{"term": "checks", "context": {"gradient": 0.52315683, "learning": 0.45886452, "sanity": 0.71815757}}
+{"term": "choose", "context": {}}
+{"term": "cifar", "context": {"dataset": 0.81646281, "network": 0.57739802}}
+{"term": "class", "context": {}}
+{"term": "classification", "context": {"approach": 0.26304624, "data": 0.17796834, "data driven": 0.29031405, "data driven approach": 0.30839767, "driven": 0.27553866, "driven approach": 0.29031405, "image": 0.22352263, "nearest": 0.30839767, "nearest neighbor": 0.33171151, "neighbor": 0.30839767, "simple": 0.42074338, "train": 0.17972379}}
+{"term": "classifier", "context": {"network": 0.31896381, "neural": 0.24994111, "neural network": 0.4271187, "softmax": 0.48695646, "svm": 0.43257386, "vector": 0.47865897}}
+{"term": "classifiers", "context": {}}
+{"term": "cloud", "context": {}}
+{"term": "code", "context": {"all": 0.0723247, "all notebooks": 0.11629248, "backpropagation": 0.27736759, "called": 0.20547967, "colab": 0.03794559, "colab notebooks": 0.07687814, "completed": 0.06801316, "completed all": 0.08006214, "completed all notebooks": 0.18340363, "containing": 0.1630015, "containing colab": 0.18340363, "containing colab notebooks": 0.19591784, "download": 0.20055806, "downloaded": 0.13314899, "downloaded here": 0.13964699, "file": 0.10234139, "filled": 0.14671072, "filled out": 0.15444816, "follow": 0.20547967, "generate": 0.22883418, "get": 0.21403301, "here": 0.14952655, "ipynb": 0.04361561, "ipynb called": 0.22883418, "necessary": 0.14671072, "need": 0.25218869, "notebooks": 0.0058929, "once": 0.06259904, "out": 0.15680142, "practice": 0.22233618, "starter": 0.16400999, "writing": 0.34137588, "zip": 0.11834782, "zip file": 0.2015188}}
+{"term": "code containing", "context": {"colab": 0.28121576, "colab notebooks": 0.34367884, "downloaded": 0.43395936, "downloaded here": 0.4443847, "here": 0.42276559, "notebooks": 0.22979067, "starter": 0.43066178}}
+{"term": "code containing colab", "context": {"downloaded": 0.48157078, "downloaded here": 0.49207875, "here": 0.47028829, "notebooks": 0.27578388, "starter": 0.47824707}}
+{"term": "colab", "context": {"all": 0.04946931, "assignment": 0.08517898, "away": 0.20550349, "cells": 0.1875772, "code": 0.04595742, "code containing": 0.21228703, "collect": 0.08712602, "collect submission": 0.09113973, "collect submission ipynb": 0.0996949, "completed": 0.07253301, "completed all": 0.08712602, "containing": 0.1875772, "disconnects": 0.26730978, "downloaded": 0.15142162, "downloaded here": 0.15929161, "except": 0.10426886, "except collect": 0.11942532, "except collect submission": 0.13100603, "execute": 0.15142162, "here": 0.14297156, "ipynb": 0.04298416, "ipynb proceed": 0.10906602, "notebook": 0.07481968, "notebook cells": 0.1772179, "notebooks except": 0.11942532, "notebooks except collect": 0.13735161, "once": 0.08390204, "open": 0.19713057, "open collect": 0.21228703, "open collect submission": 0.22744349, "proceed": 0.0953243, "starter": 0.14893232, "starter code": 0.17887042, "starter code containing": 0.22744349, "step": 0.13203559, "step away": 0.22744349, "submission": 0.05081929, "submission ipynb": 0.08712602, "submission ipynb proceed": 0.11942532, "tutorial": 0.28246624, "watch": 0.26730978}}
+{"term": "colab notebooks", "context": {"all": 0.11155675, "code": 0.10750204, "code containing": 0.29954087, "collect": 0.15503398, "collect submission": 0.15966808, "collect submission ipynb": 0.1695456, "completed": 0.13818536, "completed all": 0.15503398, "containing": 0.27101169, "downloaded": 0.22926762, "downloaded here": 0.23835406, "except": 0.17482655, "except collect": 0.19232571, "except collect submission": 0.20569643, "here": 0.21951145, "ipynb": 0.10406921, "ipynb proceed": 0.1803652, "once": 0.15131168, "proceed": 0.16449945, "starter": 0.22639355, "starter code": 0.26095912, "starter code containing": 0.31704003, "submission": 0.1131154, "submission instructions": 0.19232571, "submission ipynb": 0.15503398, "submission ipynb proceed": 0.19232571}}
+{"term": "colab notebooks except", "context": {"all": 0.20396438, "collect": 0.25492939, "collect submission": 0.2603616, "collect submission ipynb": 0.27194026, "completed": 0.23517905, "completed all": 0.25492939, "instructions": 0.30495147, "ipynb": 0.19518732, "ipynb proceed": 0.28462324, "once": 0.25056603, "proceed": 0.26602503, "submission": 0.20579147, "submission instructions": 0.29864363, "submission ipynb": 0.25492939, "submission ipynb proceed": 0.29864363}}
+{"term": "collect", "context": {"all": 0.12726044, "all colab": 0.22298087, "all colab notebooks": 0.23856741, "colab": 0.1103491, "colab notebooks": 0.17007025, "colab notebooks except": 0.23856741, "completed": 0.15647168, "completed all": 0.17495439, "completed all colab": 0.23053044, "except": 0.19666659, "execute": 0.25638773, "instructions": 0.22176593, "ipynb": 0.11904671, "ipynb proceed": 0.20274242, "notebook": 0.15936785, "notebook cells": 0.2890599, "notebooks": 0.06118141, "notebooks except": 0.21586294, "once": 0.17087108, "open": 0.31428021, "proceed": 0.18533789, "submission": 0.12897026, "submission instructions": 0.21586294, "submission ipynb": 0.17495439, "submission ipynb proceed": 0.21586294}}
+{"term": "collect submission", "context": {"all": 0.12838603, "all colab": 0.22124378, "all colab notebooks": 0.23636418, "cells": 0.29807474, "colab": 0.11198045, "colab notebooks": 0.16991553, "colab notebooks except": 0.23636418, "completed": 0.15672366, "completed all": 0.17465361, "completed all colab": 0.22856757, "except": 0.19571647, "execute": 0.25365155, "instructions": 0.22006518, "ipynb": 0.12041794, "ipynb proceed": 0.20161059, "notebook": 0.15953321, "notebook cells": 0.2853466, "notebooks": 0.0642832, "notebooks except": 0.21433872, "once": 0.17069242, "open": 0.30981266, "proceed": 0.18472657, "submission": 0.13004471, "submission instructions": 0.21433872}}
+{"term": "collect submission ipynb", "context": {"all": 0.13626278, "all colab": 0.22735914, "all colab notebooks": 0.24219272, "cells": 0.30273272, "colab": 0.1201684, "colab notebooks": 0.17700453, "colab notebooks except": 0.24219272, "completed": 0.16406288, "completed all": 0.18165273, "completed all colab": 0.234544, "except": 0.20231605, "execute": 0.25915218, "instructions": 0.22620289, "notebook": 0.16681914, "notebook cells": 0.29024602, "notebooks": 0.0733759, "notebooks except": 0.22058506, "once": 0.17776668, "open": 0.31424798, "proceed": 0.19153462, "submission": 0.13789, "submission instructions": 0.22058506}}
+{"term": "collectsubmission", "context": {"script": 1.0}}
+{"term": "color", "context": {"features": 1.0}}
+{"term": "come", "context": {}}
+{"term": "common", "context": {}}
+{"term": "commonly", "context": {"convolutional": 0.39755675, "convolutional networks": 0.65454133, "networks": 0.33419681, "used": 0.54939673}}
+{"term": "commonly used", "context": {"networks": 1.0}}
+{"term": "complete", "context": {}}
+{"term": "completed", "context": {"all": 0.10671309, "all colab": 0.2006167, "all colab notebooks": 0.2159074, "all notebooks": 0.20802298, "code": 0.10234954, "colab": 0.09012273, "colab notebooks": 0.14871034, "colab notebooks except": 0.2159074, "collect": 0.15350179, "collect submission": 0.15848886, "collect submission ipynb": 0.1691187, "except": 0.17480188, "except collect": 0.19363388, "except collect submission": 0.20802298, "filled": 0.25379785, "filled out": 0.26544153, "ipynb": 0.09865525, "ipynb proceed": 0.18076238, "necessary": 0.25379785, "necessary code": 0.26544153, "notebooks": 0.04188826, "notebooks except": 0.19363388, "notebooks except collect": 0.2159074, "once": 0.14949598, "out": 0.25015083, "proceed": 0.1636882, "submission": 0.10839045, "submission ipynb": 0.15350179, "submission ipynb proceed": 0.19363388}}
+{"term": "completed all", "context": {"code": 0.11892429, "colab": 0.1068555, "colab notebooks": 0.16468591, "colab notebooks except": 0.23101448, "collect": 0.16941542, "collect submission": 0.17433804, "collect submission ipynb": 0.1848305, "except": 0.19044022, "except collect": 0.20902883, "except collect submission": 0.22323196, "filled": 0.26841521, "filled out": 0.27990841, "ipynb": 0.11527775, "ipynb proceed": 0.19632369, "necessary": 0.26841521, "necessary code": 0.27990841, "notebooks": 0.05924444, "notebooks except": 0.20902883, "notebooks except collect": 0.23101448, "once": 0.16546139, "out": 0.26481533, "proceed": 0.17947018, "submission": 0.12488713, "submission ipynb": 0.16941542, "submission ipynb proceed": 0.20902883}}
+{"term": "completed all colab", "context": {"collect": 0.23907337, "collect submission": 0.24434531, "collect submission ipynb": 0.25558235, "except": 0.26159016, "except collect": 0.28149789, "except collect submission": 0.29670893, "ipynb": 0.18109387, "ipynb proceed": 0.26789115, "notebooks": 0.12108422, "notebooks except": 0.28149789, "notebooks except collect": 0.30504373, "once": 0.23483874, "proceed": 0.24984165, "submission": 0.19138517, "submission ipynb": 0.23907337, "submission ipynb proceed": 0.28149789}}
+{"term": "completed all notebooks", "context": {"code": 0.26182046, "filled": 0.4054908, "filled out": 0.41653649, "necessary": 0.4054908, "necessary code": 0.41653649, "once": 0.30654559, "out": 0.40203107}}
+{"term": "computational", "context": {}}
+{"term": "compute", "context": {"gradients": 1.0}}
+{"term": "computer", "context": {"vision": 1.0}}
+{"term": "computer vision", "context": {}}
+{"term": "computing", "context": {}}
+{"term": "concerns", "context": {}}
+{"term": "connected", "context": {"batch normalization": 0.50427552, "fully": 0.41203982, "network": 0.3102965, "networks": 0.20300625, "neural": 0.25378766, "neural network": 0.405158, "normalization": 0.45811871}}
+{"term": "connected neural", "context": {"fully": 0.76958053, "network": 0.63854977}}
+{"term": "connected neural network", "context": {"fully": 1.0}}
+{"term": "consider", "context": {}}
+{"term": "containing", "context": {"code": 0.24956928, "colab": 0.23712929, "colab notebooks": 0.29673836, "downloaded": 0.38289386, "downloaded here": 0.39284286, "here": 0.37221155, "notebooks": 0.18805387, "starter": 0.37974695, "starter code": 0.41759377}}
+{"term": "containing colab", "context": {"code": 0.27921709, "downloaded": 0.41178695, "downloaded here": 0.42167963, "here": 0.40116511, "notebooks": 0.21804991, "starter": 0.40865786, "starter code": 0.44629044}}
+{"term": "containing colab notebooks", "context": {"code": 0.2917913, "downloaded": 0.42148207, "downloaded here": 0.4311599, "here": 0.41109091, "starter": 0.41842094, "starter code": 0.45523623}}
+{"term": "contains", "context": {}}
+{"term": "contents", "context": {"table": 1.0}}
+{"term": "convert", "context": {"all": 0.19026146, "all notebooks": 0.28011862, "all notebooks into": 0.36969398, "file": 0.20614679, "into": 0.30123719, "notebooks": 0.13276485, "notebooks into": 0.34246262, "pdf": 0.23769965, "pdf file": 0.33104621, "single": 0.2958852, "single pdf": 0.33104621, "single pdf file": 0.34246262}}
+{"term": "convert all", "context": {"file": 0.24815678, "into": 0.34758982, "notebooks": 0.1714236, "notebooks into": 0.39069795, "pdf": 0.28115061, "pdf file": 0.37876017, "single": 0.34199342, "single pdf": 0.37876017, "single pdf file": 0.39069795}}
+{"term": "convert all notebooks", "context": {"file": 0.28256407, "into": 0.38412944, "pdf": 0.31626546, "pdf file": 0.41596823, "single": 0.37841302, "single pdf": 0.41596823, "single pdf file": 0.42816202}}
+{"term": "convnets", "context": {}}
+{"term": "convolutional", "context": {"assignment": 0.15663257, "commonly": 0.32777318, "cs231n": 0.25471845, "layers": 0.33866446, "learning": 0.16022322, "network": 0.21744834, "networks": 0.19104275, "neural": 0.19760349, "neural networks": 0.26870259, "recognition": 0.24907124, "several": 0.37048722, "understand": 0.24065119, "used": 0.28379877, "visual": 0.24907124, "visual recognition": 0.26070401}}
+{"term": "convolutional network", "context": {}}
+{"term": "convolutional networks", "context": {"commonly": 0.58745743, "several": 0.63395559, "used": 0.50298517}}
+{"term": "convolutional neural", "context": {"cs231n": 0.38405302, "learning": 0.26851171, "networks": 0.2971405, "neural": 0.19746791, "neural networks": 0.28440229, "recognition": 0.37714806, "understand": 0.36685269, "visual": 0.37714806, "visual recognition": 0.3913717}}
+{"term": "convolutional neural networks", "context": {"cs231n": 0.42234088, "learning": 0.30319389, "networks": 0.21232325, "neural": 0.22993302, "neural networks": 0.31958036, "recognition": 0.41522044, "visual": 0.41522044, "visual recognition": 0.42988795}}
+{"term": "correct", "context": {}}
+{"term": "course", "context": {}}
+{"term": "create", "context": {}}
+{"term": "created", "context": {}}
+{"term": "credit", "context": {}}
+{"term": "cross", "context": {"loss": 0.71606445, "validation": 0.69803417}}
+{"term": "cross validation", "context": {}}
+{"term": "crucially", "context": {}}
+{"term": "cs231n", "context": {"convolutional": 0.26238519, "convolutional neural": 0.32355094, "convolutional neural networks": 0.34503948, "datasets": 0.53322093, "networks": 0.18980699, "neural": 0.20419363, "neural networks": 0.27743274, "recognition": 0.29506289, "visual": 0.29506289, "visual recognition": 0.30704579}}
+{"term": "cs231n convolutional", "context": {"networks": 0.31022434, "neural": 0.32899968, "neural networks": 0.42458067, "recognition": 0.44758898, "visual": 0.44758898, "visual recognition": 0.46322731}}
+{"term": "cs231n convolutional neural", "context": {"networks": 0.3833286, "recognition": 0.52771222, "visual": 0.52771222, "visual recognition": 0.54414963}}
+{"term": "cs231n datasets", "context": {}}
+{"term": "currently", "context": {}}
+{"term": "data", "context": {"after": 0.27230259, "approach": 0.18701229, "classification": 0.14951075, "driven": 0.19750714, "driven approach": 0.20991991, "gradients": 0.27230259, "image": 0.1386166, "image classification": 0.15624035, "loss": 0.21966246, "server": 0.27230259, "start": 0.24469781, "test": 0.20499619, "test splits": 0.22511191, "train": 0.13412324, "train val": 0.22511191, "train val test": 0.27230259, "training": 0.17117496, "val": 0.20613662, "val test": 0.24469781, "val test splits": 0.27230259, "validation": 0.20991991}}
+{"term": "data driven", "context": {"approach": 0.51695079, "classification": 0.44805638, "image": 0.41134137, "image classification": 0.46041938, "train": 0.38835504}}
+{"term": "data driven approach", "context": {"classification": 0.52205497, "image": 0.48178474, "image classification": 0.53561512, "train": 0.45657257}}
+{"term": "dataset", "context": {"cifar": 0.64343901, "download": 0.52257117, "need": 0.55937966}}
+{"term": "datasets", "context": {"cs231n": 1.0}}
+{"term": "deep", "context": {"learning": 0.59214172, "networks": 0.46423161, "training": 0.65867837}}
+{"term": "deep learning", "context": {}}
+{"term": "deep networks", "context": {"training": 1.0}}
+{"term": "depth", "context": {}}
+{"term": "descent", "context": {"gradient": 1.0}}
+{"term": "described", "context": {}}
+{"term": "design", "context": {}}
+{"term": "details", "context": {}}
+{"term": "develop", "context": {}}
+{"term": "developed", "context": {}}
+{"term": "development", "context": {}}
+{"term": "difference", "context": {}}
+{"term": "differences", "context": {"between": 1.0}}
+{"term": "different", "context": {}}
+{"term": "dimensions", "context": {}}
+{"term": "directly", "context": {}}
+{"term": "directory", "context": {"following": 0.76763616, "run": 0.64088589}}
+{"term": "disconnects", "context": {"assignment": 0.41809347, "away": 0.57710541, "colab": 0.35325678, "step away": 0.6060997}}
+{"term": "display", "context": {"following": 0.45042629, "message": 0.51103019, "see": 0.42603822, "step": 0.40065674, "successful": 0.44037474}}
+{"term": "display message", "context": {"following": 0.52263123, "see": 0.49592773, "step": 0.46813649, "successful": 0.51162537}}
+{"term": "don", "context": {"away": 0.3206295, "file": 0.16629101, "file save": 0.28420191, "lose": 0.291695, "notebook": 0.17687003, "notebook file": 0.29326716, "notebook file save": 0.2951887, "periodically saving": 0.27915046, "progress": 0.30687793, "save": 0.27280724, "saving": 0.27128539, "step": 0.24955959, "step away": 0.34185338}}
+{"term": "done", "context": {"please": 0.42583395, "please submit": 0.67367598, "submit": 0.47440441, "zip": 0.37385369}}
+{"term": "done please", "context": {"submit": 0.77365947, "zip": 0.63360163}}
+{"term": "done please submit", "context": {"zip": 1.0}}
+{"term": "down", "context": {}}
+{"term": "download", "context": {"code": 0.25048734, "dataset": 0.5013753, "need": 0.46026438, "pdf": 0.29849834, "remember": 0.5490299, "zip": 0.28896456}}
+{"term": "downloaded", "context": {"code": 0.1616245, "code containing": 0.32832793, "code containing colab": 0.36148503, "colab": 0.15176194, "colab notebooks": 0.19902068, "containing": 0.30356256, "containing colab": 0.32832793, "containing colab notebooks": 0.34351845, "here": 0.25885667, "notebooks": 0.11285439, "starter": 0.26483082, "starter code": 0.29483621, "starter code containing": 0.34351845}}
+{"term": "downloaded here", "context": {"code": 0.17087425, "code containing": 0.33891719, "code containing colab": 0.37234072, "colab": 0.16093245, "colab notebooks": 0.20857092, "containing": 0.31395283, "containing colab": 0.33891719, "containing colab notebooks": 0.35422978, "notebooks": 0.12171226, "starter": 0.27490987, "starter code": 0.30515636, "starter code containing": 0.35422978}}
+{"term": "driven", "context": {"approach": 0.48624363, "classification": 0.41845114, "data": 0.35703874, "image": 0.38232337, "image classification": 0.43061641, "train": 0.35970468}}
+{"term": "driven approach", "context": {"classification": 0.47722734, "data": 0.41075344, "image": 0.43812198, "image classification": 0.49039524, "train": 0.41363911}}
+{"term": "dropout", "context": {"ipynb": 0.3140392, "notebook": 0.35050324, "regularization": 0.62390979, "weight": 0.62390979}}
+{"term": "due", "context": {"59pm": 0.62795676, "59pm pst": 0.68939696, "assignment": 0.36111235}}
+{"term": "during", "context": {"forward": 0.55600452, "forward pass": 0.61783326, "pass": 0.55600452}}
+{"term": "each", "context": {}}
+{"term": "early", "context": {}}
+{"term": "easily", "context": {}}
+{"term": "effectively", "context": {}}
+{"term": "effects", "context": {}}
+{"term": "efficient", "context": {"vectorized": 1.0}}
+{"term": "efficient vectorized", "context": {}}
+{"term": "either", "context": {"two": 1.0}}
+{"term": "encounter", "context": {}}
+{"term": "end", "context": {}}
+{"term": "enough", "context": {}}
+{"term": "ensembles", "context": {"model": 1.0}}
+{"term": "ensure", "context": {"file": 0.21148948, "file save": 0.33724679, "note": 0.34691529, "notebook": 0.22277248, "notebook file": 0.34691529, "notebook file save": 0.3489647, "periodically": 0.33012509, "periodically saving": 0.33185919, "save": 0.32509386, "saving": 0.32347074}}
+{"term": "entire", "context": {}}
+{"term": "env", "context": {"virtual": 1.0}}
+{"term": "environment", "context": {}}
+{"term": "equal", "context": {}}
+{"term": "errors", "context": {}}
+{"term": "etc", "context": {"gradient": 1.0}}
+{"term": "evaluation", "context": {}}
+{"term": "even", "context": {}}
+{"term": "every", "context": {}}
+{"term": "exactly", "context": {}}
+{"term": "example", "context": {}}
+{"term": "examples", "context": {}}
+{"term": "except", "context": {"all": 0.16127722, "all colab": 0.2649038, "all colab notebooks": 0.28177773, "colab": 0.14296907, "colab notebooks": 0.20762296, "collect": 0.21291052, "collect submission": 0.21841396, "collect submission ipynb": 0.23014444, "completed": 0.1929012, "completed all": 0.21291052, "completed all colab": 0.27307694, "instructions": 0.26358852, "ipynb": 0.15238507, "ipynb proceed": 0.24299373, "notebooks": 0.08974031, "once": 0.20848994, "proceed": 0.22415165, "submission": 0.16312827, "submission instructions": 0.25719796, "submission ipynb": 0.21291052, "submission ipynb proceed": 0.25719796}}
+{"term": "except collect", "context": {"all": 0.18025676, "all colab": 0.28285744, "all colab notebooks": 0.29956432, "colab": 0.16212985, "colab notebooks": 0.22614367, "completed": 0.21156766, "completed all": 0.23137889, "completed all colab": 0.29094967, "instructions": 0.28155518, "ipynb": 0.17145263, "ipynb proceed": 0.26116428, "notebooks": 0.10942805, "once": 0.22700207, "proceed": 0.24250873, "submission": 0.18208947, "submission instructions": 0.27522789, "submission ipynb": 0.23137889, "submission ipynb proceed": 0.27522789}}
+{"term": "except collect submission", "context": {"all": 0.19706796, "all colab": 0.30023899, "all colab notebooks": 0.31703874, "colab": 0.17884029, "colab notebooks": 0.24320995, "completed": 0.22855291, "completed all": 0.24847427, "completed all colab": 0.3083762, "instructions": 0.29892949, "ipynb": 0.18821489, "ipynb proceed": 0.27842523, "notebooks": 0.12584552, "once": 0.24407313, "proceed": 0.25966599, "submission": 0.19891086, "submission instructions": 0.29256702}}
+{"term": "execute", "context": {"cells": 0.34245392, "colab": 0.17120514, "collect": 0.22887861, "collect submission": 0.23341672, "collect submission ipynb": 0.24308964, "ipynb": 0.17896954, "notebook": 0.21496442, "notebook cells": 0.33074116, "open": 0.35325546, "open collect": 0.37039214, "open collect submission": 0.38752882, "submission": 0.18782834, "submission ipynb": 0.22887861}}
+{"term": "experience", "context": {}}
+{"term": "explore", "context": {}}
+{"term": "extra", "context": {}}
+{"term": "fact", "context": {}}
+{"term": "familiarize", "context": {"please": 0.35458053, "recommended": 0.46343017, "recommended workflow": 0.47941311, "workflow": 0.44702489, "yourself": 0.47941311}}
+{"term": "familiarize yourself", "context": {"please": 0.40896452, "recommended": 0.52681902, "recommended workflow": 0.5441242, "workflow": 0.50905658}}
+{"term": "features", "context": {"color": 1.0}}
+{"term": "few", "context": {}}
+{"term": "file", "context": {"all": 0.07193768, "all notebooks": 0.147881, "all notebooks into": 0.22358616, "called": 0.27483437, "code": 0.11544684, "convert": 0.17422621, "convert all": 0.20057141, "convert all notebooks": 0.22358616, "don": 0.16010947, "ensure": 0.19092276, "generate": 0.27483437, "gradescope": 0.16231627, "into": 0.16572949, "ipynb": 0.06589741, "ipynb called": 0.27483437, "lose": 0.1727125, "note": 0.19092276, "note ensure": 0.20057141, "notebook": 0.09554902, "notebooks": 0.02334407, "notebooks into": 0.20057141, "pdf": 0.11203035, "periodically": 0.19246191, "periodically saving": 0.19402738, "save": 0.18791995, "saving": 0.18645468, "single": 0.16120622, "single pdf": 0.19092276, "submit": 0.2085397, "zip": 0.15019954}}
+{"term": "file save", "context": {"don": 0.29622891, "ensure": 0.32958615, "lose": 0.30987244, "note": 0.32958615, "note ensure": 0.3400314, "notebook": 0.22633831, "periodically": 0.33125238, "periodically saving": 0.33294709, "progress": 0.32569788, "saving": 0.32474919}}
+{"term": "filled", "context": {"all": 0.22010217, "all notebooks": 0.31914464, "code": 0.21583629, "completed": 0.2481176, "completed all": 0.26584369, "completed all notebooks": 0.4178765, "necessary": 0.36389503, "necessary code": 0.37527811, "notebooks": 0.15672818, "once": 0.26192754, "out": 0.36032963}}
+{"term": "filled out", "context": {"all": 0.23924002, "all notebooks": 0.34160042, "code": 0.23483123, "completed": 0.26819396, "completed all": 0.28651388, "completed all notebooks": 0.4436398, "necessary": 0.38784994, "necessary code": 0.39961436, "notebooks": 0.173743, "once": 0.28246654}}
+{"term": "final", "context": {}}
+{"term": "find", "context": {}}
+{"term": "fine", "context": {}}
+{"term": "first", "context": {"layer": 1.0}}
+{"term": "follow", "context": {"code": 0.3192754, "instructions": 0.45579713, "necessary": 0.47565066, "necessary code": 0.48767314, "submit": 0.47565066}}
+{"term": "following", "context": {"directory": 0.47777433, "display": 0.3700569, "display message": 0.39214734, "message": 0.37510946, "run": 0.25627603, "see": 0.30528258, "step": 0.28442991, "successful": 0.31706104}}
+{"term": "following display", "context": {"message": 0.56944173, "see": 0.47822417, "step": 0.45098351, "successful": 0.49361082}}
+{"term": "following display message", "context": {"see": 0.58148078, "step": 0.5506244, "successful": 0.59890974}}
+{"term": "follows", "context": {"assignment": 0.54281582, "goals": 0.83985176}}
+{"term": "fooling", "context": {}}
+{"term": "form", "context": {}}
+{"term": "forward", "context": {"during": 0.68449345, "pass": 0.72901901}}
+{"term": "forward pass", "context": {"during": 1.0}}
+{"term": "fully", "context": {"batch": 0.34058236, "batch normalization": 0.3674497, "connected": 0.31603772, "connected neural": 0.40772785, "connected neural network": 0.45730184, "network": 0.2186663, "neural": 0.17532358, "neural network": 0.2914258, "normalization": 0.33204707}}
+{"term": "fully connected", "context": {"batch": 0.45708172, "batch normalization": 0.4908535, "network": 0.30383536, "networks": 0.20039518, "neural": 0.24935432, "neural network": 0.39529279, "normalization": 0.44635302}}
+{"term": "fully connected neural", "context": {"network": 1.0}}
+{"term": "function", "context": {}}
+{"term": "functions", "context": {"loss": 1.0}}
+{"term": "gain", "context": {}}
+{"term": "generalization", "context": {}}
+{"term": "generate", "context": {"code": 0.42013907, "file": 0.44731399, "zip": 0.47670177, "zip file": 0.62940351}}
+{"term": "generative", "context": {"adversarial": 0.63669914, "adversarial networks": 0.70750127, "networks": 0.30668577}}
+{"term": "generative adversarial", "context": {"networks": 1.0}}
+{"term": "generative adversarial networks", "context": {}}
+{"term": "get", "context": {"code": 0.26547989, "performance": 0.65012638, "training": 0.41239965, "understanding": 0.58032977}}
+{"term": "goals", "context": {"assignment": 0.55300843, "follows": 0.83317566}}
+{"term": "good", "context": {}}
+{"term": "google", "context": {}}
+{"term": "gradescope", "context": {"before": 0.27258847, "before submitting": 0.31120196, "file": 0.15244535, "locally": 0.28226252, "locally before": 0.33039418, "locally before submitting": 0.35513726, "pdf": 0.20223382, "pdf locally": 0.31120196, "pdf locally before": 0.35513726, "submit": 0.26813108, "submitting": 0.24470113, "zip": 0.16940346, "zip file": 0.25751944}}
+{"term": "gradient", "context": {"analytic": 0.24685801, "checks": 0.24685801, "descent": 0.31073982, "etc": 0.31073982, "histograms": 0.31073982, "interpretation": 0.31073982, "learning": 0.12450738, "learning rate": 0.31073982, "local": 0.31073982, "momentum": 0.20655307, "numerical": 0.27043488, "process": 0.23012995, "rate": 0.26489281, "raw": 0.21056485}}
+{"term": "gradient checks", "context": {}}
+{"term": "gradient descent", "context": {}}
+{"term": "gradients", "context": {"compute": 0.87787279, "data": 0.4788939}}
+{"term": "help", "context": {}}
+{"term": "here", "context": {"code": 0.16446116, "code containing": 0.28982384, "code containing colab": 0.31986747, "colab": 0.12983756, "colab notebooks": 0.17265866, "containing": 0.26738397, "containing colab": 0.28982384, "containing colab notebooks": 0.30358796, "downloaded": 0.2345498, "issues": 0.46357425, "notebooks": 0.09458346, "starter": 0.23228918, "starter code": 0.25947703, "starter code containing": 0.30358796}}
+{"term": "high", "context": {}}
+{"term": "higher", "context": {"improvements": 1.0}}
+{"term": "histograms", "context": {"gradient": 1.0}}
+{"term": "however", "context": {}}
+{"term": "human", "context": {}}
+{"term": "hyperparameter", "context": {"model": 0.44353857, "optimization": 0.4191877, "search": 0.47785919, "tuning": 0.47785919, "validation": 0.4133478}}
+{"term": "hyperparameter optimization", "context": {}}
+{"term": "hyperparameter search", "context": {}}
+{"term": "hyperparameter tuning", "context": {}}
+{"term": "hyperparameters", "context": {}}
+{"term": "idea", "context": {}}
+{"term": "image", "context": {"approach": 0.23130472, "assignment": 0.14209778, "captioning": 0.33627162, "classification": 0.21609324, "data": 0.15951636, "data driven": 0.25766621, "data driven approach": 0.27514877, "driven": 0.24338192, "driven approach": 0.25766621, "nearest": 0.27514877, "nearest neighbor": 0.29768771, "neighbor": 0.27514877, "networks": 0.0763317, "neural": 0.08728158, "representations": 0.32945457, "rnns": 0.29768771, "train": 0.15075172}}
+{"term": "image captioning", "context": {"rnns": 1.0}}
+{"term": "image classification", "context": {"approach": 0.29410337, "assignment": 0.19398385, "data": 0.20179171, "data driven": 0.32368963, "data driven approach": 0.34331081, "driven": 0.30765795, "driven approach": 0.32368963, "nearest": 0.34331081, "nearest neighbor": 0.36860691, "neighbor": 0.34331081, "train": 0.20369642}}
+{"term": "images", "context": {}}
+{"term": "implement", "context": {"apply": 0.52330635, "layer": 0.40481059, "layers": 0.43085189, "network": 0.31816134, "networks": 0.22808561, "neural": 0.2876974, "understand": 0.37500135}}
+{"term": "implementation", "context": {"ipynb": 0.29725785, "layer": 0.44716132, "neural": 0.34533023, "through": 0.51180223, "walk": 0.57488262}}
+{"term": "implementing", "context": {}}
+{"term": "important", "context": {"make": 0.34965561, "make sure": 0.37633187, "notebooks": 0.16059507, "please": 0.30061196, "please make": 0.39269449, "please make sure": 0.41204736, "submitted": 0.30275642, "submitted notebooks": 0.31062275, "sure": 0.32835503}}
+{"term": "important please", "context": {"make": 0.45220061, "make sure": 0.48291919, "notebooks": 0.23449118, "submitted": 0.39819464, "submitted notebooks": 0.40725299, "sure": 0.42767229}}
+{"term": "important please make", "context": {"notebooks": 0.28751834, "run": 0.45879545, "submitted": 0.47082063, "submitted notebooks": 0.48096345, "sure": 0.50382738}}
+{"term": "improvements", "context": {"higher": 1.0}}
+{"term": "including", "context": {}}
+{"term": "indicate", "context": {}}
+{"term": "indicates", "context": {}}
+{"term": "information", "context": {}}
+{"term": "initialization", "context": {"weight": 1.0}}
+{"term": "input", "context": {}}
+{"term": "install", "context": {}}
+{"term": "installation", "context": {}}
+{"term": "installed", "context": {}}
+{"term": "instance", "context": {}}
+{"term": "instead", "context": {}}
+{"term": "instructions", "context": {"below": 0.42196567, "colab notebooks except": 0.24787904, "collect": 0.19262503, "collect submission": 0.19704058, "collect submission ipynb": 0.20645226, "except": 0.21148415, "except collect": 0.22815803, "except collect submission": 0.24089816, "follow": 0.39084822, "ipynb": 0.14406383, "ipynb proceed": 0.21676159, "notebooks except": 0.22815803, "notebooks except collect": 0.24787904, "proceed": 0.20164409, "submission": 0.15268339, "submission ipynb": 0.19262503, "submission ipynb proceed": 0.22815803}}
+{"term": "interpretation", "context": {"gradient": 1.0}}
+{"term": "interpreted", "context": {}}
+{"term": "into", "context": {"all": 0.22503724, "all notebooks": 0.27114326, "convert": 0.30243969, "convert all": 0.33373613, "convert all notebooks": 0.36107619, "file": 0.19687614, "notebooks": 0.12320127, "pdf": 0.22855495, "pdf file": 0.32227414, "single": 0.34254461, "single pdf": 0.32227414, "single pdf file": 0.33373613}}
+{"term": "introduce", "context": {}}
+{"term": "intuition", "context": {}}
+{"term": "intuitions", "context": {}}
+{"term": "ipynb", "context": {"all": 0.05205792, "all colab": 0.12189414, "all colab notebooks": 0.13326585, "called": 0.22721674, "cells": 0.17967697, "code": 0.04881275, "colab": 0.03971966, "colab notebooks": 0.08329133, "colab notebooks except": 0.13326585, "collect": 0.08685473, "collect submission": 0.09056362, "completed": 0.07337001, "completed all": 0.08685473, "completed all colab": 0.12740219, "dropout": 0.25335413, "except": 0.10269563, "except collect": 0.116701, "except collect submission": 0.12740219, "execute": 0.14626729, "file": 0.0653776, "implementation": 0.22608809, "instructions": 0.12100774, "ipython": 0.29976525, "ipython notebook": 0.37930606, "notebook": 0.12189414, "notebook cells": 0.17010443, "notebooks": 0.00384763, "notebooks except": 0.116701, "notebooks except collect": 0.13326585, "open": 0.20251017, "open collect": 0.20251017, "open collect submission": 0.21651555, "proceed": 0.09443037, "submission": 0.05330538, "submission instructions": 0.116701, "through": 0.20924326, "walk": 0.25722089, "zip": 0.08329133, "zip file": 0.17637278}}
+{"term": "ipynb called", "context": {"code": 0.42013907, "file": 0.44731399, "zip": 0.47670177, "zip file": 0.62940351}}
+{"term": "ipynb proceed", "context": {"all": 0.15710083, "all colab": 0.25408829, "all colab notebooks": 0.26988115, "colab": 0.13996563, "colab notebooks": 0.2004773, "colab notebooks except": 0.26988115, "collect": 0.2054261, "collect submission": 0.21057694, "completed": 0.18669873, "completed all": 0.2054261, "completed all colab": 0.2617378, "except": 0.22742569, "except collect": 0.24687615, "except collect submission": 0.2617378, "instructions": 0.25285728, "notebooks": 0.09014711, "notebooks except": 0.24687615, "notebooks except collect": 0.26988115, "submission": 0.15883328, "submission instructions": 0.24687615}}
+{"term": "ipython", "context": {"ipynb": 0.64014776, "notebook": 0.76825181}}
+{"term": "ipython notebook", "context": {"ipynb": 1.0}}
+{"term": "issue", "context": {}}
+{"term": "issues", "context": {"here": 1.0}}
+{"term": "jupyter", "context": {}}
+{"term": "keep", "context": {"track": 1.0}}
+{"term": "knn", "context": {}}
+{"term": "know", "context": {}}
+{"term": "large", "context": {}}
+{"term": "last", "context": {}}
+{"term": "layer", "context": {"apply": 0.33099853, "first": 0.42730653, "implement": 0.29137866, "implementation": 0.29459124, "layers": 0.30527848, "net": 0.37275762, "network": 0.20981669, "neural": 0.16648856, "neural network": 0.29417595, "through": 0.26565224, "two": 0.27416837}}
+{"term": "layer neural", "context": {"network": 1.0}}
+{"term": "layer neural network", "context": {}}
+{"term": "layers", "context": {"convolutional": 0.42371068, "implement": 0.49267953, "layer": 0.48498336, "networks": 0.33555971, "used": 0.479507}}
+{"term": "learn", "context": {}}
+{"term": "learning", "context": {"babysitting": 0.23244343, "checks": 0.23244343, "convolutional": 0.10008851, "convolutional neural": 0.13718119, "convolutional neural networks": 0.15021246, "deep": 0.24245263, "gradient": 0.13366342, "methods": 0.18917455, "momentum": 0.18917455, "networks": 0.0674562, "neural": 0.07618067, "neural networks": 0.12059498, "optimization": 0.21448522, "order": 0.18917455, "order methods": 0.25775411, "process": 0.21448522, "rate": 0.26318569, "sanity": 0.23244343, "sanity checks": 0.301023, "second": 0.18917455, "second order": 0.25775411, "second order methods": 0.301023, "tuning": 0.25775411}}
+{"term": "learning process", "context": {"babysitting": 1.0}}
+{"term": "learning rate", "context": {"gradient": 1.0}}
+{"term": "left", "context": {}}
+{"term": "level", "context": {}}
+{"term": "like", "context": {}}
+{"term": "likely", "context": {}}
+{"term": "linear", "context": {}}
+{"term": "little", "context": {}}
+{"term": "local", "context": {"gradient": 1.0}}
+{"term": "locally", "context": {"assignment": 0.30149248, "before": 0.43536665, "before submitting": 0.48628873, "gradescope": 0.37223763, "pdf": 0.3099552, "submitting": 0.39858984, "zip": 0.29928998}}
+{"term": "locally before", "context": {"gradescope": 0.53056924, "pdf": 0.45472752, "submitting": 0.56265849, "zip": 0.44174042}}
+{"term": "locally before submitting", "context": {"gradescope": 0.63699938, "pdf": 0.55228809, "zip": 0.53778217}}
+{"term": "long", "context": {}}
+{"term": "longer", "context": {}}
+{"term": "look", "context": {}}
+{"term": "looking", "context": {}}
+{"term": "lose", "context": {"away": 0.34592571, "don": 0.30236447, "file": 0.18594191, "file save": 0.30816568, "notebook": 0.19690788, "notebook file": 0.31756252, "notebook file save": 0.31955435, "progress": 0.34686918, "save": 0.29635423, "step": 0.27225624, "step away": 0.36792591}}
+{"term": "loss", "context": {"batch": 0.41188337, "cross": 0.4910554, "data": 0.27878132, "functions": 0.55094674, "regularization": 0.45602122}}
+{"term": "loss functions", "context": {}}
+{"term": "machine", "context": {"support": 0.50135802, "support vector": 0.59656638, "training": 0.37437103, "vector": 0.50258832}}
+{"term": "made", "context": {}}
+{"term": "make", "context": {"important": 0.38416186, "important please": 0.4314481, "notebooks": 0.17644362, "please": 0.33027828, "run": 0.32238778, "submitted": 0.33263436, "submitted notebooks": 0.34127699, "sure": 0.44159555}}
+{"term": "make sure", "context": {"important": 0.42490152, "important please": 0.47349503, "notebooks": 0.21144069, "please": 0.36952826, "run": 0.36141962, "submitted": 0.37194948, "submitted notebooks": 0.38083105}}
+{"term": "makes", "context": {}}
+{"term": "making", "context": {}}
+{"term": "many", "context": {}}
+{"term": "memory", "context": {}}
+{"term": "message", "context": {"display": 0.47919211, "following": 0.42813068, "following display": 0.49752141, "see": 0.40526203, "successful": 0.41870535}}
+{"term": "method", "context": {}}
+{"term": "methods", "context": {"learning": 0.27375182, "momentum": 0.40120996, "order": 0.40120996, "process": 0.43783668, "second": 0.40120996, "second order": 0.50045048}}
+{"term": "mind", "context": {}}
+{"term": "minimal", "context": {}}
+{"term": "model", "context": {"ensembles": 0.69552687, "hyperparameter": 0.52618362, "use": 0.48925778}}
+{"term": "model ensembles", "context": {}}
+{"term": "models", "context": {"networks": 1.0}}
+{"term": "momentum", "context": {"gradient": 0.336141, "learning": 0.28677088, "methods": 0.42029066, "nesterov": 0.52425085, "order": 0.42029066, "second": 0.42029066}}
+{"term": "momentum nesterov", "context": {"order": 1.0}}
+{"term": "more", "context": {"see": 0.65790178, "use": 0.75310374}}
+{"term": "most", "context": {"popular": 1.0}}
+{"term": "most popular", "context": {}}
+{"term": "multiple", "context": {}}
+{"term": "must", "context": {}}
+{"term": "nearest", "context": {"classification": 0.46762427, "image": 0.43155271, "image classification": 0.47977061, "neighbor": 0.60407778}}
+{"term": "nearest neighbor", "context": {"classification": 0.5861508, "image": 0.54411418, "image classification": 0.60030575}}
+{"term": "necessary", "context": {"all": 0.20666982, "all notebooks": 0.29966795, "code": 0.20266427, "completed": 0.23297553, "completed all": 0.24961984, "completed all notebooks": 0.39237442, "filled": 0.34168731, "filled out": 0.35237571, "follow": 0.42286997, "notebooks": 0.14716341, "out": 0.3383395}}
+{"term": "necessary code", "context": {"all": 0.21481142, "all notebooks": 0.30671989, "completed": 0.2408089, "completed all": 0.25725819, "completed all notebooks": 0.39834011, "filled": 0.34824691, "filled out": 0.35881007, "follow": 0.42847834, "notebooks": 0.15600225, "out": 0.34493832}}
+{"term": "need", "context": {"code": 0.38929735, "dataset": 0.66333715, "download": 0.56887589, "notebooks": 0.29122436}}
+{"term": "neighbor", "context": {"classification": 0.46762427, "image": 0.43155271, "image classification": 0.47977061, "nearest": 0.60407778}}
+{"term": "nesterov", "context": {"momentum": 0.70710678, "order": 0.70710678}}
+{"term": "net", "context": {"layer": 0.77956551, "notebook": 0.6263207}}
+{"term": "nets", "context": {"neural": 1.0}}
+{"term": "network", "context": {"cifar": 0.29716091, "classifier": 0.21817199, "connected": 0.200828, "connected neural": 0.28546884, "convolutional": 0.1501745, "fully": 0.18451408, "fully connected": 0.2039655, "fully connected neural": 0.33988273, "implement": 0.200828, "layer": 0.18399712, "layer neural": 0.33988273, "neural": 0.15454268, "points": 0.26406408, "svm": 0.20364526, "through": 0.21070384, "training": 0.20938926, "weights": 0.33988273}}
+{"term": "networks", "context": {"adversarial": 0.21561601, "architecture": 0.17798915, "architectures": 0.22112119, "assignment": 0.05456134, "commonly": 0.17445362, "commonly used": 0.25947114, "connected": 0.12045368, "convolutional": 0.12095782, "convolutional neural": 0.15386428, "convolutional neural networks": 0.10661731, "cs231n": 0.11666395, "cs231n convolutional": 0.14610728, "cs231n convolutional neural": 0.17176089, "deep": 0.19265514, "fully connected": 0.12333006, "generative": 0.18996241, "generative adversarial": 0.25947114, "image": 0.06164234, "implement": 0.13198909, "layers": 0.16981398, "learning": 0.06837015, "models": 0.25947114, "neural": 0.08955581, "neural networks": 0.06506315, "recognition": 0.11308845, "recurrent": 0.25947114, "train": 0.06154991, "training": 0.12163632, "training deep": 0.25947114, "understand": 0.12904578, "update": 0.21561601, "use": 0.12950761, "used": 0.11378756, "very": 0.25947114, "visual": 0.11308845, "visual recognition": 0.12045368}}
+{"term": "neural", "context": {"apply": 0.25836814, "architecture": 0.23846972, "assignment": 0.06620442, "classifier": 0.2000511, "connected": 0.1922045, "convolutional": 0.15969097, "convolutional neural": 0.13051333, "convolutional neural networks": 0.14737163, "cs231n": 0.16019503, "cs231n convolutional": 0.19777612, "fully": 0.17311458, "fully connected": 0.19587588, "image": 0.08996616, "implement": 0.21249976, "implementation": 0.23345697, "layer": 0.17084452, "learning": 0.09855345, "nets": 0.34247227, "network": 0.18083983, "networks": 0.11430787, "neural networks": 0.09433243, "points": 0.25375223, "recognition": 0.1556313, "svm": 0.18305247, "through": 0.17658851, "training": 0.15181806, "understand": 0.16355038, "used": 0.15652365, "visual": 0.1556313, "visual recognition": 0.16503219}}
+{"term": "neural nets", "context": {}}
+{"term": "neural network", "context": {"classifier": 0.39650291, "connected": 0.35588691, "fully": 0.33374584, "fully connected": 0.36014509, "layer": 0.35012116, "points": 0.45878712, "svm": 0.37678738}}
+{"term": "neural networks", "context": {"architecture": 0.35053938, "architectures": 0.39831149, "convolutional": 0.25722248, "convolutional neural": 0.22266026, "convolutional neural networks": 0.24262966, "cs231n": 0.25781955, "cs231n convolutional": 0.30233602, "learning": 0.18480237, "networks": 0.09837137, "neural": 0.11174094, "recognition": 0.25241362, "understand": 0.26179411, "used": 0.25347064, "visual": 0.25241362, "visual recognition": 0.26354939}}
+{"term": "neuron", "context": {}}
+{"term": "new", "context": {}}
+{"term": "next", "context": {}}
+{"term": "nice", "context": {}}
+{"term": "normalization", "context": {"batch": 0.50536418, "connected": 0.44454486, "fully": 0.4200853, "fully connected": 0.44924894, "use": 0.41071966}}
+{"term": "note", "context": {"ensure": 0.3586068, "file": 0.21861696, "file save": 0.34861245, "notebook": 0.2655631, "notebook file": 0.3586068, "notebook file save": 0.36072528, "periodically": 0.36036921, "periodically saving": 0.36216175, "saving": 0.33437214}}
+{"term": "note ensure", "context": {"file": 0.22915138, "file save": 0.35885605, "notebook": 0.24078854, "notebook file": 0.36882803, "notebook file save": 0.37094177, "periodically": 0.35151082, "periodically saving": 0.35329935, "save": 0.34632166, "saving": 0.34464759}}
+{"term": "notebook", "context": {"cells": 0.1869891, "colab": 0.06182814, "collect": 0.10398007, "collect submission": 0.10729685, "collect submission ipynb": 0.11436651, "don": 0.15109025, "dropout": 0.25287708, "ensure": 0.17842857, "execute": 0.15711151, "file": 0.08477351, "file save": 0.18549824, "ipynb": 0.10900744, "ipython": 0.32171992, "lose": 0.16227197, "net": 0.3091952, "note": 0.2057669, "note ensure": 0.1869891, "open collect": 0.20740837, "open collect submission": 0.21993309, "periodically": 0.17979415, "periodically saving": 0.18118307, "save": 0.1757644, "saving": 0.17446438, "script": 0.28438298, "submission": 0.07397757, "submission ipynb": 0.10398007, "through": 0.21342963, "walk": 0.25633504}}
+{"term": "notebook cells", "context": {"colab": 0.21740064, "collect": 0.27997558, "collect submission": 0.28489937, "collect submission ipynb": 0.29539435, "execute": 0.3588497, "ipynb": 0.22582491, "open collect": 0.43351585, "open collect submission": 0.45210891, "submission": 0.23543659, "submission ipynb": 0.27997558}}
+{"term": "notebook file", "context": {"don": 0.30488872, "ensure": 0.33815986, "lose": 0.31849703, "note": 0.33815986, "note ensure": 0.34857815, "periodically": 0.33982179, "periodically saving": 0.34151212, "save": 0.33491753, "saving": 0.33333538}}
+{"term": "notebook file save", "context": {"don": 0.305124, "ensure": 0.33820407, "lose": 0.31865416, "note": 0.33820407, "note ensure": 0.34856252, "periodically": 0.33985645, "periodically saving": 0.34153708, "progress": 0.33434811, "saving": 0.33340729}}
+{"term": "notebook script", "context": {}}
+{"term": "notebooks", "context": {"all": 0.0108683, "all colab": 0.08800057, "cell": 0.19250743, "cell outputs": 0.21080287, "code": 0.00728409, "code containing": 0.17703886, "code containing colab": 0.21080287, "collect": 0.04930046, "collect submission": 0.05339683, "collect submission ipynb": 0.06212816, "completed": 0.03440694, "completed all": 0.04930046, "completed all colab": 0.09408407, "containing": 0.15182019, "containing colab": 0.17703886, "convert": 0.12295213, "convert all": 0.15182019, "downloaded": 0.11492008, "downloaded here": 0.12295213, "except": 0.06679631, "except collect": 0.08226488, "except collect submission": 0.09408407, "file": 0.02557953, "filled": 0.13168347, "filled out": 0.14124757, "here": 0.106296, "important": 0.15182019, "important please": 0.19250743, "important please make": 0.21080287, "into": 0.11364175, "ipynb": 0.00424961, "ipynb proceed": 0.07169226, "make": 0.15182019, "make sure": 0.17703886, "necessary": 0.13168347, "necessary code": 0.14124757, "need": 0.23319468, "once": 0.04601009, "out": 0.12868781, "outputs": 0.19250743, "pdf": 0.0548003, "pdf file": 0.14124757, "please": 0.10545627, "please make": 0.19250743, "please make sure": 0.21080287, "proceed": 0.05766756, "run": 0.09866693, "single": 0.10868533, "single pdf": 0.14124757, "single pdf file": 0.15182019, "starter": 0.11237951, "starter code": 0.14293411, "starter code containing": 0.19250743, "submission": 0.01224608, "submission instructions": 0.08226488, "submission ipynb": 0.04930046, "submission ipynb proceed": 0.08226488, "submitted": 0.10748356, "sure": 0.13168347}}
+{"term": "notebooks except", "context": {"all": 0.17861279, "all colab": 0.28027774, "colab": 0.1606512, "collect": 0.22926868, "collect submission": 0.23466793, "collect submission ipynb": 0.24617636, "completed": 0.20963813, "completed all": 0.22926868, "completed all colab": 0.28829616, "instructions": 0.27898735, "ipynb": 0.16988896, "ipynb proceed": 0.25878242, "once": 0.22493178, "proceed": 0.24029702, "submission": 0.18042879, "submission instructions": 0.27271777, "submission ipynb": 0.22926868, "submission ipynb proceed": 0.27271777}}
+{"term": "notebooks except collect", "context": {"all": 0.20191409, "all colab": 0.30317123, "colab": 0.18402455, "completed": 0.23281498, "completed all": 0.25236678, "completed all colab": 0.31115749, "instructions": 0.30188602, "ipynb": 0.19322525, "ipynb proceed": 0.28176214, "once": 0.24804728, "proceed": 0.26335089, "submission": 0.2037228, "submission instructions": 0.29564159, "submission ipynb": 0.25236678, "submission ipynb proceed": 0.29564159}}
+{"term": "notebooks into", "context": {"all": 0.22796695, "convert": 0.35256714, "convert all": 0.38465888, "file": 0.24432098, "pdf": 0.27680483, "pdf file": 0.37290562, "single": 0.33670717, "single pdf": 0.37290562, "single pdf file": 0.38465888}}
+{"term": "notes", "context": {}}
+{"term": "notice", "context": {}}
+{"term": "numerical", "context": {"analytic": 0.80148504, "gradient": 0.59801483}}
+{"term": "numerical gradient", "context": {"analytic": 1.0}}
+{"term": "numpy", "context": {}}
+{"term": "often", "context": {}}
+{"term": "once", "context": {"all": 0.14664699, "all colab": 0.2018883, "all colab notebooks": 0.2162637, "all notebooks": 0.20885124, "code": 0.08856318, "colab": 0.09800849, "colab notebooks": 0.15308905, "colab notebooks except": 0.2162637, "collect": 0.15759368, "collect submission": 0.16228222, "collect submission ipynb": 0.17227577, "completed": 0.14054715, "completed all": 0.15759368, "completed all colab": 0.20885124, "completed all notebooks": 0.30379801, "except": 0.17761875, "except collect": 0.19532346, "except collect submission": 0.20885124, "filled": 0.25188602, "filled out": 0.26283271, "notebooks": 0.05266134, "notebooks except": 0.19532346, "notebooks except collect": 0.2162637, "out": 0.24845731, "starter": 0.20885124, "starter code": 0.24382283}}
+{"term": "one", "context": {"only": 0.63722749, "two": 0.55405112, "work": 0.5356944}}
+{"term": "only", "context": {"one": 0.74398618, "two": 0.668195}}
+{"term": "open", "context": {"colab": 0.2833334, "collect": 0.35664808, "collect submission": 0.36241695, "collect submission ipynb": 0.37471319, "execute": 0.44905939, "ipynb": 0.31498773, "submission": 0.30446487, "submission ipynb": 0.35664808}}
+{"term": "open collect", "context": {"colab": 0.29751268, "execute": 0.45910801, "ipynb": 0.30713679, "notebook": 0.35175313, "notebook cells": 0.49526057, "submission": 0.31811745, "submission ipynb": 0.36900002}}
+{"term": "open collect submission", "context": {"cells": 0.49997256, "colab": 0.30011716, "execute": 0.45226441, "ipynb": 0.30917858, "notebook": 0.3511863, "notebook cells": 0.48630322}}
+{"term": "opposed", "context": {}}
+{"term": "optimization", "context": {"hyperparameter": 0.46029992, "learning": 0.31936042, "search": 0.5526194, "stochastic": 0.61704514}}
+{"term": "order", "context": {"learning": 0.25805665, "methods": 0.37820716, "momentum": 0.37820716, "momentum nesterov": 0.53078179, "nesterov": 0.47175787, "second": 0.37820716}}
+{"term": "order methods", "context": {"learning": 0.59759224, "second": 0.80180017}}
+{"term": "original", "context": {}}
+{"term": "other", "context": {"words": 1.0}}
+{"term": "other words", "context": {}}
+{"term": "out", "context": {"all": 0.23538211, "all notebooks": 0.31616329, "code": 0.23110833, "completed": 0.24500479, "completed all": 0.26276369, "completed all notebooks": 0.41507788, "filled": 0.36099649, "necessary": 0.36099649, "necessary code": 0.37240064, "notebooks": 0.15344625, "once": 0.25884029}}
+{"term": "outputs", "context": {"cell": 0.48165256, "notebooks": 0.22509364, "run": 0.37192744, "submitted": 0.38223648, "submitted notebooks": 0.3909318, "visible": 0.52922703}}
+{"term": "over", "context": {}}
+{"term": "own", "context": {}}
+{"term": "page", "context": {}}
+{"term": "paper", "context": {}}
+{"term": "parameters", "context": {}}
+{"term": "part", "context": {}}
+{"term": "particular", "context": {}}
+{"term": "parts", "context": {}}
+{"term": "pass", "context": {"during": 0.68449345, "forward": 0.72901901}}
+{"term": "patterns", "context": {}}
+{"term": "pdf", "context": {"all": 0.09446167, "all notebooks": 0.16721407, "all notebooks into": 0.2397383, "before": 0.22987065, "before submitting": 0.2692569, "convert": 0.19245232, "convert all": 0.21769057, "convert all notebooks": 0.2397383, "download": 0.25827638, "file": 0.10732314, "gradescope": 0.20628105, "into": 0.18431261, "locally": 0.2397383, "locally before": 0.28883321, "locally before submitting": 0.31407146, "notebooks": 0.04790983, "notebooks into": 0.21769057, "single": 0.1799794, "submission": 0.09566622, "submit": 0.22532405, "submitting": 0.20142521, "zip": 0.12462063, "zip file": 0.21450005}}
+{"term": "pdf file", "context": {"all": 0.20640586, "all notebooks": 0.29471795, "all notebooks into": 0.38275308, "convert": 0.32535396, "convert all": 0.35598996, "convert all notebooks": 0.38275308, "into": 0.31547339, "notebooks": 0.14989789, "notebooks into": 0.35598996, "single": 0.31021343}}
+{"term": "pdf locally", "context": {"before": 0.48021849, "before submitting": 0.53185973, "gradescope": 0.41619792, "submitting": 0.44292229, "zip": 0.34222005}}
+{"term": "pdf locally before", "context": {"gradescope": 0.59460158, "submitting": 0.62805802, "zip": 0.50198813}}
+{"term": "people", "context": {}}
+{"term": "perform", "context": {}}
+{"term": "performance", "context": {"get": 1.0}}
+{"term": "periodically", "context": {"ensure": 0.32776637, "file": 0.21167117, "file save": 0.33652996, "note": 0.34612938, "note ensure": 0.33837804, "notebook": 0.22287356, "notebook file": 0.34612938, "notebook file save": 0.34816414, "save": 0.32446386, "saving": 0.32285234}}
+{"term": "periodically saving", "context": {"don": 0.2966662, "ensure": 0.33067721, "file": 0.21416302, "file save": 0.33947242, "note": 0.34910648, "note ensure": 0.34132717, "notebook": 0.22540584, "notebook file": 0.34910648, "notebook file save": 0.3511486, "save": 0.32736277}}
+{"term": "pixel", "context": {"raw": 0.68773138, "values": 0.72596525}}
+{"term": "pixel values", "context": {"raw": 1.0}}
+{"term": "pixels", "context": {"raw": 1.0}}
+{"term": "please", "context": {"done": 0.31309178, "familiarize": 0.29391389, "familiarize yourself": 0.31309178, "important": 0.24339705, "make": 0.24339705, "make sure": 0.26499606, "notebooks": 0.09032004, "recommended": 0.26499606, "recommended workflow": 0.27824441, "submit": 0.25087517, "submitted": 0.20542409, "submitted notebooks": 0.21179324, "sure": 0.22615057, "workflow": 0.2670671, "yourself": 0.27824441, "zip": 0.15222127}}
+{"term": "please familiarize", "context": {"recommended": 0.4958488, "recommended workflow": 0.51213664, "workflow": 0.47913055, "yourself": 0.51213664}}
+{"term": "please familiarize yourself", "context": {"recommended": 0.57731837, "recommended workflow": 0.59518697, "workflow": 0.55897761}}
+{"term": "please make", "context": {"important": 0.4722453, "notebooks": 0.24488547, "run": 0.40462993, "submitted": 0.41584542, "submitted notebooks": 0.42530529, "sure": 0.44662972}}
+{"term": "please make sure", "context": {"important": 0.5238974, "notebooks": 0.28351647, "run": 0.45240964, "submitted": 0.46426745, "submitted notebooks": 0.4742691}}
+{"term": "please submit", "context": {"done": 0.82876547, "zip": 0.5595961}}
+{"term": "point", "context": {}}
+{"term": "points", "context": {"network": 0.54938602, "neural": 0.45116198, "neural network": 0.70329785}}
+{"term": "popular", "context": {"most": 1.0}}
+{"term": "possible", "context": {}}
+{"term": "power", "context": {}}
+{"term": "practice", "context": {"assignment": 0.40896704, "backpropagation": 0.68893086, "code": 0.32699189, "training": 0.50119511}}
+{"term": "preprocessing", "context": {}}
+{"term": "previous", "context": {}}
+{"term": "problem", "context": {}}
+{"term": "proceed", "context": {"all": 0.14336139, "all colab": 0.24305785, "all colab notebooks": 0.25929182, "colab": 0.12574759, "colab notebooks": 0.18794942, "colab notebooks except": 0.25929182, "collect": 0.19303645, "collect submission": 0.19833116, "collect submission ipynb": 0.20961676, "completed": 0.173786, "completed all": 0.19303645, "completed all colab": 0.25092101, "except": 0.21565052, "except collect": 0.23564425, "except collect submission": 0.25092101, "instructions": 0.24179244, "ipynb": 0.13480647, "notebooks": 0.07453757, "notebooks except": 0.23564425, "notebooks except collect": 0.25929182, "submission": 0.14514223, "submission instructions": 0.23564425, "submission ipynb": 0.19303645}}
+{"term": "process", "context": {"babysitting": 0.61309372, "gradient": 0.43797638, "learning": 0.38023969, "methods": 0.53638658}}
+{"term": "produce", "context": {}}
+{"term": "progress", "context": {"assignment": 0.24658741, "away": 0.37003455, "don": 0.32546511, "file save": 0.33140059, "lose": 0.35489733, "notebook file save": 0.34305283, "save": 0.31931576, "step": 0.29466004, "step away": 0.39254394}}
+{"term": "project", "context": {}}
+{"term": "provide", "context": {}}
+{"term": "pst", "context": {"59pm": 1.0}}
+{"term": "putting", "context": {"together": 1.0}}
+{"term": "python", "context": {}}
+{"term": "pytorch", "context": {}}
+{"term": "questions", "context": {}}
+{"term": "rate", "context": {"gradient": 0.7339179, "learning": 0.67923819}}
+{"term": "raw", "context": {"gradient": 0.291506, "pixel": 0.45853374, "pixel values": 0.5073275, "pixels": 0.5073275, "values": 0.43589984}}
+{"term": "raw pixel", "context": {"values": 1.0}}
+{"term": "raw pixel values", "context": {}}
+{"term": "read", "context": {}}
+{"term": "real", "context": {}}
+{"term": "recognition", "context": {"convolutional": 0.27482144, "convolutional neural": 0.34033881, "convolutional neural networks": 0.36335614, "cs231n": 0.31605503, "cs231n convolutional": 0.36736604, "cs231n convolutional neural": 0.41207268, "networks": 0.19707969, "neural": 0.21248986, "neural networks": 0.29093954, "visual": 0.32144105}}
+{"term": "recommended", "context": {"familiarize": 0.38827486, "familiarize yourself": 0.40765918, "please": 0.26784846, "please familiarize": 0.40765918, "please familiarize yourself": 0.43264992, "workflow": 0.34530095, "yourself": 0.37243672}}
+{"term": "recommended workflow", "context": {"familiarize": 0.41366817, "familiarize yourself": 0.43363173, "please": 0.28964326, "please familiarize": 0.43363173, "please familiarize yourself": 0.45936922, "yourself": 0.39735676}}
+{"term": "recurrent", "context": {"networks": 1.0}}
+{"term": "refer", "context": {}}
+{"term": "regardless", "context": {}}
+{"term": "regularization", "context": {"dropout": 0.57600026, "loss": 0.54872237, "weight": 0.60591044}}
+{"term": "related", "context": {}}
+{"term": "relatively", "context": {}}
+{"term": "remember", "context": {"download": 0.81205434, "zip": 0.58358183}}
+{"term": "representations", "context": {"image": 0.53510441, "understanding": 0.84478593}}
+{"term": "request", "context": {}}
+{"term": "require", "context": {}}
+{"term": "requirements", "context": {"txt": 1.0}}
+{"term": "requirements txt", "context": {}}
+{"term": "requires", "context": {}}
+{"term": "results", "context": {}}
+{"term": "right", "context": {}}
+{"term": "rmsprop", "context": {"adagrad": 1.0}}
+{"term": "rnns", "context": {"captioning": 0.61352868, "image": 0.3797988, "image captioning": 0.69234054}}
+{"term": "rules", "context": {}}
+{"term": "run", "context": {"cell": 0.25685516, "cell outputs": 0.27162883, "directory": 0.34587668, "following": 0.22221899, "important please make": 0.27162883, "make": 0.22399996, "make sure": 0.24436419, "notebooks": 0.07967414, "outputs": 0.25685516, "please make": 0.25685516, "please make sure": 0.27162883, "script": 0.30864037, "submitted": 0.18819786, "submitted notebooks": 0.1942029, "sure": 0.20773944, "visible": 0.28971035}}
+{"term": "running", "context": {}}
+{"term": "same", "context": {}}
+{"term": "sanity", "context": {"checks": 0.67658409, "learning": 0.43230127, "second": 0.59611206}}
+{"term": "sanity checks", "context": {"learning": 1.0}}
+{"term": "save", "context": {"don": 0.28725769, "ensure": 0.32095579, "file": 0.20551352, "lose": 0.30104064, "note ensure": 0.33150778, "notebook": 0.21665291, "notebook file": 0.33921552, "periodically": 0.32263905, "periodically saving": 0.32435108, "progress": 0.31702779, "saving": 0.3160694}}
+{"term": "saving", "context": {"don": 0.28254125, "ensure": 0.315872, "file": 0.20168819, "file save": 0.3244913, "note": 0.315872, "note ensure": 0.32630896, "notebook": 0.21270615, "notebook file": 0.33393268, "notebook file save": 0.33593395, "periodically": 0.31753691, "save": 0.31262386}}
+{"term": "scale", "context": {}}
+{"term": "script", "context": {"collectsubmission": 0.79109422, "notebook": 0.41388866, "run": 0.45040662}}
+{"term": "search", "context": {"hyperparameter": 0.6885682, "optimization": 0.72517159}}
+{"term": "second", "context": {"learning": 0.27059989, "methods": 0.39659051, "momentum": 0.39659051, "order": 0.39659051, "order methods": 0.49468839, "sanity": 0.45848338}}
+{"term": "second order", "context": {"learning": 0.59759224, "methods": 0.80180017}}
+{"term": "second order methods", "context": {"learning": 1.0}}
+{"term": "section", "context": {}}
+{"term": "see", "context": {"any": 0.4199118, "display": 0.29654819, "display message": 0.31526389, "following": 0.25864492, "following display": 0.31015416, "following display message": 0.33293093, "message": 0.30082887, "more": 0.36503298, "step": 0.22400233, "submission": 0.15860348, "successful": 0.25164844}}
+{"term": "seen", "context": {}}
+{"term": "sense", "context": {}}
+{"term": "separate", "context": {}}
+{"term": "server", "context": {"data": 0.54004683, "start": 0.84163497}}
+{"term": "set", "context": {}}
+{"term": "setting", "context": {}}
+{"term": "setup", "context": {}}
+{"term": "several", "context": {"convolutional": 0.44604691, "convolutional networks": 0.7011341, "used": 0.55628511}}
+{"term": "shape", "context": {}}
+{"term": "short", "context": {}}
+{"term": "showing", "context": {}}
+{"term": "shown", "context": {}}
+{"term": "shows", "context": {}}
+{"term": "similar", "context": {}}
+{"term": "simple", "context": {"classification": 1.0}}
+{"term": "since", "context": {}}
+{"term": "single", "context": {"all": 0.1806965, "all notebooks": 0.23216622, "all notebooks into": 0.31072811, "convert": 0.25950556, "convert all": 0.2868449, "convert all notebooks": 0.31072811, "file": 0.16728936, "into": 0.2992336, "notebooks": 0.10292987, "notebooks into": 0.2868449, "pdf": 0.19496273, "pdf file": 0.27683216, "using": 0.49565414}}
+{"term": "single pdf", "context": {"all": 0.21142775, "all notebooks": 0.30188849, "all notebooks into": 0.39206553, "convert": 0.33326987, "convert all": 0.36465125, "convert all notebooks": 0.39206553, "file": 0.22741977, "into": 0.32314891, "notebooks": 0.15354493, "notebooks into": 0.36465125}}
+{"term": "single pdf file", "context": {"all": 0.22130302, "all notebooks": 0.31110725, "all notebooks into": 0.40062984, "convert": 0.34226089, "convert all": 0.37341453, "convert all notebooks": 0.40062984, "into": 0.33221338, "notebooks": 0.16384028, "notebooks into": 0.37341453}}
+{"term": "slide", "context": {}}
+{"term": "slightly", "context": {}}
+{"term": "small", "context": {}}
+{"term": "softmax", "context": {"assignment": 0.44718352, "classifier": 0.61569652, "svm": 0.64880251}}
+{"term": "softmax classifier", "context": {}}
+{"term": "some", "context": {}}
+{"term": "source", "context": {}}
+{"term": "space", "context": {}}
+{"term": "spatial", "context": {}}
+{"term": "specific", "context": {}}
+{"term": "splits", "context": {"test": 0.38301746, "train": 0.27427401, "train val": 0.42327569, "train val test": 0.48832269, "val": 0.39712039, "val test": 0.45027263}}
+{"term": "stages", "context": {}}
+{"term": "stanford", "context": {}}
+{"term": "start", "context": {"after": 0.65477272, "data": 0.3775518, "server": 0.65477272}}
+{"term": "starter", "context": {"code": 0.20948169, "code containing": 0.34284796, "code containing colab": 0.37773652, "colab": 0.15706173, "colab notebooks": 0.20678831, "containing": 0.31678935, "containing colab": 0.34284796, "containing colab notebooks": 0.35883173, "downloaded": 0.27866024, "downloaded here": 0.28695981, "here": 0.26974893, "notebooks": 0.11612244, "once": 0.18855034}}
+{"term": "starter code", "context": {"colab": 0.20280538, "colab notebooks": 0.25626775, "containing": 0.37453276, "containing colab": 0.40254906, "containing colab notebooks": 0.41973364, "downloaded": 0.33353915, "downloaded here": 0.34246223, "here": 0.32395837, "notebooks": 0.15879047, "once": 0.23665962}}
+{"term": "starter code containing", "context": {"colab": 0.31697266, "colab notebooks": 0.38268629, "downloaded": 0.47766497, "downloaded here": 0.48863284, "here": 0.46588869, "notebooks": 0.26287142}}
+{"term": "starting", "context": {}}
+{"term": "step", "context": {"assignment": 0.16552806, "away": 0.2893613, "colab": 0.12068407, "display": 0.31655645, "display message": 0.33780054, "don": 0.23580069, "following": 0.27353266, "following display": 0.33200051, "following display message": 0.35785429, "lose": 0.24816863, "progress": 0.26251448, "see": 0.2542638, "submission": 0.15997617, "successful": 0.26559099}}
+{"term": "step away", "context": {"assignment": 0.3204712, "colab": 0.26360811, "disconnects": 0.5315617, "don": 0.40957835, "lose": 0.42526115, "progress": 0.44345198}}
+{"term": "steps", "context": {}}
+{"term": "still", "context": {}}
+{"term": "stochastic", "context": {"optimization": 1.0}}
+{"term": "studies", "context": {}}
+{"term": "study", "context": {}}
+{"term": "submission", "context": {"all": 0.07745437, "all colab": 0.16867364, "all colab notebooks": 0.18352724, "cells": 0.24414892, "colab": 0.06133827, "colab notebooks": 0.11825109, "colab notebooks except": 0.18352724, "collect": 0.12290556, "collect submission": 0.12775007, "collect submission ipynb": 0.13807605, "completed": 0.10529198, "completed all": 0.12290556, "completed all colab": 0.1758682, "except": 0.14359676, "except collect": 0.16189043, "except collect submission": 0.1758682, "execute": 0.20050958, "instructions": 0.16751584, "ipynb": 0.06962688, "ipynb proceed": 0.14938688, "notebook": 0.10805196, "notebook cells": 0.23164537, "notebooks": 0.01448264, "notebooks except": 0.16189043, "notebooks except collect": 0.18352724, "open": 0.25567972, "open collect": 0.27397339, "pdf": 0.12940987, "proceed": 0.13280079, "see": 0.23773255, "step": 0.21125123, "submission instructions": 0.16189043, "submission ipynb": 0.12290556, "submission ipynb proceed": 0.16189043, "successful": 0.26666807}}
+{"term": "submission instructions", "context": {"all colab notebooks": 0.28261598, "colab notebooks": 0.21334922, "colab notebooks except": 0.28261598, "collect": 0.21828825, "collect submission": 0.22342892, "collect submission ipynb": 0.23438617, "except": 0.24024439, "except collect": 0.25965642, "except collect submission": 0.27448871, "ipynb": 0.16175242, "ipynb proceed": 0.24638848, "notebooks": 0.10323698, "notebooks except": 0.25965642, "notebooks except collect": 0.28261598, "proceed": 0.22878841, "submission": 0.17178746, "submission ipynb": 0.21828825, "submission ipynb proceed": 0.25965642}}
+{"term": "submission ipynb", "context": {"all": 0.1174037, "all colab": 0.20571027, "all colab notebooks": 0.22008958, "cells": 0.27877556, "colab": 0.1018022, "colab notebooks": 0.15689775, "colab notebooks except": 0.22008958, "collect": 0.1614036, "completed": 0.14435243, "completed all": 0.1614036, "completed all colab": 0.2126751, "except": 0.18143411, "except collect": 0.19914365, "execute": 0.23652966, "instructions": 0.20458943, "notebook": 0.14702429, "notebook cells": 0.26667126, "notebooks": 0.05644271, "notebooks except": 0.19914365, "notebooks except collect": 0.22008958, "open": 0.28993817, "open collect": 0.30764771, "proceed": 0.17098286, "submission": 0.11898109, "submission instructions": 0.19914365}}
+{"term": "submission ipynb proceed", "context": {"all": 0.17092805, "all colab": 0.26821891, "all colab notebooks": 0.28406117, "colab": 0.15373925, "colab notebooks": 0.21444021, "colab notebooks except": 0.28406117, "collect": 0.21940449, "completed": 0.20061854, "completed all": 0.21940449, "completed all colab": 0.27589234, "except": 0.2414729, "except collect": 0.2609842, "instructions": 0.26698404, "notebooks": 0.10376489, "notebooks except": 0.2609842, "notebooks except collect": 0.28406117, "submission": 0.17266592, "submission instructions": 0.2609842}}
+{"term": "submit", "context": {"done": 0.40253172, "done please": 0.47128002, "file": 0.22585852, "follow": 0.3739986, "gradescope": 0.30920233, "pdf": 0.25474026, "please": 0.2895194, "zip": 0.2454142, "zip file": 0.34702744}}
+{"term": "submitted", "context": {"cell": 0.29357044, "cell outputs": 0.31000049, "important": 0.25703165, "important please": 0.29357044, "important please make": 0.31000049, "make": 0.25703165, "make sure": 0.27967904, "notebooks": 0.09652459, "outputs": 0.29357044, "please": 0.21539498, "please make": 0.29357044, "please make sure": 0.31000049, "run": 0.20929787, "sure": 0.23894806}}
+{"term": "submitted notebooks", "context": {"cell": 0.29458322, "cell outputs": 0.31070324, "important": 0.25873389, "important please": 0.29458322, "important please make": 0.31070324, "make": 0.25873389, "make sure": 0.28095394, "outputs": 0.29458322, "please": 0.21788288, "please make": 0.29458322, "please make sure": 0.31070324, "run": 0.21190082, "sure": 0.24099153}}
+{"term": "submitting", "context": {"assignment": 0.20391286, "before": 0.31225901, "gradescope": 0.26116785, "locally": 0.32258406, "locally before": 0.37395465, "pdf": 0.21076185, "pdf locally": 0.35347093, "pdf locally before": 0.40036277, "work": 0.42224799, "zip": 0.20213035}}
+{"term": "successful", "context": {"display": 0.35674062, "display message": 0.37852221, "following": 0.31262828, "following display": 0.37257543, "following display message": 0.39908335, "message": 0.36172254, "see": 0.29287189, "step": 0.27231076, "submission": 0.20705157}}
+{"term": "successfully", "context": {}}
+{"term": "support", "context": {"machine": 0.52761063, "vector": 0.54918916, "vector machine": 0.64808818}}
+{"term": "support vector", "context": {"machine": 1.0}}
+{"term": "support vector machine", "context": {}}
+{"term": "suppose", "context": {}}
+{"term": "sure", "context": {"important": 0.3231753, "important please": 0.36553525, "important please make": 0.38458284, "make": 0.39559012, "notebooks": 0.13709715, "please": 0.27490531, "please make": 0.36553525, "run": 0.26783684, "submitted": 0.27701594, "submitted notebooks": 0.28475818}}
+{"term": "svm", "context": {"assignment": 0.32545743, "classifier": 0.47038453, "network": 0.32374976, "neural": 0.24869389, "neural network": 0.44135831, "softmax": 0.55799296}}
+{"term": "svm classifier", "context": {}}
+{"term": "svm softmax", "context": {"assignment": 1.0}}
+{"term": "table", "context": {"contents": 1.0}}
+{"term": "take", "context": {}}
+{"term": "taking", "context": {}}
+{"term": "term", "context": {}}
+{"term": "test", "context": {"data": 0.32550268, "splits": 0.44122108, "train": 0.34057711, "train val": 0.48505325, "understand": 0.37569571, "val": 0.45492337}}
+{"term": "test splits", "context": {"data": 0.40191898, "train": 0.40455203, "train val": 0.59755328, "val": 0.56367443}}
+{"term": "there", "context": {"two": 1.0}}
+{"term": "think", "context": {}}
+{"term": "three", "context": {}}
+{"term": "through", "context": {"implementation": 0.48678031, "ipynb": 0.26166037, "layer": 0.38352062, "network": 0.34687794, "neural": 0.24843972, "notebook": 0.29844746, "walk": 0.52571212}}
+{"term": "time", "context": {}}
+{"term": "times", "context": {}}
+{"term": "tiny", "context": {}}
+{"term": "together", "context": {"putting": 1.0}}
+{"term": "too", "context": {}}
+{"term": "top", "context": {}}
+{"term": "track", "context": {"keep": 1.0}}
+{"term": "train", "context": {"approach": 0.21836176, "classification": 0.17491632, "data": 0.15538143, "data driven": 0.24490017, "data driven approach": 0.26250007, "driven": 0.23052001, "driven approach": 0.24490017, "image": 0.15176351, "image classification": 0.18271254, "networks": 0.07672878, "splits": 0.23052001, "test": 0.24848591, "test splits": 0.26250007, "understand": 0.19709271, "use": 0.24689705, "val": 0.26033904, "val test": 0.28519029, "val test splits": 0.31717035, "validation": 0.24490017}}
+{"term": "train val", "context": {"data": 0.38034282, "splits": 0.51883465, "test": 0.51612796, "test splits": 0.56547491}}
+{"term": "train val test", "context": {"data": 0.60941026, "splits": 0.79285505}}
+{"term": "training", "context": {"data": 0.22603963, "deep": 0.38841811, "deep networks": 0.50922414, "get": 0.36820058, "machine": 0.35761151, "network": 0.27277079, "networks": 0.17283969, "neural": 0.16901344, "practice": 0.37739577}}
+{"term": "training deep", "context": {"networks": 1.0}}
+{"term": "training deep networks", "context": {}}
+{"term": "tuning", "context": {"hyperparameter": 0.80714719, "learning": 0.59035025}}
+{"term": "tutorial", "context": {"assignment": 0.39187934, "below": 0.6226842, "colab": 0.33388614, "watch": 0.58924954}}
+{"term": "two", "context": {"assignment": 0.23167843, "either": 0.4958422, "layer": 0.28415948, "one": 0.42528843, "only": 0.43930544, "there": 0.4958422}}
+{"term": "txt", "context": {"requirements": 1.0}}
+{"term": "understand", "context": {"architecture": 0.39045254, "between": 0.47949616, "convolutional": 0.24301837, "convolutional neural": 0.30298099, "implement": 0.3461152, "networks": 0.20582187, "neural": 0.20436988, "neural networks": 0.27616836, "test": 0.35070289, "train": 0.25216648}}
+{"term": "understanding", "context": {"get": 0.65555982, "representations": 0.75514324}}
+{"term": "unlike", "context": {}}
+{"term": "update", "context": {"networks": 0.56095823, "used": 0.82784411}}
+{"term": "upload", "context": {}}
+{"term": "use", "context": {"model": 0.43029026, "more": 0.46609865, "networks": 0.18077223, "normalization": 0.35055407, "train": 0.27645308, "validation": 0.38517702, "virtual": 0.46609865}}
+{"term": "used", "context": {"commonly": 0.40480276, "convolutional": 0.25362591, "convolutional networks": 0.41292697, "layers": 0.34251397, "networks": 0.16061072, "neural": 0.17309212, "neural networks": 0.23663213, "several": 0.41292697, "update": 0.44913693}}
+{"term": "useful", "context": {}}
+{"term": "using", "context": {"single": 1.0}}
+{"term": "usually", "context": {}}
+{"term": "val", "context": {"data": 0.34463806, "splits": 0.48168063, "test": 0.47900226, "test splits": 0.52783282, "train": 0.37570963}}
+{"term": "val test", "context": {"data": 0.51337717, "splits": 0.68534763, "train": 0.51647121}}
+{"term": "val test splits", "context": {"data": 0.70519459, "train": 0.70901382}}
+{"term": "validation", "context": {"cross": 0.57537961, "data": 0.32022914, "hyperparameter": 0.50716812, "train": 0.32247885, "use": 0.45296743}}
+{"term": "value", "context": {}}
+{"term": "values", "context": {"pixel": 0.56883535, "raw": 0.51227716, "raw pixel": 0.64342712}}
+{"term": "vanilla", "context": {}}
+{"term": "various", "context": {}}
+{"term": "vector", "context": {"classifier": 0.52463864, "machine": 0.59054727, "support": 0.61319508}}
+{"term": "vector machine", "context": {"support": 1.0}}
+{"term": "vectorized", "context": {"efficient": 1.0}}
+{"term": "very", "context": {"networks": 1.0}}
+{"term": "virtual", "context": {"env": 0.81159769, "use": 0.58421674}}
+{"term": "visible", "context": {"cell": 0.51911803, "cell outputs": 0.54010175, "outputs": 0.51911803, "run": 0.41148881}}
+{"term": "vision", "context": {"computer": 1.0}}
+{"term": "visual", "context": {"convolutional": 0.27482144, "convolutional neural": 0.34033881, "convolutional neural networks": 0.36335614, "cs231n": 0.31605503, "cs231n convolutional": 0.36736604, "cs231n convolutional neural": 0.41207268, "networks": 0.19707969, "neural": 0.21248986, "neural networks": 0.29093954, "recognition": 0.32144105}}
+{"term": "visual recognition", "context": {"convolutional": 0.29216428, "convolutional neural": 0.35870827, "convolutional neural networks": 0.38208627, "cs231n": 0.33404398, "cs231n convolutional": 0.38615901, "cs231n convolutional neural": 0.43156617, "networks": 0.21320436, "neural": 0.228856, "neural networks": 0.30853494}}
+{"term": "visualization", "context": {}}
+{"term": "visualized", "context": {}}
+{"term": "walk", "context": {"implementation": 0.60855114, "ipynb": 0.35799732, "notebook": 0.39894059, "through": 0.58510668}}
+{"term": "want", "context": {}}
+{"term": "watch", "context": {"before": 0.51473971, "colab": 0.31819696, "tutorial": 0.59340142, "workflow": 0.53072448}}
+{"term": "way", "context": {}}
+{"term": "ways", "context": {"work": 1.0}}
+{"term": "web", "context": {}}
+{"term": "weight", "context": {"dropout": 0.52202238, "initialization": 0.6526479, "regularization": 0.54912963}}
+{"term": "weight initialization", "context": {}}
+{"term": "weights", "context": {"network": 1.0}}
+{"term": "well", "context": {}}
+{"term": "while", "context": {}}
+{"term": "why", "context": {}}
+{"term": "without", "context": {}}
+{"term": "words", "context": {"other": 1.0}}
+{"term": "work", "context": {"below": 0.4919671, "one": 0.46993193, "submitting": 0.428778, "ways": 0.59437512}}
+{"term": "workflow", "context": {"familiarize": 0.35677279, "familiarize yourself": 0.37523806, "please": 0.25714329, "please familiarize": 0.37523806, "please familiarize yourself": 0.39904393, "recommended": 0.3289295, "watch": 0.37523806, "yourself": 0.34168557}}
+{"term": "working", "context": {}}
+{"term": "works", "context": {}}
+{"term": "write", "context": {}}
+{"term": "writing", "context": {"code": 1.0}}
+{"term": "written", "context": {}}
+{"term": "yourself", "context": {"familiarize": 0.43984114, "please": 0.30796911, "please familiarize": 0.46106779, "recommended": 0.40783403, "recommended workflow": 0.4224977, "workflow": 0.39278288}}
+{"term": "zero", "context": {}}
+{"term": "zip", "context": {"before": 0.17644954, "before submitting": 0.20780789, "called": 0.2033, "code": 0.10182568, "done": 0.22339406, "done please": 0.27180913, "done please submit": 0.3202242, "download": 0.19906548, "file": 0.11456051, "generate": 0.22339406, "gradescope": 0.13757403, "ipynb": 0.06403324, "ipynb called": 0.22339406, "locally": 0.18430592, "locally before": 0.22339406, "locally before submitting": 0.24348813, "pdf": 0.09921985, "pdf locally": 0.20780789, "pdf locally before": 0.24348813, "please": 0.12371259, "please submit": 0.27180913, "remember": 0.27180913, "submit": 0.17282965, "submitting": 0.15380199}}
+{"term": "zip file", "context": {"called": 0.41885526, "code": 0.26421984, "generate": 0.44947635, "gradescope": 0.31869629, "ipynb": 0.20662843, "ipynb called": 0.44947635, "pdf": 0.26024885, "submit": 0.37242189}}

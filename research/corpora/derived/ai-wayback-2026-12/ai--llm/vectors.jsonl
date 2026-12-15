@@ -1,0 +1,1409 @@
+{"term": "ability", "context": {"demonstrates": 1.0}}
+{"term": "able", "context": {}}
+{"term": "about", "context": {"all": 0.18341715, "email": 0.16624443, "get": 0.19195538, "get notified": 0.24072244, "know": 0.12909692, "learn": 0.32817761, "learning": 0.05008498, "model": 0.00165707, "more": 0.14360334, "much": 0.30051369, "notified": 0.2301169, "one": 0.04682231, "only": 0.18020508, "original": 0.25274601, "original post": 0.2666262, "other": 0.15796475, "page": 0.28304299, "post": 0.14525318, "posts": 0.16283545, "some": 0.28484391, "subscribe": 0.19700585, "upcoming": 0.2301169, "upcoming posts": 0.24072244}}
+{"term": "about page", "context": {"email": 0.42567833, "original": 0.56505992, "original post": 0.58609771, "post": 0.39496167}}
+{"term": "about upcoming", "context": {"email": 0.34083253, "get": 0.40108282, "get notified": 0.46910786, "notified": 0.45431422, "posts": 0.36046351, "subscribe": 0.4081277}}
+{"term": "about upcoming posts", "context": {"email": 0.36976202, "get": 0.43101111, "get notified": 0.50016384, "notified": 0.48512495, "subscribe": 0.43817278}}
+{"term": "above", "context": {"example": 0.64677539, "same": 0.76268053}}
+{"term": "abstraction", "context": {}}
+{"term": "abstractions", "context": {}}
+{"term": "accelerator", "context": {}}
+{"term": "access", "context": {}}
+{"term": "accessibility", "context": {}}
+{"term": "accessible", "context": {}}
+{"term": "accuracy", "context": {}}
+{"term": "achieve", "context": {}}
+{"term": "acknowledgements", "context": {}}
+{"term": "across", "context": {"all": 1.0}}
+{"term": "action", "context": {}}
+{"term": "actual", "context": {}}
+{"term": "actually", "context": {"using": 1.0}}
+{"term": "adapt", "context": {}}
+{"term": "adaptive", "context": {}}
+{"term": "add", "context": {"into": 0.57523114, "like": 0.52098892, "other": 0.63061849}}
+{"term": "added", "context": {}}
+{"term": "adding", "context": {}}
+{"term": "addition", "context": {}}
+{"term": "additional", "context": {}}
+{"term": "address", "context": {"email": 1.0}}
+{"term": "adds", "context": {"input": 1.0}}
+{"term": "adjust", "context": {}}
+{"term": "advanced", "context": {}}
+{"term": "advantage", "context": {}}
+{"term": "advantages", "context": {}}
+{"term": "after", "context": {"each": 0.77966988, "model": 0.62619076}}
+{"term": "again", "context": {}}
+{"term": "against", "context": {"model": 1.0}}
+{"term": "agent", "context": {}}
+{"term": "agents", "context": {}}
+{"term": "ago", "context": {}}
+{"term": "aim", "context": {}}
+{"term": "alammar", "context": {"blog": 0.17700842, "blog post": 0.22346136, "blog post retrieved": 0.23518576, "concept": 0.17213092, "illustrated": 0.12993602, "illustrated transformer": 0.17536827, "illustrated transformer blog": 0.21270507, "jay": 0.15663016, "learning": 0.16303286, "learning one": 0.21554464, "learning one concept": 0.2265481, "machine": 0.15988421, "machine learning": 0.21124331, "machine learning one": 0.25180734, "one": 0.10970522, "one concept": 0.19598482, "post": 0.12712036, "post retrieved": 0.20276914, "retrieved": 0.17683011, "time": 0.14379945, "transformer": 0.09865964, "transformer blog": 0.21270507, "transformer blog post": 0.22346136, "transformer jay": 0.18182482, "visualizing": 0.19598482, "visualizing machine": 0.2265481, "visualizing machine learning": 0.2665465}}
+{"term": "alammar jay", "context": {"blog": 0.28032877, "blog post": 0.32619554, "blog post retrieved": 0.33777199, "illustrated": 0.22604788, "illustrated transformer": 0.27870931, "illustrated transformer blog": 0.31557498, "post": 0.23107022, "post retrieved": 0.30576442, "retrieved": 0.28015271, "transformer": 0.20296864, "transformer blog": 0.31557498, "transformer blog post": 0.32619554}}
+{"term": "alammar visualizing", "context": {"concept": 0.27319233, "illustrated": 0.11376645, "jay": 0.25753696, "learning": 0.26400353, "learning one": 0.31703909, "learning one concept": 0.32815231, "machine": 0.26082347, "machine learning": 0.31269486, "machine learning one": 0.3536635, "one": 0.21014397, "one concept": 0.29728416, "time": 0.24457826, "transformer": 0.06986576, "transformer jay": 0.28298293}}
+{"term": "alammar visualizing machine", "context": {"concept": 0.32321628, "illustrated": 0.15744847, "jay": 0.30693814, "learning": 0.31366195, "learning one": 0.36880725, "learning one concept": 0.38036255, "one": 0.25765986, "one concept": 0.34826648, "time": 0.29346395, "transformer": 0.11180141, "transformer jay": 0.33339635}}
+{"term": "algorithm", "context": {"using": 1.0}}
+{"term": "all", "context": {"about": 0.13122974, "across": 0.35333244, "data": 0.25039494, "each": 0.08518848, "example": 0.1425157, "however": 0.23208125, "into": 0.14626245, "learn": 0.28377188, "let": 0.09416782, "make": 0.25924863, "model": 0.057086, "most": 0.22197347, "need": 0.22891024, "one": 0.06897765, "only": 0.15688224, "other": 0.15643961, "positive": 0.35333244, "size": 0.20681445, "there": 0.23192424, "until": 0.35333244, "using": 0.17546582}}
+{"term": "allow", "context": {}}
+{"term": "allows", "context": {"input": 0.81206165, "model": 0.58357165}}
+{"term": "alone", "context": {}}
+{"term": "along", "context": {}}
+{"term": "alongside", "context": {}}
+{"term": "already", "context": {}}
+{"term": "although", "context": {}}
+{"term": "always", "context": {}}
+{"term": "amount", "context": {}}
+{"term": "analysis", "context": {}}
+{"term": "analyze", "context": {}}
+{"term": "another", "context": {"model": 0.45509143, "one": 0.5146672, "word": 0.7266426}}
+{"term": "answer", "context": {"question": 1.0}}
+{"term": "any", "context": {"code": 0.25220699, "corrections": 0.33916205, "feedback": 0.2852015, "know": 0.2591995, "let": 0.20258394, "model": 0.01952752, "models": 0.06964836, "note": 0.28036565, "number": 0.30101435, "please": 0.35488414, "posts": 0.19576889, "posts let": 0.26820658, "training": 0.13847662, "translate": 0.28111566, "twitter": 0.30131135, "using": 0.15733016, "work": 0.0860429}}
+{"term": "any corrections", "context": {"feedback": 0.5528019, "please": 0.60605207, "twitter": 0.57193614}}
+{"term": "any number", "context": {}}
+{"term": "anyone", "context": {}}
+{"term": "api", "context": {}}
+{"term": "appears", "context": {}}
+{"term": "application", "context": {"machine": 1.0}}
+{"term": "applications", "context": {"machine": 1.0}}
+{"term": "applied", "context": {}}
+{"term": "apply", "context": {}}
+{"term": "approach", "context": {}}
+{"term": "approaches", "context": {}}
+{"term": "appropriate", "context": {}}
+{"term": "approximate", "context": {}}
+{"term": "april", "context": {}}
+{"term": "architecture", "context": {"encoder": 0.66068616, "language": 0.53562038, "model": 0.31653608, "transformer": 0.42001133}}
+{"term": "architectures", "context": {}}
+{"term": "args", "context": {}}
+{"term": "argument", "context": {}}
+{"term": "arguments", "context": {}}
+{"term": "around", "context": {}}
+{"term": "array", "context": {}}
+{"term": "art", "context": {"state": 1.0}}
+{"term": "article", "context": {"community": 1.0}}
+{"term": "articles", "context": {"back": 0.74789432, "blog": 0.43566343, "more": 0.50085074}}
+{"term": "ask", "context": {}}
+{"term": "asked", "context": {}}
+{"term": "assign", "context": {}}
+{"term": "assigned", "context": {}}
+{"term": "associated", "context": {}}
+{"term": "assume", "context": {}}
+{"term": "attempt", "context": {}}
+{"term": "attempts", "context": {}}
+{"term": "attend", "context": {}}
+{"term": "attention", "context": {"decoder": 0.17180462, "each": 0.06136969, "encoder": 0.17496412, "feed": 0.23604618, "feed forward": 0.28480878, "ffnn": 0.22666821, "forward": 0.18985341, "however": 0.21400958, "just": 0.16003098, "just like": 0.21580746, "later": 0.28566838, "layer": 0.17036803, "layers": 0.20993878, "like": 0.0992752, "matrices": 0.25009639, "only": 0.14731081, "passes": 0.24286848, "passes through": 0.26063204, "see": 0.16813482, "self": 0.16687481, "through": 0.16094267, "transformer": 0.06561203, "used": 0.19392881, "uses": 0.27962606, "using": 0.12656019}}
+{"term": "attention ffnn", "context": {"encoder": 0.71754648, "self": 0.69651062}}
+{"term": "attention layer", "context": {"self": 1.0}}
+{"term": "attribution", "context": {"commons": 0.26064165, "creative": 0.24478183, "creative commons": 0.26944361, "example": 0.32685565, "international": 0.26944361, "international license": 0.27895046, "license": 0.26944361, "licensed": 0.2601846, "licensed under": 0.26944361, "noncommercial": 0.26064165, "noncommercial sharealike": 0.26944361, "sharealike": 0.25244721, "under": 0.2597293, "work": 0.24016974}}
+{"term": "attribution example", "context": {}}
+{"term": "attribution noncommercial", "context": {"commons": 0.30056704, "creative": 0.2840887, "creative commons": 0.30971228, "international": 0.30971228, "international license": 0.3195899, "license": 0.30971228, "licensed": 0.30009217, "licensed under": 0.30971228, "sharealike": 0.29205303, "under": 0.29961912, "work": 0.27929674}}
+{"term": "attribution noncommercial sharealike", "context": {"commons": 0.31435046, "creative": 0.29776545, "creative commons": 0.3235549, "international": 0.3235549, "international license": 0.33349645, "license": 0.3235549, "licensed": 0.31387251, "licensed under": 0.3235549, "under": 0.3133964, "work": 0.29294247}}
+{"term": "audio", "context": {"dragging": 0.30403693, "images": 0.3148617, "input": 0.19400794, "input pasting": 0.35176852, "text": 0.26916603, "text input": 0.33512109, "text input pasting": 0.34302792, "upload": 0.35176852, "upload images": 0.34302792, "videos": 0.32126247}}
+{"term": "author", "context": {}}
+{"term": "available", "context": {"made": 0.85018008, "models": 0.38834205, "time": 0.35550566}}
+{"term": "average", "context": {}}
+{"term": "away", "context": {}}
+{"term": "back", "context": {"articles": 0.83296366, "blog": 0.5533277}}
+{"term": "background", "context": {}}
+{"term": "base", "context": {}}
+{"term": "based", "context": {}}
+{"term": "basic", "context": {}}
+{"term": "basically", "context": {}}
+{"term": "batch", "context": {"models": 0.5339111, "size": 0.84554062}}
+{"term": "batch size", "context": {}}
+{"term": "beam", "context": {"search": 1.0}}
+{"term": "beam search", "context": {}}
+{"term": "because", "context": {"model": 1.0}}
+{"term": "become", "context": {}}
+{"term": "becomes", "context": {}}
+{"term": "before", "context": {"let": 0.80507548, "model": 0.59317237}}
+{"term": "begin", "context": {}}
+{"term": "behind", "context": {}}
+{"term": "believe", "context": {}}
+{"term": "below", "context": {}}
+{"term": "benchmark", "context": {}}
+{"term": "benefit", "context": {}}
+{"term": "benefits", "context": {}}
+{"term": "bert", "context": {"like": 0.78711405, "models": 0.61680748}}
+{"term": "best", "context": {}}
+{"term": "better", "context": {"get": 0.71216095, "like": 0.70201623}}
+{"term": "between", "context": {}}
+{"term": "beyond", "context": {}}
+{"term": "big", "context": {}}
+{"term": "bit", "context": {}}
+{"term": "black", "context": {}}
+{"term": "block", "context": {}}
+{"term": "blocks", "context": {}}
+{"term": "blog", "context": {"alammar": 0.13250223, "alammar jay": 0.21252595, "articles": 0.35109792, "back": 0.40038126, "github": 0.19224914, "https": 0.19519471, "https jalammar": 0.20471599, "https jalammar github": 0.21252595, "illustrated": 0.1396987, "illustrated transformer": 0.17962297, "jalammar": 0.19748509, "jalammar github": 0.20471599, "jay": 0.04618954, "more": 0.17322084, "more articles": 0.45498433, "post": 0.1791085, "post retrieved": 0.20013428, "retrieved": 0.18071725, "transformer": 0.1222016}}
+{"term": "blog post", "context": {"alammar": 0.22225503, "alammar jay": 0.32858083, "github": 0.2883491, "https": 0.28609595, "https jalammar": 0.31820391, "https jalammar github": 0.32858083, "illustrated": 0.23181683, "illustrated transformer": 0.28486334, "jalammar": 0.30859637, "jalammar github": 0.31820391, "jay": 0.10757321, "retrieved": 0.28631729, "transformer": 0.20856881}}
+{"term": "blog post retrieved", "context": {"alammar": 0.23450027, "alammar jay": 0.34109158, "github": 0.30075938, "https": 0.2985006, "https jalammar": 0.33068874, "https jalammar github": 0.34109158, "illustrated": 0.24408594, "illustrated transformer": 0.29726492, "jalammar": 0.32105722, "jalammar github": 0.33068874, "jay": 0.11953207, "transformer": 0.22077987}}
+{"term": "blue", "context": {"red": 1.0}}
+{"term": "book", "context": {}}
+{"term": "boost", "context": {}}
+{"term": "both", "context": {}}
+{"term": "bottom", "context": {}}
+{"term": "boundaries", "context": {}}
+{"term": "box", "context": {"model": 1.0}}
+{"term": "break", "context": {}}
+{"term": "broken", "context": {"down": 0.59203472, "down into": 0.69927157, "into": 0.40064219}}
+{"term": "broken down", "context": {"into": 1.0}}
+{"term": "broken down into", "context": {}}
+{"term": "browser", "context": {}}
+{"term": "build", "context": {}}
+{"term": "building", "context": {"key": 0.62358427, "systems": 0.78175613}}
+{"term": "built", "context": {}}
+{"term": "bunch", "context": {}}
+{"term": "calculate", "context": {}}
+{"term": "calculating", "context": {}}
+{"term": "calculation", "context": {}}
+{"term": "call", "context": {}}
+{"term": "called", "context": {}}
+{"term": "calls", "context": {}}
+{"term": "came", "context": {}}
+{"term": "candidate", "context": {}}
+{"term": "capabilities", "context": {}}
+{"term": "capability", "context": {}}
+{"term": "capture", "context": {}}
+{"term": "captures", "context": {}}
+{"term": "case", "context": {"each": 0.62644458, "image": 0.77946597}}
+{"term": "cases", "context": {"use": 1.0}}
+{"term": "cell", "context": {}}
+{"term": "cells", "context": {}}
+{"term": "center", "context": {}}
+{"term": "central", "context": {}}
+{"term": "certain", "context": {}}
+{"term": "challenge", "context": {}}
+{"term": "challenges", "context": {}}
+{"term": "change", "context": {}}
+{"term": "changed", "context": {}}
+{"term": "changes", "context": {}}
+{"term": "channel", "context": {}}
+{"term": "check", "context": {"out": 1.0}}
+{"term": "check out", "context": {}}
+{"term": "chinese", "context": {"translations": 1.0}}
+{"term": "choice", "context": {}}
+{"term": "choose", "context": {}}
+{"term": "chosen", "context": {}}
+{"term": "chunk", "context": {}}
+{"term": "chunks", "context": {}}
+{"term": "class", "context": {}}
+{"term": "classification", "context": {}}
+{"term": "clear", "context": {}}
+{"term": "clearly", "context": {}}
+{"term": "clicking", "context": {"dragging": 0.34970993, "here": 0.32614047, "input": 0.23169806, "input pasting": 0.40090456, "pasting": 0.41138463, "text": 0.29608649, "text input": 0.38304932, "text input pasting": 0.39152981}}
+{"term": "clicking here", "context": {"dragging": 0.37036537, "input": 0.24948992, "input pasting": 0.42280226, "pasting": 0.43353663, "text": 0.31544075, "text input": 0.40451376, "text input pasting": 0.41320003}}
+{"term": "close", "context": {}}
+{"term": "closer", "context": {"look": 1.0}}
+{"term": "cloud", "context": {}}
+{"term": "code", "context": {"any": 0.27884091, "generate": 0.46751575, "get": 0.28761316, "here": 0.38459448, "like": 0.26641709, "line": 0.61527365, "model": 0.1533062}}
+{"term": "collaboration", "context": {}}
+{"term": "collection", "context": {}}
+{"term": "color", "context": {}}
+{"term": "column", "context": {}}
+{"term": "columns", "context": {}}
+{"term": "com", "context": {"github": 0.38870917, "https": 0.41750974, "https github": 0.82133476}}
+{"term": "combination", "context": {}}
+{"term": "come", "context": {}}
+{"term": "comes", "context": {"transformer": 0.54413056, "two": 0.83900056}}
+{"term": "command", "context": {}}
+{"term": "commands", "context": {}}
+{"term": "comment", "context": {"log": 1.0}}
+{"term": "comments", "context": {}}
+{"term": "commercial", "context": {}}
+{"term": "common", "context": {}}
+{"term": "commons", "context": {"attribution": 0.2613463, "attribution noncommercial": 0.29006708, "attribution noncommercial sharealike": 0.30141789, "creative": 0.2454436, "international": 0.27017206, "international license": 0.27970461, "license": 0.27017206, "licensed": 0.26088801, "licensed under": 0.27017206, "noncommercial": 0.2613463, "noncommercial sharealike": 0.27017206, "sharealike": 0.25312971, "under": 0.26043149, "work": 0.24081905}}
+{"term": "commons attribution", "context": {"creative": 0.2840887, "international": 0.30971228, "international license": 0.3195899, "license": 0.30971228, "licensed": 0.30009217, "licensed under": 0.30971228, "noncommercial": 0.30056704, "noncommercial sharealike": 0.30971228, "sharealike": 0.29205303, "under": 0.29961912, "work": 0.27929674}}
+{"term": "commons attribution noncommercial", "context": {"creative": 0.31634803, "international": 0.34259349, "international license": 0.35271082, "license": 0.34259349, "licensed": 0.3327399, "licensed under": 0.34259349, "sharealike": 0.32450565, "under": 0.33225536, "work": 0.31143977}}
+{"term": "community", "context": {"article": 0.67429985, "great": 0.67429985, "work": 0.30106383}}
+{"term": "community article", "context": {}}
+{"term": "companies", "context": {}}
+{"term": "compare", "context": {"each": 0.64058761, "word": 0.7678851}}
+{"term": "compared", "context": {"performance": 1.0}}
+{"term": "comparison", "context": {}}
+{"term": "compelling", "context": {}}
+{"term": "complete", "context": {}}
+{"term": "completed", "context": {}}
+{"term": "completely", "context": {}}
+{"term": "complex", "context": {"models": 1.0}}
+{"term": "complexity", "context": {}}
+{"term": "component", "context": {}}
+{"term": "components", "context": {}}
+{"term": "computation", "context": {}}
+{"term": "compute", "context": {}}
+{"term": "computer", "context": {"vision": 1.0}}
+{"term": "computer vision", "context": {}}
+{"term": "concatenate", "context": {}}
+{"term": "concept", "context": {"alammar": 0.1616883, "alammar visualizing": 0.25408426, "alammar visualizing machine": 0.28910866, "jay": 0.19579346, "jay alammar": 0.23788429, "jay alammar visualizing": 0.26798393, "learning": 0.20180773, "learning one": 0.25113379, "machine": 0.1988501, "machine learning": 0.24709341, "machine learning one": 0.28519656, "models": 0.01669419, "one": 0.15171531, "time": 0.18374115, "transformer": 0.02124867, "transformer jay": 0.21945965, "transformer jay alammar": 0.23580902, "visualizing": 0.2327606, "visualizing machine": 0.26146971, "visualizing machine learning": 0.29904154}}
+{"term": "concepts", "context": {}}
+{"term": "concludes", "context": {}}
+{"term": "conclusion", "context": {}}
+{"term": "configuration", "context": {}}
+{"term": "connected", "context": {}}
+{"term": "consider", "context": {}}
+{"term": "consistent", "context": {}}
+{"term": "constant", "context": {}}
+{"term": "containing", "context": {"prompt": 1.0}}
+{"term": "contains", "context": {"each": 0.36227369, "examples": 0.73798081, "value": 0.56933478}}
+{"term": "content", "context": {}}
+{"term": "contents", "context": {}}
+{"term": "context", "context": {}}
+{"term": "contextualized", "context": {"embeddings": 0.51423351, "word": 0.41465805, "word embeddings": 0.75074803}}
+{"term": "contextualized word", "context": {"embeddings": 1.0}}
+{"term": "contextualized word embeddings", "context": {}}
+{"term": "continue", "context": {}}
+{"term": "continuous", "context": {}}
+{"term": "contrast", "context": {}}
+{"term": "contribute", "context": {}}
+{"term": "control", "context": {}}
+{"term": "convert", "context": {}}
+{"term": "core", "context": {}}
+{"term": "correct", "context": {"output": 1.0}}
+{"term": "corrections", "context": {"any": 0.45824589, "feedback": 0.61751717, "twitter": 0.63928338}}
+{"term": "correctly", "context": {}}
+{"term": "corresponding", "context": {}}
+{"term": "corresponds", "context": {}}
+{"term": "cosine", "context": {}}
+{"term": "cost", "context": {}}
+{"term": "couldn", "context": {}}
+{"term": "course", "context": {}}
+{"term": "courses", "context": {}}
+{"term": "cpu", "context": {}}
+{"term": "create", "context": {"first": 0.52694616, "three": 0.70732569, "word": 0.47118797}}
+{"term": "created", "context": {"pytorch": 1.0}}
+{"term": "creates", "context": {}}
+{"term": "creating", "context": {}}
+{"term": "creative", "context": {"attribution": 0.23881311, "attribution noncommercial": 0.26675802, "attribution noncommercial sharealike": 0.27780219, "commons": 0.23881311, "commons attribution": 0.26675802, "commons attribution noncommercial": 0.29001095, "international": 0.24740045, "international license": 0.25667548, "license": 0.24740045, "licensed": 0.2383672, "licensed under": 0.24740045, "noncommercial": 0.23881311, "noncommercial sharealike": 0.24740045, "sharealike": 0.23081849, "under": 0.23792301, "work": 0.21884039}}
+{"term": "creative commons", "context": {"attribution": 0.26985233, "attribution noncommercial": 0.29853913, "attribution noncommercial sharealike": 0.3098765, "international": 0.27866765, "international license": 0.28818892, "license": 0.27866765, "licensed": 0.26939459, "licensed under": 0.27866765, "noncommercial": 0.26985233, "noncommercial sharealike": 0.27866765, "sharealike": 0.26164547, "under": 0.26893861, "work": 0.24934937}}
+{"term": "creative commons attribution", "context": {"international": 0.32277506, "international license": 0.33269265, "license": 0.32277506, "licensed": 0.31311601, "licensed under": 0.32277506, "noncommercial": 0.3135928, "noncommercial sharealike": 0.32277506, "sharealike": 0.30504433, "under": 0.31264104, "work": 0.29223641}}
+{"term": "cross", "context": {"entropy": 1.0}}
+{"term": "cross entropy", "context": {}}
+{"term": "cuda", "context": {}}
+{"term": "current", "context": {"relevant": 1.0}}
+{"term": "currently", "context": {}}
+{"term": "custom", "context": {}}
+{"term": "data", "context": {"all": 0.54425151, "model": 0.33938148, "text": 0.53738628, "training": 0.54756414}}
+{"term": "dataset", "context": {"datasets": 0.32948649, "enough": 0.31239404, "label": 0.40372975, "large": 0.23861632, "large enough": 0.40372975, "load": 0.30629059, "model": 0.08656795, "train": 0.31695502, "training": 0.21482394, "validation": 0.40372975}}
+{"term": "datasets", "context": {"dataset": 0.40636318, "import": 0.52834892, "load": 0.46359972, "load dataset": 0.58377365}}
+{"term": "date", "context": {}}
+{"term": "days", "context": {}}
+{"term": "dealing", "context": {}}
+{"term": "december", "context": {}}
+{"term": "decided", "context": {}}
+{"term": "decoder", "context": {"attention": 0.21486564, "encoder": 0.26489381, "input": 0.15166236, "just": 0.26029736, "just like": 0.31597411, "layers": 0.29673046, "like": 0.17023427, "only": 0.24438901, "reached": 0.45687219, "self": 0.24287296, "self attention": 0.26286316, "stack": 0.40334494, "transformer": 0.12965297}}
+{"term": "decoder stack", "context": {}}
+{"term": "decoding", "context": {"greedy": 1.0}}
+{"term": "deep", "context": {"learning": 1.0}}
+{"term": "deep learning", "context": {}}
+{"term": "deeper", "context": {}}
+{"term": "def", "context": {}}
+{"term": "default", "context": {}}
+{"term": "define", "context": {"use": 1.0}}
+{"term": "demonstrated", "context": {}}
+{"term": "demonstrates", "context": {"ability": 1.0}}
+{"term": "dense", "context": {}}
+{"term": "depending", "context": {}}
+{"term": "deploy", "context": {}}
+{"term": "deploying", "context": {}}
+{"term": "deployment", "context": {}}
+{"term": "depth", "context": {}}
+{"term": "described", "context": {}}
+{"term": "describes", "context": {}}
+{"term": "describing", "context": {}}
+{"term": "description", "context": {}}
+{"term": "designed", "context": {}}
+{"term": "desired", "context": {}}
+{"term": "detailed", "context": {}}
+{"term": "details", "context": {"more": 1.0}}
+{"term": "determine", "context": {}}
+{"term": "determines", "context": {}}
+{"term": "developed", "context": {}}
+{"term": "developers", "context": {}}
+{"term": "development", "context": {}}
+{"term": "developments", "context": {}}
+{"term": "device", "context": {}}
+{"term": "didn", "context": {}}
+{"term": "difference", "context": {}}
+{"term": "different", "context": {"each": 0.29659025, "model": 0.23484067, "models": 0.29127971, "one": 0.23396159, "same": 0.47495747, "tasks": 0.52254275, "words": 0.46761807}}
+{"term": "different tasks", "context": {}}
+{"term": "difficult", "context": {"time": 1.0}}
+{"term": "diffusion", "context": {"image": 0.4782525, "images": 0.52973149, "stable": 0.70047062}}
+{"term": "dimension", "context": {"embedding": 1.0}}
+{"term": "dimensional", "context": {}}
+{"term": "dimensionality", "context": {}}
+{"term": "directly", "context": {}}
+{"term": "discord", "context": {}}
+{"term": "discuss", "context": {}}
+{"term": "discussions", "context": {}}
+{"term": "distributed", "context": {}}
+{"term": "distribution", "context": {}}
+{"term": "dive", "context": {}}
+{"term": "documentation", "context": {}}
+{"term": "doesn", "context": {}}
+{"term": "doing", "context": {}}
+{"term": "domain", "context": {}}
+{"term": "domains", "context": {}}
+{"term": "don", "context": {"model": 1.0}}
+{"term": "done", "context": {}}
+{"term": "dot", "context": {"product": 1.0}}
+{"term": "dot product", "context": {}}
+{"term": "down", "context": {"broken": 0.76542768, "each": 0.38280864, "into": 0.51727944}}
+{"term": "down into", "context": {"broken": 1.0}}
+{"term": "dragging", "context": {"audio": 0.25679671, "clicking": 0.27539276, "clicking here": 0.28474918, "here": 0.20826391, "images": 0.22137228, "images audio": 0.27539276, "input": 0.13389154, "input pasting": 0.26713981, "pasting": 0.27539276, "text": 0.18459672, "text input": 0.25307901, "text input pasting": 0.2597573, "upload": 0.26713981, "upload images": 0.2597573, "upload images audio": 0.28474918, "videos": 0.24137369}}
+{"term": "dramatic", "context": {}}
+{"term": "due", "context": {}}
+{"term": "during", "context": {"model": 0.22088651, "process": 0.47262983, "training": 0.42962001, "training process": 0.73705959}}
+{"term": "during training", "context": {}}
+{"term": "dynamic", "context": {}}
+{"term": "each", "context": {"after": 0.18659627, "all": 0.06807607, "attention": 0.05116731, "case": 0.19275111, "compare": 0.19210892, "contains": 0.17220966, "different": 0.12869982, "down": 0.16289417, "embedding": 0.08894224, "embeddings": 0.10107075, "example": 0.07154547, "figure": 0.1447495, "first": 0.07847383, "get": 0.04475689, "image": 0.05851223, "input": 0.05552651, "into": 0.05662826, "layer": 0.09837157, "layers": 0.11655343, "list": 0.18336482, "look": 0.07607528, "matrix": 0.18762939, "need": 0.13010349, "network": 0.10315965, "neural": 0.12065459, "neural network": 0.18762939, "number": 0.14435777, "one": 0.01776454, "other": 0.09277803, "output": 0.08693696, "outputs": 0.14358292, "own": 0.18762939, "pass": 0.13326161, "position": 0.1526516, "probability": 0.12027371, "process": 0.1076959, "processes": 0.22331404, "resulting": 0.16675521, "row": 0.19514097, "same": 0.11488715, "score": 0.16675521, "see": 0.11383191, "sequence": 0.1056216, "set": 0.17312628, "single": 0.15723907, "size": 0.12439212, "specific": 0.13597034, "step": 0.11714519, "three": 0.16874318, "time": 0.00255426, "training": 0.05326059, "two": 0.10901959, "used": 0.10971746, "value": 0.10746217, "values": 0.14588102, "vector": 0.08832084, "vectors": 0.10094025, "vocabulary": 0.13713427, "word": 0.07380161}}
+{"term": "each input", "context": {}}
+{"term": "each other", "context": {}}
+{"term": "each row", "context": {}}
+{"term": "each word", "context": {"embedding": 0.53499693, "model": 0.25348751, "vector": 0.51258029, "vocabulary": 0.62191946}}
+{"term": "earlier", "context": {"feedback": 0.86218953, "post": 0.50658584}}
+{"term": "early", "context": {}}
+{"term": "easier", "context": {}}
+{"term": "easily", "context": {}}
+{"term": "easy", "context": {}}
+{"term": "edit", "context": {}}
+{"term": "editpreview", "context": {}}
+{"term": "effect", "context": {}}
+{"term": "effectively", "context": {}}
+{"term": "efficiency", "context": {}}
+{"term": "efficient", "context": {}}
+{"term": "eight", "context": {}}
+{"term": "either", "context": {}}
+{"term": "element", "context": {}}
+{"term": "elements", "context": {}}
+{"term": "else", "context": {}}
+{"term": "email", "context": {"about": 0.15521439, "about page": 0.26221762, "about upcoming": 0.22813065, "about upcoming posts": 0.24345821, "address": 0.37876175, "get": 0.15841411, "get notified": 0.20394556, "get notified about": 0.24345821, "link": 0.19404368, "notified": 0.19404368, "notified about": 0.22813065, "notified about upcoming": 0.26221762, "original": 0.21517138, "original post": 0.22813065, "page": 0.24345821, "post": 0.11039095, "posts": 0.13122624, "subscribe": 0.16312949, "translation": 0.19346188, "upcoming": 0.19404368, "upcoming posts": 0.20394556}}
+{"term": "email address", "context": {}}
+{"term": "embedding", "context": {"dimension": 0.4568724, "each": 0.13099122, "each word": 0.35176203, "embeddings": 0.30234818, "input": 0.15720524, "sequence": 0.28353883, "size": 0.30250872, "trained": 0.29308491, "vector": 0.28880165, "vectors": 0.29046811, "word": 0.2010392, "words": 0.26123751}}
+{"term": "embedding size", "context": {}}
+{"term": "embedding vector", "context": {"vectors": 1.0}}
+{"term": "embeddings", "context": {"contextualized": 0.4248425, "contextualized word": 0.51524924, "each": 0.16155701, "embedding": 0.3281509, "input": 0.2272708, "other": 0.27077025, "used": 0.33367025, "vectors": 0.31964027, "word": 0.28595296}}
+{"term": "encode", "context": {}}
+{"term": "encoded", "context": {}}
+{"term": "encoder", "context": {"architecture": 0.29711334, "attention": 0.19029325, "attention ffnn": 0.34517228, "decoder": 0.23036372, "ffnn": 0.28100294, "just": 0.2207716, "just like": 0.28143482, "like": 0.15469281, "model": 0.05063763, "only": 0.19283579, "self": 0.19337436, "self attention": 0.21075875, "self attention ffnn": 0.39172202, "stack": 0.34517228, "start": 0.27983901}}
+{"term": "encoder decoder", "context": {"just": 0.5731999, "just like": 0.68086152, "like": 0.45592704}}
+{"term": "encoder stack", "context": {}}
+{"term": "encoders", "context": {}}
+{"term": "encoding", "context": {}}
+{"term": "encodings", "context": {}}
+{"term": "end", "context": {"sentence": 0.85058302, "word": 0.52584078}}
+{"term": "english", "context": {}}
+{"term": "enough", "context": {"dataset": 0.63778412, "large": 0.61645663, "model": 0.28056324, "models": 0.3667382}}
+{"term": "enough dataset", "context": {"large": 1.0}}
+{"term": "ensures", "context": {}}
+{"term": "entire", "context": {"through": 1.0}}
+{"term": "entropy", "context": {"cross": 1.0}}
+{"term": "environment", "context": {}}
+{"term": "equal", "context": {}}
+{"term": "error", "context": {}}
+{"term": "errors", "context": {}}
+{"term": "especially", "context": {}}
+{"term": "etc", "context": {}}
+{"term": "evaluate", "context": {}}
+{"term": "evaluation", "context": {}}
+{"term": "even", "context": {"more": 0.70558153, "training": 0.70862875}}
+{"term": "even more", "context": {}}
+{"term": "event", "context": {}}
+{"term": "ever", "context": {}}
+{"term": "every", "context": {}}
+{"term": "everyone", "context": {}}
+{"term": "everything", "context": {}}
+{"term": "evolving", "context": {}}
+{"term": "exact", "context": {"model": 1.0}}
+{"term": "examine", "context": {}}
+{"term": "example", "context": {"above": 0.35999273, "all": 0.16951712, "attribution": 0.21087955, "each": 0.10649259, "first": 0.20471692, "let": 0.14721079, "like": 0.14264771, "look": 0.19394888, "model": 0.07107683, "more": 0.16215184, "say": 0.31710992, "see": 0.23840823, "simple": 0.41310792, "size": 0.26429732, "step": 0.21906387, "train": 0.30198646, "training": 0.17536732, "use": 0.18597095, "using": 0.17474704}}
+{"term": "examples", "context": {"contains": 0.79841772, "look": 0.60210393}}
+{"term": "except", "context": {}}
+{"term": "excited", "context": {}}
+{"term": "executed", "context": {}}
+{"term": "existing", "context": {}}
+{"term": "expect", "context": {"model": 1.0}}
+{"term": "expected", "context": {}}
+{"term": "expensive", "context": {}}
+{"term": "experience", "context": {}}
+{"term": "experiment", "context": {}}
+{"term": "experiments", "context": {}}
+{"term": "explains", "context": {}}
+{"term": "explore", "context": {}}
+{"term": "exploring", "context": {}}
+{"term": "extending", "context": {}}
+{"term": "extremely", "context": {}}
+{"term": "face", "context": {"hub": 0.65366716, "hugging": 0.70122723, "models": 0.28460432}}
+{"term": "face hub", "context": {"hugging": 1.0}}
+{"term": "fact", "context": {}}
+{"term": "factor", "context": {}}
+{"term": "fail", "context": {}}
+{"term": "failed", "context": {}}
+{"term": "fails", "context": {}}
+{"term": "familiar", "context": {}}
+{"term": "far", "context": {}}
+{"term": "fast", "context": {"models": 1.0}}
+{"term": "faster", "context": {}}
+{"term": "feature", "context": {}}
+{"term": "features", "context": {}}
+{"term": "fed", "context": {}}
+{"term": "feed", "context": {"attention": 0.41683678, "forward": 0.55705431, "network": 0.54683804, "through": 0.46573141}}
+{"term": "feed forward", "context": {"attention": 0.63425404, "network": 0.77312471}}
+{"term": "feedback", "context": {"any": 0.29038276, "any corrections": 0.47388037, "corrections": 0.46534679, "earlier": 0.50713651, "post": 0.18765586, "twitter": 0.42680846}}
+{"term": "feel", "context": {"free": 1.0}}
+{"term": "feel free", "context": {}}
+{"term": "few", "context": {"last": 0.71328212, "over": 0.70087704}}
+{"term": "ffnn", "context": {"attention": 0.40068948, "encoder": 0.45672394, "layer": 0.46635283, "self": 0.44027685, "self attention": 0.46853231}}
+{"term": "field", "context": {}}
+{"term": "figure", "context": {"each": 0.28388716, "following": 0.57139916, "shows": 0.61269756, "two": 0.46638265}}
+{"term": "figure shows", "context": {}}
+{"term": "file", "context": {}}
+{"term": "fill", "context": {}}
+{"term": "final", "context": {"image": 0.72411798, "output": 0.68967612}}
+{"term": "final image", "context": {}}
+{"term": "finally", "context": {}}
+{"term": "find", "context": {}}
+{"term": "finding", "context": {}}
+{"term": "fine", "context": {"model": 0.20664686, "models": 0.24167698, "tuned": 0.67040634, "tuning": 0.67040634}}
+{"term": "fine tuned", "context": {}}
+{"term": "fine tuning", "context": {"model": 0.52404472, "use": 0.85169075}}
+{"term": "finetuning", "context": {}}
+{"term": "first", "context": {"create": 0.41583749, "each": 0.13684042, "example": 0.23983141, "input": 0.19216075, "let": 0.21387559, "look": 0.30319522, "model": 0.06715722, "need": 0.3163282, "output": 0.2251331, "prompt": 0.30944679, "sequence": 0.3010908, "step": 0.2932954, "time": 0.11888257, "training": 0.19759388, "use": 0.20930004, "using": 0.22707331}}
+{"term": "first look", "context": {"let": 1.0}}
+{"term": "first step", "context": {}}
+{"term": "five", "context": {}}
+{"term": "fixed", "context": {}}
+{"term": "floating", "context": {}}
+{"term": "floats", "context": {}}
+{"term": "flow", "context": {}}
+{"term": "flows", "context": {}}
+{"term": "focus", "context": {}}
+{"term": "focused", "context": {}}
+{"term": "focusing", "context": {}}
+{"term": "follow", "context": {}}
+{"term": "followed", "context": {}}
+{"term": "following", "context": {"figure": 0.59085497, "let": 0.31113943, "model": 0.2008803, "shows": 0.60337946, "using": 0.38686301}}
+{"term": "following figure", "context": {}}
+{"term": "force", "context": {}}
+{"term": "form", "context": {}}
+{"term": "format", "context": {}}
+{"term": "formula", "context": {}}
+{"term": "forward", "context": {"attention": 0.28760076, "feed": 0.47785938, "layer": 0.32681679, "model": 0.12789041, "network": 0.38206605, "one": 0.17222234, "pass": 0.45470769, "through": 0.32954417, "training": 0.27345492}}
+{"term": "forward pass", "context": {}}
+{"term": "found", "context": {"useful": 1.0}}
+{"term": "four", "context": {}}
+{"term": "fp16", "context": {}}
+{"term": "framework", "context": {}}
+{"term": "frameworks", "context": {}}
+{"term": "free", "context": {"feel": 1.0}}
+{"term": "full", "context": {}}
+{"term": "fully", "context": {}}
+{"term": "function", "context": {"model": 1.0}}
+{"term": "functional", "context": {}}
+{"term": "functions", "context": {}}
+{"term": "further", "context": {}}
+{"term": "future", "context": {"more": 1.0}}
+{"term": "gain", "context": {}}
+{"term": "game", "context": {}}
+{"term": "gather", "context": {}}
+{"term": "gave", "context": {}}
+{"term": "general", "context": {}}
+{"term": "generate", "context": {"code": 0.67814241, "model": 0.2990852, "models": 0.37961297, "using": 0.55368304}}
+{"term": "generated", "context": {"image": 0.36339007, "left": 0.60470975, "right": 0.60470975, "using": 0.36959422}}
+{"term": "generates", "context": {"model": 1.0}}
+{"term": "generating", "context": {"images": 1.0}}
+{"term": "generation", "context": {"image": 0.3808562, "language": 0.32996355, "model": 0.17948434, "models": 0.26203184, "quality": 0.61072579, "text": 0.3717584, "use": 0.36606968}}
+{"term": "generative", "context": {}}
+{"term": "get", "context": {"about": 0.18379572, "about upcoming": 0.2753131, "about upcoming posts": 0.29103204, "better": 0.37003047, "code": 0.26782111, "each": 0.074953, "email": 0.16245912, "just": 0.2021091, "more": 0.13131841, "notified": 0.24035574, "notified about": 0.2753131, "notified about upcoming": 0.31027046, "only": 0.20415966, "posts": 0.1759343, "see": 0.2010867, "subscribe": 0.20865218, "upcoming": 0.24035574, "upcoming posts": 0.25051046}}
+{"term": "get notified", "context": {"about": 0.29753342, "about upcoming": 0.4156709, "about upcoming posts": 0.43596208, "email": 0.26999055, "posts": 0.28738532, "subscribe": 0.32962, "upcoming": 0.37054532, "upcoming posts": 0.38365379}}
+{"term": "get notified about", "context": {"email": 0.37619156, "posts": 0.39649497, "subscribe": 0.44579186, "upcoming": 0.49356045, "upcoming posts": 0.50886084}}
+{"term": "gets", "context": {}}
+{"term": "getting", "context": {}}
+{"term": "github", "context": {"blog": 0.20495696, "blog post": 0.23136462, "blog post retrieved": 0.24072122, "com": 0.36182883, "https": 0.21882689, "https jalammar": 0.21973585, "illustrated": 0.15042087, "illustrated transformer": 0.19298416, "illustrated transformer blog": 0.22278062, "jalammar": 0.21202699, "post": 0.15448014, "post retrieved": 0.21485129, "retrieved": 0.19415078, "transformer": 0.1317672, "transformer blog": 0.22278062, "transformer blog post": 0.23136462, "update": 0.48654713}}
+{"term": "github com", "context": {"https": 1.0}}
+{"term": "give", "context": {}}
+{"term": "given", "context": {}}
+{"term": "gives", "context": {}}
+{"term": "giving", "context": {}}
+{"term": "glance", "context": {}}
+{"term": "goes", "context": {}}
+{"term": "going", "context": {}}
+{"term": "good", "context": {}}
+{"term": "google", "context": {"models": 0.6046556, "use": 0.79648704}}
+{"term": "gpt", "context": {"model": 0.61803557, "models": 0.78615014}}
+{"term": "gpu", "context": {"model": 1.0}}
+{"term": "gpus", "context": {}}
+{"term": "gradients", "context": {}}
+{"term": "graphic", "context": {}}
+{"term": "great", "context": {"community": 1.0}}
+{"term": "greedy", "context": {"decoding": 1.0}}
+{"term": "greedy decoding", "context": {}}
+{"term": "green", "context": {"red": 1.0}}
+{"term": "ground", "context": {}}
+{"term": "group", "context": {}}
+{"term": "guide", "context": {"model": 1.0}}
+{"term": "half", "context": {}}
+{"term": "hand", "context": {}}
+{"term": "handle", "context": {}}
+{"term": "handles", "context": {}}
+{"term": "handling", "context": {}}
+{"term": "happens", "context": {}}
+{"term": "hardware", "context": {}}
+{"term": "having", "context": {"other": 1.0}}
+{"term": "head", "context": {}}
+{"term": "help", "context": {"input": 0.36354864, "input sequence": 0.76436298, "sequence": 0.53252382}}
+{"term": "helped", "context": {}}
+{"term": "helps", "context": {}}
+{"term": "here", "context": {"clicking": 0.25174497, "code": 0.28529337, "dragging": 0.2041388, "images": 0.19879448, "input": 0.12556854, "input pasting": 0.24365549, "like": 0.1627422, "other": 0.18666759, "paste": 0.28402537, "pasting": 0.25174497, "see": 0.23798335, "stable": 0.32837975, "tap": 0.27150331, "text": 0.17705343, "text input": 0.22987319, "text input pasting": 0.23641921, "upload": 0.24365549, "upload images": 0.23641921}}
+{"term": "hidden", "context": {"state": 1.0}}
+{"term": "hidden state", "context": {}}
+{"term": "high", "context": {"level": 0.73407946, "models": 0.27883247, "quality": 0.61917671}}
+{"term": "high level", "context": {}}
+{"term": "high quality", "context": {}}
+{"term": "higher", "context": {}}
+{"term": "highest", "context": {"model": 0.28097008, "probability": 0.62567692, "score": 0.72772537}}
+{"term": "highest probability", "context": {}}
+{"term": "highlights", "context": {}}
+{"term": "him", "context": {}}
+{"term": "history", "context": {}}
+{"term": "hold", "context": {}}
+{"term": "hope", "context": {}}
+{"term": "however", "context": {"all": 0.41969744, "attention": 0.40378904, "just": 0.4755512, "model": 0.22342981, "tasks": 0.56292177, "transformer": 0.26049516}}
+{"term": "https", "context": {"blog": 0.18648595, "blog post": 0.20571684, "blog post retrieved": 0.21410174, "com": 0.34827699, "github": 0.1961013, "github com": 0.43439816, "huggingface": 0.43439816, "illustrated": 0.13317925, "illustrated transformer": 0.17132226, "illustrated transformer blog": 0.1980243, "jalammar": 0.18838746, "jalammar github": 0.19529574, "post": 0.13681696, "post retrieved": 0.19091845, "retrieved": 0.17236772, "transformer": 0.1164628, "transformer blog": 0.1980243, "transformer blog post": 0.20571684}}
+{"term": "https github", "context": {"com": 1.0}}
+{"term": "https github com", "context": {}}
+{"term": "https huggingface", "context": {}}
+{"term": "https jalammar", "context": {"blog": 0.26940933, "blog post": 0.31517115, "blog post retrieved": 0.32672112, "github": 0.27124611, "illustrated": 0.21525264, "illustrated transformer": 0.26779358, "illustrated transformer blog": 0.30457489, "post": 0.22026349, "post retrieved": 0.29478678, "retrieved": 0.26923367, "transformer": 0.1922262, "transformer blog": 0.30457489, "transformer blog post": 0.31517115}}
+{"term": "https jalammar github", "context": {"blog": 0.28032877, "blog post": 0.32619554, "blog post retrieved": 0.33777199, "illustrated": 0.22604788, "illustrated transformer": 0.27870931, "illustrated transformer blog": 0.31557498, "post": 0.23107022, "post retrieved": 0.30576442, "retrieved": 0.28015271, "transformer": 0.20296864, "transformer blog": 0.31557498, "transformer blog post": 0.32619554}}
+{"term": "hub", "context": {"face": 0.55436602, "hugging": 0.55436602, "hugging face": 0.620771}}
+{"term": "huge", "context": {}}
+{"term": "hugging", "context": {"face": 0.57020754, "face hub": 0.62636668, "hub": 0.53153376}}
+{"term": "hugging face", "context": {"hub": 0.89592976, "models": 0.44419575}}
+{"term": "hugging face hub", "context": {}}
+{"term": "huggingface", "context": {"https": 1.0}}
+{"term": "human", "context": {}}
+{"term": "humans", "context": {}}
+{"term": "idea", "context": {}}
+{"term": "ideas", "context": {}}
+{"term": "illustrated", "context": {"alammar": 0.12863171, "alammar jay": 0.22663866, "alammar visualizing": 0.11151217, "alammar visualizing machine": 0.14842433, "blog": 0.18474879, "blog post": 0.23073544, "blog post retrieved": 0.24234214, "github": 0.1865946, "https": 0.18435196, "https jalammar": 0.21631014, "https jalammar github": 0.22663866, "illustrated transformer blog": 0.22008712, "jalammar": 0.20674742, "jalammar github": 0.21631014, "jay": 0.11963042, "jay alammar": 0.09443905, "jay alammar visualizing": 0.12616101, "learning": 0.05641802, "learning one": 0.10840268, "learning one concept": 0.11929569, "machine": 0.05330097, "machine learning": 0.10414453, "machine learning one": 0.14430137, "one": 0.00362569, "one concept": 0.0890392, "post": 0.13536151, "post retrieved": 0.21025092, "retrieved": 0.18457227, "transformer": 0.10718648, "transformer blog": 0.22008712, "transformer blog post": 0.23073544, "transformer jay": 0.18951685, "transformer jay alammar": 0.20674742, "visualizing": 0.0890392, "visualizing machine": 0.11929569, "visualizing machine learning": 0.15889258}}
+{"term": "illustrated transformer", "context": {"alammar": 0.16254951, "alammar jay": 0.26163822, "blog": 0.22241664, "blog post": 0.26547404, "blog post retrieved": 0.27634143, "github": 0.22414487, "https": 0.22204508, "https jalammar": 0.2519676, "https jalammar github": 0.26163822, "illustrated transformer blog": 0.255504, "jalammar": 0.243014, "jalammar github": 0.2519676, "jay": 0.11245856, "post": 0.1761752, "post retrieved": 0.24629434, "retrieved": 0.22225136, "transformer blog": 0.255504, "transformer blog post": 0.26547404}}
+{"term": "illustrated transformer blog", "context": {"alammar": 0.20854714, "alammar jay": 0.31336032, "github": 0.27370094, "https": 0.27147983, "https jalammar": 0.30313102, "https jalammar github": 0.31336032, "illustrated": 0.21797291, "illustrated transformer": 0.27026477, "jalammar": 0.29366016, "jalammar github": 0.30313102, "jay": 0.09549682, "post": 0.22296, "post retrieved": 0.29713, "retrieved": 0.27169803}}
+{"term": "image", "context": {"case": 0.26718278, "diffusion": 0.25026505, "each": 0.06518441, "final": 0.27598374, "generated": 0.22519343, "generation": 0.20068342, "images": 0.16599201, "like": 0.09880626, "model": 0.03135938, "models": 0.06706732, "most": 0.18992483, "one": 0.05075276, "only": 0.15414711, "part": 0.25847225, "prompt": 0.17545617, "resolution": 0.31327332, "shows": 0.25354323, "size": 0.18446705, "stable": 0.24596374, "stable diffusion": 0.31327332, "text": 0.14394593, "tools": 0.31327332, "using": 0.1335238}}
+{"term": "image generation", "context": {}}
+{"term": "images", "context": {"audio": 0.25245869, "diffusion": 0.32149871, "dragging": 0.21015059, "generating": 0.39457526, "here": 0.19253077, "image": 0.19251638, "paste": 0.28752005, "paste here": 0.30236292, "tap": 0.27539254, "text": 0.22122384, "text input": 0.23507412, "text input pasting": 0.24141388, "upload": 0.24842217, "using": 0.18610303, "videos": 0.22396216}}
+{"term": "images audio", "context": {"dragging": 0.34614908, "input": 0.22933884, "input pasting": 0.39682243, "text": 0.29307165, "text input": 0.379149, "text input pasting": 0.38754314, "upload": 0.39682243, "videos": 0.36443625}}
+{"term": "impact", "context": {}}
+{"term": "implementation", "context": {"transformer": 1.0}}
+{"term": "import", "context": {"datasets": 0.70824754, "load": 0.70596418}}
+{"term": "import load", "context": {}}
+{"term": "important", "context": {}}
+{"term": "improve", "context": {"learning": 0.29635449, "learning models": 0.66122077, "machine": 0.29367395, "model": 0.19529446, "models": 0.26438306, "performance": 0.5297909}}
+{"term": "improvement", "context": {}}
+{"term": "improving", "context": {}}
+{"term": "include", "context": {}}
+{"term": "including", "context": {}}
+{"term": "incorporate", "context": {}}
+{"term": "increase", "context": {}}
+{"term": "incredible", "context": {}}
+{"term": "indicate", "context": {}}
+{"term": "indicates", "context": {}}
+{"term": "indicating", "context": {}}
+{"term": "indication", "context": {}}
+{"term": "inference", "context": {"model": 0.63538016, "models": 0.77219949}}
+{"term": "information", "context": {"model": 0.40953546, "relevant": 0.9122942}}
+{"term": "infrastructure", "context": {}}
+{"term": "initial", "context": {}}
+{"term": "initialize", "context": {}}
+{"term": "input", "context": {"adds": 0.27207393, "allows": 0.23260473, "audio": 0.13585586, "clicking": 0.15127345, "clicking here": 0.15903065, "decoder": 0.11409072, "dragging": 0.11100662, "each": 0.06265653, "embedding": 0.12044779, "embeddings": 0.16043874, "first": 0.12434865, "help": 0.20825252, "here": 0.10620991, "images audio": 0.15127345, "into": 0.08668693, "language": 0.06220594, "list": 0.23625097, "look": 0.10918701, "model": 0.01889953, "models": 0.02539303, "one": 0.00777181, "order": 0.22699493, "output": 0.12386973, "pasting": 0.15127345, "processing": 0.15200418, "prompt": 0.12912577, "relevant": 0.1914084, "score": 0.20825252, "self": 0.10049764, "self attention": 0.11553562, "sequence": 0.1665727, "start": 0.18588354, "takes": 0.23711386, "text": 0.1189518, "through": 0.10387162, "token": 0.2383203, "transformer": 0.03367465, "upload images audio": 0.15903065, "used": 0.15608862, "using": 0.08050924, "vector": 0.10915503, "vectors": 0.14457799, "videos": 0.12306896, "word": 0.09560578, "words": 0.12218203}}
+{"term": "input embedding", "context": {}}
+{"term": "input pasting", "context": {"audio": 0.34035392, "clicking": 0.36165646, "clicking here": 0.37237462, "dragging": 0.30601964, "here": 0.2847576, "images audio": 0.36165646, "text": 0.25764587, "upload images audio": 0.37237462, "videos": 0.32268622}}
+{"term": "input sequence", "context": {"help": 1.0}}
+{"term": "inputs", "context": {"like": 1.0}}
+{"term": "inside", "context": {}}
+{"term": "insights", "context": {}}
+{"term": "install", "context": {"pip": 0.75701781, "transformers": 0.65339424}}
+{"term": "instance", "context": {}}
+{"term": "instead", "context": {}}
+{"term": "instruct", "context": {"model": 1.0}}
+{"term": "instructions", "context": {}}
+{"term": "int", "context": {}}
+{"term": "integration", "context": {}}
+{"term": "interactive", "context": {}}
+{"term": "interesting", "context": {}}
+{"term": "interface", "context": {"user": 1.0}}
+{"term": "international", "context": {"attribution": 0.26227304, "attribution noncommercial": 0.29015412, "attribution noncommercial sharealike": 0.30117306, "commons": 0.26227304, "commons attribution": 0.29015412, "commons attribution noncommercial": 0.31335393, "creative": 0.24683529, "creative commons": 0.27084077, "creative commons attribution": 0.30117306, "license": 0.27084077, "noncommercial": 0.26227304, "noncommercial sharealike": 0.27084077, "sharealike": 0.25429668}}
+{"term": "international license", "context": {"attribution": 0.27300197, "attribution noncommercial": 0.30103451, "attribution noncommercial sharealike": 0.31211331, "commons": 0.27300197, "commons attribution": 0.30103451, "commons attribution noncommercial": 0.32436036, "creative": 0.25748035, "creative commons": 0.28161624, "creative commons attribution": 0.31211331, "noncommercial": 0.27300197, "noncommercial sharealike": 0.28161624, "sharealike": 0.26498228}}
+{"term": "interpret", "context": {}}
+{"term": "into", "context": {"add": 0.25987639, "all": 0.14108512, "broken": 0.26605549, "broken down": 0.32700696, "down": 0.26569524, "each": 0.06835463, "input": 0.09273046, "let": 0.07524891, "model": 0.05358639, "models": 0.0556321, "need": 0.1868309, "network": 0.19187276, "output": 0.13236362, "part": 0.29683615, "processing": 0.21825314, "prompt": 0.19783716, "relevant": 0.23723213, "single": 0.24376387, "text": 0.13627121, "training": 0.12173946, "transformed": 0.32700696, "two": 0.1708072, "vector": 0.16263122, "vectors": 0.18919378, "words": 0.16666508}}
+{"term": "into two", "context": {}}
+{"term": "intro", "context": {"visual": 1.0}}
+{"term": "introduce", "context": {}}
+{"term": "introducing", "context": {}}
+{"term": "introduction", "context": {}}
+{"term": "intuition", "context": {}}
+{"term": "involved", "context": {}}
+{"term": "involving", "context": {}}
+{"term": "issues", "context": {}}
+{"term": "itself", "context": {"word": 1.0}}
+{"term": "jalammar", "context": {"blog": 0.25981015, "blog post": 0.30555732, "blog post retrieved": 0.31710358, "github": 0.26164634, "https": 0.25941538, "illustrated": 0.2056708, "illustrated transformer": 0.25819491, "illustrated transformer blog": 0.29496445, "post": 0.21068004, "post retrieved": 0.28517947, "retrieved": 0.25963454, "transformer": 0.18265173, "transformer blog": 0.29496445, "transformer blog post": 0.30555732}}
+{"term": "jalammar github", "context": {"blog": 0.26957189, "blog post": 0.31536132, "blog post retrieved": 0.32691826, "https": 0.26917675, "illustrated": 0.21538252, "illustrated transformer": 0.26795516, "illustrated transformer blog": 0.30475867, "post": 0.22039639, "post retrieved": 0.29496465, "retrieved": 0.26939612, "transformer": 0.19234219, "transformer blog": 0.30475867, "transformer blog post": 0.31536132}}
+{"term": "january", "context": {"written": 1.0}}
+{"term": "jay", "context": {"alammar": 0.15900064, "alammar visualizing": 0.25885263, "alammar visualizing machine": 0.29670338, "blog": 0.06263799, "blog post": 0.10979396, "blog post retrieved": 0.1216958, "concept": 0.21159332, "illustrated": 0.12267233, "illustrated transformer": 0.12316331, "illustrated transformer blog": 0.09887489, "learning": 0.20235757, "learning one": 0.25566407, "learning one concept": 0.26683407, "machine": 0.19916127, "machine learning": 0.25129765, "machine learning one": 0.29247559, "one": 0.14822286, "one concept": 0.23580823, "post": 0.01199491, "post retrieved": 0.08878858, "retrieved": 0.06245698, "transformer": 0.07481982, "transformer blog": 0.09887489, "transformer blog post": 0.10979396, "visualizing": 0.23580823, "visualizing machine": 0.26683407, "visualizing machine learning": 0.30743781}}
+{"term": "jay alammar", "context": {"concept": 0.24969014, "illustrated": 0.09405642, "learning": 0.24071991, "learning one": 0.29249394, "learning one concept": 0.30334282, "machine": 0.23761549, "machine learning": 0.28825305, "machine learning one": 0.32824719, "one": 0.18814147, "one concept": 0.27320892, "time": 0.2217567, "transformer": 0.05119996, "visualizing": 0.27320892, "visualizing machine": 0.30334282, "visualizing machine learning": 0.34277928}}
+{"term": "jay alammar visualizing", "context": {"concept": 0.29604415, "illustrated": 0.13224343, "learning": 0.28660319, "learning one": 0.34109411, "learning one concept": 0.35251229, "machine": 0.28333586, "machine learning": 0.33663067, "machine learning one": 0.37872354, "one": 0.23126566, "one concept": 0.32079709, "time": 0.26664487, "transformer": 0.08713804}}
+{"term": "job", "context": {}}
+{"term": "journey", "context": {}}
+{"term": "json", "context": {}}
+{"term": "june", "context": {}}
+{"term": "jupyter", "context": {}}
+{"term": "just", "context": {"attention": 0.20100895, "decoder": 0.2614261, "encoder": 0.25496474, "encoder decoder": 0.37299891, "get": 0.18181485, "however": 0.31658279, "like": 0.21352577, "model": 0.0664385, "process": 0.23647397, "self": 0.22913772, "self attention": 0.2492146, "trained": 0.2906652, "use": 0.197123, "yet": 0.45820549}}
+{"term": "just like", "context": {"attention": 0.33176173, "decoder": 0.38839999, "encoder": 0.39779861, "encoder decoder": 0.5422615, "self": 0.36618873, "self attention": 0.39076098}}
+{"term": "just yet", "context": {}}
+{"term": "keep", "context": {}}
+{"term": "keeping", "context": {}}
+{"term": "keeps", "context": {}}
+{"term": "kept", "context": {}}
+{"term": "key", "context": {"building": 0.62943401, "models": 0.26790917, "one": 0.2344545, "used": 0.47688201, "value": 0.49965202}}
+{"term": "key value", "context": {}}
+{"term": "keys", "context": {"values": 1.0}}
+{"term": "kind", "context": {}}
+{"term": "know", "context": {"about": 0.15828618, "any": 0.34171307, "let": 0.29588294, "link": 0.34438547, "posts": 0.2766336, "posts let": 0.3721311, "translate": 0.38914965, "translate any": 0.40927833, "translation": 0.34362144}}
+{"term": "know about", "context": {}}
+{"term": "knowledge", "context": {"requires": 1.0}}
+{"term": "known", "context": {}}
+{"term": "knows", "context": {"model": 0.47459633, "words": 0.88020357}}
+{"term": "label", "context": {"dataset": 1.0}}
+{"term": "labeled", "context": {}}
+{"term": "labels", "context": {}}
+{"term": "language", "context": {"architecture": 0.24236825, "generation": 0.2048551, "input": 0.07235913, "large": 0.20124188, "learning": 0.08785207, "like": 0.10586546, "llms": 0.21835624, "machine": 0.08621973, "machine learning": 0.10468379, "methods": 0.2614126, "model": 0.04211384, "modeling": 0.33943366, "models": 0.11780214, "models llms": 0.26519538, "more": 0.1165403, "natural": 0.29693965, "neural": 0.21700471, "one": 0.06140885, "output": 0.11545656, "post": 0.04511753, "pre": 0.18847764, "processing": 0.2073146, "sentence": 0.28598195, "tasks": 0.20410841, "training": 0.10517879, "transformer": 0.05309977, "understanding": 0.33943366}}
+{"term": "language model", "context": {"model": 1.0}}
+{"term": "language modeling", "context": {}}
+{"term": "language models", "context": {"large": 0.56214975, "llms": 0.60552343, "machine": 0.31934612, "machine learning": 0.36686538, "models": 0.28417755}}
+{"term": "language models llms", "context": {"large": 1.0}}
+{"term": "language processing", "context": {"natural": 1.0}}
+{"term": "language understanding", "context": {}}
+{"term": "large", "context": {"dataset": 0.2722387, "enough": 0.3444937, "enough dataset": 0.43691346, "language": 0.22028556, "language models": 0.34478865, "language models llms": 0.43691346, "llms": 0.30437839, "model": 0.08670952, "models": 0.17710694, "models llms": 0.35564995}}
+{"term": "large enough", "context": {"dataset": 1.0}}
+{"term": "large enough dataset", "context": {}}
+{"term": "large language", "context": {"llms": 0.61397534, "models": 0.37569756, "models llms": 0.69417982}}
+{"term": "large language models", "context": {"llms": 0.87793271, "models": 0.47878404}}
+{"term": "larger", "context": {}}
+{"term": "last", "context": {"few": 0.57265419, "over": 0.5318795, "years": 0.62383601}}
+{"term": "last few", "context": {}}
+{"term": "latent", "context": {"models": 1.0}}
+{"term": "later", "context": {"attention": 0.79027563, "post": 0.61275153}}
+{"term": "latest", "context": {"models": 1.0}}
+{"term": "launch", "context": {}}
+{"term": "layer", "context": {"attention": 0.18779777, "each": 0.13005686, "ffnn": 0.29080351, "forward": 0.23781271, "layers": 0.24789602, "model": 0.0592081, "network": 0.24416249, "neural": 0.25488292, "neural network": 0.34343017, "output": 0.17741798, "outputs": 0.27435158, "probabilities": 0.39060878, "self": 0.1895815, "self attention": 0.20720075, "through": 0.20594422, "tokens": 0.3443911}}
+{"term": "layers", "context": {"attention": 0.38434351, "decoder": 0.43436705, "each": 0.25592532, "layer": 0.41171253, "model": 0.16817944, "one": 0.20687005, "self": 0.40791617, "self attention": 0.4371787}}
+{"term": "lead", "context": {}}
+{"term": "leading", "context": {}}
+{"term": "leads", "context": {}}
+{"term": "learn", "context": {"about": 0.56539674, "all": 0.68331567, "one": 0.46195911}}
+{"term": "learned", "context": {}}
+{"term": "learning", "context": {"about": 0.06140087, "alammar": 0.13806842, "alammar visualizing": 0.22136985, "alammar visualizing machine": 0.25294681, "concept": 0.18194382, "deep": 0.4962105, "illustrated": 0.04826347, "improve": 0.29480437, "jay": 0.16881662, "jay alammar": 0.20676445, "jay alammar visualizing": 0.23390138, "language": 0.14351115, "machine": 0.20984709, "models": 0.12994832, "more": 0.11405896, "one": 0.14055981, "one concept": 0.20214508, "time": 0.16426014, "training": 0.11040321, "transformer": 0.04131074, "transformer jay": 0.19015334, "transformer jay alammar": 0.20489344, "visualizing": 0.20214508, "visualizing machine": 0.22802836, "work": 0.05127886}}
+{"term": "learning models", "context": {"improve": 0.83573282, "machine": 0.54913629}}
+{"term": "learning one", "context": {"alammar": 0.20648698, "alammar visualizing": 0.30071688, "alammar visualizing machine": 0.33643647, "concept": 0.25611847, "illustrated": 0.10490036, "jay": 0.24126909, "jay alammar": 0.28419537, "jay alammar visualizing": 0.31489244, "machine": 0.24438639, "time": 0.22897755, "transformer": 0.06325981, "transformer jay": 0.26540502, "transformer jay alammar": 0.2820789, "visualizing": 0.27896998, "visualizing machine": 0.30824893}}
+{"term": "learning one concept", "context": {"alammar": 0.21606784, "alammar visualizing": 0.30988082, "alammar visualizing machine": 0.34544237, "illustrated": 0.11493067, "jay": 0.25069605, "jay alammar": 0.29343241, "jay alammar visualizing": 0.32399366, "machine": 0.25379956, "time": 0.23845889, "transformer": 0.07347436, "transformer jay": 0.27472519, "transformer jay alammar": 0.2913253, "visualizing": 0.28823014, "visualizing machine": 0.31737954}}
+{"term": "learns", "context": {"model": 1.0}}
+{"term": "least", "context": {}}
+{"term": "lecture", "context": {}}
+{"term": "left", "context": {"generated": 0.67943724, "right": 0.73373363}}
+{"term": "length", "context": {"sequence": 1.0}}
+{"term": "lengths", "context": {}}
+{"term": "less", "context": {}}
+{"term": "let", "context": {"all": 0.09127169, "any": 0.15105365, "before": 0.24586532, "example": 0.11995611, "first": 0.14876186, "first look": 0.28976395, "following": 0.18608228, "into": 0.07561108, "know": 0.1673473, "link": 0.15256512, "look": 0.15535572, "looking": 0.25298922, "model": 0.0176356, "note": 0.18060652, "now": 0.20668485, "one": 0.00567479, "other": 0.10425659, "posts": 0.1142456, "quite": 0.24020456, "see": 0.16829996, "start": 0.2334015, "take": 0.25579237, "translate": 0.17788312, "translate any": 0.18926763, "translation": 0.152133, "try": 0.20997486, "visualize": 0.28976395, "works": 0.28976395}}
+{"term": "level", "context": {"high": 1.0}}
+{"term": "libraries", "context": {}}
+{"term": "library", "context": {}}
+{"term": "license", "context": {"attribution": 0.26227304, "attribution noncommercial": 0.29015412, "attribution noncommercial sharealike": 0.30117306, "commons": 0.26227304, "commons attribution": 0.29015412, "commons attribution noncommercial": 0.31335393, "creative": 0.24683529, "creative commons": 0.27084077, "creative commons attribution": 0.30117306, "international": 0.27084077, "noncommercial": 0.26227304, "noncommercial sharealike": 0.27084077, "sharealike": 0.25429668}}
+{"term": "licensed", "context": {"attribution": 0.25467584, "attribution noncommercial": 0.28271273, "attribution noncommercial sharealike": 0.29379326, "commons": 0.25467584, "commons attribution": 0.28271273, "commons attribution noncommercial": 0.30604221, "creative": 0.23915181, "creative commons": 0.26329145, "creative commons attribution": 0.29379326, "noncommercial": 0.25467584, "noncommercial sharealike": 0.26329145, "sharealike": 0.2466549, "under": 0.25989457, "work": 0.23463737}}
+{"term": "licensed under", "context": {"attribution": 0.26421196, "attribution noncommercial": 0.29229916, "attribution noncommercial sharealike": 0.30339956, "commons": 0.26421196, "commons attribution": 0.29229916, "commons attribution noncommercial": 0.31567048, "creative": 0.24866009, "creative commons": 0.27284303, "creative commons attribution": 0.30339956, "noncommercial": 0.26421196, "noncommercial sharealike": 0.27284303, "sharealike": 0.25617664, "work": 0.24413755}}
+{"term": "like", "context": {"add": 0.20827648, "attention": 0.08841002, "bert": 0.23839325, "better": 0.23264803, "code": 0.1582308, "decoder": 0.12122036, "encoder": 0.12666495, "encoder decoder": 0.21035179, "example": 0.10236455, "here": 0.13029882, "image": 0.09473477, "inputs": 0.27076369, "just": 0.15139088, "language": 0.08614874, "look": 0.14242379, "looks": 0.27076369, "methods": 0.21729926, "model": 0.03355891, "models": 0.0630542, "more": 0.11773387, "openai": 0.27076369, "process": 0.11511868, "prompt": 0.13862554, "recent": 0.27076369, "results": 0.27076369, "search": 0.23634618, "self": 0.10835346, "self attention": 0.12258807, "something": 0.27076369, "text": 0.10324849, "transformer": 0.043193, "use": 0.09911029, "word": 0.08522057}}
+{"term": "like bert", "context": {}}
+{"term": "limited", "context": {}}
+{"term": "limits", "context": {}}
+{"term": "line", "context": {"code": 1.0}}
+{"term": "linear", "context": {}}
+{"term": "lines", "context": {}}
+{"term": "link", "context": {"email": 0.26620536, "know": 0.3597658, "let": 0.28179387, "original": 0.3839939, "original post": 0.4017725, "post": 0.24024733, "posts": 0.28423146, "posts let": 0.3839939, "translation": 0.35421099}}
+{"term": "list", "context": {"each": 0.65884833, "input": 0.7522758}}
+{"term": "little", "context": {}}
+{"term": "llm", "context": {}}
+{"term": "llms", "context": {"language": 0.29204443, "language models": 0.45378227, "large": 0.37190279, "large language": 0.47956172, "large language models": 0.54115458, "models": 0.21829407}}
+{"term": "load", "context": {"dataset": 0.45998826, "datasets": 0.56452024, "import": 0.64129044, "model": 0.24181456}}
+{"term": "load dataset", "context": {"datasets": 1.0}}
+{"term": "loading", "context": {}}
+{"term": "log", "context": {"comment": 1.0}}
+{"term": "long", "context": {"term": 1.0}}
+{"term": "long term", "context": {}}
+{"term": "look", "context": {"closer": 0.47661417, "each": 0.12076757, "example": 0.20685059, "examples": 0.4199657, "first": 0.27601935, "input": 0.15360728, "let": 0.20333589, "like": 0.21167386, "model": 0.10079969, "more": 0.20704113, "take": 0.40564007, "using": 0.25489846, "words": 0.26574215}}
+{"term": "look like", "context": {}}
+{"term": "looked", "context": {}}
+{"term": "looking", "context": {"let": 0.82503685, "model": 0.56507893}}
+{"term": "looks", "context": {"like": 1.0}}
+{"term": "looks like", "context": {}}
+{"term": "loop", "context": {}}
+{"term": "loss", "context": {}}
+{"term": "lot", "context": {"text": 1.0}}
+{"term": "low", "context": {}}
+{"term": "lower", "context": {}}
+{"term": "machine", "context": {"alammar": 0.10693427, "alammar visualizing": 0.17272195, "application": 0.38977859, "applications": 0.38977859, "concept": 0.14158506, "illustrated": 0.0360104, "improve": 0.23071719, "jay": 0.13121779, "jay alammar": 0.16118727, "jay alammar visualizing": 0.18261878, "language": 0.11123269, "language models": 0.23084511, "learning": 0.16572768, "learning models": 0.34132939, "learning one": 0.17062116, "learning one concept": 0.17798053, "models": 0.06048181, "one": 0.10826935, "one concept": 0.1575391, "performance": 0.21020216, "tasks": 0.21944797, "time": 0.12263631, "transformer": 0.03051945, "transformer jay": 0.14806857, "transformer jay alammar": 0.15970963, "translation": 0.11211743, "visualizing": 0.1575391}}
+{"term": "machine learning", "context": {"alammar": 0.19949079, "alammar visualizing": 0.29238168, "concept": 0.24841701, "illustrated": 0.09934771, "jay": 0.23377864, "jay alammar": 0.27609494, "jay alammar visualizing": 0.30635581, "language": 0.19069256, "language models": 0.37445042, "models": 0.13390084, "one": 0.20226897, "one concept": 0.2709438, "time": 0.22166176, "transformer": 0.07485233, "transformer jay": 0.2575716, "transformer jay alammar": 0.27400855, "visualizing": 0.2709438}}
+{"term": "machine learning models", "context": {}}
+{"term": "machine learning one", "context": {"alammar": 0.24841172, "alammar visualizing": 0.34544863, "concept": 0.29952168, "illustrated": 0.14379894, "jay": 0.28422995, "jay alammar": 0.32843496, "jay alammar visualizing": 0.36004647, "time": 0.27157226, "transformer": 0.10091796, "transformer jay": 0.30908487, "transformer jay alammar": 0.32625545, "visualizing": 0.32305391}}
+{"term": "machine translation", "context": {"performance": 0.85217191, "transformer": 0.52326191}}
+{"term": "made", "context": {"available": 1.0}}
+{"term": "magic", "context": {}}
+{"term": "magical", "context": {}}
+{"term": "main", "context": {"models": 1.0}}
+{"term": "maintain", "context": {}}
+{"term": "maintaining", "context": {}}
+{"term": "major", "context": {}}
+{"term": "majority", "context": {}}
+{"term": "make", "context": {"all": 0.53587739, "more": 0.51386294, "training": 0.49755514, "work": 0.44857461}}
+{"term": "makes", "context": {}}
+{"term": "making", "context": {}}
+{"term": "man", "context": {}}
+{"term": "managed", "context": {}}
+{"term": "many", "context": {"more": 1.0}}
+{"term": "map", "context": {}}
+{"term": "march", "context": {}}
+{"term": "mark", "context": {}}
+{"term": "masking", "context": {}}
+{"term": "massive", "context": {}}
+{"term": "match", "context": {}}
+{"term": "mathematical", "context": {}}
+{"term": "matrices", "context": {"attention": 0.40738342, "resulting": 0.61440029, "two": 0.45605845, "value": 0.49855965}}
+{"term": "matrix", "context": {"each": 0.50336764, "values": 0.86407235}}
+{"term": "matter", "context": {}}
+{"term": "max", "context": {}}
+{"term": "mean", "context": {}}
+{"term": "meaning", "context": {}}
+{"term": "means", "context": {}}
+{"term": "mechanism", "context": {}}
+{"term": "memory", "context": {}}
+{"term": "mention", "context": {}}
+{"term": "mentioned", "context": {}}
+{"term": "message", "context": {}}
+{"term": "messages", "context": {}}
+{"term": "meta", "context": {}}
+{"term": "method", "context": {"model": 0.35325359, "shown": 0.93552761}}
+{"term": "methods", "context": {"language": 0.61373418, "like": 0.62692763, "models": 0.47988759}}
+{"term": "methods like", "context": {}}
+{"term": "metric", "context": {}}
+{"term": "metrics", "context": {}}
+{"term": "minimum", "context": {}}
+{"term": "missing", "context": {}}
+{"term": "model", "context": {"about": 0.00074853, "after": 0.11840244, "against": 0.14579539, "all": 0.03604168, "allows": 0.11703603, "another": 0.10506239, "any": 0.00948451, "architecture": 0.08621369, "because": 0.14579539, "before": 0.11800038, "box": 0.14579539, "code": 0.06734857, "data": 0.09858014, "dataset": 0.05430922, "different": 0.08051118, "don": 0.14579539, "during": 0.08514735, "each word": 0.08940914, "encoder": 0.03066899, "enough": 0.08621369, "exact": 0.14579539, "example": 0.03772703, "expect": 0.14579539, "fine": 0.0890876, "fine tuning": 0.11701981, "first": 0.03042741, "following": 0.07825807, "forward": 0.05561178, "function": 0.14579539, "generate": 0.09058138, "generates": 0.14579539, "generation": 0.06707207, "gpt": 0.11457618, "gpu": 0.14579539, "guide": 0.14579539, "highest": 0.10111034, "however": 0.07800461, "image": 0.02223987, "improve": 0.07158352, "inference": 0.11760226, "information": 0.11901307, "input": 0.01323265, "instruct": 0.14579539, "into": 0.03507369, "just": 0.03484247, "knows": 0.11760226, "language": 0.02534891, "language model": 0.14579539, "large": 0.04767969, "layer": 0.03538175, "layers": 0.06051269, "learns": 0.14579539, "let": 0.01148767, "like": 0.02482262, "load": 0.10101497, "look": 0.05016655, "looking": 0.11287028, "method": 0.12071367, "most": 0.05603606, "much": 0.0947055, "need": 0.07066493, "needs": 0.12353688, "neural": 0.07757347, "next": 0.09206158, "now": 0.09261348, "only": 0.04782817, "open": 0.08380491, "order": 0.12071367, "other": 0.02383284, "output": 0.0368922, "outputs": 0.08920761, "parameters": 0.14579539, "pass": 0.08245328, "performance": 0.07487874, "phase": 0.11703603, "position": 0.0899676, "pre": 0.08493403, "pre trained": 0.11466953, "prediction": 0.14579539, "probability": 0.07180279, "process": 0.05315841, "processing": 0.0691434, "quality": 0.10261696, "requires": 0.11644558, "same": 0.07338283, "say": 0.08742464, "see": 0.05141698, "sense": 0.10590106, "sequences": 0.14579539, "since": 0.12071367, "single": 0.11429534, "source": 0.09555526, "specific": 0.10224606, "step": 0.0654544, "takes": 0.11351284, "task": 0.14579539, "tasks": 0.05967744, "text": 0.02095385, "through": 0.03544302, "train": 0.11786161, "trained": 0.09549594, "training": 0.03591999, "use": 0.04390974, "used": 0.07558931, "uses": 0.12122745, "using": 0.04651134, "various": 0.14579539, "vocabulary": 0.07770793, "word": 0.01596993, "words": 0.04826319}}
+{"term": "model against", "context": {}}
+{"term": "model architecture", "context": {}}
+{"term": "model knows", "context": {"words": 1.0}}
+{"term": "model needs", "context": {}}
+{"term": "model parameters", "context": {}}
+{"term": "modeling", "context": {"language": 1.0}}
+{"term": "models", "context": {"any": 0.03789023, "available": 0.15435353, "batch": 0.16283186, "bert": 0.15477257, "complex": 0.19166691, "concept": 0.00621175, "different": 0.11185139, "enough": 0.12622632, "face": 0.1221426, "fast": 0.19166691, "fine": 0.11670033, "generate": 0.12877554, "generation": 0.10967751, "google": 0.16073158, "gpt": 0.16324305, "high": 0.12679912, "hugging face": 0.15574624, "image": 0.05327506, "improve": 0.10854381, "inference": 0.1600884, "input": 0.01991401, "into": 0.04078503, "key": 0.12075343, "language": 0.07942109, "language models": 0.10735091, "large": 0.10908137, "large language": 0.14792151, "large language models": 0.14876445, "latent": 0.19166691, "latest": 0.19166691, "learning": 0.05363147, "like": 0.05223987, "llms": 0.11003765, "machine": 0.03160688, "machine learning": 0.04955776, "main": 0.19166691, "methods": 0.13780609, "more": 0.064883, "much": 0.12462803, "multi": 0.13384591, "need": 0.08760539, "other": 0.05376374, "out": 0.09384501, "perform": 0.15941677, "performance": 0.10875938, "pre": 0.09498281, "pre trained": 0.16315229, "process": 0.09233739, "quite": 0.16425013, "several": 0.19166691, "specific": 0.10802485, "still": 0.19166691, "techniques": 0.19166691, "there": 0.0922419, "three": 0.14765474, "time": 0.01450471, "trained": 0.1304727, "transformer": 0.0072244, "transformers": 0.13543547, "two": 0.07270544, "using": 0.07629928, "while": 0.16256189, "work": 0.02411135}}
+{"term": "models like", "context": {}}
+{"term": "models llms", "context": {"language": 0.4546464, "large": 0.55700985, "large language": 0.6950084}}
+{"term": "models using", "context": {}}
+{"term": "modern", "context": {}}
+{"term": "more", "context": {"about": 0.10491258, "articles": 0.27212689, "blog": 0.11678475, "details": 0.34216666, "even": 0.29577204, "example": 0.1392008, "future": 0.34216666, "get": 0.10019673, "language": 0.11345034, "learning": 0.06797128, "like": 0.14084339, "look": 0.16665063, "make": 0.25384525, "many": 0.34216666, "models": 0.09368669, "need": 0.18998333, "one": 0.06371693, "other": 0.15721481, "same": 0.19144895, "see": 0.16375527, "some": 0.26002152, "text": 0.12977691, "there": 0.22299986, "time": 0.05826457, "use": 0.17011701}}
+{"term": "more about", "context": {}}
+{"term": "more articles", "context": {"blog": 1.0}}
+{"term": "most", "context": {"all": 0.36444816, "image": 0.35027226, "model": 0.1457226, "one": 0.20178619, "only": 0.36968717, "some": 0.54121702, "using": 0.38036563, "word": 0.32904661}}
+{"term": "mostly", "context": {}}
+{"term": "move", "context": {}}
+{"term": "much", "context": {"about": 0.51436015, "model": 0.358848, "models": 0.42160207, "other": 0.65491484}}
+{"term": "multi", "context": {"models": 0.49208439, "one": 0.48697689, "training": 0.72159993}}
+{"term": "multiple", "context": {}}
+{"term": "multiply", "context": {}}
+{"term": "multiplying", "context": {}}
+{"term": "must", "context": {}}
+{"term": "name", "context": {}}
+{"term": "names", "context": {}}
+{"term": "native", "context": {}}
+{"term": "natural", "context": {"language": 0.44981928, "language processing": 0.72362244, "processing": 0.52348178}}
+{"term": "natural language", "context": {"processing": 1.0}}
+{"term": "natural language processing", "context": {}}
+{"term": "necessary", "context": {}}
+{"term": "need", "context": {"all": 0.36155522, "each": 0.25714894, "first": 0.3585454, "into": 0.30592134, "model": 0.17678196, "models": 0.19566652, "more": 0.29386929, "tweak": 0.65200703}}
+{"term": "needed", "context": {}}
+{"term": "needs", "context": {"model": 0.49048001, "prompt": 0.87145244}}
+{"term": "negative", "context": {}}
+{"term": "network", "context": {"each": 0.16697177, "feed": 0.41788957, "feed forward": 0.46850212, "forward": 0.34036014, "into": 0.25728341, "layer": 0.29891553, "neural": 0.40666086, "output": 0.24892542, "through": 0.28154449}}
+{"term": "neural", "context": {"each": 0.28347237, "language": 0.38842631, "layer": 0.45294342, "model": 0.23068446, "network": 0.59029087, "output": 0.40243265}}
+{"term": "neural network", "context": {"each": 0.58553949, "layer": 0.81064388}}
+{"term": "never", "context": {}}
+{"term": "new", "context": {"want": 1.0}}
+{"term": "news", "context": {}}
+{"term": "next", "context": {"model": 0.23968834, "out": 0.48790509, "step": 0.47774768, "steps": 0.62440598, "time": 0.29389191}}
+{"term": "next step", "context": {}}
+{"term": "next steps", "context": {}}
+{"term": "next time", "context": {}}
+{"term": "nlp", "context": {"tasks": 1.0}}
+{"term": "non", "context": {}}
+{"term": "noncommercial", "context": {"attribution": 0.2613463, "commons": 0.2613463, "commons attribution": 0.29006708, "creative": 0.2454436, "creative commons": 0.27017206, "creative commons attribution": 0.30141789, "international": 0.27017206, "international license": 0.27970461, "license": 0.27017206, "licensed": 0.26088801, "licensed under": 0.27017206, "sharealike": 0.25312971, "under": 0.26043149, "work": 0.24081905}}
+{"term": "noncommercial sharealike", "context": {"attribution": 0.27038801, "commons": 0.27038801, "commons attribution": 0.29913175, "creative": 0.25447261, "creative commons": 0.27922083, "creative commons attribution": 0.31049163, "international": 0.27922083, "international license": 0.288761, "license": 0.27922083, "licensed": 0.26992936, "licensed under": 0.27922083, "under": 0.26947247, "work": 0.24984435}}
+{"term": "none", "context": {}}
+{"term": "note", "context": {"any": 0.39130632, "let": 0.33806427, "posts": 0.33439007, "posts let": 0.43549134, "translate": 0.45350854, "translate any": 0.47481837}}
+{"term": "notebook", "context": {}}
+{"term": "notebooks", "context": {}}
+{"term": "nothing", "context": {}}
+{"term": "notice", "context": {}}
+{"term": "notified", "context": {"about": 0.28100529, "about upcoming": 0.39772239, "about upcoming posts": 0.41776961, "email": 0.25379357, "get": 0.30653875, "posts": 0.2709792, "subscribe": 0.31270609, "upcoming": 0.35313937, "upcoming posts": 0.36609023}}
+{"term": "notified about", "context": {"email": 0.34083253, "get": 0.40108282, "posts": 0.36046351, "subscribe": 0.4081277, "upcoming": 0.45431422, "upcoming posts": 0.46910786}}
+{"term": "notified about upcoming", "context": {"email": 0.45610147, "get": 0.52624721, "posts": 0.47895662, "subscribe": 0.53444914}}
+{"term": "novel", "context": {}}
+{"term": "now", "context": {"let": 0.44211918, "model": 0.30413267, "processing": 0.67470974, "training": 0.50675508}}
+{"term": "number", "context": {"any": 0.43022446, "each": 0.33561534, "one": 0.32623662, "same": 0.52362456, "there": 0.56714746}}
+{"term": "numbers", "context": {}}
+{"term": "nvidia", "context": {}}
+{"term": "object", "context": {}}
+{"term": "off", "context": {}}
+{"term": "offered", "context": {}}
+{"term": "often", "context": {}}
+{"term": "once", "context": {}}
+{"term": "one", "context": {"about": 0.04022788, "alammar": 0.06511093, "alammar visualizing": 0.12349035, "alammar visualizing machine": 0.14562016, "all": 0.08283053, "another": 0.22598612, "concept": 0.09585974, "different": 0.15255768, "each": 0.02669453, "forward": 0.1424377, "illustrated": 0.00217369, "image": 0.06845908, "input": 0.01034962, "jay": 0.08665992, "jay alammar": 0.11325458, "jay alammar visualizing": 0.13227272, "key": 0.17944394, "language": 0.0703027, "layers": 0.14157216, "learn": 0.23037405, "learning": 0.09850732, "let": 0.00703069, "machine": 0.0960773, "machine learning": 0.12712061, "more": 0.0749318, "most": 0.14758384, "multi": 0.22492214, "number": 0.21086258, "only": 0.13952873, "other": 0.09859917, "output": 0.05968885, "there": 0.17031378, "time": 0.09001868, "training": 0.08373854, "transformer jay": 0.10161315, "transformer jay alammar": 0.11194333, "try": 0.2438983, "two": 0.16188635, "use": 0.10166602, "value": 0.13987633, "values": 0.199747, "vectors": 0.13221509, "visualizing": 0.11001722, "visualizing machine": 0.12815678, "visualizing machine learning": 0.15189615, "way": 0.31610457, "weight": 0.26248171, "well": 0.2066063}}
+{"term": "one concept", "context": {"alammar": 0.18366695, "alammar visualizing": 0.27584803, "alammar visualizing machine": 0.31079099, "illustrated": 0.08428908, "jay": 0.2176928, "jay alammar": 0.25968575, "jay alammar visualizing": 0.28971538, "learning": 0.22369308, "machine": 0.22074232, "machine learning": 0.26887345, "time": 0.20566851, "transformer": 0.04355391, "transformer jay": 0.24130395, "transformer jay alammar": 0.25761529, "visualizing": 0.25457397, "visualizing machine": 0.28321632, "visualizing machine learning": 0.32070077}}
+{"term": "one way", "context": {}}
+{"term": "ones", "context": {}}
+{"term": "only", "context": {"about": 0.17799669, "all": 0.21658399, "attention": 0.21218381, "decoder": 0.2814668, "encoder": 0.25538235, "get": 0.21061036, "image": 0.2390437, "model": 0.10458297, "most": 0.310851, "one": 0.16041101, "output": 0.24050666, "prompt": 0.31003254, "self": 0.2444403, "self attention": 0.26746334, "time": 0.12075284, "tokens": 0.44420047}}
+{"term": "only one", "context": {}}
+{"term": "open", "context": {"model": 0.20539656, "project": 0.70894433, "source": 0.67469267}}
+{"term": "open source", "context": {}}
+{"term": "openai", "context": {"like": 1.0}}
+{"term": "operation", "context": {"softmax": 0.78805192, "through": 0.61560878}}
+{"term": "operations", "context": {}}
+{"term": "opportunity", "context": {}}
+{"term": "optimal", "context": {}}
+{"term": "optimization", "context": {}}
+{"term": "optimize", "context": {}}
+{"term": "optimized", "context": {}}
+{"term": "optimizing", "context": {}}
+{"term": "optimum", "context": {}}
+{"term": "options", "context": {}}
+{"term": "order", "context": {"input": 0.79634279, "model": 0.60484557}}
+{"term": "organizations", "context": {}}
+{"term": "original", "context": {"about": 0.32522366, "about page": 0.47971996, "email": 0.29654968, "link": 0.38576248, "page": 0.45386569, "post": 0.2704721, "translation": 0.38496065}}
+{"term": "original post", "context": {"about": 0.34106948, "about page": 0.49465854, "email": 0.31256388, "link": 0.40125279, "page": 0.46895609, "translation": 0.40045567}}
+{"term": "other", "context": {"about": 0.13573817, "add": 0.35472537, "all": 0.18788677, "each": 0.13943796, "embeddings": 0.25458715, "having": 0.43830904, "here": 0.21029215, "let": 0.12918718, "model": 0.0453367, "models": 0.09130934, "more": 0.18491503, "much": 0.32879377, "one": 0.09861448, "probability": 0.28344766, "sequence": 0.27193414, "there": 0.30442278, "use": 0.20582834, "word": 0.17723802}}
+{"term": "others", "context": {}}
+{"term": "out", "context": {"check": 0.47117907, "models": 0.14894875, "next": 0.33315084, "reach": 0.47117907, "try": 0.39060086, "want": 0.4350121, "words": 0.2846064}}
+{"term": "outperforms", "context": {}}
+{"term": "output", "context": {"correct": 0.35771675, "each": 0.11352117, "final": 0.30810212, "first": 0.16858626, "input": 0.1433414, "into": 0.14318789, "language": 0.11485862, "layer": 0.17522915, "model": 0.06097407, "network": 0.20082068, "neural": 0.22366535, "one": 0.05186772, "only": 0.18178604, "outputs": 0.24103497, "position": 0.26544664, "probability": 0.2354245, "sequence": 0.20403546, "step": 0.19819804, "token": 0.30263014, "use": 0.13529985, "value": 0.21869536, "vectors": 0.21017912, "vocabulary": 0.23292781}}
+{"term": "output sequence", "context": {}}
+{"term": "outputs", "context": {"each": 0.36404473, "layer": 0.5261333, "model": 0.28628073, "output": 0.46801486, "vector": 0.53820129}}
+{"term": "over", "context": {"few": 0.66111793, "last": 0.62491255, "using": 0.41521969}}
+{"term": "own", "context": {"each": 0.6159195, "use": 0.7878091}}
+{"term": "package", "context": {}}
+{"term": "page", "context": {"about": 0.41518509, "email": 0.38249776, "original": 0.51739101, "original post": 0.53775135, "post": 0.35277023}}
+{"term": "pair", "context": {}}
+{"term": "paper", "context": {}}
+{"term": "paradigm", "context": {}}
+{"term": "parallel", "context": {}}
+{"term": "parameter", "context": {}}
+{"term": "parameters", "context": {"model": 1.0}}
+{"term": "part", "context": {"image": 0.68625445, "into": 0.72736156}}
+{"term": "partial", "context": {}}
+{"term": "particular", "context": {}}
+{"term": "parts", "context": {}}
+{"term": "pass", "context": {"each": 0.28558681, "forward": 0.53633042, "model": 0.22365532, "softmax": 0.60250778, "through": 0.46663962}}
+{"term": "pass through", "context": {}}
+{"term": "passes", "context": {"attention": 0.45838185, "self": 0.50064829, "self attention": 0.53081592, "through": 0.50741682}}
+{"term": "passes through", "context": {"attention": 0.53487294, "self": 0.58083105, "self attention": 0.61363362}}
+{"term": "passing", "context": {}}
+{"term": "past", "context": {}}
+{"term": "paste", "context": {"here": 0.38864997, "images": 0.4062317, "tap": 0.50572382, "upload": 0.46761788, "upload images": 0.45771601}}
+{"term": "paste here", "context": {"images": 0.44352068, "tap": 0.54681307, "upload": 0.5072516, "upload images": 0.49697152}}
+{"term": "pasting", "context": {"clicking": 0.41124188, "clicking here": 0.42311909, "dragging": 0.34958857, "here": 0.3260273, "input": 0.23161766, "text": 0.29598375, "text input": 0.3829164, "videos": 0.36805746}}
+{"term": "path", "context": {}}
+{"term": "paths", "context": {}}
+{"term": "pattern", "context": {}}
+{"term": "patterns", "context": {}}
+{"term": "people", "context": {}}
+{"term": "per", "context": {}}
+{"term": "perform", "context": {"models": 0.47166727, "well": 0.88177661}}
+{"term": "performance", "context": {"compared": 0.50567368, "improve": 0.37625303, "machine": 0.1900195, "machine translation": 0.44353695, "model": 0.14508112, "models": 0.18813553, "test": 0.50567368, "translation": 0.2403039}}
+{"term": "performs", "context": {}}
+{"term": "perspectives", "context": {}}
+{"term": "phase", "context": {"model": 0.53723819, "training": 0.84343057}}
+{"term": "pick", "context": {}}
+{"term": "picture", "context": {}}
+{"term": "pip", "context": {"install": 0.75701781, "transformers": 0.65339424}}
+{"term": "pip install", "context": {"transformers": 1.0}}
+{"term": "pipeline", "context": {}}
+{"term": "place", "context": {}}
+{"term": "placement", "context": {}}
+{"term": "places", "context": {}}
+{"term": "platform", "context": {}}
+{"term": "play", "context": {}}
+{"term": "plays", "context": {"role": 1.0}}
+{"term": "please", "context": {"any": 0.45753363, "any corrections": 0.65784949, "twitter": 0.59824496}}
+{"term": "plus", "context": {}}
+{"term": "point", "context": {}}
+{"term": "points", "context": {}}
+{"term": "popular", "context": {}}
+{"term": "portion", "context": {}}
+{"term": "position", "context": {"each": 0.48229955, "model": 0.35978235, "output": 0.64227399, "time": 0.4747925}}
+{"term": "positions", "context": {}}
+{"term": "positive", "context": {"all": 1.0}}
+{"term": "possible", "context": {}}
+{"term": "post", "context": {"about": 0.14689965, "about page": 0.26353938, "alammar": 0.08881011, "alammar jay": 0.1634957, "blog": 0.16716073, "earlier": 0.31823768, "email": 0.11957591, "feedback": 0.20041885, "github": 0.13523604, "https": 0.13365338, "https jalammar": 0.15620672, "https jalammar github": 0.1634957, "illustrated": 0.09552653, "illustrated transformer": 0.13278757, "illustrated transformer blog": 0.15887219, "jalammar": 0.14945817, "jalammar github": 0.15620672, "jay": 0.00825507, "language": 0.06080049, "later": 0.32665991, "link": 0.18969309, "original": 0.21257871, "page": 0.24321911, "previous": 0.38978044, "process": 0.12943861, "retrieved": 0.13380886, "transformer": 0.07919661, "transformer blog": 0.15887219, "translation": 0.18906289}}
+{"term": "post retrieved", "context": {"alammar": 0.19752073, "alammar jay": 0.30165659, "blog": 0.26043723, "github": 0.26225349, "https": 0.26004674, "https jalammar": 0.29149339, "https jalammar github": 0.30165659, "illustrated": 0.20688558, "illustrated transformer": 0.25883953, "illustrated transformer blog": 0.29520992, "jalammar": 0.28208374, "jalammar github": 0.29149339, "jay": 0.08520095, "transformer": 0.1841164, "transformer blog": 0.29520992}}
+{"term": "posts", "context": {"about": 0.16754562, "about upcoming": 0.26589069, "any": 0.21658487, "email": 0.14461719, "get": 0.18905995, "get notified": 0.23923764, "get notified about": 0.28278235, "know": 0.23214638, "let": 0.16951093, "link": 0.22832532, "note": 0.26506094, "notified": 0.22832532, "notified about": 0.26589069, "notified about upcoming": 0.30345606, "subscribe": 0.1942565, "translate": 0.26589069, "translate any": 0.28278235, "upcoming": 0.22832532}}
+{"term": "posts let", "context": {"any": 0.34352531, "know": 0.36154125, "link": 0.35711752, "note": 0.39964721, "translate": 0.40060783, "translate any": 0.4201637, "translation": 0.35637523}}
+{"term": "potential", "context": {}}
+{"term": "power", "context": {}}
+{"term": "powerful", "context": {}}
+{"term": "practice", "context": {}}
+{"term": "pre", "context": {"language": 0.34080712, "model": 0.25515036, "models": 0.25474821, "process": 0.45635258, "trained": 0.59612244, "training": 0.37862191, "transformer": 0.2165132}}
+{"term": "pre trained", "context": {"model": 0.61855901, "models": 0.78573835}}
+{"term": "pre training", "context": {}}
+{"term": "precision", "context": {}}
+{"term": "predict", "context": {}}
+{"term": "prediction", "context": {"model": 1.0}}
+{"term": "predictions", "context": {}}
+{"term": "preparation", "context": {}}
+{"term": "prepare", "context": {}}
+{"term": "present", "context": {}}
+{"term": "presented", "context": {}}
+{"term": "pretty", "context": {}}
+{"term": "previous", "context": {"post": 1.0}}
+{"term": "print", "context": {}}
+{"term": "probabilities", "context": {"layer": 1.0}}
+{"term": "probability", "context": {"each": 0.24598964, "highest": 0.58286769, "model": 0.18587699, "other": 0.38572975, "output": 0.36874437, "vector": 0.40325259, "word": 0.34326607}}
+{"term": "problem", "context": {}}
+{"term": "problems", "context": {}}
+{"term": "proceed", "context": {}}
+{"term": "process", "context": {"during": 0.47114218, "each": 0.22003405, "just": 0.32070181, "like": 0.22019856, "model": 0.13746779, "models": 0.21318576, "post": 0.14950832, "pre": 0.39283934, "text": 0.27101792, "training": 0.31363021, "transformer": 0.1324415, "use": 0.25945055, "using": 0.2838697}}
+{"term": "processed", "context": {}}
+{"term": "processes", "context": {"each": 1.0}}
+{"term": "processing", "context": {"input": 0.23282483, "into": 0.31251109, "language": 0.27298713, "model": 0.15126159, "natural": 0.45503413, "natural language": 0.58450245, "now": 0.44947547}}
+{"term": "produce", "context": {}}
+{"term": "produced", "context": {}}
+{"term": "produces", "context": {}}
+{"term": "product", "context": {"dot": 1.0}}
+{"term": "production", "context": {}}
+{"term": "program", "context": {}}
+{"term": "programming", "context": {}}
+{"term": "progress", "context": {}}
+{"term": "project", "context": {"open": 1.0}}
+{"term": "projected", "context": {}}
+{"term": "projection", "context": {}}
+{"term": "projects", "context": {}}
+{"term": "prompt", "context": {"containing": 0.51386, "first": 0.28293253, "image": 0.25110655, "input": 0.18244562, "into": 0.26131214, "like": 0.20692248, "needs": 0.44293876, "only": 0.28612432, "through": 0.28928011, "two": 0.29446628}}
+{"term": "prompt into", "context": {}}
+{"term": "prompts", "context": {}}
+{"term": "proper", "context": {}}
+{"term": "properties", "context": {}}
+{"term": "property", "context": {}}
+{"term": "provide", "context": {}}
+{"term": "provided", "context": {}}
+{"term": "provides", "context": {}}
+{"term": "providing", "context": {}}
+{"term": "public", "context": {}}
+{"term": "published", "context": {}}
+{"term": "purpose", "context": {}}
+{"term": "push", "context": {}}
+{"term": "put", "context": {}}
+{"term": "python", "context": {"using": 1.0}}
+{"term": "pytorch", "context": {"created": 1.0}}
+{"term": "quality", "context": {"generation": 0.64343164, "high": 0.70872896, "model": 0.28930779}}
+{"term": "quantization", "context": {}}
+{"term": "queries", "context": {}}
+{"term": "query", "context": {"vector": 1.0}}
+{"term": "question", "context": {"answer": 1.0}}
+{"term": "questions", "context": {}}
+{"term": "quite", "context": {"let": 0.72964481, "models": 0.68382633}}
+{"term": "random", "context": {}}
+{"term": "randomly", "context": {}}
+{"term": "range", "context": {}}
+{"term": "rank", "context": {}}
+{"term": "rather", "context": {}}
+{"term": "reach", "context": {"out": 1.0}}
+{"term": "reach out", "context": {}}
+{"term": "reached", "context": {"decoder": 1.0}}
+{"term": "read", "context": {}}
+{"term": "ready", "context": {}}
+{"term": "real", "context": {"world": 1.0}}
+{"term": "real world", "context": {}}
+{"term": "really", "context": {}}
+{"term": "reason", "context": {}}
+{"term": "recap", "context": {}}
+{"term": "receive", "context": {}}
+{"term": "recent", "context": {"like": 1.0}}
+{"term": "recently", "context": {}}
+{"term": "recommendation", "context": {}}
+{"term": "red", "context": {"blue": 0.70710678, "green": 0.70710678}}
+{"term": "reduce", "context": {}}
+{"term": "reduced", "context": {}}
+{"term": "reducing", "context": {}}
+{"term": "reduction", "context": {}}
+{"term": "reference", "context": {}}
+{"term": "references", "context": {}}
+{"term": "referring", "context": {}}
+{"term": "related", "context": {}}
+{"term": "relative", "context": {}}
+{"term": "release", "context": {}}
+{"term": "released", "context": {}}
+{"term": "relevant", "context": {"current": 0.66037242, "information": 0.59393767, "input": 0.30023384, "into": 0.34785909}}
+{"term": "rely", "context": {}}
+{"term": "remain", "context": {}}
+{"term": "repo", "context": {}}
+{"term": "repository", "context": {}}
+{"term": "represent", "context": {"vector": 1.0}}
+{"term": "representation", "context": {}}
+{"term": "representations", "context": {}}
+{"term": "represented", "context": {"vector": 1.0}}
+{"term": "representing", "context": {}}
+{"term": "request", "context": {}}
+{"term": "requests", "context": {}}
+{"term": "require", "context": {}}
+{"term": "required", "context": {}}
+{"term": "requirements", "context": {}}
+{"term": "requires", "context": {"knowledge": 0.9411277, "model": 0.33805125}}
+{"term": "requiring", "context": {}}
+{"term": "research", "context": {"work": 1.0}}
+{"term": "researchers", "context": {}}
+{"term": "resolution", "context": {"image": 1.0}}
+{"term": "resource", "context": {}}
+{"term": "resources", "context": {}}
+{"term": "respective", "context": {}}
+{"term": "response", "context": {}}
+{"term": "rest", "context": {}}
+{"term": "result", "context": {}}
+{"term": "resulting", "context": {"each": 0.38658229, "matrices": 0.729049, "vector": 0.56483776}}
+{"term": "resulting vector", "context": {}}
+{"term": "results", "context": {"like": 1.0}}
+{"term": "retrieved", "context": {"alammar": 0.17131923, "alammar jay": 0.27489052, "blog": 0.23389463, "blog post": 0.27889987, "github": 0.23570104, "https": 0.23350626, "https jalammar": 0.26478242, "https jalammar github": 0.27489052, "illustrated": 0.18063331, "illustrated transformer": 0.23230559, "illustrated transformer blog": 0.2684788, "jalammar": 0.25542378, "jalammar github": 0.26478242, "jay": 0.05960839, "post": 0.18556131, "transformer": 0.15798757, "transformer blog": 0.2684788, "transformer blog post": 0.27889987}}
+{"term": "retro", "context": {}}
+{"term": "return", "context": {}}
+{"term": "reveal", "context": {}}
+{"term": "right", "context": {"generated": 0.67943724, "left": 0.73373363}}
+{"term": "role", "context": {"plays": 1.0}}
+{"term": "row", "context": {"each": 0.56597418, "value": 0.82442297}}
+{"term": "rows", "context": {}}
+{"term": "rule", "context": {}}
+{"term": "run", "context": {"step": 1.0}}
+{"term": "running", "context": {}}
+{"term": "runs", "context": {}}
+{"term": "said", "context": {}}
+{"term": "same", "context": {"above": 0.52430582, "different": 0.37889145, "each": 0.21120805, "model": 0.1707543, "more": 0.275445, "number": 0.41405438, "training": 0.29251395, "use": 0.3189037, "word": 0.27056208}}
+{"term": "sample", "context": {}}
+{"term": "saves", "context": {}}
+{"term": "saving", "context": {}}
+{"term": "saw", "context": {}}
+{"term": "say", "context": {"example": 0.51892994, "model": 0.26953069, "two": 0.5677733, "words": 0.57939486}}
+{"term": "scale", "context": {}}
+{"term": "scaling", "context": {}}
+{"term": "score", "context": {"each": 0.40238855, "highest": 0.79984798, "input": 0.44533881}}
+{"term": "scores", "context": {"softmax": 0.78805192, "through": 0.61560878}}
+{"term": "scoring", "context": {}}
+{"term": "script", "context": {}}
+{"term": "scripts", "context": {}}
+{"term": "search", "context": {"beam": 0.87836416, "like": 0.47799205}}
+{"term": "searching", "context": {}}
+{"term": "second", "context": {}}
+{"term": "section", "context": {}}
+{"term": "see", "context": {"attention": 0.31226973, "each": 0.25356982, "example": 0.356794, "get": 0.2674778, "here": 0.39737301, "let": 0.309099, "model": 0.14497007, "more": 0.28547741, "step": 0.40216946, "transformer": 0.16804687, "word": 0.30561812}}
+{"term": "seems", "context": {}}
+{"term": "seen", "context": {}}
+{"term": "selected", "context": {}}
+{"term": "selecting", "context": {}}
+{"term": "self", "context": {"attention": 0.1813598, "attention ffnn": 0.3348031, "attention layer": 0.3813181, "decoder": 0.21105579, "encoder": 0.19323008, "ffnn": 0.27068163, "input": 0.11609178, "just": 0.19826018, "just like": 0.25887814, "layer": 0.18691487, "layers": 0.24215547, "like": 0.1322307, "only": 0.18443588, "passes": 0.2882881, "passes through": 0.30759357, "specific": 0.25811372, "through": 0.19925101, "transformer": 0.07438607}}
+{"term": "self attention", "context": {"decoder": 0.26434749, "encoder": 0.24371868, "ffnn": 0.33334951, "input": 0.15445034, "just": 0.24953976, "just like": 0.31968992, "layer": 0.23641039, "layers": 0.3003376, "like": 0.17312712, "only": 0.23354158, "passes": 0.3537246, "passes through": 0.37606587, "through": 0.25068639, "transformer": 0.10618639}}
+{"term": "self attention ffnn", "context": {"encoder": 1.0}}
+{"term": "self attention layer", "context": {}}
+{"term": "send", "context": {}}
+{"term": "sends", "context": {}}
+{"term": "sense", "context": {"model": 0.3139855, "while": 0.81063828, "word": 0.49424557}}
+{"term": "sentence", "context": {"end": 0.86380046, "language": 0.50383407}}
+{"term": "sentiment", "context": {}}
+{"term": "separate", "context": {}}
+{"term": "sequence", "context": {"each": 0.17257675, "embedding": 0.31456325, "first": 0.28212235, "help": 0.44170305, "input": 0.24119453, "length": 0.5341154, "other": 0.29563607, "output": 0.25530706, "words": 0.3170744}}
+{"term": "sequence length", "context": {}}
+{"term": "sequences", "context": {"model": 1.0}}
+{"term": "series", "context": {}}
+{"term": "serve", "context": {}}
+{"term": "service", "context": {}}
+{"term": "services", "context": {}}
+{"term": "set", "context": {"each": 0.45125646, "training": 0.54078405, "used": 0.70987338}}
+{"term": "sets", "context": {}}
+{"term": "setting", "context": {}}
+{"term": "settings", "context": {}}
+{"term": "setup", "context": {}}
+{"term": "setups", "context": {}}
+{"term": "seven", "context": {}}
+{"term": "several", "context": {"models": 1.0}}
+{"term": "shape", "context": {}}
+{"term": "share", "context": {}}
+{"term": "sharealike", "context": {"attribution": 0.245575, "attribution noncommercial": 0.2734386, "commons": 0.245575, "commons attribution": 0.2734386, "commons attribution noncommercial": 0.29662388, "creative": 0.23014692, "creative commons": 0.25413735, "creative commons attribution": 0.28445064, "international": 0.25413735, "international license": 0.2633854, "license": 0.25413735, "licensed": 0.24513039, "licensed under": 0.25413735, "noncommercial": 0.245575, "under": 0.24468749}}
+{"term": "shared", "context": {}}
+{"term": "shift", "context": {}}
+{"term": "short", "context": {}}
+{"term": "shot", "context": {}}
+{"term": "show", "context": {}}
+{"term": "showcase", "context": {}}
+{"term": "showcases", "context": {}}
+{"term": "showed", "context": {}}
+{"term": "shown", "context": {"method": 1.0}}
+{"term": "shows", "context": {"figure": 0.6404825, "following": 0.60997262, "image": 0.46660001}}
+{"term": "side", "context": {}}
+{"term": "sign", "context": {}}
+{"term": "signal", "context": {}}
+{"term": "significant", "context": {}}
+{"term": "similar", "context": {}}
+{"term": "simple", "context": {"example": 1.0}}
+{"term": "simple example", "context": {}}
+{"term": "simpler", "context": {}}
+{"term": "simplified", "context": {}}
+{"term": "simply", "context": {}}
+{"term": "since", "context": {"model": 0.55179303, "word": 0.83398108}}
+{"term": "single", "context": {"each": 0.53483153, "into": 0.6868962, "model": 0.4920659}}
+{"term": "six", "context": {}}
+{"term": "size", "context": {"all": 0.30491644, "batch": 0.53762711, "each": 0.22949817, "embedding": 0.37895719, "example": 0.32759847, "image": 0.3054978, "two": 0.37080641, "word": 0.28906406}}
+{"term": "sizes", "context": {}}
+{"term": "slice", "context": {}}
+{"term": "slightly", "context": {}}
+{"term": "slower", "context": {}}
+{"term": "small", "context": {}}
+{"term": "smaller", "context": {}}
+{"term": "social", "context": {}}
+{"term": "softmax", "context": {"operation": 0.5572565, "pass": 0.47101015, "scores": 0.5572565, "through": 0.39633299}}
+{"term": "software", "context": {}}
+{"term": "solution", "context": {}}
+{"term": "solve", "context": {}}
+{"term": "solving", "context": {}}
+{"term": "some", "context": {"about": 0.40607089, "more": 0.50738916, "most": 0.6568094, "time": 0.38244488}}
+{"term": "something", "context": {"like": 1.0}}
+{"term": "something like", "context": {}}
+{"term": "sometimes", "context": {}}
+{"term": "source", "context": {"model": 0.32792056, "open": 0.9447053}}
+{"term": "sourced", "context": {}}
+{"term": "space", "context": {}}
+{"term": "speaking", "context": {}}
+{"term": "special", "context": {}}
+{"term": "specific", "context": {"each": 0.35410733, "model": 0.33703541, "models": 0.31791008, "self": 0.51569183, "tasks": 0.62770236}}
+{"term": "specific tasks", "context": {}}
+{"term": "specifically", "context": {}}
+{"term": "speech", "context": {}}
+{"term": "speed", "context": {}}
+{"term": "spell", "context": {}}
+{"term": "split", "context": {}}
+{"term": "square", "context": {}}
+{"term": "stable", "context": {"diffusion": 0.70535878, "here": 0.52767788, "image": 0.47331284}}
+{"term": "stable diffusion", "context": {"image": 1.0}}
+{"term": "stack", "context": {"decoder": 0.71276836, "encoder": 0.7013995}}
+{"term": "stage", "context": {}}
+{"term": "standard", "context": {}}
+{"term": "star", "context": {}}
+{"term": "start", "context": {"encoder": 0.43886512, "input": 0.33700282, "let": 0.39367898, "working": 0.73405951}}
+{"term": "started", "context": {}}
+{"term": "starting", "context": {}}
+{"term": "starts", "context": {}}
+{"term": "state", "context": {"art": 0.70710678, "hidden": 0.70710678}}
+{"term": "states", "context": {}}
+{"term": "status", "context": {}}
+{"term": "step", "context": {"each": 0.20937145, "example": 0.26304288, "first": 0.30061366, "model": 0.14807103, "next": 0.41510823, "output": 0.27128137, "run": 0.56159926, "see": 0.32267741, "time": 0.16703933, "training": 0.28522524}}
+{"term": "steps", "context": {"next": 0.73805656, "two": 0.67473885}}
+{"term": "still", "context": {"models": 1.0}}
+{"term": "stop", "context": {}}
+{"term": "store", "context": {}}
+{"term": "story", "context": {}}
+{"term": "strategy", "context": {}}
+{"term": "string", "context": {}}
+{"term": "structure", "context": {}}
+{"term": "student", "context": {}}
+{"term": "style", "context": {}}
+{"term": "sub", "context": {}}
+{"term": "subject", "context": {}}
+{"term": "subscribe", "context": {"about": 0.20808565, "about upcoming": 0.30904151, "about upcoming posts": 0.32638159, "email": 0.18454854, "get": 0.23017112, "get notified": 0.28168089, "get notified about": 0.32638159, "notified": 0.27047888, "notified about": 0.30904151, "notified about upcoming": 0.34760413, "posts": 0.19941346, "upcoming": 0.27047888, "upcoming posts": 0.28168089}}
+{"term": "subtract", "context": {}}
+{"term": "succeeds", "context": {}}
+{"term": "sum", "context": {}}
+{"term": "support", "context": {}}
+{"term": "sure", "context": {}}
+{"term": "switch", "context": {}}
+{"term": "system", "context": {}}
+{"term": "systems", "context": {"building": 1.0}}
+{"term": "table", "context": {}}
+{"term": "take", "context": {"let": 0.63653953, "look": 0.77124408}}
+{"term": "takes", "context": {"input": 0.8254875, "model": 0.5644204}}
+{"term": "taking", "context": {}}
+{"term": "talk", "context": {}}
+{"term": "tap", "context": {"here": 0.33640494, "images": 0.3523251, "paste": 0.45793006, "paste here": 0.47691937, "upload": 0.40790994, "upload images": 0.39894385}}
+{"term": "target", "context": {}}
+{"term": "task", "context": {"model": 1.0}}
+{"term": "tasks", "context": {"different": 0.34905828, "however": 0.38293094, "language": 0.23938037, "machine": 0.19949565, "model": 0.11627957, "nlp": 0.51879373, "specific": 0.37103774, "vision": 0.46269197}}
+{"term": "team", "context": {}}
+{"term": "technical", "context": {}}
+{"term": "technically", "context": {}}
+{"term": "techniques", "context": {"models": 1.0}}
+{"term": "tell", "context": {}}
+{"term": "ten", "context": {}}
+{"term": "tend", "context": {}}
+{"term": "tensorflow", "context": {}}
+{"term": "tensors", "context": {}}
+{"term": "term", "context": {"long": 1.0}}
+{"term": "test", "context": {"performance": 1.0}}
+{"term": "text", "context": {"audio": 0.22274002, "clicking": 0.22844309, "clicking here": 0.23761003, "data": 0.26345787, "dragging": 0.18085848, "generation": 0.23447646, "here": 0.17697327, "image": 0.17230084, "images": 0.22831763, "images audio": 0.22844309, "input": 0.14056919, "input pasting": 0.22035727, "into": 0.15054088, "like": 0.12889816, "lot": 0.37119693, "model": 0.03536609, "more": 0.13543329, "pasting": 0.22844309, "process": 0.17688555, "upload images": 0.21312427, "upload images audio": 0.23761003, "use": 0.17584672, "videos": 0.19511294}}
+{"term": "text input", "context": {"audio": 0.30167665, "clicking": 0.32149637, "clicking here": 0.33146846, "dragging": 0.26973229, "here": 0.24995026, "images": 0.2639212, "images audio": 0.32149637, "pasting": 0.32149637, "upload images": 0.30483206, "upload images audio": 0.33146846, "videos": 0.28523875}}
+{"term": "text input pasting", "context": {"audio": 0.31856714, "clicking": 0.33901412, "clicking here": 0.34930181, "dragging": 0.28561181, "here": 0.26520371, "images": 0.2796168, "images audio": 0.33901412, "upload images": 0.32182241, "upload images audio": 0.34930181, "videos": 0.30160902}}
+{"term": "textual", "context": {}}
+{"term": "thanks", "context": {}}
+{"term": "there", "context": {"all": 0.38853396, "models": 0.21851807, "more": 0.3658615, "number": 0.51140337, "one": 0.23760226, "other": 0.42462984, "two": 0.41126372}}
+{"term": "thing", "context": {}}
+{"term": "things", "context": {}}
+{"term": "think", "context": {}}
+{"term": "thinking", "context": {}}
+{"term": "third", "context": {}}
+{"term": "though", "context": {}}
+{"term": "three", "context": {"create": 0.80332307, "each": 0.42347638, "models": 0.41873596}}
+{"term": "through", "context": {"attention": 0.16984905, "entire": 0.3740637, "feed": 0.27832895, "forward": 0.22957993, "input": 0.11651564, "layer": 0.19716925, "model": 0.0567835, "network": 0.22017453, "operation": 0.3288953, "pass": 0.27561431, "passes": 0.2837269, "prompt": 0.22966, "scores": 0.3288953, "self": 0.19348273, "self attention": 0.21035124, "softmax": 0.29944204}}
+{"term": "throughput", "context": {}}
+{"term": "thus", "context": {}}
+{"term": "time", "context": {"alammar": 0.10186428, "alammar visualizing": 0.17154265, "alammar visualizing machine": 0.19795552, "available": 0.28638161, "concept": 0.13856432, "difficult": 0.40143603, "each": 0.00458112, "first": 0.1222743, "jay alammar": 0.1593258, "jay alammar visualizing": 0.18202478, "learning": 0.13739714, "learning one": 0.16931762, "learning one concept": 0.17711223, "machine": 0.12988903, "machine learning": 0.16627066, "machine learning one": 0.1950053, "models": 0.02939717, "more": 0.08178131, "next": 0.25625004, "one": 0.10744119, "one concept": 0.15546188, "only": 0.12536172, "position": 0.26952244, "some": 0.27509737, "step": 0.16762249, "transformer jay alammar": 0.15776078, "visualizing": 0.15546188, "visualizing machine": 0.17711223, "visualizing machine learning": 0.20544619}}
+{"term": "time step", "context": {}}
+{"term": "times", "context": {}}
+{"term": "title", "context": {}}
+{"term": "together", "context": {"work": 1.0}}
+{"term": "token", "context": {"input": 0.67356115, "output": 0.7391315}}
+{"term": "tokenizer", "context": {}}
+{"term": "tokens", "context": {"layer": 0.7116898, "only": 0.70249387}}
+{"term": "too", "context": {}}
+{"term": "tool", "context": {"use": 1.0}}
+{"term": "tools", "context": {"image": 1.0}}
+{"term": "top", "context": {}}
+{"term": "topic", "context": {}}
+{"term": "topics", "context": {}}
+{"term": "torch", "context": {}}
+{"term": "towards", "context": {}}
+{"term": "traditional", "context": {}}
+{"term": "train", "context": {"dataset": 0.70690261, "example": 0.56984608, "model": 0.41900376}}
+{"term": "trained", "context": {"embedding": 0.47400532, "just": 0.45956215, "model": 0.28790353, "models": 0.35118294, "pre": 0.59825052}}
+{"term": "trained model", "context": {}}
+{"term": "training", "context": {"any": 0.1114594, "data": 0.26357762, "dataset": 0.22334247, "during": 0.27444711, "each": 0.06973327, "even": 0.30437263, "example": 0.15425719, "first": 0.14836038, "forward": 0.1970547, "into": 0.13204763, "language": 0.10491432, "learning": 0.0674147, "make": 0.25184879, "model": 0.05952625, "multi": 0.29039283, "now": 0.25572986, "one": 0.07296103, "phase": 0.30449086, "pre": 0.20886396, "process": 0.20098386, "same": 0.20832509, "set": 0.27164233, "step": 0.20894354, "transformer": 0.05428236, "use": 0.12338433}}
+{"term": "training data", "context": {}}
+{"term": "training dataset", "context": {}}
+{"term": "training phase", "context": {}}
+{"term": "training process", "context": {"during": 1.0}}
+{"term": "training set", "context": {}}
+{"term": "transform", "context": {}}
+{"term": "transformed", "context": {"into": 1.0}}
+{"term": "transformed into", "context": {}}
+{"term": "transformer", "context": {"alammar": 0.07107576, "alammar jay": 0.14809009, "alammar visualizing": 0.04983517, "alammar visualizing machine": 0.07669684, "architecture": 0.26410469, "attention": 0.09978058, "blog": 0.11760606, "blog post": 0.15107139, "blog post retrieved": 0.15951781, "comes": 0.31909043, "concept": 0.01629649, "decoder": 0.15765688, "github": 0.11894929, "however": 0.20996211, "https": 0.11731727, "https jalammar": 0.14057384, "https jalammar github": 0.14809009, "illustrated": 0.0780016, "implementation": 0.38143052, "input": 0.05443285, "jalammar": 0.13361487, "jalammar github": 0.14057384, "jay": 0.05309764, "jay alammar": 0.03741074, "jay alammar visualizing": 0.06049541, "language": 0.07378857, "learning": 0.03514194, "learning one": 0.04757233, "learning one concept": 0.05549938, "like": 0.07375904, "machine": 0.03287361, "machine learning": 0.05710149, "machine learning one": 0.07369649, "machine translation": 0.32451249, "models": 0.01489071, "one concept": 0.03348117, "post": 0.081666, "post retrieved": 0.13616443, "pre": 0.16639184, "process": 0.11823805, "retrieved": 0.1174776, "see": 0.13760074, "self": 0.10408878, "self attention": 0.12839669, "training": 0.07562208, "transformer blog post": 0.15107139, "translation": 0.08235158, "visualizing": 0.03348117, "visualizing machine": 0.05549938, "visualizing machine learning": 0.08431478, "well": 0.26563953, "word": 0.06458563}}
+{"term": "transformer blog", "context": {"alammar": 0.20854714, "alammar jay": 0.31336032, "github": 0.27370094, "https": 0.27147983, "https jalammar": 0.30313102, "https jalammar github": 0.31336032, "illustrated": 0.21797291, "illustrated transformer": 0.27026477, "jalammar": 0.29366016, "jalammar github": 0.30313102, "jay": 0.09549682, "post": 0.22296, "post retrieved": 0.29713, "retrieved": 0.27169803}}
+{"term": "transformer blog post", "context": {"alammar": 0.22225503, "alammar jay": 0.32858083, "github": 0.2883491, "https": 0.28609595, "https jalammar": 0.31820391, "https jalammar github": 0.32858083, "illustrated": 0.23181683, "illustrated transformer": 0.28486334, "jalammar": 0.30859637, "jalammar github": 0.31820391, "jay": 0.10757321, "retrieved": 0.28631729, "transformer": 0.20856881}}
+{"term": "transformer decoder", "context": {}}
+{"term": "transformer jay", "context": {"alammar": 0.17433264, "alammar visualizing": 0.26864286, "alammar visualizing machine": 0.30439291, "concept": 0.22400644, "illustrated": 0.1835502, "learning": 0.21528327, "learning one": 0.26563127, "learning one concept": 0.27618133, "machine": 0.21226436, "machine learning": 0.26150718, "machine learning one": 0.30039975, "one": 0.16415303, "one concept": 0.24687742, "visualizing": 0.24687742, "visualizing machine": 0.27618133, "visualizing machine learning": 0.31453158}}
+{"term": "transformer jay alammar", "context": {"concept": 0.24560864, "illustrated": 0.20432643, "learning": 0.23670738, "learning one": 0.28808331, "learning one concept": 0.29884876, "machine": 0.23362684, "machine learning": 0.28387502, "machine learning one": 0.32356163, "one": 0.18453324, "one concept": 0.26894657, "time": 0.21788999, "visualizing": 0.26894657, "visualizing machine": 0.29884876, "visualizing machine learning": 0.33798198}}
+{"term": "transformer models", "context": {}}
+{"term": "transformers", "context": {"install": 0.52889241, "models": 0.24916932, "pip": 0.52889241, "pip install": 0.61519126}}
+{"term": "translate", "context": {"any": 0.40397443, "know": 0.42418769, "let": 0.34282886, "note": 0.46694126, "posts": 0.34537234, "posts let": 0.44946819}}
+{"term": "translate any", "context": {"know": 0.4630524, "let": 0.37860727, "note": 0.50742782, "posts": 0.38124723, "posts let": 0.48929191}}
+{"term": "translates", "context": {}}
+{"term": "translation", "context": {"email": 0.25640827, "know": 0.34679644, "let": 0.27146824, "link": 0.34220106, "machine": 0.14329647, "original": 0.37020306, "original post": 0.38737886, "performance": 0.33975213, "post": 0.23133038, "posts let": 0.37020306, "transformer": 0.09771553}}
+{"term": "translations", "context": {"chinese": 1.0}}
+{"term": "tried", "context": {}}
+{"term": "true", "context": {}}
+{"term": "try", "context": {"let": 0.47354178, "one": 0.4439676, "out": 0.7606911}}
+{"term": "try out", "context": {}}
+{"term": "tune", "context": {}}
+{"term": "tuned", "context": {"fine": 1.0}}
+{"term": "tuning", "context": {"fine": 1.0}}
+{"term": "turn", "context": {}}
+{"term": "turns", "context": {}}
+{"term": "tweak", "context": {"need": 1.0}}
+{"term": "twitter", "context": {"any": 0.31117945, "any corrections": 0.49730535, "corrections": 0.48864955, "feedback": 0.43292177, "please": 0.47922343}}
+{"term": "two", "context": {"comes": 0.38998741, "each": 0.1576181, "figure": 0.34380745, "into": 0.20458463, "matrices": 0.33749303, "models": 0.11878411, "one": 0.15575549, "prompt": 0.26702424, "say": 0.33700814, "size": 0.29057781, "steps": 0.40122171, "there": 0.28363037}}
+{"term": "two steps", "context": {}}
+{"term": "type", "context": {}}
+{"term": "types", "context": {}}
+{"term": "under", "context": {"attribution": 0.25425438, "attribution noncommercial": 0.28229395, "attribution noncommercial sharealike": 0.29337553, "commons": 0.25425438, "commons attribution": 0.28229395, "commons attribution noncommercial": 0.30562564, "creative": 0.23872888, "creative commons": 0.26287081, "creative commons attribution": 0.29337553, "licensed": 0.25991931, "noncommercial": 0.25425438, "noncommercial sharealike": 0.26287081, "sharealike": 0.24623268, "work": 0.24032635}}
+{"term": "underlying", "context": {}}
+{"term": "understand", "context": {}}
+{"term": "understanding", "context": {"language": 1.0}}
+{"term": "unique", "context": {}}
+{"term": "unlikely", "context": {}}
+{"term": "until", "context": {"all": 1.0}}
+{"term": "upcoming", "context": {"about": 0.28100529, "email": 0.25379357, "get": 0.30653875, "get notified": 0.36609023, "get notified about": 0.41776961, "notified": 0.35313937, "notified about": 0.39772239, "posts": 0.2709792, "subscribe": 0.31270609}}
+{"term": "upcoming posts", "context": {"about": 0.29431607, "email": 0.26707103, "get": 0.31988079, "get notified": 0.37950518, "get notified about": 0.43124784, "notified": 0.36653846, "notified about": 0.41117608, "subscribe": 0.32605568}}
+{"term": "update", "context": {"github": 1.0}}
+{"term": "upload", "context": {"audio": 0.32495333, "dragging": 0.29217263, "here": 0.27187268, "images": 0.2862094, "images audio": 0.34529196, "paste": 0.38131069, "paste here": 0.39841129, "tap": 0.36733848, "videos": 0.30808508}}
+{"term": "upload images", "context": {"audio": 0.31400506, "dragging": 0.28152167, "here": 0.26140583, "paste": 0.36985128, "paste here": 0.38679678, "tap": 0.35600579, "text": 0.23575564, "text input": 0.30997587, "text input pasting": 0.31721372, "videos": 0.29728979}}
+{"term": "upload images audio", "context": {"dragging": 0.37729739, "input": 0.25415955, "input pasting": 0.43071573, "text": 0.32134476, "text input": 0.41208493, "text input pasting": 0.42093378, "videos": 0.39657518}}
+{"term": "upon", "context": {}}
+{"term": "upvote", "context": {}}
+{"term": "usage", "context": {}}
+{"term": "use", "context": {"cases": 0.3442892, "define": 0.3442892, "example": 0.15603796, "fine tuning": 0.30063089, "first": 0.14990019, "generation": 0.21624176, "google": 0.29880246, "just": 0.16341318, "like": 0.11588284, "model": 0.06940991, "more": 0.16626968, "one": 0.08449476, "other": 0.17103765, "output": 0.12940389, "own": 0.29972317, "process": 0.15859384, "same": 0.21664216, "text": 0.16469166, "tool": 0.3442892, "training": 0.1176924, "vector": 0.16219796, "word": 0.12734641}}
+{"term": "use cases", "context": {}}
+{"term": "used", "context": {"attention": 0.30462915, "each": 0.20671225, "embeddings": 0.39328521, "input": 0.26061282, "key": 0.45761812, "model": 0.18025572, "set": 0.51311052, "vector": 0.36971604}}
+{"term": "useful", "context": {"found": 1.0}}
+{"term": "user", "context": {"interface": 1.0}}
+{"term": "user interface", "context": {}}
+{"term": "uses", "context": {"attention": 0.83532032, "model": 0.54976355}}
+{"term": "using", "context": {"actually": 0.35295448, "algorithm": 0.35295448, "all": 0.17915664, "any": 0.12357909, "attention": 0.13482255, "example": 0.15000279, "first": 0.16638084, "following": 0.24373281, "generate": 0.27118784, "generated": 0.26268635, "image": 0.15313991, "images": 0.18403594, "input": 0.09116047, "look": 0.20515742, "model": 0.07521835, "models": 0.11016334, "most": 0.23654129, "over": 0.28007771, "process": 0.17752319, "python": 0.35295448, "word": 0.13100733}}
+{"term": "usually", "context": {}}
+{"term": "validation", "context": {"dataset": 1.0}}
+{"term": "value", "context": {"contains": 0.39202617, "each": 0.15566186, "key": 0.36863459, "matrices": 0.36964642, "one": 0.13483493, "output": 0.24260168, "row": 0.4117452, "values": 0.35041928, "weight": 0.42448923}}
+{"term": "value matrices", "context": {}}
+{"term": "values", "context": {"each": 0.25425223, "keys": 0.62354117, "matrix": 0.56134732, "one": 0.23167426, "value": 0.42162595}}
+{"term": "variable", "context": {}}
+{"term": "variables", "context": {}}
+{"term": "various", "context": {"model": 1.0}}
+{"term": "vast", "context": {}}
+{"term": "vector", "context": {"each": 0.10994995, "each word": 0.28487696, "embedding": 0.24411666, "input": 0.12042307, "into": 0.16772624, "outputs": 0.26425585, "probability": 0.24544993, "query": 0.37372407, "represent": 0.37372407, "represented": 0.37372407, "resulting": 0.3033144, "use": 0.16167946, "used": 0.24429225, "vectors": 0.22138185, "word": 0.16915972}}
+{"term": "vectors", "context": {"each": 0.17810404, "embedding": 0.3479956, "embedding vector": 0.56852631, "embeddings": 0.3528341, "input": 0.22607141, "into": 0.276555, "one": 0.15524656, "output": 0.28400539, "vector": 0.31377587, "word": 0.26202508}}
+{"term": "version", "context": {}}
+{"term": "versions", "context": {}}
+{"term": "very", "context": {}}
+{"term": "via", "context": {}}
+{"term": "video", "context": {}}
+{"term": "videos", "context": {"audio": 0.28798789, "dragging": 0.25617754, "images": 0.25039082, "images audio": 0.30772447, "input": 0.15754474, "input pasting": 0.29896536, "pasting": 0.30772447, "text": 0.21135976, "text input": 0.28404218, "text input pasting": 0.29113006, "upload": 0.29896536, "upload images": 0.29113006, "upload images audio": 0.31765473}}
+{"term": "view", "context": {}}
+{"term": "visible", "context": {}}
+{"term": "vision", "context": {"computer": 0.80823479, "tasks": 0.58886035}}
+{"term": "visual", "context": {"intro": 1.0}}
+{"term": "visualize", "context": {"let": 1.0}}
+{"term": "visualizing", "context": {"alammar": 0.19432736, "concept": 0.24569781, "illustrated": 0.0891814, "jay": 0.23032814, "jay alammar": 0.27475845, "learning": 0.2366767, "learning one": 0.28874438, "learning one concept": 0.29965479, "machine": 0.23355467, "machine learning": 0.28447943, "machine learning one": 0.32470041, "one": 0.18380005, "one concept": 0.26934998, "time": 0.21760594, "transformer": 0.04608187, "transformer jay": 0.25530973, "transformer jay alammar": 0.27256783}}
+{"term": "visualizing machine", "context": {"alammar": 0.22925374, "concept": 0.28168108, "illustrated": 0.12194451, "jay": 0.2659952, "jay alammar": 0.31133961, "learning": 0.27247437, "learning one": 0.32561328, "learning one concept": 0.33674816, "one": 0.21850984, "one concept": 0.30581986, "time": 0.25301125, "transformer": 0.07795826, "transformer jay": 0.29149076, "transformer jay alammar": 0.30910392}}
+{"term": "visualizing machine learning", "context": {"alammar": 0.27817799, "concept": 0.33224739, "illustrated": 0.16750775, "jay": 0.31607022, "jay alammar": 0.36283485, "one": 0.26709758, "one concept": 0.35714222, "time": 0.3026796, "transformer": 0.12214381, "transformer jay": 0.34236432, "transformer jay alammar": 0.36052914}}
+{"term": "vocabulary", "context": {"each": 0.29584871, "each word": 0.59899252, "model": 0.21219115, "output": 0.3848333, "word": 0.37820799, "words": 0.46638876}}
+{"term": "want", "context": {"new": 0.79254596, "out": 0.60981218}}
+{"term": "wanted", "context": {}}
+{"term": "watch", "context": {}}
+{"term": "way", "context": {"one": 1.0}}
+{"term": "ways", "context": {}}
+{"term": "web", "context": {}}
+{"term": "website", "context": {}}
+{"term": "weight", "context": {"one": 0.51200559, "value": 0.85898212}}
+{"term": "weighted", "context": {}}
+{"term": "weights", "context": {}}
+{"term": "welcome", "context": {}}
+{"term": "well", "context": {"one": 0.32318902, "perform": 0.79164088, "transformer": 0.3423342, "work": 0.38943661}}
+{"term": "whether", "context": {}}
+{"term": "while", "context": {"models": 0.46886348, "sense": 0.88327065}}
+{"term": "white", "context": {}}
+{"term": "whose", "context": {}}
+{"term": "why", "context": {}}
+{"term": "wide", "context": {}}
+{"term": "width", "context": {}}
+{"term": "wikipedia", "context": {}}
+{"term": "within", "context": {}}
+{"term": "without", "context": {}}
+{"term": "word", "context": {"another": 0.24862614, "compare": 0.26965243, "contextualized": 0.25095535, "create": 0.24968999, "each": 0.08641814, "embedding": 0.1598401, "embeddings": 0.20947556, "end": 0.27040441, "input": 0.09921043, "itself": 0.31718303, "like": 0.09342466, "model": 0.02366902, "most": 0.18753203, "other": 0.13808933, "probability": 0.19652774, "same": 0.17233244, "see": 0.16065146, "sense": 0.24706477, "since": 0.27040441, "size": 0.1834623, "transformer": 0.04146209, "use": 0.11939974, "using": 0.12006265, "vector": 0.15911246, "vectors": 0.17388919, "vocabulary": 0.20527975, "words": 0.16163973}}
+{"term": "word embeddings", "context": {"contextualized": 1.0}}
+{"term": "word2vec", "context": {}}
+{"term": "words", "context": {"different": 0.28422805, "embedding": 0.24845973, "input": 0.15166871, "into": 0.19340355, "knows": 0.38669382, "look": 0.23448134, "model": 0.0855675, "model knows": 0.4366784, "out": 0.28383335, "say": 0.33319086, "sequence": 0.271823, "vocabulary": 0.3028161, "word": 0.19335864}}
+{"term": "work", "context": {"any": 0.08615118, "attribution": 0.16955065, "attribution noncommercial": 0.18977176, "attribution noncommercial sharealike": 0.19776338, "commons": 0.16955065, "commons attribution": 0.18977176, "commons attribution noncommercial": 0.20659772, "community": 0.2745931, "creative": 0.15835423, "creative commons": 0.1757645, "creative commons attribution": 0.19776338, "learning": 0.03895087, "licensed": 0.16922799, "licensed under": 0.1757645, "make": 0.2824485, "models": 0.04437633, "noncommercial": 0.16955065, "noncommercial sharealike": 0.1757645, "research": 0.39083198, "together": 0.39083198, "under": 0.17331457, "well": 0.26983311}}
+{"term": "workflow", "context": {}}
+{"term": "working", "context": {"start": 1.0}}
+{"term": "works", "context": {"let": 1.0}}
+{"term": "world", "context": {"real": 1.0}}
+{"term": "wrapped", "context": {}}
+{"term": "write", "context": {}}
+{"term": "written", "context": {"january": 1.0}}
+{"term": "year", "context": {}}
+{"term": "years", "context": {"last": 1.0}}
+{"term": "yellow", "context": {}}
+{"term": "yes", "context": {}}
+{"term": "yet", "context": {"just": 1.0}}
+{"term": "zero", "context": {}}
