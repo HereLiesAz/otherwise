@@ -1,0 +1,1613 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+ability	demonstrates	6	0.14318182	8.57046611
+about	all	8	0.19545455	2.04955526
+about	email	18	0.45000000	1.85363650
+about	get	15	0.37500000	2.15832991
+about	get notified	15	0.37500000	2.68895816
+about	know	5	0.12500000	1.39112251
+about	learn	5	0.12045455	3.66351780
+about	learning	5	0.12045455	0.49042417
+about	model	8	0.19772727	0.08424838
+about	more	7	0.16818182	1.59712556
+about	much	5	0.12500000	3.25427197
+about	notified	15	0.37500000	2.57117513
+about	one	7	0.17272727	0.47470110
+about	only	6	0.15000000	1.80813761
+about	original	17	0.42500000	2.74180065
+about	original post	17	0.42500000	2.97664024
+about	other	5	0.12272727	1.57883827
+about	page	17	0.42500000	3.15896179
+about	post	18	0.44772727	1.62302290
+about	posts	15	0.37500000	1.82747567
+about	some	5	0.11818182	2.83076547
+about	subscribe	15	0.37500000	2.20345035
+about	upcoming	15	0.37500000	2.57117513
+about	upcoming posts	15	0.37500000	2.68895816
+about page	email	17	0.42500000	3.12427624
+about page	original	17	0.42500000	4.06959880
+about page	original post	17	0.42500000	4.30443839
+about page	post	17	0.42500000	2.89872594
+about upcoming	email	15	0.37500000	2.71881113
+about upcoming	get	15	0.37500000	3.20582610
+about upcoming	get notified	15	0.37500000	3.73645435
+about upcoming	notified	15	0.37500000	3.61867132
+about upcoming	posts	15	0.37500000	2.87497186
+about upcoming	subscribe	15	0.37500000	3.25094654
+about upcoming posts	email	15	0.37500000	2.90113268
+about upcoming posts	get	15	0.37500000	3.38814766
+about upcoming posts	get notified	15	0.37500000	3.91877591
+about upcoming posts	notified	15	0.37500000	3.80099288
+about upcoming posts	subscribe	15	0.37500000	3.43326809
+above	example	5	0.12500000	4.75362631
+above	same	5	0.12500000	5.59396520
+achieve	performance	5	0.12045455	6.19297971
+across	all	5	0.12045455	5.54040910
+actually	using	5	0.12272727	5.41515574
+add	into	5	0.12500000	4.05880456
+add	like	5	0.12045455	3.69210286
+add	other	5	0.12500000	4.44863834
+address	email	15	0.37500000	4.51057060
+adds	input	6	0.15000000	4.71728361
+after	each	7	0.17045455	3.68457133
+after	model	7	0.17500000	2.88346630
+against	model	5	0.12500000	3.56354140
+alammar	blog	17	0.42500000	1.37251372
+alammar	blog post	17	0.42500000	1.72798813
+alammar	blog post retrieved	17	0.42500000	1.81823501
+alammar	concept	18	0.45000000	1.32534708
+alammar	illustrated	18	0.45000000	0.98157554
+alammar	illustrated transformer	17	0.42500000	1.35870268
+alammar	illustrated transformer blog	17	0.42500000	1.64521584
+alammar	jay	18	0.45000000	1.21902549
+alammar	learning	18	0.45000000	1.21797810
+alammar	learning one	18	0.45000000	1.65224987
+alammar	learning one concept	18	0.45000000	1.73563148
+alammar	machine	18	0.45000000	1.21928751
+alammar	machine learning	18	0.45000000	1.61147636
+alammar	machine learning one	18	0.45000000	1.92668671
+alammar	one	18	0.45000000	0.84181360
+alammar	one concept	18	0.45000000	1.50382986
+alammar	post	17	0.42500000	0.98050660
+alammar	post retrieved	17	0.42500000	1.56877415
+alammar	retrieved	17	0.42500000	1.36928478
+alammar	time	18	0.45000000	1.12007795
+alammar	transformer	17	0.42500000	0.64316061
+alammar	transformer blog	17	0.42500000	1.64521584
+alammar	transformer blog post	17	0.42500000	1.72798813
+alammar	transformer jay	6	0.15000000	1.40538979
+alammar	visualizing	18	0.45000000	1.50382986
+alammar	visualizing machine	18	0.45000000	1.73563148
+alammar	visualizing machine learning	18	0.45000000	2.03791235
+alammar jay	blog	5	0.12500000	2.19212078
+alammar jay	blog post	5	0.12500000	2.54759519
+alammar jay	blog post retrieved	5	0.12500000	2.63784207
+alammar jay	illustrated	5	0.12500000	1.74402419
+alammar jay	illustrated transformer	5	0.12500000	2.17830974
+alammar jay	illustrated transformer blog	5	0.12500000	2.46482290
+alammar jay	post	5	0.12500000	1.80011366
+alammar jay	post retrieved	5	0.12500000	2.38838121
+alammar jay	retrieved	5	0.12500000	2.18889185
+alammar jay	transformer	5	0.12500000	1.46276768
+alammar jay	transformer blog	5	0.12500000	2.46482290
+alammar jay	transformer blog post	5	0.12500000	2.54759519
+alammar visualizing	concept	18	0.45000000	2.07400241
+alammar visualizing	illustrated	8	0.20000000	0.91930065
+alammar visualizing	jay	18	0.45000000	1.96768081
+alammar visualizing	learning	18	0.45000000	1.96663342
+alammar visualizing	learning one	18	0.45000000	2.40090519
+alammar visualizing	learning one concept	18	0.45000000	2.48428680
+alammar visualizing	machine	18	0.45000000	1.96794283
+alammar visualizing	machine learning	18	0.45000000	2.36013168
+alammar visualizing	machine learning one	18	0.45000000	2.67534204
+alammar visualizing	one	18	0.45000000	1.59046892
+alammar visualizing	one concept	18	0.45000000	2.25248519
+alammar visualizing	time	18	0.45000000	1.86873327
+alammar visualizing	transformer	7	0.17500000	0.50451274
+alammar visualizing	transformer jay	6	0.15000000	2.15404511
+alammar visualizing machine	concept	18	0.45000000	2.35712866
+alammar visualizing machine	illustrated	8	0.20000000	1.20242691
+alammar visualizing machine	jay	18	0.45000000	2.25080707
+alammar visualizing machine	learning	18	0.45000000	2.24975968
+alammar visualizing machine	learning one	18	0.45000000	2.68403145
+alammar visualizing machine	learning one concept	18	0.45000000	2.76741306
+alammar visualizing machine	one	18	0.45000000	1.87359518
+alammar visualizing machine	one concept	18	0.45000000	2.53561144
+alammar visualizing machine	time	18	0.45000000	2.15185953
+alammar visualizing machine	transformer	7	0.17500000	0.78763900
+alammar visualizing machine	transformer jay	6	0.15000000	2.43717137
+algorithm	using	5	0.12272727	5.41515574
+all	data	5	0.12045455	3.71768740
+all	each	6	0.14545455	1.37665508
+all	example	5	0.12272727	2.26256580
+all	however	5	0.12045455	3.44227542
+all	into	6	0.14772727	2.14641710
+all	learn	5	0.12272727	4.45421933
+all	let	5	0.12272727	1.47391800
+all	make	5	0.12045455	4.07262170
+all	model	8	0.19772727	0.85625777
+all	most	6	0.14318182	3.48709969
+all	need	7	0.17045455	3.56263121
+all	one	6	0.14545455	1.07486024
+all	only	5	0.11590909	2.32231789
+all	other	5	0.11818182	2.31310733
+all	positive	5	0.12500000	5.54040910
+all	size	5	0.12045455	3.17210693
+all	there	6	0.15000000	3.64328911
+all	until	5	0.12500000	5.54040910
+all	using	9	0.21363636	2.78525878
+allows	information	5	0.12272727	5.98284796
+allows	input	6	0.15000000	3.74788305
+allows	model	5	0.12272727	2.39347015
+amount	model	5	0.12272727	3.56354140
+another	model	6	0.14545455	2.56913289
+another	one	5	0.12272727	2.92486135
+another	word	5	0.12500000	4.02808360
+answer	question	6	0.14318182	8.57046611
+any	code	5	0.11363636	3.04248680
+any	corrections	8	0.20000000	4.06013003
+any	feedback	8	0.20000000	3.45399423
+any	know	19	0.47045455	3.10685073
+any	let	19	0.47045455	2.43598597
+any	model	6	0.14545455	0.16756596
+any	models	6	0.14318182	0.68266893
+any	note	17	0.42500000	3.35810968
+any	number	7	0.16818182	3.61636864
+any	please	7	0.17045455	4.25587461
+any	posts	17	0.42500000	2.34298142
+any	posts let	17	0.42500000	3.21283217
+any	training	5	0.12045455	1.55498923
+any	translate	17	0.42500000	3.36698285
+any	twitter	8	0.20000000	3.62726595
+any	using	5	0.12500000	1.86763040
+any	work	5	0.11363636	0.99362868
+any corrections	feedback	8	0.20000000	5.56643504
+any corrections	please	5	0.12500000	6.05816049
+any corrections	twitter	8	0.20000000	5.73970676
+application	machine	5	0.12045455	4.46664281
+applications	like	5	0.12045455	4.00672957
+applications	machine	6	0.15000000	3.87717406
+architecture	encoder	6	0.15000000	4.27347524
+architecture	language	5	0.12272727	3.26941879
+architecture	model	6	0.14545455	2.20497158
+architecture	transformer	6	0.14772727	2.60460870
+art	state	11	0.26136364	7.51510381
+article	community	11	0.25909091	6.67445367
+article	transformer	5	0.12500000	2.82510880
+articles	back	9	0.20454545	6.19642206
+articles	blog	10	0.22727273	3.61231669
+articles	more	10	0.22727273	4.17355087
+attention	decoder	7	0.17500000	2.66188531
+attention	each	5	0.12272727	0.92464930
+attention	encoder	8	0.19772727	2.61188303
+attention	feed	5	0.12272727	3.76664748
+attention	feed forward	5	0.12272727	4.55593852
+attention	ffnn	6	0.15000000	3.61607462
+attention	forward	5	0.12272727	3.01483838
+attention	however	5	0.12272727	3.17886081
+attention	just	6	0.15000000	2.58415370
+attention	just like	6	0.15000000	3.43914391
+attention	later	6	0.15000000	4.65216655
+attention	layer	7	0.17500000	2.61185127
+attention	layers	8	0.20000000	3.39000281
+attention	like	6	0.15000000	1.54991740
+attention	matrices	7	0.17272727	4.01688166
+attention	only	6	0.15000000	2.29804026
+attention	passes	7	0.17500000	3.87200799
+attention	passes through	6	0.15000000	4.15969006
+attention	see	6	0.15000000	2.80547029
+attention	self	8	0.20000000	2.58493771
+attention	through	7	0.17500000	2.62296250
+attention	transformer	8	0.19772727	0.95828396
+attention	used	6	0.15000000	2.90260743
+attention	uses	6	0.14772727	3.57475647
+attention	using	6	0.15000000	2.14951199
+attention ffnn	encoder	6	0.15000000	4.90812621
+attention ffnn	self	6	0.15000000	4.86975220
+attention layer	self	5	0.12500000	5.56289938
+attribution	commons	17	0.42500000	2.20437756
+attribution	creative	17	0.42500000	2.07084617
+attribution	creative commons	17	0.42500000	2.27848553
+attribution	example	17	0.42500000	2.80771616
+attribution	international	17	0.42500000	2.27848553
+attribution	international license	17	0.42500000	2.35852824
+attribution	license	17	0.42500000	2.27848553
+attribution	licensed	17	0.42500000	2.20056513
+attribution	licensed under	17	0.42500000	2.27848553
+attribution	noncommercial	17	0.42500000	2.20437756
+attribution	noncommercial sharealike	17	0.42500000	2.27848553
+attribution	sharealike	17	0.42500000	2.13538469
+attribution	under	17	0.42500000	2.19676718
+attribution	work	17	0.42500000	1.99740687
+attribution noncommercial	commons	17	0.42500000	2.44553962
+attribution noncommercial	creative	17	0.42500000	2.31200823
+attribution noncommercial	creative commons	17	0.42500000	2.51964759
+attribution noncommercial	international	17	0.42500000	2.51964759
+attribution noncommercial	international license	17	0.42500000	2.59969030
+attribution noncommercial	license	17	0.42500000	2.51964759
+attribution noncommercial	licensed	17	0.42500000	2.44172719
+attribution noncommercial	licensed under	17	0.42500000	2.51964759
+attribution noncommercial	sharealike	17	0.42500000	2.37654675
+attribution noncommercial	under	17	0.42500000	2.43792923
+attribution noncommercial	work	17	0.42500000	2.23856893
+attribution noncommercial sharealike	commons	17	0.42500000	2.54084980
+attribution noncommercial sharealike	creative	17	0.42500000	2.40731841
+attribution noncommercial sharealike	creative commons	17	0.42500000	2.61495777
+attribution noncommercial sharealike	international	17	0.42500000	2.61495777
+attribution noncommercial sharealike	international license	17	0.42500000	2.69500048
+attribution noncommercial sharealike	license	17	0.42500000	2.61495777
+attribution noncommercial sharealike	licensed	17	0.42500000	2.53703737
+attribution noncommercial sharealike	licensed under	17	0.42500000	2.61495777
+attribution noncommercial sharealike	under	17	0.42500000	2.53323941
+attribution noncommercial sharealike	work	17	0.42500000	2.33387911
+audio	images	5	0.11590909	6.08488535
+audio	text	5	0.11363636	4.93977922
+available	made	5	0.11818182	7.46657677
+available	models	8	0.19090909	3.27818545
+available	time	5	0.12272727	3.10939322
+back	blog	12	0.27272727	4.11741164
+based	both	5	0.12272727	7.10412904
+based	tokens	5	0.12500000	5.63499868
+based	transformer	5	0.12500000	2.34553572
+based	well	5	0.12272727	5.04102392
+based	word	5	0.12500000	3.57190340
+batch	models	8	0.20000000	3.50282533
+batch	size	7	0.16136364	5.56878244
+beam	search	5	0.12272727	7.57780240
+because	model	14	0.34090909	3.56354140
+before	let	8	0.19772727	3.95924784
+before	model	8	0.20000000	2.87609224
+bert	embeddings	5	0.12500000	3.85673016
+bert	input	5	0.12500000	2.62429784
+bert	like	6	0.14545455	2.87412528
+bert	models	5	0.11818182	1.94531749
+bert	pre	5	0.12500000	4.08828078
+bert	process	5	0.12500000	3.49936262
+bert	sentence	5	0.12500000	5.40025925
+bert	used	5	0.12500000	4.07526541
+better	get	5	0.12500000	4.30443839
+better	like	5	0.12500000	4.12241397
+billion	gpt	5	0.12045455	6.80009783
+blank	fill	5	0.12500000	8.70626765
+block	transformer	5	0.12500000	3.94767433
+blog	github	19	0.47045455	1.98096506
+blog	https	20	0.49318182	2.00781706
+blog	https jalammar	17	0.42500000	2.11207807
+blog	https jalammar github	17	0.42500000	2.19212078
+blog	illustrated	17	0.42500000	1.42346605
+blog	illustrated transformer	17	0.42500000	1.85775159
+blog	jalammar	17	0.42500000	2.03797010
+blog	jalammar github	17	0.42500000	2.11207807
+blog	jay	5	0.12500000	0.43714056
+blog	more	10	0.22727273	1.80685838
+blog	more articles	10	0.22727273	4.67702743
+blog	post	25	0.60909091	1.83943388
+blog	post retrieved	17	0.42500000	2.06782306
+blog	retrieved	17	0.42500000	1.86833370
+blog	transformer	17	0.42500000	1.14220953
+blog post	github	17	0.42500000	2.23482929
+blog post	https	17	0.42500000	2.21450273
+blog post	https jalammar	17	0.42500000	2.46755248
+blog post	https jalammar github	17	0.42500000	2.54759519
+blog post	illustrated	17	0.42500000	1.77894045
+blog post	illustrated transformer	17	0.42500000	2.21322600
+blog post	jalammar	17	0.42500000	2.39344451
+blog post	jalammar github	17	0.42500000	2.46755248
+blog post	jay	5	0.12500000	0.79261497
+blog post	retrieved	17	0.42500000	2.22380811
+blog post	transformer	17	0.42500000	1.49768394
+blog post retrieved	github	17	0.42500000	2.32507617
+blog post retrieved	https	17	0.42500000	2.30474961
+blog post retrieved	https jalammar	17	0.42500000	2.55779936
+blog post retrieved	https jalammar github	17	0.42500000	2.63784207
+blog post retrieved	illustrated	17	0.42500000	1.86918733
+blog post retrieved	illustrated transformer	17	0.42500000	2.30347288
+blog post retrieved	jalammar	17	0.42500000	2.48369139
+blog post retrieved	jalammar github	17	0.42500000	2.55779936
+blog post retrieved	jay	5	0.12500000	0.88286185
+blog post retrieved	transformer	17	0.42500000	1.58793082
+blue	red	5	0.12500000	8.01312047
+box	model	5	0.12272727	3.56354140
+broken	down	5	0.12500000	6.39139473
+broken	down into	5	0.12500000	7.54311684
+broken	into	6	0.15000000	4.16439232
+broken down	into	5	0.12500000	5.14522157
+building	key	7	0.17272727	6.22653786
+building	systems	6	0.14318182	7.77912691
+case	each	6	0.15000000	3.79312674
+case	image	5	0.12272727	4.72441711
+cases	use	8	0.18863636	5.41043079
+check	out	8	0.19545455	6.44261241
+chinese	translations	5	0.12500000	8.70626765
+chunks	into	5	0.12272727	5.14522157
+closer	look	5	0.12500000	5.88056911
+code	generate	5	0.12045455	4.72072004
+code	get	6	0.14318182	3.11244178
+code	here	8	0.19090909	4.99145573
+code	like	5	0.12045455	2.75757454
+code	line	5	0.11590909	6.68532232
+code	model	6	0.13863636	1.64613674
+com	github	7	0.16590909	3.49881557
+com	https	9	0.21136364	3.72062906
+com	https github	7	0.16590909	7.23713729
+comes	transformer	5	0.12045455	3.27357534
+comes	two	5	0.11590909	5.11348300
+commons	creative	17	0.42500000	2.07084617
+commons	international	17	0.42500000	2.27848553
+commons	international license	17	0.42500000	2.35852824
+commons	license	17	0.42500000	2.27848553
+commons	licensed	17	0.42500000	2.20056513
+commons	licensed under	17	0.42500000	2.27848553
+commons	noncommercial	17	0.42500000	2.20437756
+commons	noncommercial sharealike	17	0.42500000	2.27848553
+commons	sharealike	17	0.42500000	2.13538469
+commons	under	17	0.42500000	2.19676718
+commons	work	17	0.42500000	1.99740687
+commons attribution	creative	17	0.42500000	2.31200823
+commons attribution	international	17	0.42500000	2.51964759
+commons attribution	international license	17	0.42500000	2.59969030
+commons attribution	license	17	0.42500000	2.51964759
+commons attribution	licensed	17	0.42500000	2.44172719
+commons attribution	licensed under	17	0.42500000	2.51964759
+commons attribution	noncommercial	17	0.42500000	2.44553962
+commons attribution	noncommercial sharealike	17	0.42500000	2.51964759
+commons attribution	sharealike	17	0.42500000	2.37654675
+commons attribution	under	17	0.42500000	2.43792923
+commons attribution	work	17	0.42500000	2.23856893
+commons attribution noncommercial	creative	17	0.42500000	2.51267892
+commons attribution noncommercial	international	17	0.42500000	2.72031829
+commons attribution noncommercial	international license	17	0.42500000	2.80036099
+commons attribution noncommercial	license	17	0.42500000	2.72031829
+commons attribution noncommercial	licensed	17	0.42500000	2.64239788
+commons attribution noncommercial	licensed under	17	0.42500000	2.72031829
+commons attribution noncommercial	sharealike	17	0.42500000	2.57721744
+commons attribution noncommercial	under	17	0.42500000	2.63859993
+commons attribution noncommercial	work	17	0.42500000	2.43923962
+community	great	5	0.12045455	7.06815394
+community	research	5	0.12045455	5.58312474
+community	work	6	0.14318182	3.13415203
+compare	each	6	0.15000000	3.78482794
+compare	word	5	0.12500000	4.38558465
+compared	performance	5	0.11363636	6.19297971
+complex	models	6	0.14090909	4.09439272
+computer	vision	5	0.12045455	8.05964049
+concept	jay	18	0.45000000	1.61374936
+concept	jay alammar	18	0.45000000	1.94562124
+concept	jay alammar visualizing	18	0.45000000	2.19007458
+concept	learning	18	0.45000000	1.61270196
+concept	learning one	18	0.45000000	2.04697373
+concept	machine	18	0.45000000	1.61401138
+concept	machine learning	18	0.45000000	2.00620023
+concept	machine learning one	18	0.45000000	2.32141058
+concept	models	5	0.12500000	0.00000000
+concept	one	18	0.45000000	1.23653747
+concept	time	18	0.45000000	1.51480181
+concept	transformer	7	0.17500000	0.15058129
+concept	transformer jay	6	0.15000000	1.80011366
+concept	transformer jay alammar	6	0.15000000	1.93364505
+concept	visualizing	18	0.45000000	1.89855373
+concept	visualizing machine	18	0.45000000	2.13035534
+concept	visualizing machine learning	18	0.45000000	2.43263621
+containing	prompt	6	0.15000000	6.10965701
+contains	each	6	0.14545455	3.34036067
+contains	examples	5	0.12045455	6.71223266
+contains	value	6	0.15000000	5.37120419
+contextualized	embeddings	6	0.15000000	4.85110364
+contextualized	word	6	0.15000000	4.07542972
+contextualized	word embeddings	6	0.15000000	7.42533381
+contextualized word	embeddings	6	0.15000000	5.94971593
+correct	output	5	0.12500000	5.33023269
+corrections	feedback	8	0.20000000	5.43290364
+corrections	twitter	8	0.20000000	5.60617536
+create	first	6	0.14318182	4.67278584
+create	three	5	0.12045455	6.27953901
+create	word	5	0.12500000	4.03971164
+created	pytorch	5	0.12045455	8.74330893
+creative	international	17	0.42500000	2.14495414
+creative	international license	17	0.42500000	2.22499685
+creative	license	17	0.42500000	2.14495414
+creative	licensed	17	0.42500000	2.06703374
+creative	licensed under	17	0.42500000	2.14495414
+creative	noncommercial	17	0.42500000	2.07084617
+creative	noncommercial sharealike	17	0.42500000	2.14495414
+creative	sharealike	17	0.42500000	2.00185330
+creative	under	17	0.42500000	2.06323578
+creative	work	17	0.42500000	1.86387548
+creative commons	international	17	0.42500000	2.35259351
+creative commons	international license	17	0.42500000	2.43263621
+creative commons	license	17	0.42500000	2.35259351
+creative commons	licensed	17	0.42500000	2.27467310
+creative commons	licensed under	17	0.42500000	2.35259351
+creative commons	noncommercial	17	0.42500000	2.27848553
+creative commons	noncommercial sharealike	17	0.42500000	2.35259351
+creative commons	sharealike	17	0.42500000	2.20949266
+creative commons	under	17	0.42500000	2.27087515
+creative commons	work	17	0.42500000	2.07151484
+creative commons attribution	international	17	0.42500000	2.61495777
+creative commons attribution	international license	17	0.42500000	2.69500048
+creative commons attribution	license	17	0.42500000	2.61495777
+creative commons attribution	licensed	17	0.42500000	2.53703737
+creative commons attribution	licensed under	17	0.42500000	2.61495777
+creative commons attribution	noncommercial	17	0.42500000	2.54084980
+creative commons attribution	noncommercial sharealike	17	0.42500000	2.61495777
+creative commons attribution	sharealike	17	0.42500000	2.47185693
+creative commons attribution	under	17	0.42500000	2.53323941
+creative commons attribution	work	17	0.42500000	2.33387911
+cross	entropy	6	0.14318182	8.57046611
+current	relevant	5	0.12045455	7.20826930
+data	language	5	0.12272727	2.99385808
+data	model	8	0.18863636	2.18936840
+data	text	5	0.12272727	3.83884717
+data	training	8	0.19090909	3.77735902
+database	vector	5	0.12045455	5.80985358
+dataset	datasets	7	0.15909091	5.13231817
+dataset	enough	5	0.12500000	4.85983364
+dataset	label	5	0.11818182	6.27745047
+dataset	large	6	0.15000000	3.62977240
+dataset	large enough	5	0.12500000	6.27745047
+dataset	load	5	0.11363636	4.78230170
+dataset	model	6	0.14772727	1.30177830
+dataset	train	6	0.14318182	4.95252506
+dataset	training	9	0.21590909	3.25728236
+dataset	validation	5	0.12045455	6.27745047
+datasets	import	5	0.11363636	6.62682611
+datasets	load	5	0.11363636	5.82482453
+datasets	load dataset	5	0.11363636	7.31997329
+decoder	encoder	8	0.19772727	3.12695904
+decoder	information	5	0.12500000	4.22002992
+decoder	input	6	0.15000000	1.96671588
+decoder	just	7	0.17500000	3.25338040
+decoder	just like	6	0.15000000	3.95421993
+decoder	layers	7	0.17500000	3.77154743
+decoder	like	6	0.15000000	2.06499342
+decoder	only	7	0.17500000	2.96726696
+decoder	reached	6	0.15000000	5.77337837
+decoder	self	7	0.17500000	2.96648233
+decoder	self attention	7	0.17500000	3.19749994
+decoder	stack	7	0.17500000	5.08023119
+decoder	transformer	8	0.20000000	1.48478867
+decoding	greedy	5	0.12500000	8.70626765
+deep	learning	7	0.17045455	4.46533339
+deeper	into	5	0.12272727	5.14522157
+define	use	5	0.12045455	5.41043079
+details	more	5	0.12272727	5.23826160
+different	each	7	0.16818182	2.42215183
+different	model	9	0.21363636	1.83395917
+different	models	8	0.18636364	2.22823496
+different	one	5	0.12500000	1.82362508
+different	same	5	0.11590909	3.94606101
+different	tasks	6	0.14772727	4.26074106
+different	text	5	0.12272727	3.35898377
+different	words	5	0.12500000	3.86050700
+difficult	time	5	0.12045455	4.36743324
+diffusion	image	5	0.12272727	4.42431252
+diffusion	images	5	0.12272727	5.66956794
+diffusion	stable	5	0.12272727	6.45593325
+dimension	embedding	5	0.12500000	5.98497223
+don	model	5	0.11818182	3.56354140
+dot	product	5	0.12500000	8.70626765
+down	each	5	0.12272727	3.22089249
+down	into	6	0.14772727	4.16055354
+during	model	6	0.14772727	2.06804774
+during	process	7	0.17045455	4.23995558
+during	training	9	0.21590909	4.02355180
+during	training process	5	0.12500000	7.04371992
+each	embedding	5	0.12500000	1.66966831
+each	embeddings	5	0.12500000	1.63441202
+each	example	7	0.17045455	1.44162451
+each	figure	5	0.12500000	2.86490744
+each	first	7	0.17500000	1.69248299
+each	get	6	0.15000000	0.86460322
+each	image	5	0.12272727	1.18927175
+each	input	11	0.27500000	1.19043706
+each	into	6	0.14545455	0.98146756
+each	layer	8	0.20000000	1.87804406
+each	layers	6	0.15000000	2.23498212
+each	list	5	0.12500000	3.61080518
+each	look	5	0.12045455	1.52822392
+each	matrix	5	0.12500000	3.69781656
+each	model	11	0.27045455	0.02002779
+each	need	8	0.19318182	2.53834900
+each	network	5	0.12500000	2.05441649
+each	neural	5	0.12500000	2.22242966
+each	neural network	5	0.12500000	3.69781656
+each	number	7	0.17045455	2.86201308
+each	one	9	0.22045455	0.34124278
+each	other	8	0.19545455	1.66676555
+each	output	10	0.24545455	1.68972682
+each	outputs	6	0.14772727	2.84503924
+each	own	5	0.12500000	3.69781656
+each	pass	5	0.12045455	2.65082864
+each	position	5	0.12500000	3.01380186
+each	probability	5	0.12500000	2.38948374
+each	process	10	0.24545455	1.95184252
+each	processes	6	0.14318182	4.39096374
+each	resulting	5	0.12500000	3.22781293
+each	row	7	0.17272727	3.84649976
+each	same	7	0.17045455	2.28196340
+each	score	5	0.12500000	3.29235145
+each	see	8	0.20000000	2.22581375
+each	sequence	5	0.12500000	2.05970285
+each	set	6	0.14545455	3.41404839
+each	single	5	0.12500000	3.09002923
+each	size	7	0.17045455	2.36985778
+each	specific	6	0.14318182	2.70221599
+each	step	8	0.20000000	2.32295090
+each	three	6	0.15000000	3.31792829
+each	time	5	0.12500000	0.05212933
+each	training	6	0.14545455	0.97580182
+each	two	8	0.19772727	1.96931929
+each	used	5	0.12272727	1.83459813
+each	value	5	0.12500000	2.07573169
+each	values	6	0.15000000	2.85051870
+each	vector	6	0.15000000	1.67687123
+each	vectors	5	0.12500000	1.92440623
+each	vocabulary	6	0.15000000	2.71698731
+each	word	8	0.20000000	1.32874173
+each word	embedding	5	0.12500000	4.59867786
+each word	model	5	0.12500000	2.17724704
+each word	vector	5	0.12500000	4.42355922
+each word	vocabulary	5	0.12500000	5.46367530
+earlier	feedback	7	0.17500000	5.91949430
+earlier	post	6	0.14772727	3.50358052
+email	get	15	0.37500000	1.90050080
+email	get notified	15	0.37500000	2.43112906
+email	get notified about	15	0.37500000	2.90113268
+email	link	17	0.42500000	2.31334602
+email	notified	15	0.37500000	2.31334602
+email	notified about	15	0.37500000	2.71881113
+email	notified about upcoming	15	0.37500000	3.12427624
+email	original	17	0.42500000	2.48397154
+email	original post	17	0.42500000	2.71881113
+email	page	17	0.42500000	2.90113268
+email	post	17	0.42500000	1.31309868
+email	posts	15	0.37500000	1.56964656
+email	subscribe	15	0.37500000	1.94562124
+email	translation	17	0.42500000	2.29392793
+email	upcoming	15	0.37500000	2.31334602
+email	upcoming posts	15	0.37500000	2.43112906
+embedding	embeddings	8	0.20000000	3.69842413
+embedding	input	5	0.12500000	1.99598818
+embedding	sequence	5	0.12500000	3.65371133
+embedding	size	6	0.15000000	3.83603289
+embedding	trained	5	0.12500000	3.81228876
+embedding	used	5	0.12500000	3.44695575
+embedding	vector	10	0.25000000	3.78170533
+embedding	vectors	7	0.17500000	3.85488695
+embedding	word	5	0.12500000	2.45274658
+embedding	words	5	0.12500000	3.40475540
+embedding vector	vectors	6	0.15000000	6.23971014
+embeddings	input	9	0.22272727	2.53836618
+embeddings	other	5	0.12500000	2.77850363
+embeddings	process	5	0.12500000	2.83579666
+embeddings	prompt	5	0.12272727	3.33475615
+embeddings	transformer	5	0.12500000	1.19112260
+embeddings	used	5	0.12272727	3.39335032
+embeddings	vectors	5	0.12500000	3.48315842
+embeddings	word	10	0.25000000	3.11063747
+encoder	ffnn	6	0.15000000	3.95904566
+encoder	however	5	0.12272727	3.52183185
+encoder	just	7	0.17500000	3.08127542
+encoder	just like	7	0.17500000	3.93626563
+encoder	like	7	0.17500000	2.04703913
+encoder	model	6	0.14772727	0.62560122
+encoder	only	5	0.12272727	2.44034060
+encoder	self	6	0.15000000	2.64022668
+encoder	self attention	6	0.15000000	2.87124429
+encoder	self attention ffnn	6	0.15000000	5.60127339
+encoder	stack	7	0.17500000	4.90812621
+encoder	start	6	0.15000000	3.81966630
+encoder	transformer	5	0.12500000	0.84268007
+encoder	two	5	0.12500000	2.72105401
+encoder decoder	just	6	0.15000000	4.75118516
+encoder decoder	just like	6	0.15000000	5.60617536
+encoder decoder	like	6	0.15000000	3.71694886
+end	sentence	7	0.17272727	6.86815130
+end	word	6	0.15000000	4.40786969
+enough	large	6	0.14772727	4.62570528
+enough	model	5	0.12045455	2.10888329
+enough	models	5	0.12272727	2.65842675
+enough dataset	large	5	0.12500000	5.87626802
+entire	through	6	0.14545455	5.73445556
+even	more	6	0.14318182	4.53720924
+even	training	6	0.14545455	4.45425183
+exact	model	7	0.17500000	3.56354140
+example	first	7	0.16818182	2.70855241
+example	let	9	0.21590909	1.94517524
+example	like	6	0.15000000	1.73838854
+example	look	5	0.12045455	2.58403367
+example	model	9	0.22500000	0.89183390
+example	more	6	0.14772727	2.14582152
+example	say	6	0.15000000	4.19401052
+example	see	7	0.17272727	3.13502003
+example	simple	6	0.14772727	5.44677349
+example	size	7	0.16818182	3.41224451
+example	step	5	0.12500000	2.90875702
+example	train	5	0.12500000	3.98604654
+example	training	7	0.17500000	2.21653391
+example	use	7	0.17272727	2.47433678
+example	using	6	0.14772727	2.32271566
+examples	look	6	0.14545455	5.27727825
+expect	model	7	0.17500000	3.56354140
+face	hub	6	0.13636364	6.17690924
+face	hugging	12	0.27272727	6.62493396
+face	models	5	0.11363636	2.56833642
+face hub	hugging	5	0.11363636	7.27552153
+fast	language	5	0.12045455	3.51068418
+fast	language models	5	0.12045455	5.09134313
+fast	models	8	0.19545455	3.29124465
+feed	forward	6	0.14772727	5.17490117
+feed	network	6	0.15000000	5.07873622
+feed	through	5	0.12500000	4.26114983
+feed forward	network	5	0.12500000	5.68570571
+feedback	post	5	0.12500000	2.11026858
+feedback	twitter	8	0.20000000	5.00003956
+feel	free	6	0.14545455	8.55471776
+few	last	7	0.17272727	6.90644667
+few	over	5	0.12500000	6.75198650
+ffnn	layer	7	0.17500000	4.23526728
+ffnn	self	6	0.15000000	3.92067165
+ffnn	self attention	6	0.15000000	4.15168925
+figure	following	6	0.15000000	5.72441919
+figure	shows	6	0.15000000	6.13875748
+figure	two	6	0.15000000	4.48231352
+final	image	5	0.12272727	4.85794850
+final	output	5	0.11590909	4.60809797
+fine	model	6	0.14545455	2.15790407
+fine	models	5	0.11590909	2.46169795
+fine	tuned	5	0.11590909	7.14908043
+fine	tuning	9	0.21590909	7.14908043
+fine tuning	model	5	0.12045455	2.86100448
+fine tuning	use	5	0.12272727	4.72658600
+first	input	9	0.22272727	2.25996491
+first	let	11	0.26590909	2.37801346
+first	look	9	0.21818182	3.40263113
+first	model	6	0.14772727	0.69564250
+first	need	6	0.14318182	3.51918339
+first	output	6	0.15000000	2.47760126
+first	prompt	7	0.17500000	3.41117626
+first	sequence	5	0.12500000	3.34005377
+first	step	6	0.14772727	3.30035228
+first	time	5	0.12272727	1.31413112
+first	training	5	0.12500000	2.10460285
+first	use	5	0.12272727	2.35712866
+first	using	6	0.14772727	2.54725684
+first look	let	5	0.12500000	4.65812570
+following	let	5	0.12272727	3.00166285
+following	model	5	0.12272727	1.90707855
+following	shows	5	0.12500000	5.84437851
+following	using	5	0.12272727	3.75869289
+forward	layer	5	0.12272727	3.47988037
+forward	model	5	0.12500000	1.33842657
+forward	network	5	0.12500000	4.14460557
+forward	one	5	0.12272727	1.84570493
+forward	pass	6	0.14545455	4.92960889
+forward	through	5	0.12500000	3.50934073
+forward	training	5	0.12045455	2.87739973
+found	useful	5	0.12272727	8.72461679
+function	model	6	0.14545455	3.56354140
+future	more	5	0.12045455	5.23826160
+generate	model	6	0.15000000	1.81830194
+generate	models	7	0.17272727	2.49023187
+generate	output	5	0.12272727	3.38432254
+generate	process	5	0.12272727	3.64643824
+generate	using	7	0.17045455	3.79774966
+generated	image	5	0.12272727	3.99044793
+generated	left	6	0.15000000	6.59430292
+generated	right	6	0.15000000	6.59430292
+generated	using	6	0.14545455	4.05257790
+generates	model	5	0.12272727	3.56354140
+generating	images	5	0.12272727	6.76818023
+generation	image	5	0.12272727	3.52797257
+generation	language	5	0.12045455	2.78424327
+generation	model	5	0.12500000	1.58693830
+generation	models	6	0.14545455	2.26933952
+generation	quality	5	0.12272727	5.63724424
+generation	text	6	0.14545455	3.81782353
+generation	use	5	0.12045455	3.39678642
+get	just	6	0.14090909	2.26091657
+get	more	5	0.12272727	1.51123038
+get	notified	15	0.37500000	2.80036099
+get	notified about	15	0.37500000	3.20582610
+get	notified about upcoming	15	0.37500000	3.61129121
+get	only	7	0.17272727	2.17840208
+get	posts	15	0.37500000	2.05666154
+get	see	5	0.12045455	2.32539068
+get	subscribe	15	0.37500000	2.43263621
+get	upcoming	15	0.37500000	2.80036099
+get	upcoming posts	15	0.37500000	2.91814403
+get notified	posts	15	0.37500000	2.58728979
+get notified	subscribe	15	0.37500000	2.96326447
+get notified	upcoming	15	0.37500000	3.33098925
+get notified	upcoming posts	15	0.37500000	3.44877228
+get notified about	posts	15	0.37500000	3.05729342
+get notified about	subscribe	15	0.37500000	3.43326809
+get notified about	upcoming	15	0.37500000	3.80099288
+get notified about	upcoming posts	15	0.37500000	3.91877591
+github	https	22	0.53863636	2.10377210
+github	https jalammar	17	0.42500000	2.11987032
+github	illustrated	17	0.42500000	1.43125829
+github	illustrated transformer	17	0.42500000	1.86554384
+github	illustrated transformer blog	17	0.42500000	2.15205701
+github	jalammar	17	0.42500000	2.04576235
+github	post	17	0.42500000	1.48734776
+github	post retrieved	17	0.42500000	2.07561531
+github	retrieved	17	0.42500000	1.87612595
+github	transformer	17	0.42500000	1.15000178
+github	transformer blog	17	0.42500000	2.15205701
+github	transformer blog post	17	0.42500000	2.23482929
+github	update	12	0.27272727	4.68481968
+github com	https	7	0.16590909	4.66449312
+goes	into	5	0.12500000	5.14522157
+google	models	5	0.12272727	3.41054793
+google	use	5	0.12045455	4.70789387
+gpt	language	5	0.12045455	2.85467655
+gpt	language models	5	0.12045455	4.43533550
+gpt	like	5	0.12045455	2.87235006
+gpt	model	7	0.16818182	1.95410349
+gpt	models	8	0.19090909	2.61170652
+gpu	model	5	0.11363636	3.56354140
+green	red	5	0.12500000	8.01312047
+guide	model	5	0.12500000	3.56354140
+having	one	5	0.12500000	3.30071154
+having	other	6	0.15000000	4.92891955
+help	input	6	0.15000000	3.61867132
+help	input sequence	6	0.15000000	7.42533381
+help	sequence	6	0.15000000	5.27639447
+here	input	5	0.11363636	2.50462322
+here	like	7	0.17500000	3.03468318
+here	other	5	0.12045455	3.38066388
+here	see	7	0.17272727	4.27716399
+here	stable	6	0.15000000	5.61951689
+here	text	5	0.11590909	3.45001897
+hidden	state	6	0.15000000	7.51510381
+high	level	11	0.26590909	7.31997329
+high	models	5	0.11590909	2.63259081
+high	quality	5	0.11818182	6.18981265
+highest	model	5	0.12500000	2.46492911
+highest	probability	5	0.12500000	5.60617536
+highest	score	5	0.12500000	6.50904308
+however	just	6	0.15000000	3.97102660
+however	model	7	0.17272727	1.82584915
+however	tasks	6	0.14318182	4.43393994
+however	transformer	6	0.15000000	2.06890348
+https	huggingface	8	0.18181818	4.66449312
+https	illustrated	17	0.42500000	1.41093173
+https	illustrated transformer	17	0.42500000	1.84521728
+https	illustrated transformer blog	17	0.42500000	2.13173045
+https	jalammar	17	0.42500000	2.02543579
+https	jalammar github	17	0.42500000	2.09954376
+https	post	17	0.42500000	1.46702120
+https	post retrieved	17	0.42500000	2.05528875
+https	retrieved	17	0.42500000	1.85579939
+https	transformer	17	0.42500000	1.12967522
+https	transformer blog	17	0.42500000	2.13173045
+https	transformer blog post	17	0.42500000	2.21450273
+https jalammar	illustrated	17	0.42500000	1.66398148
+https jalammar	illustrated transformer	17	0.42500000	2.09826703
+https jalammar	illustrated transformer blog	17	0.42500000	2.38478019
+https jalammar	post	17	0.42500000	1.72007095
+https jalammar	post retrieved	17	0.42500000	2.30833850
+https jalammar	retrieved	17	0.42500000	2.10884914
+https jalammar	transformer	17	0.42500000	1.38272497
+https jalammar	transformer blog	17	0.42500000	2.38478019
+https jalammar	transformer blog post	17	0.42500000	2.46755248
+https jalammar github	illustrated	17	0.42500000	1.74402419
+https jalammar github	illustrated transformer	17	0.42500000	2.17830974
+https jalammar github	illustrated transformer blog	17	0.42500000	2.46482290
+https jalammar github	post	17	0.42500000	1.80011366
+https jalammar github	post retrieved	17	0.42500000	2.38838121
+https jalammar github	retrieved	17	0.42500000	2.18889185
+https jalammar github	transformer	17	0.42500000	1.46276768
+https jalammar github	transformer blog	17	0.42500000	2.46482290
+https jalammar github	transformer blog post	17	0.42500000	2.54759519
+hub	hugging	6	0.13636364	6.17690924
+hub	hugging face	6	0.13636364	6.91450818
+hugging face	models	5	0.11363636	3.30593536
+illustrated	illustrated transformer blog	17	0.42500000	1.69616817
+illustrated	jalammar	17	0.42500000	1.58987351
+illustrated	jalammar github	17	0.42500000	1.66398148
+illustrated	jay	13	0.32500000	0.94455542
+illustrated	jay alammar	8	0.20000000	0.79091948
+illustrated	jay alammar visualizing	8	0.20000000	1.03537282
+illustrated	learning	8	0.20000000	0.45800021
+illustrated	learning one	8	0.20000000	0.89227198
+illustrated	learning one concept	8	0.20000000	0.97565359
+illustrated	machine	8	0.20000000	0.45930962
+illustrated	machine learning	8	0.20000000	0.85149847
+illustrated	machine learning one	8	0.20000000	1.16670882
+illustrated	one	8	0.20000000	0.08183571
+illustrated	one concept	8	0.20000000	0.74385197
+illustrated	post	17	0.42500000	1.03145892
+illustrated	post retrieved	17	0.42500000	1.61972647
+illustrated	retrieved	17	0.42500000	1.42023711
+illustrated	transformer	17	0.42500000	0.69411294
+illustrated	transformer blog	17	0.42500000	1.69616817
+illustrated	transformer blog post	17	0.42500000	1.77894045
+illustrated	transformer jay	6	0.15000000	1.45634212
+illustrated	transformer jay alammar	6	0.15000000	1.58987351
+illustrated	visualizing	8	0.20000000	0.74385197
+illustrated	visualizing machine	8	0.20000000	0.97565359
+illustrated	visualizing machine learning	8	0.20000000	1.27793446
+illustrated transformer	illustrated transformer blog	17	0.42500000	2.13045371
+illustrated transformer	jalammar	17	0.42500000	2.02415906
+illustrated transformer	jalammar github	17	0.42500000	2.09826703
+illustrated transformer	jay	8	0.20000000	0.89333315
+illustrated transformer	post	17	0.42500000	1.46574447
+illustrated transformer	post retrieved	17	0.42500000	2.05401202
+illustrated transformer	retrieved	17	0.42500000	1.85452266
+illustrated transformer	transformer blog	17	0.42500000	2.13045371
+illustrated transformer	transformer blog post	17	0.42500000	2.21322600
+illustrated transformer blog	jalammar	17	0.42500000	2.31067222
+illustrated transformer blog	jalammar github	17	0.42500000	2.38478019
+illustrated transformer blog	jay	5	0.12500000	0.70984268
+illustrated transformer blog	post	17	0.42500000	1.75225763
+illustrated transformer blog	post retrieved	17	0.42500000	2.34052518
+illustrated transformer blog	retrieved	17	0.42500000	2.14103582
+image	images	6	0.14545455	3.73638728
+image	like	5	0.12272727	1.61386916
+image	model	6	0.14545455	0.53174845
+image	models	6	0.14545455	1.06259977
+image	most	5	0.12500000	3.33381386
+image	one	5	0.12272727	0.88747691
+image	only	6	0.14772727	2.54739524
+image	part	5	0.12500000	4.49330539
+image	prompt	5	0.12272727	2.90796503
+image	resolution	5	0.12272727	5.52292480
+image	shows	6	0.15000000	4.48147093
+image	size	5	0.12272727	3.17331477
+image	stable	5	0.12272727	4.35285355
+image	stable diffusion	5	0.12272727	5.52292480
+image	text	7	0.16818182	2.75626579
+image	tools	5	0.12272727	5.52292480
+image	using	6	0.14545455	2.38336279
+images	text	9	0.21590909	4.25133301
+images	using	6	0.14545455	3.62861821
+implementation	transformer	5	0.12272727	3.94767433
+import	load	5	0.11363636	6.61328189
+improve	learning	6	0.15000000	2.67357392
+improve	learning models	6	0.15000000	5.89796085
+improve	machine	6	0.15000000	2.67488334
+improve	model	5	0.12500000	1.58946037
+improve	models	6	0.15000000	2.30263325
+improve	performance	7	0.17500000	4.55537092
+improving	models	5	0.12045455	4.09439272
+inference	model	5	0.11363636	2.87039422
+inference	models	5	0.11363636	3.40124554
+information	model	7	0.17500000	2.34666519
+information	relevant	7	0.16818182	5.95165276
+input	into	7	0.17500000	1.49270976
+input	language	6	0.15000000	0.99122515
+input	list	6	0.14772727	4.10417913
+input	look	5	0.12500000	1.89158506
+input	model	11	0.27500000	0.36301471
+input	models	6	0.15000000	0.28773023
+input	now	5	0.12500000	3.01418977
+input	one	5	0.12500000	0.10018485
+input	order	5	0.12500000	3.93712505
+input	output	12	0.29545455	2.20144991
+input	process	5	0.12500000	1.60336434
+input	processing	6	0.15000000	2.77137346
+input	prompt	6	0.14318182	2.25647451
+input	relevant	6	0.15000000	3.40160681
+input	score	5	0.12500000	3.61867132
+input	self	6	0.15000000	1.75623689
+input	self attention	6	0.15000000	1.98725450
+input	sequence	9	0.22500000	2.97380938
+input	start	7	0.17500000	3.08982719
+input	takes	6	0.14545455	4.11399276
+input	text	10	0.23636364	2.29095040
+input	through	6	0.15000000	1.92779307
+input	token	7	0.17500000	3.58045011
+input	transformer	9	0.22500000	0.54647694
+input	two	5	0.12500000	1.83706422
+input	used	7	0.17500000	2.51573937
+input	using	5	0.12272727	1.40782255
+input	vector	5	0.12500000	1.82086953
+input	vectors	7	0.17500000	2.58719833
+input	word	8	0.20000000	1.65506159
+input	words	5	0.12500000	2.13706678
+inputs	like	5	0.12500000	4.81556115
+install	pip	9	0.20454545	7.33012566
+install	transformers	5	0.11363636	6.33212329
+instruct	model	5	0.12045455	3.56354140
+interface	user	7	0.16590909	8.42314140
+international	license	17	0.42500000	2.35259351
+international	noncommercial	17	0.42500000	2.27848553
+international	noncommercial sharealike	17	0.42500000	2.35259351
+international	sharealike	17	0.42500000	2.20949266
+international license	noncommercial	17	0.42500000	2.35852824
+international license	noncommercial sharealike	17	0.42500000	2.43263621
+international license	sharealike	17	0.42500000	2.28953537
+into	let	6	0.14545455	1.24862951
+into	model	11	0.26818182	0.76584675
+into	models	6	0.13863636	0.63688732
+into	need	5	0.12272727	2.83893962
+into	network	6	0.14772727	2.97572841
+into	output	7	0.17500000	2.10565885
+into	part	9	0.22500000	4.70338882
+into	processing	8	0.19772727	3.47556480
+into	prompt	8	0.19545455	2.99562504
+into	relevant	5	0.12045455	3.61018195
+into	single	5	0.12045455	3.80724579
+into	text	7	0.17272727	2.40523080
+into	training	6	0.14545455	1.73005965
+into	transformed	5	0.12272727	5.14522157
+into	transformer	5	0.12272727	0.36827910
+into	two	6	0.14772727	2.43205627
+into	vector	6	0.14772727	2.41586158
+into	vectors	7	0.17272727	3.00206421
+into	words	5	0.12500000	2.56500474
+intro	visual	5	0.12500000	8.70626765
+itself	word	5	0.12500000	5.17404201
+jalammar	post	17	0.42500000	1.64596298
+jalammar	post retrieved	17	0.42500000	2.23423053
+jalammar	retrieved	17	0.42500000	2.03474117
+jalammar	transformer	17	0.42500000	1.30861700
+jalammar	transformer blog	17	0.42500000	2.31067222
+jalammar	transformer blog post	17	0.42500000	2.39344451
+jalammar github	post	17	0.42500000	1.72007095
+jalammar github	post retrieved	17	0.42500000	2.30833850
+jalammar github	retrieved	17	0.42500000	2.10884914
+jalammar github	transformer	17	0.42500000	1.38272497
+jalammar github	transformer blog	17	0.42500000	2.38478019
+jalammar github	transformer blog post	17	0.42500000	2.46755248
+january	written	7	0.17500000	8.36979542
+jay	learning	18	0.45000000	1.50638037
+jay	learning one	18	0.45000000	1.94065214
+jay	learning one concept	18	0.45000000	2.02403375
+jay	machine	18	0.45000000	1.50768978
+jay	machine learning	18	0.45000000	1.89987863
+jay	machine learning one	18	0.45000000	2.21508899
+jay	one	18	0.45000000	1.13021587
+jay	one concept	18	0.45000000	1.79223214
+jay	post	5	0.12500000	0.04513344
+jay	post retrieved	5	0.12500000	0.63340099
+jay	retrieved	5	0.12500000	0.43391163
+jay	transformer	11	0.27500000	0.49624482
+jay	transformer blog	5	0.12500000	0.70984268
+jay	transformer blog post	5	0.12500000	0.79261497
+jay	visualizing	18	0.45000000	1.79223214
+jay	visualizing machine	18	0.45000000	2.02403375
+jay	visualizing machine learning	18	0.45000000	2.32631462
+jay alammar	learning	18	0.45000000	1.83825225
+jay alammar	learning one	18	0.45000000	2.27252403
+jay alammar	learning one concept	18	0.45000000	2.35590563
+jay alammar	machine	18	0.45000000	1.83956167
+jay alammar	machine learning	18	0.45000000	2.23175052
+jay alammar	machine learning one	18	0.45000000	2.54696087
+jay alammar	one	18	0.45000000	1.46208776
+jay alammar	one concept	18	0.45000000	2.12410402
+jay alammar	time	18	0.45000000	1.74035211
+jay alammar	transformer	7	0.17500000	0.37613158
+jay alammar	visualizing	18	0.45000000	2.12410402
+jay alammar	visualizing machine	18	0.45000000	2.35590563
+jay alammar	visualizing machine learning	18	0.45000000	2.65818651
+jay alammar visualizing	learning	18	0.45000000	2.08270559
+jay alammar visualizing	learning one	18	0.45000000	2.51697736
+jay alammar visualizing	learning one concept	18	0.45000000	2.60035897
+jay alammar visualizing	machine	18	0.45000000	2.08401501
+jay alammar visualizing	machine learning	18	0.45000000	2.47620385
+jay alammar visualizing	machine learning one	18	0.45000000	2.79141421
+jay alammar visualizing	one	18	0.45000000	1.70654110
+jay alammar visualizing	one concept	18	0.45000000	2.36855736
+jay alammar visualizing	time	18	0.45000000	1.98480544
+jay alammar visualizing	transformer	7	0.17500000	0.62058492
+just	like	10	0.24545455	2.63388898
+just	model	6	0.15000000	0.88939275
+just	process	6	0.14545455	2.88742808
+just	self	6	0.15000000	2.88875073
+just	self attention	6	0.15000000	3.11976834
+just	trained	5	0.12500000	3.67711398
+just	use	5	0.11818182	2.49787111
+just	yet	6	0.15000000	5.84979745
+just like	self	6	0.15000000	3.74374094
+just like	self attention	6	0.15000000	3.97475855
+key	models	7	0.17500000	2.55487576
+key	one	5	0.12272727	2.19483055
+key	used	6	0.15000000	4.47458353
+key	value	8	0.19545455	4.96206051
+keys	values	6	0.15000000	6.98350106
+know	let	21	0.51590909	2.69846533
+know	link	17	0.42500000	3.13176588
+know	posts	17	0.42500000	2.51322956
+know	posts let	17	0.42500000	3.38308031
+know	translate	17	0.42500000	3.53723099
+know	translate any	17	0.42500000	3.71955254
+know	translation	17	0.42500000	3.11234779
+knowledge	requires	6	0.15000000	7.33664034
+knowledge	world	5	0.12272727	7.26113279
+knows	model	5	0.12500000	2.87039422
+knows	words	5	0.12500000	5.43290364
+language	large	12	0.28181818	2.78083639
+language	learning	9	0.21818182	1.11396838
+language	like	7	0.16590909	1.19030739
+language	llms	9	0.21136364	3.00612817
+language	machine	9	0.21818182	1.11527780
+language	machine learning	8	0.19545455	1.39746575
+language	methods	6	0.15000000	3.70433865
+language	model	11	0.26818182	0.41851282
+language	modeling	6	0.14772727	4.79788764
+language	models	18	0.42954545	1.42042654
+language	models llms	9	0.21136364	3.69927535
+language	more	6	0.14545455	1.48143149
+language	natural	15	0.35454545	4.20583658
+language	neural	7	0.17500000	2.96582579
+language	next	5	0.12500000	2.62727671
+language	next word	5	0.12500000	4.79788764
+language	one	8	0.19545455	0.62780299
+language	other	5	0.12500000	1.62667534
+language	output	5	0.12500000	1.42185268
+language	post	5	0.12500000	0.37664029
+language	pre	6	0.15000000	2.45520809
+language	processing	6	0.14318182	2.80545747
+language	sense	5	0.12500000	3.27183134
+language	sentence	5	0.12272727	3.56651586
+language	some	5	0.12500000	2.91634287
+language	tasks	6	0.14090909	2.57065198
+language	training	6	0.14772727	1.39822990
+language	transformer	7	0.17500000	0.37576655
+language	understanding	9	0.22272727	4.05013632
+language	word	5	0.12500000	1.26566200
+language model	model	7	0.17272727	3.01907741
+language model	pre	5	0.12500000	5.31340241
+language models	large	11	0.25681818	4.26860159
+language models	learning	5	0.12500000	2.13761233
+language models	llms	9	0.21136364	4.58678712
+language models	machine	6	0.15000000	2.32124330
+language models	machine learning	6	0.15000000	2.71343215
+language models	models	6	0.14772727	1.93372574
+language models llms	large	9	0.21136364	5.87626802
+language processing	natural	6	0.14318182	7.07169377
+large	llms	9	0.21136364	4.08450855
+large	model	7	0.17272727	1.05694192
+large	models	15	0.35000000	2.29401251
+large	models llms	9	0.21136364	4.77765574
+large language	llms	9	0.21136364	5.22139780
+large language	models	11	0.25681818	3.12133697
+large language	models llms	9	0.21136364	5.91454498
+large language models	llms	9	0.21136364	5.87198536
+large language models	models	6	0.14318182	3.18767144
+larger	models	5	0.12272727	4.09439272
+last	over	5	0.12272727	6.34614450
+last	years	6	0.14318182	6.84045519
+latent	models	5	0.12272727	4.09439272
+later	post	5	0.12500000	3.49656295
+latest	models	8	0.19318182	4.09439272
+layer	layers	6	0.14772727	3.55209525
+layer	model	6	0.15000000	0.76293964
+layer	network	6	0.15000000	3.56911865
+layer	neural	5	0.12500000	3.55481025
+layer	neural network	5	0.12500000	5.03019716
+layer	output	6	0.15000000	2.52963093
+layer	outputs	5	0.12500000	4.01036575
+layer	previous	5	0.12500000	5.03019716
+layer	probabilities	5	0.12500000	5.72334434
+layer	self	5	0.12500000	2.57997607
+layer	self attention	5	0.12500000	2.81099367
+layer	through	7	0.17500000	3.08800449
+layer	tokens	6	0.14772727	4.42126806
+layers	model	6	0.14772727	1.39229231
+layers	one	5	0.12500000	1.75086572
+layers	self	7	0.17500000	3.56106844
+layers	self attention	7	0.17500000	3.79208605
+learn	one	5	0.12045455	2.98428699
+learning	machine	26	0.63409091	1.84958714
+learning	model	6	0.14772727	0.00000000
+learning	models	17	0.41136364	1.04462231
+learning	more	5	0.12272727	0.97897820
+learning	one	20	0.49772727	1.22997318
+learning	one concept	18	0.45000000	1.79118474
+learning	time	19	0.47500000	1.46150005
+learning	training	6	0.14545455	1.05017147
+learning	transfer	5	0.12272727	4.46533339
+learning	transformer	9	0.22272727	0.28437436
+learning	transformer jay	6	0.15000000	1.69274467
+learning	transformer jay alammar	6	0.15000000	1.82627606
+learning	visualizing	18	0.45000000	1.79118474
+learning	visualizing machine	18	0.45000000	2.02298636
+learning	work	5	0.12045455	0.35848867
+learning models	machine	8	0.19545455	3.89710958
+learning one	machine	18	0.45000000	1.94091416
+learning one	time	18	0.45000000	1.84170460
+learning one	transformer	7	0.17500000	0.47748407
+learning one	transformer jay	6	0.15000000	2.12701644
+learning one	transformer jay alammar	6	0.15000000	2.26054783
+learning one	visualizing	18	0.45000000	2.22545651
+learning one	visualizing machine	18	0.45000000	2.45725813
+learning one concept	machine	18	0.45000000	2.02429577
+learning one concept	time	18	0.45000000	1.92508621
+learning one concept	transformer	7	0.17500000	0.56086568
+learning one concept	transformer jay	6	0.15000000	2.21039805
+learning one concept	transformer jay alammar	6	0.15000000	2.34392944
+learning one concept	visualizing	18	0.45000000	2.30883812
+learning one concept	visualizing machine	18	0.45000000	2.54063974
+learns	model	5	0.12272727	3.56354140
+left	right	5	0.12272727	7.12760140
+length	sequence	6	0.14090909	6.37500676
+let	link	17	0.42500000	2.46090112
+let	look	10	0.24318182	2.49792280
+let	looking	10	0.24545455	3.85961800
+let	model	11	0.27500000	0.30385680
+let	note	18	0.44772727	2.90958817
+let	now	6	0.14772727	3.12208595
+let	one	5	0.12500000	0.04102694
+let	other	5	0.12500000	1.48691340
+let	posts	17	0.42500000	1.84236480
+let	quite	5	0.12045455	3.86624368
+let	see	10	0.24318182	2.68846773
+let	start	12	0.29545455	3.55439831
+let	take	7	0.17045455	4.11580141
+let	translate	17	0.42500000	2.86636623
+let	translate any	17	0.42500000	3.04868778
+let	translation	17	0.42500000	2.44148303
+let	try	5	0.12272727	3.37925158
+let	visualize	5	0.12500000	4.65812570
+let	works	7	0.16818182	4.65812570
+license	noncommercial	17	0.42500000	2.27848553
+license	noncommercial sharealike	17	0.42500000	2.35259351
+license	sharealike	17	0.42500000	2.20949266
+licensed	noncommercial	17	0.42500000	2.20056513
+licensed	noncommercial sharealike	17	0.42500000	2.27467310
+licensed	sharealike	17	0.42500000	2.13157226
+licensed	under	18	0.44772727	2.24504985
+licensed	work	17	0.42500000	1.99359444
+licensed under	noncommercial	17	0.42500000	2.27848553
+licensed under	noncommercial sharealike	17	0.42500000	2.35259351
+licensed under	sharealike	17	0.42500000	2.20949266
+licensed under	work	17	0.42500000	2.07151484
+like	look	8	0.20000000	2.45986623
+like	looks	9	0.22272727	4.81556115
+like	methods	6	0.15000000	3.72201216
+like	model	12	0.29090909	0.51753197
+like	models	11	0.26818182	0.96703766
+like	more	10	0.24318182	2.01305075
+like	openai	6	0.15000000	4.81556115
+like	original	5	0.12500000	1.56518666
+like	original transformer	5	0.12500000	4.81556115
+like	process	6	0.14772727	1.86869596
+like	prompt	5	0.12272727	2.20060137
+like	query	5	0.12500000	4.02710379
+like	recent	6	0.15000000	4.81556115
+like	results	6	0.15000000	4.81556115
+like	search	6	0.14318182	3.82289744
+like	self	6	0.15000000	1.85451443
+like	self attention	6	0.15000000	2.08553204
+like	something	7	0.17500000	4.81556115
+like	text	7	0.17500000	2.08864246
+like	transformer	9	0.22045455	0.62434561
+like	use	6	0.14772727	1.68677837
+like	word	5	0.12500000	1.28333550
+link	original	17	0.42500000	3.25866858
+link	original post	17	0.42500000	3.49350818
+link	post	17	0.42500000	2.08779573
+link	posts	17	0.42500000	2.46950675
+link	posts let	17	0.42500000	3.33935750
+link	translation	17	0.42500000	3.06862498
+llms	models	9	0.21136364	2.30263325
+load	model	7	0.16590909	2.44682907
+long	term	6	0.14545455	8.55471776
+look	model	8	0.19772727	1.19641778
+look	more	6	0.14545455	2.56411295
+look	take	5	0.12272727	5.00974075
+look	using	9	0.22045455	3.15683498
+look	words	5	0.12500000	3.30035228
+looking	model	7	0.17500000	2.42670790
+looking	start	5	0.12500000	5.26903326
+lot	text	8	0.20000000	5.64287673
+machine	model	5	0.12500000	0.00000000
+machine	models	11	0.26818182	0.61811931
+machine	one	20	0.49545455	1.22670593
+machine	one concept	18	0.45000000	1.79249416
+machine	performance	7	0.17272727	2.27675502
+machine	tasks	6	0.14545455	2.27115585
+machine	time	18	0.45000000	1.40874224
+machine	transformer	9	0.22272727	0.28568377
+machine	transformer jay	6	0.15000000	1.69405408
+machine	transformer jay alammar	6	0.15000000	1.82758548
+machine	translation	7	0.17500000	1.36269695
+machine	visualizing	18	0.45000000	1.79249416
+machine learning	models	11	0.26818182	1.01030816
+machine learning	one	20	0.49772727	1.62347144
+machine learning	one concept	18	0.45000000	2.18468301
+machine learning	time	18	0.45000000	1.80093109
+machine learning	transformer	8	0.19772727	0.55881326
+machine learning	transformer jay	6	0.15000000	2.08624293
+machine learning	transformer jay alammar	6	0.15000000	2.21977433
+machine learning	visualizing	18	0.45000000	2.18468301
+machine learning one	time	18	0.45000000	2.11614145
+machine learning one	transformer	7	0.17500000	0.75192092
+machine learning one	transformer jay	6	0.15000000	2.40145329
+machine learning one	transformer jay alammar	6	0.15000000	2.53498468
+machine learning one	visualizing	18	0.45000000	2.49989336
+machine translation	performance	6	0.15000000	5.41978982
+machine translation	transformer	7	0.17500000	3.32863512
+main	models	6	0.14318182	3.47535351
+main	way	5	0.12272727	6.51106532
+make	more	6	0.13863636	3.91105616
+make	training	5	0.12045455	3.67176844
+make	work	6	0.14318182	3.34151962
+makes	model	5	0.12500000	3.56354140
+many	more	5	0.11818182	5.23826160
+matrices	resulting	6	0.15000000	6.16061755
+matrices	two	5	0.12500000	4.26122742
+matrices	value	6	0.15000000	5.00853631
+matrix	values	5	0.12500000	6.29035388
+method	model	7	0.17272727	3.01907741
+method	shown	5	0.12500000	7.83840352
+methods	models	6	0.14772727	2.98557626
+model	models	5	0.11818182	0.00000000
+model	most	6	0.14545455	1.52598035
+model	much	7	0.17272727	2.37281382
+model	need	8	0.18863636	1.68711600
+model	needs	8	0.19772727	2.69673072
+model	neural	8	0.19772727	1.85358225
+model	next	9	0.22500000	1.98071713
+model	now	6	0.15000000	2.04276912
+model	one	11	0.27272727	0.00000000
+model	only	9	0.21590909	0.96750145
+model	open	5	0.12500000	1.82467139
+model	order	6	0.14772727	2.95043692
+model	other	5	0.12272727	0.37397996
+model	output	10	0.24090909	0.84361234
+model	outputs	7	0.17272727	2.17396296
+model	parameters	9	0.22045455	2.82013238
+model	pass	6	0.14545455	2.01199746
+model	perform	5	0.12045455	2.34087646
+model	performance	9	0.20909091	1.56470885
+model	performs	5	0.12045455	3.56354140
+model	phase	5	0.12272727	2.86117756
+model	position	5	0.12500000	2.18637952
+model	post	5	0.12500000	0.00000000
+model	pre	12	0.29090909	1.88323737
+model	pre trained	5	0.12272727	2.79035151
+model	pre training	5	0.12272727	3.56354140
+model	prediction	5	0.12045455	3.56354140
+model	probability	6	0.15000000	1.74438295
+model	process	10	0.24090909	1.10572804
+model	processing	6	0.15000000	1.61763125
+model	quality	5	0.12500000	2.48947022
+model	reduce	5	0.12045455	3.56354140
+model	requires	5	0.12045455	2.75470982
+model	same	10	0.23863636	1.79101329
+model	say	5	0.12500000	2.12845687
+model	see	7	0.16818182	1.22511969
+model	sense	7	0.17500000	2.37395733
+model	sequences	6	0.15000000	3.56354140
+model	since	6	0.14772727	2.95043692
+model	single	9	0.21363636	2.79856848
+model	source	6	0.14318182	2.32218106
+model	specific	11	0.26590909	2.49383286
+model	step	9	0.22045455	1.59290272
+model	takes	5	0.12045455	2.77165938
+model	task	9	0.21590909	2.56834220
+model	tasks	5	0.12272727	1.19815540
+model	text	7	0.17272727	0.82355063
+model	through	6	0.15000000	0.77405086
+model	time	8	0.19318182	0.00000000
+model	train	11	0.27045455	2.87460475
+model	trained	13	0.31818182	2.32516717
+model	training	12	0.29090909	0.84152666
+model	transformer	11	0.27045455	0.00000000
+model	use	11	0.27272727	1.04786309
+model	used	8	0.19772727	1.48409986
+model	uses	6	0.14772727	1.87999551
+model	using	12	0.29090909	1.11712656
+model	various	6	0.14772727	3.56354140
+model	vocabulary	6	0.15000000	1.88956496
+model	while	5	0.12272727	2.28466729
+model	word	6	0.15000000	0.21363731
+model	words	6	0.15000000	1.16564612
+model knows	words	5	0.12500000	6.12605082
+models	more	11	0.26818182	1.38973811
+models	much	6	0.14545455	2.73181489
+models	multi	5	0.11363636	2.78066905
+models	need	5	0.12045455	1.76941863
+models	neural	5	0.12272727	1.90750950
+models	one	6	0.14318182	0.00000000
+models	only	5	0.12045455	0.91476780
+models	open	5	0.12045455	2.31848144
+models	other	5	0.12045455	0.88613915
+models	out	5	0.12272727	1.81238834
+models	paper	5	0.12500000	4.09439272
+models	perform	6	0.14318182	3.04457060
+models	performance	9	0.21590909	2.12764849
+models	pre	6	0.14318182	1.70519316
+models	pre trained	6	0.14318182	3.47535351
+models	process	11	0.26363636	1.72673046
+models	quite	6	0.14545455	3.49110187
+models	scaling	5	0.12045455	4.09439272
+models	several	6	0.14090909	4.09439272
+models	smaller	5	0.12045455	4.09439272
+models	specific	5	0.12272727	2.25149429
+models	still	6	0.14545455	4.09439272
+models	techniques	6	0.14318182	3.48393726
+models	there	5	0.11590909	1.93944363
+models	three	7	0.16818182	3.13576763
+models	time	8	0.19090909	0.17904193
+models	trained	12	0.28863636	2.75856315
+models	training	5	0.12272727	0.50933176
+models	transformer	9	0.21590909	0.00000000
+models	transformers	6	0.13863636	2.85340845
+models	two	6	0.13863636	1.31771401
+models	using	11	0.26590909	1.55812156
+models	while	7	0.16818182	3.13059966
+models	work	7	0.17045455	0.33474420
+models	years	5	0.12045455	3.31109444
+more	need	6	0.14318182	3.08613033
+more	one	7	0.17272727	0.94456300
+more	other	6	0.14772727	2.23410339
+more	same	6	0.14318182	2.95490787
+more	see	5	0.11590909	2.52760043
+more	some	7	0.16590909	3.63984308
+more	text	5	0.12500000	2.17487068
+more	there	7	0.16590909	3.44194632
+more	time	5	0.12272727	0.88107805
+more	use	10	0.24545455	2.61722278
+most	one	5	0.12272727	1.88170882
+most	only	5	0.12045455	3.33753179
+most	some	6	0.14545455	4.78716184
+most	using	8	0.18863636	3.63755222
+most	word	5	0.12500000	2.98493107
+much	other	5	0.12500000	4.02092762
+multi	one	5	0.12045455	2.83371414
+multi	training	8	0.18863636	4.33264977
+natural	processing	6	0.14318182	5.07926360
+natural language	processing	6	0.14318182	5.95899674
+natural language	understanding	5	0.12272727	6.60769216
+need	tweak	6	0.15000000	6.41833484
+needs	prompt	6	0.15000000	4.96659296
+needs	text	5	0.12272727	4.29914198
+network	neural	9	0.22272727	4.77882061
+network	output	5	0.12500000	2.99368544
+network	through	5	0.12272727	3.37955918
+neural	output	5	0.12500000	3.16169861
+new	want	5	0.11590909	7.86941375
+next	out	5	0.12500000	4.27200148
+next	step	7	0.17272727	4.32104040
+next	steps	6	0.14772727	5.69940870
+next	time	7	0.17500000	2.53329455
+next	word	5	0.12500000	3.00343108
+nlp	tasks	5	0.11818182	6.35923080
+noncommercial	sharealike	17	0.42500000	2.13538469
+noncommercial	under	17	0.42500000	2.19676718
+noncommercial	work	17	0.42500000	1.99740687
+noncommercial sharealike	under	17	0.42500000	2.27087515
+noncommercial sharealike	work	17	0.42500000	2.07151484
+note	posts	17	0.42500000	2.86609869
+note	posts let	17	0.42500000	3.73594943
+note	translate	17	0.42500000	3.89010011
+note	translate any	17	0.42500000	4.07242167
+notified	posts	15	0.37500000	2.46950675
+notified	subscribe	15	0.37500000	2.84548143
+notified	upcoming	15	0.37500000	3.21320621
+notified	upcoming posts	15	0.37500000	3.33098925
+notified about	posts	15	0.37500000	2.87497186
+notified about	subscribe	15	0.37500000	3.25094654
+notified about	upcoming	15	0.37500000	3.61867132
+notified about	upcoming posts	15	0.37500000	3.73645435
+notified about upcoming	posts	15	0.37500000	3.28043697
+notified about upcoming	subscribe	15	0.37500000	3.65641165
+now	processing	5	0.12272727	4.85659298
+now	training	6	0.14090909	3.55626320
+number	one	8	0.20000000	2.72006694
+number	same	5	0.12272727	4.42965765
+number	there	5	0.12500000	4.78772052
+one	only	10	0.24318182	1.61208089
+one	other	6	0.14772727	1.08501068
+one	output	5	0.12500000	0.71313393
+one	task	5	0.12500000	2.54742600
+one	there	6	0.15000000	2.19204891
+one	time	21	0.51818182	1.17234693
+one	training	9	0.22045455	1.08983487
+one	transformer	7	0.17500000	0.00000000
+one	transformer jay	6	0.15000000	1.31658017
+one	transformer jay alammar	6	0.15000000	1.45011157
+one	try	7	0.17272727	3.15204408
+one	two	10	0.24772727	1.89296421
+one	use	9	0.21363636	1.32929363
+one	value	5	0.12272727	1.75558770
+one	values	6	0.15000000	2.54872386
+one	vectors	5	0.12500000	1.62261139
+one	visualizing	18	0.45000000	1.41502025
+one	visualizing machine	18	0.45000000	1.64682186
+one	visualizing machine learning	18	0.45000000	1.94910273
+one	way	6	0.14772727	2.83421054
+one	weight	5	0.12272727	3.39602172
+one	well	6	0.15000000	2.22673447
+one concept	time	18	0.45000000	1.69328459
+one concept	transformer	7	0.17500000	0.32906407
+one concept	transformer jay	6	0.15000000	1.97859644
+one concept	transformer jay alammar	6	0.15000000	2.11212783
+one concept	visualizing	18	0.45000000	2.07703651
+one concept	visualizing machine	18	0.45000000	2.30883812
+one concept	visualizing machine learning	18	0.45000000	2.61111900
+only	output	7	0.17272727	2.51104920
+only	prompt	7	0.17272727	3.29047352
+only	self	6	0.15000000	2.60263729
+only	self attention	6	0.15000000	2.83365489
+only	time	5	0.12045455	1.18780832
+only	token	5	0.12500000	4.09037826
+only	tokens	6	0.14545455	4.24610353
+only	way	5	0.12500000	4.14167156
+open	project	5	0.11363636	6.96739765
+open	source	15	0.35227273	6.62632770
+operation	softmax	5	0.12500000	6.53151593
+operation	through	5	0.12500000	5.04130838
+original	page	17	0.42500000	3.84645525
+original	post	17	0.42500000	2.25842125
+original	transformer	5	0.12500000	0.69729983
+original	translation	17	0.42500000	3.23925050
+original post	page	17	0.42500000	4.08129484
+original post	translation	17	0.42500000	3.47409009
+other	probability	5	0.12500000	3.53357535
+other	sequence	6	0.14545455	3.35534436
+other	task	5	0.12045455	3.95627118
+other	tasks	5	0.12500000	3.18801850
+other	there	7	0.17500000	3.79208605
+other	use	7	0.16818182	2.53595040
+other	well	5	0.12500000	3.49029937
+other	word	5	0.12500000	2.00282971
+out	post	5	0.12500000	2.02136506
+out	reach	8	0.19090909	6.44261241
+out	try	6	0.14545455	5.33363733
+out	want	7	0.17272727	5.92915866
+out	words	5	0.12500000	3.86239558
+output	outputs	5	0.12272727	3.59890496
+output	position	5	0.12500000	3.95307081
+output	probability	6	0.15000000	3.51107425
+output	sequence	5	0.12500000	2.99897180
+output	step	6	0.14772727	2.95927030
+output	token	5	0.12045455	3.81988568
+output	use	5	0.12272727	2.01604669
+output	value	6	0.15000000	3.19732219
+output	vectors	7	0.17500000	3.20014742
+output	vocabulary	5	0.12500000	3.47393470
+outputs	vector	5	0.12500000	4.09687499
+over	using	5	0.12272727	4.31038958
+own	use	5	0.12500000	4.71728361
+page	post	17	0.42500000	2.67558239
+parameters	size	5	0.12045455	5.02717868
+parameters	text	5	0.12272727	4.31374078
+pass	softmax	5	0.12500000	5.52156928
+pass	through	6	0.15000000	4.21368329
+passes	self	7	0.17500000	4.17660502
+passes	self attention	7	0.17500000	4.40762263
+passes	through	7	0.17500000	4.34816120
+passes through	self	6	0.15000000	4.46428709
+passes through	self attention	6	0.15000000	4.69530470
+perform	well	6	0.14545455	5.62743790
+performance	test	5	0.11363636	6.19297971
+performance	translation	6	0.15000000	2.93488317
+performance	way	5	0.12272727	4.75261813
+phase	training	5	0.12500000	4.45554114
+pip	transformers	5	0.11363636	6.33212329
+pip install	transformers	5	0.11363636	7.36174271
+plays	role	5	0.12272727	8.72461679
+please	twitter	5	0.12500000	5.49176501
+position	time	5	0.12045455	2.95323010
+post	previous	5	0.12500000	3.59187313
+post	process	5	0.12045455	1.13405977
+post	retrieved	17	0.42500000	1.47632658
+post	transformer	17	0.42500000	0.75020241
+post	transformer blog	17	0.42500000	1.75225763
+post	translation	17	0.42500000	2.06837764
+post retrieved	transformer	17	0.42500000	1.33846996
+post retrieved	transformer blog	17	0.42500000	2.34052518
+posts	subscribe	15	0.37500000	2.10178197
+posts	translate	17	0.42500000	2.87497186
+posts	translate any	17	0.42500000	3.05729342
+posts	upcoming	15	0.37500000	2.46950675
+posts let	translate	17	0.42500000	3.74482260
+posts let	translate any	17	0.42500000	3.92714416
+posts let	translation	17	0.42500000	3.31993941
+pre	process	7	0.17045455	3.37750221
+pre	trained	10	0.24090909	4.66468899
+pre	training	7	0.17045455	2.92470965
+pre	transformer	6	0.14545455	1.57422312
+predict	word	5	0.12500000	5.17404201
+probability	vector	5	0.12500000	3.80837358
+probability	word	5	0.12500000	3.17256201
+process	text	6	0.14772727	2.69601155
+process	training	10	0.25000000	2.71878375
+process	transformer	6	0.15000000	1.01607661
+process	use	5	0.11818182	2.24042205
+process	using	6	0.14545455	2.45278637
+prompt	through	7	0.17272727	3.46124508
+prompt	two	6	0.15000000	3.41175918
+python	using	5	0.11818182	5.41515574
+query	vector	6	0.15000000	5.20371778
+real	world	5	0.11590909	8.05964049
+represent	vector	5	0.12500000	5.80985358
+represented	vector	5	0.12500000	5.80985358
+research	some	5	0.12045455	5.33969368
+research	techniques	5	0.12045455	6.47498145
+research	work	7	0.17045455	3.49863120
+research community	work	5	0.12045455	4.63646420
+resulting	vector	5	0.12500000	4.64670277
+retrieved	transformer	17	0.42500000	1.13898060
+retrieved	transformer blog	17	0.42500000	2.14103582
+retrieved	transformer blog post	17	0.42500000	2.22380811
+row	value	5	0.12500000	5.52317146
+run	step	5	0.12272727	6.16825118
+same	training	7	0.17045455	3.03055549
+same	use	8	0.19318182	3.42659359
+same	word	5	0.12500000	2.75488674
+say	two	5	0.12500000	4.39096374
+say	words	5	0.12500000	4.69096630
+scores	softmax	5	0.12500000	6.53151593
+scores	through	5	0.12500000	5.04130838
+search	used	5	0.12045455	5.00274465
+see	step	5	0.12500000	3.53309756
+see	transformer	6	0.15000000	1.49484227
+see	word	5	0.12500000	2.53888839
+self	specific	5	0.12272727	3.72000095
+self	through	7	0.17500000	2.92755953
+self	transformer	6	0.15000000	0.98662761
+self	uses	5	0.12500000	3.71229941
+self attention	through	7	0.17500000	3.15857714
+self attention	transformer	6	0.15000000	1.21764522
+self attention	uses	5	0.12500000	3.94331702
+sense	while	6	0.15000000	6.10200793
+sense	word	5	0.12500000	3.64798571
+sequence	words	5	0.12500000	3.79478993
+set	training	5	0.12045455	3.97404931
+set	used	5	0.12045455	5.00274465
+sharealike	under	17	0.42500000	2.12777430
+since	word	5	0.12500000	4.39388345
+size	two	6	0.14772727	3.66184146
+size	word	5	0.12500000	2.84278112
+softmax	through	7	0.17500000	4.58932326
+some	time	6	0.14545455	2.63743837
+specific	tasks	5	0.12045455	4.49764023
+standard	transformer	5	0.12045455	3.94767433
+start	working	6	0.14545455	6.74233900
+step	time	5	0.12500000	1.82941677
+step	training	8	0.19545455	3.04855347
+steps	two	8	0.19318182	5.25806423
+subscribe	upcoming	15	0.37500000	2.84548143
+subscribe	upcoming posts	15	0.37500000	2.96326447
+task	training	5	0.12272727	3.57946380
+tasks	vision	5	0.11818182	5.65651417
+tasks	well	5	0.12500000	4.31447481
+text	use	8	0.19545455	2.79405398
+there	two	5	0.11818182	3.69051726
+time	transformer jay alammar	6	0.15000000	1.72837591
+time	visualizing	18	0.45000000	1.69328459
+time	visualizing machine	18	0.45000000	1.92508621
+time	visualizing machine learning	18	0.45000000	2.22736708
+together	work	5	0.12045455	4.63646420
+token	tokens	5	0.12500000	5.76383155
+tool	use	5	0.12045455	5.41043079
+training	transformer	7	0.17500000	0.71743474
+training	use	5	0.11818182	1.78762950
+transformer	transformer blog post	17	0.42500000	1.49768394
+transformer	translation	7	0.17500000	0.84372847
+transformer	two	5	0.12045455	1.03041367
+transformer	uses	5	0.12500000	2.09707436
+transformer	visualizing	7	0.17500000	0.32906407
+transformer	visualizing machine	7	0.17500000	0.56086568
+transformer	visualizing machine learning	7	0.17500000	0.86314655
+transformer	well	7	0.17500000	2.23939058
+transformer	word	6	0.15000000	0.59777024
+transformer jay	visualizing	6	0.15000000	1.97859644
+transformer jay	visualizing machine	6	0.15000000	2.21039805
+transformer jay	visualizing machine learning	6	0.15000000	2.51267892
+transformer jay alammar	visualizing	6	0.15000000	2.11212783
+transformer jay alammar	visualizing machine	6	0.15000000	2.34392944
+transformer jay alammar	visualizing machine learning	6	0.15000000	2.64621031
+under	work	18	0.44772727	2.04189160
+understanding	uses	5	0.12500000	5.53028208
+use	vector	5	0.12272727	2.49566758
+use	word	5	0.12500000	1.87820514
+used	vector	7	0.17272727	3.59523726
+using	word	5	0.12500000	1.88293009
+value	values	5	0.12500000	4.66826900
+value	weight	5	0.12272727	5.69788842
+vector	vectors	5	0.12500000	3.34329607
+vector	word	6	0.15000000	2.45994949
+vectors	word	5	0.12500000	2.70748450
+vocabulary	word	5	0.12500000	3.31774402
+vocabulary	words	5	0.12500000	4.26975283
+well	work	5	0.12272727	2.57335908
+wide	work	5	0.12045455	4.63646420
+word	words	5	0.12500000	2.59382518

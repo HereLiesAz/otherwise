@@ -1,0 +1,3355 @@
+term	document_frequency	balanced_rate
+3rd	6	0.05882353
+ability	24	0.33291317
+ablation	5	0.05588235
+able	28	0.38319328
+about	54	0.74257703
+about whether	5	0.06904762
+above	40	0.55308123
+absence	6	0.08627451
+abstract	11	0.15322129
+abstraction	13	0.16596639
+abstractions	7	0.09607843
+academic	19	0.30028011
+academic contexts	14	0.23333333
+academic contexts please	14	0.23333333
+access	15	0.19929972
+accomplish	5	0.07857143
+according	11	0.14215686
+account	8	0.11960784
+accumulate	9	0.13627451
+accuracy	19	0.25700280
+accurate	8	0.12647059
+achievable	5	0.06274510
+achieve	24	0.32184874
+achieved	11	0.13949580
+achieves	8	0.08263305
+acknowledgments	23	0.34523810
+across	24	0.32450980
+across all	5	0.06960784
+act	8	0.11694678
+action	10	0.14817927
+actions	5	0.07857143
+activate	8	0.10112045
+activated	5	0.06274510
+activation	21	0.29453782
+activation function	8	0.11484594
+activations	16	0.21386555
+active	14	0.19901961
+actively	8	0.11218487
+acts	9	0.11778711
+actual	18	0.23557423
+actually	31	0.39887955
+adam	14	0.18529412
+add	31	0.42899160
+add some	5	0.06274510
+added	21	0.28557423
+adding	22	0.28851541
+addition	25	0.32689076
+additional	24	0.32450980
+additionally	12	0.17254902
+address	9	0.11988796
+adds	10	0.14131653
+adjust	6	0.08837535
+adjusted	6	0.06568627
+adopted	5	0.06484594
+advance	5	0.07170868
+advanced	11	0.17170868
+advancement	5	0.07647059
+advances	11	0.18333333
+advantage	17	0.24845938
+advantages	6	0.09523810
+adversarial	10	0.15504202
+adversarial networks	6	0.10000000
+advice	8	0.09159664
+affect	11	0.16904762
+affiliations	11	0.18333333
+afford	9	0.09509804
+aforementioned	5	0.07647059
+after	40	0.56260504
+after all	6	0.09523810
+again	32	0.40658263
+against	15	0.22464986
+agent	6	0.08837535
+agents	5	0.07647059
+ago	14	0.15784314
+agree	5	0.06008403
+ahead	5	0.05112045
+air	5	0.05588235
+alex	12	0.17885154
+alexander	6	0.09523810
+alexnet	7	0.10294118
+algebra	7	0.11666667
+algebraic	6	0.09313725
+algorithm	25	0.36596639
+algorithms	23	0.33473389
+align	7	0.10504202
+aligned	13	0.19551821
+alive	6	0.07254902
+all	56	0.78543417
+all other	8	0.10588235
+all possible	8	0.12857143
+allow	22	0.31806723
+allowed	13	0.16862745
+allowing	18	0.25350140
+allows	23	0.32044818
+almost	24	0.29649860
+almost always	11	0.11680672
+alone	12	0.14719888
+along	26	0.34355742
+alpha	10	0.14817927
+already	24	0.34663866
+alternate	5	0.08333333
+alternative	10	0.15238095
+alternatively	7	0.08655462
+alternatives	7	0.10504202
+although	22	0.33389356
+always	28	0.36792717
+amazon	7	0.11666667
+american	5	0.08333333
+amodei	8	0.10952381
+among	14	0.18949580
+amount	26	0.35308123
+amounts	7	0.08921569
+amusing	5	0.04901961
+analogies	5	0.06484594
+analogous	8	0.11694678
+analogy	9	0.13627451
+analysis	18	0.26302521
+analytic	5	0.06274510
+analyze	6	0.09313725
+analyzed	5	0.06960784
+analyzing	6	0.08837535
+andrew	7	0.10504202
+animations	5	0.06274510
+anonymous	6	0.08837535
+another	43	0.58459384
+another approach	5	0.06960784
+another way	7	0.10294118
+answer	14	0.19845938
+answering	5	0.07647059
+answers	11	0.15532213
+anticipated	5	0.05588235
+any	45	0.61162465
+any given	7	0.07549020
+any information	5	0.05588235
+any neural	5	0.04901961
+any other	11	0.14215686
+anyone	13	0.15434174
+anything	18	0.22184874
+anyway	8	0.08529412
+anywhere	5	0.05112045
+apart	8	0.11484594
+api	12	0.14509804
+apis	5	0.06274510
+apparent	7	0.10294118
+appear	11	0.15112045
+appears	7	0.11666667
+appendix	11	0.17647059
+application	15	0.21512605
+applications	16	0.24607843
+applied	21	0.29929972
+applies	12	0.16092437
+apply	19	0.29341737
+applying	18	0.24663866
+appreciate	7	0.08235294
+approach	32	0.43403361
+approaches	18	0.26988796
+appropriate	8	0.10798319
+appropriately	7	0.07759104
+approx	7	0.08235294
+approximate	14	0.20588235
+approximately	6	0.07941176
+approximation	12	0.15882353
+arbitrarily	8	0.10322129
+arbitrary	10	0.13921569
+architectural	5	0.06274510
+architecture	27	0.38081232
+architectures	21	0.29243697
+archive	13	0.21666667
+area	18	0.25616246
+areas	10	0.13865546
+aren	20	0.27044818
+argue	5	0.07647059
+argument	9	0.13627451
+arguments	9	0.11568627
+arithmetic	6	0.09313725
+around	34	0.44201681
+around more	5	0.05588235
+arranged	7	0.08445378
+array	12	0.15406162
+arrive	5	0.08333333
+art	20	0.27577031
+art results	5	0.06274510
+article	24	0.36512605
+articles	11	0.14845938
+artifacts	15	0.21036415
+artificial	15	0.23837535
+artificial intelligence	7	0.10980392
+arxiv	15	0.22885154
+arxiv preprint	9	0.15000000
+arxiv preprint arxiv	9	0.15000000
+aside	7	0.08865546
+ask	19	0.24271709
+asked	7	0.09817927
+asking	13	0.15644258
+aspect	5	0.07857143
+aspects	7	0.10028011
+assigns	7	0.08921569
+associated	12	0.16092437
+association	6	0.09313725
+assume	16	0.22282913
+assuming	11	0.16274510
+assumption	6	0.08837535
+asynchronous	5	0.08333333
+atomic	5	0.06274510
+attached	9	0.10140056
+attainable	5	0.04901961
+attempt	10	0.12969188
+attend	7	0.09817927
+attention	30	0.41176471
+attention mechanism	6	0.10000000
+attention mechanisms	5	0.08333333
+attention pooling	5	0.08333333
+attribution	15	0.24523810
+audience	6	0.09313725
+audio	7	0.10238095
+augment	10	0.14607843
+augmentation	12	0.16568627
+augmented	8	0.10742297
+augmented recurrent	8	0.10742297
+augmented recurrent neural	7	0.09761905
+author	18	0.28837535
+author contributions	8	0.12857143
+authors	23	0.34845938
+autoencoders	5	0.07170868
+autograd	5	0.06960784
+automatic	10	0.15504202
+automatically	9	0.13837535
+available	22	0.32549020
+average	20	0.28739496
+average pooling	7	0.09607843
+avoid	20	0.27787115
+aware	15	0.19243697
+away	21	0.28081232
+awesome	5	0.04901961
+axis	11	0.15798319
+back	40	0.54621849
+back into	6	0.09313725
+background	19	0.24747899
+background listen	5	0.06484594
+backprop	8	0.09215686
+backpropagation	22	0.28585434
+backward	15	0.19509804
+backward pass	9	0.09509804
+backwards	6	0.07941176
+bad	20	0.25728291
+bahdanau	9	0.15000000
+balance	5	0.07170868
+bar	12	0.17464986
+barely	7	0.08921569
+base	14	0.17843137
+based	40	0.56316527
+baseline	12	0.14033613
+baselines	6	0.07254902
+basic	22	0.30224090
+basically	10	0.10490196
+basics	5	0.06960784
+basis	10	0.16190476
+batch	25	0.37072829
+batch norm	5	0.06274510
+batch normalization	7	0.09607843
+batch size	11	0.16274510
+batches	7	0.08445378
+bayes	6	0.10000000
+bayesian	5	0.06274510
+beam	5	0.08333333
+beam search	5	0.08333333
+beat	5	0.05112045
+beautiful	6	0.06568627
+became	8	0.09425770
+because	35	0.46554622
+because dropout	5	0.04901961
+become	24	0.31708683
+becomes	21	0.30616246
+becoming	11	0.12577031
+before	41	0.56078431
+begin	24	0.34929972
+begin aligned	5	0.08333333
+beginning	13	0.19551821
+begun	5	0.07170868
+behave	6	0.09047619
+behavior	21	0.31246499
+behind	19	0.24271709
+beings	5	0.06904762
+believe	16	0.20910364
+below	32	0.46414566
+below shows	5	0.07647059
+benchmark	6	0.08837535
+benefit	14	0.20742297
+benefits	8	0.12170868
+bengio	15	0.22619048
+bert	8	0.11274510
+besides	5	0.08333333
+best	35	0.47030812
+best way	5	0.05112045
+better	41	0.55868347
+better understand	5	0.07857143
+between	43	0.58935574
+beyond	14	0.20322129
+bias	17	0.23739496
+biased	6	0.09047619
+biases	12	0.15196078
+bibtex	17	0.27857143
+bibtex citation	14	0.23333333
+bidirectional	5	0.08333333
+big	20	0.26834734
+bigger	11	0.13053221
+biggest	5	0.07380952
+binary	9	0.10406162
+binary classification	5	0.06274510
+biology	5	0.07647059
+bit	33	0.42535014
+bit more	10	0.12282913
+black	11	0.17857143
+block	9	0.12941176
+blocks	23	0.31624650
+blocks vgg	5	0.08333333
+blog	26	0.32128852
+blog post	8	0.08949580
+blue	13	0.17759104
+body	5	0.06274510
+bonus	8	0.09845938
+book	13	0.18655462
+books	9	0.12675070
+bool	5	0.07647059
+boost	5	0.06274510
+bootstrap	7	0.08123249
+both	40	0.55840336
+bottom	9	0.13151261
+bound	5	0.06274510
+boundaries	5	0.06960784
+boundary	7	0.10980392
+bounding	5	0.08333333
+box	11	0.17170868
+boxes	7	0.11190476
+brain	17	0.23263305
+branch	7	0.09607843
+break	14	0.17843137
+break down	5	0.08333333
+breaking	6	0.07254902
+breaks	6	0.08837535
+brief	8	0.11274510
+briefly	9	0.11778711
+brilliant	5	0.05532213
+bring	9	0.10616246
+brings	11	0.13529412
+broad	6	0.08837535
+broader	7	0.10294118
+broadly	7	0.11666667
+brown	6	0.10000000
+browser	5	0.07647059
+bugs	10	0.11386555
+build	29	0.40196078
+building	27	0.36176471
+building blocks	8	0.11904762
+builds	10	0.11386555
+built	19	0.26750700
+burden	5	0.05588235
+business	7	0.10294118
+buy	6	0.07198880
+calculate	8	0.11484594
+calculated	7	0.10294118
+calculating	7	0.09817927
+calculation	6	0.07254902
+calculus	14	0.19369748
+call	22	0.31806723
+called	29	0.42731092
+calling	5	0.06274510
+calls	6	0.08627451
+came	14	0.17843137
+cammarata	6	0.08571429
+candidate	5	0.07857143
+cannot	17	0.24215686
+capabilities	6	0.09313725
+capability	5	0.06960784
+capable	9	0.14047619
+capacity	8	0.09901961
+caption	17	0.27170868
+caption figure	14	0.23333333
+capture	6	0.09523810
+care	18	0.24873950
+care about	13	0.17703081
+careful	20	0.24355742
+carefully	19	0.23795518
+carter	13	0.21190476
+case	39	0.53487395
+case study	6	0.06568627
+cases	28	0.39005602
+cat	8	0.12170868
+catch	8	0.09215686
+categories	11	0.16008403
+category	5	0.07170868
+causally	5	0.05952381
+cause	12	0.16988796
+caused	6	0.08837535
+causes	9	0.14047619
+causing	11	0.15112045
+cdot	6	0.10000000
+cell	8	0.11484594
+cells	5	0.07647059
+center	13	0.19131653
+certain	23	0.29565826
+certainly	8	0.10112045
+chain	13	0.16120448
+chain rule	7	0.09131653
+challenge	13	0.19817927
+challenges	9	0.13837535
+challenging	9	0.12619048
+chance	6	0.08837535
+change	29	0.41890756
+changed	15	0.21092437
+changes	27	0.40140056
+changes please	11	0.18333333
+changes please create	11	0.18333333
+changing	20	0.26148459
+channel	11	0.17647059
+channels	19	0.29131653
+chapter	16	0.24131653
+chapters	8	0.11960784
+character	5	0.07647059
+characters	5	0.06960784
+chart	8	0.10588235
+cheap	6	0.07198880
+cheating	5	0.05588235
+check	15	0.20406162
+checkerboard	7	0.10238095
+checkerboard artifacts	6	0.08571429
+checking	9	0.11778711
+checkpoint	5	0.05588235
+checks	5	0.05588235
+chemical	5	0.07647059
+chen	9	0.15000000
+chi	6	0.10000000
+child	5	0.06484594
+choice	13	0.19131653
+choices	5	0.07647059
+choose	15	0.20882353
+choosing	10	0.13921569
+chose	6	0.08151261
+chosen	8	0.11274510
+chris	11	0.17380952
+chris olah	9	0.15000000
+cifar	5	0.08333333
+circle	7	0.10980392
+circles	8	0.11694678
+circuit	8	0.11484594
+circuits	9	0.12675070
+citation	16	0.25504202
+citations	5	0.07647059
+cite	17	0.26484594
+cited	5	0.07170868
+claim	7	0.09341737
+claims	6	0.07254902
+clarify	5	0.04901961
+class	27	0.37394958
+classes	21	0.28347339
+classic	8	0.12170868
+classification	27	0.39243697
+classification accuracy	5	0.05798319
+classification model	5	0.08333333
+classified	10	0.12969188
+classifier	18	0.21708683
+classifiers	7	0.09607843
+classifies	5	0.07170868
+classify	5	0.06218487
+classifying	8	0.10112045
+clean	13	0.16176471
+clear	21	0.31568627
+clear explanations	13	0.21666667
+clearly	13	0.15910364
+clever	10	0.11862745
+click	9	0.13627451
+clip	6	0.06568627
+close	22	0.30910364
+closely	15	0.21512605
+closely related	8	0.11218487
+closer	7	0.09817927
+clouds	5	0.07857143
+cluster	7	0.09341737
+cnn	6	0.09313725
+cnns	9	0.15000000
+code	37	0.52002801
+code base	5	0.05588235
+coding	6	0.07254902
+cognitive	7	0.10294118
+colab	11	0.18333333
+colab jax	5	0.08333333
+colab mxnet	7	0.11666667
+colab pytorch	7	0.11666667
+colab tensorflow	7	0.11666667
+colah	13	0.15952381
+collaboration	7	0.10238095
+collaborators	5	0.06428571
+collapse	5	0.06960784
+collect	7	0.10294118
+collecting	9	0.11568627
+collection	10	0.14817927
+color	16	0.23445378
+colors	9	0.14523810
+column	6	0.08627451
+com	10	0.12549020
+combination	6	0.09313725
+combinations	5	0.07857143
+combine	15	0.21778711
+combined	13	0.20980392
+combines	5	0.07380952
+combining	10	0.13445378
+come	25	0.31736695
+come across	6	0.06568627
+comes	21	0.26022409
+comfortable	7	0.08445378
+coming	16	0.18641457
+command	6	0.08151261
+comment	11	0.13683473
+commentary	6	0.08571429
+comments	23	0.27030812
+comments powered	12	0.11764706
+common	36	0.48221289
+common mistake	5	0.04901961
+commonly	10	0.14607843
+commons	14	0.23333333
+commons attribution	14	0.23333333
+communicate	6	0.08151261
+communicating	6	0.09047619
+communication	10	0.13655462
+communities	6	0.09523810
+community	17	0.25266106
+company	5	0.05798319
+compare	15	0.20826331
+compared	13	0.17549020
+comparing	12	0.18627451
+comparison	9	0.13837535
+compelling	6	0.08837535
+complete	16	0.23235294
+completed	5	0.06960784
+completely	16	0.20224090
+complex	26	0.36470588
+complex models	5	0.06274510
+complexity	14	0.18739496
+complicated	17	0.22100840
+component	12	0.17464986
+components	17	0.25798319
+compose	5	0.06008403
+composed	9	0.11988796
+composition	5	0.07170868
+comprehensive	7	0.09817927
+compressed	6	0.07254902
+computation	23	0.35112045
+computational	20	0.30742297
+computational graphs	8	0.11428571
+computationally	9	0.12885154
+computations	5	0.06960784
+compute	28	0.38165266
+computed	13	0.16596639
+computer	31	0.42002801
+computer science	7	0.08655462
+computer vision	22	0.31596639
+computers	8	0.12647059
+computes	8	0.11274510
+computing	24	0.34243697
+concatenated	9	0.11568627
+concept	9	0.12941176
+concepts	15	0.22464986
+conceptual	6	0.10000000
+concerned	8	0.10588235
+concerns	5	0.07170868
+concise	5	0.07647059
+conclusion	17	0.22787115
+conclusions	5	0.06274510
+concrete	20	0.25196078
+concrete example	5	0.05798319
+concretely	6	0.08837535
+condition	5	0.06694678
+conditional	8	0.11904762
+conditioning	5	0.06904762
+conditions	8	0.10588235
+conference	13	0.20504202
+confidence	16	0.19803922
+confident	8	0.09845938
+confused	5	0.06274510
+connect	8	0.11428571
+connected	25	0.35644258
+connected layer	6	0.08837535
+connected layers	11	0.15798319
+connecting	5	0.07170868
+connection	15	0.21778711
+connections	14	0.17787115
+connectivity	6	0.07941176
+connects	5	0.07857143
+consider	27	0.39131653
+considered	14	0.20056022
+considering	5	0.06694678
+consist	11	0.15588235
+consistent	12	0.13823529
+consistently	5	0.06484594
+consisting	10	0.15238095
+consists	11	0.15798319
+constant	11	0.15588235
+constraint	5	0.06960784
+constraints	9	0.10882353
+construct	9	0.14313725
+constructing	7	0.10980392
+construction	6	0.09313725
+contact	5	0.07170868
+contain	18	0.23137255
+contained	8	0.09901961
+contains	19	0.27072829
+content	20	0.27310924
+contents	17	0.26274510
+context	24	0.33767507
+contexts	18	0.28361345
+contexts please	14	0.23333333
+contexts please cite	14	0.23333333
+continue	11	0.15588235
+continuous	9	0.13361345
+continuously	5	0.05798319
+contrast	12	0.18837535
+contribute	13	0.18445378
+contributed	6	0.09523810
+contribution	6	0.08837535
+contributions	10	0.15504202
+control	18	0.25616246
+controls	5	0.06960784
+conv	11	0.15000000
+conv nets	8	0.10000000
+conv2d	5	0.08333333
+convenient	5	0.07647059
+conventional	6	0.08151261
+conventions	5	0.05588235
+converge	7	0.08235294
+convergence	6	0.07941176
+conversation	8	0.11218487
+conversations	8	0.11694678
+conversely	8	0.08739496
+convnet	7	0.07549020
+convnets	5	0.04901961
+convolution	12	0.18837535
+convolutional	32	0.45672269
+convolutional generative	5	0.08333333
+convolutional generative adversarial	5	0.08333333
+convolutional layer	9	0.12464986
+convolutional layers	8	0.11484594
+convolutional networks	14	0.21484594
+convolutional neural	21	0.31246499
+convolutional neural network	6	0.09523810
+convolutional neural networks	17	0.24579832
+convolutions	18	0.27408964
+cool	8	0.08739496
+copies	6	0.08571429
+copy	9	0.10882353
+core	21	0.28081232
+corner	7	0.10504202
+corrado	6	0.08095238
+correct	26	0.32773109
+corrections	14	0.23333333
+correctly	14	0.17366947
+correctness	8	0.09215686
+correlate	6	0.07941176
+correlated	7	0.10714286
+correspond	10	0.13445378
+corresponding	16	0.24131653
+corresponds	13	0.18655462
+cost	20	0.27577031
+costs	5	0.06904762
+couldn	11	0.13053221
+count	6	0.05882353
+couple	6	0.08837535
+course	25	0.31316527
+courville	9	0.14523810
+cover	8	0.10798319
+coverage	5	0.06274510
+cpu	9	0.12941176
+crazy	6	0.05882353
+create	37	0.50308123
+created	11	0.16960784
+creates	12	0.16302521
+creating	10	0.14131653
+creative	17	0.26274510
+creative commons	14	0.23333333
+creative commons attribution	14	0.23333333
+credit	5	0.06218487
+critical	15	0.19719888
+critically	5	0.07380952
+cross	10	0.12549020
+cross entropy	6	0.07254902
+cross entropy loss	5	0.05588235
+cs231n	5	0.05588235
+cuda	5	0.06960784
+cues	5	0.08333333
+curious	6	0.08627451
+current	22	0.29803922
+currently	8	0.11274510
+curve	9	0.12464986
+curves	8	0.10112045
+custom	15	0.21092437
+custom layers	5	0.08333333
+cut	6	0.07254902
+cvpr	6	0.09313725
+d2l	9	0.15000000
+d2l import	5	0.08333333
+d2l import mxnet	5	0.08333333
+d2l import torch	5	0.08333333
+daniel	5	0.08333333
+dario	8	0.10952381
+dario amodei	8	0.10952381
+dark	6	0.06568627
+data	47	0.66078431
+data augmentation	6	0.06568627
+data point	6	0.08151261
+data preprocessing	5	0.06274510
+data sets	5	0.07857143
+data through	5	0.06960784
+database	5	0.08333333
+dataset	29	0.40518207
+datasets	17	0.21204482
+david	7	0.10504202
+day	10	0.12072829
+days	13	0.15700280
+deal	13	0.18389356
+dealing	5	0.06694678
+dean	5	0.07380952
+debt	5	0.06904762
+debug	6	0.06092437
+debugging	6	0.06568627
+dec	5	0.08333333
+decades	5	0.07170868
+decay	13	0.17549020
+decide	7	0.10028011
+decided	10	0.12492997
+decision	13	0.17703081
+decisions	6	0.08837535
+decoder	6	0.10000000
+deconvolution	6	0.08571429
+decrease	11	0.13529412
+decreasing	8	0.09425770
+dedicated	16	0.26190476
+deep	54	0.78165266
+deep convolutional	8	0.12857143
+deep convolutional generative	5	0.08333333
+deep convolutional neural	5	0.07857143
+deep learning	47	0.67661064
+deep learning models	8	0.11960784
+deep network	5	0.08333333
+deep networks	5	0.08333333
+deep neural	17	0.25322129
+deep neural networks	13	0.20028011
+deeper	27	0.37815126
+deeper into	8	0.11904762
+deeper into neural	7	0.10238095
+deeply	6	0.08837535
+def	11	0.16960784
+def init	6	0.09313725
+def init self	6	0.09313725
+default	17	0.20518207
+define	18	0.25882353
+defined	18	0.27464986
+defines	5	0.07647059
+defining	10	0.15294118
+definitely	8	0.08529412
+definition	12	0.17941176
+degree	12	0.17675070
+delta	5	0.06484594
+demand	5	0.07170868
+demo	6	0.07464986
+demonstrate	12	0.17941176
+demonstration	5	0.06274510
+demos	6	0.07941176
+deng	6	0.10000000
+denote	7	0.11190476
+dense	17	0.24901961
+depend	9	0.14523810
+dependencies	12	0.15406162
+dependency	5	0.06008403
+dependent	5	0.07857143
+depending	11	0.12366947
+depends	13	0.19131653
+depth	13	0.20714286
+derivative	9	0.13151261
+derivatives	10	0.14341737
+derive	5	0.06274510
+derived	9	0.10882353
+descent	17	0.24425770
+describe	19	0.27072829
+described	20	0.28053221
+described above	5	0.06960784
+describes	6	0.08627451
+describing	13	0.18865546
+description	10	0.13921569
+descriptions	5	0.06274510
+deserves	5	0.05112045
+design	27	0.41568627
+designed	16	0.24131653
+designing	9	0.15000000
+designs	7	0.11666667
+desirable	5	0.06960784
+desired	14	0.19901961
+despite	12	0.17198880
+detail	19	0.27549020
+detailed	7	0.11666667
+details	27	0.35602241
+detect	11	0.14635854
+detecting	5	0.07380952
+detection	10	0.15980392
+detector	5	0.07857143
+determine	6	0.08837535
+develop	16	0.22492997
+developed	18	0.24033613
+developing	9	0.12198880
+development	12	0.16092437
+deviation	8	0.11274510
+device	6	0.07941176
+devices	5	0.08333333
+diagonal	5	0.06960784
+diagram	20	0.29159664
+diagrams	19	0.28445378
+didn	15	0.16022409
+differ	6	0.10000000
+difference	16	0.23445378
+difference between	7	0.09131653
+differences	13	0.20504202
+differences between	5	0.08333333
+different	44	0.61498599
+different kinds	5	0.07380952
+different types	8	0.13333333
+different ways	7	0.11666667
+differentiable	14	0.19635854
+differentiation	6	0.09523810
+difficult	18	0.23291317
+difficulty	7	0.09607843
+dig	6	0.07254902
+digits	7	0.06862745
+dimension	14	0.18739496
+dimensional	25	0.34537815
+dimensional data	7	0.09131653
+dimensionality	15	0.19873950
+dimensionality reduction	8	0.10742297
+dimensions	13	0.17969188
+direct	10	0.13445378
+direction	22	0.31806723
+directions	14	0.21008403
+directly	22	0.32492997
+disable	5	0.04901961
+disagree	6	0.07408964
+discover	7	0.10980392
+discovered	9	0.11092437
+discrete	7	0.11190476
+discuss	21	0.33571429
+discussed	16	0.23921569
+discussing	7	0.11190476
+discussion	24	0.34873950
+discussions	15	0.22941176
+disk	6	0.07254902
+display	9	0.12254902
+displayed	6	0.09313725
+disqus	18	0.18907563
+distance	13	0.18655462
+distill	21	0.32408964
+distill pub	14	0.23333333
+distributed	8	0.11960784
+distribution	21	0.31092437
+distribution over	5	0.07647059
+distributions	12	0.16568627
+dive	25	0.38921569
+dive into	25	0.38921569
+dive into deep	20	0.33333333
+divergence	5	0.06960784
+diversity	7	0.10504202
+division	6	0.07941176
+document	9	0.11722689
+documentation	23	0.36960784
+doesn	25	0.33109244
+dog	13	0.20028011
+dogs	9	0.14313725
+doi	15	0.25000000
+doi org	5	0.08333333
+doing	36	0.47058824
+domain	12	0.16778711
+domains	7	0.10980392
+don	37	0.48459384
+done	26	0.36890756
+dong	5	0.08333333
+dot	12	0.17941176
+dot product	5	0.06960784
+double	10	0.13235294
+down	35	0.45812325
+download	5	0.08333333
+drafts	5	0.06694678
+dramatic	6	0.07464986
+dramatically	13	0.17072829
+draw	7	0.10714286
+drawing	5	0.06960784
+drawn	7	0.09607843
+drop	9	0.11092437
+dropout	18	0.22871148
+due	26	0.32983193
+during	26	0.33459384
+during training	15	0.20196078
+dynamic	8	0.11694678
+dynamics	8	0.09425770
+each	50	0.71288515
+each example	5	0.05798319
+each layer	7	0.10028011
+each one	9	0.10140056
+each other	13	0.18865546
+each point	5	0.07170868
+each step	9	0.12254902
+each time	5	0.06960784
+eager	8	0.08529412
+earlier	18	0.27675070
+early	22	0.29957983
+early stages	5	0.05798319
+easier	28	0.38319328
+easiest	6	0.07941176
+easily	25	0.34061625
+easy	28	0.36050420
+economics	5	0.06960784
+edge	12	0.16988796
+edges	16	0.21596639
+edit	7	0.09607843
+editing	5	0.07857143
+effect	18	0.23767507
+effective	14	0.18949580
+effectively	15	0.18137255
+effects	13	0.20504202
+efficiency	6	0.08627451
+efficient	12	0.15406162
+efficiently	8	0.10798319
+effort	8	0.11008403
+efforts	9	0.14523810
+either	29	0.40462185
+element	13	0.19817927
+elements	17	0.23053221
+eliminate	5	0.05588235
+else	16	0.20644258
+elsewhere	5	0.06274510
+email	6	0.06778711
+emails	5	0.05322129
+embedded	8	0.09425770
+embedding	10	0.14075630
+embeddings	9	0.12464986
+emphasize	6	0.07941176
+empirical	9	0.11568627
+encode	7	0.10294118
+encoded	7	0.10980392
+encoder	6	0.10000000
+encoder decoder	5	0.08333333
+encoding	11	0.16274510
+encountered	9	0.12941176
+encourage	5	0.07170868
+encouragement	5	0.07857143
+end	41	0.55868347
+end aligned	5	0.08333333
+ends	6	0.08627451
+energy	9	0.11302521
+engage	5	0.07170868
+engineering	13	0.17549020
+english	9	0.10616246
+enough	31	0.42212885
+enough data	5	0.05588235
+ensure	14	0.17156863
+entire	29	0.38879552
+entire training	5	0.05798319
+entirely	16	0.22072829
+entropy	7	0.08235294
+entropy loss	5	0.05588235
+entry	7	0.10980392
+environment	13	0.18179272
+epoch	6	0.07941176
+epsilon	8	0.12857143
+equal	18	0.24929972
+equally	8	0.10798319
+equation	11	0.15112045
+equations	10	0.14341737
+equivalent	19	0.27072829
+error	17	0.21890756
+error rate	6	0.06568627
+errors	15	0.18291317
+especially	29	0.38403361
+essay	6	0.08095238
+essential	11	0.15742297
+essentially	12	0.16988796
+etc	21	0.24173669
+european	5	0.08333333
+eval	6	0.06568627
+evaluate	13	0.17759104
+evaluated	6	0.07941176
+evaluating	9	0.13627451
+evaluation	10	0.13235294
+evaluations	5	0.06960784
+even	47	0.64229692
+even better	5	0.05588235
+even more	11	0.14425770
+even though	7	0.09607843
+event	5	0.06484594
+events	7	0.09341737
+eventually	11	0.12843137
+ever	12	0.14719888
+every	35	0.46288515
+every input	6	0.07464986
+every possible	5	0.05798319
+every single	5	0.05322129
+every step	7	0.09131653
+every time	9	0.09719888
+everyone	11	0.15266106
+everything	22	0.26526611
+evidence	5	0.07380952
+exact	15	0.17871148
+exactly	26	0.32296919
+examine	7	0.09817927
+examining	6	0.08627451
+example	51	0.72058824
+example consider	5	0.07380952
+example here	6	0.08627451
+examples	34	0.47899160
+excellent	9	0.14047619
+except	16	0.21176471
+exception	6	0.07941176
+excited	13	0.16330532
+excited about	10	0.11330532
+exciting	19	0.23529412
+execution	5	0.06960784
+exercise	8	0.08263305
+exercises	21	0.33361345
+exhaustive	6	0.09313725
+exhibit	6	0.10000000
+exist	13	0.17282913
+existing	11	0.16484594
+exists	8	0.11484594
+exotic	6	0.06568627
+exp	6	0.08627451
+expand	11	0.14215686
+expanding	6	0.06568627
+expect	28	0.36792717
+expectations	7	0.09341737
+expected	13	0.16176471
+expensive	13	0.17016807
+experience	23	0.30042017
+experiences	9	0.11568627
+experiment	17	0.23263305
+experimental	7	0.10294118
+experiments	28	0.39271709
+expert	6	0.08361345
+explain	10	0.15294118
+explained	6	0.09313725
+explaining	11	0.15532213
+explanation	9	0.12941176
+explanations	13	0.21666667
+explicit	9	0.10882353
+explicitly	19	0.26540616
+exploration	10	0.14075630
+explore	18	0.26036415
+explored	11	0.15112045
+exploring	18	0.25616246
+exposition	5	0.06960784
+express	7	0.10504202
+expressing	5	0.05588235
+expression	6	0.08151261
+expressions	8	0.10798319
+extended	11	0.14425770
+extensive	7	0.10294118
+extent	5	0.05798319
+external	6	0.08151261
+extra	10	0.12549020
+extract	9	0.12254902
+extreme	9	0.13151261
+extremely	18	0.24663866
+eye	9	0.12464986
+eyes	10	0.14131653
+face	6	0.08151261
+facilitate	5	0.07857143
+fact	42	0.56792717
+factor	15	0.20616246
+factors	7	0.10714286
+facts	6	0.07941176
+fail	12	0.15826331
+failed	14	0.17577031
+fails	6	0.07464986
+failure	7	0.08865546
+failures	5	0.07170868
+fairly	13	0.17492997
+fake	7	0.08235294
+fall	19	0.29341737
+fall under	14	0.23333333
+falling	6	0.08361345
+false	12	0.15882353
+familiar	19	0.24327731
+families	5	0.07857143
+family	9	0.13837535
+famous	6	0.07198880
+fan	5	0.04901961
+fancy	6	0.06568627
+far	37	0.52002801
+fashion	6	0.10000000
+fast	18	0.21764706
+faster	19	0.23795518
+favorite	10	0.12492997
+feature	26	0.39579832
+feature visualization	11	0.16428571
+features	28	0.39537815
+fed	8	0.10112045
+feed	10	0.12759104
+feedback	25	0.36540616
+feel	16	0.19215686
+feel like	5	0.05532213
+feeling	5	0.05798319
+feels	5	0.06008403
+fei	8	0.12647059
+fei fei	8	0.12647059
+felt	8	0.08949580
+few	40	0.53039216
+few examples	7	0.07549020
+few lines	5	0.06274510
+few more	13	0.14803922
+few times	7	0.06862745
+few weeks	5	0.04901961
+few years	14	0.18893557
+fewer	6	0.09047619
+field	21	0.30826331
+fields	11	0.15056022
+fig	13	0.20980392
+figure	20	0.30322129
+figure below	5	0.07647059
+figures	18	0.29313725
+file	11	0.14901961
+files	6	0.07941176
+fill	6	0.08627451
+filled	5	0.06274510
+filter	11	0.14215686
+filtering	5	0.07647059
+filters	13	0.18445378
+final	26	0.35042017
+final layer	7	0.09131653
+final output	5	0.06274510
+finally	26	0.33879552
+find	36	0.46848739
+find out	6	0.08837535
+finding	19	0.24957983
+fine	16	0.22072829
+fine tuning	6	0.10000000
+fire	11	0.13263305
+first	48	0.66582633
+first few	6	0.07254902
+first layer	11	0.15322129
+first published	5	0.08333333
+first step	6	0.07464986
+first time	10	0.14341737
+first two	10	0.14341737
+fit	13	0.17072829
+fits	5	0.06274510
+five	9	0.15000000
+fix	13	0.17549020
+fixed	22	0.29327731
+fixed points	5	0.05112045
+flatten	5	0.08333333
+flexibility	5	0.07647059
+flexible	8	0.11694678
+flip	10	0.11596639
+flipped	5	0.05588235
+flow	14	0.20322129
+flowing	5	0.05588235
+focus	23	0.31414566
+focused	11	0.15742297
+focuses	5	0.07647059
+focusing	5	0.07647059
+follow	23	0.30042017
+followed	16	0.21596639
+following	39	0.53641457
+follows	17	0.23949580
+footnotes	5	0.05952381
+force	14	0.18739496
+forever	6	0.06778711
+forget	6	0.06302521
+form	29	0.39355742
+formal	6	0.08837535
+formally	5	0.07857143
+format	9	0.12941176
+formed	6	0.08837535
+forms	11	0.15798319
+formulate	7	0.08921569
+formulation	5	0.06484594
+forth	8	0.11008403
+forthcoming	5	0.08333333
+forward	29	0.40728291
+forward pass	5	0.06274510
+forward propagation	6	0.10000000
+found	36	0.49383754
+foundation	9	0.12941176
+four	22	0.32226891
+fourier	5	0.08333333
+frac	14	0.20322129
+fraction	9	0.12941176
+frame	8	0.10798319
+framework	14	0.22170868
+frameworks	8	0.11274510
+free	16	0.20434174
+french	6	0.07464986
+frequencies	5	0.07170868
+frequency	11	0.15798319
+friends	8	0.09635854
+front	6	0.09313725
+full	26	0.33935574
+fully	32	0.44831933
+fully connected	15	0.21778711
+fully connected layer	6	0.08837535
+fully connected layers	10	0.14131653
+fun	19	0.22002801
+function	38	0.52983193
+functional	10	0.12703081
+functionality	8	0.09901961
+functions	32	0.46414566
+fundamental	16	0.24285714
+fundamentally	10	0.14551821
+funding	6	0.08837535
+fur	5	0.07857143
+further	27	0.37605042
+furthermore	6	0.10000000
+future	21	0.29719888
+gain	15	0.18557423
+gained	5	0.07647059
+game	11	0.15798319
+games	7	0.11666667
+gan	7	0.10238095
+gans	9	0.11512605
+gap	10	0.12969188
+gap between	6	0.06988796
+gas	5	0.08333333
+gate	6	0.08151261
+gated	7	0.09817927
+gated recurrent	5	0.07857143
+gates	5	0.06484594
+gaussian	10	0.15294118
+gave	15	0.18557423
+gender	6	0.08361345
+general	34	0.46470588
+generalization	8	0.13333333
+generalize	13	0.18921569
+generalized	6	0.09313725
+generally	19	0.25434174
+generate	18	0.26568627
+generated	18	0.27464986
+generating	14	0.21274510
+generation	11	0.17170868
+generative	12	0.19523810
+generative adversarial	6	0.10000000
+generative adversarial networks	6	0.10000000
+generative models	5	0.07857143
+generator	9	0.12198880
+genuinely	6	0.09047619
+geometric	5	0.07647059
+geometry	8	0.11960784
+get	53	0.72114846
+get away	6	0.07254902
+get more	8	0.08949580
+get rid	7	0.08655462
+get started	6	0.06778711
+gets	19	0.25224090
+getting	19	0.23109244
+github	26	0.36204482
+github unless	11	0.18333333
+github unless noted	11	0.18333333
+give	32	0.43613445
+given	32	0.46680672
+gives	28	0.38795518
+giving	22	0.27002801
+glance	6	0.07941176
+global	16	0.23235294
+gluon	8	0.13333333
+gluon import	7	0.11666667
+goal	12	0.16568627
+goals	5	0.06694678
+god	5	0.05588235
+goes	20	0.25042017
+goes into	5	0.04901961
+going	35	0.45868347
+going deeper	8	0.11904762
+going deeper into	7	0.10238095
+good	31	0.41050420
+good performance	5	0.06274510
+goodfellow	7	0.10980392
+google	20	0.28893557
+google brain	6	0.09523810
+google research	9	0.13571429
+google research blog	7	0.10238095
+googlenet	7	0.11666667
+got	13	0.15014006
+gpu	16	0.23445378
+gpus	11	0.17857143
+grad	10	0.14341737
+gradient	31	0.43641457
+gradient descent	16	0.22759104
+gradients	20	0.26890756
+graph	15	0.19929972
+graphics	5	0.07857143
+graphs	14	0.20056022
+grateful	18	0.27142857
+great	25	0.34957983
+great deal	5	0.07380952
+greater	14	0.20112045
+greatly	10	0.14551821
+green	12	0.16778711
+greg	6	0.08095238
+greg corrado	5	0.06428571
+grid	7	0.08445378
+ground	19	0.24327731
+ground listen	6	0.07464986
+ground truth	7	0.09607843
+group	27	0.35910364
+groups	16	0.22913165
+grow	12	0.16988796
+growing	10	0.14551821
+growth	6	0.08627451
+gru	5	0.07857143
+guarantee	9	0.11092437
+guaranteed	7	0.08235294
+guess	13	0.17282913
+guide	12	0.17941176
+hakyll	6	0.07142857
+half	16	0.20014006
+hand	24	0.34929972
+handle	7	0.09817927
+handling	6	0.06988796
+hands	6	0.06988796
+handwriting	6	0.08571429
+hanging	6	0.06778711
+happen	15	0.19187675
+happened	9	0.11778711
+happening	12	0.15826331
+happens	19	0.26386555
+happy	5	0.06274510
+hard	28	0.36260504
+harder	13	0.17969188
+hardest	6	0.07675070
+hardware	10	0.14607843
+hasn	5	0.06484594
+hat	6	0.07254902
+haven	10	0.12282913
+having	25	0.35378151
+head	13	0.18445378
+heads	8	0.12170868
+hear	9	0.10406162
+heard	8	0.09425770
+heart	5	0.05588235
+heavily	9	0.12941176
+height	9	0.12941176
+held	6	0.07464986
+help	33	0.47338936
+helped	13	0.18389356
+helpful	16	0.23389356
+helping	7	0.10028011
+helps	15	0.21778711
+hence	9	0.11568627
+here	43	0.60630252
+heuristic	8	0.11694678
+heuristics	5	0.07647059
+hidden	20	0.28263305
+hidden layer	7	0.10504202
+hidden layers	6	0.09523810
+hidden state	5	0.07170868
+hierarchical	7	0.11666667
+high	37	0.50630252
+high confidence	8	0.10588235
+high dimensional	9	0.12941176
+high frequency	6	0.09313725
+high level	16	0.23445378
+higher	34	0.46316527
+higher dimensional	5	0.07380952
+higher level	8	0.10322129
+highest	5	0.06960784
+highlight	12	0.16932773
+highlighted	6	0.08627451
+highly	22	0.29537815
+hill	6	0.08627451
+him	10	0.13179272
+hint	6	0.07254902
+hinton	7	0.10504202
+historical	7	0.08921569
+historically	6	0.07941176
+history	11	0.15056022
+hold	10	0.12072829
+holds	7	0.10980392
+hope	21	0.25546218
+hopefully	14	0.17577031
+horizontal	6	0.07675070
+hot	5	0.07647059
+hours	10	0.11176471
+house	8	0.12647059
+however	42	0.58963585
+however instead	5	0.04901961
+however there	6	0.07464986
+html	13	0.19607843
+http	13	0.17759104
+https	17	0.25588235
+https distill	11	0.18333333
+https distill pub	11	0.18333333
+huge	9	0.11778711
+human	25	0.34005602
+human accuracy	5	0.04901961
+human beings	5	0.06904762
+human interpretable	5	0.06274510
+humans	11	0.15532213
+hundred	6	0.06302521
+hundreds	10	0.13655462
+hybrid	5	0.07647059
+hyper	7	0.09131653
+hyper parameters	6	0.07464986
+hyperparameter	8	0.11274510
+hyperparameters	18	0.26568627
+hypotheses	6	0.07464986
+hypothesis	7	0.11190476
+ian	5	0.07170868
+idea	32	0.42717087
+ideally	14	0.17997199
+ideas	18	0.24873950
+identical	16	0.22072829
+identify	15	0.21778711
+identifying	5	0.07647059
+identity	7	0.09817927
+ieee	10	0.16666667
+ieee conference	6	0.10000000
+ieee international	5	0.08333333
+ieee international conference	5	0.08333333
+ignore	10	0.11862745
+ignored	8	0.09635854
+illustrate	8	0.13333333
+illustrated	10	0.14761905
+illustrates	5	0.06960784
+ilya	5	0.06694678
+image	39	0.54537815
+image augmentation	5	0.08333333
+image classification	11	0.16694678
+imagenet	18	0.25140056
+images	37	0.51260504
+imagine	16	0.20644258
+immediately	15	0.18557423
+implement	10	0.14341737
+implementation	28	0.38641457
+implementations	9	0.11778711
+implemented	17	0.23529412
+implementing	6	0.08627451
+implements	5	0.05588235
+implicit	5	0.08333333
+implicitly	7	0.10504202
+implies	8	0.11960784
+import	14	0.19901961
+import mxnet	5	0.08333333
+import torch	6	0.10000000
+importance	9	0.12941176
+important	39	0.52955182
+important thing	5	0.07170868
+importantly	7	0.08921569
+impossible	12	0.16988796
+impressive	5	0.06484594
+improve	18	0.25196078
+improved	15	0.20882353
+improvement	10	0.13235294
+improvements	11	0.14425770
+improves	7	0.10294118
+improving	12	0.17675070
+inc	5	0.07647059
+incentive	5	0.06484594
+inceptionism	7	0.10238095
+include	18	0.24243697
+included	5	0.07170868
+includes	10	0.13655462
+including	33	0.46022409
+incorporate	7	0.09607843
+incorporating	7	0.11666667
+incorrect	6	0.07254902
+increase	29	0.41470588
+increased	10	0.13235294
+increases	9	0.12941176
+increasing	16	0.21386555
+increasingly	10	0.13445378
+incredibly	9	0.10406162
+indeed	14	0.17843137
+indefinitely	6	0.06778711
+independent	16	0.21806723
+independently	10	0.14131653
+index	8	0.11274510
+indicate	11	0.13529412
+indicates	7	0.09607843
+individual	17	0.26484594
+individually	7	0.10504202
+individuals	6	0.08837535
+industry	5	0.05798319
+infer	6	0.10000000
+inference	12	0.18627451
+infinite	6	0.07941176
+influence	13	0.17759104
+influenced	7	0.09551821
+information	35	0.49775910
+information about	10	0.13445378
+information processing	9	0.15000000
+information processing systems	9	0.15000000
+information theory	6	0.08571429
+infrastructure	8	0.09425770
+init	15	0.20196078
+init self	6	0.09313725
+initial	18	0.24719888
+initialization	15	0.19509804
+initialize	16	0.21176471
+initialized	14	0.18053221
+initially	10	0.14341737
+inner	6	0.09313725
+innovation	5	0.04901961
+innovations	6	0.07254902
+input	44	0.63403361
+input image	5	0.07647059
+inputs	33	0.45756303
+inside	20	0.25994398
+insight	10	0.14341737
+inspecting	5	0.05588235
+inspiration	5	0.07647059
+inspired	10	0.14341737
+instance	14	0.21274510
+instances	10	0.14607843
+instant	5	0.07857143
+instead	41	0.56078431
+instructions	5	0.07647059
+int	7	0.10294118
+integral	5	0.08333333
+integrated	6	0.10000000
+intelligence	9	0.14313725
+intended	5	0.06274510
+interact	12	0.17254902
+interacting	10	0.14341737
+interaction	11	0.17647059
+interaction between	5	0.08333333
+interactions	9	0.13151261
+interactive	12	0.20000000
+interest	16	0.22282913
+interested	13	0.17492997
+interesting	29	0.39509804
+interestingly	6	0.09313725
+interests	5	0.05742297
+interface	6	0.09313725
+interfaces	6	0.10000000
+intermediate	10	0.15294118
+intern	5	0.05798319
+internal	6	0.07941176
+internally	5	0.06274510
+international	11	0.18333333
+international conference	8	0.13333333
+internet	12	0.16092437
+interpolation	7	0.10294118
+interpret	13	0.18235294
+interpretability	10	0.14075630
+interpretable	10	0.13235294
+interpretation	5	0.07647059
+interpreted	9	0.11568627
+into	60	0.84677871
+into account	5	0.08333333
+into deep	20	0.33333333
+into deep learning	20	0.33333333
+into neural	7	0.10238095
+into neural networks	7	0.10238095
+into one	5	0.05112045
+into some	7	0.06862745
+intriguing	5	0.06960784
+intrinsic	5	0.07170868
+introduce	18	0.25406162
+introduced	20	0.28949580
+introduces	6	0.08627451
+introduction	19	0.27282913
+intuition	16	0.22072829
+intuition about	5	0.06484594
+intuitions	5	0.06960784
+intuitive	9	0.12254902
+intuitively	15	0.19033613
+invariant	9	0.13151261
+inverse	5	0.06484594
+investigate	5	0.05588235
+investing	6	0.07198880
+invited	5	0.07857143
+involve	8	0.12380952
+involved	15	0.18767507
+involves	8	0.12170868
+isn	24	0.30280112
+issn	13	0.21666667
+issue	31	0.43053221
+issues	16	0.22016807
+item	5	0.07647059
+iterate	8	0.10588235
+iterated	6	0.10000000
+iterating	5	0.06274510
+iteration	13	0.17549020
+iterations	7	0.09607843
+iteratively	6	0.09313725
+itself	21	0.28081232
+jax	6	0.10000000
+jitter	5	0.06274510
+job	7	0.08655462
+john	5	0.07647059
+johnson	9	0.13837535
+jointly	9	0.14313725
+journal	17	0.26960784
+journal distill	14	0.23333333
+judge	5	0.07647059
+jump	5	0.06960784
+just	53	0.73963585
+just before	8	0.08529412
+just like	7	0.09131653
+just one	7	0.08445378
+just set	5	0.04901961
+karpathy	7	0.08655462
+keep	23	0.29831933
+keep track	7	0.08921569
+keeping	8	0.09425770
+keras	6	0.09313725
+kernel	14	0.21960784
+kernels	8	0.11960784
+key	26	0.38683473
+key components	5	0.08333333
+keys	5	0.07647059
+kim	7	0.11666667
+kind	26	0.34775910
+kinds	24	0.33291317
+knew	6	0.07675070
+know	38	0.49915966
+knowing	6	0.09313725
+knowledge	22	0.30434174
+known	20	0.29635854
+knows	6	0.08627451
+lab	16	0.24075630
+label	15	0.17661064
+labeled	5	0.06484594
+labeling	7	0.08921569
+labels	11	0.14215686
+lack	11	0.15532213
+language	26	0.37787115
+language models	7	0.09607843
+language processing	7	0.11190476
+languages	5	0.08333333
+large	42	0.57058824
+large enough	5	0.06274510
+large number	10	0.11176471
+large scale	16	0.23865546
+largely	10	0.13445378
+larger	27	0.36708683
+larger model	5	0.04901961
+larger models	5	0.04901961
+largest	8	0.10588235
+last	33	0.43221289
+last few	11	0.13893557
+last few years	8	0.10952381
+lastly	7	0.07549020
+late	6	0.08151261
+latency	5	0.05588235
+latent	5	0.08333333
+later	34	0.45840336
+latter	7	0.09817927
+law	5	0.05588235
+layer	34	0.47899160
+layers	32	0.46414566
+ldots	5	0.08333333
+lead	12	0.18151261
+leading	16	0.22703081
+leads	15	0.18557423
+learn	36	0.50280112
+learn about	5	0.06274510
+learn more	7	0.09817927
+learnable	5	0.07647059
+learned	28	0.39271709
+learning	57	0.82002801
+learning algorithm	6	0.10000000
+learning algorithms	7	0.10294118
+learning model	5	0.07647059
+learning models	13	0.20294118
+learning rate	17	0.22156863
+learning rates	5	0.04901961
+learning research	5	0.07380952
+learns	12	0.17675070
+least	28	0.37422969
+leave	13	0.16806723
+leaving	6	0.06302521
+left	32	0.45042017
+lego	5	0.05588235
+lenet	6	0.10000000
+length	12	0.17254902
+less	31	0.43319328
+lessons	7	0.09817927
+let	38	0.52983193
+lets	12	0.15196078
+letter	7	0.09607843
+letting	6	0.09313725
+level	38	0.54565826
+level features	6	0.09523810
+levels	8	0.11484594
+leverage	9	0.14523810
+libraries	9	0.09509804
+library	18	0.23137255
+license	15	0.24313725
+licensed	14	0.23333333
+licensed under	14	0.23333333
+licensed under creative	14	0.23333333
+life	10	0.14131653
+light	12	0.15882353
+like	51	0.69257703
+likelihood	8	0.12647059
+likely	33	0.43431373
+limit	12	0.14033613
+limitations	8	0.11960784
+limited	12	0.18151261
+limits	5	0.07647059
+line	22	0.30910364
+linear	28	0.41596639
+linear algebra	5	0.08333333
+linear classifier	7	0.07549020
+linear function	5	0.05798319
+linearity	6	0.06568627
+linearly	6	0.08837535
+lines	16	0.20700280
+link	26	0.37310924
+linked	7	0.10028011
+links	5	0.07170868
+list	28	0.37577031
+listen	13	0.16806723
+listing	5	0.05322129
+lists	9	0.10140056
+literally	5	0.06008403
+literature	11	0.16274510
+little	27	0.34649860
+little bit	9	0.11302521
+liu	8	0.12857143
+live	6	0.08361345
+lives	5	0.06484594
+living	8	0.09425770
+load	7	0.09607843
+loading	7	0.10980392
+local	21	0.26708683
+locally	6	0.07941176
+location	5	0.07647059
+locations	5	0.07170868
+log	13	0.16176471
+logical	8	0.10588235
+logits	9	0.11568627
+long	33	0.46442577
+long short	9	0.13837535
+long short term	9	0.13837535
+long term	11	0.14369748
+long time	8	0.09215686
+longer	23	0.31204482
+look	40	0.52086835
+look like	15	0.18137255
+looked	11	0.14159664
+looking	29	0.39565826
+looks	21	0.27394958
+looks like	12	0.15406162
+loop	12	0.14719888
+loops	6	0.07464986
+lose	5	0.06484594
+loss	25	0.34327731
+loss function	9	0.11568627
+loss functions	5	0.05588235
+losses	6	0.07941176
+lost	8	0.08263305
+lot	34	0.45098039
+lots	12	0.15504202
+love	5	0.05798319
+low	28	0.37268908
+low dimensional	5	0.07170868
+low level	8	0.09901961
+lower	24	0.33501401
+lower level	7	0.11190476
+lowest	8	0.09425770
+lstm	13	0.17226891
+lstm networks	6	0.07619048
+luckily	7	0.06862745
+lucky	6	0.06778711
+ludwig	8	0.13333333
+ludwig schubert	8	0.13333333
+machine	38	0.57731092
+machine learning	34	0.51750700
+machine learning models	6	0.10000000
+machine translation	7	0.10980392
+machinery	5	0.06274510
+machines	9	0.13627451
+made	30	0.40490196
+made possible	5	0.07857143
+magic	5	0.05798319
+magnitude	10	0.14341737
+magnitudes	7	0.11190476
+main	17	0.25056022
+maintain	5	0.05588235
+maintaining	6	0.07941176
+major	16	0.23865546
+majority	9	0.11092437
+make	48	0.66792717
+make sense	8	0.10798319
+make some	5	0.06274510
+make sure	8	0.08529412
+make things	6	0.07675070
+makes	34	0.47843137
+makes sense	9	0.11988796
+making	30	0.40126050
+making sure	7	0.07072829
+management	8	0.12647059
+manifolds	5	0.05952381
+manipulation	7	0.10980392
+manner	8	0.10798319
+manually	6	0.07941176
+many	46	0.62773109
+many cases	9	0.11778711
+many different	6	0.10000000
+many more	5	0.04901961
+many other	17	0.22100840
+many others	6	0.08151261
+many people	7	0.08865546
+many times	6	0.06778711
+many ways	5	0.08333333
+map	12	0.18627451
+mapping	6	0.08837535
+maps	14	0.21484594
+martin	5	0.07857143
+mass	6	0.07941176
+massive	6	0.08151261
+master	5	0.05798319
+match	10	0.14131653
+matches	9	0.12254902
+material	6	0.07941176
+math	16	0.21176471
+mathbb	6	0.09523810
+mathbf	7	0.11666667
+mathbox	5	0.05952381
+mathematical	17	0.23263305
+mathematics	16	0.24341737
+mathjax	6	0.07142857
+matrices	11	0.16484594
+matrix	18	0.27464986
+matter	20	0.26834734
+matters	7	0.08445378
+max	14	0.20798319
+max pooling	5	0.07857143
+maximize	7	0.10294118
+maximum	13	0.20504202
+maybe	10	0.10224090
+mean	25	0.32899160
+meaning	7	0.11666667
+meaningful	12	0.19523810
+means	26	0.36414566
+meant	5	0.07647059
+measure	16	0.22549020
+measured	8	0.09215686
+measures	8	0.11484594
+mechanism	9	0.13627451
+mechanisms	9	0.13837535
+media	5	0.08333333
+medium	8	0.11960784
+meet	10	0.14341737
+member	5	0.06960784
+members	5	0.07647059
+memory	19	0.29131653
+memory lstm	5	0.07647059
+memory networks	5	0.07170868
+mention	9	0.09243697
+mentioned	17	0.22577031
+merely	5	0.07647059
+merged	5	0.07647059
+message	13	0.17969188
+meta	7	0.09341737
+method	21	0.33151261
+methods	21	0.29719888
+metric	9	0.12941176
+metrics	9	0.11568627
+michael	12	0.17619048
+michael nielsen	7	0.09285714
+mid	6	0.08151261
+middle	8	0.11008403
+mike	5	0.07857143
+mikolov	5	0.07170868
+million	10	0.13445378
+millions	9	0.11302521
+mind	16	0.19327731
+mini	5	0.07170868
+minibatch	5	0.08333333
+minimal	7	0.10980392
+minimize	7	0.10980392
+minimum	6	0.07464986
+mining	5	0.07647059
+minor	5	0.05112045
+minute	5	0.05588235
+minutes	9	0.10882353
+miracle	5	0.05588235
+misleading	5	0.08333333
+missed	5	0.06008403
+missing	11	0.15112045
+mistake	10	0.11862745
+mistakes	20	0.28263305
+mit	5	0.06960784
+mix	7	0.09131653
+mlp	7	0.11666667
+mnist	14	0.18893557
+mnist dataset	5	0.06960784
+mobile	5	0.06960784
+mode	7	0.08865546
+model	51	0.74117647
+model parameters	11	0.16274510
+model training	6	0.07941176
+modeled	6	0.08627451
+modeling	13	0.19131653
+models	42	0.61708683
+models using	7	0.10980392
+modern	24	0.33291317
+modern deep	6	0.08627451
+modern deep learning	5	0.06960784
+modes	5	0.06694678
+modified	6	0.08837535
+modify	10	0.14131653
+modular	10	0.11750700
+modular perspective	6	0.07142857
+module	8	0.11484594
+modules	8	0.11694678
+momentum	8	0.11274510
+money	7	0.08445378
+monotonically	5	0.04901961
+months	9	0.11512605
+mordvintsev	6	0.09523810
+more	53	0.74439776
+more about	6	0.08837535
+more careful	5	0.05588235
+more common	5	0.04901961
+more complex	16	0.21176471
+more complicated	9	0.11302521
+more data	7	0.08921569
+more detail	8	0.12647059
+more effective	5	0.08333333
+more efficient	6	0.06778711
+more general	7	0.10504202
+more generally	8	0.09215686
+more likely	10	0.13445378
+more recent	9	0.12941176
+more sensitive	5	0.06274510
+more sophisticated	6	0.09523810
+moreover	6	0.07941176
+most	45	0.61106443
+most common	10	0.10434174
+most important	12	0.15826331
+most likely	9	0.11568627
+mostly	20	0.26624650
+motion	5	0.06960784
+motivate	7	0.08921569
+motivated	8	0.11484594
+move	20	0.28473389
+moves	10	0.14131653
+moving	12	0.15826331
+much	48	0.65630252
+much better	9	0.10140056
+much easier	6	0.07675070
+much faster	8	0.09635854
+much harder	6	0.08151261
+much higher	5	0.06484594
+much larger	8	0.09425770
+much like	5	0.06484594
+much more	29	0.37240896
+much more efficient	5	0.05112045
+much simpler	8	0.10588235
+multi	23	0.32366947
+multilayer	9	0.14313725
+multiple	39	0.55546218
+multiple layers	5	0.07380952
+multiple times	9	0.10882353
+multiplication	14	0.19635854
+multiplications	5	0.06274510
+multiplied	6	0.08627451
+multiply	12	0.16778711
+must	18	0.25140056
+mxnet	12	0.20000000
+mxnet gluon	7	0.11666667
+mxnet gluon import	7	0.11666667
+mxnet import	9	0.15000000
+myself	7	0.07072829
+mysterious	5	0.07170868
+naive	19	0.27282913
+naively	8	0.10322129
+name	19	0.25434174
+named	6	0.08627451
+namely	5	0.07857143
+names	9	0.13837535
+narrow	8	0.09425770
+national	7	0.10980392
+natural	29	0.41148459
+natural language	10	0.14817927
+natural language processing	7	0.11190476
+naturally	12	0.18837535
+nature	15	0.18557423
+navigating	5	0.06008403
+near	9	0.11092437
+nearly	5	0.06960784
+necessarily	10	0.15980392
+necessary	13	0.17492997
+need	45	0.60630252
+needed	21	0.29663866
+needs	18	0.25140056
+negative	24	0.32871148
+neighbors	6	0.09523810
+neither	8	0.10588235
+net	24	0.33557423
+net initialize	6	0.10000000
+nets	23	0.28347339
+network	48	0.68165266
+network architectures	5	0.08333333
+network using	5	0.05798319
+networks	46	0.65994398
+networks build	5	0.06904762
+networks html	7	0.11666667
+networks manifolds	5	0.05952381
+networks pdf	10	0.16666667
+networks using	6	0.10000000
+networks using blocks	5	0.08333333
+neural	46	0.65994398
+neural information	9	0.15000000
+neural information processing	9	0.15000000
+neural net	13	0.15910364
+neural nets	11	0.12843137
+neural network	38	0.54033613
+neural networks	40	0.56680672
+neural networks build	5	0.06904762
+neural networks html	6	0.10000000
+neural networks manifolds	5	0.05952381
+neural networks pdf	8	0.13333333
+neuron	13	0.18179272
+neurons	19	0.25434174
+neuroscience	6	0.09523810
+never	23	0.30728291
+new	41	0.58137255
+new york	6	0.10000000
+news	13	0.17969188
+news page	6	0.07675070
+news report	7	0.08655462
+news stories	5	0.07170868
+next	51	0.74173669
+next section	5	0.07857143
+next step	7	0.09131653
+nice	22	0.26050420
+nice property	5	0.05798319
+nicely	6	0.05882353
+nick	6	0.08571429
+nick cammarata	5	0.07380952
+nielsen	8	0.10952381
+nlp	12	0.13291317
+node	5	0.06694678
+nodes	7	0.09817927
+noise	15	0.20406162
+noisy	11	0.12577031
+non	32	0.41764706
+non linear	5	0.07647059
+non linearity	5	0.04901961
+non zero	5	0.05112045
+none	8	0.11484594
+nonetheless	6	0.09313725
+norm	11	0.15588235
+normal	11	0.16008403
+normalization	15	0.21568627
+normally	5	0.05588235
+notation	12	0.17464986
+note	45	0.63697479
+note https	11	0.18333333
+note https distill	11	0.18333333
+notebook	17	0.26960784
+notebooks	5	0.07647059
+noted	15	0.24523810
+noted otherwise	14	0.23333333
+notes	9	0.10350140
+nothing	20	0.26890756
+notice	16	0.21386555
+noticed	7	0.07759104
+notion	8	0.11960784
+nov	6	0.10000000
+novel	8	0.12647059
+now	38	0.51344538
+now ready	5	0.05588235
+npx	7	0.11666667
+npx set	7	0.11666667
+num	10	0.13921569
+number	45	0.63221289
+numbers	22	0.28851541
+numerical	14	0.21484594
+numerical stability	6	0.09523810
+numerous	6	0.07941176
+numpy	9	0.12941176
+object	15	0.23837535
+objective	12	0.18151261
+objective function	5	0.07647059
+objectives	8	0.10588235
+objects	15	0.23837535
+observation	5	0.08333333
+observations	6	0.07941176
+observe	13	0.19131653
+observed	9	0.12941176
+obtain	11	0.16960784
+obtained	6	0.09313725
+obvious	18	0.23977591
+obviously	9	0.11988796
+occur	10	0.14607843
+odd	5	0.04901961
+off	26	0.33879552
+offer	12	0.16988796
+offers	7	0.09131653
+offset	5	0.04901961
+often	41	0.58137255
+often more	5	0.06428571
+often possible	5	0.05798319
+often see	5	0.08333333
+oinkina	6	0.07142857
+okay	12	0.12661064
+olah	13	0.21190476
+olah chris	5	0.08333333
+old	9	0.11092437
+older	6	0.06988796
+once	30	0.39383754
+once again	6	0.07254902
+one	51	0.71106443
+one approach	5	0.08333333
+one side	5	0.07857143
+one thing	5	0.06960784
+one way	11	0.15112045
+ones	26	0.36358543
+online	9	0.13837535
+only	46	0.63459384
+only about	5	0.05112045
+only one	8	0.09635854
+open	29	0.43949580
+open source	12	0.18151261
+openai	8	0.11484594
+operate	8	0.10588235
+operates	5	0.07647059
+operation	18	0.26302521
+operations	22	0.30910364
+operator	5	0.06484594
+opportunity	14	0.16624650
+opposed	7	0.09131653
+opposite	10	0.14131653
+optimal	6	0.07941176
+optimization	26	0.36680672
+optimize	8	0.11484594
+optimized	11	0.16218487
+optimizing	10	0.14131653
+option	6	0.08627451
+options	5	0.06484594
+order	31	0.46120448
+org	13	0.18865546
+organization	5	0.07857143
+oriented	7	0.10980392
+original	34	0.46526611
+original paper	5	0.06960784
+originally	9	0.12464986
+other	50	0.69439776
+other examples	5	0.06274510
+other hand	14	0.19635854
+other people	9	0.11036415
+other related	5	0.05588235
+other sources	14	0.23333333
+other sources don	14	0.23333333
+other things	8	0.10798319
+other ways	6	0.07464986
+other words	11	0.14901961
+others	29	0.38613445
+otherwise	19	0.28235294
+ourselves	6	0.07254902
+out	48	0.65896359
+out more	5	0.05588235
+outcome	10	0.13235294
+outliers	6	0.06568627
+outperform	7	0.09607843
+output	40	0.58585434
+output channels	5	0.08333333
+output layer	9	0.12464986
+outputs	30	0.41918768
+outside	13	0.17969188
+over	46	0.63249300
+over all	14	0.18739496
+over all possible	5	0.07857143
+over time	12	0.15140056
+overall	11	0.15588235
+overfitting	10	0.14131653
+overly	5	0.06008403
+overview	13	0.18921569
+own	24	0.29383754
+padding	8	0.12647059
+page	18	0.23767507
+pages	5	0.06484594
+pair	8	0.12170868
+pairs	10	0.16666667
+paper	26	0.32927171
+papers	27	0.36176471
+paragraph	5	0.06218487
+parallel	12	0.17464986
+parameter	22	0.31862745
+parameter management	5	0.08333333
+parameters	35	0.49089636
+params	8	0.11960784
+part	42	0.55896359
+part part	6	0.07675070
+part part part	5	0.06694678
+partial	8	0.11008403
+partially	5	0.07647059
+particular	39	0.53011204
+particularly	15	0.23837535
+parts	28	0.38585434
+party	8	0.09635854
+pass	21	0.26764706
+passed	8	0.10798319
+passes	9	0.11568627
+past	18	0.24033613
+patch	5	0.06484594
+path	18	0.26036415
+paths	7	0.10238095
+patience	5	0.05798319
+pattern	18	0.27198880
+pattern recognition	8	0.12857143
+patterns	23	0.31680672
+pay	12	0.14453782
+pay attention	6	0.06302521
+pdf	22	0.31120448
+peers	5	0.07857143
+penalty	6	0.07941176
+people	29	0.36764706
+per	18	0.25196078
+perception	5	0.07170868
+perfect	11	0.15532213
+perfectly	10	0.11386555
+perform	26	0.35042017
+performance	32	0.44565826
+performed	8	0.12170868
+performing	9	0.14313725
+performs	6	0.08837535
+perhaps	27	0.35756303
+period	6	0.08151261
+periods	5	0.06008403
+permute	5	0.05798319
+person	16	0.19691877
+personal	18	0.20756303
+personal experience	6	0.06092437
+personally	8	0.08739496
+perspective	18	0.24131653
+phd	9	0.10826331
+phenomena	5	0.08333333
+phenomenon	7	0.11666667
+phone	9	0.11302521
+physical	7	0.08445378
+physics	9	0.12254902
+pick	16	0.20434174
+picked	5	0.06960784
+picking	10	0.13445378
+picture	11	0.14845938
+pictures	6	0.07464986
+piece	8	0.10112045
+pieces	13	0.16330532
+pipeline	6	0.07254902
+pitfalls	5	0.06274510
+pixel	17	0.25112045
+pixels	17	0.25798319
+place	25	0.31050420
+placed	5	0.06274510
+places	7	0.11190476
+plain	5	0.07647059
+plan	5	0.05798319
+plausible	6	0.08837535
+play	23	0.30098039
+play around	5	0.06274510
+playing	6	0.08837535
+please	23	0.33683473
+please cite	14	0.23333333
+please create	14	0.23333333
+plenty	5	0.04901961
+plot	11	0.15588235
+plots	7	0.10980392
+plotting	7	0.08235294
+plug	9	0.10196078
+plz	5	0.06484594
+point	38	0.50602241
+point out	5	0.06274510
+pointed	6	0.07941176
+pointing	5	0.07647059
+points	22	0.28375350
+pointwise	5	0.07380952
+political	5	0.08333333
+pool	9	0.12464986
+pooled	6	0.10000000
+pooling	23	0.34425770
+poorly	5	0.06484594
+popular	19	0.27492997
+portion	6	0.07464986
+pose	5	0.07170868
+position	19	0.25434174
+positional	6	0.09313725
+positions	9	0.14313725
+positive	22	0.30434174
+possibility	6	0.07885154
+possible	37	0.50994398
+possibly	12	0.14719888
+post	17	0.20042017
+posted	12	0.13655462
+posts	6	0.06932773
+potential	10	0.14341737
+potentially	12	0.14719888
+power	19	0.25910364
+powered	13	0.13431373
+powerful	23	0.34159664
+powerful tool	5	0.07380952
+practical	17	0.24425770
+practice	25	0.36806723
+practices	6	0.07464986
+practitioners	6	0.10000000
+pre	10	0.14131653
+precise	10	0.12759104
+precisely	7	0.10504202
+predict	18	0.24243697
+predicted	11	0.14215686
+predicting	12	0.19523810
+prediction	18	0.26568627
+predictions	14	0.19901961
+predictive	5	0.08333333
+predicts	8	0.09901961
+prefer	5	0.06484594
+preference	5	0.06484594
+preferred	10	0.13921569
+preprint	9	0.15000000
+preprint arxiv	9	0.15000000
+preprocessing	10	0.13921569
+presence	8	0.10322129
+present	21	0.30560224
+presented	9	0.12941176
+preserve	7	0.09607843
+preserves	5	0.07857143
+press	10	0.15980392
+pretrained	6	0.07254902
+pretraining	7	0.09607843
+pretty	14	0.16624650
+pretty much	5	0.04901961
+prevent	9	0.12254902
+previous	43	0.63795518
+previous section	7	0.08445378
+previously	16	0.24341737
+primarily	8	0.11484594
+primary	8	0.11484594
+primitive	5	0.07647059
+principal	5	0.08333333
+principle	7	0.10504202
+principles	12	0.15350140
+print	5	0.07647059
+prior	8	0.12647059
+prize	15	0.23627451
+probabilities	8	0.11484594
+probability	21	0.30406162
+probability distribution	5	0.07647059
+probably	20	0.26834734
+problem	41	0.54859944
+problems	39	0.55910364
+procedure	7	0.09131653
+proceedings	11	0.17857143
+process	28	0.39327731
+processed	5	0.06274510
+processes	8	0.13333333
+processing	21	0.32675070
+processing systems	9	0.15000000
+prod	5	0.06274510
+produce	21	0.30196078
+produced	11	0.15798319
+produces	9	0.13627451
+producing	5	0.08333333
+product	11	0.15112045
+products	7	0.10294118
+professional	6	0.08151261
+program	16	0.23865546
+programming	18	0.25084034
+programs	10	0.13865546
+progress	16	0.22282913
+project	22	0.28795518
+projects	9	0.10350140
+prominent	5	0.08333333
+promising	7	0.09551821
+proof	6	0.08151261
+propagation	8	0.13333333
+properly	10	0.11862745
+properties	21	0.29243697
+property	12	0.15616246
+proportional	5	0.06274510
+propose	5	0.07647059
+proposed	15	0.23837535
+prototype	6	0.08627451
+prove	6	0.07941176
+provide	22	0.31596639
+provided	21	0.30882353
+provides	16	0.25294118
+providing	10	0.14817927
+proxy	6	0.07885154
+pub	15	0.24313725
+public	7	0.08655462
+publication	5	0.07647059
+publications	6	0.08151261
+published	19	0.29341737
+publishing	7	0.10980392
+publishing group	5	0.08333333
+pull	7	0.07282913
+purpose	12	0.17254902
+purposes	9	0.12464986
+push	12	0.14929972
+put	14	0.17310924
+puts	6	0.07941176
+putting	7	0.08445378
+python	11	0.13529412
+pytorch	14	0.21484594
+qualitative	7	0.09607843
+qualities	6	0.07254902
+quality	19	0.26540616
+quantifying	6	0.07941176
+query	7	0.09607843
+question	31	0.41946779
+questions	15	0.21778711
+questions about	5	0.08333333
+quick	10	0.11386555
+quickly	17	0.20728291
+quite	32	0.41820728
+quite different	5	0.08333333
+ran	10	0.12549020
+random	31	0.43641457
+random noise	6	0.08837535
+random search	5	0.06274510
+randomization	6	0.07464986
+randomly	17	0.23053221
+range	29	0.42577031
+ranging	6	0.07885154
+rank	5	0.08333333
+rapid	7	0.09817927
+rapidly	7	0.10294118
+rare	6	0.07464986
+rarely	10	0.11176471
+rate	28	0.35630252
+rates	8	0.08529412
+rather	32	0.45462185
+ratio	7	0.08921569
+raw	13	0.15700280
+reach	14	0.17366947
+reached	7	0.08921569
+read	28	0.35098039
+readers	6	0.09047619
+reading	17	0.24635854
+ready	11	0.12156863
+real	30	0.41232493
+real data	9	0.12941176
+real world	8	0.11008403
+realistic	7	0.11190476
+realize	11	0.13949580
+really	36	0.45840336
+really want	7	0.08655462
+reason	24	0.33081232
+reasonable	12	0.15616246
+reasonably	7	0.10294118
+reasoning	10	0.14551821
+reasoning about	5	0.06904762
+reasons	16	0.22016807
+recall	14	0.20112045
+received	6	0.06778711
+recent	29	0.40882353
+recently	13	0.16806723
+recipe	6	0.06302521
+recognition	20	0.28949580
+recognize	8	0.11008403
+recognized	17	0.26274510
+recognizing	5	0.07857143
+recommend	9	0.11988796
+record	6	0.08151261
+recover	7	0.09817927
+recurrent	22	0.31064426
+recurrent neural	21	0.29397759
+recurrent neural network	5	0.07857143
+recurrent neural networks	20	0.28417367
+recursive	5	0.05798319
+red	14	0.19635854
+reduce	12	0.18361345
+reduced	12	0.16778711
+reduces	8	0.12380952
+reducing	7	0.11190476
+reduction	11	0.15266106
+refer	9	0.13151261
+reference	14	0.19215686
+references	20	0.31274510
+referred	7	0.07549020
+reflect	11	0.16218487
+reflection	6	0.08361345
+reflections	5	0.06274510
+regarding	6	0.07464986
+regardless	8	0.09635854
+region	16	0.22759104
+regions	7	0.10504202
+regression	19	0.26176471
+regular	7	0.10980392
+regularization	12	0.15406162
+reinforcement	11	0.15742297
+reinforcement learning	11	0.15742297
+related	31	0.40994398
+related work	5	0.06484594
+relationship	11	0.15532213
+relationship between	5	0.08333333
+relationships	7	0.10504202
+relative	11	0.17380952
+relatively	20	0.24831933
+relatively simple	5	0.06484594
+released	6	0.07254902
+relevant	15	0.21512605
+relied	5	0.06960784
+relu	14	0.20112045
+relu activation	5	0.06960784
+rely	14	0.19215686
+remain	8	0.11008403
+remaining	6	0.07254902
+remains	5	0.08333333
+remarkable	8	0.11218487
+remarkably	6	0.07941176
+remember	11	0.12787115
+remove	16	0.22703081
+removed	5	0.07857143
+removing	8	0.13333333
+repeat	10	0.14341737
+repeated	9	0.12254902
+repeatedly	5	0.05798319
+repeating	6	0.08837535
+replace	5	0.06484594
+replaced	8	0.10588235
+replacing	5	0.06960784
+report	13	0.16596639
+reported	5	0.04901961
+reports	5	0.05798319
+represent	15	0.21302521
+representation	18	0.28151261
+representation learning	5	0.08333333
+representations	24	0.35560224
+represented	8	0.11694678
+representing	5	0.07857143
+represents	11	0.16694678
+reproduce	7	0.08921569
+request	5	0.06008403
+require	20	0.29635854
+required	16	0.23445378
+requires	19	0.28655462
+research	37	0.52100840
+research blog	7	0.10238095
+research debt	5	0.06904762
+research directions	5	0.06694678
+researcher	10	0.14075630
+researchers	20	0.30266106
+residual	9	0.13627451
+resist	6	0.06568627
+resize	5	0.07647059
+resnet	9	0.12941176
+resolution	10	0.13445378
+resolve	5	0.06484594
+resource	5	0.06008403
+resources	6	0.07464986
+respect	18	0.24873950
+respectively	11	0.16960784
+respond	8	0.11484594
+responds	6	0.09523810
+response	13	0.18235294
+responsible	6	0.08837535
+rest	9	0.12254902
+result	37	0.49677871
+resulting	16	0.23655462
+results	35	0.47240896
+return	14	0.19901961
+returns	5	0.05588235
+reuse	16	0.26666667
+reused	15	0.25000000
+reveal	9	0.13837535
+revealed	6	0.07254902
+revealing	8	0.10112045
+reveals	5	0.07170868
+reverse	8	0.11008403
+review	16	0.23655462
+rich	11	0.16960784
+rid	7	0.08655462
+right	39	0.53011204
+right now	5	0.04901961
+risk	7	0.11190476
+rnn	7	0.10504202
+rnns	10	0.13445378
+road	8	0.10112045
+robust	5	0.08333333
+robustness	7	0.09607843
+role	11	0.16218487
+room	6	0.08627451
+roots	6	0.07941176
+rotating	5	0.07647059
+rough	12	0.14453782
+roughly	13	0.18179272
+row	7	0.10980392
+rss	14	0.22857143
+rule	15	0.21092437
+rules	10	0.14817927
+run	28	0.37899160
+running	21	0.28081232
+runs	10	0.15504202
+sadly	6	0.07198880
+safe	6	0.06568627
+safety	6	0.07408964
+sagemaker	8	0.13333333
+sagemaker studio	8	0.13333333
+sagemaker studio lab	8	0.13333333
+said	11	0.13263305
+same	48	0.66372549
+same thing	7	0.08655462
+same time	6	0.08361345
+same way	6	0.07941176
+sample	13	0.17072829
+sampled	6	0.09313725
+samples	6	0.08361345
+sampling	8	0.11960784
+sanity	5	0.05588235
+satisfy	5	0.07647059
+satyanarayan	6	0.09523810
+save	10	0.15294118
+saved	6	0.07254902
+saw	13	0.17759104
+say	22	0.28851541
+saying	7	0.08865546
+says	11	0.14215686
+scalable	7	0.10980392
+scalar	7	0.10980392
+scale	27	0.36918768
+scaled	12	0.16092437
+scaling	11	0.15112045
+scenes	5	0.06274510
+schedule	5	0.04901961
+schedules	5	0.04901961
+scheme	8	0.09215686
+school	8	0.10322129
+schools	5	0.06694678
+schubert	9	0.15000000
+science	18	0.25350140
+sciences	7	0.11190476
+scientific	9	0.14047619
+scientist	5	0.07647059
+scientists	8	0.12647059
+score	8	0.10588235
+scores	9	0.11568627
+scoring	5	0.08333333
+scratch	24	0.32605042
+search	22	0.29803922
+second	31	0.42212885
+seconds	7	0.07549020
+section	33	0.48557423
+sections	9	0.13151261
+see	51	0.70210084
+see mistakes	11	0.18333333
+seed	5	0.05588235
+seeing	12	0.15882353
+seek	5	0.07857143
+seem	28	0.39691877
+seemed	5	0.06484594
+seems	28	0.38319328
+seems like	5	0.06904762
+seen	32	0.43193277
+sees	6	0.09313725
+seg	5	0.06484594
+segment	6	0.09313725
+segmentation	5	0.08333333
+select	8	0.11484594
+selected	6	0.10000000
+selecting	6	0.10000000
+selection	5	0.08333333
+self	18	0.26092437
+self attention	5	0.08333333
+semantic	6	0.10000000
+sense	31	0.41526611
+sensible	7	0.06862745
+sensitive	9	0.10882353
+sentence	8	0.11960784
+sentiment	7	0.10980392
+sentiment analysis	5	0.07647059
+separate	15	0.21302521
+separated	7	0.09131653
+separately	6	0.08837535
+sequence	20	0.28529412
+sequence models	7	0.09607843
+sequences	8	0.12170868
+sequential	7	0.10980392
+series	17	0.21414566
+serious	5	0.05798319
+seriously	8	0.08473389
+serve	6	0.09313725
+set	45	0.62268908
+sets	19	0.28445378
+setting	20	0.24355742
+settings	10	0.12549020
+setup	11	0.14215686
+several	25	0.34481793
+sgd	8	0.09901961
+shan	11	0.17857143
+shan carter	11	0.17857143
+shape	17	0.26960784
+shapes	6	0.10000000
+share	19	0.26750700
+shared	9	0.12885154
+shift	12	0.16988796
+short	30	0.41918768
+short term	13	0.18179272
+short term memory	9	0.13837535
+shot	5	0.06960784
+shouldn	5	0.06484594
+show	32	0.46890756
+showed	10	0.14607843
+showing	14	0.18949580
+shown	18	0.25882353
+shows	24	0.34509804
+side	21	0.28081232
+sigma	6	0.07464986
+sigmoid	9	0.11988796
+sigmoid function	5	0.06274510
+sign	8	0.09425770
+signal	8	0.08739496
+signals	6	0.06988796
+significance	6	0.07941176
+significant	17	0.22577031
+significantly	22	0.30168067
+significantly better	5	0.06484594
+significantly more	7	0.09607843
+similar	35	0.49565826
+similarity	6	0.09313725
+similarly	20	0.26414566
+simple	42	0.58963585
+simpler	16	0.22282913
+simplest	13	0.15910364
+simplicity	5	0.08333333
+simplify	7	0.09607843
+simply	31	0.41050420
+simulate	6	0.07254902
+simulated	6	0.07254902
+simulating	5	0.06960784
+simulation	5	0.05798319
+simultaneously	10	0.12549020
+since	42	0.58221289
+single	47	0.65182073
+single input	5	0.05798319
+single thing	6	0.06778711
+situation	12	0.14243697
+situations	10	0.14551821
+size	30	0.41078431
+sized	8	0.09901961
+sizes	7	0.09131653
+skill	7	0.09551821
+skip	7	0.08235294
+skipped	5	0.06274510
+sleep	5	0.04901961
+slides	5	0.06274510
+slight	6	0.09047619
+slightly	25	0.32002801
+slightly different	6	0.08837535
+slow	10	0.12549020
+slower	6	0.07254902
+slowly	7	0.08921569
+small	36	0.49173669
+small amount	8	0.10588235
+small dataset	5	0.05588235
+small number	5	0.08333333
+smaller	19	0.25490196
+smola	6	0.10000000
+smooth	10	0.13235294
+sne	7	0.08921569
+socher	8	0.12170868
+social	7	0.09817927
+softmax	22	0.30014006
+software	14	0.17843137
+solution	15	0.21302521
+solutions	7	0.11190476
+solve	19	0.26806723
+solving	10	0.15504202
+some	49	0.68249300
+some cases	8	0.11694678
+some example	5	0.04901961
+some kind	7	0.07549020
+some other	11	0.12577031
+some people	5	0.05798319
+some way	6	0.07941176
+some ways	5	0.07857143
+somehow	9	0.10882353
+someone	10	0.12226891
+something	34	0.43725490
+something like	8	0.09901961
+something more	7	0.07759104
+sometimes	33	0.44327731
+somewhat	15	0.19929972
+somewhere	10	0.09803922
+soon	6	0.07464986
+sophisticated	11	0.17380952
+sort	7	0.09131653
+sound	9	0.11092437
+sounds	7	0.09817927
+source	29	0.42366947
+source available	14	0.23333333
+sources	16	0.25504202
+sources don	14	0.23333333
+space	28	0.39271709
+spaces	7	0.09817927
+sparse	8	0.11274510
+spatial	12	0.16568627
+spatial position	5	0.06274510
+speak	8	0.09425770
+speaking	10	0.12492997
+special	22	0.28851541
+special case	12	0.15196078
+specialized	6	0.09523810
+species	6	0.08837535
+specific	24	0.30812325
+specifically	14	0.18949580
+specified	9	0.12254902
+specify	12	0.16568627
+specifying	5	0.07647059
+speech	11	0.15112045
+speed	18	0.23347339
+spend	9	0.10406162
+spent	9	0.11092437
+split	13	0.17759104
+spot	6	0.07254902
+spring	5	0.06274510
+springer	5	0.08333333
+sqrt	5	0.06274510
+square	6	0.07941176
+squared	7	0.08921569
+squares	5	0.06960784
+squashes	5	0.05588235
+src	5	0.08333333
+stability	9	0.13837535
+stable	5	0.07647059
+stack	7	0.09607843
+stacking	8	0.10588235
+stage	6	0.06778711
+stages	7	0.08445378
+stakes	5	0.06904762
+stand	8	0.10532213
+standard	35	0.47507003
+standard deviation	8	0.11274510
+standards	5	0.06960784
+stanford	9	0.12941176
+start	39	0.54117647
+started	18	0.21498599
+starting	23	0.31148459
+starting point	6	0.08361345
+starts	10	0.11386555
+state	29	0.40042017
+states	16	0.23445378
+statistical	10	0.15980392
+statistics	12	0.17941176
+status	6	0.06778711
+steepest	5	0.06960784
+step	32	0.43403361
+steps	20	0.29425770
+stick	5	0.05588235
+still	39	0.54383754
+stimuli	5	0.07857143
+stochastic	14	0.18739496
+stochastic gradient	11	0.14901961
+stochastic gradient descent	10	0.13235294
+stop	10	0.11386555
+stopped	8	0.09901961
+storage	9	0.13627451
+store	12	0.17464986
+stored	9	0.12941176
+stores	7	0.08921569
+stories	12	0.16988796
+story	17	0.23949580
+straight	9	0.11778711
+straightforward	6	0.09313725
+strange	14	0.19845938
+strategies	9	0.11302521
+strategy	14	0.17156863
+strength	8	0.09901961
+strengths	6	0.07254902
+stride	7	0.11666667
+striking	7	0.11666667
+string	7	0.07549020
+strings	6	0.07254902
+strong	20	0.25784314
+stronger	12	0.15406162
+strongest	5	0.07380952
+strongly	15	0.20140056
+structure	32	0.44775910
+structured	8	0.10588235
+structures	12	0.16778711
+struggle	9	0.11778711
+student	11	0.13739496
+students	9	0.12198880
+studied	8	0.11008403
+studies	11	0.15588235
+studio	8	0.13333333
+studio lab	8	0.13333333
+study	22	0.30644258
+studying	10	0.14131653
+stuff	11	0.11890756
+style	11	0.16274510
+style transfer	5	0.08333333
+styles	5	0.08333333
+sub	6	0.09313725
+subject	11	0.15322129
+subjects	5	0.06694678
+submit	15	0.23837535
+suboptimal	5	0.07380952
+subsequent	5	0.08333333
+subset	8	0.11484594
+substantially	5	0.06274510
+subtle	9	0.13837535
+success	20	0.26834734
+successful	8	0.11484594
+successfully	8	0.12170868
+suddenly	6	0.06092437
+suffering	5	0.05112045
+sufficient	5	0.07380952
+sufficiently	5	0.06960784
+suggest	20	0.30798319
+suggest changes	11	0.18333333
+suggest changes please	11	0.18333333
+suggested	5	0.07170868
+suggestions	5	0.07380952
+suggests	10	0.14551821
+sum	19	0.26596639
+summary	26	0.39215686
+sums	6	0.09523810
+sun	7	0.08921569
+super	18	0.21764706
+supervised	8	0.10588235
+supervised learning	7	0.08921569
+support	26	0.36624650
+supported	5	0.06484594
+suppose	15	0.19929972
+supposed	6	0.06568627
+sure	18	0.21022409
+surely	5	0.05798319
+surface	9	0.12941176
+surprising	5	0.06960784
+surprisingly	7	0.09817927
+surrounding	6	0.07941176
+suspect	9	0.12198880
+sutskever	12	0.18361345
+swapped	5	0.05588235
+swapping	5	0.05588235
+switch	5	0.06960784
+switching	7	0.08655462
+symbol	6	0.07941176
+symbols	6	0.07941176
+symmetry	6	0.08151261
+synthesis	6	0.07885154
+system	19	0.25490196
+systems	21	0.31512605
+szegedy	9	0.13361345
+table	20	0.31008403
+tables	5	0.06960784
+take	38	0.51764706
+take advantage	6	0.08627451
+taken	17	0.22100840
+takes	24	0.31232493
+taking	22	0.27899160
+talk	26	0.31974790
+talk about	15	0.17815126
+talked	5	0.06904762
+talking	10	0.12016807
+talking about	7	0.08179272
+tanh	6	0.06988796
+target	17	0.24425770
+targets	5	0.06274510
+task	19	0.27282913
+tasks	19	0.27282913
+taste	6	0.08361345
+teach	7	0.09607843
+teaching	6	0.06778711
+team	11	0.17170868
+technical	13	0.17226891
+technically	5	0.05798319
+technique	14	0.21428571
+techniques	19	0.30504202
+technology	12	0.16092437
+tedious	8	0.11274510
+tell	18	0.23347339
+telling	6	0.08837535
+tells	10	0.12072829
+temperature	5	0.06960784
+temporarily	5	0.06218487
+temptation	5	0.05588235
+tempting	7	0.08655462
+ten	7	0.10714286
+tend	10	0.15504202
+tends	6	0.10000000
+tens	10	0.11806723
+tensor	12	0.15882353
+tensorflow	21	0.33095238
+tensors	9	0.12941176
+term	27	0.38977591
+term memory	9	0.13837535
+term memory lstm	5	0.07647059
+terms	24	0.34453782
+test	29	0.39033613
+test loss	5	0.04901961
+test set	6	0.06568627
+test time	10	0.10644258
+tested	5	0.07170868
+testing	11	0.15532213
+tests	10	0.12549020
+text	31	0.45014006
+texture	5	0.07857143
+thank	16	0.22969188
+thanks	14	0.18207283
+theano	7	0.09551821
+themselves	13	0.19131653
+theorem	8	0.12857143
+theoretical	11	0.16008403
+theory	21	0.31666667
+there	50	0.68963585
+there any	5	0.07170868
+therefore	18	0.24509804
+thing	29	0.37030812
+things	41	0.55126050
+things like	9	0.10826331
+think	40	0.53459384
+think about	18	0.23501401
+think there	5	0.06904762
+thinking	21	0.26652661
+thinking about	6	0.09047619
+third	15	0.20826331
+thorough	8	0.09215686
+thoroughly	5	0.06274510
+though	24	0.31022409
+thought	27	0.32478992
+thought about	5	0.05952381
+thoughts	7	0.09341737
+thousand	9	0.13361345
+thousands	17	0.22366947
+thread	6	0.08361345
+three	26	0.37310924
+through	48	0.66106443
+through some	5	0.06008403
+through time	5	0.07647059
+throughout	12	0.17464986
+throw	6	0.06092437
+thumbnail	6	0.07675070
+thus	22	0.33445378
+time	55	0.75868347
+times	33	0.44173669
+tiny	17	0.20994398
+tips	8	0.08529412
+tips tricks	6	0.05882353
+title	17	0.27647059
+today	9	0.11568627
+together	25	0.35854342
+token	5	0.08333333
+too	32	0.43935574
+too large	6	0.07941176
+too much	12	0.13137255
+took	14	0.16204482
+tool	12	0.17198880
+toolbox	6	0.05882353
+toolkit	5	0.06484594
+tools	16	0.25980392
+top	33	0.44649860
+top left	5	0.07647059
+topic	15	0.17871148
+topics	9	0.12464986
+topology	7	0.09285714
+torch	9	0.14313725
+torch import	5	0.08333333
+torralba	5	0.07647059
+total	15	0.18347339
+touch	8	0.10112045
+toward	5	0.06274510
+towards	20	0.28949580
+toy	12	0.14719888
+track	15	0.20196078
+trade	7	0.09607843
+traditional	14	0.19523810
+train	30	0.42394958
+trained	28	0.40224090
+trained model	5	0.08333333
+training	45	0.65336134
+training accuracy	5	0.04901961
+training data	14	0.17843137
+training during	5	0.04901961
+training examples	6	0.07941176
+training neural	10	0.12759104
+training neural networks	10	0.12759104
+training set	11	0.13053221
+training time	6	0.07941176
+trains	6	0.07464986
+transactions	5	0.06960784
+transfer	10	0.15980392
+transform	18	0.25196078
+transformation	12	0.18151261
+transformations	10	0.15714286
+transformed	6	0.09523810
+transformer	7	0.09607843
+transforming	5	0.08333333
+transforms	5	0.07170868
+transitions	6	0.08837535
+translate	5	0.06274510
+translation	16	0.23655462
+transpose	6	0.07941176
+treat	7	0.09131653
+treatment	5	0.06484594
+trend	6	0.07941176
+trendy	5	0.04901961
+trick	12	0.14929972
+tricks	11	0.13739496
+tricky	18	0.22815126
+tried	13	0.15700280
+tries	5	0.07170868
+trivial	11	0.13473389
+true	29	0.40672269
+truly	7	0.10238095
+trust	13	0.15434174
+truth	13	0.17759104
+try	34	0.44411765
+trying	21	0.26442577
+tune	14	0.18529412
+tuned	10	0.11862745
+tuned sgd	5	0.04901961
+tuning	13	0.18235294
+turing	5	0.06960784
+turn	25	0.33375350
+turn out	5	0.05588235
+turned	10	0.12072829
+turns	12	0.13767507
+turns out	10	0.11806723
+tutorial	6	0.07464986
+twice	13	0.16862745
+twitter	18	0.27198880
+two	43	0.60784314
+two different	5	0.07170868
+two units	5	0.06484594
+tyka	5	0.08333333
+type	24	0.32184874
+types	22	0.32492997
+typical	14	0.18053221
+typically	19	0.27759104
+ultimately	12	0.15196078
+unclear	9	0.11988796
+under	27	0.40140056
+under creative	14	0.23333333
+under creative commons	14	0.23333333
+underfitting	5	0.06274510
+underlying	13	0.19075630
+understand	34	0.45518207
+understand why	6	0.09313725
+understanding	36	0.49537815
+understanding convolutions	5	0.06428571
+understanding lstm	6	0.07619048
+understanding lstm networks	6	0.07619048
+understood	8	0.11008403
+undesirable	5	0.06274510
+unfortunately	21	0.27871148
+uniform	12	0.18627451
+unintuitively	6	0.06092437
+unique	8	0.12170868
+unit	23	0.31148459
+unit tests	5	0.04901961
+united	8	0.12170868
+units	21	0.29719888
+universal	6	0.08627451
+university	14	0.22380952
+unless	17	0.26960784
+unless noted	14	0.23333333
+unless noted otherwise	14	0.23333333
+unlike	15	0.19509804
+unlikely	7	0.09607843
+unnecessary	7	0.07549020
+unsupervised	8	0.09901961
+until	20	0.28053221
+unusual	8	0.12380952
+update	14	0.19635854
+updates	19	0.29817927
+upon	11	0.15798319
+upper	6	0.07254902
+url	7	0.10294118
+use	50	0.70868347
+use different	5	0.06274510
+used	46	0.63935574
+useful	35	0.47871148
+user	18	0.25406162
+users	7	0.10294118
+uses	23	0.31204482
+using	52	0.74355742
+using attention	5	0.07857143
+using blocks	5	0.08333333
+using blocks vgg	5	0.08333333
+using bootstrap	6	0.07142857
+using convolutional	5	0.07857143
+using convolutional neural	5	0.07857143
+usual	8	0.11218487
+usually	20	0.28473389
+valid	9	0.13627451
+validate	7	0.07759104
+validation	16	0.20014006
+validation loss	5	0.06274510
+valuable	8	0.11694678
+value	33	0.47128852
+values	33	0.47128852
+van	5	0.07647059
+vanhoucke	5	0.07857143
+vanilla	6	0.07254902
+variable	20	0.29425770
+variables	18	0.25406162
+variance	5	0.07647059
+variant	7	0.10714286
+variants	7	0.11190476
+variation	11	0.13739496
+variations	6	0.09313725
+variety	18	0.26932773
+various	25	0.34803922
+vary	11	0.14901961
+varying	7	0.10980392
+vector	19	0.27282913
+vectorized	6	0.06568627
+vectors	21	0.30350140
+verified	5	0.04901961
+verify	10	0.12549020
+versa	6	0.09523810
+version	29	0.38403361
+versions	14	0.18739496
+very	44	0.59915966
+very closely	5	0.06694678
+very common	6	0.06568627
+very different	10	0.15714286
+very easy	8	0.09159664
+very fast	7	0.07549020
+very good	7	0.07969188
+very grateful	5	0.07857143
+very hard	5	0.05588235
+very high	6	0.06092437
+very interesting	9	0.10350140
+very large	5	0.06694678
+very likely	5	0.05112045
+very little	5	0.05798319
+very local	5	0.05588235
+very low	7	0.06862745
+very nice	6	0.06302521
+very often	6	0.07254902
+very similar	10	0.12759104
+very simple	12	0.16302521
+very small	11	0.12366947
+very specific	6	0.06568627
+very tiny	5	0.06274510
+very well	10	0.12072829
+vgg	5	0.08333333
+via	24	0.34719888
+vice	6	0.09523810
+vice versa	6	0.09523810
+video	13	0.19131653
+videos	8	0.11484594
+view	24	0.34453782
+views	6	0.09523810
+vincent	6	0.09523810
+vinyals	5	0.07857143
+vision	29	0.40728291
+visual	23	0.32787115
+visualization	19	0.27226891
+visualizations	16	0.22492997
+visualize	26	0.36890756
+visualizing	18	0.25350140
+visually	6	0.09313725
+voice	7	0.09817927
+vol	15	0.25000000
+wait	7	0.08921569
+waiting	5	0.06694678
+walk	8	0.10112045
+wang	6	0.10000000
+want	46	0.62773109
+wanted	18	0.21022409
+wants	8	0.10112045
+wasn	7	0.07969188
+wattenberg	5	0.08333333
+way	46	0.62563025
+ways	31	0.41736695
+weak	7	0.09607843
+web	11	0.14425770
+website	6	0.07254902
+week	7	0.07703081
+weeks	8	0.09425770
+weight	32	0.46414566
+weight decay	12	0.15882353
+weighted	8	0.12647059
+weights	26	0.36204482
+well	40	0.54201681
+well because	6	0.06568627
+well known	5	0.07647059
+went	12	0.14453782
+weren	5	0.06008403
+whatever	11	0.12997199
+whenever	8	0.10588235
+whether	24	0.33445378
+while	43	0.60518207
+white	12	0.17675070
+whole	20	0.27156863
+whose	10	0.15294118
+why	35	0.47450980
+wide	16	0.21596639
+wide range	5	0.07647059
+wide variety	6	0.08837535
+widely	12	0.16302521
+widely used	5	0.07380952
+wider	9	0.13151261
+width	7	0.11666667
+wikipedia	7	0.08445378
+wild	8	0.11274510
+willing	10	0.11806723
+win	5	0.06960784
+window	6	0.08837535
+winter	5	0.06274510
+wish	15	0.19719888
+within	21	0.29873950
+without	38	0.53403361
+without any	8	0.11960784
+wives	5	0.06008403
+women	5	0.07170868
+won	15	0.18767507
+wonder	6	0.07198880
+word	22	0.31120448
+word embedding	5	0.07647059
+word embeddings	5	0.07170868
+word2vec	6	0.08627451
+words	23	0.31890756
+work	46	0.62773109
+work better	5	0.05112045
+work well	10	0.12072829
+worked	13	0.16596639
+working	20	0.26624650
+works	26	0.35728291
+workshop	5	0.08333333
+world	29	0.38613445
+worried	6	0.08151261
+worry	9	0.11512605
+worry about	7	0.08655462
+worse	15	0.17605042
+worst	7	0.09607843
+worth	15	0.21246499
+wouldn	9	0.11512605
+write	28	0.37156863
+write down	8	0.10532213
+write out	7	0.08235294
+writing	31	0.40518207
+writing code	5	0.06274510
+written	18	0.24187675
+wrong	18	0.23291317
+wrote	8	0.10588235
+www	9	0.11988796
+xavier	5	0.08333333
+year	25	0.36806723
+years	30	0.40490196
+years ago	5	0.06274510
+yes	15	0.16022409
+yet	27	0.36918768
+yields	6	0.10000000
+york	6	0.10000000
+yourself	14	0.17310924
+zero	25	0.32002801
+zero gradient	5	0.04901961
+zeros	5	0.07647059
+zhang	7	0.11666667
+zhou	6	0.10000000
+zisserman	5	0.08333333

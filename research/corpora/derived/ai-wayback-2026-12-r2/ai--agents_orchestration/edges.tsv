@@ -1,0 +1,783 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	concerned	5	0.12500000	5.53647803
+about	information	6	0.15000000	4.93034223
+about	listen	7	0.17500000	0.53253172
+about	news	6	0.15000000	0.86989922
+about	news stories	6	0.15000000	2.86232938
+about	problem	5	0.12500000	3.56239700
+about	stories	6	0.15000000	2.72306731
+about	why	5	0.12500000	3.31727455
+above	image	8	0.20000000	2.82210727
+above	image listen	8	0.20000000	4.39270534
+above	listen	15	0.37500000	1.11597999
+above	news	5	0.12500000	0.50888587
+above	news report	5	0.12500000	1.07007029
+above	question	6	0.15000000	2.80574029
+above	report	8	0.20000000	1.56793087
+above image	listen	8	0.20000000	1.92975515
+above image	question	5	0.12500000	4.06580256
+above image listen	listen	8	0.20000000	1.92975515
+above image listen	question	5	0.12500000	4.06580256
+access	control	6	0.15000000	7.57335996
+agent	create	6	0.15000000	5.71446118
+agent	functions	5	0.12500000	4.88551246
+agent	llm	5	0.12500000	4.71115908
+agent	tool	5	0.12500000	5.62744981
+agents	crewai	5	0.12500000	4.93430263
+agents	tool	5	0.12500000	5.62744981
+agents	tools	5	0.12500000	5.15744618
+agents	using	6	0.15000000	5.62744981
+all	news	7	0.17500000	1.71719708
+all	news page	5	0.12500000	2.30567363
+all	over	6	0.15000000	4.97686224
+all	page	5	0.12500000	2.20785134
+all over	news	5	0.12500000	1.80816885
+all over	news page	5	0.12500000	2.73311765
+all over	page	5	0.12500000	2.63529536
+answers	find	6	0.15000000	4.85425992
+any	idea	8	0.20000000	6.80017007
+api	key	7	0.17500000	5.18197936
+api	keys	5	0.12500000	6.06928256
+api	langchain	5	0.12500000	2.88292993
+api	reference	5	0.12500000	6.06928256
+api	set	5	0.12500000	6.06928256
+api key	langchain	5	0.12500000	4.56932888
+arch	functions	5	0.12500000	5.22198470
+arch	openai	5	0.12500000	5.86861186
+arch	openai functions	5	0.12500000	6.65706922
+arch openai	functions	5	0.12500000	6.32059699
+arrive	listen	5	0.12500000	1.62680561
+arrive	part	6	0.15000000	2.96292587
+article	cup	6	0.15000000	4.89348063
+article	listen	5	0.12500000	0.46935282
+article	news	5	0.12500000	0.96087099
+article	read	5	0.12500000	4.32816682
+article	world	8	0.20000000	3.71482564
+article	world cup	6	0.15000000	5.80977136
+ask	questions	5	0.12500000	5.93113222
+back	top	10	0.25000000	7.06253433
+background	background listen	10	0.25000000	1.25463211
+background	background thumbnail	7	0.17500000	1.93738059
+background	background thumbnail image	7	0.17500000	2.23662348
+background	ground	10	0.25000000	1.94777929
+background	ground listen	10	0.25000000	1.93565793
+background	image	9	0.22500000	1.63401751
+background	internet	6	0.15000000	1.56700680
+background	internet listen	6	0.15000000	1.78322991
+background	listen	21	0.52500000	0.14657943
+background	news	22	0.55000000	0.68461762
+background	news page	10	0.25000000	0.82110905
+background	news report	20	0.50000000	1.15049185
+background	page	6	0.15000000	0.21246113
+background	radio	5	0.12500000	1.48696409
+background	radio listen	5	0.12500000	1.56700680
+background	report	20	0.50000000	1.17834881
+background	see	8	0.20000000	1.95696772
+background	thumbnail	11	0.27500000	1.86484124
+background	thumbnail image	10	0.25000000	2.07783242
+background listen	background thumbnail	6	0.15000000	1.99656946
+background listen	background thumbnail image	6	0.15000000	2.29581235
+background listen	ground	8	0.20000000	1.93797529
+background listen	ground listen	8	0.20000000	1.92585393
+background listen	internet	6	0.15000000	1.78034635
+background listen	internet listen	6	0.15000000	1.99656946
+background listen	listen	18	0.45000000	0.20576830
+background listen	news	18	0.45000000	0.69728647
+background listen	news page	10	0.25000000	1.03444860
+background listen	news report	16	0.40000000	1.14068785
+background listen	page	10	0.25000000	0.93662631
+background listen	radio	5	0.12500000	1.70030364
+background listen	radio listen	5	0.12500000	1.78034635
+background listen	report	16	0.40000000	1.16854481
+background listen	thumbnail	8	0.20000000	1.75972706
+background listen	thumbnail image	8	0.20000000	2.06802842
+background thumbnail	image	9	0.22500000	2.88678048
+background thumbnail	listen	8	0.20000000	0.43426150
+background thumbnail	news	10	0.25000000	1.14892322
+background thumbnail	news report	9	0.22500000	1.60474712
+background thumbnail	report	9	0.22500000	1.63260408
+background thumbnail image	listen	6	0.15000000	0.44582232
+background thumbnail image	news	8	0.20000000	1.22502257
+background thumbnail image	news report	8	0.20000000	1.78620698
+background thumbnail image	report	8	0.20000000	1.81406394
+bad	news	5	0.12500000	2.90678114
+bar	bar bar	7	0.17500000	4.08119080
+bar	bar bar bar	7	0.17500000	4.08119080
+bar	bar listen	5	0.12500000	3.66467585
+bar	failed	9	0.22500000	2.84711996
+bar	listen	18	0.45000000	0.56070260
+bar	news	8	0.20000000	0.24129056
+bar	part	17	0.42500000	1.65734289
+bar	part bar	6	0.15000000	3.32090431
+bar	part part	10	0.25000000	1.95992776
+bar	plz	10	0.25000000	2.39017290
+bar	tender	5	0.12500000	3.13858276
+bar	wives	13	0.32500000	3.25331102
+bar bar	bar bar bar	5	0.12500000	6.00474404
+bar listen	listen	8	0.20000000	1.92975515
+bar part	part	5	0.12500000	3.56906167
+benchmarks	clone	6	0.15000000	2.25769395
+benchmarks	clone public	6	0.15000000	2.42392937
+benchmarks	clone public dataset	6	0.15000000	2.53640735
+benchmarks	dataset	6	0.15000000	1.72020008
+benchmarks	import	6	0.15000000	2.38225667
+benchmarks	import clone	6	0.15000000	3.38370521
+benchmarks	import clone public	6	0.15000000	3.78917032
+benchmarks	langchain	6	0.15000000	2.17143361
+benchmarks	public	6	0.15000000	2.24872528
+benchmarks	public dataset	6	0.15000000	2.34225134
+benchmarks	registry	6	0.15000000	3.25365209
+benchmarks import	clone	6	0.15000000	2.57614768
+benchmarks import	clone public	6	0.15000000	2.74238310
+benchmarks import	clone public dataset	6	0.15000000	2.85486109
+benchmarks import	dataset	6	0.15000000	2.03865381
+benchmarks import	langchain	6	0.15000000	2.48988734
+benchmarks import	public	6	0.15000000	2.56717901
+benchmarks import	public dataset	6	0.15000000	2.66070507
+benchmarks import	registry	6	0.15000000	3.57210582
+benchmarks import clone	dataset	6	0.15000000	2.73180099
+benchmarks import clone	langchain	6	0.15000000	3.18303452
+benchmarks import clone	public	6	0.15000000	3.26032619
+benchmarks import clone	public dataset	6	0.15000000	3.35385225
+bit	get	7	0.17500000	3.16490006
+bit	little	12	0.30000000	4.89348063
+bit	look	5	0.12500000	4.57762768
+bit	more	6	0.15000000	4.42347700
+bit more	little	6	0.15000000	5.80977136
+call	function	5	0.12500000	7.75568151
+chain	factory	6	0.15000000	6.03291492
+chain	llm	8	0.20000000	5.58662781
+chain factory	llm	6	0.15000000	6.14624360
+chatopenai	import	5	0.12500000	3.68153966
+chatopenai	langchain	5	0.12500000	3.47071659
+chatopenai	model	5	0.12500000	5.27077486
+children	wives	6	0.15000000	5.43329379
+client	client import	6	0.15000000	4.52883752
+client	dataset	6	0.15000000	1.76672010
+client	import	8	0.20000000	2.71645876
+client	import client	6	0.15000000	4.12337241
+client	langsmith	6	0.15000000	3.61254679
+client	langsmith client	6	0.15000000	4.12337241
+client	langsmith client import	6	0.15000000	5.22198470
+client	run	7	0.17500000	3.40669473
+client	test	6	0.15000000	3.30017210
+client	test run	6	0.15000000	3.83569034
+client import	langsmith	6	0.15000000	5.27077486
+client import client	langsmith	6	0.15000000	5.96392204
+client run	dataset	6	0.15000000	2.73180099
+client run	run	6	0.15000000	4.21762495
+client run	test	6	0.15000000	4.26525300
+client run	test run	6	0.15000000	4.80077123
+clone	dataset	6	0.15000000	1.20032462
+clone	dataset name	6	0.15000000	2.17068257
+clone	dataset name task	5	0.12500000	2.17068257
+clone	dataset task	5	0.12500000	2.25769395
+clone	dataset task dataset	5	0.12500000	2.25769395
+clone	import	6	0.15000000	1.86238122
+clone	langchain	6	0.15000000	1.65155815
+clone	langchain benchmarks	6	0.15000000	2.35300413
+clone	langchain benchmarks import	6	0.15000000	2.70967908
+clone	name	6	0.15000000	1.75600081
+clone	name task	5	0.12500000	2.17068257
+clone	name task name	5	0.12500000	2.25769395
+clone	public	6	0.15000000	1.72884982
+clone	public dataset	6	0.15000000	1.82237588
+clone	public dataset task	5	0.12500000	2.45836465
+clone	task	5	0.12500000	1.81067984
+clone	task dataset	5	0.12500000	2.09063987
+clone	task name	5	0.12500000	2.09063987
+clone public	dataset	6	0.15000000	1.36656004
+clone public	dataset name	6	0.15000000	2.33691799
+clone public	dataset name task	5	0.12500000	2.33691799
+clone public	dataset task	5	0.12500000	2.42392937
+clone public	dataset task dataset	5	0.12500000	2.42392937
+clone public	import	6	0.15000000	2.02861663
+clone public	langchain	6	0.15000000	1.81779357
+clone public	langchain benchmarks	6	0.15000000	2.51923955
+clone public	langchain benchmarks import	6	0.15000000	2.87591449
+clone public	name	6	0.15000000	1.92223623
+clone public	name task	5	0.12500000	2.33691799
+clone public	name task name	5	0.12500000	2.42392937
+clone public	task	5	0.12500000	1.97691526
+clone public	task dataset	5	0.12500000	2.25687529
+clone public	task name	5	0.12500000	2.25687529
+clone public dataset	dataset	6	0.15000000	1.47903802
+clone public dataset	dataset name	6	0.15000000	2.44939598
+clone public dataset	dataset name task	5	0.12500000	2.44939598
+clone public dataset	import	6	0.15000000	2.14109462
+clone public dataset	langchain	6	0.15000000	1.93027155
+clone public dataset	langchain benchmarks	6	0.15000000	2.63171753
+clone public dataset	langchain benchmarks import	6	0.15000000	2.98839248
+clone public dataset	name	6	0.15000000	2.03471421
+clone public dataset	name task	5	0.12500000	2.44939598
+clone public dataset	name task name	5	0.12500000	2.53640735
+clone public dataset	task	5	0.12500000	2.08939324
+clone public dataset	task dataset	5	0.12500000	2.36935327
+clone public dataset	task name	5	0.12500000	2.36935327
+com	https	6	0.15000000	4.67836925
+com	langchain	5	0.12500000	3.13424435
+com	smith	5	0.12500000	4.93430263
+com	smith langchain	5	0.12500000	5.62744981
+config	eval	6	0.15000000	5.08845331
+config	evaluation	6	0.15000000	5.08845331
+config	get	6	0.15000000	3.23389294
+config	get eval	6	0.15000000	6.18706560
+contact	please	6	0.15000000	5.98639490
+contact	problem	5	0.12500000	4.61844968
+contact	problem please	5	0.12500000	6.59253070
+content	main	10	0.25000000	5.49391841
+content	skip	14	0.35000000	5.29976240
+country	news	8	0.20000000	2.90678114
+create	new	5	0.12500000	6.96722415
+crewai	home	5	0.12500000	5.67623997
+crewai	home page	5	0.12500000	6.36938715
+crewai	page	5	0.12500000	2.34761328
+crewai home	page	5	0.12500000	3.73390764
+cup	world	9	0.22500000	4.67990653
+dataset	dataset name	6	0.15000000	1.63318870
+dataset	dataset name task	5	0.12500000	1.63318870
+dataset	dataset task	5	0.12500000	1.72020008
+dataset	dataset task dataset	5	0.12500000	1.72020008
+dataset	import	6	0.15000000	1.32488734
+dataset	import clone	6	0.15000000	2.32633588
+dataset	import clone public	6	0.15000000	2.73180099
+dataset	langchain	6	0.15000000	1.11406428
+dataset	langchain benchmarks	6	0.15000000	1.81551026
+dataset	langchain benchmarks import	6	0.15000000	2.17218520
+dataset	name	6	0.15000000	1.21850694
+dataset	name task	5	0.12500000	1.63318870
+dataset	name task name	5	0.12500000	1.72020008
+dataset	public	6	0.15000000	1.19135595
+dataset	public dataset	6	0.15000000	1.28488201
+dataset	public dataset task	5	0.12500000	1.92087078
+dataset	run	6	0.15000000	2.14865471
+dataset	run client	6	0.15000000	3.01948306
+dataset	run client run	6	0.15000000	3.42494817
+dataset	task	6	0.15000000	1.45550753
+dataset	task dataset	5	0.12500000	1.55314600
+dataset	task name	5	0.12500000	1.55314600
+dataset	test	6	0.15000000	2.19628276
+dataset	test run	6	0.15000000	2.73180099
+dataset	test run client	6	0.15000000	3.42494817
+dataset name	dataset task	5	0.12500000	2.69055803
+dataset name	dataset task dataset	5	0.12500000	2.69055803
+dataset name	name	6	0.15000000	2.18886489
+dataset name	public	6	0.15000000	2.16171390
+dataset name	public dataset	6	0.15000000	2.25523996
+dataset name	public dataset task	5	0.12500000	2.89122873
+dataset name	task	5	0.12500000	2.24354392
+dataset name	task dataset	5	0.12500000	2.52350395
+dataset name	task name	5	0.12500000	2.52350395
+dataset name task	dataset task	5	0.12500000	2.87287959
+dataset name task	dataset task dataset	5	0.12500000	2.87287959
+dataset name task	name	5	0.12500000	2.18886489
+dataset name task	public	5	0.12500000	2.16171390
+dataset name task	public dataset	5	0.12500000	2.25523996
+dataset name task	public dataset task	5	0.12500000	3.07355029
+dataset name task	task	5	0.12500000	2.42586548
+dataset name task	task dataset	5	0.12500000	2.70582551
+dataset task	name	5	0.12500000	2.27587627
+dataset task	name task	5	0.12500000	2.87287959
+dataset task	name task name	5	0.12500000	2.95989097
+dataset task	public	5	0.12500000	2.24872528
+dataset task	task	5	0.12500000	2.51287686
+dataset task	task name	5	0.12500000	2.79283688
+dataset task dataset	name	5	0.12500000	2.27587627
+dataset task dataset	name task	5	0.12500000	2.87287959
+dataset task dataset	name task name	5	0.12500000	2.95989097
+dataset task dataset	public	5	0.12500000	2.24872528
+dataset task dataset	task	5	0.12500000	2.51287686
+dataset task dataset	task name	5	0.12500000	2.79283688
+deal	listen	5	0.12500000	2.41526297
+def	dict	6	0.15000000	6.88021278
+def	str	6	0.15000000	5.83875890
+description	name	5	0.12500000	4.67377154
+despite	despite despite	9	0.22500000	3.46066626
+despite	happening	5	0.12500000	3.38370521
+despite	message	7	0.17500000	2.96249175
+despite	message despite	5	0.12500000	3.31916669
+despite	page	6	0.15000000	0.64286519
+despite	page part	6	0.15000000	2.87287959
+despite	part	18	0.45000000	1.57663151
+despite	part despite	12	0.30000000	3.03539852
+despite	part part	16	0.40000000	2.29206160
+despite	part part despite	7	0.17500000	2.90186713
+despite	part part part	12	0.30000000	2.71872891
+despite	per	5	0.12500000	4.48231750
+despite	per despite	5	0.12500000	4.48231750
+despite	problem	5	0.12500000	2.50823648
+despite	problems	6	0.15000000	4.48231750
+despite	world	8	0.20000000	2.38737177
+despite despite	part	9	0.22500000	2.54741043
+despite despite	part part	7	0.17500000	3.12930912
+eng	eng eng	6	0.15000000	4.95030297
+eng	eng eng eng	5	0.12500000	5.23798504
+eng	listen	5	0.12500000	0.59071368
+eng	part	10	0.25000000	2.43765956
+eng	plz	5	0.12500000	3.00797064
+eng eng	eng eng eng	5	0.12500000	5.89938352
+eng eng	part	5	0.12500000	2.40591087
+english	listen	8	0.20000000	1.78665431
+english	news	7	0.17500000	2.14464109
+eval	evaluation	6	0.15000000	5.37613538
+eval	get	6	0.15000000	3.52157501
+eval config	evaluation	6	0.15000000	5.78160049
+eval config	get	6	0.15000000	3.92704012
+evaluate	let	6	0.15000000	5.92577028
+evaluate	now	5	0.12500000	6.17876679
+exciting	news	6	0.15000000	1.52048678
+exciting	news page	6	0.15000000	2.44543558
+exciting	page	6	0.15000000	2.34761328
+exciting	really	6	0.15000000	3.93577380
+factory	llm	6	0.15000000	5.45309642
+failed	get	11	0.27500000	3.04779066
+failed	listen	13	0.32500000	1.00992041
+failed	part	6	0.15000000	1.39052923
+failed	read	5	0.12500000	3.91322297
+failed	wives	9	0.22500000	3.66022646
+find	get	5	0.12500000	1.71876570
+find	issue	8	0.20000000	3.79820724
+find	listen	7	0.17500000	0.00000000
+find	out	5	0.12500000	4.85425992
+find	parent	5	0.12500000	4.85425992
+find	problem	5	0.12500000	2.88017889
+find	single	13	0.32500000	3.92270172
+find	single single	5	0.12500000	4.85425992
+find	single thing	6	0.15000000	4.85425992
+find	teenager	7	0.17500000	4.23522071
+find	thing	6	0.15000000	4.16111274
+find	why	6	0.15000000	2.81737799
+find	wrong	7	0.17500000	4.85425992
+following	listen	12	0.30000000	1.11597999
+following	news	5	0.12500000	0.73202942
+following	question	5	0.12500000	2.84656228
+following	questions	11	0.27500000	4.54483786
+following	questions listen	6	0.15000000	4.97479399
+following	why	5	0.12500000	3.36172631
+following questions	listen	10	0.25000000	2.00979786
+following questions	why	5	0.12500000	4.43786574
+following questions listen	listen	6	0.15000000	2.41526297
+fuck	idea	5	0.12500000	6.80017007
+functions	openai	6	0.15000000	5.71446118
+get	import	5	0.12500000	1.64465773
+get	listen	8	0.20000000	0.00000000
+get	little	6	0.15000000	2.85659871
+get	little bit	6	0.15000000	3.57873342
+get	phone	5	0.12500000	2.54074576
+get	rid	6	0.15000000	4.62018730
+get	same	7	0.17500000	3.57036517
+get	same sex	7	0.17500000	4.62018730
+get	see	5	0.12500000	2.05523794
+get	sex	7	0.17500000	3.34722162
+get	started	6	0.15000000	4.62018730
+get	want	6	0.15000000	4.62018730
+gpt	model	5	0.12500000	6.36938715
+ground	listen	15	0.37500000	0.71659392
+ground	news	15	0.37500000	1.20811210
+ground	news page	6	0.15000000	1.21677016
+ground	news report	14	0.35000000	1.70030364
+ground	report	14	0.35000000	1.72816059
+ground listen	listen	13	0.32500000	0.56137172
+ground listen	news	13	0.32500000	1.05288989
+ground listen	news page	7	0.17500000	1.35879948
+ground listen	news report	13	0.32500000	1.61407431
+ground listen	page	6	0.15000000	1.10682651
+ground listen	report	13	0.32500000	1.64193126
+happening	listen	5	0.12500000	1.31665068
+happening	world	5	0.12500000	4.09211987
+hear	listen	6	0.15000000	2.41526297
+heed	listen	6	0.15000000	1.72211579
+heed	part	6	0.15000000	2.87591449
+helpful	page	5	0.12500000	3.73390764
+hex	uuid	5	0.12500000	5.27077486
+hex	uuid uuid4	5	0.12500000	6.65706922
+hex	uuid4	5	0.12500000	5.96392204
+him	listen	6	0.15000000	2.41526297
+home	page	5	0.12500000	3.04076046
+https	langchain	5	0.12500000	2.74477959
+https	langchain com	5	0.12500000	5.23798504
+https	smith	5	0.12500000	4.54483786
+https	smith langchain	5	0.12500000	5.23798504
+https	smith langchain com	5	0.12500000	5.93113222
+image	listen	13	0.32500000	0.36509181
+image	news	12	0.30000000	0.77656728
+image	news report	11	0.27500000	1.25074031
+image	question	5	0.12500000	2.01563140
+image	report	11	0.27500000	1.27859727
+image	showing	5	0.12500000	3.31491438
+image	thumbnail	13	0.32500000	2.72998079
+image	web	5	0.12500000	1.63204900
+image listen	listen	8	0.20000000	1.45018207
+image listen	question	5	0.12500000	3.58622948
+image showing	thumbnail	5	0.12500000	4.78015195
+import	langchain	9	0.22500000	2.18158598
+import	langchain benchmarks	6	0.15000000	2.47756685
+import	langsmith	6	0.15000000	3.17071403
+import	langsmith client	6	0.15000000	3.68153966
+import	public	6	0.15000000	1.85341255
+import	public dataset	6	0.15000000	1.94693860
+import	registry	6	0.15000000	2.85833935
+import	uuid	5	0.12500000	3.39385759
+import chatopenai	langchain	5	0.12500000	4.56932888
+import client	langsmith	6	0.15000000	4.86530976
+import client	langsmith client	6	0.15000000	5.37613538
+import clone	langchain	6	0.15000000	2.77756941
+import clone	langchain benchmarks	6	0.15000000	3.47901539
+import clone	public	6	0.15000000	2.85486109
+import clone	public dataset	6	0.15000000	2.94838714
+import clone public	langchain	6	0.15000000	3.18303452
+import clone public	langchain benchmarks	6	0.15000000	3.88448050
+information	more	5	0.12500000	5.24445756
+interested	why	6	0.15000000	5.53647803
+internet	listen	15	0.37500000	0.84664705
+internet	news	15	0.37500000	1.33816522
+internet	news report	12	0.30000000	1.67620609
+internet	org	6	0.15000000	2.78586821
+internet	report	12	0.30000000	1.70406304
+internet listen	listen	12	0.30000000	0.83972661
+internet listen	news	12	0.30000000	1.33124478
+internet listen	news report	11	0.27500000	1.80541782
+internet listen	report	11	0.27500000	1.83327477
+issue	open	7	0.17500000	6.22962521
+issue	single	8	0.20000000	4.81255919
+jan25	news	5	0.12500000	1.80816885
+jan25	news page	5	0.12500000	2.73311765
+jan25	page	5	0.12500000	2.63529536
+key	langchain	5	0.12500000	3.34555345
+key	langchain api	5	0.12500000	6.53190608
+langchain	public	6	0.15000000	1.64258948
+langchain	public dataset	6	0.15000000	1.73611554
+langchain	registry	6	0.15000000	2.64751628
+langchain	smith	5	0.12500000	3.18303452
+langchain benchmarks	public	6	0.15000000	2.34403546
+langchain benchmarks	public dataset	6	0.15000000	2.43756152
+langchain benchmarks	registry	6	0.15000000	3.34896227
+langchain benchmarks import	public	6	0.15000000	2.70071041
+langchain benchmarks import	public dataset	6	0.15000000	2.79423646
+langchain benchmarks import	registry	6	0.15000000	3.70563721
+langchain com	smith	5	0.12500000	5.67623997
+language	listen	5	0.12500000	2.41526297
+laws	listen	5	0.12500000	2.41526297
+let	now	6	0.15000000	5.92577028
+let	test	5	0.12500000	4.42777193
+like	listen	5	0.12500000	2.41526297
+link	listen	5	0.12500000	2.41526297
+linking	listen	8	0.20000000	0.85711835
+linking	news	9	0.22500000	1.46641956
+linking	news page	8	0.20000000	2.27358532
+linking	page	8	0.20000000	2.17576303
+linking	web	5	0.12500000	2.60958336
+listen	listen listen	10	0.25000000	2.41526297
+listen	matter	13	0.32500000	1.80215850
+listen	matter listen	8	0.20000000	1.85564718
+listen	message	7	0.17500000	0.89543722
+listen	news	24	0.60000000	0.00000000
+listen	news listen	7	0.17500000	1.18311929
+listen	news news	10	0.25000000	1.62680561
+listen	news news stories	6	0.15000000	2.41526297
+listen	news page	22	0.55000000	0.00000000
+listen	news page jan25	5	0.12500000	1.72211579
+listen	news report	24	0.60000000	0.00000000
+listen	news stories	18	0.45000000	0.83972661
+listen	news stories about	5	0.12500000	2.41526297
+listen	note	11	0.27500000	2.41526297
+listen	org	12	0.30000000	0.80582506
+listen	page	22	0.55000000	0.00000000
+listen	page jan25	5	0.12500000	1.72211579
+listen	part	20	0.50000000	0.00000000
+listen	part part	8	0.20000000	0.00000000
+listen	part part part	5	0.12500000	0.00000000
+listen	past	7	0.17500000	1.02896861
+listen	phone	19	0.47500000	1.67082250
+listen	phone listen	6	0.15000000	2.41526297
+listen	pix	7	0.17500000	2.41526297
+listen	pixbu	5	0.12500000	1.62680561
+listen	plc	5	0.12500000	2.41526297
+listen	pld	6	0.15000000	2.41526297
+listen	plg	13	0.32500000	1.45385180
+listen	plg part	5	0.12500000	1.53979423
+listen	plk	7	0.17500000	2.41526297
+listen	pls	13	0.32500000	1.57901495
+listen	plz	19	0.47500000	0.82710246
+listen	plz bar	5	0.12500000	2.41526297
+listen	plz part	8	0.20000000	1.31665068
+listen	plz plz	6	0.15000000	1.21129017
+listen	program	8	0.20000000	2.41526297
+listen	question	21	0.52500000	1.11597999
+listen	question listen	15	0.37500000	1.75601734
+listen	question why	5	0.12500000	2.41526297
+listen	questions	9	0.22500000	1.17850034
+listen	questions listen	5	0.12500000	1.62680561
+listen	radio	14	0.35000000	0.87993303
+listen	radio listen	9	0.22500000	0.51814299
+listen	read	6	0.15000000	1.11597999
+listen	really	6	0.15000000	0.16397117
+listen	report	24	0.60000000	0.00000000
+listen	see	17	0.42500000	1.07408904
+listen	sex	5	0.12500000	0.80582506
+listen	site	9	0.22500000	0.26868213
+listen	states	11	0.27500000	0.41870909
+listen	states listen	7	0.17500000	0.18678585
+listen	stories	18	0.45000000	0.70046454
+listen	stories about	5	0.12500000	1.62680561
+listen	talk	5	0.12500000	2.41526297
+listen	tender	6	0.15000000	1.11597999
+listen	thumbnail	14	0.35000000	0.46935282
+listen	thumbnail image	10	0.25000000	0.44118194
+listen	united	12	0.30000000	0.48132901
+listen	united states	12	0.30000000	0.69547700
+listen	united states listen	7	0.17500000	0.31812185
+listen	unjustly	8	0.20000000	1.92975515
+listen	web	13	0.32500000	0.25282451
+listen	web site	9	0.22500000	0.33582143
+listen	why	7	0.17500000	0.53253172
+listen	wives	13	0.32500000	1.04838670
+listen	word	7	0.17500000	2.41526297
+listen	world	11	0.27500000	0.63877097
+listen	www	14	0.35000000	0.69761147
+little	look	5	0.12500000	4.42347700
+little	more	6	0.15000000	4.26932632
+little bit	look	5	0.12500000	5.14561172
+little bit	more	6	0.15000000	4.99146104
+look	take	5	0.12500000	6.36938715
+main	skip	10	0.25000000	5.14561172
+main content	skip	10	0.25000000	5.83875890
+matter	matter listen	6	0.15000000	5.33976774
+matter	question	5	0.12500000	3.45269809
+message	part	10	0.25000000	2.40591087
+message	part part	8	0.20000000	3.01598043
+message despite	part	6	0.15000000	2.58823242
+message despite	part part	5	0.12500000	3.23912399
+metadata	project	6	0.15000000	6.96722415
+model	models	5	0.12500000	6.36938715
+model	name	5	0.12500000	3.28747718
+more	see	5	0.12500000	3.46796556
+name	name task	5	0.12500000	2.18886489
+name	project	5	0.12500000	3.88531418
+name	public	6	0.15000000	1.74703214
+name	public dataset	6	0.15000000	1.84055820
+name	public dataset task	5	0.12500000	2.47654697
+name	str	6	0.15000000	3.63231767
+name	task	5	0.12500000	1.82886216
+name	task dataset	5	0.12500000	2.10882219
+name	task name	5	0.12500000	2.10882219
+name	type	6	0.15000000	4.67377154
+name task	public	5	0.12500000	2.16171390
+name task	public dataset	5	0.12500000	2.25523996
+name task	public dataset task	5	0.12500000	3.07355029
+name task	task	5	0.12500000	2.42586548
+name task	task dataset	5	0.12500000	2.70582551
+name task name	public	5	0.12500000	2.24872528
+name task name	public dataset	5	0.12500000	2.34225134
+name task name	public dataset task	5	0.12500000	3.16056166
+name task name	task	5	0.12500000	2.51287686
+name task name	task dataset	5	0.12500000	2.79283688
+news	news listen	7	0.17500000	1.67463746
+news	news news	6	0.15000000	1.60749816
+news	news page	22	0.55000000	0.46443411
+news	news page jan25	5	0.12500000	2.21363396
+news	news report	23	0.57500000	0.14512149
+news	news stories	14	0.35000000	1.07993035
+news	org	11	0.27500000	1.21033185
+news	org listen	5	0.12500000	2.21363396
+news	over	5	0.12500000	1.47169662
+news	page	22	0.55000000	0.36661181
+news	page jan25	5	0.12500000	2.21363396
+news	part	5	0.12500000	0.00000000
+news	past	7	0.17500000	1.52048678
+news	phone	11	0.27500000	1.61579696
+news	plz	5	0.12500000	0.00000000
+news	radio	14	0.35000000	1.37145120
+news	radio listen	9	0.22500000	1.00966116
+news	read	6	0.15000000	1.60749816
+news	really	9	0.22500000	1.06095445
+news	really exciting	6	0.15000000	1.29734323
+news	report	24	0.60000000	0.21553806
+news	see	10	0.25000000	1.03497897
+news	showing	5	0.12500000	1.47169662
+news	site	11	0.27500000	0.96087099
+news	states	12	0.30000000	0.99723864
+news	states listen	8	0.20000000	0.81183541
+news	stories	20	0.50000000	1.29734323
+news	stories about	6	0.15000000	2.30064534
+news	tender	5	0.12500000	1.42517660
+news	thumbnail	14	0.35000000	0.96087099
+news	thumbnail image	12	0.30000000	1.11502167
+news	united	12	0.30000000	0.97284718
+news	united states	12	0.30000000	1.18699517
+news	united states listen	8	0.20000000	0.94317142
+news	unjustly	5	0.12500000	1.95126970
+news	web	14	0.35000000	0.81845065
+news	web site	11	0.27500000	1.02801030
+news	world	8	0.20000000	0.81183541
+news	www	14	0.35000000	1.18912965
+news listen	news report	5	0.12500000	1.89934964
+news listen	report	5	0.12500000	1.92720659
+news news	stories	6	0.15000000	3.46066626
+news page	news report	20	0.50000000	0.93030834
+news page	over	5	0.12500000	2.39664541
+news page	page	9	0.22500000	0.39774273
+news page	radio	7	0.17500000	1.60325282
+news page	radio listen	7	0.17500000	1.68329552
+news page	really	9	0.22500000	1.98590325
+news page	really exciting	6	0.15000000	2.22229202
+news page	report	20	0.50000000	0.95816530
+news page	site	8	0.20000000	1.56736606
+news page	states	7	0.17500000	1.38319093
+news page	states listen	7	0.17500000	1.60325282
+news page	united states	7	0.17500000	1.57294747
+news page	united states listen	7	0.17500000	1.73458882
+news page	web	9	0.22500000	1.30156670
+news page	web site	8	0.20000000	1.63450536
+news page	world	5	0.12500000	1.26678058
+news page	www	6	0.15000000	1.26678058
+news report	news stories	6	0.15000000	0.79381691
+news report	page	20	0.50000000	0.83248605
+news report	radio	10	0.25000000	1.59616338
+news report	radio listen	9	0.22500000	1.57084557
+news report	really	9	0.22500000	1.62213887
+news report	really exciting	6	0.15000000	1.85852765
+news report	report	16	0.40000000	0.37125737
+news report	see	5	0.12500000	0.90301620
+news report	site	5	0.12500000	0.73359805
+news report	states	10	0.25000000	1.37610150
+news report	states listen	8	0.20000000	1.37301983
+news report	stories	7	0.17500000	0.80870552
+news report	thumbnail	11	0.27500000	1.28089335
+news report	thumbnail image	11	0.27500000	1.58919471
+news report	united	10	0.25000000	1.35171004
+news report	united states	10	0.25000000	1.56585803
+news report	united states listen	8	0.20000000	1.50435583
+news report	web	7	0.17500000	0.68648789
+news report	web site	5	0.12500000	0.80073735
+news stories	past	7	0.17500000	3.51291695
+news stories	states	8	0.20000000	2.58420369
+news stories	states listen	6	0.15000000	2.51658351
+news stories	united	8	0.20000000	2.55981224
+news stories	united states	8	0.20000000	2.77396023
+news stories	united states listen	6	0.15000000	2.64791951
+none	str	5	0.12500000	6.53190608
+org	site	6	0.15000000	2.71872891
+org	web	6	0.15000000	2.33514651
+org	web site	6	0.15000000	2.78586821
+org	www	13	0.32500000	3.47901539
+org listen	www	5	0.12500000	4.31526342
+over	page	5	0.12500000	2.29882312
+page	page part	8	0.20000000	2.41215180
+page	part	11	0.27500000	0.33574517
+page	part part	8	0.20000000	0.85050456
+page	plz	5	0.12500000	0.81074606
+page	radio listen	7	0.17500000	1.58547323
+page	really	9	0.22500000	1.88808095
+page	really exciting	6	0.15000000	2.12446973
+page	report	20	0.50000000	0.86034300
+page	site	8	0.20000000	1.46954376
+page	states listen	7	0.17500000	1.50543052
+page	united states listen	7	0.17500000	1.63676653
+page	web	9	0.22500000	1.20374440
+page	web site	8	0.20000000	1.53668307
+page	world	5	0.12500000	1.16895829
+page	www	6	0.15000000	1.16895829
+page part	part	9	0.22500000	2.36508887
+page part	part part	7	0.17500000	2.94698756
+part	part bar	10	0.25000000	2.78060431
+part	part despite	13	0.32500000	2.20218540
+part	part part	24	0.60000000	1.78427088
+part	part part despite	8	0.20000000	2.12214269
+part	part part part	20	0.50000000	2.31629871
+part	pixbu	6	0.15000000	2.96292587
+part	pixi	5	0.12500000	3.56906167
+part	plg	13	0.32500000	2.60765051
+part	plg part	7	0.17500000	3.03006517
+part	pls	9	0.22500000	2.36508887
+part	plz	19	0.47500000	1.98090116
+part	plz part	9	0.22500000	2.58823242
+part	plz plz	7	0.17500000	2.51923955
+part	seg	5	0.12500000	3.56906167
+part	story	10	0.25000000	3.09905805
+part	tender	6	0.15000000	2.26977869
+part	wives	10	0.25000000	1.93982114
+part	work	5	0.12500000	3.56906167
+part bar	part part	6	0.15000000	3.10299181
+part despite	part part	12	0.30000000	2.95535581
+part despite	part part despite	5	0.12500000	3.51637118
+part despite	part part part	9	0.22500000	3.38202313
+part part	part part despite	8	0.20000000	2.95535581
+part part	part part part	18	0.45000000	3.04415131
+part part	story	6	0.15000000	3.42144554
+part part despite	part part part	6	0.15000000	3.38202313
+past	stories	7	0.17500000	3.37365488
+phone	see	5	0.12500000	3.11129061
+please	problem	5	0.12500000	4.99314313
+please contact	problem	5	0.12500000	5.78160049
+plg	plz	8	0.20000000	3.38560095
+pls	plz	8	0.20000000	3.51076409
+plz	plz part	7	0.17500000	3.60037625
+plz	plz plz	7	0.17500000	3.78269781
+problem	similar	6	0.15000000	5.78160049
+processes	sequential	5	0.12500000	7.75568151
+public	task	5	0.12500000	1.80171117
+public	task dataset	5	0.12500000	2.08167120
+public	task name	5	0.12500000	2.08167120
+public dataset	task	5	0.12500000	1.89523723
+public dataset	task dataset	5	0.12500000	2.17519726
+public dataset	task name	5	0.12500000	2.17519726
+public dataset task	task	5	0.12500000	2.71354755
+public dataset task	task name	5	0.12500000	2.99350758
+pydantic	schema	5	0.12500000	7.75568151
+question	question listen	14	0.35000000	4.29307550
+question	why	6	0.15000000	2.98443208
+questions	why	6	0.15000000	3.89425029
+radio	report	10	0.25000000	1.62402034
+radio listen	report	9	0.22500000	1.59870253
+really	report	9	0.22500000	1.64999582
+really exciting	report	6	0.15000000	1.88638460
+registry	task	5	0.12500000	2.80663798
+report	see	5	0.12500000	0.93087316
+report	site	5	0.12500000	0.76145500
+report	states	10	0.25000000	1.40395845
+report	states listen	8	0.20000000	1.40087678
+report	thumbnail	11	0.27500000	1.30875031
+report	thumbnail image	11	0.27500000	1.61705167
+report	united	10	0.25000000	1.37956700
+report	united states	10	0.25000000	1.59371499
+report	united states listen	8	0.20000000	1.53221279
+report	web	6	0.15000000	0.56019416
+report	web site	5	0.12500000	0.82859431
+run	run client	6	0.15000000	4.50530702
+run	test	6	0.15000000	3.68210671
+run	test run	6	0.15000000	4.21762495
+run	test run client	6	0.15000000	4.91077213
+run client	test	6	0.15000000	4.55293507
+run client run	test	6	0.15000000	4.95840018
+same	sex	13	0.32500000	5.71546068
+see	video	5	0.12500000	5.19073216
+show	source	6	0.15000000	7.57335996
+showing	thumbnail	6	0.15000000	3.52738898
+showing	thumbnail image	5	0.12500000	3.65336878
+single	teenager	6	0.15000000	5.09542198
+single	thing	6	0.15000000	5.17546468
+site	web	14	0.35000000	2.93298351
+site	web site	5	0.12500000	2.35408580
+site	www	6	0.15000000	2.45636465
+states	stories	8	0.20000000	2.44494163
+states	united	15	0.37500000	3.25987986
+states listen	stories	6	0.15000000	2.37732144
+states listen	united	8	0.20000000	2.85133309
+stories	united	8	0.20000000	2.42055017
+stories	united states	8	0.20000000	2.63469816
+stories	united states listen	6	0.15000000	2.50865744
+task	task dataset	5	0.12500000	2.34582277
+task	task name	5	0.12500000	2.34582277
+task dataset	task name	5	0.12500000	2.62578280
+thumbnail	web	5	0.12500000	1.66220204
+thumbnail image	web	5	0.12500000	1.97050340
+tools	use	5	0.12500000	6.59253070
+tools	using	6	0.15000000	5.89938352
+true	verbose	5	0.12500000	7.75568151
+uuid	uuid4	5	0.12500000	5.67623997
+uuid	uuid4 hex	5	0.12500000	6.36938715
+viewpoint	world	6	0.15000000	5.19073216
+web	web site	8	0.20000000	2.44050703
+web	www	7	0.17500000	2.22693293
+web site	www	7	0.17500000	2.67765463

@@ -1,0 +1,605 @@
+{"term": "20th", "context": {"century": 1.0}}
+{"term": "20th century", "context": {}}
+{"term": "ability", "context": {}}
+{"term": "able", "context": {}}
+{"term": "about", "context": {"because": 0.33181423, "first": 0.42736213, "like": 0.24826055, "more": 0.06194605, "much": 0.33181423, "people": 0.25467317, "right": 0.31867606, "talk": 0.42736213, "talking": 0.42736213}}
+{"term": "above", "context": {}}
+{"term": "across", "context": {}}
+{"term": "act", "context": {}}
+{"term": "action", "context": {}}
+{"term": "actually", "context": {}}
+{"term": "after", "context": {}}
+{"term": "afternoon", "context": {}}
+{"term": "against", "context": {}}
+{"term": "agency", "context": {}}
+{"term": "ago", "context": {"years": 1.0}}
+{"term": "agreement", "context": {}}
+{"term": "air", "context": {}}
+{"term": "all", "context": {"more": 1.0}}
+{"term": "almost", "context": {}}
+{"term": "alone", "context": {}}
+{"term": "along", "context": {}}
+{"term": "already", "context": {}}
+{"term": "always", "context": {}}
+{"term": "american", "context": {}}
+{"term": "among", "context": {}}
+{"term": "ancient", "context": {}}
+{"term": "animals", "context": {}}
+{"term": "another", "context": {}}
+{"term": "any", "context": {}}
+{"term": "anything", "context": {}}
+{"term": "argue", "context": {}}
+{"term": "arguing", "context": {}}
+{"term": "around", "context": {}}
+{"term": "artificial", "context": {}}
+{"term": "asked", "context": {}}
+{"term": "attention", "context": {}}
+{"term": "available", "context": {}}
+{"term": "away", "context": {}}
+{"term": "back", "context": {}}
+{"term": "background", "context": {}}
+{"term": "bad", "context": {}}
+{"term": "balance", "context": {}}
+{"term": "based", "context": {}}
+{"term": "because", "context": {"about": 0.6055461, "world": 0.79581023}}
+{"term": "become", "context": {}}
+{"term": "becomes", "context": {}}
+{"term": "before", "context": {}}
+{"term": "began", "context": {}}
+{"term": "beginning", "context": {}}
+{"term": "behind", "context": {}}
+{"term": "beneath", "context": {}}
+{"term": "benefit", "context": {}}
+{"term": "best", "context": {"enjoy": 0.43354056, "get": 0.41994275, "noema": 0.22972975, "read": 0.39582027, "read subscribe": 0.48814323, "subscribe": 0.43354056}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {"world": 1.0}}
+{"term": "beyond", "context": {}}
+{"term": "big", "context": {}}
+{"term": "bit", "context": {}}
+{"term": "black", "context": {}}
+{"term": "blood", "context": {}}
+{"term": "book", "context": {}}
+{"term": "books", "context": {}}
+{"term": "both", "context": {}}
+{"term": "box", "context": {}}
+{"term": "british", "context": {}}
+{"term": "brought", "context": {}}
+{"term": "build", "context": {}}
+{"term": "building", "context": {}}
+{"term": "built", "context": {}}
+{"term": "buy", "context": {}}
+{"term": "call", "context": {}}
+{"term": "called", "context": {}}
+{"term": "came", "context": {}}
+{"term": "cannot", "context": {}}
+{"term": "capacity", "context": {}}
+{"term": "capital", "context": {}}
+{"term": "capitalism", "context": {"future": 1.0}}
+{"term": "carbon", "context": {}}
+{"term": "care", "context": {}}
+{"term": "case", "context": {}}
+{"term": "century", "context": {"20th": 1.0}}
+{"term": "certain", "context": {}}
+{"term": "change", "context": {"climate": 1.0}}
+{"term": "changing", "context": {}}
+{"term": "chief", "context": {}}
+{"term": "china", "context": {}}
+{"term": "citizens", "context": {}}
+{"term": "city", "context": {}}
+{"term": "claim", "context": {}}
+{"term": "class", "context": {}}
+{"term": "clear", "context": {}}
+{"term": "climate", "context": {"change": 0.70710678, "crisis": 0.70710678}}
+{"term": "climate change", "context": {}}
+{"term": "climate crisis", "context": {}}
+{"term": "close", "context": {}}
+{"term": "coal", "context": {}}
+{"term": "cold", "context": {}}
+{"term": "collective", "context": {}}
+{"term": "come", "context": {}}
+{"term": "comes", "context": {}}
+{"term": "coming", "context": {}}
+{"term": "common", "context": {}}
+{"term": "communities", "context": {}}
+{"term": "community", "context": {}}
+{"term": "compared", "context": {}}
+{"term": "complete", "context": {}}
+{"term": "complex", "context": {}}
+{"term": "concrete", "context": {}}
+{"term": "consider", "context": {}}
+{"term": "content", "context": {"skip": 1.0}}
+{"term": "continued", "context": {}}
+{"term": "control", "context": {}}
+{"term": "country", "context": {}}
+{"term": "couple", "context": {}}
+{"term": "course", "context": {}}
+{"term": "credit", "context": {}}
+{"term": "credits", "context": {}}
+{"term": "crisis", "context": {"climate": 1.0}}
+{"term": "cross", "context": {}}
+{"term": "cultural", "context": {}}
+{"term": "culture", "context": {"philosophy": 1.0}}
+{"term": "cut", "context": {}}
+{"term": "dangerous", "context": {}}
+{"term": "day", "context": {}}
+{"term": "days", "context": {}}
+{"term": "decade", "context": {}}
+{"term": "decades", "context": {}}
+{"term": "deep", "context": {}}
+{"term": "defined", "context": {}}
+{"term": "demand", "context": {}}
+{"term": "democracy", "context": {"future": 1.0}}
+{"term": "democratic", "context": {}}
+{"term": "depend", "context": {}}
+{"term": "despite", "context": {}}
+{"term": "development", "context": {}}
+{"term": "didn", "context": {}}
+{"term": "different", "context": {}}
+{"term": "digital", "context": {}}
+{"term": "directly", "context": {}}
+{"term": "distributed", "context": {}}
+{"term": "doesn", "context": {}}
+{"term": "doing", "context": {}}
+{"term": "don", "context": {}}
+{"term": "done", "context": {}}
+{"term": "down", "context": {"people": 0.490567, "shut": 0.74903146, "there": 0.44530427}}
+{"term": "drive", "context": {}}
+{"term": "drives", "context": {}}
+{"term": "during", "context": {}}
+{"term": "each", "context": {"other": 1.0}}
+{"term": "each other", "context": {}}
+{"term": "earlier", "context": {}}
+{"term": "early", "context": {}}
+{"term": "earth", "context": {}}
+{"term": "easily", "context": {}}
+{"term": "easy", "context": {}}
+{"term": "economic", "context": {}}
+{"term": "economy", "context": {}}
+{"term": "editor", "context": {"magazine": 0.56689015, "noema": 0.42630786, "noema magazine": 0.70490933}}
+{"term": "either", "context": {}}
+{"term": "end", "context": {}}
+{"term": "energy", "context": {}}
+{"term": "english", "context": {}}
+{"term": "enjoy", "context": {"best": 0.41299805, "get": 0.41299805, "read": 0.42595155, "read subscribe": 0.51389997, "subscribe": 0.46188454}}
+{"term": "enormous", "context": {}}
+{"term": "enough", "context": {}}
+{"term": "entire", "context": {}}
+{"term": "environment", "context": {}}
+{"term": "era", "context": {}}
+{"term": "especially", "context": {}}
+{"term": "essay", "context": {}}
+{"term": "europe", "context": {}}
+{"term": "even", "context": {"some": 1.0}}
+{"term": "ever", "context": {"more": 1.0}}
+{"term": "every", "context": {}}
+{"term": "everything", "context": {}}
+{"term": "example", "context": {}}
+{"term": "experience", "context": {}}
+{"term": "face", "context": {}}
+{"term": "fact", "context": {}}
+{"term": "failed", "context": {}}
+{"term": "family", "context": {}}
+{"term": "far", "context": {}}
+{"term": "fear", "context": {}}
+{"term": "feature", "context": {}}
+{"term": "few", "context": {}}
+{"term": "field", "context": {}}
+{"term": "fight", "context": {}}
+{"term": "filled", "context": {}}
+{"term": "find", "context": {}}
+{"term": "first", "context": {"about": 1.0}}
+{"term": "five", "context": {}}
+{"term": "focus", "context": {}}
+{"term": "following", "context": {}}
+{"term": "forces", "context": {}}
+{"term": "form", "context": {}}
+{"term": "forms", "context": {}}
+{"term": "foundation", "context": {}}
+{"term": "freedom", "context": {}}
+{"term": "friends", "context": {}}
+{"term": "front", "context": {}}
+{"term": "fuel", "context": {}}
+{"term": "full", "context": {}}
+{"term": "further", "context": {}}
+{"term": "future", "context": {"capitalism": 0.70710678, "democracy": 0.70710678}}
+{"term": "gardels", "context": {"nathan": 1.0}}
+{"term": "get", "context": {"best": 0.41994275, "enjoy": 0.43354056, "noema": 0.22972975, "read": 0.39582027, "read subscribe": 0.48814323, "subscribe": 0.43354056}}
+{"term": "getting", "context": {}}
+{"term": "give", "context": {}}
+{"term": "given", "context": {}}
+{"term": "global", "context": {}}
+{"term": "going", "context": {}}
+{"term": "good", "context": {}}
+{"term": "governance", "context": {}}
+{"term": "governed", "context": {}}
+{"term": "government", "context": {}}
+{"term": "governments", "context": {}}
+{"term": "great", "context": {}}
+{"term": "green", "context": {}}
+{"term": "ground", "context": {}}
+{"term": "half", "context": {}}
+{"term": "hands", "context": {}}
+{"term": "hard", "context": {}}
+{"term": "having", "context": {}}
+{"term": "hear", "context": {}}
+{"term": "heard", "context": {}}
+{"term": "help", "context": {}}
+{"term": "helped", "context": {}}
+{"term": "here", "context": {"new": 0.80802317, "there": 0.58915071}}
+{"term": "high", "context": {}}
+{"term": "higher", "context": {}}
+{"term": "him", "context": {}}
+{"term": "historical", "context": {}}
+{"term": "history", "context": {}}
+{"term": "home", "context": {}}
+{"term": "houses", "context": {}}
+{"term": "however", "context": {}}
+{"term": "human", "context": {"life": 1.0}}
+{"term": "human life", "context": {}}
+{"term": "idea", "context": {}}
+{"term": "ideas", "context": {}}
+{"term": "image", "context": {}}
+{"term": "important", "context": {"most": 1.0}}
+{"term": "included", "context": {}}
+{"term": "including", "context": {}}
+{"term": "individual", "context": {}}
+{"term": "influence", "context": {}}
+{"term": "information", "context": {}}
+{"term": "instead", "context": {}}
+{"term": "intelligence", "context": {}}
+{"term": "interest", "context": {}}
+{"term": "interesting", "context": {}}
+{"term": "interests", "context": {}}
+{"term": "internet", "context": {}}
+{"term": "into", "context": {"some": 0.60796301, "through": 0.79396535}}
+{"term": "issue", "context": {}}
+{"term": "issues", "context": {}}
+{"term": "itself", "context": {}}
+{"term": "just", "context": {"one": 1.0}}
+{"term": "justice", "context": {}}
+{"term": "keep", "context": {}}
+{"term": "kind", "context": {}}
+{"term": "knew", "context": {}}
+{"term": "know", "context": {}}
+{"term": "knowledge", "context": {}}
+{"term": "known", "context": {}}
+{"term": "land", "context": {}}
+{"term": "landscape", "context": {}}
+{"term": "language", "context": {"more": 0.36805412, "own": 0.92980437}}
+{"term": "large", "context": {}}
+{"term": "largest", "context": {}}
+{"term": "last", "context": {}}
+{"term": "late", "context": {}}
+{"term": "later", "context": {}}
+{"term": "leads", "context": {}}
+{"term": "least", "context": {}}
+{"term": "leave", "context": {}}
+{"term": "left", "context": {}}
+{"term": "length", "context": {}}
+{"term": "less", "context": {"more": 1.0}}
+{"term": "lessons", "context": {}}
+{"term": "let", "context": {}}
+{"term": "level", "context": {}}
+{"term": "life", "context": {"human": 1.0}}
+{"term": "light", "context": {}}
+{"term": "like", "context": {"about": 0.31982298, "one": 0.47543501, "people": 0.43791044, "things": 0.69275483}}
+{"term": "limits", "context": {}}
+{"term": "line", "context": {}}
+{"term": "lines", "context": {}}
+{"term": "link", "context": {}}
+{"term": "listen", "context": {}}
+{"term": "little", "context": {}}
+{"term": "lived", "context": {}}
+{"term": "lives", "context": {}}
+{"term": "living", "context": {}}
+{"term": "local", "context": {}}
+{"term": "location", "context": {}}
+{"term": "long", "context": {"more": 0.38957349, "political": 0.92099538}}
+{"term": "look", "context": {}}
+{"term": "looked", "context": {}}
+{"term": "looking", "context": {}}
+{"term": "lot", "context": {}}
+{"term": "love", "context": {}}
+{"term": "low", "context": {}}
+{"term": "made", "context": {}}
+{"term": "magazine", "context": {"editor": 0.68126948, "more": 0.47527767, "noema": 0.5567612}}
+{"term": "make", "context": {}}
+{"term": "makes", "context": {}}
+{"term": "making", "context": {}}
+{"term": "man", "context": {}}
+{"term": "many", "context": {"other": 0.65797891, "there": 0.52445057, "years": 0.54038445}}
+{"term": "many other", "context": {}}
+{"term": "map", "context": {}}
+{"term": "mark", "context": {}}
+{"term": "matter", "context": {}}
+{"term": "maybe", "context": {}}
+{"term": "mean", "context": {}}
+{"term": "meaning", "context": {}}
+{"term": "means", "context": {}}
+{"term": "measures", "context": {}}
+{"term": "media", "context": {"social": 1.0}}
+{"term": "men", "context": {}}
+{"term": "message", "context": {}}
+{"term": "middle", "context": {}}
+{"term": "military", "context": {}}
+{"term": "mind", "context": {}}
+{"term": "money", "context": {}}
+{"term": "months", "context": {}}
+{"term": "more", "context": {"about": 0.07132908, "all": 0.40466381, "ever": 0.40466381, "language": 0.29464317, "less": 0.40466381, "long": 0.30845416, "magazine": 0.26168536, "noema": 0.13972479, "noema magazine": 0.35301074, "two": 0.29464317, "years": 0.1492038}}
+{"term": "most", "context": {"important": 1.0}}
+{"term": "most important", "context": {}}
+{"term": "mostly", "context": {}}
+{"term": "motion", "context": {}}
+{"term": "moving", "context": {}}
+{"term": "much", "context": {"about": 0.6055461, "world": 0.79581023}}
+{"term": "multiple", "context": {}}
+{"term": "must", "context": {}}
+{"term": "name", "context": {}}
+{"term": "named", "context": {}}
+{"term": "nathan", "context": {"gardels": 1.0}}
+{"term": "nathan gardels", "context": {}}
+{"term": "nation", "context": {}}
+{"term": "national", "context": {}}
+{"term": "nations", "context": {}}
+{"term": "nature", "context": {}}
+{"term": "near", "context": {}}
+{"term": "necessary", "context": {}}
+{"term": "need", "context": {}}
+{"term": "needed", "context": {}}
+{"term": "neither", "context": {}}
+{"term": "never", "context": {}}
+{"term": "new", "context": {"here": 0.65553337, "york": 0.75516621}}
+{"term": "new york", "context": {}}
+{"term": "news", "context": {}}
+{"term": "next", "context": {}}
+{"term": "night", "context": {}}
+{"term": "noema", "context": {"best": 0.22923001, "editor": 0.43392085, "get": 0.22923001, "magazine": 0.47155909, "more": 0.21493573, "print": 0.43392085, "read": 0.24279823, "read subscribe": 0.33492037, "subscribe": 0.28043647}}
+{"term": "noema magazine", "context": {"editor": 0.79737542, "more": 0.60348359}}
+{"term": "non", "context": {}}
+{"term": "nor", "context": {}}
+{"term": "note", "context": {}}
+{"term": "nothing", "context": {}}
+{"term": "now", "context": {}}
+{"term": "off", "context": {}}
+{"term": "often", "context": {}}
+{"term": "old", "context": {}}
+{"term": "older", "context": {}}
+{"term": "once", "context": {}}
+{"term": "one", "context": {"just": 0.68376585, "like": 0.44017386, "way": 0.58198903}}
+{"term": "only", "context": {}}
+{"term": "open", "context": {}}
+{"term": "options", "context": {}}
+{"term": "order", "context": {}}
+{"term": "organizations", "context": {}}
+{"term": "other", "context": {"each": 0.62209784, "many": 0.47538254, "systems": 0.62209784}}
+{"term": "others", "context": {}}
+{"term": "out", "context": {}}
+{"term": "outside", "context": {}}
+{"term": "over", "context": {"years": 1.0}}
+{"term": "own", "context": {"language": 1.0}}
+{"term": "page", "context": {}}
+{"term": "pandemic", "context": {}}
+{"term": "part", "context": {}}
+{"term": "particular", "context": {}}
+{"term": "party", "context": {}}
+{"term": "past", "context": {}}
+{"term": "path", "context": {}}
+{"term": "pay", "context": {}}
+{"term": "people", "context": {"about": 0.32409156, "down": 0.47780992, "like": 0.43258142, "time": 0.69248513}}
+{"term": "perfect", "context": {}}
+{"term": "perhaps", "context": {}}
+{"term": "person", "context": {}}
+{"term": "perspective", "context": {}}
+{"term": "philosophy", "context": {"culture": 1.0}}
+{"term": "philosophy culture", "context": {}}
+{"term": "phone", "context": {}}
+{"term": "picture", "context": {}}
+{"term": "place", "context": {}}
+{"term": "plan", "context": {}}
+{"term": "planet", "context": {}}
+{"term": "plant", "context": {}}
+{"term": "play", "context": {}}
+{"term": "point", "context": {}}
+{"term": "pointed", "context": {}}
+{"term": "political", "context": {"long": 1.0}}
+{"term": "politics", "context": {}}
+{"term": "ports", "context": {}}
+{"term": "possibility", "context": {}}
+{"term": "possible", "context": {}}
+{"term": "post", "context": {}}
+{"term": "power", "context": {}}
+{"term": "powerful", "context": {}}
+{"term": "president", "context": {}}
+{"term": "print", "context": {"noema": 0.3476499, "read": 0.44476336, "read noema": 0.82542419}}
+{"term": "problem", "context": {}}
+{"term": "problems", "context": {}}
+{"term": "property", "context": {}}
+{"term": "provided", "context": {}}
+{"term": "public", "context": {}}
+{"term": "put", "context": {}}
+{"term": "question", "context": {}}
+{"term": "questions", "context": {}}
+{"term": "quick", "context": {}}
+{"term": "quickly", "context": {}}
+{"term": "quite", "context": {}}
+{"term": "race", "context": {}}
+{"term": "radio", "context": {}}
+{"term": "range", "context": {}}
+{"term": "rather", "context": {}}
+{"term": "read", "context": {"best": 0.3805367, "enjoy": 0.42987329, "get": 0.3805367, "noema": 0.2339321, "print": 0.53486196, "subscribe": 0.42987329}}
+{"term": "read noema", "context": {"print": 1.0}}
+{"term": "read subscribe", "context": {"best": 0.52028929, "enjoy": 0.57498688, "get": 0.52028929, "noema": 0.35775437}}
+{"term": "real", "context": {}}
+{"term": "really", "context": {}}
+{"term": "reason", "context": {}}
+{"term": "reasons", "context": {}}
+{"term": "recent", "context": {}}
+{"term": "relationships", "context": {}}
+{"term": "reputation", "context": {}}
+{"term": "research", "context": {}}
+{"term": "respond", "context": {}}
+{"term": "response", "context": {}}
+{"term": "responses", "context": {}}
+{"term": "responsibilities", "context": {}}
+{"term": "rest", "context": {}}
+{"term": "right", "context": {"about": 0.44950153, "wrong": 0.89327956}}
+{"term": "rights", "context": {}}
+{"term": "road", "context": {}}
+{"term": "roads", "context": {}}
+{"term": "role", "context": {}}
+{"term": "rule", "context": {}}
+{"term": "run", "context": {}}
+{"term": "running", "context": {}}
+{"term": "said", "context": {}}
+{"term": "same", "context": {}}
+{"term": "saw", "context": {}}
+{"term": "say", "context": {}}
+{"term": "says", "context": {}}
+{"term": "science", "context": {}}
+{"term": "sea", "context": {}}
+{"term": "search", "context": {}}
+{"term": "security", "context": {}}
+{"term": "see", "context": {}}
+{"term": "seem", "context": {}}
+{"term": "seems", "context": {}}
+{"term": "seen", "context": {}}
+{"term": "sense", "context": {}}
+{"term": "serve", "context": {}}
+{"term": "set", "context": {}}
+{"term": "sex", "context": {}}
+{"term": "short", "context": {}}
+{"term": "shut", "context": {"down": 1.0}}
+{"term": "shut down", "context": {}}
+{"term": "side", "context": {}}
+{"term": "similar", "context": {}}
+{"term": "simply", "context": {}}
+{"term": "since", "context": {}}
+{"term": "single", "context": {}}
+{"term": "site", "context": {}}
+{"term": "six", "context": {}}
+{"term": "skip", "context": {"content": 1.0}}
+{"term": "small", "context": {}}
+{"term": "smart", "context": {}}
+{"term": "social", "context": {"media": 1.0}}
+{"term": "social media", "context": {}}
+{"term": "society", "context": {}}
+{"term": "solve", "context": {}}
+{"term": "some", "context": {"even": 0.60828964, "into": 0.50987001, "ways": 0.60828964}}
+{"term": "something", "context": {}}
+{"term": "sometimes", "context": {}}
+{"term": "sort", "context": {}}
+{"term": "spirit", "context": {}}
+{"term": "spread", "context": {}}
+{"term": "start", "context": {}}
+{"term": "started", "context": {}}
+{"term": "starting", "context": {}}
+{"term": "state", "context": {}}
+{"term": "states", "context": {"united": 1.0}}
+{"term": "still", "context": {}}
+{"term": "stories", "context": {}}
+{"term": "story", "context": {}}
+{"term": "strong", "context": {}}
+{"term": "student", "context": {}}
+{"term": "subject", "context": {}}
+{"term": "subscribe", "context": {"best": 0.45957186, "enjoy": 0.51397128, "get": 0.45957186, "noema": 0.29792295, "read": 0.47398613}}
+{"term": "successful", "context": {}}
+{"term": "sun", "context": {}}
+{"term": "sure", "context": {}}
+{"term": "system", "context": {}}
+{"term": "systems", "context": {"other": 1.0}}
+{"term": "table", "context": {}}
+{"term": "take", "context": {}}
+{"term": "taking", "context": {}}
+{"term": "talk", "context": {"about": 1.0}}
+{"term": "talk about", "context": {}}
+{"term": "talking", "context": {"about": 1.0}}
+{"term": "talking about", "context": {}}
+{"term": "technology", "context": {}}
+{"term": "tell", "context": {}}
+{"term": "term", "context": {}}
+{"term": "test", "context": {}}
+{"term": "themselves", "context": {}}
+{"term": "there", "context": {"down": 0.37621218, "here": 0.44245, "many": 0.3854368, "way": 0.44477309, "why": 0.56242135}}
+{"term": "thing", "context": {}}
+{"term": "things", "context": {"like": 1.0}}
+{"term": "think", "context": {}}
+{"term": "thinking", "context": {}}
+{"term": "though", "context": {}}
+{"term": "thought", "context": {}}
+{"term": "three", "context": {}}
+{"term": "through", "context": {"into": 1.0}}
+{"term": "thus", "context": {}}
+{"term": "time", "context": {"people": 1.0}}
+{"term": "times", "context": {}}
+{"term": "today", "context": {}}
+{"term": "together", "context": {}}
+{"term": "too", "context": {}}
+{"term": "took", "context": {}}
+{"term": "top", "context": {}}
+{"term": "toward", "context": {}}
+{"term": "travel", "context": {}}
+{"term": "tree", "context": {}}
+{"term": "trees", "context": {}}
+{"term": "true", "context": {}}
+{"term": "try", "context": {}}
+{"term": "trying", "context": {}}
+{"term": "turn", "context": {}}
+{"term": "two", "context": {"more": 0.51618239, "years": 0.85647869}}
+{"term": "under", "context": {}}
+{"term": "understand", "context": {}}
+{"term": "understanding", "context": {}}
+{"term": "understood", "context": {}}
+{"term": "united", "context": {"states": 1.0}}
+{"term": "united states", "context": {}}
+{"term": "until", "context": {}}
+{"term": "upon", "context": {}}
+{"term": "use", "context": {}}
+{"term": "used", "context": {}}
+{"term": "using", "context": {}}
+{"term": "value", "context": {}}
+{"term": "vehicle", "context": {}}
+{"term": "very", "context": {}}
+{"term": "video", "context": {}}
+{"term": "view", "context": {}}
+{"term": "voice", "context": {}}
+{"term": "walk", "context": {}}
+{"term": "want", "context": {}}
+{"term": "war", "context": {"world": 1.0}}
+{"term": "warming", "context": {}}
+{"term": "watched", "context": {}}
+{"term": "water", "context": {}}
+{"term": "way", "context": {"one": 0.77108465, "there": 0.63673265}}
+{"term": "ways", "context": {"some": 1.0}}
+{"term": "wealth", "context": {}}
+{"term": "web", "context": {}}
+{"term": "well", "context": {}}
+{"term": "west", "context": {}}
+{"term": "whether", "context": {}}
+{"term": "while", "context": {}}
+{"term": "white", "context": {}}
+{"term": "whole", "context": {}}
+{"term": "whose", "context": {}}
+{"term": "why", "context": {"there": 1.0}}
+{"term": "wild", "context": {}}
+{"term": "willing", "context": {}}
+{"term": "within", "context": {}}
+{"term": "without", "context": {}}
+{"term": "wonder", "context": {}}
+{"term": "word", "context": {}}
+{"term": "words", "context": {}}
+{"term": "work", "context": {}}
+{"term": "workers", "context": {}}
+{"term": "working", "context": {}}
+{"term": "works", "context": {}}
+{"term": "world", "context": {"because": 0.44845023, "between": 0.54671052, "much": 0.44845023, "war": 0.54671052}}
+{"term": "world war", "context": {}}
+{"term": "write", "context": {}}
+{"term": "writing", "context": {}}
+{"term": "written", "context": {}}
+{"term": "wrong", "context": {"right": 1.0}}
+{"term": "wrote", "context": {}}
+{"term": "year", "context": {}}
+{"term": "years", "context": {"ago": 0.5584149, "many": 0.38627529, "more": 0.13911566, "over": 0.5584149, "two": 0.45583312}}
+{"term": "years ago", "context": {}}
+{"term": "yet", "context": {}}
+{"term": "york", "context": {"new": 1.0}}

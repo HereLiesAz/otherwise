@@ -1,0 +1,219 @@
+{"term": "able", "context": {}}
+{"term": "about", "context": {"listen": 0.11518473, "news": 0.26157766, "situation": 0.95828472}}
+{"term": "above", "context": {"image": 0.88546686, "listen": 0.23860671, "report": 0.39876721}}
+{"term": "above image", "context": {"listen": 1.0}}
+{"term": "ago", "context": {}}
+{"term": "agree", "context": {}}
+{"term": "all", "context": {}}
+{"term": "approach", "context": {}}
+{"term": "around", "context": {}}
+{"term": "arrive", "context": {"listen": 1.0}}
+{"term": "article", "context": {"news": 1.0}}
+{"term": "authors", "context": {}}
+{"term": "background", "context": {"ground": 0.60066199, "ground listen": 0.56495909, "listen": 0.05033534, "news": 0.21444608, "news report": 0.36428907, "report": 0.37255752}}
+{"term": "background listen", "context": {"ground": 0.5700471, "ground listen": 0.53330269, "listen": 0.04199894, "news": 0.24653428, "news report": 0.40074843, "report": 0.40925808}}
+{"term": "bar", "context": {"bar bar": 0.60602551, "listen": 0.07119158, "part": 0.26311635, "plz": 0.34542272, "plz part": 0.43211519, "wives": 0.50238852}}
+{"term": "bar bar", "context": {"bar": 1.0}}
+{"term": "bar listen", "context": {"listen": 1.0}}
+{"term": "based", "context": {}}
+{"term": "between", "context": {}}
+{"term": "beyond", "context": {}}
+{"term": "bit", "context": {"http": 0.70568433, "listen": 0.06339768, "little": 0.70568433}}
+{"term": "book", "context": {}}
+{"term": "both", "context": {}}
+{"term": "building", "context": {}}
+{"term": "children", "context": {}}
+{"term": "com", "context": {}}
+{"term": "complex", "context": {}}
+{"term": "copy", "context": {"link": 1.0}}
+{"term": "copy link", "context": {}}
+{"term": "country", "context": {}}
+{"term": "cup", "context": {"world": 1.0}}
+{"term": "custom", "context": {}}
+{"term": "data", "context": {"training": 1.0}}
+{"term": "deal", "context": {"listen": 1.0}}
+{"term": "deepmind", "context": {"google": 1.0}}
+{"term": "deliver", "context": {}}
+{"term": "despite", "context": {"part": 0.43267663, "part despite": 0.7092373, "part part": 0.55657289}}
+{"term": "despite despite", "context": {}}
+{"term": "different", "context": {}}
+{"term": "each", "context": {}}
+{"term": "eng", "context": {"eng eng": 0.71204806, "eng eng eng": 0.70213073}}
+{"term": "eng eng", "context": {"eng": 0.71963972, "eng eng eng": 0.69434767}}
+{"term": "eng eng eng", "context": {"eng": 0.71475473, "eng eng": 0.6993752}}
+{"term": "english", "context": {"listen": 0.19699797, "news": 0.45981638, "news report": 0.60678307, "report": 0.61771758}}
+{"term": "english listen", "context": {"listen": 0.16925913, "news": 0.42765575, "news report": 0.62247985, "report": 0.6332304}}
+{"term": "entire", "context": {}}
+{"term": "even", "context": {}}
+{"term": "every", "context": {}}
+{"term": "examples", "context": {}}
+{"term": "exciting", "context": {}}
+{"term": "failed", "context": {"listen": 1.0}}
+{"term": "few", "context": {}}
+{"term": "fif", "context": {}}
+{"term": "find", "context": {"out": 1.0}}
+{"term": "find out", "context": {}}
+{"term": "first", "context": {}}
+{"term": "following", "context": {"listen": 0.12624113, "news": 0.23788216, "questions": 0.96305517}}
+{"term": "following questions", "context": {}}
+{"term": "further", "context": {}}
+{"term": "get", "context": {"rid": 1.0}}
+{"term": "get rid", "context": {}}
+{"term": "google", "context": {"deepmind": 1.0}}
+{"term": "google deepmind", "context": {}}
+{"term": "ground", "context": {"background": 0.56539898, "background listen": 0.52137213, "listen": 0.02147516, "news": 0.20854572, "news page": 0.39314438, "news report": 0.32010679, "report": 0.32788983}}
+{"term": "ground listen", "context": {"background": 0.53474879, "background listen": 0.49047715, "news": 0.17591147, "news page": 0.36153648, "news report": 0.28809281, "page": 0.3758415, "report": 0.29591912}}
+{"term": "gustavo", "context": {}}
+{"term": "happening", "context": {}}
+{"term": "heed", "context": {"listen": 1.0}}
+{"term": "help", "context": {}}
+{"term": "hope", "context": {}}
+{"term": "http", "context": {"bit": 1.0}}
+{"term": "http bit", "context": {"listen": 1.0}}
+{"term": "human", "context": {}}
+{"term": "identity", "context": {}}
+{"term": "image", "context": {"above": 0.88973039, "listen": 0.12924506, "news": 0.16444779, "news report": 0.28360173, "report": 0.29017673}}
+{"term": "improve", "context": {}}
+{"term": "including", "context": {}}
+{"term": "intelligence", "context": {}}
+{"term": "interest", "context": {}}
+{"term": "interested", "context": {"why": 1.0}}
+{"term": "internet", "context": {"listen": 0.1488618, "news": 0.48618914, "news report": 0.60346064, "report": 0.61424388}}
+{"term": "internet listen", "context": {"listen": 0.16925913, "news": 0.42765575, "news report": 0.62247985, "report": 0.6332304}}
+{"term": "into", "context": {}}
+{"term": "issue", "context": {}}
+{"term": "jan25", "context": {"news": 0.36011316, "news page": 0.65320864, "page": 0.6660608}}
+{"term": "just", "context": {}}
+{"term": "justly", "context": {}}
+{"term": "know", "context": {}}
+{"term": "language", "context": {}}
+{"term": "large", "context": {}}
+{"term": "laws", "context": {"listen": 1.0}}
+{"term": "like", "context": {}}
+{"term": "link", "context": {"copy": 0.98140471, "listen": 0.19194997}}
+{"term": "listen", "context": {"about": 0.07197728, "above": 0.10663277, "above image": 0.20717466, "arrive": 0.20717466, "background": 0.01780192, "background listen": 0.01443259, "bar": 0.05534413, "bar listen": 0.20717466, "bit": 0.05200248, "deal": 0.20717466, "english": 0.05268421, "english listen": 0.04604047, "failed": 0.20717466, "following": 0.07947884, "ground": 0.00806874, "heed": 0.20717466, "http bit": 0.20717466, "image": 0.05748253, "internet": 0.04036941, "internet listen": 0.04604047, "laws": 0.20717466, "link": 0.11858827, "listen listen": 0.20717466, "look": 0.20717466, "matter": 0.20717466, "news listen": 0.20717466, "news news": 0.20717466, "news stories": 0.08386554, "org": 0.10328286, "past": 0.07017517, "phone": 0.14452508, "pld": 0.20717466, "plg": 0.05268421, "plg plg": 0.20717466, "pls": 0.12660757, "plz": 0.06723239, "plz part": 0.0931692, "program": 0.20717466, "question": 0.11436112, "question listen": 0.12660757, "radio": 0.04898325, "radio listen": 0.01054482, "see": 0.15074227, "site": 0.1173039, "states": 0.07197728, "stories": 0.06723239, "thumbnail": 0.04604047, "united": 0.06493066, "united states": 0.11552931, "web": 0.10067076, "web site": 0.20717466, "why": 0.0931692, "wives": 0.12660757, "www": 0.0851499}}
+{"term": "listen listen", "context": {"listen": 1.0}}
+{"term": "little", "context": {"bit": 1.0}}
+{"term": "little bit", "context": {}}
+{"term": "look", "context": {"listen": 1.0}}
+{"term": "made", "context": {}}
+{"term": "make", "context": {}}
+{"term": "many", "context": {}}
+{"term": "matter", "context": {"listen": 1.0}}
+{"term": "message", "context": {}}
+{"term": "model", "context": {}}
+{"term": "more", "context": {}}
+{"term": "most", "context": {}}
+{"term": "much", "context": {}}
+{"term": "name", "context": {}}
+{"term": "need", "context": {}}
+{"term": "new", "context": {}}
+{"term": "news", "context": {"about": 0.21728434, "article": 0.36883328, "background": 0.10081828, "background listen": 0.11261874, "english": 0.16346711, "english listen": 0.1546355, "following": 0.19908556, "ground": 0.10415918, "ground listen": 0.08737406, "image": 0.09722483, "internet": 0.17526758, "internet listen": 0.1546355, "jan25": 0.19908556, "news page": 0.05923493, "news stories": 0.14226802, "org": 0.16807972, "page": 0.06634013, "past": 0.14226802, "radio": 0.15854738, "radio listen": 0.10745067, "read": 0.36883328, "really": 0.11509097, "states": 0.18911364, "stories": 0.19908556, "thumbnail": 0.1546355, "united": 0.20791716, "united states": 0.27517861, "web": 0.1546355, "world": 0.20791716, "www": 0.1828062}}
+{"term": "news listen", "context": {"listen": 1.0}}
+{"term": "news news", "context": {"listen": 1.0}}
+{"term": "news page", "context": {"ground": 0.30163778, "ground listen": 0.27585308, "jan25": 0.55474074, "news": 0.09099452, "news report": 0.19921138, "page": 0.18630072, "radio": 0.32794611, "radio listen": 0.3341115, "really": 0.42571134, "report": 0.20518287}}
+{"term": "news report", "context": {"background": 0.22579724, "background listen": 0.24135512, "english": 0.28440075, "english listen": 0.29675054, "ground": 0.21078636, "ground listen": 0.18865664, "image": 0.2210596, "internet": 0.28681153, "internet listen": 0.29675054, "news page": 0.17097323, "news stories": 0.24330451, "page": 0.18034082, "radio": 0.22925002, "radio listen": 0.23454147, "really": 0.24461454, "report": 0.01820532, "stories": 0.21415354, "thumbnail": 0.29675054}}
+{"term": "news stories", "context": {"listen": 0.19984668, "news": 0.25503129, "news report": 0.33081485, "past": 0.88633057}}
+{"term": "note", "context": {}}
+{"term": "one", "context": {}}
+{"term": "only", "context": {}}
+{"term": "open", "context": {}}
+{"term": "org", "context": {"listen": 0.22016987, "news": 0.26953658, "www": 0.93748347}}
+{"term": "other", "context": {}}
+{"term": "others", "context": {}}
+{"term": "out", "context": {"find": 1.0}}
+{"term": "over", "context": {}}
+{"term": "own", "context": {}}
+{"term": "page", "context": {"ground listen": 0.30389453, "jan25": 0.59943826, "news": 0.10799562, "news page": 0.1974272, "news report": 0.22267555, "part": 0.21879982, "radio listen": 0.36563233, "really": 0.46270281, "report": 0.22900367}}
+{"term": "paper", "context": {}}
+{"term": "part", "context": {"bar": 0.23629798, "despite": 0.29316207, "page": 0.11680438, "part despite": 0.25286494, "part part": 0.25324804, "part part despite": 0.43412899, "part part part": 0.29116287, "plg": 0.25565666, "plg part": 0.3410553, "pls": 0.3410553, "plz": 0.26077956, "plz part": 0.27794464}}
+{"term": "part bar", "context": {}}
+{"term": "part despite", "context": {"despite": 0.62522516, "part": 0.32899489, "part part": 0.46514581, "part part part": 0.53338095}}
+{"term": "part part", "context": {"despite": 0.47552048, "part": 0.31933677, "part despite": 0.45080779, "part part part": 0.4613178, "plg": 0.38567532, "plz": 0.32728746}}
+{"term": "part part despite", "context": {"part": 1.0}}
+{"term": "part part part", "context": {"part": 0.40676682, "part despite": 0.57272546, "part part": 0.51110119, "plg": 0.49527959}}
+{"term": "past", "context": {"listen": 0.13238886, "news": 0.20190542, "news stories": 0.70169802, "stories": 0.67031879}}
+{"term": "people", "context": {}}
+{"term": "performance", "context": {}}
+{"term": "person", "context": {}}
+{"term": "phone", "context": {"listen": 0.26721294, "see": 0.96363751}}
+{"term": "pix", "context": {}}
+{"term": "pld", "context": {"listen": 1.0}}
+{"term": "plg", "context": {"listen": 0.08314808, "part": 0.34926867, "part part": 0.41785109, "part part part": 0.4843323, "plg part": 0.67964732}}
+{"term": "plg part", "context": {"part": 0.56544024, "plg": 0.82478927}}
+{"term": "plg plg", "context": {"listen": 1.0}}
+{"term": "pls", "context": {"listen": 0.39413458, "part": 0.91905274}}
+{"term": "plz", "context": {"bar": 0.4141352, "listen": 0.10368761, "part": 0.34813895, "part part": 0.34650188, "plz plz": 0.75926059}}
+{"term": "plz part", "context": {"bar": 0.79307776, "listen": 0.21996099, "part": 0.56801834}}
+{"term": "plz plz", "context": {"plz": 1.0}}
+{"term": "possible", "context": {}}
+{"term": "potential", "context": {}}
+{"term": "problem", "context": {}}
+{"term": "problems", "context": {}}
+{"term": "program", "context": {"listen": 1.0}}
+{"term": "progress", "context": {}}
+{"term": "published", "context": {}}
+{"term": "question", "context": {"listen": 0.17104691, "question listen": 0.73634169, "why": 0.65463262}}
+{"term": "question listen", "context": {"listen": 0.24906398, "question": 0.96848703}}
+{"term": "questions", "context": {"following": 1.0}}
+{"term": "radio", "context": {"listen": 0.17605453, "news": 0.4286782, "news page": 0.57721477, "news report": 0.47014343, "report": 0.48065379}}
+{"term": "radio listen", "context": {"listen": 0.03358607, "news": 0.25745543, "news page": 0.52113111, "news report": 0.42624692, "page": 0.53815543, "report": 0.43556096}}
+{"term": "read", "context": {"news": 1.0}}
+{"term": "real", "context": {"world": 1.0}}
+{"term": "really", "context": {"news": 0.22984711, "news page": 0.55344649, "news report": 0.37053456, "page": 0.56763623, "report": 0.42586447}}
+{"term": "related", "context": {}}
+{"term": "report", "context": {"above": 0.30530046, "background": 0.22572893, "background listen": 0.24093692, "english": 0.28301447, "english listen": 0.29508653, "ground": 0.21105564, "ground listen": 0.18942361, "image": 0.22109784, "internet": 0.28537104, "internet listen": 0.29508653, "news page": 0.17213789, "news report": 0.01779589, "page": 0.18129481, "radio": 0.22910406, "radio listen": 0.2342765, "really": 0.27481875, "thumbnail": 0.29508653}}
+{"term": "research", "context": {}}
+{"term": "rid", "context": {"get": 1.0}}
+{"term": "right", "context": {}}
+{"term": "same", "context": {"sex": 1.0}}
+{"term": "same sex", "context": {}}
+{"term": "scale", "context": {}}
+{"term": "see", "context": {"listen": 0.27783753, "phone": 0.96062808}}
+{"term": "set", "context": {}}
+{"term": "sex", "context": {"same": 1.0}}
+{"term": "share", "context": {}}
+{"term": "shown", "context": {}}
+{"term": "similar", "context": {}}
+{"term": "single", "context": {}}
+{"term": "site", "context": {"listen": 0.22800493, "web": 0.97365998}}
+{"term": "situation", "context": {"about": 1.0}}
+{"term": "states", "context": {"listen": 0.1429065, "news": 0.28245688, "united": 0.94857569}}
+{"term": "still", "context": {}}
+{"term": "stories", "context": {"listen": 0.16396689, "news": 0.36524992, "news report": 0.29800551, "past": 0.8665449}}
+{"term": "story", "context": {}}
+{"term": "student", "context": {}}
+{"term": "system", "context": {}}
+{"term": "systems", "context": {}}
+{"term": "there", "context": {}}
+{"term": "thumbnail", "context": {"listen": 0.16925913, "news": 0.42765575, "news report": 0.62247985, "report": 0.6332304}}
+{"term": "time", "context": {}}
+{"term": "too", "context": {}}
+{"term": "tools", "context": {}}
+{"term": "train", "context": {}}
+{"term": "training", "context": {"data": 1.0}}
+{"term": "treasure", "context": {}}
+{"term": "united", "context": {"listen": 0.12809539, "news": 0.30856511, "states": 0.94253867}}
+{"term": "united states", "context": {"listen": 0.48733361, "news": 0.87321587}}
+{"term": "use", "context": {}}
+{"term": "using", "context": {}}
+{"term": "video", "context": {}}
+{"term": "view", "context": {}}
+{"term": "want", "context": {}}
+{"term": "way", "context": {}}
+{"term": "ways", "context": {}}
+{"term": "web", "context": {"listen": 0.19211284, "news": 0.22199083, "site": 0.95593553}}
+{"term": "web site", "context": {"listen": 1.0}}
+{"term": "while", "context": {}}
+{"term": "why", "context": {"interested": 0.80104097, "listen": 0.1246327, "question": 0.5854913}}
+{"term": "within", "context": {}}
+{"term": "wives", "context": {"bar": 0.95126502, "listen": 0.30837456}}
+{"term": "wives bar", "context": {}}
+{"term": "work", "context": {}}
+{"term": "world", "context": {"cup": 0.69507184, "news": 0.18371245, "real": 0.69507184}}
+{"term": "world cup", "context": {}}
+{"term": "www", "context": {"listen": 0.18171904, "news": 0.29348097, "org": 0.93853456}}
+{"term": "year", "context": {}}
+{"term": "years", "context": {}}
+{"term": "yet", "context": {}}
+{"term": "yfrog", "context": {}}
