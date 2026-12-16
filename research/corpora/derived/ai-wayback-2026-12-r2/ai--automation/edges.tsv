@@ -1,0 +1,3925 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	automation	7	0.11688312	0.76548868
+about	control	5	0.05681818	1.45773648
+about	directory	6	0.10714286	5.12235577
+about	engineering	6	0.06818182	2.43515637
+about	help	5	0.06926407	2.60478532
+about	industry	5	0.06980519	3.00675425
+about	integration	5	0.05681818	3.22095923
+about	learn	13	0.21699134	3.69235082
+about	learn more	10	0.16396104	6.22096806
+about	more	15	0.25919913	2.93351699
+about	program	5	0.06926407	4.16724505
+about	questions	7	0.10443723	5.27910049
+about	read	5	0.09469697	4.47899926
+about	system	7	0.07954545	2.55340258
+about	talk	5	0.10660173	6.22096806
+about	time	5	0.09415584	3.55517767
+about	using	5	0.09469697	3.70005097
+about	year	7	0.09848485	4.04846662
+absolutely	cookies	12	0.13636364	2.16519367
+absolutely	essential	12	0.13636364	3.95668077
+absolutely	function	12	0.13636364	3.29338655
+absolutely	function properly	12	0.13636364	3.84545514
+absolutely	necessary	12	0.13636364	3.17897620
+absolutely	necessary cookies	12	0.13636364	3.38869673
+absolutely	properly	12	0.13636364	3.84545514
+absolutely	website	12	0.13636364	2.42482594
+absolutely essential	category	12	0.13636364	3.67637881
+absolutely essential	category only	12	0.13636364	3.73353722
+absolutely essential	category only includes	12	0.13636364	3.79416184
+absolutely essential	cookies	12	0.13636364	1.94205012
+absolutely essential	function	12	0.13636364	3.07024300
+absolutely essential	function properly	12	0.13636364	3.62231158
+absolutely essential	necessary	12	0.13636364	2.95583265
+absolutely essential	necessary cookies	12	0.13636364	3.16555318
+absolutely essential	properly	12	0.13636364	3.62231158
+absolutely essential	website	12	0.13636364	2.20168239
+accept	analytics	12	0.13636364	2.59636881
+accept	analytics review	12	0.13636364	3.67637881
+accept	information	12	0.13636364	3.07226525
+accept	more	12	0.13636364	2.45470642
+accept	more information	12	0.13636364	3.97043033
+accept	policy	12	0.13636364	3.32657930
+accept	privacy	12	0.13636364	3.20356827
+accept	privacy policy	12	0.13636364	3.62231158
+accept	review	12	0.13636364	3.61184028
+accept	save	12	0.13636364	5.85941875
+accept	traffic analytics	12	0.13636364	3.67637881
+accept	traffic analytics review	12	0.13636364	3.74537168
+access	all	5	0.10660173	5.42709392
+access	control	6	0.09307359	3.48008274
+access	full	7	0.07954545	6.98131101
+access	report	5	0.05681818	4.39470986
+access	security	5	0.08170996	4.29528270
+across	data	5	0.08874459	3.76935681
+across	enterprise	7	0.12391775	6.39303785
+across	uipath	5	0.11904762	4.42505175
+add	event	6	0.10714286	9.11049771
+added	value	5	0.06980519	7.71791007
+additional	findings	6	0.06818182	7.82788178
+additional	report	6	0.06818182	5.69658688
+additional findings	report	6	0.06818182	6.38973406
+additive	manufacturing	5	0.06980519	6.32131760
+address	email	6	0.10714286	6.21397209
+ads	analytics	12	0.13636364	1.34360584
+ads	analytics review	12	0.13636364	2.42361584
+ads	collect	12	0.13636364	1.78552843
+ads	collect user	12	0.13636364	1.87356950
+ads	collect user personal	12	0.13636364	1.99617182
+ads	content	12	0.13636364	1.80928857
+ads	contents	12	0.13636364	1.73046866
+ads	cookies	12	0.13636364	0.50696559
+ads	data	12	0.13636364	1.35018570
+ads	data via	12	0.13636364	2.04062359
+ads	data via analytics	12	0.13636364	2.04062359
+ads	embedded	12	0.13636364	1.68711020
+ads	embedded contents	12	0.13636364	1.79946153
+ads	include	12	0.13636364	2.72193631
+ads	include personalization	12	0.13636364	2.73377077
+ads	necessary	12	0.13636364	1.52074813
+ads	necessary cookies	12	0.13636364	1.73046866
+ads	non	12	0.13636364	1.86022788
+ads	non necessary	12	0.13636364	1.87356950
+ads	non necessary cookies	12	0.13636364	1.87356950
+ads	other	12	0.13636364	1.63335635
+ads	other embedded	12	0.13636364	1.87356950
+ads	other embedded contents	12	0.13636364	1.91279021
+ads	personal	12	0.13636364	1.67264909
+ads	personal data	12	0.13636364	1.99617182
+ads	personal data via	12	0.13636364	2.13593377
+ads	personalization	12	0.13636364	2.73377077
+ads	policy	12	0.13636364	2.07381633
+ads	privacy	12	0.13636364	1.95080530
+ads	privacy policy	12	0.13636364	2.36954862
+ads	review	12	0.13636364	2.35907732
+ads	specifically	12	0.13636364	1.95361221
+ads	termed	12	0.13636364	1.79946153
+ads	traffic	12	0.13636364	2.35907732
+ads	traffic analytics	12	0.13636364	2.42361584
+ads	traffic analytics review	12	0.13636364	2.49260871
+ads	used specifically	12	0.13636364	1.91279021
+ads	user	12	0.13636364	1.48493221
+ads	user personal	12	0.13636364	1.99617182
+ads	user personal data	12	0.13636364	2.08714360
+ads	via	12	0.13636364	1.91279021
+ads	via analytics	12	0.13636364	1.91279021
+ads other	analytics	12	0.13636364	1.78543859
+ads other	collect	12	0.13636364	2.22736119
+ads other	collect user	12	0.13636364	2.31540225
+ads other	collect user personal	12	0.13636364	2.43800458
+ads other	contents	12	0.13636364	2.17230141
+ads other	cookies	12	0.13636364	0.94879835
+ads other	data	12	0.13636364	1.79201845
+ads other	data via	12	0.13636364	2.48245634
+ads other	data via analytics	12	0.13636364	2.48245634
+ads other	embedded	12	0.13636364	2.12894295
+ads other	embedded contents	12	0.13636364	2.24129428
+ads other	necessary	12	0.13636364	1.96258088
+ads other	necessary cookies	12	0.13636364	2.17230141
+ads other	non	12	0.13636364	2.30206064
+ads other	non necessary	12	0.13636364	2.31540225
+ads other	non necessary cookies	12	0.13636364	2.31540225
+ads other	personal	12	0.13636364	2.11448184
+ads other	personal data	12	0.13636364	2.43800458
+ads other	personal data via	12	0.13636364	2.57776652
+ads other	specifically	12	0.13636364	2.39544496
+ads other	termed	12	0.13636364	2.24129428
+ads other	used specifically	12	0.13636364	2.35462297
+ads other	user	12	0.13636364	1.92676496
+ads other	user personal	12	0.13636364	2.43800458
+ads other	user personal data	12	0.13636364	2.52897635
+ads other	via	12	0.13636364	2.35462297
+ads other	via analytics	12	0.13636364	2.35462297
+ads other embedded	analytics	12	0.13636364	1.86239963
+ads other embedded	collect	12	0.13636364	2.30432223
+ads other embedded	collect user	12	0.13636364	2.39236329
+ads other embedded	collect user personal	12	0.13636364	2.51496562
+ads other embedded	contents	12	0.13636364	2.24926245
+ads other embedded	cookies	12	0.13636364	1.02575939
+ads other embedded	data	12	0.13636364	1.86897949
+ads other embedded	data via	12	0.13636364	2.55941738
+ads other embedded	data via analytics	12	0.13636364	2.55941738
+ads other embedded	necessary	12	0.13636364	2.03954192
+ads other embedded	necessary cookies	12	0.13636364	2.24926245
+ads other embedded	non	12	0.13636364	2.37902168
+ads other embedded	non necessary	12	0.13636364	2.39236329
+ads other embedded	non necessary cookies	12	0.13636364	2.39236329
+ads other embedded	personal	12	0.13636364	2.19144288
+ads other embedded	personal data	12	0.13636364	2.51496562
+ads other embedded	personal data via	12	0.13636364	2.65472756
+ads other embedded	specifically	12	0.13636364	2.47240600
+ads other embedded	termed	12	0.13636364	2.31825532
+ads other embedded	used specifically	12	0.13636364	2.43158401
+ads other embedded	user	12	0.13636364	2.00372600
+ads other embedded	user personal	12	0.13636364	2.51496562
+ads other embedded	user personal data	12	0.13636364	2.60593739
+ads other embedded	via	12	0.13636364	2.43158401
+ads other embedded	via analytics	12	0.13636364	2.43158401
+advanced	control	5	0.05681818	3.67710848
+advanced	inc	5	0.07629870	4.96205030
+advanced	industrial	5	0.07629870	3.58333548
+advancing	automation	11	0.20833333	3.56800696
+advantage	competitive	5	0.11904762	9.00513720
+affect	browsing	12	0.13636364	5.40359975
+affect	browsing experience	12	0.13636364	5.69128183
+affect	cookies	12	0.13636364	2.16519367
+affect	experience	12	0.13636364	3.87169447
+affect	opting	12	0.13636364	4.84398397
+affect	opting out	12	0.13636364	4.84398397
+affect	out	12	0.13636364	3.76214036
+affect	some	12	0.13636364	4.34547883
+agree	cookies	12	0.13636364	2.45287574
+agree	include	12	0.13636364	4.66784646
+agree	include personalization	12	0.13636364	4.67968091
+agree	use	12	0.13636364	3.22810426
+agree	using	12	0.13636364	4.92130221
+agree	website	12	0.13636364	2.71250801
+alarm	management	7	0.09253247	6.54554836
+all	data	7	0.12391775	2.91568732
+all	get	5	0.10119048	3.77284122
+all	reserved	5	0.11904762	5.00111527
+all	rights	5	0.11904762	5.40658038
+all	rights reserved	5	0.11904762	5.69426245
+all	uipath	7	0.16666667	3.57399892
+all	view	13	0.23214286	6.02561959
+all rights	reserved	5	0.11904762	6.52023055
+all rights	uipath	5	0.11904762	4.75664196
+all rights reserved	uipath	5	0.11904762	5.44978914
+always	enabled	12	0.13636364	8.86933566
+america	north	5	0.07629870	9.45000485
+among	system	5	0.05681818	5.74076668
+analysis	confidence	6	0.10714286	3.86060694
+analysis	data	5	0.09415584	2.19365946
+analysis	develop	6	0.10714286	3.25447114
+analysis	develop confidence	6	0.10714286	3.94761832
+analysis	instrumentation	6	0.10714286	3.50431086
+analysis	instrumentation systems	6	0.10714286	3.86060694
+analysis	measurement	6	0.10714286	3.53210287
+analysis	measurement uncertainty	6	0.10714286	3.57292487
+analysis	results	6	0.10714286	3.32311972
+analysis	select	6	0.10714286	3.63746339
+analysis	select instrumentation	6	0.10714286	3.86060694
+analysis	select instrumentation systems	6	0.10714286	3.94761832
+analysis	uncertainty	6	0.10714286	3.40107461
+analysis	use	6	0.10714286	2.25487961
+analysis	use measurement	6	0.10714286	3.63746339
+analysis	use measurement uncertainty	6	0.10714286	3.63746339
+analysis results	confidence	6	0.10714286	3.91754086
+analysis results	develop	6	0.10714286	3.31140506
+analysis results	develop confidence	6	0.10714286	4.00455224
+analysis results	instrumentation	6	0.10714286	3.56124478
+analysis results	instrumentation systems	6	0.10714286	3.91754086
+analysis results	measurement	6	0.10714286	3.58903680
+analysis results	measurement uncertainty	6	0.10714286	3.62985879
+analysis results	select	6	0.10714286	3.69439731
+analysis results	select instrumentation	6	0.10714286	3.91754086
+analysis results	select instrumentation systems	6	0.10714286	4.00455224
+analysis results	systems	6	0.10714286	2.70878155
+analysis results	uncertainty	6	0.10714286	3.45800853
+analysis results	use	6	0.10714286	2.31181353
+analysis results	use measurement	6	0.10714286	3.69439731
+analysis results	use measurement uncertainty	6	0.10714286	3.69439731
+analytics	collect	12	0.13636364	1.73513785
+analytics	collect user	12	0.13636364	1.82317892
+analytics	collect user personal	12	0.13636364	1.94578124
+analytics	content	12	0.13636364	1.75889799
+analytics	contents	12	0.13636364	1.68007808
+analytics	data	20	0.27218615	1.99095620
+analytics	data via	12	0.13636364	1.99023300
+analytics	embedded	13	0.16017316	1.79764998
+analytics	embedded contents	12	0.13636364	1.74907095
+analytics	include	12	0.13636364	2.67154573
+analytics	include personalization	12	0.13636364	2.68338018
+analytics	information	12	0.13636364	1.76911170
+analytics	information accept	12	0.13636364	2.77869036
+analytics	more	12	0.13636364	1.15155287
+analytics	more information	12	0.13636364	2.66727678
+analytics	more information accept	12	0.13636364	2.88405088
+analytics	non	12	0.13636364	1.80983730
+analytics	non necessary	12	0.13636364	1.82317892
+analytics	non necessary cookies	12	0.13636364	1.82317892
+analytics	other	12	0.13636364	1.58296577
+analytics	other embedded	12	0.13636364	1.82317892
+analytics	other embedded contents	12	0.13636364	1.86239963
+analytics	personal	12	0.13636364	1.62225850
+analytics	personal data	12	0.13636364	1.94578124
+analytics	personal data via	12	0.13636364	2.08554318
+analytics	personalization	12	0.13636364	2.68338018
+analytics	policy	12	0.13636364	2.02342575
+analytics	privacy	12	0.13636364	1.90041472
+analytics	privacy policy	12	0.13636364	2.31915803
+analytics	review	12	0.13636364	2.30868673
+analytics	specifically	12	0.13636364	1.90322163
+analytics	termed	12	0.13636364	1.74907095
+analytics	traffic	12	0.13636364	2.30868673
+analytics	used	12	0.13636364	1.90719778
+analytics	used specifically	12	0.13636364	1.86239963
+analytics	user	12	0.13636364	1.43454162
+analytics	user personal	12	0.13636364	1.94578124
+analytics	user personal data	12	0.13636364	2.03675302
+analytics	via	12	0.13636364	1.86239963
+analytics ads	collect	12	0.13636364	2.22736119
+analytics ads	collect user	12	0.13636364	2.31540225
+analytics ads	collect user personal	12	0.13636364	2.43800458
+analytics ads	contents	12	0.13636364	2.17230141
+analytics ads	data	12	0.13636364	1.79201845
+analytics ads	data via	12	0.13636364	2.48245634
+analytics ads	embedded	12	0.13636364	2.12894295
+analytics ads	embedded contents	12	0.13636364	2.24129428
+analytics ads	necessary	12	0.13636364	1.96258088
+analytics ads	necessary cookies	12	0.13636364	2.17230141
+analytics ads	non	12	0.13636364	2.30206064
+analytics ads	non necessary	12	0.13636364	2.31540225
+analytics ads	non necessary cookies	12	0.13636364	2.31540225
+analytics ads	other	12	0.13636364	2.07518910
+analytics ads	other embedded	12	0.13636364	2.31540225
+analytics ads	other embedded contents	12	0.13636364	2.35462297
+analytics ads	personal	12	0.13636364	2.11448184
+analytics ads	personal data	12	0.13636364	2.43800458
+analytics ads	personal data via	12	0.13636364	2.57776652
+analytics ads	specifically	12	0.13636364	2.39544496
+analytics ads	termed	12	0.13636364	2.24129428
+analytics ads	used	12	0.13636364	2.39942111
+analytics ads	used specifically	12	0.13636364	2.35462297
+analytics ads	user	12	0.13636364	1.92676496
+analytics ads	user personal	12	0.13636364	2.43800458
+analytics ads	user personal data	12	0.13636364	2.52897635
+analytics ads	via	12	0.13636364	2.35462297
+analytics ads other	collect	12	0.13636364	2.30432223
+analytics ads other	collect user	12	0.13636364	2.39236329
+analytics ads other	collect user personal	12	0.13636364	2.51496562
+analytics ads other	contents	12	0.13636364	2.24926245
+analytics ads other	cookies	12	0.13636364	1.02575939
+analytics ads other	data	12	0.13636364	1.86897949
+analytics ads other	data via	12	0.13636364	2.55941738
+analytics ads other	embedded	12	0.13636364	2.20590399
+analytics ads other	embedded contents	12	0.13636364	2.31825532
+analytics ads other	necessary	12	0.13636364	2.03954192
+analytics ads other	necessary cookies	12	0.13636364	2.24926245
+analytics ads other	non	12	0.13636364	2.37902168
+analytics ads other	non necessary	12	0.13636364	2.39236329
+analytics ads other	non necessary cookies	12	0.13636364	2.39236329
+analytics ads other	personal	12	0.13636364	2.19144288
+analytics ads other	personal data	12	0.13636364	2.51496562
+analytics ads other	personal data via	12	0.13636364	2.65472756
+analytics ads other	specifically	12	0.13636364	2.47240600
+analytics ads other	termed	12	0.13636364	2.31825532
+analytics ads other	used	12	0.13636364	2.47638215
+analytics ads other	used specifically	12	0.13636364	2.43158401
+analytics ads other	user	12	0.13636364	2.00372600
+analytics ads other	user personal	12	0.13636364	2.51496562
+analytics ads other	user personal data	12	0.13636364	2.60593739
+analytics ads other	via	12	0.13636364	2.43158401
+analytics review	content	12	0.13636364	2.83890798
+analytics review	include	12	0.13636364	3.75155573
+analytics review	include personalization	12	0.13636364	3.76339018
+analytics review	information	12	0.13636364	2.84912170
+analytics review	information accept	12	0.13636364	3.85870036
+analytics review	more	12	0.13636364	2.23156287
+analytics review	more information	12	0.13636364	3.74728678
+analytics review	more information accept	12	0.13636364	3.96406088
+analytics review	personalization	12	0.13636364	3.76339018
+analytics review	policy	12	0.13636364	3.10343574
+analytics review	privacy	12	0.13636364	2.98042472
+analytics review	privacy policy	12	0.13636364	3.39916803
+analytics review	traffic	12	0.13636364	3.38869673
+analyze	cookies	12	0.13636364	1.75972856
+analyze	help	12	0.13636364	3.44564509
+analyze	party	12	0.13636364	4.04751917
+analyze	party cookies	12	0.13636364	4.18720443
+analyze	third	12	0.13636364	3.95528119
+analyze	third party	12	0.13636364	4.18720443
+analyze	third party cookies	12	0.13636364	4.30498747
+analyze	understand	12	0.13636364	3.49803340
+analyze	use	12	0.13636364	2.53495708
+analyze	use third	12	0.13636364	4.08184391
+analyze	use third party	12	0.13636364	4.30498747
+analyze	website	12	0.13636364	2.01936083
+analyzer	book	6	0.10714286	4.08661719
+analyzer	execute	6	0.10714286	4.53734997
+analyzer	methods	6	0.10714286	3.98653373
+analyzer	projects	6	0.10714286	4.45106894
+analyzer	smoothly	6	0.10714286	4.25846745
+analyzer	smoothly execute	6	0.10714286	4.46610681
+analyzer	systems	6	0.10714286	3.33739021
+analyzer	systems projects	6	0.10714286	4.95161463
+analyzer systems	book	6	0.10714286	4.37429927
+analyzer systems	execute	6	0.10714286	4.82503204
+analyzer systems	methods	6	0.10714286	4.27421581
+analyzer systems	projects	6	0.10714286	4.73875101
+analyzer systems	smoothly	6	0.10714286	4.54614952
+analyzer systems	smoothly execute	6	0.10714286	4.75378889
+analyzer systems projects	book	6	0.10714286	4.55662082
+analyzer systems projects	execute	6	0.10714286	5.00735360
+analyzer systems projects	methods	6	0.10714286	4.45653736
+analyzer systems projects	smoothly	6	0.10714286	4.72847108
+analyzer systems projects	smoothly execute	6	0.10714286	4.93611044
+answered	questions	5	0.08170996	8.19420698
+any	cookies	12	0.13636364	1.90964439
+any	hell	5	0.08170996	5.43573255
+any	idea	5	0.08170996	5.84119766
+any	information	12	0.13636364	3.22218108
+any	necessary	12	0.13636364	2.92342693
+any	particularly	12	0.13636364	4.74258537
+any	particularly necessary	12	0.13636364	4.58843469
+any	personal	12	0.13636364	3.07532789
+any	personal information	12	0.13636364	4.92490693
+any	store	12	0.13636364	4.15612233
+any	website	13	0.15422078	2.29233676
+any cookies	necessary	12	0.13636364	4.15980546
+any cookies	particularly	12	0.13636364	5.97896390
+any cookies	particularly necessary	12	0.13636364	5.82481322
+any idea	hell	5	0.08170996	8.28287262
+any personal	cookies	12	0.13636364	2.85834085
+any personal	information	12	0.13636364	4.17087754
+any personal	store	12	0.13636364	5.10481879
+any personal	website	12	0.13636364	3.11797312
+any personal information	cookies	12	0.13636364	3.14602292
+any personal information	store	12	0.13636364	5.39250086
+any personal information	website	12	0.13636364	3.40565520
+application	process	5	0.08820346	4.35815410
+application	system	5	0.06331169	4.86815101
+applications	industrial	6	0.07467532	2.77737333
+applications	many	5	0.08820346	6.39179204
+applications	more	5	0.06926407	3.04876270
+applications	process	5	0.06926407	3.00834313
+applications	systems	5	0.07575758	3.61559354
+applications	use	5	0.08170996	3.29426293
+applied	technologies	5	0.05681818	5.23122749
+appropriate	arthur	6	0.10714286	3.91754086
+appropriate	automation	6	0.10714286	0.67763520
+appropriate	automation problems	6	0.10714286	3.65517660
+appropriate	complex	6	0.10714286	3.49042628
+appropriate	complex automation	6	0.10714286	3.65517660
+appropriate	complex automation problems	6	0.10714286	3.73521931
+appropriate	most	6	0.10714286	3.01549249
+appropriate	platform	6	0.10714286	3.07024300
+appropriate	problems	6	0.10714286	3.37070480
+appropriate	russell	6	0.10714286	3.51207575
+appropriate	russell selects	6	0.10714286	3.44753723
+appropriate	selects	6	0.10714286	3.38691261
+appropriate	solves	6	0.10714286	3.38691261
+appropriate	solves complex	6	0.10714286	3.58106863
+appropriate	solves complex automation	6	0.10714286	3.73521931
+appropriate	technologies	6	0.10714286	2.34085574
+appropriate	technologies solves	6	0.10714286	3.44753723
+appropriate	technologies solves complex	6	0.10714286	3.65517660
+appropriate platform	arthur	6	0.10714286	3.91754086
+appropriate platform	automation	6	0.10714286	0.67763520
+appropriate platform	automation problems	6	0.10714286	3.65517660
+appropriate platform	complex	6	0.10714286	3.49042628
+appropriate platform	complex automation	6	0.10714286	3.65517660
+appropriate platform	complex automation problems	6	0.10714286	3.73521931
+appropriate platform	most	6	0.10714286	3.01549249
+appropriate platform	problems	6	0.10714286	3.37070480
+appropriate platform	provid	6	0.10714286	3.51207575
+appropriate platform	russell	6	0.10714286	3.51207575
+appropriate platform	russell selects	6	0.10714286	3.44753723
+appropriate platform	selects	6	0.10714286	3.38691261
+appropriate platform	solves	6	0.10714286	3.38691261
+appropriate platform	solves complex	6	0.10714286	3.58106863
+appropriate platform	solves complex automation	6	0.10714286	3.73521931
+appropriate platform	technologies	6	0.10714286	2.34085574
+appropriate platform	technologies solves	6	0.10714286	3.44753723
+appropriate platform	technologies solves complex	6	0.10714286	3.65517660
+archive	intech	6	0.10714286	5.96061476
+archive	intech plus	6	0.10714286	6.62559106
+archive	newsletter	6	0.10714286	6.11476544
+archive	plus	6	0.10714286	6.33790899
+archived	articles	6	0.10714286	5.44732464
+archives	newsletter	6	0.10714286	7.50105980
+around	automation	5	0.07575758	2.71968921
+around	world	5	0.10119048	7.46148701
+arthur	inc	6	0.10714286	3.66913001
+arthur	most	6	0.10714286	3.60327915
+arthur	most appropriate	6	0.10714286	3.97469928
+arthur	most appropriate platform	6	0.10714286	3.97469928
+arthur	platform	6	0.10714286	3.65802967
+arthur	russell	6	0.10714286	4.09986242
+arthur	russell selects	6	0.10714286	4.03532390
+arthur	selects	6	0.10714286	3.97469928
+articles	automation	17	0.34415584	1.07176542
+articles	automation experts	9	0.21428571	3.65556517
+articles	automation news	6	0.10714286	4.75417746
+articles	email	7	0.16666667	2.99263177
+articles	every	8	0.19047619	3.80766619
+articles	every week	7	0.16666667	4.06103028
+articles	expert	5	0.10660173	5.44732464
+articles	experts	9	0.21428571	3.30369976
+articles	featured	6	0.10714286	4.29464513
+articles	get	13	0.30952381	3.54532150
+articles	inbox	13	0.30952381	2.48483101
+articles	inbox subscribe	9	0.21428571	3.65556517
+articles	latest	9	0.17857143	3.01984382
+articles	latest automation	6	0.10714286	3.25010007
+articles	latest automation news	6	0.10714286	5.44732464
+articles	newest	7	0.16666667	3.36788310
+articles	news	9	0.16666667	2.47891018
+articles	related	10	0.22619048	5.13892564
+articles	rpa	5	0.11904762	2.52563041
+articles	subscribe	9	0.21428571	3.35752031
+articles	today	7	0.16666667	3.27050894
+articles	week	7	0.16666667	1.97713439
+articles every	email	7	0.16666667	4.82767773
+articles every	newest	7	0.16666667	5.20292906
+articles every	today	7	0.16666667	5.10555489
+articles every	week	7	0.16666667	3.81218035
+articles every week	email	7	0.16666667	5.11535980
+articles every week	newest	7	0.16666667	5.49061113
+articles every week	today	7	0.16666667	5.39323697
+artificial	intelligence	18	0.34902597	7.53287367
+ask	questions	5	0.08170996	8.19420698
+asset	management	12	0.20129870	6.11880585
+asset	plant	6	0.10714286	6.27407557
+asset management	plant	6	0.10714286	7.33144490
+augmented	reality	6	0.08766234	9.31116841
+automate	business	5	0.11904762	5.32792210
+automate	processes	9	0.21428571	6.70988956
+automate	provide	5	0.10119048	6.53298986
+automatic	identification	8	0.14285714	8.82281564
+automation	automation com	10	0.17857143	1.91934833
+automation	automation com news	7	0.12500000	2.18171259
+automation	based	7	0.12391775	2.63697820
+automation	beckhoff	6	0.10064935	3.56800696
+automation	best	17	0.34307359	0.71549686
+automation	best practices	6	0.09361472	3.56800696
+automation	blog	13	0.30952381	1.01496250
+automation	blog posts	11	0.26190476	1.16188118
+automation	blog posts straight	11	0.26190476	1.26542186
+automation	browse	6	0.10714286	1.77624749
+automation	build	5	0.11904762	2.92615307
+automation	building	10	0.19047619	3.56800696
+automation	business	6	0.12445887	1.22997079
+automation	capabilities	7	0.14177489	2.33952774
+automation	chosen	5	0.06926407	3.56800696
+automation	com	14	0.25000000	1.87513549
+automation	com news	7	0.12500000	2.18171259
+automation	com news resources	7	0.12500000	2.46939467
+automation	company	5	0.11309524	1.04208694
+automation	complex	6	0.10714286	0.83830728
+automation	content	8	0.14285714	0.29214950
+automation	content sent	6	0.10714286	1.62209681
+automation	control	16	0.25270563	0.29714429
+automation	control instrumentation	5	0.06331169	2.87485978
+automation	control system	5	0.06331169	2.21428877
+automation	controls	6	0.07467532	2.95399710
+automation	cost	5	0.08225108	3.56800696
+automation	data	5	0.09415584	0.00000000
+automation	design	5	0.07575758	0.00000000
+automation	development	6	0.10551948	3.56800696
+automation	digital	6	0.11850649	1.61884054
+automation	each	12	0.28571429	0.50578494
+automation	each week	11	0.26190476	0.92894963
+automation	early	7	0.13095238	0.86603580
+automation	early pioneer	6	0.10714286	0.73479361
+automation	effectively	5	0.10714286	3.56800696
+automation	electrical	5	0.08279221	1.70377484
+automation	embedded	7	0.11850649	0.00000000
+automation	enable	7	0.12987013	2.94608728
+automation	end	6	0.14285714	2.08605812
+automation	engineering	9	0.12175325	0.36201376
+automation	engineers	5	0.06331169	1.05986800
+automation	enterprise	6	0.13690476	2.08031248
+automation	even	5	0.11904762	2.92854828
+automation	every	6	0.12445887	1.50279663
+automation	experts	10	0.22564935	1.47605408
+automation	factory	7	0.11850649	3.03818483
+automation	features	5	0.07575758	0.08085034
+automation	form	6	0.10714286	1.00305760
+automation	get	15	0.30790043	1.66074525
+automation	get articles	9	0.21428571	1.77624749
+automation	help	6	0.09361472	0.25308554
+automation	helps	6	0.11201299	2.89683868
+automation	human	5	0.10119048	2.53953411
+automation	iiot	12	0.19480519	1.37635342
+automation	impact	6	0.13041126	3.56800696
+automation	inbox	17	0.36904762	0.78140399
+automation	inbox subscribe	9	0.21428571	1.77624749
+automation	inc	5	0.06980519	0.00076972
+automation	increase	6	0.10551948	3.56800696
+automation	industrial	18	0.27597403	0.00000000
+automation	industrial automation	8	0.14285714	0.79541823
+automation	industrial internet	7	0.11850649	0.78604450
+automation	industry	12	0.20725108	1.44201573
+automation	information	8	0.12987013	0.20705303
+automation	instrumentation	7	0.09253247	0.58020075
+automation	integration	10	0.14502165	1.50502476
+automation	into	5	0.10660173	1.47470256
+automation	latest	7	0.13095238	0.83037121
+automation	latest information	6	0.10714286	2.18171259
+automation	leading	6	0.10714286	0.97811865
+automation	leading industrial	6	0.10714286	1.26542186
+automation	learn	5	0.08170996	0.06270813
+automation	learning	5	0.09415584	1.83645314
+automation	machine	8	0.12878788	0.82310903
+automation	make	8	0.17857143	2.21170331
+automation	manufacturing	7	0.10551948	0.76355937
+automation	many	7	0.14231602	2.78231872
+automation	more	18	0.34902597	0.57810560
+automation	most	10	0.19642857	0.96950929
+automation	most appropriate	6	0.10714286	0.73479361
+automation	most appropriate platform	6	0.10714286	0.73479361
+automation	need	5	0.08820346	1.97714543
+automation	new	9	0.14015152	1.27512126
+automation	news	8	0.14880952	0.48626381
+automation	news articles	6	0.10714286	2.46939467
+automation	news resources	7	0.12500000	1.95856904
+automation	next	5	0.09415584	2.49658081
+automation	now	6	0.14285714	2.79656685
+automation	offers	7	0.14880952	3.10027864
+automation	one	6	0.11850649	1.97328872
+automation	only	6	0.11850649	0.34112672
+automation	operational	5	0.06980519	2.35939377
+automation	organization	5	0.11309524	3.56800696
+automation	organizations	7	0.15422078	2.88367041
+automation	other	10	0.19480519	0.42637221
+automation	out	5	0.08820346	0.10457432
+automation	over	6	0.10660173	1.86742072
+automation	part	6	0.11796537	1.54883173
+automation	people	5	0.10064935	2.47118839
+automation	pioneer	6	0.10714286	0.67763520
+automation	platform	13	0.27380952	1.35639364
+automation	posts	11	0.26190476	0.96195592
+automation	posts straight	11	0.26190476	1.17011168
+automation	power	7	0.11796537	1.35912783
+automation	practices	6	0.09361472	2.62547399
+automation	privacy	5	0.08928571	0.00000000
+automation	problems	8	0.14285714	1.00626787
+automation	process	24	0.47997835	0.85628069
+automation	processes	8	0.17803030	2.38213003
+automation	product	10	0.16504329	3.06772856
+automation	product suppliers	6	0.10714286	3.56800696
+automation	products	7	0.09902597	1.60737357
+automation	professional	6	0.11904762	3.56800696
+automation	professionals	6	0.11309524	2.63181978
+automation	program	6	0.13690476	2.19564317
+automation	project	7	0.13041126	0.76502386
+automation	projects	5	0.06331169	0.46192663
+automation	provid	6	0.10714286	0.85995675
+automation	provider	6	0.10714286	0.83436121
+automation	provides	5	0.09469697	0.73681246
+automation	receive	6	0.10714286	1.26542186
+automation	related	5	0.08170996	2.24140636
+automation	resources	12	0.20725108	1.77277224
+automation	robotic	17	0.35551948	2.01138557
+automation	robotic process	14	0.31493506	2.64828569
+automation	robotics	7	0.09902597	3.07371063
+automation	rockwell	5	0.06980519	3.56800696
+automation	rpa	14	0.32088745	1.63787958
+automation	scale	5	0.10714286	3.56800696
+automation	see	8	0.17207792	2.87015388
+automation	send	13	0.30357143	0.75931323
+automation	sent	6	0.10714286	1.26542186
+automation	seqent	6	0.10714286	1.08310031
+automation	share	5	0.10119048	3.56800696
+automation	smart	5	0.06980519	2.30752194
+automation	software	15	0.25324675	1.34269064
+automation	software provider	6	0.10714286	1.08310031
+automation	solutions	10	0.16450216	1.16504083
+automation	solves	6	0.10714286	0.73479361
+automation	solves complex	6	0.10714286	0.92894963
+automation	some	8	0.13474026	1.11161548
+automation	special	7	0.11850649	2.61671938
+automation	special topics	6	0.10714286	3.56800696
+automation	straight	11	0.26190476	1.14562066
+automation	subscribe	11	0.25000000	1.63235331
+automation	subscribing	11	0.26190476	1.17011168
+automation	subscribing each	11	0.26190476	1.08310031
+automation	subscribing each week	11	0.26190476	1.00305760
+automation	suppliers	6	0.10714286	2.10166989
+automation	system	13	0.19264069	0.78493962
+automation	system integration	6	0.06818182	1.77624749
+automation	systems	9	0.14015152	0.14290203
+automation	take	5	0.09469697	1.50005979
+automation	talent	5	0.09415584	3.56800696
+automation	technologies	15	0.26028139	0.57633698
+automation	technologies solves	6	0.10714286	0.79541823
+automation	technologies solves complex	6	0.10714286	1.00305760
+automation	technology	9	0.15259740	1.78455614
+automation	through	9	0.17694805	1.25447285
+automation	time	6	0.12500000	1.18557898
+automation	tools	5	0.09415584	1.83239222
+automation	topic	6	0.10714286	1.93757877
+automation	topics	9	0.14123377	1.05570133
+automation	transformation	6	0.13095238	2.06668818
+automation	trends	6	0.09415584	2.46748079
+automation	uipath	15	0.35714286	1.11127118
+automation	use	13	0.24242424	0.29389917
+automation	used	7	0.12337662	0.29384582
+automation	using	11	0.19480519	1.76840793
+automation	value	7	0.16071429	2.58088442
+automation	vision	6	0.13041126	3.56800696
+automation	week	11	0.26190476	0.54980183
+automation	well	5	0.11309524	3.56800696
+automation	within	6	0.13041126	2.73383578
+automation	work	7	0.15422078	2.66513924
+automation blog	best	11	0.26190476	2.60929905
+automation blog	each	11	0.26190476	2.58253980
+automation blog	each week	11	0.26190476	3.09271586
+automation blog	inbox	11	0.26190476	2.60222547
+automation blog	posts	11	0.26190476	3.12572215
+automation blog	posts straight	11	0.26190476	3.33387792
+automation blog	send	11	0.26190476	2.77544346
+automation blog	straight	11	0.26190476	3.30938690
+automation blog	subscribing	11	0.26190476	3.33387792
+automation blog	subscribing each	11	0.26190476	3.24686654
+automation blog	subscribing each week	11	0.26190476	3.16682383
+automation blog	week	11	0.26190476	2.71356806
+automation blog posts	best	11	0.26190476	2.79162060
+automation blog posts	each	11	0.26190476	2.76486135
+automation blog posts	each week	11	0.26190476	3.27503742
+automation blog posts	inbox	11	0.26190476	2.78454703
+automation blog posts	send	11	0.26190476	2.95776502
+automation blog posts	straight	11	0.26190476	3.49170845
+automation blog posts	subscribing	11	0.26190476	3.51619947
+automation blog posts	subscribing each	11	0.26190476	3.42918809
+automation blog posts	subscribing each week	11	0.26190476	3.34914539
+automation blog posts	week	11	0.26190476	2.89588962
+automation com	industrial	8	0.14285714	2.72119810
+automation com	industrial automation	8	0.14285714	4.17842474
+automation com	news	7	0.12500000	3.69491693
+automation com	news resources	7	0.12500000	5.34157555
+automation com	privacy	5	0.08928571	3.34666912
+automation com	resources	7	0.12500000	4.65016147
+automation com news	industrial	7	0.12500000	3.20670592
+automation com news	industrial automation	7	0.12500000	4.66393256
+automation com news	resources	7	0.12500000	5.26920068
+automation content	form	6	0.10714286	4.93611044
+automation content	inbox	6	0.10714286	3.47769421
+automation content	latest	6	0.10714286	4.56275336
+automation content	receive	6	0.10714286	5.19847471
+automation content	sent	6	0.10714286	5.19847471
+automation content sent	enewsletters	6	0.10714286	5.19847471
+automation content sent	form	6	0.10714286	4.93611044
+automation content sent	inbox	6	0.10714286	3.47769421
+automation content sent	latest	6	0.10714286	4.56275336
+automation content sent	receive	6	0.10714286	5.19847471
+automation experts	get	9	0.21428571	4.35586314
+automation experts	get articles	9	0.21428571	4.83383159
+automation experts	inbox	9	0.21428571	3.29537265
+automation experts	inbox subscribe	9	0.21428571	4.83383159
+automation experts	subscribe	9	0.21428571	4.53578674
+automation news	latest	6	0.10714286	5.47904409
+automation news articles	latest	6	0.10714286	6.17219127
+automation problems	complex	6	0.10714286	3.81584868
+automation problems	most	6	0.10714286	3.34091489
+automation problems	most appropriate	6	0.10714286	3.71233501
+automation problems	most appropriate platform	6	0.10714286	3.71233501
+automation problems	platform	6	0.10714286	3.39566540
+automation problems	provid	6	0.10714286	3.83749816
+automation problems	solves	6	0.10714286	3.71233501
+automation problems	solves complex	6	0.10714286	3.90649103
+automation problems	technologies	6	0.10714286	2.66627814
+automation problems	technologies solves	6	0.10714286	3.77295963
+automation problems	technologies solves complex	6	0.10714286	3.98059900
+automation product	suppliers	6	0.10714286	7.64416064
+automation rpa	process	10	0.22564935	3.80058121
+automation rpa	robotic	10	0.22564935	5.25584705
+automation rpa	robotic process	10	0.22564935	6.01396074
+automation software	early	6	0.10714286	3.90527077
+automation software	early pioneer	6	0.10714286	3.97469928
+automation software	industrial	6	0.10714286	2.29041519
+automation software	industrial internet	6	0.10714286	3.92514546
+automation software	internet	6	0.10714286	3.93623300
+automation software	leading	6	0.10714286	4.21802431
+automation software	leading industrial	6	0.10714286	4.50532753
+automation software	pioneer	6	0.10714286	3.91754086
+automation software	provider	6	0.10714286	4.07426687
+automation software	seqent	6	0.10714286	4.32300597
+automation software provider	early	6	0.10714286	4.01063129
+automation software provider	early pioneer	6	0.10714286	4.08005979
+automation software provider	industrial	6	0.10714286	2.39577570
+automation software provider	industrial internet	6	0.10714286	4.03050598
+automation software provider	internet	6	0.10714286	4.04159351
+automation software provider	leading	6	0.10714286	4.32338483
+automation software provider	leading industrial	6	0.10714286	4.61068804
+automation software provider	pioneer	6	0.10714286	4.02290138
+automation software provider	seqent	6	0.10714286	4.42836649
+automation topic	browse	6	0.10714286	5.93244388
+automation topic	information	6	0.10714286	4.17087754
+automation topic	latest	6	0.10714286	4.78589691
+automation topic	latest information	6	0.10714286	6.33790899
+available	uipath	5	0.11904762	5.44978914
+avoid	book	6	0.10714286	3.12153630
+avoid	breakdowns	6	0.10714286	3.76339018
+avoid	breakdowns follow	6	0.10714286	3.58106863
+avoid	defines	6	0.10714286	3.42691795
+avoid	defines each	6	0.10714286	3.42691795
+avoid	defines each phase	6	0.10714286	3.42691795
+avoid	each	6	0.10714286	2.02292401
+avoid	each phase	6	0.10714286	2.77013841
+avoid	follow	6	0.10714286	3.42691795
+avoid	ideal	6	0.10714286	3.42691795
+avoid	ideal reference	6	0.10714286	3.66808000
+avoid	ideal reference defines	6	0.10714286	3.66808000
+avoid	methods	6	0.10714286	3.02145284
+avoid	minimize	6	0.10714286	3.98653373
+avoid	minimize risk	6	0.10714286	4.12006513
+avoid	reference	6	0.10714286	3.58106863
+avoid	reference defines	6	0.10714286	3.58106863
+avoid	reference defines each	6	0.10714286	3.58106863
+avoid	reinventing	6	0.10714286	3.42691795
+avoid	risk	6	0.10714286	3.98653373
+avoid	wheel	6	0.10714286	3.35792507
+avoid breakdowns	book	6	0.10714286	3.96883416
+avoid breakdowns	follow	6	0.10714286	4.27421581
+avoid breakdowns	methods	6	0.10714286	3.86875070
+avoid breakdowns	minimize	6	0.10714286	4.83383159
+avoid breakdowns	minimize risk	6	0.10714286	4.96736299
+avoid breakdowns	risk	6	0.10714286	4.83383159
+avoid breakdowns	smoothly	6	0.10714286	4.14068441
+avoid breakdowns	smoothly execute	6	0.10714286	4.34832378
+avoid breakdowns	smoothly execute analyzer	6	0.10714286	4.61068804
+avoid breakdowns follow	book	6	0.10714286	3.76816346
+avoid breakdowns follow	execute	6	0.10714286	4.21889624
+avoid breakdowns follow	execute analyzer	6	0.10714286	4.51537786
+avoid breakdowns follow	execute analyzer systems	6	0.10714286	4.76669229
+avoid breakdowns follow	methods	6	0.10714286	3.66808000
+avoid breakdowns follow	minimize	6	0.10714286	4.63316090
+avoid breakdowns follow	minimize risk	6	0.10714286	4.76669229
+avoid breakdowns follow	risk	6	0.10714286	4.63316090
+avoid breakdowns follow	smoothly	6	0.10714286	3.94001372
+avoid breakdowns follow	smoothly execute	6	0.10714286	4.14765308
+avoid breakdowns follow	smoothly execute analyzer	6	0.10714286	4.41001735
+avoid reinventing	defines	6	0.10714286	3.90649103
+avoid reinventing	defines each	6	0.10714286	3.90649103
+avoid reinventing	defines each phase	6	0.10714286	3.90649103
+avoid reinventing	each	6	0.10714286	2.50249709
+avoid reinventing	each phase	6	0.10714286	3.24971149
+avoid reinventing	ideal	6	0.10714286	3.90649103
+avoid reinventing	ideal reference	6	0.10714286	4.14765308
+avoid reinventing	ideal reference defines	6	0.10714286	4.14765308
+avoid reinventing	phase	6	0.10714286	3.14435097
+avoid reinventing	reference	6	0.10714286	4.06064171
+avoid reinventing	reference defines	6	0.10714286	4.06064171
+avoid reinventing	reference defines each	6	0.10714286	4.06064171
+avoid reinventing	wheel	6	0.10714286	3.83749816
+awards	choice	5	0.05681818	6.97221567
+awards	control	5	0.05681818	3.59527846
+awards	engineers	5	0.05681818	5.74215750
+awards	engineers choice	5	0.05681818	7.25989774
+background	background listen	5	0.08170996	6.10596589
+background	listen	5	0.08170996	4.22432939
+background	news	6	0.10551948	4.28988911
+background	news report	5	0.08170996	5.38152541
+background	report	5	0.08170996	4.72365295
+background listen	listen	5	0.08170996	4.28097259
+background listen	news	5	0.08170996	4.09081258
+background listen	news report	5	0.08170996	5.43816861
+background listen	report	5	0.08170996	4.78029615
+bar	failed	5	0.09415584	8.14493593
+bar	listen	6	0.10551948	4.90958125
+bar	part	5	0.08170996	5.75854548
+based	control	9	0.13365801	4.12621040
+based	industry	5	0.05681818	4.61394812
+basic	category	12	0.13636364	2.75486365
+basic	category only	12	0.13636364	2.81202206
+basic	category only includes	12	0.13636364	2.87264669
+basic	cookies	12	0.13636364	1.02053496
+basic	ensures	12	0.13636364	2.69642005
+basic	essential	12	0.13636364	2.81202206
+basic	features	12	0.13636364	2.74586545
+basic	function properly	12	0.13636364	2.70079643
+basic	functionalities	12	0.13636364	2.38713887
+basic	includes	12	0.13636364	2.81202206
+basic	includes cookies	12	0.13636364	2.87264669
+basic	only	13	0.15422078	2.68177262
+basic	only includes	12	0.13636364	2.93718521
+basic	only includes cookies	12	0.13636364	3.00617808
+basic	properly	12	0.13636364	2.70079643
+basic	security	12	0.13636364	2.70288717
+basic	security features	12	0.13636364	2.75486365
+basic	third	12	0.13636364	3.21608759
+basic	third party	12	0.13636364	3.44801083
+basic	third party cookies	12	0.13636364	3.56579387
+basic	use	12	0.13636364	1.79576348
+basic	use third	12	0.13636364	3.34265031
+basic	use third party	12	0.13636364	3.56579387
+basic	website	12	0.13636364	1.28016723
+basic	working	12	0.13636364	3.85347594
+basic functionalities	category	12	0.13636364	2.72086736
+basic functionalities	category only	12	0.13636364	2.77802577
+basic functionalities	category only includes	12	0.13636364	2.83865040
+basic functionalities	cookies	12	0.13636364	0.98653867
+basic functionalities	ensures	12	0.13636364	2.66242377
+basic functionalities	essential	12	0.13636364	2.77802577
+basic functionalities	features	12	0.13636364	2.71186917
+basic functionalities	function properly	12	0.13636364	2.66680014
+basic functionalities	includes	12	0.13636364	2.77802577
+basic functionalities	includes cookies	12	0.13636364	2.83865040
+basic functionalities	only	12	0.13636364	2.52471624
+basic functionalities	only includes	12	0.13636364	2.90318892
+basic functionalities	only includes cookies	12	0.13636364	2.97218179
+basic functionalities	party	12	0.13636364	3.27432928
+basic functionalities	party cookies	12	0.13636364	3.41401454
+basic functionalities	properly	12	0.13636364	2.66680014
+basic functionalities	security	12	0.13636364	2.66889088
+basic functionalities	security features	12	0.13636364	2.72086736
+basic functionalities	third	12	0.13636364	3.18209130
+basic functionalities	third party	12	0.13636364	3.41401454
+basic functionalities	third party cookies	12	0.13636364	3.53179758
+basic functionalities	use	12	0.13636364	1.76176719
+basic functionalities	use third	12	0.13636364	3.30865403
+basic functionalities	use third party	12	0.13636364	3.53179758
+basic functionalities	website	12	0.13636364	1.24617095
+basic functionalities	working	12	0.13636364	3.81947965
+batch	control	5	0.06980519	3.57798696
+batch	controllers	6	0.10714286	5.29948291
+batch	dcs	6	0.10714286	7.00201124
+batch controllers	dcs	6	0.10714286	7.97714248
+best	blog	11	0.26190476	2.37410716
+best	blog posts	11	0.26190476	2.68807993
+best	blog posts straight	11	0.26190476	2.79162060
+best	control	5	0.05681818	0.33097412
+best	each	11	0.26190476	1.94497231
+best	each week	11	0.26190476	2.45514837
+best	engineers	5	0.06331169	2.58606675
+best	inbox	11	0.26190476	1.96465798
+best	introduction	6	0.10714286	2.52113093
+best	new	7	0.10497835	2.51235010
+best	posts	11	0.26190476	2.48815466
+best	posts straight	11	0.26190476	2.69631042
+best	practical	6	0.10714286	2.26099235
+best	practical introduction	6	0.10714286	2.79162060
+best	practices	9	0.14664502	4.60049996
+best	principles	6	0.10714286	2.26099235
+best	principles technologies	6	0.10714286	2.32161698
+best	selling	6	0.10714286	3.01476416
+best	selling practical	6	0.10714286	3.30244623
+best	selling practical introduction	6	0.10714286	3.01476416
+best	send	11	0.26190476	2.13787597
+best	straight	11	0.26190476	2.67181940
+best	subscribing	11	0.26190476	2.69631042
+best	subscribing each	11	0.26190476	2.60929905
+best	subscribing each week	11	0.26190476	2.52925634
+best	technologies	11	0.18344156	1.75266855
+best	week	11	0.26190476	2.07600057
+best automation	blog	11	0.26190476	2.85752397
+best automation	blog posts	11	0.26190476	3.17149674
+best automation	blog posts straight	11	0.26190476	3.27503742
+best automation	each	11	0.26190476	2.42838912
+best automation	each week	11	0.26190476	2.93856518
+best automation	inbox	11	0.26190476	2.44807479
+best automation	posts	11	0.26190476	2.97157147
+best automation	posts straight	11	0.26190476	3.17972724
+best automation	send	11	0.26190476	2.62129278
+best automation	straight	11	0.26190476	3.15523622
+best automation	subscribing	11	0.26190476	3.17972724
+best automation	subscribing each	11	0.26190476	3.09271586
+best automation	subscribing each week	11	0.26190476	3.01267315
+best automation	week	11	0.26190476	2.55941738
+best automation blog	each	11	0.26190476	2.66955117
+best automation blog	each week	11	0.26190476	3.17972724
+best automation blog	inbox	11	0.26190476	2.68923685
+best automation blog	posts	11	0.26190476	3.21273353
+best automation blog	posts straight	11	0.26190476	3.42088929
+best automation blog	send	11	0.26190476	2.86245484
+best automation blog	straight	11	0.26190476	3.39639827
+best automation blog	subscribing	11	0.26190476	3.42088929
+best automation blog	subscribing each	11	0.26190476	3.33387792
+best automation blog	subscribing each week	11	0.26190476	3.25383521
+best automation blog	week	11	0.26190476	2.80057944
+best selling	introduction	6	0.10714286	4.59151280
+best selling	practical	6	0.10714286	4.33137422
+best selling	practical introduction	6	0.10714286	4.86200247
+best selling	principles	6	0.10714286	4.33137422
+best selling	principles technologies	6	0.10714286	4.39199884
+best selling	strategies	6	0.10714286	4.29979265
+best selling	technologies	6	0.10714286	3.28531735
+best selling practical	introduction	6	0.10714286	4.92798504
+best selling practical	principles	6	0.10714286	4.66784646
+best selling practical	principles technologies	6	0.10714286	4.72847108
+best selling practical	strategies	6	0.10714286	4.63626489
+best selling practical	technologies	6	0.10714286	3.62178958
+better	make	5	0.09469697	6.10553544
+better	more	5	0.10660173	3.92019783
+better	outcomes	5	0.09415584	8.09614577
+beverage	food	10	0.16558442	8.67517964
+big	data	6	0.08116883	5.08785532
+blog	community	9	0.21428571	5.49658130
+blog	each	11	0.26190476	2.34734791
+blog	each week	11	0.26190476	2.85752397
+blog	inbox	11	0.26190476	2.36703358
+blog	posts	12	0.28571429	2.97754164
+blog	posts straight	11	0.26190476	3.09868603
+blog	send	11	0.26190476	2.54025157
+blog	straight	12	0.28571429	3.16120638
+blog	subscribing each	11	0.26190476	3.01167465
+blog	subscribing each week	11	0.26190476	2.93163194
+blog	uipath	11	0.26190476	2.72969060
+blog	week	11	0.26190476	2.47837617
+blog posts	each	11	0.26190476	2.66132067
+blog posts	each week	11	0.26190476	3.17149674
+blog posts	inbox	11	0.26190476	2.68100635
+blog posts	send	11	0.26190476	2.85422434
+blog posts	straight	12	0.28571429	3.47517915
+blog posts	subscribing each	11	0.26190476	3.32564742
+blog posts	subscribing each week	11	0.26190476	3.24560471
+blog posts	week	11	0.26190476	2.79234894
+blog posts straight	each	11	0.26190476	2.76486135
+blog posts straight	each week	11	0.26190476	3.27503742
+blog posts straight	inbox	11	0.26190476	2.78454703
+blog posts straight	send	11	0.26190476	2.95776502
+blog posts straight	subscribing each	11	0.26190476	3.42918809
+blog posts straight	subscribing each week	11	0.26190476	3.34914539
+blog posts straight	week	11	0.26190476	2.89588962
+book	breakdowns	6	0.10714286	3.86347364
+book	breakdowns follow	6	0.10714286	3.68115208
+book	execute	6	0.10714286	3.67235253
+book	execute analyzer	6	0.10714286	3.96883416
+book	execute analyzer systems	6	0.10714286	4.22014859
+book	follow	6	0.10714286	3.52700140
+book	methods	6	0.10714286	3.12153630
+book	projects	6	0.10714286	3.58607150
+book	smoothly	6	0.10714286	3.39347001
+book	smoothly execute	6	0.10714286	3.60110938
+book	smoothly execute analyzer	6	0.10714286	3.86347364
+book	systems	6	0.10714286	2.47239277
+book	systems projects	6	0.10714286	4.08661719
+books	isa	6	0.10714286	6.22942835
+box	out	5	0.09415584	5.84158190
+breakdowns	follow	6	0.10714286	4.16885529
+breakdowns	methods	6	0.10714286	3.76339018
+breakdowns	minimize	6	0.10714286	4.72847108
+breakdowns	minimize risk	6	0.10714286	4.86200247
+breakdowns	risk	6	0.10714286	4.72847108
+breakdowns	smoothly	6	0.10714286	4.03532390
+breakdowns	smoothly execute	6	0.10714286	4.24296326
+breakdowns	smoothly execute analyzer	6	0.10714286	4.50532753
+breakdowns follow	execute	6	0.10714286	4.13188486
+breakdowns follow	execute analyzer	6	0.10714286	4.42836649
+breakdowns follow	execute analyzer systems	6	0.10714286	4.67968091
+breakdowns follow	methods	6	0.10714286	3.58106863
+breakdowns follow	minimize	6	0.10714286	4.54614952
+breakdowns follow	minimize risk	6	0.10714286	4.67968091
+breakdowns follow	risk	6	0.10714286	4.54614952
+breakdowns follow	smoothly	6	0.10714286	3.85300234
+breakdowns follow	smoothly execute	6	0.10714286	4.06064171
+breakdowns follow	smoothly execute analyzer	6	0.10714286	4.32300597
+browse	information	6	0.10714286	3.76541243
+browse	latest	6	0.10714286	4.38043180
+browse	latest information	6	0.10714286	5.93244388
+browse	topic	6	0.10714286	5.68831006
+browser	categorized	12	0.13636364	4.72620093
+browser	consent	12	0.13636364	3.65692638
+browser	cookies	12	0.13636364	2.04741063
+browser	essential	12	0.13636364	3.83889774
+browser	necessary	12	0.13636364	3.06119317
+browser	only	12	0.13636364	3.58558820
+browser	stored	12	0.13636364	4.36952599
+browser	website	12	0.13636364	2.30704291
+browser	working	12	0.13636364	4.88035161
+browser only	consent	12	0.13636364	4.24471305
+browser only	cookies	12	0.13636364	2.63519730
+browser only	option	12	0.13636364	5.05345651
+browser only	stored	12	0.13636364	4.95731265
+browser only	website	12	0.13636364	2.89482957
+browsing	cookies	12	0.13636364	2.85834085
+browsing	experience	12	0.13636364	4.56484166
+browsing	some	12	0.13636364	5.03862601
+browsing experience	cookies	12	0.13636364	3.14602292
+browsing experience	some	12	0.13636364	5.32630808
+build	into	5	0.10714286	6.27504222
+buses	field	6	0.10714286	7.31873824
+buses	networks	6	0.10714286	6.22518926
+buses	networks field	6	0.10714286	8.01188543
+business	data	6	0.13041126	2.79653677
+business	mining	5	0.11904762	5.83419191
+business	models	6	0.12445887	6.62264927
+business	process	11	0.24350649	3.23232561
+business	processes	8	0.19047619	5.50434577
+business	rpa	5	0.11904762	3.70095504
+business	use	5	0.11904762	2.63737580
+calendar	search	6	0.10714286	6.73301131
+capabilities	more	6	0.10551948	3.41578891
+capabilities	new	5	0.09415584	4.91128257
+capabilities	uipath	6	0.14285714	4.22891452
+caption	comic	6	0.10714286	4.61068804
+caption	contest	6	0.10714286	4.61068804
+caption	contest february	6	0.10714286	4.71604856
+caption	february	6	0.10714286	4.42836649
+caption	mation	6	0.10714286	4.45653736
+caption	mation comic	6	0.10714286	4.92084297
+caption	otto	6	0.10714286	4.20522294
+caption	otto mation	6	0.10714286	4.57789822
+caption	otto mation comic	6	0.10714286	5.12151367
+caption contest	comic	6	0.10714286	4.86200247
+caption contest	february	6	0.10714286	4.67968091
+caption contest	mation	6	0.10714286	4.70785179
+caption contest	mation comic	6	0.10714286	5.17215740
+caption contest	otto	6	0.10714286	4.45653736
+caption contest	otto mation	6	0.10714286	4.82921265
+caption contest	otto mation comic	6	0.10714286	5.37282810
+caption contest february	comic	6	0.10714286	5.01615315
+caption contest february	mation	6	0.10714286	4.86200247
+caption contest february	mation comic	6	0.10714286	5.32630808
+caption contest february	otto	6	0.10714286	4.61068804
+caption contest february	otto mation	6	0.10714286	4.98336333
+caption contest february	otto mation comic	6	0.10714286	5.52697878
+care	ebooks	6	0.10714286	5.42161826
+care	pick	6	0.10714286	5.42161826
+care	rest	6	0.10714286	5.89162189
+care	take	6	0.10714286	5.55659370
+care	topics	6	0.10714286	4.71250080
+case	real	5	0.08225108	6.93444721
+case	studies	13	0.19967532	8.14301470
+cases	use	8	0.17857143	5.01986373
+categorized	cookies	12	0.13636364	2.29872506
+categorized	necessary	12	0.13636364	3.31250760
+categorized	out	12	0.13636364	3.89567176
+categorized	stored	12	0.13636364	4.62084041
+categorized	website	12	0.13636364	2.55835733
+categorized	website out	12	0.13636364	4.72620093
+category	cookies	12	0.13636364	1.35426345
+category	ensures	12	0.13636364	3.03014855
+category	ensures basic	12	0.13636364	3.14575056
+category	ensures basic functionalities	12	0.13636364	3.20637518
+category	essential	12	0.13636364	3.14575056
+category	function	12	0.13636364	2.48245634
+category	function properly	12	0.13636364	3.03452492
+category	functionalities	12	0.13636364	2.72086736
+category	includes	12	0.13636364	3.14575056
+category	includes cookies	12	0.13636364	3.20637518
+category	only	12	0.13636364	2.89244102
+category	only includes	12	0.13636364	3.27091370
+category	only includes cookies	12	0.13636364	3.33990657
+category	properly	12	0.13636364	3.03452492
+category	website	12	0.13636364	1.61389573
+category only	cookies	12	0.13636364	1.41142187
+category only	ensures	12	0.13636364	3.08730696
+category only	ensures basic	12	0.13636364	3.20290897
+category only	ensures basic functionalities	12	0.13636364	3.26353359
+category only	essential	12	0.13636364	3.20290897
+category only	function	12	0.13636364	2.53961475
+category only	function properly	12	0.13636364	3.09168333
+category only	functionalities	12	0.13636364	2.77802577
+category only	includes	12	0.13636364	3.20290897
+category only	includes cookies	12	0.13636364	3.26353359
+category only	properly	12	0.13636364	3.09168333
+category only	security	12	0.13636364	3.09377407
+category only	security features	12	0.13636364	3.14575056
+category only	website	12	0.13636364	1.67105414
+category only includes	cookies	12	0.13636364	1.47204649
+category only includes	ensures	12	0.13636364	3.14793158
+category only includes	ensures basic	12	0.13636364	3.26353359
+category only includes	ensures basic functionalities	12	0.13636364	3.32415821
+category only includes	essential	12	0.13636364	3.26353359
+category only includes	features	12	0.13636364	3.19737698
+category only includes	function	12	0.13636364	2.60023937
+category only includes	function properly	12	0.13636364	3.15230796
+category only includes	functionalities	12	0.13636364	2.83865040
+category only includes	properly	12	0.13636364	3.15230796
+category only includes	security	12	0.13636364	3.15439869
+category only includes	security features	12	0.13636364	3.20637518
+category only includes	website	12	0.13636364	1.73167876
+center	job	6	0.10714286	7.00365720
+center	resource	9	0.21428571	7.69680438
+center	uipath	5	0.11904762	4.14145632
+cfe	content	6	0.06818182	4.24767520
+cfe	media	11	0.12500000	5.74111420
+cfe	technology	5	0.05681818	5.49180232
+cfe media	content	6	0.06818182	4.94082238
+cfe media	technology	5	0.05681818	6.18494950
+chain	supply	8	0.11688312	9.02348634
+check	out	6	0.12500000	5.84158190
+choice	control	5	0.05681818	3.59527846
+choice	engineers	5	0.05681818	5.74215750
+choice	finalists	5	0.05681818	7.25989774
+choice awards	control	5	0.05681818	4.28842564
+choice awards	engineers	5	0.05681818	6.43530468
+click	company	7	0.07954545	4.43336936
+click	company deserve	7	0.07954545	5.00860595
+click	deserve	7	0.07954545	5.23174950
+click	getting	7	0.07954545	4.47797769
+click	here	8	0.09090909	5.23174950
+click	process	7	0.07954545	2.80205238
+click	recognition	7	0.07954545	4.53860232
+click	start	7	0.07954545	4.45855961
+click here	company	7	0.07954545	4.58460033
+click here	company deserve	7	0.07954545	5.15983692
+click here	deserve	7	0.07954545	5.38298047
+click here	getting	7	0.07954545	4.62920866
+click here	process	7	0.07954545	2.95328335
+click here	recognition	7	0.07954545	4.68983329
+click here	start	7	0.07954545	4.60979058
+close	enter	7	0.16666667	5.67293269
+close	esc	7	0.16666667	5.44978914
+close	hit	7	0.16666667	5.67293269
+close	hit enter	7	0.16666667	5.96061476
+close	search	7	0.16666667	5.12357340
+closed	loop	5	0.07629870	9.45000485
+cloud	computing	8	0.12337662	8.14686086
+cnc	dnc	6	0.10714286	5.90627417
+cnc	machine	7	0.11850649	4.86993677
+cnc	machine tools	6	0.10714286	6.59942135
+cnc	tools	6	0.10714286	6.09163063
+cnc dnc	machine	6	0.10714286	5.08298386
+cnc dnc	machine tools	6	0.10714286	6.91327314
+cnc dnc	tools	6	0.10714286	6.40548242
+collect	data	15	0.18993506	2.07307485
+collect	data via	12	0.13636364	2.43215560
+collect	data via analytics	12	0.13636364	2.43215560
+collect	embedded	12	0.13636364	2.07864221
+collect	embedded contents	12	0.13636364	2.19099354
+collect	function	12	0.13636364	2.02669049
+collect	other	12	0.13636364	2.02488836
+collect	other embedded	12	0.13636364	2.26510151
+collect	other embedded contents	12	0.13636364	2.30432223
+collect	personal	12	0.13636364	2.06418110
+collect	personal data	12	0.13636364	2.38770384
+collect	personal data via	12	0.13636364	2.52746578
+collect	specifically	12	0.13636364	2.34514422
+collect	used	12	0.13636364	2.34912037
+collect	used specifically	12	0.13636364	2.30432223
+collect	user	12	0.13636364	1.87646422
+collect	user personal	12	0.13636364	2.38770384
+collect	user personal data	12	0.13636364	2.47867561
+collect	via	12	0.13636364	2.30432223
+collect	via analytics	12	0.13636364	2.30432223
+collect	via analytics ads	12	0.13636364	2.34514422
+collect	website	12	0.13636364	1.15812988
+collect user	contents	12	0.13636364	2.21004174
+collect user	data	12	0.13636364	1.82975878
+collect user	data via	12	0.13636364	2.52019667
+collect user	data via analytics	12	0.13636364	2.52019667
+collect user	embedded	12	0.13636364	2.16668328
+collect user	embedded contents	12	0.13636364	2.27903461
+collect user	function	12	0.13636364	2.11473156
+collect user	other	12	0.13636364	2.11292943
+collect user	other embedded	12	0.13636364	2.35314258
+collect user	other embedded contents	12	0.13636364	2.39236329
+collect user	personal	12	0.13636364	2.15222217
+collect user	personal data	12	0.13636364	2.47574490
+collect user	personal data via	12	0.13636364	2.61550685
+collect user	specifically	12	0.13636364	2.43318529
+collect user	used	12	0.13636364	2.43716144
+collect user	used specifically	12	0.13636364	2.39236329
+collect user	via	12	0.13636364	2.39236329
+collect user	via analytics	12	0.13636364	2.39236329
+collect user	via analytics ads	12	0.13636364	2.43318529
+collect user	website	12	0.13636364	1.24617095
+collect user personal	contents	12	0.13636364	2.33264406
+collect user personal	data	12	0.13636364	1.95236110
+collect user personal	data via	12	0.13636364	2.64279899
+collect user personal	data via analytics	12	0.13636364	2.64279899
+collect user personal	embedded	12	0.13636364	2.28928560
+collect user personal	embedded contents	12	0.13636364	2.40163693
+collect user personal	function	12	0.13636364	2.23733388
+collect user personal	other	12	0.13636364	2.23553175
+collect user personal	other embedded	12	0.13636364	2.47574490
+collect user personal	other embedded contents	12	0.13636364	2.51496562
+collect user personal	specifically	12	0.13636364	2.55578761
+collect user personal	used	12	0.13636364	2.55976376
+collect user personal	used specifically	12	0.13636364	2.51496562
+collect user personal	via	12	0.13636364	2.51496562
+collect user personal	via analytics	12	0.13636364	2.51496562
+collect user personal	via analytics ads	12	0.13636364	2.55578761
+collect user personal	website	12	0.13636364	1.36877327
+com	control	6	0.07467532	2.08039014
+com	controleng	5	0.05681818	5.18403402
+com	industrial	8	0.14285714	2.34051302
+com	industrial automation	8	0.14285714	3.79773966
+com	manufacturing	5	0.06980519	3.35269364
+com	media	5	0.05681818	3.25978537
+com	more	5	0.07629870	2.05993661
+com	news	7	0.12500000	3.31423185
+com	news resources	7	0.12500000	4.96089047
+com	resources	7	0.12500000	4.26947640
+com	www	5	0.05681818	4.42858296
+com	www controleng	5	0.05681818	5.47171610
+com news	industrial	7	0.12500000	3.20670592
+com news	industrial automation	7	0.12500000	4.66393256
+com news	resources	7	0.12500000	5.26920068
+com news resources	industrial	7	0.12500000	3.49438799
+com news resources	industrial automation	7	0.12500000	4.95161463
+comic	contest	6	0.10714286	4.50532753
+comic	contest february	6	0.10714286	4.61068804
+comic	february	6	0.10714286	4.32300597
+comic	mation	8	0.14285714	4.63885892
+comic	otto	8	0.14285714	4.38754449
+comic	otto mation	8	0.14285714	4.76021978
+comic caption	contest	6	0.10714286	5.01615315
+comic caption	contest february	6	0.10714286	5.12151367
+comic caption	february	6	0.10714286	4.83383159
+comic caption	mation	6	0.10714286	4.86200247
+comic caption	otto	6	0.10714286	4.61068804
+comic caption	otto mation	6	0.10714286	4.98336333
+comic caption contest	february	6	0.10714286	5.23929670
+comic caption contest	mation	6	0.10714286	5.26746758
+comic caption contest	otto	6	0.10714286	5.01615315
+comic caption contest	otto mation	6	0.10714286	5.38882844
+comics	mation	6	0.10714286	5.55514965
+comics	otto	6	0.10714286	5.30383522
+comics	otto mation	6	0.10714286	5.67651051
+commercial	designed	6	0.10714286	4.13952768
+commercial	engineering	6	0.10714286	3.37877587
+commercial	engineering solutions	6	0.10714286	4.31470717
+commercial	governme	6	0.10714286	4.51537786
+commercial	implemented	6	0.10714286	4.13952768
+commercial	implemented engineering	6	0.10714286	4.31470717
+commercial	implemented engineering solutions	6	0.10714286	4.41001735
+commercial	industrial	6	0.10714286	2.19510501
+commercial	solutions	6	0.10714286	3.88087564
+commercial	successfully	6	0.10714286	4.14765308
+commercial	successfully designed	6	0.10714286	4.22769579
+commercial industrial	designed	6	0.10714286	4.23483786
+commercial industrial	engineering	6	0.10714286	3.47408605
+commercial industrial	engineering solutions	6	0.10714286	4.41001735
+commercial industrial	governme	6	0.10714286	4.61068804
+commercial industrial	implemented	6	0.10714286	4.23483786
+commercial industrial	implemented engineering	6	0.10714286	4.41001735
+commercial industrial	implemented engineering solutions	6	0.10714286	4.50532753
+commercial industrial	solutions	6	0.10714286	3.97618582
+commercial industrial	successfully	6	0.10714286	4.24296326
+commercial industrial	successfully designed	6	0.10714286	4.32300597
+company	deserve	7	0.07954545	4.45106894
+company	deserve click	7	0.07954545	4.73875101
+company	deserve click here	7	0.07954545	4.92107257
+company	editorial team	7	0.07954545	4.33328590
+company	getting	7	0.07954545	3.69729713
+company	here	7	0.07954545	4.31753754
+company	media editorial team	7	0.07954545	4.33328590
+company	name	6	0.10714286	5.43189819
+company	process	9	0.12716450	2.49052475
+company	recognition	7	0.07954545	3.75792176
+company	start	7	0.07954545	3.67787905
+company	team	8	0.09090909	4.25324319
+company	within	5	0.10064935	5.43728904
+company deserve	editorial team	7	0.07954545	4.90852249
+company deserve	getting	7	0.07954545	4.27253372
+company deserve	here	7	0.07954545	4.89277413
+company deserve	media editorial team	7	0.07954545	4.90852249
+company deserve	process	7	0.07954545	2.59660841
+company deserve	recognition	7	0.07954545	4.33315834
+company deserve	start	7	0.07954545	4.25311563
+company deserve	team	7	0.07954545	4.69494839
+company deserve click	editorial team	7	0.07954545	5.13166604
+company deserve click	getting	7	0.07954545	4.49567727
+company deserve click	here	7	0.07954545	5.11591768
+company deserve click	media editorial team	7	0.07954545	5.13166604
+company deserve click	process	7	0.07954545	2.81975196
+company deserve click	recognition	7	0.07954545	4.55630189
+company deserve click	start	7	0.07954545	4.47625919
+company deserve click	team	7	0.07954545	4.91809194
+complex	most	7	0.13095238	3.37683527
+complex	most appropriate	6	0.10714286	3.54758470
+complex	most appropriate platform	6	0.10714286	3.54758470
+complex	platform	6	0.10714286	3.23091509
+complex	problems	6	0.10714286	3.53137689
+complex	provid	6	0.10714286	3.67274784
+complex	russell selects	6	0.10714286	3.60820932
+complex	selects	6	0.10714286	3.54758470
+complex	solves	6	0.10714286	3.54758470
+complex	technologies	7	0.11850649	2.60233252
+complex	technologies solves	6	0.10714286	3.60820932
+complex automation	most	6	0.10714286	3.34091489
+complex automation	most appropriate	6	0.10714286	3.71233501
+complex automation	most appropriate platform	6	0.10714286	3.71233501
+complex automation	platform	6	0.10714286	3.39566540
+complex automation	problems	6	0.10714286	3.69612720
+complex automation	provid	6	0.10714286	3.83749816
+complex automation	russell selects	6	0.10714286	3.77295963
+complex automation	selects	6	0.10714286	3.71233501
+complex automation	solves	6	0.10714286	3.71233501
+complex automation	technologies	6	0.10714286	2.66627814
+complex automation	technologies solves	6	0.10714286	3.77295963
+complex automation problems	most	6	0.10714286	3.42095760
+complex automation problems	most appropriate	6	0.10714286	3.79237772
+complex automation problems	most appropriate platform	6	0.10714286	3.79237772
+complex automation problems	platform	6	0.10714286	3.47570811
+complex automation problems	provid	6	0.10714286	3.91754086
+complex automation problems	russell selects	6	0.10714286	3.85300234
+complex automation problems	selects	6	0.10714286	3.79237772
+complex automation problems	solves	6	0.10714286	3.79237772
+complex automation problems	technologies	6	0.10714286	2.74632085
+complex automation problems	technologies solves	6	0.10714286	3.85300234
+computers	industrial	9	0.14772727	4.59300028
+computing	edge	5	0.06980519	6.61979395
+computing	embedded	6	0.08766234	4.26047227
+conditions	terms	7	0.12500000	8.28729740
+confidence	develop	6	0.10714286	3.53454861
+confidence	measurement	6	0.10714286	3.81218035
+confidence	measurement uncertainty	6	0.10714286	3.85300234
+confidence	results	6	0.10714286	3.60319719
+confidence	uncertainty	6	0.10714286	3.68115208
+confidence	uncertainty analysis	6	0.10714286	3.91754086
+confidence	uncertainty analysis results	6	0.10714286	3.91754086
+confidence	use	6	0.10714286	2.53495708
+confidence	use measurement	6	0.10714286	3.91754086
+confidence	use measurement uncertainty	6	0.10714286	3.91754086
+consent	cookies	15	0.18993506	1.56080765
+consent	mandatory	12	0.13636364	3.02093761
+consent	necessary	12	0.13636364	2.24323304
+consent	necessary cookies	12	0.13636364	2.45295358
+consent	non necessary	12	0.13636364	2.59605442
+consent	non necessary cookies	12	0.13636364	2.59605442
+consent	only	12	0.13636364	2.76762808
+consent	opt	12	0.13636364	4.06239149
+consent	opt out	12	0.13636364	3.90824081
+consent	option	12	0.13636364	3.64770973
+consent	out	12	0.13636364	2.82639721
+consent	prior	12	0.13636364	3.36924431
+consent	procure	12	0.13636364	3.21509363
+consent	procure user	12	0.13636364	3.45625568
+consent	running	12	0.13636364	3.36924431
+consent	stored	12	0.13636364	3.55156586
+consent	user	12	0.13636364	2.20741712
+consent	website	12	0.13636364	1.48908278
+consent prior	cookies	12	0.13636364	1.84673994
+consent prior	mandatory	12	0.13636364	3.63822704
+consent prior	necessary	12	0.13636364	2.86052247
+consent prior	necessary cookies	12	0.13636364	3.07024300
+consent prior	non necessary	12	0.13636364	3.21334385
+consent prior	non necessary cookies	12	0.13636364	3.21334385
+consent prior	procure	12	0.13636364	3.83238305
+consent prior	procure user	12	0.13636364	4.07354511
+consent prior	running	12	0.13636364	3.98653373
+consent prior	user	12	0.13636364	2.82470655
+consent prior	website	12	0.13636364	2.10637221
+consider	content	7	0.07954545	3.14906291
+consider	contributing	7	0.07954545	4.52553024
+consider	editorial	7	0.07954545	5.04432403
+consider	editorial team	7	0.07954545	4.81321231
+consider	media	7	0.07954545	4.03636611
+consider	media editorial	7	0.07954545	5.06452674
+consider	media editorial team	7	0.07954545	4.81321231
+consider	mentioned	7	0.07954545	5.06452674
+consider	team	7	0.07954545	4.59963821
+consider	topics	7	0.07954545	3.92404344
+consider	topics mentioned	7	0.07954545	5.21867742
+consider contributing	content	7	0.07954545	3.14906291
+consider contributing	editorial	7	0.07954545	5.04432403
+consider contributing	editorial team	7	0.07954545	4.81321231
+consider contributing	getting	7	0.07954545	4.17722354
+consider contributing	media	7	0.07954545	4.03636611
+consider contributing	media editorial	7	0.07954545	5.06452674
+consider contributing	media editorial team	7	0.07954545	4.81321231
+consider contributing	mentioned	7	0.07954545	5.06452674
+consider contributing	team	7	0.07954545	4.59963821
+consider contributing	topics	7	0.07954545	3.92404344
+consider contributing	topics mentioned	7	0.07954545	5.21867742
+content	contributing	7	0.07954545	3.06205154
+content	cookies	12	0.13636364	0.92225774
+content	expertise	7	0.07954545	3.87937973
+content	form	6	0.10714286	2.98200883
+content	inbox	6	0.10714286	1.52359259
+content	include	12	0.13636364	3.13722846
+content	include personalization	12	0.13636364	3.14906291
+content	latest	6	0.10714286	2.60865174
+content	latest automation	6	0.10714286	3.34973361
+content	media	8	0.09090909	2.70641880
+content	media editorial	7	0.07954545	3.60104804
+content	media editorial team	7	0.07954545	3.34973361
+content	mentioned	7	0.07954545	3.60104804
+content	personalization	12	0.13636364	3.14906291
+content	privacy	12	0.13636364	2.36609745
+content	privacy policy	12	0.13636364	2.78484076
+content	receive	6	0.10714286	3.24437309
+content	review	12	0.13636364	2.77436946
+content	sent	6	0.10714286	3.24437309
+content	submit	8	0.14285714	4.36830319
+content	topics	7	0.07954545	2.46056474
+content	topics mentioned	7	0.07954545	3.75519872
+content	traffic	12	0.13636364	2.77436946
+content	traffic analytics	12	0.13636364	2.83890798
+content	traffic analytics review	12	0.13636364	2.90790086
+content	use	12	0.13636364	1.69748626
+content sent	enewsletters	6	0.10714286	4.86200247
+content sent	form	6	0.10714286	4.59963821
+content sent	inbox	6	0.10714286	3.14122197
+content sent	latest	6	0.10714286	4.22628112
+content sent	latest automation	6	0.10714286	4.96736299
+content sent	receive	6	0.10714286	4.86200247
+contents	cookies	12	0.13636364	0.84343783
+contents	data	12	0.13636364	1.68665794
+contents	data via	12	0.13636364	2.37709582
+contents	data via analytics	12	0.13636364	2.37709582
+contents	embedded	12	0.13636364	2.02358244
+contents	necessary	12	0.13636364	1.85722036
+contents	necessary cookies	12	0.13636364	2.06694089
+contents	non	12	0.13636364	2.19670012
+contents	non necessary	12	0.13636364	2.21004174
+contents	non necessary cookies	12	0.13636364	2.21004174
+contents	other	12	0.13636364	1.96982859
+contents	other embedded	12	0.13636364	2.21004174
+contents	personal	12	0.13636364	2.00912132
+contents	personal data	12	0.13636364	2.33264406
+contents	personal data via	12	0.13636364	2.47240600
+contents	termed	12	0.13636364	2.13593377
+contents	user	12	0.13636364	1.82140444
+contents	user personal	12	0.13636364	2.33264406
+contents	user personal data	12	0.13636364	2.42361584
+contents	via	12	0.13636364	2.24926245
+contents	via analytics	12	0.13636364	2.24926245
+contents	via analytics ads	12	0.13636364	2.29008444
+contest	february	6	0.10714286	4.32300597
+contest	mation	6	0.10714286	4.35117685
+contest	mation comic	6	0.10714286	4.81548246
+contest	mation comic caption	6	0.10714286	5.42161826
+contest	otto	6	0.10714286	4.09986242
+contest	otto mation	6	0.10714286	4.47253770
+contest	otto mation comic	6	0.10714286	5.01615315
+contest february	mation	6	0.10714286	4.45653736
+contest february	mation comic	6	0.10714286	4.92084297
+contest february	mation comic caption	6	0.10714286	5.52697878
+contest february	otto	6	0.10714286	4.20522294
+contest february	otto mation	6	0.10714286	4.57789822
+contest february	otto mation comic	6	0.10714286	5.12151367
+contributing	editorial	7	0.07954545	4.95731265
+contributing	editorial team	7	0.07954545	4.72620093
+contributing	getting	7	0.07954545	4.09021216
+contributing	media	7	0.07954545	3.94935473
+contributing	media editorial	7	0.07954545	4.97751536
+contributing	media editorial team	7	0.07954545	4.72620093
+contributing	mentioned	7	0.07954545	4.97751536
+contributing	team	7	0.07954545	4.51262683
+contributing	topics	7	0.07954545	3.83703206
+contributing	topics mentioned	7	0.07954545	5.13166604
+contro	industrial	6	0.10714286	2.10809363
+contro	industrial process	6	0.10714286	3.44753723
+contro	instruments	6	0.10714286	3.41340423
+contro	interface	6	0.10714286	3.44249944
+contro	interface instruments	6	0.10714286	3.58106863
+contro	manufactures	6	0.10714286	3.44753723
+contro	manufactures signal	6	0.10714286	3.58106863
+contro	manufactures signal interface	6	0.10714286	3.68115208
+contro	process	6	0.10714286	2.41428685
+contro	signal	6	0.10714286	3.52973926
+contro	signal interface	6	0.10714286	3.62985879
+contro	signal interface instruments	6	0.10714286	3.68115208
+control	control engineering	5	0.05681818	2.58367755
+control	control instrumentation	5	0.06331169	4.28842564
+control	control system	5	0.05681818	3.51964104
+control	controleng	5	0.05681818	3.59527846
+control	controleng com	5	0.05681818	3.88296053
+control	controllers	5	0.05681818	1.51138256
+control	distributed	5	0.06980519	4.98157282
+control	drives	5	0.06331169	3.52714065
+control	electrical	9	0.15422078	3.73939196
+control	engineering	22	0.26948052	2.57007929
+control	engineers	9	0.10876623	3.01456484
+control	engineers choice	5	0.05681818	3.88296053
+control	engineers choice awards	5	0.05681818	4.98157282
+control	factory	5	0.08279221	4.09311689
+control	findings	5	0.05681818	3.75779739
+control	future	5	0.06331169	3.70111392
+control	hardware	5	0.05681818	4.14247172
+control	help	5	0.06980519	1.37317221
+control	industrial	15	0.23538961	1.25115439
+control	industrial process	6	0.10714286	1.80351899
+control	instrumentation	7	0.09902597	2.06158921
+control	integration	10	0.12012987	2.73028102
+control	integrator	6	0.06818182	2.14138108
+control	level	5	0.06926407	4.12317606
+control	machine	5	0.05681818	1.41836457
+control	manufacturing	5	0.06331169	1.66629960
+control	motion	11	0.16396104	4.21219827
+control	new	6	0.08062771	2.13580537
+control	offers	5	0.08874459	3.99693983
+control	other	5	0.06331169	0.71600798
+control	over	5	0.08874459	3.09764928
+control	panels	9	0.14123377	4.05840921
+control	part	5	0.06926407	2.42993279
+control	plant	7	0.07954545	2.90468556
+control	plant engineering	7	0.07954545	3.63164610
+control	plcs	5	0.05681818	2.90213128
+control	principles	6	0.10714286	2.14835947
+control	principles technologies	6	0.10714286	2.20898410
+control	process	16	0.25270563	1.62833083
+control	products	7	0.09253247	2.95311683
+control	projects	5	0.05681818	1.76727890
+control	report	7	0.09253247	2.11420569
+control	respondents	6	0.07467532	3.65307646
+control	robot	5	0.08874459	4.98157282
+control	security	7	0.11093074	1.83280547
+control	sensors	5	0.05681818	3.44317068
+control	software	7	0.08603896	1.67669241
+control	strategies	10	0.16558442	2.55209597
+control	study	8	0.09090909	3.88296053
+control	system	16	0.20779221	2.27421730
+control	system integration	7	0.07954545	3.34396403
+control	system integrator	6	0.06818182	2.50263634
+control	systems	17	0.23214286	2.06109675
+control	technologies	9	0.14123377	1.37855598
+control	test	5	0.06980519	4.28842564
+control	trends	6	0.08766234	3.80958769
+control	www	5	0.05681818	2.83982739
+control	www controleng	5	0.05681818	3.88296053
+control	www controleng com	5	0.05681818	4.28842564
+control	year	5	0.06331169	2.36723863
+control engineering	engineering	8	0.09090909	3.84877950
+control engineering	engineers	5	0.05681818	4.73055659
+control engineering	integration	6	0.06818182	4.52922185
+control engineering	plant	7	0.07954545	5.27002186
+control engineering	plant engineering	7	0.07954545	5.99698240
+control engineering	study	8	0.09090909	6.24829683
+control engineering	system	9	0.10227273	3.93065807
+control panels	electrical	6	0.10714286	7.50409471
+control system	integration	5	0.05681818	5.28286379
+control system	system	6	0.06818182	4.46115646
+control systems	industrial	5	0.06331169	3.89985310
+control systems	process	5	0.06331169	4.20604632
+controleng	media	5	0.05681818	5.04796702
+controleng	www	5	0.05681818	6.21676461
+controleng com	media	5	0.05681818	5.33564909
+controleng com	www	5	0.05681818	6.50444668
+controllers	dcs	7	0.11850649	5.24206360
+controllers	dcs batch	6	0.10714286	6.27461414
+controllers	design	6	0.10714286	2.98064958
+controllers	implement	6	0.10714286	4.19517260
+controllers	implement programmable	6	0.10714286	4.32870399
+controllers	industrial	6	0.08116883	1.47948497
+controllers	installation	6	0.10714286	3.97202905
+controllers	installation maintenance	6	0.10714286	4.07738956
+controllers	learn	7	0.11850649	3.14110721
+controllers	logic	6	0.06818182	4.97533116
+controllers	maintenance	6	0.10714286	4.07738956
+controllers	plcs	5	0.05681818	4.19517260
+controllers	programmable	19	0.29383117	4.74927873
+controllers	programmable logic	6	0.06818182	5.29378489
+controllers	programming	6	0.10714286	3.87671887
+controllers plcs	logic	5	0.05681818	7.16458756
+controllers plcs	programmable	5	0.05681818	5.47770773
+controllers plcs	programmable logic	5	0.05681818	7.48304130
+controls	software	5	0.06331169	5.24589053
+cookies	embedded	12	0.13636364	0.80007937
+cookies	embedded contents	12	0.13636364	0.91243070
+cookies	ensures	12	0.13636364	1.29581986
+cookies	ensures basic	12	0.13636364	1.41142187
+cookies	ensures basic functionalities	12	0.13636364	1.47204649
+cookies	essential	12	0.13636364	1.41142187
+cookies	experience	12	0.13636364	1.32643557
+cookies	experience while	12	0.13636364	1.75972856
+cookies	features	12	0.13636364	1.34526526
+cookies	function	12	0.13636364	0.74812765
+cookies	function properly	12	0.13636364	1.30019623
+cookies	functionalities	12	0.13636364	0.98653867
+cookies	help	12	0.13636364	1.30585129
+cookies	improve	12	0.13636364	1.66966299
+cookies	include	12	0.13636364	1.83490548
+cookies	include personalization	12	0.13636364	1.84673994
+cookies	includes	12	0.13636364	1.41142187
+cookies	information	15	0.18993506	1.26382859
+cookies	mandatory	12	0.13636364	1.41142187
+cookies	navigate	12	0.13636364	1.67968585
+cookies	navigate through	12	0.13636364	1.75972856
+cookies	necessary	12	0.13636364	0.63371730
+cookies	non	12	0.13636364	0.97319706
+cookies	non necessary	12	0.13636364	0.98653867
+cookies	only	12	0.13636364	1.15811234
+cookies	only includes	12	0.13636364	1.53658501
+cookies	opt	12	0.13636364	2.45287574
+cookies	opt out	12	0.13636364	2.29872506
+cookies	opting	12	0.13636364	2.29872506
+cookies	opting out	12	0.13636364	2.29872506
+cookies	option	12	0.13636364	2.03819398
+cookies	other	12	0.13636364	0.74632552
+cookies	other embedded	12	0.13636364	0.98653867
+cookies	other embedded contents	12	0.13636364	1.02575939
+cookies	out	12	0.13636364	1.21688146
+cookies	particularly	12	0.13636364	2.45287574
+cookies	particularly necessary	12	0.13636364	2.29872506
+cookies	party	12	0.13636364	1.90772538
+cookies	personal	12	0.13636364	0.78561826
+cookies	personal information	12	0.13636364	2.63519730
+cookies	personalization	12	0.13636364	1.84673994
+cookies	policy	20	0.30898268	2.00474562
+cookies	prior	12	0.13636364	1.75972856
+cookies	privacy	16	0.21374459	1.51323116
+cookies	procure	12	0.13636364	1.60557788
+cookies	procure user	12	0.13636364	1.84673994
+cookies	procure user consent	12	0.13636364	1.94205012
+cookies	properly	12	0.13636364	1.30019623
+cookies	running	12	0.13636364	1.75972856
+cookies	security	12	0.13636364	1.30228697
+cookies	security features	12	0.13636364	1.35426345
+cookies	some	12	0.13636364	1.80021992
+cookies	store	15	0.18993506	2.19776984
+cookies	store any	12	0.13636364	2.29872506
+cookies	store any personal	12	0.13636364	2.63519730
+cookies	stored	12	0.13636364	1.94205012
+cookies	termed	12	0.13636364	0.91243070
+cookies	third	12	0.13636364	1.81548740
+cookies	third party	12	0.13636364	2.04741063
+cookies	through	12	0.13636364	1.67057002
+cookies	understand	12	0.13636364	1.35823960
+cookies	use	16	0.21374459	0.84461996
+cookies	use third	12	0.13636364	1.94205012
+cookies	use third party	12	0.13636364	2.16519367
+cookies	user	12	0.13636364	0.59790138
+cookies	user consent	12	0.13636364	1.84673994
+cookies	user consent prior	12	0.13636364	1.94205012
+cookies	uses	15	0.18993506	2.44861134
+cookies	website	12	0.13636364	0.00000000
+cookies	website out	12	0.13636364	2.04741063
+cookies	website uses	12	0.13636364	2.29872506
+cookies	while	12	0.13636364	1.66966299
+cookies policy	privacy	13	0.16017316	5.68847492
+costs	reduce	5	0.10064935	9.17301807
+cyber	security	9	0.12824675	5.92698742
+cybersecurity	industrial	13	0.21915584	4.59300028
+cycle	design	6	0.10714286	3.41863788
+cycle	design life	6	0.10714286	4.31470717
+cycle	develop	6	0.10714286	3.62155999
+cycle	fgs	6	0.10714286	3.87938910
+cycle	fgs design	6	0.10714286	3.94001372
+cycle	fgs design life	6	0.10714286	4.14765308
+cycle	isa	6	0.10714286	3.83153308
+cycle	isa tr84	6	0.10714286	3.94001372
+cycle	learn	6	0.10714286	3.47829081
+cycle	life	6	0.10714286	4.51537786
+cycle	tr84	6	0.10714286	3.87938910
+data	embedded	12	0.13636364	1.64329948
+data	embedded contents	12	0.13636364	1.75565081
+data	equipment	5	0.08279221	4.47638617
+data	help	5	0.09469697	1.78442828
+data	helps	5	0.10714286	4.37223528
+data	into	5	0.09415584	2.87040249
+data	machine	6	0.10551948	2.14368628
+data	make	6	0.11850649	3.32153075
+data	many	5	0.08170996	3.74729289
+data	more	6	0.11796537	1.01319871
+data	need	7	0.12391775	3.83696559
+data	other	14	0.18398268	1.88906216
+data	other embedded	12	0.13636364	1.82975878
+data	other embedded contents	12	0.13636364	1.86897949
+data	personal	14	0.18398268	1.92835490
+data	process	8	0.15367965	1.23725831
+data	provide	6	0.08766234	3.76692286
+data	scientists	5	0.09415584	5.08785532
+data	software	5	0.06926407	1.56610097
+data	specifically	12	0.13636364	1.90980149
+data	systems	7	0.10443723	1.36861252
+data	termed	12	0.13636364	1.75565081
+data	time	8	0.14718615	2.86881169
+data	use	5	0.09469697	0.87374028
+data	used	12	0.13636364	1.91377764
+data	used specifically	12	0.13636364	1.86897949
+data	user	12	0.13636364	1.44112148
+data	user personal	12	0.13636364	1.95236110
+data	via	12	0.13636364	1.86897949
+data	via analytics	12	0.13636364	1.86897949
+data	via analytics ads	12	0.13636364	1.90980149
+data via	embedded	12	0.13636364	2.33373736
+data via	embedded contents	12	0.13636364	2.44608869
+data via	other	12	0.13636364	2.27998352
+data via	other embedded	12	0.13636364	2.52019667
+data via	other embedded contents	12	0.13636364	2.55941738
+data via	personal	12	0.13636364	2.31927625
+data via	specifically	12	0.13636364	2.60023937
+data via	termed	12	0.13636364	2.44608869
+data via	used	12	0.13636364	2.60421552
+data via	used specifically	12	0.13636364	2.55941738
+data via	user	12	0.13636364	2.13155937
+data via	user personal	12	0.13636364	2.64279899
+data via analytics	embedded	12	0.13636364	2.33373736
+data via analytics	embedded contents	12	0.13636364	2.44608869
+data via analytics	non	12	0.13636364	2.50685505
+data via analytics	non necessary	12	0.13636364	2.52019667
+data via analytics	non necessary cookies	12	0.13636364	2.52019667
+data via analytics	other	12	0.13636364	2.27998352
+data via analytics	other embedded	12	0.13636364	2.52019667
+data via analytics	other embedded contents	12	0.13636364	2.55941738
+data via analytics	personal	12	0.13636364	2.31927625
+data via analytics	specifically	12	0.13636364	2.60023937
+data via analytics	termed	12	0.13636364	2.44608869
+data via analytics	used	12	0.13636364	2.60421552
+data via analytics	used specifically	12	0.13636364	2.55941738
+data via analytics	user	12	0.13636364	2.13155937
+data via analytics	user personal	12	0.13636364	2.64279899
+database	global	8	0.09090909	5.40434408
+database	global system	8	0.09090909	6.38442901
+database	global system integrator	8	0.09090909	7.48304130
+database	integrator	8	0.09090909	4.93053163
+database	system	8	0.09090909	3.94900721
+database	system integrator	8	0.09090909	5.29178689
+deadline	giants	5	0.05681818	6.42698862
+deadline	integrator	5	0.05681818	4.93053163
+deadline	integrator giants	5	0.05681818	7.16458756
+deadline	system	5	0.05681818	3.94900721
+deadline	system integrator	5	0.05681818	5.29178689
+deadline	system integrator giants	5	0.05681818	7.95304493
+decision	making	7	0.12932900	8.04787903
+dedicated	industry	5	0.08928571	6.32473853
+defines	each	6	0.10714286	2.42838912
+defines	each phase	6	0.10714286	3.17560352
+defines	ideal	6	0.10714286	3.83238305
+defines	ideal reference	6	0.10714286	4.07354511
+defines	phase	6	0.10714286	3.07024300
+defines	project	6	0.10714286	3.47192739
+defines	provides	6	0.10714286	3.76372694
+defines	provides practical	6	0.10714286	4.07354511
+defines	provides practical knowledge	6	0.10714286	4.16885529
+defines	reference	6	0.10714286	3.98653373
+defines	reinventing	6	0.10714286	3.83238305
+defines	wheel	6	0.10714286	3.76339018
+defines each	ideal	6	0.10714286	3.83238305
+defines each	ideal reference	6	0.10714286	4.07354511
+defines each	phase	6	0.10714286	3.07024300
+defines each	practical	6	0.10714286	3.63822704
+defines each	practical knowledge	6	0.10714286	4.39199884
+defines each	project	6	0.10714286	3.47192739
+defines each	provides	6	0.10714286	3.76372694
+defines each	provides practical	6	0.10714286	4.07354511
+defines each	provides practical knowledge	6	0.10714286	4.16885529
+defines each	reference	6	0.10714286	3.98653373
+defines each	reinventing	6	0.10714286	3.83238305
+defines each	wheel	6	0.10714286	3.76339018
+defines each phase	ideal	6	0.10714286	3.83238305
+defines each phase	ideal reference	6	0.10714286	4.07354511
+defines each phase	knowledge	6	0.10714286	4.36582912
+defines each phase	practical	6	0.10714286	3.63822704
+defines each phase	practical knowledge	6	0.10714286	4.39199884
+defines each phase	project	6	0.10714286	3.47192739
+defines each phase	provides	6	0.10714286	3.76372694
+defines each phase	provides practical	6	0.10714286	4.07354511
+defines each phase	provides practical knowledge	6	0.10714286	4.16885529
+defines each phase	reference	6	0.10714286	3.98653373
+defines each phase	reinventing	6	0.10714286	3.83238305
+defines each phase	wheel	6	0.10714286	3.76339018
+deserve	getting	7	0.07954545	4.49567727
+deserve	here	7	0.07954545	5.11591768
+deserve	process	7	0.07954545	2.81975196
+deserve	recognition	7	0.07954545	4.55630189
+deserve	start	7	0.07954545	4.47625919
+deserve click	getting	7	0.07954545	4.78335934
+deserve click	here	7	0.07954545	5.40359975
+deserve click	process	7	0.07954545	3.10743403
+deserve click	recognition	7	0.07954545	4.84398397
+deserve click	start	7	0.07954545	4.76394126
+deserve click here	getting	7	0.07954545	4.96568090
+deserve click here	process	7	0.07954545	3.28975559
+deserve click here	recognition	7	0.07954545	5.02630552
+deserve click here	start	7	0.07954545	4.94626282
+design	design life cycle	6	0.10714286	3.41863788
+design	develop	6	0.10714286	2.72549070
+design	each phase	6	0.10714286	2.52069629
+design	fgs	6	0.10714286	2.98331981
+design	implement	6	0.10714286	3.73709162
+design	implement programmable	6	0.10714286	3.87062301
+design	implement programmable controllers	6	0.10714286	4.02477369
+design	installation	6	0.10714286	3.51394806
+design	installation maintenance	6	0.10714286	3.61930858
+design	isa	6	0.10714286	2.93546379
+design	isa tr84	6	0.10714286	3.04394443
+design	learn	7	0.11850649	2.68302622
+design	life	6	0.10714286	3.61930858
+design	life cycle	6	0.10714286	3.73709162
+design	maintenance	6	0.10714286	3.61930858
+design	phase	6	0.10714286	2.41533578
+design	programmable	6	0.10714286	3.28235546
+design	programmable controllers	6	0.10714286	3.87062301
+design	programming	6	0.10714286	3.41863788
+design	simulation	9	0.14123377	5.81653316
+design	start	6	0.10714286	3.26173617
+design	system	6	0.08766234	2.24613142
+design	tr84	6	0.10714286	2.98331981
+design	understand each phase	6	0.10714286	3.61930858
+design life	develop	6	0.10714286	3.62155999
+design life	each phase	6	0.10714286	3.41676557
+design life	fgs	6	0.10714286	3.87938910
+design life	fgs design	6	0.10714286	3.94001372
+design life	isa	6	0.10714286	3.83153308
+design life	isa tr84	6	0.10714286	3.94001372
+design life	learn	6	0.10714286	3.47829081
+design life	phase	6	0.10714286	3.31140506
+design life	tr84	6	0.10714286	3.87938910
+design life	understand each phase	6	0.10714286	4.51537786
+design life cycle	develop	6	0.10714286	3.62155999
+design life cycle	each phase	6	0.10714286	3.41676557
+design life cycle	fgs	6	0.10714286	3.87938910
+design life cycle	fgs design	6	0.10714286	3.94001372
+design life cycle	isa	6	0.10714286	3.83153308
+design life cycle	isa tr84	6	0.10714286	3.94001372
+design life cycle	learn	6	0.10714286	3.47829081
+design life cycle	phase	6	0.10714286	3.31140506
+design life cycle	tr84	6	0.10714286	3.87938910
+design life cycle	understand each phase	6	0.10714286	4.51537786
+designed	engineering	6	0.10714286	3.20359638
+designed	engineering solutions	6	0.10714286	4.13952768
+designed	implemented	6	0.10714286	3.96434818
+designed	implemented engineering	6	0.10714286	4.13952768
+designed	implemented engineering solutions	6	0.10714286	4.23483786
+designed	industrial	7	0.11850649	2.12073021
+designed	malec	6	0.10714286	4.19328885
+designed	solutions	6	0.10714286	3.70569615
+designed	successfully	6	0.10714286	3.97247359
+designed	wunderlich	6	0.10714286	4.19328885
+designed	wunderlich malec	6	0.10714286	4.31690281
+designs	inc	6	0.10714286	2.82704049
+designs	industrial	8	0.12987013	1.64069756
+designs	industrial process	6	0.10714286	2.78776928
+designs	industrial process contro	6	0.10714286	3.25777290
+designs	industries	6	0.10714286	3.19323438
+designs	industries international	6	0.10714286	3.40087375
+designs	industries international inc	6	0.10714286	3.32676578
+designs	instruments	6	0.10714286	2.75363627
+designs	interface	6	0.10714286	2.78273148
+designs	interface instruments	6	0.10714286	2.92130067
+designs	international	6	0.10714286	3.25777290
+designs	international inc	6	0.10714286	3.19323438
+designs	manufactures	6	0.10714286	2.78776928
+designs	manufactures signal	6	0.10714286	2.92130067
+designs	manufactures signal interface	6	0.10714286	3.02138413
+designs	moore	6	0.10714286	3.13260976
+designs	moore industries	6	0.10714286	3.25777290
+designs	moore industries international	6	0.10714286	3.48091646
+designs	process	6	0.10714286	1.75451889
+designs	process contro	6	0.10714286	3.40087375
+designs	signal	6	0.10714286	2.86997130
+designs	signal interface	6	0.10714286	2.97009083
+designs	signal interface instruments	6	0.10714286	3.02138413
+despite	part	5	0.08170996	6.99509445
+develop	fgs	6	0.10714286	3.18624192
+develop	fgs design	6	0.10714286	3.24686654
+develop	fgs design life	6	0.10714286	3.45450590
+develop	learn	6	0.10714286	2.78514363
+develop	life	6	0.10714286	3.82223068
+develop	life cycle	6	0.10714286	3.94001372
+develop	measurement	6	0.10714286	3.20604454
+develop	measurement uncertainty	6	0.10714286	3.24686654
+develop	results	6	0.10714286	2.99706139
+develop	uncertainty	6	0.10714286	3.07501628
+develop	uncertainty analysis	6	0.10714286	3.31140506
+develop	uncertainty analysis results	6	0.10714286	3.31140506
+develop	use	6	0.10714286	1.92882128
+develop	use measurement	6	0.10714286	3.31140506
+develop	use measurement uncertainty	6	0.10714286	3.31140506
+develop confidence	measurement	6	0.10714286	3.89919172
+develop confidence	measurement uncertainty	6	0.10714286	3.94001372
+develop confidence	results	6	0.10714286	3.69020857
+develop confidence	uncertainty	6	0.10714286	3.76816346
+develop confidence	uncertainty analysis	6	0.10714286	4.00455224
+develop confidence	uncertainty analysis results	6	0.10714286	4.00455224
+develop confidence	use	6	0.10714286	2.62196846
+develop confidence	use measurement	6	0.10714286	4.00455224
+develop confidence	use measurement uncertainty	6	0.10714286	4.00455224
+devices	equipment	5	0.06980519	8.16134896
+devices	mobile	5	0.05681818	8.94344363
+digital	through	5	0.08820346	4.05078252
+digital	transformation	23	0.45670996	6.80842259
+digital	twin	6	0.09415584	7.06052659
+digital	twins	6	0.07467532	7.06052659
+directory	search	6	0.10714286	5.63439902
+directory	supplier	6	0.10714286	8.01188543
+distribution	electrical	5	0.08279221	6.89262556
+distribution	power	5	0.06980519	6.02329588
+dnc	machine	6	0.10714286	4.38983668
+dnc	machine tools	6	0.10714286	6.22012596
+dnc	machine tools cnc	6	0.10714286	7.31873824
+dnc	tools	6	0.10714286	5.71233524
+dnc	tools cnc	6	0.10714286	6.62559106
+document	process	5	0.10660173	3.20046255
+document	processing	5	0.11904762	7.41683007
+document	uipath	7	0.16666667	4.19795424
+document	understanding	8	0.19047619	6.27739578
+document understanding	uipath	7	0.16666667	5.44978914
+drives	motion	5	0.06331169	6.46122523
+drives	motion control	5	0.06331169	8.18215864
+drives	motors	6	0.08116883	7.60554528
+each	fgs	6	0.10714286	2.23423310
+each	fgs design	6	0.10714286	2.29485772
+each	fgs design life	6	0.10714286	2.50249709
+each	ideal	6	0.10714286	2.42838912
+each	ideal reference	6	0.10714286	2.66955117
+each	ideal reference defines	6	0.10714286	2.66955117
+each	isa	6	0.10714286	2.18637708
+each	isa tr84	6	0.10714286	2.29485772
+each	knowledge	6	0.10714286	2.96183519
+each	phase	6	0.10714286	1.66624906
+each	practical	6	0.10714286	2.23423310
+each	practical knowledge	6	0.10714286	2.98800490
+each	project	6	0.10714286	2.06793345
+each	provides	6	0.10714286	2.35973300
+each	provides practical	6	0.10714286	2.66955117
+each	provides practical knowledge	6	0.10714286	2.76486135
+each	reference	6	0.10714286	2.58253980
+each	reference defines	6	0.10714286	2.58253980
+each	reinventing	6	0.10714286	2.42838912
+each	send	11	0.26190476	2.11111672
+each	subscribing	11	0.26190476	2.66955117
+each	thank	11	0.26190476	3.11184317
+each	tr84	6	0.10714286	2.23423310
+each	understand	6	0.10714286	1.93988878
+each	week	11	0.26190476	2.04924132
+each	wheel	6	0.10714286	2.35939624
+each phase	fgs	6	0.10714286	2.98144750
+each phase	fgs design	6	0.10714286	3.04207213
+each phase	fgs design life	6	0.10714286	3.24971149
+each phase	ideal	6	0.10714286	3.17560352
+each phase	ideal reference	6	0.10714286	3.41676557
+each phase	ideal reference defines	6	0.10714286	3.41676557
+each phase	isa	6	0.10714286	2.93359148
+each phase	isa tr84	6	0.10714286	3.04207213
+each phase	knowledge	6	0.10714286	3.70904959
+each phase	practical	6	0.10714286	2.98144750
+each phase	practical knowledge	6	0.10714286	3.73521931
+each phase	project	6	0.10714286	2.81514785
+each phase	provides	6	0.10714286	3.10694740
+each phase	provides practical	6	0.10714286	3.41676557
+each phase	provides practical knowledge	6	0.10714286	3.51207575
+each phase	reference	6	0.10714286	3.32975420
+each phase	reference defines	6	0.10714286	3.32975420
+each phase	reinventing	6	0.10714286	3.17560352
+each phase	tr84	6	0.10714286	2.98144750
+each phase	understand	6	0.10714286	2.68710318
+each phase	wheel	6	0.10714286	3.10661065
+each week	posts	11	0.26190476	2.97157147
+each week	posts straight	11	0.26190476	3.17972724
+each week	send	11	0.26190476	2.62129278
+each week	subscribing	11	0.26190476	3.17972724
+each week	thank	11	0.26190476	3.62201923
+early	iiot	6	0.10714286	3.41836533
+early	industrial	6	0.10714286	1.69035843
+early	industrial automation	6	0.10714286	3.14758507
+early	industrial automation software	6	0.10714286	4.01063129
+early	industrial internet	6	0.10714286	3.32508870
+early	internet	6	0.10714286	3.33617624
+early	leading	6	0.10714286	3.61796756
+early	leading industrial	6	0.10714286	3.90527077
+early	leading industrial automation	6	0.10714286	4.01063129
+early	pioneer	6	0.10714286	3.31748411
+early	provider	6	0.10714286	3.47421011
+early	software	6	0.10714286	3.12233829
+early	software provider	6	0.10714286	3.72294921
+early	things	6	0.10714286	3.80355325
+early	things iiot	6	0.10714286	4.09489163
+early pioneer	iiot	6	0.10714286	3.48779384
+early pioneer	industrial	6	0.10714286	1.75978694
+early pioneer	industrial automation	6	0.10714286	3.21701358
+early pioneer	industrial automation software	6	0.10714286	4.08005979
+early pioneer	industrial internet	6	0.10714286	3.39451721
+early pioneer	internet	6	0.10714286	3.40560474
+early pioneer	leading	6	0.10714286	3.68739606
+early pioneer	leading industrial	6	0.10714286	3.97469928
+early pioneer	leading industrial automation	6	0.10714286	4.08005979
+early pioneer	provider	6	0.10714286	3.54363862
+early pioneer	software	6	0.10714286	3.19176679
+early pioneer	software provider	6	0.10714286	3.79237772
+early pioneer	things	6	0.10714286	3.87298175
+early pioneer	things iiot	6	0.10714286	4.16432014
+ebook	series	8	0.13636364	8.86933566
+ebooks	enewsletters	6	0.10714286	4.72847108
+ebooks	form	6	0.10714286	4.46610681
+ebooks	inbox	6	0.10714286	3.00769058
+ebooks	pick	6	0.10714286	4.95161463
+ebooks	take	6	0.10714286	5.08659007
+ebooks	take care	6	0.10714286	5.42161826
+ebooks	topics	6	0.10714286	4.24249717
+edge	iiot	5	0.06980519	4.79394027
+edge	industrial	7	0.10551948	3.47912052
+edge	technology	5	0.07629870	5.53528743
+editorial	getting	7	0.07954545	4.60900596
+editorial	media	8	0.09090909	4.60167992
+editorial	recognition	7	0.07954545	4.66963058
+editorial	team	7	0.07954545	5.03142062
+editorial team	getting	7	0.07954545	4.37789424
+editorial team	media	7	0.07954545	4.23703680
+editorial team	recognition	7	0.07954545	4.43851886
+efficient	more	6	0.09307359	4.93961307
+electrical	panels	6	0.10714286	6.30467772
+electrical control	panels	6	0.10714286	7.91108073
+email	every	7	0.16666667	4.44078224
+email	every week	7	0.16666667	4.82767773
+email	newest	7	0.16666667	4.13453055
+email	newest articles	7	0.16666667	4.60453418
+email	newest articles every	7	0.16666667	5.11535980
+email	sign	7	0.16666667	5.45183204
+email	today	7	0.16666667	4.03715638
+email	week	7	0.16666667	2.74378184
+embedded	industrial	6	0.08766234	0.70661169
+embedded	necessary	12	0.13636364	1.81386191
+embedded	necessary cookies	12	0.13636364	2.02358244
+embedded	non	12	0.13636364	2.15334166
+embedded	non necessary	12	0.13636364	2.16668328
+embedded	non necessary cookies	12	0.13636364	2.16668328
+embedded	other	12	0.13636364	1.92647013
+embedded	personal	12	0.13636364	1.96576287
+embedded	personal data	12	0.13636364	2.28928560
+embedded	personal data via	12	0.13636364	2.42904754
+embedded	termed	12	0.13636364	2.09257531
+embedded	user	12	0.13636364	1.77804599
+embedded	user personal	12	0.13636364	2.28928560
+embedded	user personal data	12	0.13636364	2.38025738
+embedded	via	12	0.13636364	2.20590399
+embedded	via analytics	12	0.13636364	2.20590399
+embedded	via analytics ads	12	0.13636364	2.24672599
+embedded contents	necessary	12	0.13636364	1.92621323
+embedded contents	necessary cookies	12	0.13636364	2.13593377
+embedded contents	non	12	0.13636364	2.26569299
+embedded contents	non necessary	12	0.13636364	2.27903461
+embedded contents	non necessary cookies	12	0.13636364	2.27903461
+embedded contents	other	12	0.13636364	2.03882146
+embedded contents	personal	12	0.13636364	2.07811419
+embedded contents	personal data	12	0.13636364	2.40163693
+embedded contents	personal data via	12	0.13636364	2.54139887
+embedded contents	termed	12	0.13636364	2.20492664
+embedded contents	user	12	0.13636364	1.89039731
+embedded contents	user personal	12	0.13636364	2.40163693
+embedded contents	user personal data	12	0.13636364	2.49260871
+embedded contents	via	12	0.13636364	2.31825532
+embedded contents	via analytics	12	0.13636364	2.31825532
+embedded contents	via analytics ads	12	0.13636364	2.35907732
+enable	more	6	0.11201299	4.16977327
+end	help	6	0.08116883	3.88328909
+end	integrators	5	0.05681818	4.88249971
+end	process	5	0.10660173	3.12449929
+end	system	5	0.05681818	3.33682909
+end	system integrators	5	0.05681818	5.95457245
+end	users	9	0.12770563	5.87127559
+end users	help	6	0.08116883	4.79914962
+end users	integrators	5	0.05681818	5.79836024
+end users	system	5	0.05681818	4.25268962
+end users	system integrators	5	0.05681818	6.87043298
+energy	management	5	0.08279221	5.07469661
+energy	power	10	0.15909091	5.98768065
+energy	utilities	7	0.11850649	6.71566384
+energy utilities	power	6	0.10714286	6.80539055
+enewsletters	form	6	0.10714286	4.24296326
+enewsletters	inbox	6	0.10714286	2.78454703
+enewsletters	pick	6	0.10714286	4.72847108
+enewsletters	sent	6	0.10714286	4.50532753
+enewsletters	take	6	0.10714286	4.86344652
+enewsletters	take care	6	0.10714286	5.19847471
+enewsletters	topics	6	0.10714286	4.01935362
+eng	eng eng	6	0.10551948	8.14493593
+eng	eng eng eng	5	0.09415584	8.14493593
+eng	part	5	0.08170996	5.75854548
+engineering	engineers	5	0.05681818	3.16031861
+engineering	gas	5	0.05681818	3.24448719
+engineering	governme	6	0.10714286	3.57944657
+engineering	implemented	6	0.10714286	3.20359638
+engineering	industrial	9	0.14123377	1.53542709
+engineering	integration	7	0.07954545	3.11313455
+engineering	integrator	5	0.06331169	2.86237143
+engineering	malec	8	0.12987013	3.62490894
+engineering	manufacturing	5	0.06331169	2.46139793
+engineering	media	5	0.05681818	2.46612813
+engineering	oil	5	0.05681818	3.22871518
+engineering	plant	8	0.09740260	3.90230815
+engineering	plant engineering	7	0.07954545	4.42674443
+engineering	respondents	5	0.05681818	4.17488145
+engineering	solutions	7	0.11850649	3.04574905
+engineering	study	8	0.09090909	4.67805885
+engineering	successfully	6	0.10714286	3.21172179
+engineering	successfully designed	6	0.10714286	3.29176449
+engineering	system	10	0.12012987	2.52135046
+engineering	system integration	5	0.05681818	3.80259012
+engineering	system integrator	5	0.06331169	3.22362669
+engineering	topics	5	0.05681818	2.35380546
+engineering	wunderlich	8	0.12987013	3.62490894
+engineering	wunderlich malec	8	0.12987013	3.74852290
+engineering solutions	governme	6	0.10714286	4.51537786
+engineering solutions	implemented	6	0.10714286	4.13952768
+engineering solutions	industrial	6	0.10714286	2.19510501
+engineering solutions	malec	6	0.10714286	4.36846835
+engineering solutions	successfully	6	0.10714286	4.14765308
+engineering solutions	successfully designed	6	0.10714286	4.22769579
+engineering solutions	wunderlich	6	0.10714286	4.36846835
+engineering solutions	wunderlich malec	6	0.10714286	4.49208230
+engineers	finalists	5	0.05681818	6.02983957
+engineers	manufacturing	6	0.08766234	4.13860104
+engineers	new	5	0.05681818	3.93269845
+engineers	some	5	0.05681818	3.80856783
+engineers choice	finalists	5	0.05681818	7.54757982
+ensures	features	12	0.13636364	3.02115035
+ensures	function	12	0.13636364	2.42401274
+ensures	function properly	12	0.13636364	2.97608132
+ensures	functionalities	12	0.13636364	2.66242377
+ensures	includes	12	0.13636364	3.08730696
+ensures	includes cookies	12	0.13636364	3.14793158
+ensures	only	13	0.14772727	2.91404013
+ensures	only includes	12	0.13636364	3.21247010
+ensures	only includes cookies	12	0.13636364	3.28146297
+ensures	properly	12	0.13636364	2.97608132
+ensures	security	12	0.13636364	2.97817206
+ensures	security features	12	0.13636364	3.03014855
+ensures	website	12	0.13636364	1.55545213
+ensures basic	features	12	0.13636364	3.13675236
+ensures basic	function	12	0.13636364	2.53961475
+ensures basic	function properly	12	0.13636364	3.09168333
+ensures basic	functionalities	12	0.13636364	2.77802577
+ensures basic	includes	12	0.13636364	3.20290897
+ensures basic	includes cookies	12	0.13636364	3.26353359
+ensures basic	only	12	0.13636364	2.94959944
+ensures basic	only includes	12	0.13636364	3.32807211
+ensures basic	only includes cookies	12	0.13636364	3.39706498
+ensures basic	properly	12	0.13636364	3.09168333
+ensures basic	security	12	0.13636364	3.09377407
+ensures basic	security features	12	0.13636364	3.14575056
+ensures basic	website	12	0.13636364	1.67105414
+ensures basic functionalities	features	12	0.13636364	3.19737698
+ensures basic functionalities	function	12	0.13636364	2.60023937
+ensures basic functionalities	function properly	12	0.13636364	3.15230796
+ensures basic functionalities	includes	12	0.13636364	3.26353359
+ensures basic functionalities	includes cookies	12	0.13636364	3.32415821
+ensures basic functionalities	only	12	0.13636364	3.01022406
+ensures basic functionalities	only includes	12	0.13636364	3.38869673
+ensures basic functionalities	only includes cookies	12	0.13636364	3.45768961
+ensures basic functionalities	properly	12	0.13636364	3.15230796
+ensures basic functionalities	security	12	0.13636364	3.15439869
+ensures basic functionalities	security features	12	0.13636364	3.20637518
+ensures basic functionalities	website	12	0.13636364	1.73167876
+enter	esc	7	0.16666667	5.67293269
+enter	hit	7	0.16666667	5.89607624
+enter	search	7	0.16666667	5.34671695
+enterprise	planning	5	0.10714286	7.37768078
+enterprise	rpa	5	0.11904762	4.45598655
+enterprise	uipath	5	0.11904762	3.82233272
+esc	hit	7	0.16666667	5.67293269
+esc	hit enter	7	0.16666667	5.96061476
+esc	search	7	0.16666667	5.12357340
+essential	function	12	0.13636364	2.53961475
+essential	function properly	12	0.13636364	3.09168333
+essential	functionalities	12	0.13636364	2.77802577
+essential	necessary	12	0.13636364	2.42520440
+essential	necessary cookies	12	0.13636364	2.63492493
+essential	properly	12	0.13636364	3.09168333
+essential	stored	12	0.13636364	3.73353722
+essential	website	12	0.13636364	1.67105414
+essential	working	12	0.13636364	4.24436284
+even	more	5	0.10660173	4.18973058
+every	newest	7	0.16666667	4.81603357
+every	newest articles	7	0.16666667	5.28603720
+every	week	7	0.16666667	3.42528486
+every week	newest	7	0.16666667	5.20292906
+every week	newest articles	7	0.16666667	5.67293269
+exciting	news	5	0.08170996	5.00710332
+exciting	really	5	0.08170996	7.30204337
+execute	follow	6	0.10714286	3.97773418
+execute	methods	6	0.10714286	3.57226907
+execute	projects	7	0.11850649	4.13760897
+execute	smoothly	6	0.10714286	3.84420279
+execute	systems	6	0.10714286	2.92312555
+execute	systems projects	6	0.10714286	4.53734997
+execute analyzer	follow	6	0.10714286	4.27421581
+execute analyzer	methods	6	0.10714286	3.86875070
+execute analyzer	projects	6	0.10714286	4.33328590
+execute analyzer	smoothly	6	0.10714286	4.14068441
+execute analyzer	systems	6	0.10714286	3.21960718
+execute analyzer	systems projects	6	0.10714286	4.83383159
+execute analyzer systems	follow	6	0.10714286	4.52553024
+execute analyzer systems	methods	6	0.10714286	4.12006513
+execute analyzer systems	projects	6	0.10714286	4.58460033
+execute analyzer systems	smoothly	6	0.10714286	4.39199884
+experience	expertise	8	0.10335498	4.54539840
+experience	improve	12	0.13636364	3.37616380
+experience	mentioned	7	0.07954545	4.00522587
+experience	navigate	12	0.13636364	3.38618666
+experience	navigate through	12	0.13636364	3.46622937
+experience	out	12	0.13636364	2.92338226
+experience	some	12	0.13636364	3.50672073
+experience	through	12	0.13636364	3.37707083
+experience	topics	7	0.07954545	2.86474257
+experience	topics mentioned	7	0.07954545	4.15937655
+experience	uses	12	0.13636364	3.82375501
+experience	uses cookies	12	0.13636364	3.87169447
+experience	website	12	0.13636364	1.58606784
+experience	website out	12	0.13636364	3.75391144
+experience	website uses	12	0.13636364	4.00522587
+experience	website uses cookies	12	0.13636364	4.00522587
+experience	while	12	0.13636364	3.37616380
+experience while	improve	12	0.13636364	3.80945679
+experience while	navigate	12	0.13636364	3.81947965
+experience while	navigate through	12	0.13636364	3.89952236
+experience while	out	12	0.13636364	3.35667526
+experience while	through	12	0.13636364	3.81036382
+experience while	uses	12	0.13636364	4.25704800
+experience while	uses cookies	12	0.13636364	4.30498747
+experience while	website	12	0.13636364	2.01936083
+experience while	website out	12	0.13636364	4.18720443
+experience while	website uses	12	0.13636364	4.43851886
+experience while	website uses cookies	12	0.13636364	4.43851886
+expertise	mentioned	7	0.07954545	5.79484355
+expertise	topics	7	0.07954545	4.65436025
+expertise	topics mentioned	7	0.07954545	5.94899423
+experts	get	9	0.21428571	4.00399772
+experts	get articles	9	0.21428571	4.48196618
+experts	inbox	9	0.21428571	2.94350723
+experts	inbox subscribe	9	0.21428571	4.48196618
+experts	matter	6	0.10551948	5.21167095
+experts	subject	6	0.10551948	5.17511336
+experts	subject matter	6	0.10551948	6.27372565
+experts	subscribe	9	0.21428571	4.18392132
+facility	system	5	0.05681818	5.74076668
+faster	more	5	0.11904762	4.93961307
+fci	flow	5	0.08928571	8.57276464
+fdt	technology	6	0.10714286	6.97340686
+featured	products	5	0.08928571	5.89364413
+featured	suppliers	8	0.14285714	6.77916321
+features	functionalities	12	0.13636364	2.71186917
+features	future	5	0.08279221	4.95777079
+features	includes	12	0.13636364	3.13675236
+features	includes cookies	12	0.13636364	3.19737698
+features	only includes	12	0.13636364	3.26191550
+features	only includes cookies	12	0.13636364	3.33090837
+features	security	12	0.13636364	3.02761746
+features	store	12	0.13636364	3.59174320
+features	store any	12	0.13636364	4.02405555
+features	store any personal	12	0.13636364	4.36052779
+features	website	12	0.13636364	1.60489753
+february	mation	6	0.10714286	4.16885529
+february	mation comic	6	0.10714286	4.63316090
+february	mation comic caption	6	0.10714286	5.23929670
+february	otto	6	0.10714286	3.91754086
+february	otto mation	6	0.10714286	4.29021615
+february	otto mation comic	6	0.10714286	4.83383159
+fgs	fgs design life	6	0.10714286	3.71233501
+fgs	isa	6	0.10714286	3.39621500
+fgs	isa tr84	6	0.10714286	3.50469565
+fgs	learn	6	0.10714286	3.04297274
+fgs	life	6	0.10714286	4.08005979
+fgs	life cycle	6	0.10714286	4.19784283
+fgs	phase	6	0.10714286	2.87608699
+fgs	tr84	6	0.10714286	3.44407103
+fgs	understand each	6	0.10714286	4.33137422
+fgs	understand each phase	6	0.10714286	4.08005979
+fgs design	fgs design life	6	0.10714286	3.77295963
+fgs design	isa	6	0.10714286	3.45683963
+fgs design	isa tr84	6	0.10714286	3.56532027
+fgs design	learn	6	0.10714286	3.10359736
+fgs design	life	6	0.10714286	4.14068441
+fgs design	life cycle	6	0.10714286	4.25846745
+fgs design	phase	6	0.10714286	2.93671161
+fgs design	tr84	6	0.10714286	3.50469565
+fgs design	understand each	6	0.10714286	4.39199884
+fgs design	understand each phase	6	0.10714286	4.14068441
+fgs design life	isa	6	0.10714286	3.66447899
+fgs design life	isa tr84	6	0.10714286	3.77295963
+fgs design life	learn	6	0.10714286	3.31123672
+fgs design life	phase	6	0.10714286	3.14435097
+fgs design life	tr84	6	0.10714286	3.71233501
+fgs design life	understand each	6	0.10714286	4.59963821
+fgs design life	understand each phase	6	0.10714286	4.34832378
+field	networks	6	0.10714286	6.63065437
+field buses	networks	6	0.10714286	7.32380155
+fields	required	6	0.10714286	9.11049771
+findings	report	6	0.06818182	5.34828018
+first	name	6	0.10714286	8.01188543
+flow	level	6	0.09415584	8.02139292
+follow	methods	6	0.10714286	3.42691795
+follow	minimize	6	0.10714286	4.39199884
+follow	minimize risk	6	0.10714286	4.52553024
+follow	risk	6	0.10714286	4.39199884
+follow	smoothly	6	0.10714286	3.69885166
+follow	smoothly execute	6	0.10714286	3.90649103
+follow	smoothly execute analyzer	6	0.10714286	4.16885529
+following	year	5	0.08170996	7.02225662
+form	inbox	6	0.10714286	2.52218276
+form	latest automation	6	0.10714286	4.34832378
+form	latest automation content	6	0.10714286	5.15925400
+form	pick	6	0.10714286	4.46610681
+form	sent	6	0.10714286	4.24296326
+form	topics	6	0.10714286	3.75698936
+free	listing	6	0.10714286	7.03105617
+free	submit	6	0.10714286	6.95101346
+free listing	submit	6	0.10714286	7.64416064
+full	report	7	0.09199134	5.76663072
+function	includes	12	0.13636364	2.53961475
+function	includes cookies	12	0.13636364	2.60023937
+function	necessary	12	0.13636364	1.76191018
+function	necessary cookies	12	0.13636364	1.97163071
+function	only	12	0.13636364	2.28630522
+function	only includes	12	0.13636364	2.66477789
+function	only includes cookies	12	0.13636364	2.73377077
+function	particularly	12	0.13636364	3.58106863
+function	particularly necessary	12	0.13636364	3.42691795
+function	personal	12	0.13636364	1.91381114
+function	personal data	12	0.13636364	2.23733388
+function	personal data via	12	0.13636364	2.37709582
+function	properly	12	0.13636364	2.42838912
+function	specifically	12	0.13636364	2.19477427
+function	used	12	0.13636364	2.19875041
+function	used specifically	12	0.13636364	2.15395227
+function	user	12	0.13636364	1.72609426
+function	user personal	12	0.13636364	2.23733388
+function	user personal data	12	0.13636364	2.32830566
+function	website	12	0.13636364	1.00775992
+function properly	includes	12	0.13636364	3.09168333
+function properly	includes cookies	12	0.13636364	3.15230796
+function properly	necessary cookies	12	0.13636364	2.52369930
+function properly	only	12	0.13636364	2.83837380
+function properly	only includes	12	0.13636364	3.21684648
+function properly	only includes cookies	12	0.13636364	3.28583935
+function properly	website	12	0.13636364	1.55982850
+functionalities	includes	12	0.13636364	2.77802577
+functionalities	includes cookies	12	0.13636364	2.83865040
+functionalities	only	12	0.13636364	2.52471624
+functionalities	only includes	12	0.13636364	2.90318892
+functionalities	only includes cookies	12	0.13636364	2.97218179
+functionalities	party	12	0.13636364	3.27432928
+functionalities	party cookies	12	0.13636364	3.41401454
+functionalities	security	12	0.13636364	2.66889088
+functionalities	security features	12	0.13636364	2.72086736
+functionalities	third	12	0.13636364	3.18209130
+functionalities	third party	12	0.13636364	3.41401454
+functionalities	third party cookies	12	0.13636364	3.53179758
+functionalities	use	12	0.13636364	1.76176719
+functionalities	use third	12	0.13636364	3.30865403
+functionalities	use third party	12	0.13636364	3.53179758
+functionalities	website	12	0.13636364	1.24617095
+functionalities	working	12	0.13636364	3.81947965
+future	more	5	0.08170996	3.91426008
+gap	skills	6	0.09361472	9.24547315
+gas	generation	5	0.08928571	5.51173655
+gas	manufacturing	5	0.09523810	4.30565729
+gas	oil	17	0.27705628	6.24902875
+gas	power	6	0.10714286	4.90751328
+gas	power generation	5	0.08928571	6.51947326
+generation	manufacturing	6	0.08766234	4.60208457
+generation	next	7	0.11093074	6.68446392
+generation	oil	5	0.08928571	5.49596454
+generation	power	7	0.11201299	5.33127998
+get	inbox	9	0.21428571	2.81740419
+get	inbox subscribe	9	0.21428571	4.35586314
+get	more	9	0.16450216	2.40549864
+get	rpa	5	0.11904762	3.22592838
+get	subscribe	9	0.21428571	4.05781828
+get articles	inbox	9	0.21428571	3.29537265
+get articles	inbox subscribe	9	0.21428571	4.83383159
+get articles	subscribe	9	0.21428571	4.53578674
+getting	media	7	0.07954545	3.60104804
+getting	media editorial	7	0.07954545	4.62920866
+getting	media editorial team	7	0.07954545	4.37789424
+getting	recognition	7	0.07954545	3.80253009
+getting	team	7	0.07954545	4.16432014
+giants	integrator	6	0.06818182	5.37855635
+giants	system	6	0.06818182	4.39703193
+giants	system integrator	6	0.06818182	5.73981161
+global	integrator	8	0.09090909	4.64359388
+global	integrator database	8	0.09090909	6.09749126
+global	report	6	0.08766234	4.27466920
+global	system	8	0.09090909	3.66206946
+global	system integrator	8	0.09090909	5.00484914
+global	system integrator database	8	0.09090909	7.19610355
+global	top	6	0.09361472	5.69010122
+global system	integrator	8	0.09090909	5.62367881
+global system	integrator database	8	0.09090909	7.07757619
+governme	implemented	6	0.10714286	4.34019837
+governme	implemented engineering	6	0.10714286	4.51537786
+governme	implemented engineering solutions	6	0.10714286	4.61068804
+governme	industrial	6	0.10714286	2.39577570
+governme	solutions	6	0.10714286	4.08154634
+ground	listen	5	0.09415584	5.19726332
+ground	news	5	0.09415584	5.00710332
+handling	material	8	0.13636364	8.86933566
+hannover	messe	10	0.17207792	8.63671336
+hardware	software	6	0.07467532	5.45917238
+hell	idea	5	0.08170996	7.58972544
+help	industrial	6	0.08116883	1.13542257
+help	party	12	0.13636364	3.59364190
+help	party cookies	12	0.13636364	3.73332716
+help	provide	5	0.06980519	4.38183535
+help	resources	5	0.08279221	3.21771996
+help	third	12	0.13636364	3.50140392
+help	third party	12	0.13636364	3.73332716
+help	third party cookies	12	0.13636364	3.85111019
+help	understand	18	0.24242424	3.61952027
+help	use	13	0.15422078	2.20413990
+help	use third	12	0.13636364	3.62796664
+help	use third party	12	0.13636364	3.85111019
+help	users	7	0.09253247	4.13879227
+help	website	12	0.13636364	1.56548356
+help end	users	5	0.06980519	7.46534172
+here	process	7	0.07954545	2.68622057
+here	recognition	7	0.07954545	4.42277050
+here	start	7	0.07954545	4.34272779
+high	performance	5	0.08279221	9.36832682
+hit	search	7	0.16666667	5.34671695
+hit enter	search	7	0.16666667	5.63439902
+hmi	interface	5	0.05681818	4.57009927
+hmi	oits	6	0.10714286	8.38749757
+hmi	software	5	0.05681818	4.66767331
+human	interface	5	0.05681818	4.32178498
+human	machine	6	0.06818182	4.75829659
+human	machine interface	5	0.05681818	8.13918328
+human machine	interface	5	0.05681818	5.92740609
+ideal	phase	6	0.10714286	3.07024300
+ideal	project	6	0.10714286	3.47192739
+ideal	reference	6	0.10714286	3.98653373
+ideal	reference defines	6	0.10714286	3.98653373
+ideal	reference defines each	6	0.10714286	3.98653373
+ideal	reinventing	6	0.10714286	3.83238305
+ideal	wheel	6	0.10714286	3.76339018
+ideal reference	phase	6	0.10714286	3.31140506
+ideal reference	project	6	0.10714286	3.71308944
+ideal reference	reinventing	6	0.10714286	4.07354511
+ideal reference	wheel	6	0.10714286	4.00455224
+ideal reference defines	phase	6	0.10714286	3.31140506
+ideal reference defines	project	6	0.10714286	3.71308944
+ideal reference defines	provides	6	0.10714286	4.00488900
+ideal reference defines	provides practical	6	0.10714286	4.31470717
+ideal reference defines	provides practical knowledge	6	0.10714286	4.41001735
+ideal reference defines	reinventing	6	0.10714286	4.07354511
+ideal reference defines	wheel	6	0.10714286	4.00455224
+iiot	industrial	13	0.19967532	2.42603936
+iiot	industrial internet	12	0.18831169	4.00217547
+iiot	industry	10	0.15259740	3.88888804
+iiot	internet	12	0.18831169	4.01326300
+iiot	manufacturing	6	0.08766234	3.33115637
+iiot	pioneer	6	0.10714286	3.43063542
+iiot	technologies	5	0.07629870	2.10222982
+iiot	things	12	0.18831169	4.48064001
+iiot	using	5	0.07629870	3.58406401
+implement	installation	6	0.10714286	4.72847108
+implement	installation maintenance	6	0.10714286	4.83383159
+implement	learn	6	0.10714286	3.79674454
+implement	programmable	6	0.10714286	4.49687847
+implement	programmable controllers	6	0.10714286	5.08514602
+implement	programming	6	0.10714286	4.63316090
+implement programmable	installation	6	0.10714286	4.86200247
+implement programmable	installation maintenance	6	0.10714286	4.96736299
+implement programmable	learn	6	0.10714286	3.93027593
+implement programmable	maintenance	6	0.10714286	4.96736299
+implement programmable	programming	6	0.10714286	4.76669229
+implement programmable controllers	installation	6	0.10714286	5.01615315
+implement programmable controllers	installation maintenance	6	0.10714286	5.12151367
+implement programmable controllers	learn	6	0.10714286	4.08442661
+implement programmable controllers	maintenance	6	0.10714286	5.12151367
+implement programmable controllers	programming	6	0.10714286	4.92084297
+implemented	industrial	7	0.11850649	2.12073021
+implemented	malec	6	0.10714286	4.19328885
+implemented	solutions	6	0.10714286	3.70569615
+implemented	successfully	6	0.10714286	3.97247359
+implemented	successfully designed	6	0.10714286	4.05251630
+implemented	wunderlich	6	0.10714286	4.19328885
+implemented	wunderlich malec	6	0.10714286	4.31690281
+implemented engineering	industrial	6	0.10714286	2.19510501
+implemented engineering	malec	6	0.10714286	4.36846835
+implemented engineering	solutions	6	0.10714286	3.88087564
+implemented engineering	successfully	6	0.10714286	4.14765308
+implemented engineering	successfully designed	6	0.10714286	4.22769579
+implemented engineering	wunderlich	6	0.10714286	4.36846835
+implemented engineering	wunderlich malec	6	0.10714286	4.49208230
+implemented engineering solutions	industrial	6	0.10714286	2.29041519
+implemented engineering solutions	malec	6	0.10714286	4.46377852
+implemented engineering solutions	successfully	6	0.10714286	4.24296326
+implemented engineering solutions	successfully designed	6	0.10714286	4.32300597
+implemented engineering solutions	wunderlich	6	0.10714286	4.46377852
+implemented engineering solutions	wunderlich malec	6	0.10714286	4.58739248
+improve	navigate	12	0.13636364	3.72941408
+improve	navigate through	12	0.13636364	3.80945679
+improve	through	12	0.13636364	3.72029825
+improve	uses	12	0.13636364	4.16698243
+improve	uses cookies	12	0.13636364	4.21492189
+improve	website	12	0.13636364	1.92929526
+improve	website out	12	0.13636364	4.09713886
+improve	website uses	12	0.13636364	4.34845329
+improve	website uses cookies	12	0.13636364	4.34845329
+improve	while	13	0.15422078	3.84245131
+inbox	latest	9	0.17857143	2.65965130
+inbox	latest automation	6	0.10714286	2.88990754
+inbox	latest automation content	6	0.10714286	3.70083776
+inbox	posts	11	0.26190476	2.48108109
+inbox	posts straight	11	0.26190476	2.68923685
+inbox	receive	6	0.10714286	2.78454703
+inbox	sent	6	0.10714286	2.78454703
+inbox	straight	11	0.26190476	2.66474583
+inbox	subscribe	9	0.21428571	2.99732779
+inc	industrial	6	0.10714286	1.45421767
+inc	industrial process	6	0.10714286	2.79366127
+inc	industrial process contro	6	0.10714286	3.26366490
+inc	industries	6	0.10714286	3.19912638
+inc	industries international	6	0.10714286	3.40676575
+inc	instruments	6	0.10714286	2.75952827
+inc	interface	6	0.10714286	2.78862348
+inc	interface instruments	6	0.10714286	2.92719267
+inc	international	6	0.10714286	3.26366490
+inc	manufactures	6	0.10714286	2.79366127
+inc	manufactures signal	6	0.10714286	2.92719267
+inc	manufactures signal interface	6	0.10714286	3.02727612
+inc	moore	6	0.10714286	3.13850176
+inc	moore industries	6	0.10714286	3.26366490
+inc	moore industries international	6	0.10714286	3.48680845
+inc	russell	6	0.10714286	3.26366490
+inc	signal	6	0.10714286	2.87586330
+inc	signal interface	6	0.10714286	2.97598283
+inc	signal interface instruments	6	0.10714286	3.02727612
+inc	systems	5	0.07629870	1.93854200
+inc designs	industrial	6	0.10714286	1.59726801
+inc designs	industrial process	6	0.10714286	2.93671161
+inc designs	industrial process contro	6	0.10714286	3.40671524
+inc designs	industries	6	0.10714286	3.34217672
+inc designs	industries international	6	0.10714286	3.54981608
+inc designs	instruments	6	0.10714286	2.90257860
+inc designs	interface	6	0.10714286	2.93167382
+inc designs	interface instruments	6	0.10714286	3.07024300
+inc designs	international	6	0.10714286	3.40671524
+inc designs	manufactures	6	0.10714286	2.93671161
+inc designs	manufactures signal	6	0.10714286	3.07024300
+inc designs	manufactures signal interface	6	0.10714286	3.17032646
+inc designs	moore	6	0.10714286	3.28155210
+inc designs	moore industries	6	0.10714286	3.40671524
+inc designs	moore industries international	6	0.10714286	3.62985879
+inc designs	process	6	0.10714286	1.90346123
+inc designs	process contro	6	0.10714286	3.54981608
+inc designs	signal	6	0.10714286	3.01891363
+inc designs	signal interface	6	0.10714286	3.11903317
+inc designs	signal interface instruments	6	0.10714286	3.17032646
+include	personalization	12	0.13636364	4.06171065
+include	traffic	12	0.13636364	3.68701720
+include	traffic analytics	12	0.13636364	3.75155573
+include	traffic analytics review	12	0.13636364	3.82054860
+include	use	13	0.15422078	2.73319409
+include personalization	review	12	0.13636364	3.69885166
+include personalization	traffic	12	0.13636364	3.69885166
+include personalization	traffic analytics	12	0.13636364	3.76339018
+include personalization	traffic analytics review	12	0.13636364	3.83238305
+include personalization	use	12	0.13636364	2.62196846
+includes	only	12	0.13636364	2.94959944
+includes	properly	12	0.13636364	3.09168333
+includes	security	12	0.13636364	3.09377407
+includes	security features	12	0.13636364	3.14575056
+includes	website	12	0.13636364	1.67105414
+includes cookies	only	12	0.13636364	3.01022406
+includes cookies	properly	12	0.13636364	3.15230796
+includes cookies	security	12	0.13636364	3.15439869
+includes cookies	security features	12	0.13636364	3.20637518
+includes cookies	website	12	0.13636364	1.73167876
+industrial	industrial automation	6	0.10714286	1.53272949
+industrial	industrial automation software	6	0.10714286	2.39577570
+industrial	industries international inc	6	0.10714286	1.95394295
+industrial	industry	9	0.13474026	2.03642696
+industrial	instruments	6	0.10714286	1.38081344
+industrial	interface	6	0.10714286	1.40990866
+industrial	interface instruments	6	0.10714286	1.54847784
+industrial	international inc	6	0.10714286	1.82041156
+industrial	international inc designs	6	0.10714286	1.75978694
+industrial	internet	14	0.21753247	2.42950571
+industrial	introduction	6	0.10714286	2.01992552
+industrial	leading	7	0.11850649	2.10391667
+industrial	leading industrial automation	6	0.10714286	2.39577570
+industrial	manufactures	6	0.10714286	1.41494645
+industrial	manufactures signal	6	0.10714286	1.54847784
+industrial	manufactures signal interface	6	0.10714286	1.64856130
+industrial	networks	8	0.12987013	2.99867601
+industrial	news	7	0.12500000	1.33690374
+industrial	news resources	7	0.12500000	2.98356237
+industrial	pcs	6	0.06818182	4.59300028
+industrial	pioneer	6	0.10714286	1.70262852
+industrial	practical introduction	6	0.10714286	2.29041519
+industrial	principles	6	0.10714286	1.75978694
+industrial	principles technologies	6	0.10714286	1.82041156
+industrial	process	8	0.14285714	0.66937814
+industrial	process contro	6	0.10714286	2.02805092
+industrial	process control	7	0.12500000	2.97838101
+industrial	products	5	0.08279221	2.45331866
+industrial	provider	7	0.12500000	2.01350521
+industrial	resources	10	0.17207792	2.61178196
+industrial	safety	6	0.08766234	2.85513658
+industrial	security	5	0.08279221	1.15166087
+industrial	selling practical introduction	6	0.10714286	2.51355874
+industrial	sensors	7	0.11850649	3.78970952
+industrial	seqent	6	0.10714286	2.10809363
+industrial	signal	6	0.10714286	1.49714847
+industrial	signal interface	6	0.10714286	1.59726801
+industrial	signal interface instruments	6	0.10714286	1.64856130
+industrial	software	10	0.15259740	1.86112274
+industrial	software provider	6	0.10714286	2.10809363
+industrial	solutions	7	0.12500000	1.91542416
+industrial	strategies	6	0.10714286	1.72820536
+industrial	successfully	6	0.10714286	2.02805092
+industrial	successfully designed	6	0.10714286	2.10809363
+industrial	systems	10	0.13961039	1.16402687
+industrial	technologies	9	0.14123377	0.98998344
+industrial	things	14	0.21753247	2.89688272
+industrial	things iiot	12	0.18831169	3.04397150
+industrial automation	industrial internet	6	0.10714286	3.16745976
+industrial automation	leading	6	0.10714286	3.46033861
+industrial automation	news	7	0.12500000	2.79413038
+industrial automation	news resources	7	0.12500000	4.44078901
+industrial automation	pioneer	6	0.10714286	3.15985516
+industrial automation	provider	6	0.10714286	3.31658117
+industrial automation	resources	9	0.16071429	4.00068936
+industrial automation	seqent	6	0.10714286	3.56532027
+industrial automation	software	6	0.10714286	2.96470934
+industrial automation	software provider	6	0.10714286	3.56532027
+industrial automation software	industrial internet	6	0.10714286	4.03050598
+industrial automation software	internet	6	0.10714286	4.04159351
+industrial automation software	leading	6	0.10714286	4.32338483
+industrial automation software	pioneer	6	0.10714286	4.02290138
+industrial automation software	provider	6	0.10714286	4.17962739
+industrial automation software	seqent	6	0.10714286	4.42836649
+industrial internet	leading industrial automation	6	0.10714286	4.03050598
+industrial internet	pioneer	6	0.10714286	3.33735880
+industrial internet	provider	6	0.10714286	3.49408481
+industrial internet	software	8	0.12987013	3.33458487
+industrial internet	software provider	6	0.10714286	3.74282391
+industrial internet	things	14	0.21753247	4.53161300
+industrial internet	things iiot	12	0.18831169	4.67870177
+industrial process	industries international inc	6	0.10714286	3.29338655
+industrial process	instruments	6	0.10714286	2.72025705
+industrial process	interface	6	0.10714286	2.74935226
+industrial process	interface instruments	6	0.10714286	2.88792145
+industrial process	international inc	6	0.10714286	3.15985516
+industrial process	international inc designs	6	0.10714286	3.09923054
+industrial process	introduction	6	0.10714286	3.35936912
+industrial process	manufactures	6	0.10714286	2.75439005
+industrial process	manufactures signal	6	0.10714286	2.88792145
+industrial process	manufactures signal interface	6	0.10714286	2.98800490
+industrial process	practical introduction	6	0.10714286	3.62985879
+industrial process	principles	6	0.10714286	3.09923054
+industrial process	principles technologies	6	0.10714286	3.15985516
+industrial process	selling practical introduction	6	0.10714286	3.85300234
+industrial process	signal	6	0.10714286	2.83659208
+industrial process	signal interface	6	0.10714286	2.93671161
+industrial process	signal interface instruments	6	0.10714286	2.98800490
+industrial process	strategies	6	0.10714286	3.06764897
+industrial process	technologies	6	0.10714286	2.05317366
+industrial process contro	industries international inc	6	0.10714286	3.76339018
+industrial process contro	instruments	6	0.10714286	3.19026068
+industrial process contro	interface	6	0.10714286	3.21935589
+industrial process contro	interface instruments	6	0.10714286	3.35792507
+industrial process contro	international inc	6	0.10714286	3.62985879
+industrial process contro	international inc designs	6	0.10714286	3.56923417
+industrial process contro	manufactures	6	0.10714286	3.22439368
+industrial process contro	manufactures signal	6	0.10714286	3.35792507
+industrial process contro	manufactures signal interface	6	0.10714286	3.45800853
+industrial process contro	signal	6	0.10714286	3.30659571
+industrial process contro	signal interface	6	0.10714286	3.40671524
+industrial process contro	signal interface instruments	6	0.10714286	3.45800853
+industrial process control	introduction	6	0.10714286	4.59151280
+industrial process control	practical introduction	6	0.10714286	4.86200247
+industrial process control	principles	6	0.10714286	4.33137422
+industrial process control	principles technologies	6	0.10714286	4.39199884
+industrial process control	selling practical introduction	6	0.10714286	5.08514602
+industrial process control	strategies	6	0.10714286	4.29979265
+industrial process control	technologies	6	0.10714286	3.28531735
+industries	instruments	6	0.10714286	3.12572215
+industries	interface	6	0.10714286	3.15481737
+industries	interface instruments	6	0.10714286	3.29338655
+industries	international	6	0.10714286	3.62985879
+industries	international inc	6	0.10714286	3.56532027
+industries	international inc designs	6	0.10714286	3.50469565
+industries	manufactures	6	0.10714286	3.15985516
+industries	manufactures signal	6	0.10714286	3.29338655
+industries	manufactures signal interface	6	0.10714286	3.39347001
+industries	moore	6	0.10714286	3.50469565
+industries	signal	6	0.10714286	3.24205719
+industries	signal interface	6	0.10714286	3.34217672
+industries	signal interface instruments	6	0.10714286	3.39347001
+industries international	instruments	6	0.10714286	3.33336152
+industries international	interface	6	0.10714286	3.36245673
+industries international	interface instruments	6	0.10714286	3.50102592
+industries international	manufactures	6	0.10714286	3.36749453
+industries international	manufactures signal	6	0.10714286	3.50102592
+industries international	manufactures signal interface	6	0.10714286	3.60110938
+industries international	moore	6	0.10714286	3.71233501
+industries international	signal	6	0.10714286	3.44969655
+industries international	signal interface	6	0.10714286	3.54981608
+industries international	signal interface instruments	6	0.10714286	3.60110938
+industries international inc	instruments	6	0.10714286	3.25925355
+industries international inc	interface	6	0.10714286	3.28834876
+industries international inc	interface instruments	6	0.10714286	3.42691795
+industries international inc	manufactures	6	0.10714286	3.29338655
+industries international inc	manufactures signal	6	0.10714286	3.42691795
+industries international inc	manufactures signal interface	6	0.10714286	3.52700140
+industries international inc	moore	6	0.10714286	3.63822704
+industries international inc	signal	6	0.10714286	3.37558858
+industries international inc	signal interface	6	0.10714286	3.47570811
+industries international inc	signal interface instruments	6	0.10714286	3.52700140
+industry	integration	7	0.09253247	3.81243290
+industry	manufacturing	6	0.09415584	3.40634668
+industry	more	7	0.11201299	2.19830565
+industry	only	6	0.10010823	2.92914239
+industry	products	5	0.06980519	4.01443139
+industry	service	5	0.06980519	5.54976133
+industry	solutions	10	0.23214286	4.26620162
+industry	standards	6	0.08062771	6.32473853
+industry	system	6	0.07467532	2.59399415
+industry	using	6	0.10064935	3.86478214
+information	latest	6	0.10714286	2.61886545
+information	more	20	0.27272727	2.32059650
+information	personal	14	0.17207792	2.33077724
+information	policy	15	0.18993506	2.83067932
+information	privacy	15	0.18993506	2.70766830
+information	privacy policy	15	0.18993506	3.12641161
+information	review	12	0.13636364	2.78458318
+information	store	15	0.18993506	3.51030653
+information	store any	12	0.13636364	3.61126175
+information	store any personal	12	0.13636364	3.94773399
+information	technology	6	0.09956710	3.34674977
+information	topic	6	0.10714286	3.92674371
+information	traffic	12	0.13636364	2.78458318
+information	traffic analytics	12	0.13636364	2.84912170
+information	traffic analytics review	12	0.13636364	2.91811457
+information	website	15	0.18993506	1.52346086
+information accept	more	12	0.13636364	2.63702798
+information accept	policy	12	0.13636364	3.50890085
+information accept	privacy	12	0.13636364	3.38588983
+information accept	privacy policy	12	0.13636364	3.80463314
+information accept	review	12	0.13636364	3.79416184
+information accept	traffic	12	0.13636364	3.79416184
+information accept	traffic analytics	12	0.13636364	3.85870036
+information accept	traffic analytics review	12	0.13636364	3.92769323
+insights	integration	5	0.05681818	5.19016589
+insights	into	6	0.11255411	6.15120467
+insights	report	6	0.09956710	5.39607979
+installation	maintenance	6	0.10714286	4.61068804
+installation	programmable	6	0.10714286	4.27373492
+installation	programmable controllers	6	0.10714286	4.86200247
+installation	programming	6	0.10714286	4.41001735
+installation	start	6	0.10714286	4.25311563
+installation maintenance	programmable	6	0.10714286	4.37909544
+installation maintenance	programmable controllers	6	0.10714286	4.96736299
+installation maintenance	programming	6	0.10714286	4.51537786
+installation maintenance	start	6	0.10714286	4.35847615
+instrumentation	measurement	8	0.14285714	3.74356634
+instrumentation	measurement uncertainty	6	0.10714286	3.49670626
+instrumentation	process	6	0.08766234	1.85732007
+instrumentation	results	7	0.11850649	3.34770580
+instrumentation	select	6	0.10714286	3.56124478
+instrumentation	systems	9	0.15422078	2.93985117
+instrumentation	test	5	0.06980519	5.57614780
+instrumentation	uncertainty	6	0.10714286	3.32485600
+instrumentation	uncertainty analysis	6	0.10714286	3.56124478
+instrumentation	uncertainty analysis results	6	0.10714286	3.56124478
+instrumentation	use	6	0.10714286	2.17866100
+instrumentation	use measurement	6	0.10714286	3.56124478
+instrumentation	use measurement uncertainty	6	0.10714286	3.56124478
+instrumentation systems	measurement	6	0.10714286	3.81218035
+instrumentation systems	measurement uncertainty	6	0.10714286	3.85300234
+instrumentation systems	results	6	0.10714286	3.60319719
+instrumentation systems	select	6	0.10714286	3.91754086
+instrumentation systems	uncertainty	6	0.10714286	3.68115208
+instrumentation systems	uncertainty analysis	6	0.10714286	3.91754086
+instrumentation systems	uncertainty analysis results	6	0.10714286	3.91754086
+instrumentation systems	use	6	0.10714286	2.53495708
+instrumentation systems	use measurement	6	0.10714286	3.91754086
+instrumentation systems	use measurement uncertainty	6	0.10714286	3.91754086
+instruments	interface	6	0.10714286	2.71521925
+instruments	international	6	0.10714286	3.19026068
+instruments	international inc	6	0.10714286	3.12572215
+instruments	international inc designs	6	0.10714286	3.06509753
+instruments	manufactures	6	0.10714286	2.72025705
+instruments	manufactures signal	6	0.10714286	2.85378844
+instruments	manufactures signal interface	6	0.10714286	2.95387190
+instruments	moore industries	6	0.10714286	3.19026068
+instruments	moore industries international	6	0.10714286	3.41340423
+instruments	process	12	0.21428571	2.38015384
+instruments	process contro	6	0.10714286	3.33336152
+instruments	sensors	5	0.08928571	4.81189386
+instruments	signal	6	0.10714286	2.80245907
+instruments	signal interface	6	0.10714286	2.90257860
+intech	magazine	11	0.19642857	7.34690912
+intech	newsletter	6	0.10714286	5.73747121
+intech	newsletter archive	6	0.10714286	6.24829683
+intech	plus	6	0.10714286	5.96061476
+intech plus	newsletter	6	0.10714286	6.40244751
+intech plus	newsletter archive	6	0.10714286	6.91327314
+integrate	into	5	0.11904762	7.02225662
+integrated	system	6	0.06818182	4.98979993
+integrated	systems	5	0.07629870	4.77834299
+integration	integrators	6	0.06818182	4.46875003
+integration	other	5	0.05681818	2.37101714
+integration	projects	7	0.07954545	3.86697389
+integration	system	10	0.11363636	3.43390503
+integration	systems	9	0.14718615	3.36866464
+integrator	integrators	5	0.05681818	4.26392400
+integrator	interstates	5	0.08279221	5.83383517
+integrator	media	5	0.05681818	3.41174808
+integrator	program	5	0.05681818	4.47049817
+integrator	system	11	0.13149351	3.55735447
+integrator	systems	7	0.10551948	3.01335767
+integrator	top	6	0.06818182	4.89927909
+integrator	year	7	0.07954545	4.33621556
+integrator database	system	8	0.09090909	4.64215439
+integrator giants	system	6	0.06818182	5.13463087
+integrators	system	9	0.10227273	3.87018625
+integrators	system integration	6	0.06818182	5.49467783
+integrators	system integrator	5	0.05681818	4.62517926
+integrators	systems	9	0.14123377	3.86902472
+integrators	users	5	0.05681818	5.00697462
+intelligence	machine	5	0.07575758	4.25734750
+intelligence	process	5	0.09415584	3.19235772
+interface	international	6	0.10714286	3.21935589
+interface	international inc	6	0.10714286	3.15481737
+interface	international inc designs	6	0.10714286	3.09419275
+interface	machine	5	0.05681818	2.36419784
+interface	manufactures	6	0.10714286	2.74935226
+interface	manufactures signal	6	0.10714286	2.88288365
+interface	moore	6	0.10714286	3.09419275
+interface	moore industries	6	0.10714286	3.21935589
+interface	moore industries international	6	0.10714286	3.44249944
+interface	process	6	0.10714286	1.71610188
+interface	process contro	6	0.10714286	3.36245673
+interface	signal	6	0.10714286	2.83155428
+interface instruments	international	6	0.10714286	3.35792507
+interface instruments	international inc	6	0.10714286	3.29338655
+interface instruments	international inc designs	6	0.10714286	3.23276193
+interface instruments	manufactures	6	0.10714286	2.88792145
+interface instruments	manufactures signal	6	0.10714286	3.02145284
+interface instruments	moore	6	0.10714286	3.23276193
+interface instruments	moore industries	6	0.10714286	3.35792507
+interface instruments	moore industries international	6	0.10714286	3.58106863
+interface instruments	process	6	0.10714286	1.85467106
+interface instruments	process contro	6	0.10714286	3.50102592
+interface instruments	signal	6	0.10714286	2.97012347
+international	manufactures	6	0.10714286	3.22439368
+international	manufactures signal	6	0.10714286	3.35792507
+international	manufactures signal interface	6	0.10714286	3.45800853
+international	moore	6	0.10714286	3.56923417
+international	moore industries	6	0.10714286	3.69439731
+international	signal	6	0.10714286	3.30659571
+international	signal interface	6	0.10714286	3.40671524
+international	signal interface instruments	6	0.10714286	3.45800853
+international inc	manufactures	6	0.10714286	3.15985516
+international inc	manufactures signal	6	0.10714286	3.29338655
+international inc	manufactures signal interface	6	0.10714286	3.39347001
+international inc	moore	6	0.10714286	3.50469565
+international inc	moore industries	6	0.10714286	3.62985879
+international inc	signal	6	0.10714286	3.24205719
+international inc	signal interface	6	0.10714286	3.34217672
+international inc	signal interface instruments	6	0.10714286	3.39347001
+international inc designs	manufactures	6	0.10714286	3.09923054
+international inc designs	manufactures signal	6	0.10714286	3.23276193
+international inc designs	manufactures signal interface	6	0.10714286	3.33284539
+international inc designs	moore	6	0.10714286	3.44407103
+international inc designs	moore industries	6	0.10714286	3.56923417
+international inc designs	process	6	0.10714286	2.06598016
+international inc designs	process contro	6	0.10714286	3.71233501
+international inc designs	signal	6	0.10714286	3.18143256
+international inc designs	signal interface	6	0.10714286	3.28155210
+international inc designs	signal interface instruments	6	0.10714286	3.33284539
+internet	pioneer	6	0.10714286	3.34844633
+internet	provider	6	0.10714286	3.50517234
+internet	report	5	0.08170996	3.24706724
+internet	software	7	0.11850649	3.25410521
+internet	software provider	6	0.10714286	3.75391144
+internet	things	15	0.24134199	4.64656739
+internet	things iiot	12	0.18831169	4.68978930
+interstates	systems	7	0.11850649	4.88700963
+into	new	6	0.11796537	4.55703792
+into	one	5	0.09415584	5.19752195
+into	work	5	0.11309524	5.80923398
+introduction	practical	6	0.10714286	3.70420960
+introduction	principles	6	0.10714286	3.70420960
+introduction	principles technologies	6	0.10714286	3.76483423
+introduction	selling	6	0.10714286	4.45798141
+introduction	selling practical	6	0.10714286	4.74566348
+introduction	strategies	6	0.10714286	3.67262803
+introduction	technologies	7	0.11850649	2.75895743
+isa	life	6	0.10714286	4.03220377
+isa	life cycle	6	0.10714286	4.14998681
+isa	phase	6	0.10714286	2.82823097
+isa	technical	5	0.08928571	6.22942835
+isa	tr84	6	0.10714286	3.39621500
+isa	understand	6	0.10714286	3.10187068
+isa	understand each	6	0.10714286	4.28351820
+isa	understand each phase	6	0.10714286	4.03220377
+isa tr84	learn	6	0.10714286	3.10359736
+isa tr84	life	6	0.10714286	4.14068441
+isa tr84	life cycle	6	0.10714286	4.25846745
+isa tr84	phase	6	0.10714286	2.93671161
+isa tr84	understand	6	0.10714286	3.21035133
+isa tr84	understand each	6	0.10714286	4.39199884
+isa tr84	understand each phase	6	0.10714286	4.14068441
+job	post	6	0.10714286	8.41735053
+jobs	search	6	0.10714286	6.73301131
+know	need	5	0.06926407	7.71415302
+knowledge	phase	6	0.10714286	3.60368907
+knowledge	practical	6	0.10714286	4.17167311
+knowledge	project	8	0.12987013	4.19774535
+knowledge	provides	6	0.10714286	4.29717301
+knowledge	provides practical	6	0.10714286	4.60699118
+last	name	6	0.10714286	7.47710656
+last	year	5	0.07575758	6.14085315
+latest	news	7	0.13095238	2.96261475
+latest	news articles	6	0.10714286	5.07357898
+latest	receive	6	0.10714286	3.86960618
+latest	sent	6	0.10714286	3.86960618
+latest	topic	7	0.11850649	4.64256778
+latest automation	news	6	0.10714286	3.50302592
+latest automation	news articles	6	0.10714286	5.81466085
+latest automation	receive	6	0.10714286	4.61068804
+latest automation	sent	6	0.10714286	4.61068804
+latest automation content	receive	6	0.10714286	5.42161826
+latest automation content	sent	6	0.10714286	5.42161826
+latest information	topic	6	0.10714286	6.09377516
+leaders	professionals	5	0.08170996	8.12024332
+leading	pioneer	6	0.10714286	3.63023765
+leading	provider	7	0.13095238	3.98763436
+leading	seqent	6	0.10714286	4.03570276
+leading	software	6	0.10714286	3.43509183
+leading	software provider	6	0.10714286	4.03570276
+leading industrial	pioneer	6	0.10714286	3.91754086
+leading industrial	provider	6	0.10714286	4.07426687
+leading industrial	seqent	6	0.10714286	4.32300597
+leading industrial	software	6	0.10714286	3.72239504
+leading industrial	software provider	6	0.10714286	4.32300597
+leading industrial automation	pioneer	6	0.10714286	4.02290138
+leading industrial automation	provider	6	0.10714286	4.17962739
+leading industrial automation	seqent	6	0.10714286	4.42836649
+leading industrial automation	software	6	0.10714286	3.82775556
+leading industrial automation	software provider	6	0.10714286	4.42836649
+learn	life	6	0.10714286	3.67896150
+learn	life cycle	6	0.10714286	3.79674454
+learn	more	18	0.30627706	2.75562849
+learn	more about	10	0.16396104	5.87618608
+learn	programmable	6	0.10714286	3.34200838
+learn	programmable controllers	6	0.10714286	3.93027593
+learn	tr84	6	0.10714286	3.04297274
+learning	machine	11	0.22456710	5.31926555
+learning	more	5	0.10660173	3.33220768
+learning	technologies	5	0.10660173	3.62382210
+less	more	5	0.06331169	4.93961307
+life	tr84	6	0.10714286	4.08005979
+life cycle	tr84	6	0.10714286	4.19784283
+linking	news	5	0.09415584	5.70025050
+listen	matter	5	0.09415584	4.71441155
+listen	message	5	0.09415584	5.89041050
+listen	news	6	0.10551948	2.46489581
+listen	news page	6	0.10551948	4.28097259
+listen	news report	6	0.10551948	3.81225183
+listen	news stories	6	0.10551948	5.19726332
+listen	page	6	0.10551948	4.23683303
+listen	part	6	0.10551948	3.75973977
+listen	plg	6	0.10551948	5.89041050
+listen	pls	5	0.08170996	5.19726332
+listen	plz	6	0.10551948	5.31697129
+listen	program	5	0.09415584	4.14371252
+listen	question	6	0.11201299	5.89041050
+listen	radio	6	0.10551948	4.55946624
+listen	radio listen	5	0.09415584	5.19726332
+listen	report	6	0.10551948	3.15437938
+listen	see	6	0.10551948	4.70350561
+listen	states	5	0.09415584	4.73049769
+listen	stories	6	0.10551948	5.19726332
+listen	united	5	0.09415584	4.73049769
+listen	united states	5	0.09415584	5.19726332
+listen	wives	6	0.10551948	5.89041050
+listen	www	5	0.09415584	4.25376003
+listing	options	6	0.10714286	6.62559106
+listing	purchase	6	0.10714286	6.62559106
+listing	submit	6	0.10714286	6.25786628
+listing options	purchase	6	0.10714286	8.01188543
+logic	plcs	5	0.05681818	6.18375831
+logic	programmable	6	0.06818182	5.27703703
+logic controllers	plcs	5	0.05681818	6.87690549
+logic controllers	programmable	6	0.06818182	5.97018421
+logic controllers plcs	programmable	5	0.05681818	6.57632001
+long	term	9	0.17099567	8.64302253
+machine	manufacturers	8	0.12987013	6.18159615
+machine	more	6	0.09307359	1.86993896
+machine	process	5	0.09415584	1.84108020
+machine	provide	5	0.06980519	4.63287976
+machine	safety	9	0.14123377	4.92065652
+machine	technologies	5	0.09415584	2.17311420
+machine	tools	7	0.11850649	4.67599784
+machine	tools cnc	6	0.10714286	5.48844897
+machine	tools cnc dnc	6	0.10714286	6.18159615
+maintenance	programmable	6	0.10714286	4.37909544
+maintenance	programmable controllers	6	0.10714286	4.96736299
+maintenance	programming	6	0.10714286	4.51537786
+maintenance	start	6	0.10714286	4.35847615
+make	more	10	0.18831169	3.63641925
+make	work	5	0.11309524	6.03034580
+making	more	6	0.08712121	3.67013172
+making	professionals	6	0.09361472	6.92264920
+malec	solutions	6	0.10714286	3.93463682
+malec	successfully	6	0.10714286	4.20141426
+malec	successfully designed	6	0.10714286	4.28145697
+malec	wunderlich	8	0.12987013	4.61460141
+management	manufacturing	7	0.11850649	3.85717294
+management	manufacturing operations	7	0.11850649	6.54554836
+management	operations	9	0.15422078	5.97546127
+management	plant	6	0.10714286	4.76649554
+management	plant asset	6	0.10714286	6.54554836
+management	process	6	0.11796537	2.43047217
+management	project	5	0.06926407	3.10979859
+management	software	5	0.08820346	3.26551395
+management	systems	8	0.13528139	3.08507628
+mandatory	necessary	12	0.13636364	2.42520440
+mandatory	necessary cookies	12	0.13636364	2.63492493
+mandatory	non	12	0.13636364	2.76468416
+mandatory	non necessary	12	0.13636364	2.77802577
+mandatory	non necessary cookies	12	0.13636364	2.77802577
+mandatory	prior	12	0.13636364	3.55121566
+mandatory	procure	12	0.13636364	3.39706498
+mandatory	procure user	12	0.13636364	3.63822704
+mandatory	procure user consent	12	0.13636364	3.73353722
+mandatory	running	12	0.13636364	3.55121566
+mandatory	termed	12	0.13636364	2.70391780
+mandatory	user	12	0.13636364	2.38938848
+mandatory	user consent	12	0.13636364	3.63822704
+mandatory	user consent prior	12	0.13636364	3.73353722
+manufactures	moore	6	0.10714286	3.09923054
+manufactures	moore industries	6	0.10714286	3.22439368
+manufactures	moore industries international	6	0.10714286	3.44753723
+manufactures	process	6	0.10714286	1.72113967
+manufactures	process contro	6	0.10714286	3.36749453
+manufactures	signal	6	0.10714286	2.83659208
+manufactures	signal interface	6	0.10714286	2.93671161
+manufactures	signal interface instruments	6	0.10714286	2.98800490
+manufactures signal	moore	6	0.10714286	3.23276193
+manufactures signal	moore industries	6	0.10714286	3.35792507
+manufactures signal	moore industries international	6	0.10714286	3.58106863
+manufactures signal	process	6	0.10714286	1.85467106
+manufactures signal	process contro	6	0.10714286	3.50102592
+manufactures signal interface	moore	6	0.10714286	3.33284539
+manufactures signal interface	moore industries	6	0.10714286	3.45800853
+manufactures signal interface	moore industries international	6	0.10714286	3.68115208
+manufactures signal interface	process	6	0.10714286	1.95475452
+manufactures signal interface	process contro	6	0.10714286	3.60110938
+manufacturing	next	5	0.06980519	4.95064855
+manufacturing	oil	6	0.10660173	4.40260501
+manufacturing	operations	7	0.11850649	5.48781306
+manufacturing	operations management	7	0.11850649	6.32131760
+manufacturing	other	5	0.07629870	2.24233871
+manufacturing	smart	6	0.09415584	5.36007548
+manufacturing	technologies	7	0.09253247	2.29544390
+manufacturing	using	7	0.12391775	4.06933654
+mation	otto	8	0.14285714	4.23339381
+mation comic	otto	8	0.14285714	4.69769942
+mation comic caption	otto	6	0.10714286	5.01615315
+mation comics	otto	6	0.10714286	6.40244751
+matter	subject	6	0.10551948	6.96509820
+matter experts	subject	6	0.10551948	8.02715290
+measurement	results	6	0.10714286	3.27469312
+measurement	select	6	0.10714286	3.58903680
+measurement	select instrumentation	6	0.10714286	3.81218035
+measurement	select instrumentation systems	6	0.10714286	3.89919172
+measurement	systems	8	0.14285714	2.89110311
+measurement	uncertainty	6	0.10714286	3.35264802
+measurement	uncertainty analysis	6	0.10714286	3.58903680
+measurement	uncertainty analysis results	6	0.10714286	3.58903680
+measurement	use	6	0.10714286	2.20645301
+measurement uncertainty	results	6	0.10714286	3.31551512
+measurement uncertainty	select	6	0.10714286	3.62985879
+measurement uncertainty	select instrumentation	6	0.10714286	3.85300234
+measurement uncertainty	select instrumentation systems	6	0.10714286	3.94001372
+measurement uncertainty	systems	6	0.10714286	2.64424303
+measurement uncertainty	uncertainty	6	0.10714286	3.39347001
+measurement uncertainty	uncertainty analysis	6	0.10714286	3.62985879
+measurement uncertainty	uncertainty analysis results	6	0.10714286	3.62985879
+measurement uncertainty	use	6	0.10714286	2.24727501
+media	recognition	7	0.07954545	3.66167266
+media	system	5	0.05681818	2.43022366
+media	system integrator	5	0.05681818	3.77300334
+media	team	7	0.07954545	4.02346270
+media	technology	5	0.05681818	3.66286384
+media	wtwh	6	0.06818182	6.43426138
+media	www	5	0.05681818	4.29251596
+media	www controleng	5	0.05681818	5.33564909
+media	www controleng com	5	0.05681818	5.74111420
+media editorial	recognition	7	0.07954545	4.68983329
+media editorial	team	7	0.07954545	5.05162333
+media editorial team	recognition	7	0.07954545	4.43851886
+mentioned	topics	7	0.07954545	4.37602856
+mes	software	7	0.11850649	6.02498014
+methods	minimize	6	0.10714286	3.98653373
+methods	minimize risk	6	0.10714286	4.12006513
+methods	risk	6	0.10714286	3.98653373
+methods	smoothly	6	0.10714286	3.29338655
+methods	smoothly execute	6	0.10714286	3.50102592
+methods	smoothly execute analyzer	6	0.10714286	3.76339018
+methods	systems	6	0.10714286	2.37230932
+methods	systems projects	6	0.10714286	3.98653373
+minimize	risk	6	0.10714286	4.95161463
+mining	process	6	0.14285714	4.29305770
+moore	signal	6	0.10714286	3.18143256
+moore	signal interface	6	0.10714286	3.28155210
+moore	signal interface instruments	6	0.10714286	3.33284539
+moore industries	signal	6	0.10714286	3.30659571
+moore industries	signal interface	6	0.10714286	3.40671524
+moore industries	signal interface instruments	6	0.10714286	3.45800853
+moore industries international	signal	6	0.10714286	3.52973926
+moore industries international	signal interface	6	0.10714286	3.62985879
+moore industries international	signal interface instruments	6	0.10714286	3.68115208
+more	need	5	0.06331169	3.01717528
+more	now	8	0.16612554	4.31907161
+more	one	5	0.06926407	2.80785337
+more	other	6	0.08712121	0.99327866
+more	policy	15	0.18993506	2.21312050
+more	privacy	15	0.18993506	2.09010948
+more	privacy policy	15	0.18993506	2.50885279
+more	process	8	0.16558442	1.16362693
+more	program	5	0.06926407	2.88589006
+more	read	10	0.19642857	3.92726113
+more	reliable	6	0.10551948	4.93961307
+more	review	12	0.13636364	2.16702435
+more	see	6	0.06818182	3.31599053
+more	system	5	0.06331169	1.04378894
+more	systems	5	0.06926407	0.80971035
+more	technologies	7	0.11093074	1.09508580
+more	time	7	0.16666667	2.84486717
+more	today	6	0.11255411	2.37023567
+more	traffic	12	0.13636364	2.16702435
+more	traffic analytics	12	0.13636364	2.23156287
+more	traffic analytics review	12	0.13636364	2.30055574
+more	uipath	9	0.21428571	1.97205168
+more	understanding	5	0.11904762	3.33017516
+more	use	9	0.15854978	1.24088467
+more	using	5	0.10119048	2.48501863
+more	value	5	0.10660173	3.54196212
+more	year	5	0.07575758	2.50474737
+more information	policy	15	0.18993506	3.72884440
+more information	privacy	15	0.18993506	3.60583338
+more information	privacy policy	15	0.18993506	4.02457669
+more information	review	12	0.13636364	3.68274825
+more information	traffic	12	0.13636364	3.68274825
+more information	traffic analytics	12	0.13636364	3.74728678
+more information	traffic analytics review	12	0.13636364	3.81627965
+more information accept	policy	12	0.13636364	3.61426137
+more information accept	privacy	12	0.13636364	3.49125035
+more information accept	privacy policy	12	0.13636364	3.90999366
+more information accept	review	12	0.13636364	3.89952236
+more information accept	traffic	12	0.13636364	3.89952236
+more information accept	traffic analytics	12	0.13636364	3.96406088
+more information accept	traffic analytics review	12	0.13636364	4.03305375
+most	one	5	0.08820346	4.01582448
+most	platform	6	0.10714286	2.75598129
+most	posts	5	0.11904762	2.51135585
+most	problems	6	0.10714286	3.05644309
+most	read	6	0.13041126	4.48390640
+most	read posts	5	0.11904762	5.90586425
+most	russell	6	0.10714286	3.19781404
+most	russell selects	6	0.10714286	3.13327552
+most	selects	6	0.10714286	3.07265090
+most	solves	6	0.10714286	3.07265090
+most	solves complex	6	0.10714286	3.26680692
+most	solves complex automation	6	0.10714286	3.42095760
+most	technologies	8	0.14231602	2.31048103
+most	technologies solves	6	0.10714286	3.13327552
+most	technologies solves complex	6	0.10714286	3.34091489
+most appropriate	platform	6	0.10714286	3.12740142
+most appropriate	problems	6	0.10714286	3.42786322
+most appropriate	russell	6	0.10714286	3.56923417
+most appropriate	russell selects	6	0.10714286	3.50469565
+most appropriate	selects	6	0.10714286	3.44407103
+most appropriate	solves	6	0.10714286	3.44407103
+most appropriate	solves complex	6	0.10714286	3.63822704
+most appropriate	solves complex automation	6	0.10714286	3.79237772
+most appropriate	technologies	6	0.10714286	2.39801415
+most appropriate	technologies solves	6	0.10714286	3.50469565
+most appropriate	technologies solves complex	6	0.10714286	3.71233501
+most appropriate platform	problems	6	0.10714286	3.42786322
+most appropriate platform	provid	6	0.10714286	3.56923417
+most appropriate platform	russell	6	0.10714286	3.56923417
+most appropriate platform	russell selects	6	0.10714286	3.50469565
+most appropriate platform	selects	6	0.10714286	3.44407103
+most appropriate platform	solves	6	0.10714286	3.44407103
+most appropriate platform	solves complex	6	0.10714286	3.63822704
+most appropriate platform	solves complex automation	6	0.10714286	3.79237772
+most appropriate platform	technologies	6	0.10714286	2.39801415
+most appropriate platform	technologies solves	6	0.10714286	3.50469565
+most appropriate platform	technologies solves complex	6	0.10714286	3.71233501
+most read	posts	5	0.11904762	5.61062880
+motion	motors	5	0.06331169	7.09058267
+motion	robotics	5	0.06331169	6.97404885
+navigate	out	12	0.13636364	3.27663255
+navigate	through	12	0.13636364	3.73032111
+navigate	uses	12	0.13636364	4.17700530
+navigate	uses cookies	12	0.13636364	4.22494476
+navigate	website	12	0.13636364	1.93931813
+navigate	website out	12	0.13636364	4.10716172
+navigate	website uses	12	0.13636364	4.35847615
+navigate	website uses cookies	12	0.13636364	4.35847615
+navigate	while	12	0.13636364	3.72941408
+navigate through	out	12	0.13636364	3.35667526
+navigate through	uses	12	0.13636364	4.25704800
+navigate through	uses cookies	12	0.13636364	4.30498747
+navigate through	website	12	0.13636364	2.01936083
+navigate through	website out	12	0.13636364	4.18720443
+navigate through	website uses	12	0.13636364	4.43851886
+navigate through	website uses cookies	12	0.13636364	4.43851886
+navigate through	while	12	0.13636364	3.80945679
+necessary	non	12	0.13636364	1.98697959
+necessary	other	12	0.13636364	1.76010806
+necessary	other embedded	12	0.13636364	2.00032121
+necessary	other embedded contents	12	0.13636364	2.03954192
+necessary	particularly	12	0.13636364	3.46665828
+necessary	procure	12	0.13636364	2.61936041
+necessary	procure user	12	0.13636364	2.86052247
+necessary	procure user consent	12	0.13636364	2.95583265
+necessary	stored	12	0.13636364	2.95583265
+necessary	termed	12	0.13636364	1.92621323
+necessary	used	12	0.13636364	2.08434006
+necessary	used specifically	12	0.13636364	2.03954192
+necessary	user	12	0.13636364	1.61168391
+necessary	user consent	12	0.13636364	2.86052247
+necessary	user consent prior	12	0.13636364	2.95583265
+necessary	via analytics ads	12	0.13636364	2.08036391
+necessary	website	12	0.13636364	0.89334957
+necessary cookies	non	12	0.13636364	2.19670012
+necessary cookies	other	12	0.13636364	1.96982859
+necessary cookies	other embedded	12	0.13636364	2.21004174
+necessary cookies	other embedded contents	12	0.13636364	2.24926245
+necessary cookies	prior	12	0.13636364	2.98323163
+necessary cookies	procure	12	0.13636364	2.82908095
+necessary cookies	procure user	12	0.13636364	3.07024300
+necessary cookies	procure user consent	12	0.13636364	3.16555318
+necessary cookies	termed	12	0.13636364	2.13593377
+necessary cookies	user	12	0.13636364	1.82140444
+necessary cookies	user consent	12	0.13636364	3.07024300
+necessary cookies	user consent prior	12	0.13636364	3.16555318
+necessary cookies	via analytics ads	12	0.13636364	2.29008444
+necessary cookies	website	12	0.13636364	1.10307010
+need	without	5	0.08820346	7.71415302
+needs	process	5	0.10064935	4.89919350
+networks	wireless	12	0.18831169	7.32380155
+new	people	6	0.11850649	5.61555748
+new	process	7	0.14177489	2.61782425
+new	products	11	0.17640693	5.16582882
+new	some	7	0.10497835	3.84306477
+new	system	5	0.06980519	2.75086532
+new	technologies	6	0.10606061	2.65962840
+new	use	5	0.07575758	2.11179240
+newest	today	7	0.16666667	4.41240771
+newest	week	7	0.16666667	3.11903317
+newest articles	today	7	0.16666667	4.88241134
+newest articles	week	7	0.16666667	3.58903680
+newest articles every	today	7	0.16666667	5.39323697
+newest articles every	week	7	0.16666667	4.09986242
+news	news page	6	0.10551948	4.09081258
+news	news report	6	0.10551948	3.62209183
+news	news stories	6	0.10551948	5.00710332
+news	page	7	0.12932900	4.25013702
+news	radio	6	0.10551948	4.36930623
+news	radio listen	5	0.09415584	5.00710332
+news	really	5	0.08170996	4.31395614
+news	really exciting	5	0.08170996	5.70025050
+news	report	6	0.10551948	2.96421937
+news	resources	7	0.12500000	3.39939851
+news	states	5	0.09415584	4.54033768
+news	stories	6	0.10551948	5.00710332
+news	united	5	0.09415584	4.54033768
+news	united states	5	0.09415584	5.00710332
+news	world	5	0.09415584	4.48087961
+news	www	6	0.10551948	4.17754428
+news page	news report	6	0.10551948	5.43816861
+news page	page	6	0.10551948	5.86274980
+news page	report	6	0.10551948	4.78029615
+news report	page	6	0.10551948	5.39402904
+news report	radio	5	0.09415584	5.60271799
+news report	really	5	0.08170996	5.66131216
+news report	report	5	0.08170996	4.05585567
+newsletter	plus	6	0.10714286	6.11476544
+newsletter archive	plus	6	0.10714286	6.62559106
+newsletters	subscribe	5	0.08928571	6.32754620
+non	other	13	0.16017316	2.26051818
+non	other embedded	12	0.13636364	2.33980096
+non	other embedded contents	12	0.13636364	2.37902168
+non	procure	12	0.13636364	2.95884017
+non	procure user	12	0.13636364	3.20000223
+non	procure user consent	12	0.13636364	3.29531241
+non	termed	12	0.13636364	2.26569299
+non	user	13	0.16017316	2.11209404
+non	user consent	12	0.13636364	3.20000223
+non	user consent prior	12	0.13636364	3.29531241
+non	via analytics	12	0.13636364	2.37902168
+non	via analytics ads	12	0.13636364	2.41984367
+non necessary	other	12	0.13636364	2.11292943
+non necessary	other embedded	12	0.13636364	2.35314258
+non necessary	other embedded contents	12	0.13636364	2.39236329
+non necessary	procure	12	0.13636364	2.97218179
+non necessary	procure user	12	0.13636364	3.21334385
+non necessary	procure user consent	12	0.13636364	3.30865403
+non necessary	termed	12	0.13636364	2.27903461
+non necessary	user	12	0.13636364	1.96450529
+non necessary	user consent	12	0.13636364	3.21334385
+non necessary	user consent prior	12	0.13636364	3.30865403
+non necessary	via analytics	12	0.13636364	2.39236329
+non necessary	via analytics ads	12	0.13636364	2.43318529
+non necessary cookies	other	12	0.13636364	2.11292943
+non necessary cookies	other embedded	12	0.13636364	2.35314258
+non necessary cookies	other embedded contents	12	0.13636364	2.39236329
+non necessary cookies	prior	12	0.13636364	3.12633247
+non necessary cookies	procure	12	0.13636364	2.97218179
+non necessary cookies	procure user	12	0.13636364	3.21334385
+non necessary cookies	procure user consent	12	0.13636364	3.30865403
+non necessary cookies	termed	12	0.13636364	2.27903461
+non necessary cookies	user	12	0.13636364	1.96450529
+non necessary cookies	user consent	12	0.13636364	3.21334385
+non necessary cookies	user consent prior	12	0.13636364	3.30865403
+non necessary cookies	via analytics	12	0.13636364	2.39236329
+non necessary cookies	via analytics ads	12	0.13636364	2.43318529
+oil	power	6	0.10714286	4.89174126
+oil	power generation	5	0.08928571	6.50370125
+one	select	6	0.10714286	4.70692458
+one	time	5	0.10660173	4.87333282
+online	training	8	0.12987013	8.48796810
+only	option	13	0.14772727	3.65641426
+only	properly	12	0.13636364	2.83837380
+only	security	12	0.13636364	2.84046454
+only	security features	12	0.13636364	2.89244102
+only	stored	12	0.13636364	3.48022769
+only	website	12	0.13636364	1.41774461
+only includes	properly	12	0.13636364	3.21684648
+only includes	security	12	0.13636364	3.21893722
+only includes	security features	12	0.13636364	3.27091370
+only includes	website	12	0.13636364	1.79621728
+only includes cookies	properly	12	0.13636364	3.28583935
+only includes cookies	security	12	0.13636364	3.28793009
+only includes cookies	security features	12	0.13636364	3.33990657
+only includes cookies	website	12	0.13636364	1.86521015
+operational	process	5	0.09415584	3.98982321
+operational	technology	5	0.06980519	5.76479367
+opt	opting	12	0.13636364	5.13166604
+opt	opting out	12	0.13636364	5.13166604
+opt	option	12	0.13636364	4.87113496
+opt	out	12	0.13636364	4.04982244
+opt out	opting	12	0.13636364	4.97751536
+opt out	opting out	12	0.13636364	4.97751536
+opt out	option	12	0.13636364	4.71698428
+opt out	out	12	0.13636364	3.89567176
+opt out	some	12	0.13636364	4.47901022
+opting	option	12	0.13636364	4.71698428
+opting	out	12	0.13636364	3.89567176
+opting	some	12	0.13636364	4.47901022
+opting out	option	12	0.13636364	4.71698428
+opting out	out	12	0.13636364	3.89567176
+opting out	some	12	0.13636364	4.47901022
+option	out	12	0.13636364	3.63514067
+options	purchase	6	0.10714286	6.91327314
+options	purchase listing	6	0.10714286	8.01188543
+organizations	percent	5	0.08225108	7.33961634
+organizations	within	5	0.06926407	6.59500116
+other	personal	12	0.13636364	1.91200902
+other	personal data	12	0.13636364	2.23553175
+other	personal data via	12	0.13636364	2.37529369
+other	systems	9	0.14015152	1.94592104
+other	termed	12	0.13636364	2.03882146
+other	user	12	0.13636364	1.72429214
+other	user personal	12	0.13636364	2.23553175
+other	user personal data	12	0.13636364	2.32650353
+other	via	12	0.13636364	2.15215014
+other	via analytics	12	0.13636364	2.15215014
+other	via analytics ads	12	0.13636364	2.19297214
+other embedded	personal	12	0.13636364	2.15222217
+other embedded	personal data	12	0.13636364	2.47574490
+other embedded	personal data via	12	0.13636364	2.61550685
+other embedded	termed	12	0.13636364	2.27903461
+other embedded	user	12	0.13636364	1.96450529
+other embedded	user personal	12	0.13636364	2.47574490
+other embedded	user personal data	12	0.13636364	2.56671668
+other embedded	via	12	0.13636364	2.39236329
+other embedded	via analytics	12	0.13636364	2.39236329
+other embedded	via analytics ads	12	0.13636364	2.43318529
+other embedded contents	personal	12	0.13636364	2.19144288
+other embedded contents	personal data	12	0.13636364	2.51496562
+other embedded contents	personal data via	12	0.13636364	2.65472756
+other embedded contents	termed	12	0.13636364	2.31825532
+other embedded contents	user	12	0.13636364	2.00372600
+other embedded contents	user personal	12	0.13636364	2.51496562
+other embedded contents	user personal data	12	0.13636364	2.60593739
+other embedded contents	via	12	0.13636364	2.43158401
+other embedded contents	via analytics	12	0.13636364	2.43158401
+other embedded contents	via analytics ads	12	0.13636364	2.47240600
+out	some	14	0.18398268	3.69668315
+out	through	13	0.16017316	3.42844708
+out	uipath	5	0.11904762	2.28623384
+out	website	12	0.13636364	1.47651373
+out	while	12	0.13636364	3.26660968
+over	time	9	0.19588745	5.48177330
+over	year	6	0.08712121	5.11987102
+over	years	7	0.10551948	6.90723082
+overview	privacy	12	0.13636364	5.68847492
+pacs	plcs	5	0.05681818	7.66536285
+page	report	6	0.10551948	4.73615658
+paper	white	12	0.20075758	7.94513975
+papers	white	8	0.14285714	7.94513975
+part	part part	6	0.10551948	6.42165524
+part	part part part	5	0.08170996	6.30194727
+part	pls	5	0.08170996	6.30194727
+part	plz	5	0.08170996	6.16593552
+part part	part part part	5	0.08170996	7.85917879
+particularly	website	12	0.13636364	2.71250801
+particularly necessary	used	12	0.13636364	3.74934783
+particularly necessary	used specifically	12	0.13636364	3.70454968
+particularly necessary	website	12	0.13636364	2.55835733
+party	third	14	0.18398268	4.40279454
+party	understand	12	0.13636364	3.64603021
+party	use	12	0.13636364	2.68295390
+party	use third	12	0.13636364	4.22984073
+party	website	12	0.13636364	2.16735765
+party cookies	third	12	0.13636364	4.24296326
+party cookies	understand	12	0.13636364	3.78571547
+party cookies	use	12	0.13636364	2.82263915
+party cookies	use third	12	0.13636364	4.36952599
+party cookies	website	12	0.13636364	2.30704291
+past	year	5	0.07575758	6.36918766
+past	years	5	0.06980519	7.88312225
+people	technologies	5	0.08225108	3.93254278
+percent	respondents	6	0.08712121	7.47821588
+personal	specifically	12	0.13636364	2.23226487
+personal	store	12	0.13636364	3.03209620
+personal	store any	12	0.13636364	3.46440856
+personal	used	12	0.13636364	2.23624102
+personal	used specifically	12	0.13636364	2.19144288
+personal	user	13	0.16017316	1.92451524
+personal	via	12	0.13636364	2.19144288
+personal	via analytics	12	0.13636364	2.19144288
+personal	via analytics ads	12	0.13636364	2.23226487
+personal	website	12	0.13636364	1.04525053
+personal data	specifically	12	0.13636364	2.55578761
+personal data	termed	12	0.13636364	2.40163693
+personal data	used	12	0.13636364	2.55976376
+personal data	used specifically	12	0.13636364	2.51496562
+personal data	user	12	0.13636364	2.08710761
+personal data	via	12	0.13636364	2.51496562
+personal data	via analytics	12	0.13636364	2.51496562
+personal data	via analytics ads	12	0.13636364	2.55578761
+personal data via	specifically	12	0.13636364	2.69554955
+personal data via	termed	12	0.13636364	2.54139887
+personal data via	used	12	0.13636364	2.69952570
+personal data via	used specifically	12	0.13636364	2.65472756
+personal data via	user	12	0.13636364	2.22686955
+personal information	store	12	0.13636364	4.88167524
+personal information	store any	12	0.13636364	5.31398760
+personal information	website	12	0.13636364	2.89482957
+personalization	review	12	0.13636364	3.69885166
+personalization	traffic	12	0.13636364	3.69885166
+personalization	traffic analytics	12	0.13636364	3.76339018
+personalization	traffic analytics review	12	0.13636364	3.83238305
+personalization	use	12	0.13636364	2.62196846
+phase	practical	6	0.10714286	2.87608699
+phase	practical knowledge	6	0.10714286	3.62985879
+phase	project	6	0.10714286	2.70978734
+phase	provides	6	0.10714286	3.00158689
+phase	provides practical	6	0.10714286	3.31140506
+phase	provides practical knowledge	6	0.10714286	3.40671524
+phase	reference	6	0.10714286	3.22439368
+phase	reference defines	6	0.10714286	3.22439368
+phase	reference defines each	6	0.10714286	3.22439368
+phase	reinventing	6	0.10714286	3.07024300
+phase	tr84	6	0.10714286	2.87608699
+phase	understand	6	0.10714286	2.58174267
+phase	understand each	6	0.10714286	3.76339018
+phase	wheel	6	0.10714286	3.00125013
+pick	rest	6	0.10714286	5.42161826
+pick	take	6	0.10714286	5.08659007
+pick	take care	6	0.10714286	5.42161826
+pick	topics	6	0.10714286	4.24249717
+pioneer	provider	6	0.10714286	3.48648021
+pioneer	software	6	0.10714286	3.13460838
+pioneer	software provider	6	0.10714286	3.73521931
+pioneer	things	6	0.10714286	3.81582334
+pioneer	things iiot	6	0.10714286	4.10716172
+plant	system	5	0.05681818	3.32740718
+plant engineering	system	6	0.06818182	4.23668928
+platform	problems	6	0.10714286	3.11119361
+platform	provid	6	0.10714286	3.25256456
+platform	russell	6	0.10714286	3.25256456
+platform	russell selects	6	0.10714286	3.18802604
+platform	selects	6	0.10714286	3.12740142
+platform	solves	6	0.10714286	3.12740142
+platform	solves complex	6	0.10714286	3.32155743
+platform	solves complex automation	6	0.10714286	3.47570811
+platform	technologies	6	0.10714286	2.08134454
+platform	technologies solves	6	0.10714286	3.18802604
+platform	technologies solves complex	6	0.10714286	3.39566540
+platform	uipath	8	0.19047619	2.87527033
+plcs	programmable	5	0.05681818	4.49687847
+plcs	programmable logic	5	0.05681818	6.50221204
+plcs	programmable logic controllers	5	0.05681818	7.66536285
+podcasts	videos	6	0.10714286	9.11049771
+policy	privacy	27	0.43398268	3.78830473
+policy	privacy cookies	12	0.13636364	5.81148595
+policy	review	12	0.13636364	3.03889722
+policy	traffic	12	0.13636364	3.03889722
+policy	traffic analytics	12	0.13636364	3.10343574
+policy	traffic analytics review	12	0.13636364	3.17242862
+policy	view	5	0.08928571	4.08871935
+posts	read	5	0.11904762	4.09750157
+posts	send	11	0.26190476	2.65429908
+posts	straight	12	0.28571429	3.27525389
+posts	subscribing each week	11	0.26190476	3.04567945
+posts	week	11	0.26190476	2.59242368
+posts straight	send	11	0.26190476	2.86245484
+posts straight	subscribing each week	11	0.26190476	3.25383521
+posts straight	week	11	0.26190476	2.80057944
+power	protection	5	0.06331169	6.80539055
+power	supplies	5	0.06980519	6.80539055
+power	utilities	9	0.16071429	5.92823973
+power energy	utilities	6	0.10714286	7.82788178
+practical	principles	6	0.10714286	3.44407103
+practical	principles technologies	6	0.10714286	3.50469565
+practical	project	6	0.10714286	3.27777137
+practical	provides	6	0.10714286	3.56957093
+practical	reference defines each	6	0.10714286	3.79237772
+practical	selling	6	0.10714286	4.19784283
+practical	strategies	6	0.10714286	3.41248945
+practical	technologies	6	0.10714286	2.39801415
+practical introduction	principles	6	0.10714286	3.97469928
+practical introduction	principles technologies	6	0.10714286	4.03532390
+practical introduction	selling	6	0.10714286	4.72847108
+practical introduction	strategies	6	0.10714286	3.94311770
+practical introduction	technologies	6	0.10714286	2.92864240
+practical knowledge	project	6	0.10714286	4.03154318
+practical knowledge	provides	6	0.10714286	4.32334273
+practical knowledge	reference defines each	6	0.10714286	4.54614952
+president	vice	5	0.10660173	9.11556102
+principles	process	6	0.10714286	2.06598016
+principles	process control	6	0.10714286	4.50851442
+principles	selling	6	0.10714286	4.19784283
+principles	selling practical	6	0.10714286	4.48552490
+principles	selling practical introduction	6	0.10714286	4.19784283
+principles	strategies	6	0.10714286	3.41248945
+principles	technologies	6	0.10714286	2.39801415
+principles technologies	process	6	0.10714286	2.12660478
+principles technologies	process control	6	0.10714286	4.56913904
+principles technologies	selling	6	0.10714286	4.25846745
+principles technologies	selling practical	6	0.10714286	4.54614952
+principles technologies	selling practical introduction	6	0.10714286	4.25846745
+principles technologies	strategies	6	0.10714286	3.47311408
+prior	procure	12	0.13636364	3.74537168
+prior	procure user	12	0.13636364	3.98653373
+prior	procure user consent	12	0.13636364	4.08184391
+prior	running	12	0.13636364	3.89952236
+prior	user	12	0.13636364	2.73769517
+prior	user consent	12	0.13636364	3.98653373
+prior	website	12	0.13636364	2.01936083
+privacy	review	12	0.13636364	2.91588620
+privacy	traffic	12	0.13636364	2.91588620
+privacy	traffic analytics	12	0.13636364	2.98042472
+privacy	traffic analytics review	12	0.13636364	3.04941759
+privacy	view	5	0.08928571	3.96570833
+privacy policy	review	12	0.13636364	3.33462951
+privacy policy	traffic	12	0.13636364	3.33462951
+privacy policy	traffic analytics	12	0.13636364	3.39916803
+privacy policy	traffic analytics review	12	0.13636364	3.46816090
+privacy policy	view	5	0.08928571	4.38445164
+problems	provid	6	0.10714286	3.55302636
+problems	solve	5	0.10119048	6.26107656
+problems	solves	6	0.10714286	3.42786322
+problems	solves complex	6	0.10714286	3.62201923
+problems	solves complex automation	6	0.10714286	3.77616991
+problems	technologies	6	0.10714286	2.38180634
+problems	technologies solves	6	0.10714286	3.48848784
+problems	technologies solves complex	6	0.10714286	3.69612720
+process	robotic	14	0.31493506	3.22135854
+process	rpa	11	0.24945887	2.71726977
+process	safety	13	0.19967532	3.98453011
+process	signal	7	0.11850649	1.90414639
+process	signal interface	6	0.10714286	1.90346123
+process	signal interface instruments	6	0.10714286	1.95475452
+process	software	6	0.09307359	1.67290337
+process	start	9	0.12716450	2.51571500
+process	strategies	6	0.10714286	2.03439858
+process	systems	9	0.14015152	1.47408857
+process	technologies	9	0.16612554	1.45850400
+process	time	8	0.15367965	2.72332205
+process	uipath	9	0.21428571	1.93163210
+process automation	robotic	14	0.31493506	5.77107333
+process automation	rpa	11	0.24945887	5.26698456
+process automation rpa	robotic	10	0.22564935	6.35445934
+process contro	signal	6	0.10714286	3.44969655
+process contro	signal interface	6	0.10714286	3.54981608
+process contro	signal interface instruments	6	0.10714286	3.60110938
+process control	strategies	6	0.10714286	4.47693285
+process control	systems	5	0.06331169	3.12196871
+process control	technologies	7	0.11850649	3.56326224
+procure	running	12	0.13636364	3.74537168
+procure	user	12	0.13636364	2.58354449
+procure	user consent	12	0.13636364	3.83238305
+procure	user consent prior	12	0.13636364	3.92769323
+procure user	running	12	0.13636364	3.98653373
+procure user consent	running	12	0.13636364	4.08184391
+procure user consent	website	12	0.13636364	2.20168239
+product	suppliers	6	0.10714286	6.71183751
+products	use	6	0.09361472	3.00303578
+program	system	5	0.05681818	3.48897375
+program	system integrator	5	0.05681818	4.83175343
+programmable	programming	6	0.10714286	4.17842474
+programmable controllers	programming	6	0.10714286	4.76669229
+programming	start	6	0.10714286	4.15780545
+project	provides	6	0.10714286	3.40327127
+project	provides practical	6	0.10714286	3.71308944
+project	provides practical knowledge	6	0.10714286	3.80839962
+project	reference	6	0.10714286	3.62607807
+project	reference defines	6	0.10714286	3.62607807
+project	reference defines each	6	0.10714286	3.62607807
+projects	smoothly	6	0.10714286	3.75792176
+projects	smoothly execute	6	0.10714286	3.96556112
+projects	smoothly execute analyzer	6	0.10714286	4.22792539
+projects	system	6	0.07467532	2.79976610
+projects	system integration	5	0.05681818	4.55642945
+projects	systems	6	0.10714286	2.83684452
+properly	website	12	0.13636364	1.55982850
+provid	solves	6	0.10714286	3.56923417
+provid	solves complex	6	0.10714286	3.76339018
+provid	solves complex automation	6	0.10714286	3.91754086
+provid	technologies	6	0.10714286	2.52317729
+provid	technologies solves	6	0.10714286	3.62985879
+provid	technologies solves complex	6	0.10714286	3.83749816
+provider	seqent	6	0.10714286	3.89194532
+provider	software	6	0.10714286	3.29133439
+provides	reference defines	6	0.10714286	3.91787762
+provides	reference defines each	6	0.10714286	3.91787762
+provides	uipath	5	0.11904762	2.84743621
+provides practical	reference defines	6	0.10714286	4.22769579
+provides practical	reference defines each	6	0.10714286	4.22769579
+provides practical knowledge	reference defines	6	0.10714286	4.32300597
+provides practical knowledge	reference defines each	6	0.10714286	4.32300597
+publications	subscribe	6	0.10714286	6.32754620
+pumps	valves	9	0.14123377	8.83424434
+radio	report	5	0.09415584	4.94484553
+range	wide	5	0.10660173	9.11556102
+real	time	5	0.06980519	5.20128344
+real	world	7	0.12337662	7.21723617
+really	report	5	0.08170996	5.00343970
+receive	sent	6	0.10714286	4.50532753
+recognition	team	7	0.07954545	4.22494476
+reference	reinventing	6	0.10714286	3.98653373
+reference	wheel	6	0.10714286	3.91754086
+reference defines	reinventing	6	0.10714286	3.98653373
+reference defines	wheel	6	0.10714286	3.91754086
+reference defines each	reinventing	6	0.10714286	3.98653373
+reference defines each	wheel	6	0.10714286	3.91754086
+reinventing	wheel	6	0.10714286	3.76339018
+report	special	5	0.06980519	4.90918716
+reported	respondents	5	0.06331169	8.14301470
+reserved	rights	5	0.11904762	5.82708337
+reserved	uipath	5	0.11904762	3.65802967
+reserved	uipath all	5	0.11904762	6.11476544
+reserved	uipath all rights	5	0.11904762	7.21337773
+rest	take	6	0.10714286	5.55659370
+rest	take care	6	0.10714286	5.89162189
+rest	topics	6	0.10714286	4.71250080
+results	salary	6	0.10714286	4.79296165
+results	salary survey	6	0.10714286	6.08810384
+results	select	6	0.10714286	3.38005364
+results	select instrumentation	6	0.10714286	3.60319719
+results	select instrumentation systems	6	0.10714286	3.69020857
+results	survey	7	0.11850649	5.17455659
+results	systems	6	0.10714286	2.39443788
+results	uncertainty	6	0.10714286	3.14366486
+results	uncertainty analysis	6	0.10714286	3.38005364
+results	use	8	0.14231602	2.28135686
+results	use measurement	6	0.10714286	3.38005364
+results	use measurement uncertainty	6	0.10714286	3.38005364
+review	traffic	12	0.13636364	3.32415821
+review	traffic analytics	12	0.13636364	3.38869673
+rights	uipath	5	0.11904762	4.06349478
+rights	uipath all	5	0.11904762	6.52023055
+rights reserved	uipath	5	0.11904762	4.35117685
+rights reserved	uipath all	5	0.11904762	6.80791262
+robotic	rpa	11	0.24945887	4.17253561
+robotic process	rpa	11	0.24945887	4.93064930
+robotic process automation	rpa	11	0.24945887	6.08344297
+robots	uipath	5	0.11904762	5.44978914
+rpa	uipath	7	0.16666667	2.86456714
+rtu	scada	6	0.10714286	9.11049771
+running	user	12	0.13636364	2.73769517
+running	user consent	12	0.13636364	3.98653373
+running	user consent prior	12	0.13636364	4.08184391
+running	website	12	0.13636364	2.01936083
+russell	selects	6	0.10714286	3.56923417
+russell	solves	6	0.10714286	3.56923417
+russell	solves complex	6	0.10714286	3.76339018
+russell	solves complex automation	6	0.10714286	3.91754086
+russell	technologies	6	0.10714286	2.52317729
+russell	technologies solves	6	0.10714286	3.62985879
+russell	technologies solves complex	6	0.10714286	3.83749816
+russell selects	solves	6	0.10714286	3.50469565
+russell selects	solves complex	6	0.10714286	3.69885166
+russell selects	solves complex automation	6	0.10714286	3.85300234
+russell selects	technologies	6	0.10714286	2.45863877
+russell selects	technologies solves	6	0.10714286	3.56532027
+russell selects	technologies solves complex	6	0.10714286	3.77295963
+safety	training	5	0.06980519	6.52232047
+salary	survey	11	0.17694805	7.30269672
+salary	survey results	6	0.10714286	7.81535552
+same	sex	5	0.08170996	9.38148491
+save	time	5	0.09415584	5.67853501
+security	website	12	0.13636364	1.56191924
+security features	store	12	0.13636364	3.60074139
+security features	store any	12	0.13636364	4.03305375
+security features	store any personal	12	0.13636364	4.36952599
+security features	website	12	0.13636364	1.61389573
+select	systems	6	0.10714286	2.70878155
+select	uncertainty	6	0.10714286	3.45800853
+select	uncertainty analysis	6	0.10714286	3.69439731
+select	uncertainty analysis results	6	0.10714286	3.69439731
+select	use	6	0.10714286	2.31181353
+select	use measurement	6	0.10714286	3.69439731
+select	use measurement uncertainty	6	0.10714286	3.69439731
+select instrumentation	systems	6	0.10714286	2.93192510
+select instrumentation	uncertainty	6	0.10714286	3.68115208
+select instrumentation	uncertainty analysis	6	0.10714286	3.91754086
+select instrumentation	uncertainty analysis results	6	0.10714286	3.91754086
+select instrumentation	use	6	0.10714286	2.53495708
+select instrumentation	use measurement	6	0.10714286	3.91754086
+select instrumentation	use measurement uncertainty	6	0.10714286	3.91754086
+select instrumentation systems	uncertainty	6	0.10714286	3.76816346
+select instrumentation systems	uncertainty analysis	6	0.10714286	4.00455224
+select instrumentation systems	uncertainty analysis results	6	0.10714286	4.00455224
+select instrumentation systems	use	6	0.10714286	2.62196846
+select instrumentation systems	use measurement	6	0.10714286	4.00455224
+select instrumentation systems	use measurement uncertainty	6	0.10714286	4.00455224
+selects	solves	6	0.10714286	3.44407103
+selects	solves complex	6	0.10714286	3.63822704
+selects	solves complex automation	6	0.10714286	3.79237772
+selects	technologies	6	0.10714286	2.39801415
+selects	technologies solves	6	0.10714286	3.50469565
+selects	technologies solves complex	6	0.10714286	3.71233501
+selling	strategies	6	0.10714286	4.16626126
+selling	technologies	6	0.10714286	3.15178595
+selling practical	strategies	6	0.10714286	4.45394333
+selling practical	technologies	6	0.10714286	3.43946803
+selling practical introduction	strategies	6	0.10714286	4.16626126
+selling practical introduction	technologies	6	0.10714286	3.15178595
+send	straight	11	0.26190476	2.83796382
+send	subscribing	11	0.26190476	2.86245484
+send	subscribing each	11	0.26190476	2.77544346
+send	subscribing each week	11	0.26190476	2.69540075
+send	thank	12	0.27976190	3.37070480
+send	week	11	0.26190476	2.24214498
+seqent	software	6	0.10714286	3.54007349
+seqent	software provider	6	0.10714286	4.14068441
+service	technology	5	0.08170996	6.35589709
+sign	today	8	0.19047619	5.86324060
+site	web	6	0.09956710	9.18382899
+smart	technologies	5	0.08225108	4.13481060
+smoothly	systems	6	0.10714286	2.64424303
+smoothly	systems projects	6	0.10714286	4.25846745
+smoothly execute	systems	6	0.10714286	2.85188240
+smoothly execute	systems projects	6	0.10714286	4.46610681
+smoothly execute analyzer	systems	6	0.10714286	3.11424666
+smoothly execute analyzer	systems projects	6	0.10714286	4.72847108
+software	technology	5	0.07575758	3.54126467
+solutions	successfully	6	0.10714286	3.71382156
+solutions	successfully designed	6	0.10714286	3.79386427
+solutions	wunderlich	6	0.10714286	3.93463682
+solutions	wunderlich malec	6	0.10714286	4.05825078
+solves	technologies	6	0.10714286	2.39801415
+solves complex	technologies	6	0.10714286	2.59217017
+solves complex automation	technologies	6	0.10714286	2.74632085
+special	topics	7	0.11850649	5.37065114
+specifically	used	12	0.13636364	2.51720414
+specifically	user	12	0.13636364	2.04454799
+specifically	user personal	12	0.13636364	2.55578761
+specifically	user personal data	12	0.13636364	2.64675939
+specifically	via	12	0.13636364	2.47240600
+specifically	via analytics	12	0.13636364	2.47240600
+specifically	via analytics ads	12	0.13636364	2.51322800
+specifically	website	12	0.13636364	1.32621365
+states	united	6	0.11201299	7.09354731
+store	website	12	0.13636364	2.12604498
+store any	website	12	0.13636364	2.55835733
+store any personal	website	12	0.13636364	2.89482957
+stored	use	12	0.13636364	2.71727864
+stored	website	12	0.13636364	2.20168239
+strategies	technologies	6	0.10714286	2.36643258
+studio	uipath	6	0.14285714	5.44978914
+subscribing	thank	11	0.26190476	3.86318129
+subscribing	week	11	0.26190476	2.80057944
+subscribing each	thank	11	0.26190476	3.77616991
+subscribing each	week	11	0.26190476	2.71356806
+subscribing each week	thank	11	0.26190476	3.69612720
+successfully	wunderlich	6	0.10714286	4.20141426
+successfully	wunderlich malec	6	0.10714286	4.32502822
+successfully designed	wunderlich	6	0.10714286	4.28145697
+successfully designed	wunderlich malec	6	0.10714286	4.40507092
+system	system integration	7	0.07954545	4.10315789
+system	system integrator	5	0.05681818	3.07950864
+system	system integrators	5	0.05681818	4.35447232
+system	systems	5	0.05681818	1.41279404
+system	technology	6	0.07467532	3.24266247
+system	top	8	0.09090909	4.20543674
+system	users	5	0.05681818	3.46130400
+system	year	8	0.09090909	3.48822253
+system integrator	top	6	0.06818182	5.26053434
+system integrator	year	7	0.07954545	4.69747082
+system integrators	users	5	0.05681818	6.07904736
+systems	uncertainty	6	0.10714286	2.47239277
+systems	uncertainty analysis results	6	0.10714286	2.70878155
+systems	use	7	0.11850649	1.42700247
+systems	use measurement	6	0.10714286	2.70878155
+systems	use measurement uncertainty	6	0.10714286	2.70878155
+take	topics	7	0.11850649	4.47827731
+take care	topics	6	0.10714286	4.71250080
+technologies	use	6	0.09361472	1.00561808
+termed	user personal data	12	0.13636364	2.49260871
+termed	via	12	0.13636364	2.31825532
+termed	via analytics	12	0.13636364	2.31825532
+termed	via analytics ads	12	0.13636364	2.35907732
+terms	use	5	0.11904762	4.30202394
+thank	week	11	0.26190476	3.24287143
+third	understand	12	0.13636364	3.55379223
+third	use	12	0.13636364	2.59071591
+third	website	12	0.13636364	2.07511967
+third party	understand	12	0.13636364	3.78571547
+third party	use	12	0.13636364	2.82263915
+third party	website	12	0.13636364	2.30704291
+third party cookies	understand	12	0.13636364	3.90349851
+third party cookies	use	12	0.13636364	2.94042219
+third party cookies	website	12	0.13636364	2.42482594
+through	uses cookies	12	0.13636364	4.21582892
+through	website	12	0.13636364	1.93020229
+through	website out	12	0.13636364	4.09804589
+through	website uses cookies	12	0.13636364	4.34936032
+through	while	12	0.13636364	3.72029825
+time	use	5	0.10660173	2.47822177
+time	value	5	0.09415584	5.05211967
+top	trends	5	0.10119048	6.71099798
+tr84	understand	6	0.10714286	3.14972670
+tr84	understand each	6	0.10714286	4.33137422
+tr84	understand each phase	6	0.10714286	4.08005979
+tweets	uipath	5	0.11904762	5.44978914
+uipath	uipath studio	6	0.14285714	5.44978914
+uipath	understanding	7	0.16666667	4.17682346
+uipath	use	5	0.11904762	1.46451567
+uipath document	understanding	5	0.11904762	7.39569929
+uncertainty	uncertainty analysis	6	0.10714286	3.45800853
+uncertainty	uncertainty analysis results	6	0.10714286	3.45800853
+uncertainty	use	6	0.10714286	2.07542475
+uncertainty	use measurement	6	0.10714286	3.45800853
+uncertainty	use measurement uncertainty	6	0.10714286	3.45800853
+uncertainty analysis	use	6	0.10714286	2.31181353
+uncertainty analysis	use measurement	6	0.10714286	3.69439731
+uncertainty analysis	use measurement uncertainty	6	0.10714286	3.69439731
+uncertainty analysis results	use	6	0.10714286	2.31181353
+uncertainty analysis results	use measurement	6	0.10714286	3.69439731
+uncertainty analysis results	use measurement uncertainty	6	0.10714286	3.69439731
+understand	use	15	0.19588745	2.49568325
+understand	use third	12	0.13636364	3.68035495
+understand	use third party	12	0.13636364	3.90349851
+understand	website	12	0.13636364	1.61787187
+use	users	5	0.09469697	3.25122668
+use	using	15	0.19588745	3.22580488
+use	website	12	0.13636364	0.65479556
+use third	website	12	0.13636364	2.20168239
+use third party	website	12	0.13636364	2.42482594
+used	user	12	0.13636364	2.04852414
+used	user personal	12	0.13636364	2.55976376
+used	user personal data	12	0.13636364	2.65073554
+used	via	12	0.13636364	2.47638215
+used	via analytics	12	0.13636364	2.47638215
+used	via analytics ads	12	0.13636364	2.51720414
+used	website	12	0.13636364	1.33018980
+used specifically	user	12	0.13636364	2.00372600
+used specifically	user personal	12	0.13636364	2.51496562
+used specifically	user personal data	12	0.13636364	2.60593739
+used specifically	via	12	0.13636364	2.43158401
+used specifically	via analytics	12	0.13636364	2.43158401
+used specifically	via analytics ads	12	0.13636364	2.47240600
+used specifically	website	12	0.13636364	1.28539166
+user	via	12	0.13636364	2.00372600
+user	via analytics	12	0.13636364	2.00372600
+user	via analytics ads	12	0.13636364	2.04454799
+user consent	website	12	0.13636364	2.10637221
+user consent prior	website	12	0.13636364	2.20168239
+user personal	via	12	0.13636364	2.51496562
+user personal	via analytics	12	0.13636364	2.51496562
+user personal	via analytics ads	12	0.13636364	2.55578761
+user personal data	via	12	0.13636364	2.60593739
+user personal data	via analytics	12	0.13636364	2.60593739
+user personal data	via analytics ads	12	0.13636364	2.64675939
+uses	website	12	0.13636364	2.37688648
+uses	while	12	0.13636364	4.16698243
+uses cookies	website	12	0.13636364	2.42482594
+uses cookies	while	12	0.13636364	4.21492189
+using	website	13	0.15422078	2.47105360
+waste	water	6	0.10714286	7.64416064
+waste water	water	6	0.10714286	7.64416064
+wastewater	water	8	0.14285714	7.64416064
+water	water waste	6	0.10714286	7.64416064
+website	while	12	0.13636364	1.92929526
+website	working	12	0.13636364	2.71250801
+website out	while	12	0.13636364	4.09713886
+website uses	while	12	0.13636364	4.34845329
+website uses cookies	while	12	0.13636364	4.34845329
+winners	year	5	0.05681818	7.02225662

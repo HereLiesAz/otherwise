@@ -1,0 +1,1224 @@
+{"term": "11th", "context": {}}
+{"term": "12th", "context": {}}
+{"term": "13th", "context": {}}
+{"term": "15th", "context": {}}
+{"term": "16th", "context": {}}
+{"term": "20th", "context": {}}
+{"term": "4th", "context": {}}
+{"term": "8th", "context": {}}
+{"term": "9th", "context": {}}
+{"term": "ability", "context": {}}
+{"term": "able", "context": {}}
+{"term": "about", "context": {"claude": 0.14416303, "concerned": 0.36960961, "learn": 0.31166567, "listen": 0.02498617, "more": 0.21242405, "news": 0.07659691, "news stories": 0.17629222, "prompt": 0.1148176, "question": 0.24767606, "some": 0.3629184, "stories": 0.16915653, "talk": 0.42755354, "thinking": 0.42755354, "why": 0.2496431}}
+{"term": "about claude", "context": {"learn": 1.0}}
+{"term": "above", "context": {"image": 0.52530004, "image listen": 0.80221697, "listen": 0.28373897}}
+{"term": "above image", "context": {"listen": 1.0}}
+{"term": "above image listen", "context": {"listen": 1.0}}
+{"term": "access", "context": {}}
+{"term": "accessibility", "context": {}}
+{"term": "accessible", "context": {}}
+{"term": "accompanying", "context": {"box": 0.94974944, "listen": 0.31301117}}
+{"term": "accompanying box", "context": {"listen": 1.0}}
+{"term": "account", "context": {}}
+{"term": "accuracy", "context": {}}
+{"term": "accurate", "context": {"more": 1.0}}
+{"term": "achieve", "context": {}}
+{"term": "across", "context": {}}
+{"term": "act", "context": {}}
+{"term": "action", "context": {}}
+{"term": "actual", "context": {}}
+{"term": "actually", "context": {}}
+{"term": "add", "context": {"google": 0.52048057, "google sheets": 0.6404338, "sheets": 0.56475174}}
+{"term": "added", "context": {}}
+{"term": "additional", "context": {"prompt": 0.39283357, "resources": 0.91960959}}
+{"term": "additional resources", "context": {}}
+{"term": "address", "context": {}}
+{"term": "admin", "context": {"api": 1.0}}
+{"term": "admin api", "context": {}}
+{"term": "administration", "context": {}}
+{"term": "advanced", "context": {"applications": 0.63756039, "more": 0.50758064, "powerful": 0.57955038}}
+{"term": "advanced applications", "context": {"applications": 0.64332146, "more": 0.4644085, "powerful": 0.6086561}}
+{"term": "after", "context": {}}
+{"term": "again", "context": {}}
+{"term": "against", "context": {"part": 1.0}}
+{"term": "ago", "context": {}}
+{"term": "all", "context": {}}
+{"term": "allah", "context": {}}
+{"term": "allowed", "context": {}}
+{"term": "allows", "context": {}}
+{"term": "almost", "context": {}}
+{"term": "alone", "context": {}}
+{"term": "already", "context": {}}
+{"term": "alternative", "context": {}}
+{"term": "always", "context": {}}
+{"term": "analysis", "context": {}}
+{"term": "another", "context": {}}
+{"term": "answer", "context": {"question": 0.7840165, "using": 0.62073998}}
+{"term": "answering", "context": {}}
+{"term": "answers", "context": {}}
+{"term": "anthropic", "context": {"cookbook": 0.39638818, "courses": 0.39638818, "home": 0.33825196, "home page": 0.39638818, "page": 0.17008422, "policy": 0.31258578, "privacy": 0.34351475, "privacy policy": 0.39638818, "use": 0.1115812}}
+{"term": "anthropic cookbook", "context": {}}
+{"term": "anthropic courses", "context": {}}
+{"term": "anthropic home", "context": {"page": 1.0}}
+{"term": "anthropic home page", "context": {}}
+{"term": "anthropic privacy", "context": {"policy": 1.0}}
+{"term": "anthropic privacy policy", "context": {}}
+{"term": "any", "context": {"claude": 0.13817415, "don": 0.40626444, "fuck": 0.32381797, "idea": 0.35853602, "please": 0.34633962, "questions": 0.31379697, "suggestions": 0.40626444, "text": 0.23999447, "use": 0.12606564, "without": 0.35424651}}
+{"term": "any idea", "context": {"fuck": 1.0}}
+{"term": "any questions", "context": {}}
+{"term": "anyone", "context": {}}
+{"term": "anything", "context": {}}
+{"term": "api", "context": {"admin": 0.32996311, "call": 0.32996311, "claude": 0.11370218, "documentation": 0.28574494, "example": 0.24824807, "first": 0.2518944, "get": 0.11007975, "key": 0.27335908, "messages": 0.32996311, "reference": 0.32996311, "request": 0.32996311, "use": 0.10161215, "using": 0.1729799, "via": 0.32996311}}
+{"term": "api call", "context": {}}
+{"term": "api key", "context": {"key": 1.0}}
+{"term": "api reference", "context": {}}
+{"term": "appear", "context": {}}
+{"term": "appears", "context": {}}
+{"term": "apple", "context": {}}
+{"term": "application", "context": {}}
+{"term": "applications", "context": {"advanced": 0.53976277, "advanced applications": 0.55098627, "more": 0.33126458, "powerful": 0.49065111, "prompt": 0.2336569}}
+{"term": "applied", "context": {"process": 0.59095006, "prompting": 0.51534965, "walkthroughs": 0.620639}}
+{"term": "applied prompting", "context": {"process": 0.69126124, "walkthroughs": 0.72260494}}
+{"term": "approach", "context": {}}
+{"term": "appropriate", "context": {}}
+{"term": "archive", "context": {"com": 0.27595712, "hosted": 0.25293897, "http": 0.25202172, "http simon": 0.29257086, "http simon incutio": 0.33627026, "incutio": 0.29257086, "incutio com": 0.31965652, "previously": 0.25293897, "previously hosted": 0.26156565, "simon": 0.22056079, "simon incutio": 0.31965652, "simon incutio com": 0.35592014}}
+{"term": "around", "context": {}}
+{"term": "arrive", "context": {"listen": 0.51865237, "part": 0.85498522}}
+{"term": "art", "context": {}}
+{"term": "article", "context": {"following": 0.50377112, "listen": 0.07536458, "news": 0.18486785, "news page": 0.24684813, "page": 0.22105405, "part": 0.15125595, "read": 0.45957712, "see": 0.3840126, "thumbnail": 0.28284649, "world": 0.36742688}}
+{"term": "articles", "context": {"new": 0.76047782, "techniques": 0.64936391}}
+{"term": "ask", "context": {"claude": 0.40508784, "discord": 0.61461228, "questions": 0.67687191}}
+{"term": "ask claude", "context": {}}
+{"term": "ask questions", "context": {"discord": 1.0}}
+{"term": "asked", "context": {}}
+{"term": "assistance", "context": {}}
+{"term": "august", "context": {}}
+{"term": "author", "context": {}}
+{"term": "automatically", "context": {}}
+{"term": "available", "context": {"documentation": 1.0}}
+{"term": "avoid", "context": {}}
+{"term": "aware", "context": {}}
+{"term": "back", "context": {}}
+{"term": "background", "context": {"background listen": 0.28660829, "background thumbnail": 0.35257892, "ground": 0.32684353, "ground listen": 0.31446033, "image": 0.25431603, "listen": 0.09127316, "news": 0.16395856, "news page": 0.21475182, "news report": 0.21191589, "radio": 0.29653559, "radio listen": 0.29461622, "report": 0.21148126, "thumbnail": 0.27626873, "thumbnail image": 0.31801644}}
+{"term": "background listen", "context": {"background": 0.32426631, "ground": 0.38491853, "ground listen": 0.37090828, "listen": 0.10503006, "news": 0.19686578, "news page": 0.27561897, "news report": 0.26138694, "page": 0.2222511, "radio": 0.34102833, "radio listen": 0.33885677, "report": 0.26089521, "thumbnail": 0.25778604}}
+{"term": "background thumbnail", "context": {"background": 0.48935511, "image": 0.59184727, "listen": 0.18657602, "news": 0.29923513, "news report": 0.37838621, "report": 0.37778298}}
+{"term": "background thumbnail image", "context": {"news": 0.51303734, "news report": 0.60731578, "report": 0.60659726}}
+{"term": "bad", "context": {}}
+{"term": "balance", "context": {}}
+{"term": "bar", "context": {"bar bar": 0.3612027, "bar bar bar": 0.36229988, "bar part": 0.32528488, "failed": 0.24138647, "listen": 0.07465703, "news": 0.05686103, "part": 0.14310562, "part bar": 0.28915715, "part bar part": 0.32042471, "part part": 0.17169063, "part part part": 0.17808686, "plz": 0.21448296, "wives": 0.2804604, "www": 0.20373765, "yfrog": 0.36229988}}
+{"term": "bar bar", "context": {"bar": 0.81620671, "part": 0.57775999}}
+{"term": "bar bar bar", "context": {"bar": 0.81841095, "part": 0.57463337}}
+{"term": "bar listen", "context": {}}
+{"term": "bar part", "context": {"bar": 0.65556755, "part": 0.46931886, "part part": 0.59158346}}
+{"term": "based", "context": {"prompt": 0.58200421, "using": 0.81318577}}
+{"term": "basic", "context": {}}
+{"term": "basically", "context": {}}
+{"term": "basics", "context": {}}
+{"term": "batch", "context": {"processing": 1.0}}
+{"term": "batch processing", "context": {}}
+{"term": "because", "context": {}}
+{"term": "become", "context": {}}
+{"term": "before", "context": {"model": 0.80808356, "prompt": 0.58906787}}
+{"term": "begin", "context": {}}
+{"term": "behind", "context": {}}
+{"term": "believe", "context": {}}
+{"term": "believers", "context": {"listen": 1.0}}
+{"term": "below", "context": {}}
+{"term": "benefit", "context": {}}
+{"term": "best", "context": {"find": 0.39389854, "get": 0.4050197, "practices": 0.82510786}}
+{"term": "best practices", "context": {}}
+{"term": "beta", "context": {"computer": 0.60731777, "computer use": 0.72616029, "use": 0.32226752}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {}}
+{"term": "bible", "context": {}}
+{"term": "big", "context": {}}
+{"term": "bit", "context": {"http": 0.53332198, "little": 0.84591233}}
+{"term": "block", "context": {}}
+{"term": "blog", "context": {}}
+{"term": "blogging", "context": {}}
+{"term": "blogs", "context": {}}
+{"term": "book", "context": {}}
+{"term": "books", "context": {}}
+{"term": "both", "context": {"prompt": 1.0}}
+{"term": "bottom", "context": {}}
+{"term": "box", "context": {"accompanying": 0.94308857, "listen": 0.33254166}}
+{"term": "break", "context": {}}
+{"term": "browser", "context": {}}
+{"term": "browsers", "context": {}}
+{"term": "bugs", "context": {}}
+{"term": "build", "context": {"claude": 1.0}}
+{"term": "building", "context": {}}
+{"term": "built", "context": {"see": 1.0}}
+{"term": "business", "context": {}}
+{"term": "butt", "context": {}}
+{"term": "button", "context": {"click": 1.0}}
+{"term": "caching", "context": {"prompt": 1.0}}
+{"term": "call", "context": {"api": 1.0}}
+{"term": "calling", "context": {"function": 0.38871257, "tool": 0.33435646, "tool use": 0.42216135, "tool use function": 0.53600979, "use": 0.2368946, "use function": 0.46417943}}
+{"term": "calls", "context": {}}
+{"term": "cannot", "context": {}}
+{"term": "capabilities", "context": {"cases": 0.55725329, "use": 0.3585155, "use cases": 0.74895621}}
+{"term": "card", "context": {"claude": 0.64463841, "model": 0.76448762}}
+{"term": "case", "context": {"use": 1.0}}
+{"term": "cases", "context": {"capabilities": 0.44765703, "develop": 0.45150409, "develop test": 0.55503719, "test": 0.45150409, "use": 0.28952548}}
+{"term": "cause", "context": {}}
+{"term": "center", "context": {"legal": 1.0}}
+{"term": "chain", "context": {"prompting": 0.32167578, "reasoning": 0.408807, "shot": 0.45492631, "thought": 0.45706753, "thought prompting": 0.55994004}}
+{"term": "change", "context": {}}
+{"term": "changed", "context": {}}
+{"term": "chapter", "context": {}}
+{"term": "chat", "context": {}}
+{"term": "chatgpt", "context": {}}
+{"term": "check", "context": {"out": 1.0}}
+{"term": "check out", "context": {}}
+{"term": "child", "context": {}}
+{"term": "children", "context": {"wives": 1.0}}
+{"term": "choice", "context": {}}
+{"term": "class", "context": {}}
+{"term": "claude", "context": {"about": 0.10204208, "any": 0.10894496, "api": 0.10546331, "ask": 0.19279398, "build": 0.26161862, "card": 0.2206045, "give": 0.21496492, "guide": 0.14007434, "help": 0.22498954, "intro": 0.26161862, "learn": 0.14769749, "learn about": 0.26161862, "let": 0.17670343, "like": 0.14239507, "make": 0.16256799, "model": 0.1260338, "model card": 0.26161862, "more": 0.09447427, "need": 0.26161862, "performance": 0.13857627, "prompt": 0.04815772, "prompts": 0.13964244, "response": 0.20740091, "sonnet": 0.26161862, "steps": 0.2206045, "think": 0.2206045, "use": 0.05771514, "using": 0.09610106, "welcome": 0.18749155}}
+{"term": "clear", "context": {}}
+{"term": "clearly", "context": {}}
+{"term": "click", "context": {"button": 0.72040376, "get": 0.35362372, "right": 0.59663112}}
+{"term": "code", "context": {"source": 0.89428059, "use": 0.44750669}}
+{"term": "coding", "context": {}}
+{"term": "collection", "context": {}}
+{"term": "colour", "context": {}}
+{"term": "com", "context": {"archive": 0.25597216, "hosted": 0.23835865, "http": 0.24804081, "http simon": 0.27512039, "http simon incutio": 0.31565505, "https": 0.49477864, "incutio": 0.27512039, "previously": 0.23835865, "previously hosted": 0.24636059, "simon": 0.20832532, "simon incutio": 0.30024449, "www": 0.26316937}}
+{"term": "com archive", "context": {"hosted": 0.30672395, "http": 0.30573657, "http simon": 0.34938612, "http simon incutio": 0.39642679, "incutio": 0.34938612, "previously": 0.30672395, "previously hosted": 0.31601023, "simon": 0.27187013, "simon incutio": 0.37854276}}
+{"term": "come", "context": {}}
+{"term": "comes", "context": {}}
+{"term": "coming", "context": {}}
+{"term": "command", "context": {}}
+{"term": "comments", "context": {}}
+{"term": "common", "context": {}}
+{"term": "communicate", "context": {}}
+{"term": "community", "context": {"discord": 0.47719954, "join": 0.56728205, "process": 0.46230035, "walkthroughs": 0.48656969}}
+{"term": "company", "context": {}}
+{"term": "compare", "context": {}}
+{"term": "compared", "context": {}}
+{"term": "complete", "context": {}}
+{"term": "completely", "context": {}}
+{"term": "complex", "context": {"more": 0.57409086, "prompt": 0.36272856, "tasks": 0.73406245}}
+{"term": "complexity", "context": {}}
+{"term": "compliance", "context": {"security": 1.0}}
+{"term": "comprehensive", "context": {}}
+{"term": "computer", "context": {"beta": 0.60731777, "use": 0.32226752, "use beta": 0.72616029}}
+{"term": "computer use", "context": {"beta": 1.0}}
+{"term": "computer use beta", "context": {}}
+{"term": "concept", "context": {}}
+{"term": "concerned", "context": {"about": 0.64976944, "why": 0.76013136}}
+{"term": "concerned about", "context": {"why": 1.0}}
+{"term": "conclusion", "context": {}}
+{"term": "conflict", "context": {}}
+{"term": "consider", "context": {}}
+{"term": "console", "context": {"developer": 1.0}}
+{"term": "constant", "context": {"despite": 1.0}}
+{"term": "contact", "context": {}}
+{"term": "containing", "context": {}}
+{"term": "contains", "context": {}}
+{"term": "content", "context": {"main": 0.49142199, "moderation": 0.55469236, "new": 0.39334044, "skip": 0.45441119, "using": 0.29935694}}
+{"term": "content moderation", "context": {}}
+{"term": "context", "context": {"mcp": 0.47922252, "model": 0.43703814, "protocol": 0.52260231, "protocol mcp": 0.55338076}}
+{"term": "context protocol", "context": {"mcp": 0.76945339, "model": 0.63870296}}
+{"term": "context protocol mcp", "context": {"model": 1.0}}
+{"term": "continue", "context": {}}
+{"term": "control", "context": {}}
+{"term": "conversation", "context": {}}
+{"term": "cookbook", "context": {"anthropic": 1.0}}
+{"term": "copy", "context": {}}
+{"term": "correct", "context": {}}
+{"term": "cost", "context": {}}
+{"term": "cot", "context": {}}
+{"term": "count", "context": {}}
+{"term": "counting", "context": {"token": 1.0}}
+{"term": "country", "context": {"news": 1.0}}
+{"term": "course", "context": {"engineering": 0.36633177, "most": 0.41702537, "philosophy": 0.56117315, "prompt": 0.20322273, "prompt engineering": 0.41638942, "welcome": 0.40285971}}
+{"term": "courses", "context": {"anthropic": 1.0}}
+{"term": "coverage", "context": {}}
+{"term": "covered", "context": {}}
+{"term": "create", "context": {"new": 0.62372507, "used": 0.78164381}}
+{"term": "created", "context": {}}
+{"term": "creating", "context": {}}
+{"term": "creative", "context": {}}
+{"term": "credits", "context": {}}
+{"term": "criteria", "context": {"define": 0.52856668, "define success": 0.63199886, "success": 0.56674042}}
+{"term": "css", "context": {}}
+{"term": "cup", "context": {"nations": 0.78459283, "world": 0.62001136}}
+{"term": "current", "context": {}}
+{"term": "currently", "context": {}}
+{"term": "custom", "context": {}}
+{"term": "customer", "context": {}}
+{"term": "dalle", "context": {"image": 0.3819727, "image models": 0.66668134, "models": 0.42949625, "text": 0.4745164}}
+{"term": "data", "context": {}}
+{"term": "day", "context": {}}
+{"term": "days", "context": {}}
+{"term": "deal", "context": {}}
+{"term": "december", "context": {}}
+{"term": "deep", "context": {}}
+{"term": "default", "context": {}}
+{"term": "define", "context": {"criteria": 0.52856668, "success": 0.56674042, "success criteria": 0.63199886}}
+{"term": "define success", "context": {"criteria": 1.0}}
+{"term": "define success criteria", "context": {}}
+{"term": "defined", "context": {}}
+{"term": "demonstrate", "context": {}}
+{"term": "deprecations", "context": {"model": 1.0}}
+{"term": "depth", "context": {}}
+{"term": "described", "context": {}}
+{"term": "design", "context": {}}
+{"term": "desired", "context": {}}
+{"term": "despite", "context": {"constant": 0.4039786, "despite despite": 0.30586502, "interest": 0.4039786, "message": 0.28797497, "part": 0.15424048, "part despite": 0.29283542, "part despite despite": 0.34840701, "part part": 0.20816865, "part part despite": 0.28339241, "part part part": 0.22881677, "why": 0.23335218, "world": 0.18903343}}
+{"term": "despite despite", "context": {"despite": 0.57562331, "part": 0.38570914, "part part": 0.46705195, "part part part": 0.54931661}}
+{"term": "detailed", "context": {}}
+{"term": "details", "context": {}}
+{"term": "develop", "context": {"cases": 0.48021849, "test": 0.56273056, "test cases": 0.67284807}}
+{"term": "develop test", "context": {"cases": 1.0}}
+{"term": "develop test cases", "context": {}}
+{"term": "developer", "context": {"console": 0.61117787, "discord": 0.50291473, "newsletter": 0.61117787}}
+{"term": "developer console", "context": {}}
+{"term": "developer discord", "context": {}}
+{"term": "developer newsletter", "context": {}}
+{"term": "developers", "context": {}}
+{"term": "development", "context": {}}
+{"term": "dex", "context": {"part": 1.0}}
+{"term": "dhtml", "context": {}}
+{"term": "didn", "context": {}}
+{"term": "different", "context": {}}
+{"term": "diffusion", "context": {"stable": 1.0}}
+{"term": "direct", "context": {}}
+{"term": "directly", "context": {}}
+{"term": "discord", "context": {"ask": 0.41545055, "ask questions": 0.51320078, "community": 0.40791962, "developer": 0.4288841, "join": 0.46226163}}
+{"term": "discuss", "context": {}}
+{"term": "display", "context": {}}
+{"term": "dive", "context": {"into": 1.0}}
+{"term": "document", "context": {}}
+{"term": "documentation", "context": {"api": 0.52295774, "available": 0.85235861}}
+{"term": "doesn", "context": {}}
+{"term": "doing", "context": {}}
+{"term": "dom", "context": {}}
+{"term": "domain", "context": {}}
+{"term": "don", "context": {"any": 1.0}}
+{"term": "done", "context": {}}
+{"term": "down", "context": {}}
+{"term": "download", "context": {}}
+{"term": "due", "context": {}}
+{"term": "each", "context": {"more": 0.50468834, "other": 0.77475898, "prompt": 0.38083881}}
+{"term": "each other", "context": {}}
+{"term": "early", "context": {}}
+{"term": "easier", "context": {}}
+{"term": "easily", "context": {}}
+{"term": "easy", "context": {}}
+{"term": "edit", "context": {}}
+{"term": "editing", "context": {}}
+{"term": "editor", "context": {}}
+{"term": "effect", "context": {}}
+{"term": "effective", "context": {}}
+{"term": "effectively", "context": {}}
+{"term": "effectiveness", "context": {}}
+{"term": "elements", "context": {}}
+{"term": "else", "context": {}}
+{"term": "email", "context": {}}
+{"term": "emails", "context": {}}
+{"term": "embeddings", "context": {}}
+{"term": "empirical", "context": {"evaluations": 0.55279513, "performance": 0.49978086, "performance evaluations": 0.6668108}}
+{"term": "empirical performance", "context": {"evaluations": 1.0}}
+{"term": "empirical performance evaluations", "context": {}}
+{"term": "end", "context": {}}
+{"term": "eng", "context": {"eng eng": 0.60859652, "eng eng eng": 0.60859652, "part": 0.24724464, "part part": 0.29611098, "part part part": 0.33227839}}
+{"term": "eng eng", "context": {"eng": 1.0}}
+{"term": "eng eng eng", "context": {"eng": 1.0}}
+{"term": "engineering", "context": {"course": 0.43255191, "guide": 0.41442549, "powerful": 0.40035463, "prompt": 0.33080503, "simple": 0.47853843, "techniques": 0.37740631}}
+{"term": "engineering guide", "context": {"prompt": 1.0}}
+{"term": "engineering techniques", "context": {"prompt": 1.0}}
+{"term": "english", "context": {"listen": 0.55785956, "report": 0.82993537}}
+{"term": "enhancement", "context": {"performance": 1.0}}
+{"term": "enhancing", "context": {}}
+{"term": "enough", "context": {}}
+{"term": "ensure", "context": {}}
+{"term": "enter", "context": {}}
+{"term": "enthusiastically", "context": {}}
+{"term": "enthusiastically enthusiastically", "context": {}}
+{"term": "entire", "context": {"read": 1.0}}
+{"term": "entries", "context": {}}
+{"term": "entry", "context": {}}
+{"term": "environment", "context": {}}
+{"term": "equal", "context": {}}
+{"term": "error", "context": {}}
+{"term": "errors", "context": {}}
+{"term": "especially", "context": {}}
+{"term": "evaluate", "context": {"test": 1.0}}
+{"term": "evaluation", "context": {"tool": 0.6926889, "using": 0.7212365}}
+{"term": "evaluation tool", "context": {"using": 1.0}}
+{"term": "evaluations", "context": {"empirical": 0.55279513, "empirical performance": 0.6668108, "performance": 0.49978086}}
+{"term": "even", "context": {"find": 0.23394629, "make": 0.39248853, "please": 0.43679657, "same": 0.41576045, "same sex": 0.4895525, "sex": 0.43348845}}
+{"term": "even find", "context": {}}
+{"term": "ever", "context": {}}
+{"term": "every", "context": {}}
+{"term": "everything", "context": {}}
+{"term": "exactly", "context": {}}
+{"term": "example", "context": {"api": 0.55353368, "here": 0.73004812, "prompt": 0.40078699}}
+{"term": "examples", "context": {"few": 0.46931668, "few shot": 0.55467235, "include": 0.55467235, "prompting": 0.31616768, "use": 0.25388389}}
+{"term": "excellent", "context": {}}
+{"term": "exciting", "context": {"news": 0.35156752, "news page": 0.48021574, "page": 0.420994, "really": 0.68451236}}
+{"term": "expected", "context": {}}
+{"term": "experience", "context": {}}
+{"term": "experiment", "context": {}}
+{"term": "explain", "context": {}}
+{"term": "explained", "context": {}}
+{"term": "explains", "context": {"mark": 1.0}}
+{"term": "explanation", "context": {}}
+{"term": "explanations", "context": {}}
+{"term": "explore", "context": {}}
+{"term": "external", "context": {}}
+{"term": "extract", "context": {}}
+{"term": "extremely", "context": {}}
+{"term": "fact", "context": {}}
+{"term": "failed", "context": {"bar": 0.3636639, "get": 0.34602085, "get rid": 0.58662234, "listen": 0.19300199, "part": 0.2244358, "rid": 0.56237992}}
+{"term": "faq", "context": {}}
+{"term": "far", "context": {}}
+{"term": "faster", "context": {}}
+{"term": "feature", "context": {}}
+{"term": "features", "context": {}}
+{"term": "feedback", "context": {}}
+{"term": "feel", "context": {}}
+{"term": "few", "context": {"examples": 0.57061207, "here": 0.52697863, "shot": 0.6298376}}
+{"term": "few shot", "context": {"examples": 1.0}}
+{"term": "field", "context": {}}
+{"term": "file", "context": {}}
+{"term": "files", "context": {}}
+{"term": "final", "context": {}}
+{"term": "finally", "context": {}}
+{"term": "find", "context": {"best": 0.21382531, "even": 0.1641848, "get": 0.1056368, "get rid": 0.22210616, "issue": 0.21608743, "out": 0.20493679, "parent": 0.2546886, "problem": 0.18508175, "prompt": 0.02501928, "read": 0.17784157, "rid": 0.20958583, "right": 0.22989873, "similar": 0.203073, "similar problem": 0.23157376, "single": 0.20057608, "single parent": 0.29479078, "single single": 0.29479078, "still": 0.2088297, "student": 0.29479078, "use": 0.03570567, "want": 0.21783626, "way": 0.19528042, "why": 0.15398613}}
+{"term": "find out", "context": {}}
+{"term": "fine", "context": {}}
+{"term": "first", "context": {"api": 0.45344344, "make": 0.56426994, "time": 0.68991919}}
+{"term": "fit", "context": {}}
+{"term": "focus", "context": {"practical": 0.52751992, "practical techniques": 0.56634671, "practicality": 0.49997187, "techniques": 0.38859011}}
+{"term": "follow", "context": {"june": 0.4179127, "posted": 0.46812181, "simonw": 0.54992962, "twitter": 0.55116999}}
+{"term": "follow simonw", "context": {"june": 0.51463531, "posted": 0.57094733, "twitter": 0.6396637}}
+{"term": "following", "context": {"article": 0.55288997, "get": 0.36797944, "listen": 0.19707924, "prompt": 0.30594465, "questions": 0.65304016}}
+{"term": "following article", "context": {}}
+{"term": "following prompt", "context": {}}
+{"term": "following questions", "context": {"listen": 1.0}}
+{"term": "form", "context": {}}
+{"term": "format", "context": {}}
+{"term": "formats", "context": {}}
+{"term": "formatting", "context": {}}
+{"term": "forward", "context": {}}
+{"term": "found", "context": {}}
+{"term": "four", "context": {}}
+{"term": "free", "context": {}}
+{"term": "frequently", "context": {}}
+{"term": "front", "context": {}}
+{"term": "fuck", "context": {"any": 0.4497023, "any idea": 0.66962907, "idea": 0.59107085}}
+{"term": "fuct", "context": {}}
+{"term": "full", "context": {"get": 0.76708742, "prompt": 0.64154258}}
+{"term": "fully", "context": {}}
+{"term": "fun", "context": {}}
+{"term": "function", "context": {"calling": 0.50790721, "tool": 0.48703426, "tool use": 0.60176361, "use": 0.37776771}}
+{"term": "function calling", "context": {"tool": 0.57196555, "tool use": 0.69560662, "use": 0.43472617}}
+{"term": "functions", "context": {}}
+{"term": "funky", "context": {}}
+{"term": "further", "context": {}}
+{"term": "future", "context": {}}
+{"term": "game", "context": {}}
+{"term": "gandalf", "context": {}}
+{"term": "general", "context": {}}
+{"term": "generally", "context": {}}
+{"term": "generate", "context": {"prompt": 1.0}}
+{"term": "generated", "context": {}}
+{"term": "generates", "context": {}}
+{"term": "generating", "context": {}}
+{"term": "generation", "context": {"text": 1.0}}
+{"term": "get", "context": {"api": 0.11941697, "best": 0.22997821, "click": 0.22997821, "failed": 0.18692951, "find": 0.11049714, "following": 0.18407531, "full": 0.26670004, "help": 0.26116073, "married": 0.23417371, "out": 0.18000329, "problem": 0.13932585, "prompt": 0.07316267, "prompts": 0.17200929, "rid": 0.2409862, "same": 0.22797215, "same sex": 0.27485115, "sex": 0.23369478, "started": 0.3146689, "time": 0.27116639, "want": 0.24679117, "way": 0.21058008}}
+{"term": "get married", "context": {}}
+{"term": "get rid", "context": {"failed": 0.54796261, "find": 0.40171046, "problem": 0.46565175, "way": 0.5670398}}
+{"term": "get started", "context": {}}
+{"term": "getting", "context": {}}
+{"term": "girl", "context": {}}
+{"term": "github", "context": {}}
+{"term": "give", "context": {"claude": 0.65186098, "more": 0.75833849}}
+{"term": "give claude", "context": {}}
+{"term": "given", "context": {}}
+{"term": "glad", "context": {}}
+{"term": "glossary", "context": {}}
+{"term": "god", "context": {}}
+{"term": "goes", "context": {}}
+{"term": "going", "context": {}}
+{"term": "good", "context": {}}
+{"term": "google", "context": {"add": 0.52048057, "sheets": 0.56475174, "sheets add": 0.6404338}}
+{"term": "google sheets", "context": {"add": 1.0}}
+{"term": "google sheets add", "context": {}}
+{"term": "got", "context": {}}
+{"term": "gpt", "context": {}}
+{"term": "great", "context": {}}
+{"term": "ground", "context": {"background": 0.45201637, "background listen": 0.47051123, "listen": 0.19750421, "news": 0.30976105, "news page": 0.37113555, "news report": 0.38862951, "report": 0.38802843}}
+{"term": "ground listen", "context": {"background": 0.43550997, "background listen": 0.45403116, "listen": 0.18063541, "news": 0.29305209, "news page": 0.35451398, "news report": 0.37203285, "page": 0.28918603, "report": 0.37143092}}
+{"term": "guardrails", "context": {"strengthen": 1.0}}
+{"term": "guide", "context": {"claude": 0.25703898, "engineering": 0.4147055, "prompt": 0.25321826, "prompt engineering": 0.47385177, "quickstart": 0.64492291, "use": 0.23951989}}
+{"term": "guides", "context": {"production": 0.83008662, "user": 0.55763447}}
+{"term": "guidesapi", "context": {"library": 0.45647034, "referenceprompt": 0.52393709, "referenceprompt library": 0.55566139, "user": 0.45647034}}
+{"term": "guidesapi referenceprompt", "context": {"library": 0.70710678, "user": 0.70710678}}
+{"term": "guidesapi referenceprompt library", "context": {"user": 1.0}}
+{"term": "gustavo", "context": {}}
+{"term": "hacking", "context": {"prompt": 1.0}}
+{"term": "hand", "context": {}}
+{"term": "handle", "context": {}}
+{"term": "hands", "context": {}}
+{"term": "happen", "context": {}}
+{"term": "happened", "context": {}}
+{"term": "happening", "context": {}}
+{"term": "happy", "context": {}}
+{"term": "hard", "context": {}}
+{"term": "having", "context": {}}
+{"term": "header", "context": {}}
+{"term": "hear", "context": {}}
+{"term": "heard", "context": {}}
+{"term": "heed", "context": {}}
+{"term": "heeding", "context": {}}
+{"term": "help", "context": {"claude": 0.70977227, "get": 0.70443121}}
+{"term": "helpful", "context": {"page": 1.0}}
+{"term": "helps", "context": {}}
+{"term": "here", "context": {"example": 0.44120549, "few": 0.41228057, "key": 0.41719421, "some": 0.4691805, "use": 0.18575519, "used": 0.45461643}}
+{"term": "hidden", "context": {}}
+{"term": "high", "context": {}}
+{"term": "higher", "context": {}}
+{"term": "him", "context": {"listen": 1.0}}
+{"term": "hixie", "context": {}}
+{"term": "home", "context": {"anthropic": 0.79627562, "page": 0.60493399}}
+{"term": "home page", "context": {"anthropic": 1.0}}
+{"term": "hosted", "context": {"archive": 0.24442909, "com": 0.248323, "com archive": 0.27535108, "http": 0.23616617, "http simon": 0.27535108, "http simon incutio": 0.31758026, "incutio": 0.27535108, "incutio com": 0.30152547, "incutio com archive": 0.31758026, "previously": 0.23705256, "simon": 0.20576372, "simon incutio": 0.30152547, "simon incutio com": 0.33656904}}
+{"term": "hot", "context": {}}
+{"term": "however", "context": {}}
+{"term": "html", "context": {}}
+{"term": "http", "context": {"archive": 0.2329604, "bit": 0.43741878, "com": 0.2471816, "com archive": 0.26253878, "hosted": 0.22590439, "incutio": 0.26253878, "incutio com": 0.28757585, "incutio com archive": 0.30293303, "previously": 0.22590439, "previously hosted": 0.2338786, "simon": 0.19597509, "simon incutio": 0.28757585, "simon incutio com": 0.32109672}}
+{"term": "http bit", "context": {}}
+{"term": "http simon", "context": {"archive": 0.30975892, "com": 0.31402512, "com archive": 0.34363733, "hosted": 0.30167712, "incutio": 0.34363733, "incutio com": 0.37231422, "incutio com archive": 0.38990399, "previously": 0.30167712, "previously hosted": 0.31081061}}
+{"term": "http simon incutio", "context": {"archive": 0.40357945, "com": 0.40841549, "com archive": 0.44198296, "hosted": 0.39441819, "previously": 0.39441819, "previously hosted": 0.40477162}}
+{"term": "https", "context": {"com": 1.0}}
+{"term": "human", "context": {}}
+{"term": "idea", "context": {"any": 0.6442668, "fuck": 0.76480081}}
+{"term": "ideal", "context": {}}
+{"term": "identify", "context": {}}
+{"term": "ides", "context": {"tools": 1.0}}
+{"term": "image", "context": {"above": 0.41608363, "background": 0.21642503, "background thumbnail": 0.3628905, "dalle": 0.37913429, "listen": 0.06469857, "models": 0.22126498, "news": 0.10442057, "news report": 0.12798539, "page": 0.10750391, "part": 0.08319742, "plz": 0.25467198, "prompting": 0.21856881, "report": 0.12761552, "text": 0.31853729, "thumbnail": 0.26781539, "thumbnail image": 0.22830414, "web": 0.22686044}}
+{"term": "image listen", "context": {"above": 0.93050851, "listen": 0.36627026}}
+{"term": "image models", "context": {"dalle": 0.76987564, "text": 0.63819393}}
+{"term": "image prompting", "context": {}}
+{"term": "images", "context": {}}
+{"term": "imagine", "context": {}}
+{"term": "immediately", "context": {}}
+{"term": "impact", "context": {}}
+{"term": "implement", "context": {}}
+{"term": "implementation", "context": {}}
+{"term": "implemented", "context": {}}
+{"term": "important", "context": {"most": 1.0}}
+{"term": "impressive", "context": {}}
+{"term": "improve", "context": {"performance": 1.0}}
+{"term": "improved", "context": {}}
+{"term": "improving", "context": {}}
+{"term": "include", "context": {"examples": 1.0}}
+{"term": "includes", "context": {}}
+{"term": "including", "context": {}}
+{"term": "incorporate", "context": {"into": 1.0}}
+{"term": "incutio", "context": {"archive": 0.33185198, "com": 0.33642246, "com archive": 0.36814672, "hosted": 0.32319377, "http": 0.32215337, "http simon": 0.36814672, "previously": 0.32319377, "previously hosted": 0.33297868, "simon": 0.28646844}}
+{"term": "incutio com", "context": {"archive": 0.38251013, "hosted": 0.37337585, "http": 0.37227824, "http simon": 0.42080051, "previously": 0.37337585, "previously hosted": 0.38369878, "simon": 0.3346312}}
+{"term": "incutio com archive", "context": {"hosted": 0.40435792, "http": 0.40322933, "http simon": 0.45312138, "previously": 0.40435792, "previously hosted": 0.41497227, "simon": 0.36451951}}
+{"term": "individual", "context": {}}
+{"term": "information", "context": {"more": 0.51648808, "provide": 0.85629438}}
+{"term": "initial", "context": {"setup": 1.0}}
+{"term": "initial setup", "context": {}}
+{"term": "injection", "context": {}}
+{"term": "input", "context": {"model": 0.54824883, "output": 0.83631526}}
+{"term": "inputs", "context": {}}
+{"term": "insights", "context": {}}
+{"term": "inspired", "context": {}}
+{"term": "instant", "context": {}}
+{"term": "instead", "context": {}}
+{"term": "instruction", "context": {"prompt": 1.0}}
+{"term": "instructions", "context": {"prompt": 1.0}}
+{"term": "interact", "context": {}}
+{"term": "interest", "context": {"despite": 1.0}}
+{"term": "interested", "context": {}}
+{"term": "interesting", "context": {}}
+{"term": "interface", "context": {}}
+{"term": "interfaces", "context": {}}
+{"term": "intermediate", "context": {}}
+{"term": "internet", "context": {"listen": 0.28809005, "news": 0.40840476, "news report": 0.43087506, "report": 0.43023084, "world": 0.61600144}}
+{"term": "internet listen", "context": {"listen": 0.32737053, "news": 0.49631676, "news report": 0.56892972, "report": 0.56817003}}
+{"term": "interview", "context": {}}
+{"term": "into", "context": {"dive": 0.67625057, "incorporate": 0.67625057, "use": 0.29218203}}
+{"term": "intro", "context": {"claude": 1.0}}
+{"term": "introduction", "context": {}}
+{"term": "issue", "context": {"find": 0.51459652, "listen": 0.23600111, "make": 0.72655471, "page": 0.38937405}}
+{"term": "issues", "context": {}}
+{"term": "itself", "context": {}}
+{"term": "jan25", "context": {}}
+{"term": "javascript", "context": {}}
+{"term": "jehovah", "context": {}}
+{"term": "job", "context": {}}
+{"term": "join", "context": {"community": 0.72381783, "discord": 0.68999112}}
+{"term": "journey", "context": {}}
+{"term": "json", "context": {}}
+{"term": "july", "context": {}}
+{"term": "june", "context": {"follow": 0.31736774, "follow simonw": 0.34846429, "posted": 0.28633849, "simon": 0.19314059, "simon willison": 0.31278767, "simon willison posted": 0.46272253, "simonw": 0.34846429, "willison": 0.27432894, "willison posted": 0.38720194}}
+{"term": "just", "context": {"like": 1.0}}
+{"term": "just like", "context": {}}
+{"term": "justly", "context": {}}
+{"term": "keep", "context": {}}
+{"term": "key", "context": {"api": 0.45744932, "api key": 0.72272341, "here": 0.51808397}}
+{"term": "know", "context": {"let": 1.0}}
+{"term": "knowledge", "context": {}}
+{"term": "known", "context": {}}
+{"term": "language", "context": {"large": 0.64930665, "models": 0.52243551, "reasoning": 0.55268618}}
+{"term": "language models", "context": {"large": 1.0}}
+{"term": "large", "context": {"language": 0.5795339, "language models": 0.67935737, "models": 0.45012667}}
+{"term": "large language", "context": {"models": 1.0}}
+{"term": "large language models", "context": {}}
+{"term": "larger", "context": {}}
+{"term": "last", "context": {"updated": 1.0}}
+{"term": "last updated", "context": {}}
+{"term": "latency", "context": {"reducing": 1.0}}
+{"term": "later", "context": {}}
+{"term": "latest", "context": {}}
+{"term": "laughter", "context": {"listen": 1.0}}
+{"term": "law", "context": {"listen": 1.0}}
+{"term": "laws", "context": {}}
+{"term": "lead", "context": {}}
+{"term": "leading", "context": {}}
+{"term": "learn", "context": {"about": 0.3916557, "about claude": 0.60214844, "claude": 0.26221842, "more": 0.27005799, "prompting": 0.40613819, "welcome": 0.421171}}
+{"term": "learn about", "context": {"claude": 1.0}}
+{"term": "learn about claude", "context": {}}
+{"term": "learn prompting", "context": {"welcome": 1.0}}
+{"term": "learning", "context": {}}
+{"term": "least", "context": {}}
+{"term": "leaves", "context": {}}
+{"term": "left", "context": {}}
+{"term": "legal", "context": {"center": 1.0}}
+{"term": "legal center", "context": {}}
+{"term": "length", "context": {}}
+{"term": "less", "context": {}}
+{"term": "let", "context": {"claude": 0.29509406, "know": 0.64809584, "see": 0.3961721, "think": 0.57960241}}
+{"term": "lets", "context": {}}
+{"term": "level", "context": {}}
+{"term": "library", "context": {"guidesapi": 0.36994094, "guidesapi referenceprompt": 0.43188855, "prompt": 0.19988611, "referenceprompt": 0.36994094, "user": 0.31526331, "user guidesapi": 0.39565152, "user guidesapi referenceprompt": 0.49383615}}
+{"term": "license", "context": {}}
+{"term": "like", "context": {"claude": 0.24039405, "just": 0.57903501, "listen": 0.1113211, "looks": 0.57903501, "more": 0.28146011, "prompt": 0.17171602, "text": 0.33950115, "use": 0.18785104}}
+{"term": "likely", "context": {}}
+{"term": "limit", "context": {}}
+{"term": "limitations", "context": {}}
+{"term": "line", "context": {}}
+{"term": "link", "context": {"listen": 1.0}}
+{"term": "linking", "context": {"listen": 0.38189912, "news": 0.46210693, "news page": 0.58495592, "page": 0.5462937}}
+{"term": "links", "context": {}}
+{"term": "linux", "context": {}}
+{"term": "list", "context": {}}
+{"term": "listen", "context": {"about": 0.01722546, "above": 0.1157634, "above image": 0.16376453, "above image listen": 0.16376453, "accompanying": 0.11920506, "accompanying box": 0.16376453, "arrive": 0.11331066, "article": 0.03445598, "background": 0.04000884, "background listen": 0.0406924, "background thumbnail": 0.05892517, "bar": 0.05060035, "believers": 0.16376453, "box": 0.12753738, "english": 0.12381798, "failed": 0.0868275, "following": 0.08209804, "following questions": 0.16376453, "ground": 0.06260009, "ground listen": 0.05717201, "him": 0.16376453, "image": 0.03332528, "image listen": 0.1288325, "internet": 0.08519633, "internet listen": 0.08209804, "issue": 0.08632417, "laughter": 0.16376453, "law": 0.16376453, "like": 0.06422359, "link": 0.16376453, "linking": 0.10045074, "listen listen": 0.14039729, "look": 0.16376453, "matter": 0.16376453, "message": 0.07268208, "news news": 0.10240451, "news news news": 0.16376453, "news news report": 0.12381798, "news news stories": 0.16376453, "news page": 0.02116111, "news report": 0.00435873, "news stories": 0.05385875, "note": 0.11493417, "org": 0.06657619, "page": 0.00048449, "part part": 0.00643107, "past": 0.08387143, "phone": 0.13270179, "pix": 0.13270179, "pixbu": 0.16376453, "plg": 0.12381798, "plk": 0.16376453, "pls": 0.11920506, "plz": 0.07256919, "plz part": 0.12808887, "plz plz": 0.13270179, "problem": 0.01774584, "program": 0.16376453, "question": 0.09909467, "question listen": 0.12753738, "question why": 0.16376453, "questions": 0.07336411, "radio": 0.07268208, "radio listen": 0.05794241, "read": 0.05300914, "really": 0.01866795, "report": 0.00416822, "see": 0.08015203, "single": 0.04602077, "site": 0.05329096, "states": 0.04592383, "states listen": 0.04392488, "stories": 0.0489394, "story": 0.0868275, "tender": 0.16376453, "thing": 0.16376453, "thumbnail": 0.02653271, "thumbnail image": 0.04612759, "treasure": 0.11331066, "united": 0.04327368, "united states": 0.05794241, "united states listen": 0.05244962, "unjustly": 0.13432529, "web": 0.03252405, "web site": 0.07837864, "why": 0.0681997, "wives": 0.09275524, "world": 0.01976273, "www": 0.06592315, "yfrog": 0.11832519}}
+{"term": "listen listen", "context": {"listen": 0.67243038, "part": 0.74016037}}
+{"term": "lists", "context": {}}
+{"term": "little", "context": {"bit": 1.0}}
+{"term": "little bit", "context": {}}
+{"term": "llm", "context": {}}
+{"term": "llms", "context": {"reliability": 1.0}}
+{"term": "load", "context": {}}
+{"term": "location", "context": {}}
+{"term": "long", "context": {}}
+{"term": "longer", "context": {}}
+{"term": "look", "context": {"listen": 1.0}}
+{"term": "looking", "context": {}}
+{"term": "looks", "context": {"like": 1.0}}
+{"term": "looks like", "context": {}}
+{"term": "lot", "context": {}}
+{"term": "machine", "context": {}}
+{"term": "made", "context": {}}
+{"term": "main", "context": {"content": 0.67619921, "skip": 0.73671882}}
+{"term": "main content", "context": {"skip": 1.0}}
+{"term": "major", "context": {}}
+{"term": "make", "context": {"claude": 0.25419851, "even": 0.38520466, "first": 0.45462458, "issue": 0.42665689, "more": 0.2753655, "sure": 0.56785096}}
+{"term": "make sure", "context": {}}
+{"term": "makes", "context": {}}
+{"term": "making", "context": {}}
+{"term": "manager", "context": {}}
+{"term": "many", "context": {}}
+{"term": "mark", "context": {"explains": 1.0}}
+{"term": "markup", "context": {}}
+{"term": "marriage", "context": {}}
+{"term": "married", "context": {"get": 0.37672043, "wives": 0.52895029, "yet": 0.76045599}}
+{"term": "match", "context": {}}
+{"term": "matter", "context": {"listen": 1.0}}
+{"term": "maximum", "context": {}}
+{"term": "mcp", "context": {"context": 0.37668801, "context protocol": 0.44794289, "model": 0.279436, "model context": 0.41384465, "model context protocol": 0.50623423, "protocol": 0.38965156}}
+{"term": "means", "context": {}}
+{"term": "media", "context": {}}
+{"term": "members", "context": {}}
+{"term": "message", "context": {"despite": 0.63546076, "listen": 0.22311817, "part": 0.46911875, "part part": 0.57125782}}
+{"term": "messages", "context": {"api": 1.0}}
+{"term": "messages api", "context": {}}
+{"term": "method", "context": {}}
+{"term": "million", "context": {}}
+{"term": "mind", "context": {}}
+{"term": "minutes", "context": {}}
+{"term": "miracle", "context": {}}
+{"term": "miscellaneous", "context": {}}
+{"term": "mode", "context": {}}
+{"term": "model", "context": {"before": 0.29711177, "card": 0.29711177, "claude": 0.14313249, "context": 0.27450136, "context protocol": 0.29711177, "context protocol mcp": 0.34369017, "deprecations": 0.34369017, "input": 0.29070707, "mcp": 0.22328675, "prompt": 0.09229646, "protocol": 0.25053337, "protocol mcp": 0.26986515, "quality": 0.34369017, "use": 0.08054011}}
+{"term": "model card", "context": {"claude": 1.0}}
+{"term": "model context", "context": {"mcp": 0.53658677, "protocol": 0.5807982, "protocol mcp": 0.61216672}}
+{"term": "model context protocol", "context": {"mcp": 1.0}}
+{"term": "model deprecations", "context": {}}
+{"term": "models", "context": {"dalle": 0.29853772, "image": 0.15495007, "language": 0.33536376, "large": 0.32373466, "large language": 0.40715758, "more": 0.15946547, "overview": 0.40715758, "performance": 0.24422779, "prompting": 0.21245852, "reasoning": 0.26171168, "text": 0.24563959, "thought": 0.28105383}}
+{"term": "models overview", "context": {}}
+{"term": "moderation", "context": {"content": 1.0}}
+{"term": "modify", "context": {}}
+{"term": "modules", "context": {}}
+{"term": "more", "context": {"about": 0.17199993, "accurate": 0.32709938, "advanced": 0.27305056, "advanced applications": 0.25273729, "applications": 0.21048998, "claude": 0.10807189, "complex": 0.27652246, "each": 0.25273729, "give": 0.28607169, "information": 0.29061617, "learn": 0.17400677, "like": 0.19071606, "make": 0.2014516, "models": 0.13775899, "much": 0.32709938, "powerful": 0.19162463, "prompt": 0.0829152, "see": 0.15453435, "want": 0.24836885}}
+{"term": "more about", "context": {}}
+{"term": "more accurate", "context": {}}
+{"term": "more advanced", "context": {}}
+{"term": "more complex", "context": {}}
+{"term": "more information", "context": {}}
+{"term": "most", "context": {"course": 0.48921767, "important": 0.6926495, "single": 0.45578202, "use": 0.27049119}}
+{"term": "most important", "context": {}}
+{"term": "mouse", "context": {}}
+{"term": "mozilla", "context": {}}
+{"term": "mtwtfss", "context": {}}
+{"term": "much", "context": {"more": 1.0}}
+{"term": "much more", "context": {}}
+{"term": "multi", "context": {}}
+{"term": "multilingual", "context": {"support": 1.0}}
+{"term": "multilingual support", "context": {}}
+{"term": "multiple", "context": {}}
+{"term": "music", "context": {}}
+{"term": "must", "context": {}}
+{"term": "mysql", "context": {}}
+{"term": "name", "context": {}}
+{"term": "named", "context": {}}
+{"term": "names", "context": {}}
+{"term": "nations", "context": {"cup": 0.59968746, "world": 0.42547349, "world cup": 0.67775162}}
+{"term": "navigation", "context": {}}
+{"term": "necessary", "context": {}}
+{"term": "need", "context": {"claude": 1.0}}
+{"term": "needed", "context": {}}
+{"term": "needs", "context": {}}
+{"term": "negative", "context": {}}
+{"term": "nested", "context": {}}
+{"term": "never", "context": {}}
+{"term": "new", "context": {"articles": 0.5209409, "content": 0.41954415, "create": 0.50593268, "prompt": 0.17642584, "techniques": 0.34295304, "use": 0.19215178, "user": 0.33312195}}
+{"term": "new techniques", "context": {}}
+{"term": "news", "context": {"about": 0.08200502, "article": 0.13125524, "background": 0.11161045, "background listen": 0.11844804, "background thumbnail": 0.14676265, "background thumbnail image": 0.21124985, "bar": 0.05984879, "country": 0.30957309, "exciting": 0.19061852, "ground": 0.15246962, "ground listen": 0.14404008, "image": 0.08352627, "internet": 0.18756049, "internet listen": 0.19329029, "linking": 0.1887578, "news news": 0.18236239, "news news report": 0.24753804, "news page": 0.0881169, "news report": 0.06202361, "news stories": 0.11892392, "org": 0.1492148, "page": 0.0560071, "past": 0.18550298, "radio": 0.16812647, "radio listen": 0.14523647, "read": 0.12125799, "really": 0.14628018, "really exciting": 0.16960093, "report": 0.06172775, "see": 0.11151717, "states": 0.1265722, "states listen": 0.13199796, "stories": 0.13125524, "story": 0.19009361, "thumbnail": 0.10424603, "thumbnail image": 0.12688863, "united": 0.12245664, "united states": 0.14523647, "united states listen": 0.14523647, "unjustly": 0.22756721, "web": 0.09381223, "world": 0.13166297, "www": 0.17043736}}
+{"term": "news news", "context": {"listen": 0.36473966, "news": 0.41825509, "report": 0.47497062, "stories": 0.68295722}}
+{"term": "news news news", "context": {"listen": 1.0}}
+{"term": "news news report", "context": {"listen": 0.61345098, "news": 0.7897328}}
+{"term": "news news stories", "context": {"listen": 1.0}}
+{"term": "news page", "context": {"article": 0.2188166, "background": 0.18251677, "background listen": 0.20704366, "exciting": 0.32507826, "ground": 0.22807843, "ground listen": 0.21755399, "linking": 0.29831888, "listen": 0.04102907, "news": 0.11001562, "news report": 0.15848361, "page": 0.09272241, "radio": 0.23270557, "radio listen": 0.23107431, "really": 0.27110908, "really exciting": 0.29883739, "report": 0.15811423, "states": 0.20777161, "states listen": 0.21454578, "united states": 0.23107431, "united states listen": 0.23107431, "world": 0.20755273}}
+{"term": "news report", "context": {"background": 0.17276445, "background listen": 0.18834827, "background thumbnail": 0.22225849, "background thumbnail image": 0.29948984, "ground": 0.22909328, "ground listen": 0.21899788, "image": 0.12260763, "internet": 0.23698562, "internet listen": 0.26535655, "listen": 0.00810659, "news": 0.07428089, "news page": 0.15202299, "news stories": 0.14545863, "page": 0.11356757, "radio": 0.22199546, "radio listen": 0.2204307, "really": 0.22168068, "really exciting": 0.24961014, "report": 0.07116402, "states": 0.18786217, "states listen": 0.18306718, "stories": 0.13630938, "thumbnail": 0.16201335, "thumbnail image": 0.17453939, "united": 0.18293328, "united states": 0.21021493, "united states listen": 0.19892192, "web": 0.12277926}}
+{"term": "news stories", "context": {"about": 0.25949669, "listen": 0.11499625, "news": 0.16350787, "news report": 0.16698939, "past": 0.44319836, "states": 0.35044683, "states listen": 0.3304489, "stories": 0.23342931, "united": 0.34478837, "united states": 0.37610824, "united states listen": 0.34865045}}
+{"term": "newsletter", "context": {"developer": 1.0}}
+{"term": "next", "context": {"steps": 1.0}}
+{"term": "next steps", "context": {}}
+{"term": "nice", "context": {}}
+{"term": "non", "context": {}}
+{"term": "normal", "context": {}}
+{"term": "note", "context": {"listen": 0.31919259, "part": 0.40450947, "please": 0.85702286}}
+{"term": "note listen", "context": {}}
+{"term": "notes", "context": {"release": 1.0}}
+{"term": "notice", "context": {}}
+{"term": "now", "context": {}}
+{"term": "number", "context": {}}
+{"term": "object", "context": {}}
+{"term": "off", "context": {}}
+{"term": "offers", "context": {}}
+{"term": "office", "context": {}}
+{"term": "often", "context": {}}
+{"term": "old", "context": {}}
+{"term": "one", "context": {"prompt": 0.58200421, "using": 0.81318577}}
+{"term": "only", "context": {}}
+{"term": "open", "context": {"see": 0.57898089, "source": 0.81534111}}
+{"term": "open source", "context": {}}
+{"term": "openai", "context": {}}
+{"term": "opera", "context": {}}
+{"term": "optimize", "context": {}}
+{"term": "optimizing", "context": {}}
+{"term": "optional", "context": {}}
+{"term": "options", "context": {}}
+{"term": "order", "context": {}}
+{"term": "org", "context": {"listen": 0.11958545, "news": 0.1725891, "site": 0.40160677, "site www": 0.5811681, "web": 0.31565131, "web site": 0.44666975, "www": 0.3971377}}
+{"term": "organization", "context": {}}
+{"term": "organize", "context": {}}
+{"term": "original", "context": {}}
+{"term": "other", "context": {"each": 0.71485146, "prompt": 0.34334204, "same": 0.60918276}}
+{"term": "others", "context": {}}
+{"term": "out", "context": {"check": 0.62330029, "find": 0.31924089, "get": 0.26806691, "prompt": 0.22185329, "reach": 0.62330029}}
+{"term": "output", "context": {"input": 0.90364026, "prompt": 0.42829228}}
+{"term": "outputs", "context": {}}
+{"term": "over", "context": {}}
+{"term": "overview", "context": {"models": 1.0}}
+{"term": "own", "context": {}}
+{"term": "page", "context": {"anthropic": 0.19698541, "anthropic home": 0.35314951, "article": 0.15492589, "background listen": 0.13199937, "exciting": 0.22532145, "ground listen": 0.14030919, "helpful": 0.35314951, "home": 0.29761508, "image": 0.08488511, "issue": 0.21833006, "linking": 0.22027179, "listen": 0.0007427, "news": 0.05528577, "news page": 0.07330942, "news report": 0.09360618, "page part": 0.25131604, "part": 0.05055457, "part part": 0.08976271, "radio listen": 0.1509988, "read": 0.18336697, "really": 0.18265162, "really exciting": 0.20457454, "report": 0.09331413, "right": 0.25039095, "see": 0.14402597, "states listen": 0.13793079, "thumbnail": 0.07312363, "thumbnail image": 0.1115818, "united states listen": 0.1509988, "web": 0.12654905, "world": 0.13240185}}
+{"term": "page helpful", "context": {}}
+{"term": "page part", "context": {"page": 0.53999326, "part": 0.5533641, "part part": 0.63418881}}
+{"term": "pages", "context": {}}
+{"term": "paper", "context": {}}
+{"term": "parameters", "context": {}}
+{"term": "parent", "context": {"find": 0.62360409, "single": 0.78174033}}
+{"term": "part", "context": {"against": 0.22866759, "arrive": 0.19606277, "article": 0.07258584, "bar": 0.10180792, "bar bar": 0.18189601, "bar bar bar": 0.18097245, "bar part": 0.16566826, "despite": 0.11637694, "despite despite": 0.15463931, "dex": 0.22866759, "eng": 0.15007173, "failed": 0.10598142, "image": 0.04498121, "listen listen": 0.16221065, "message": 0.16040479, "note": 0.15288581, "page": 0.0346158, "page part": 0.17634241, "part bar": 0.16449363, "part bar part": 0.16221065, "part despite": 0.15694718, "part despite despite": 0.18673793, "part part": 0.1054531, "part part despite": 0.1511817, "part part part": 0.13497722, "pix": 0.17570898, "pixel": 0.22866759, "plg": 0.18673793, "pls": 0.15736873, "plz": 0.13684898, "plz part": 0.18189601, "seg": 0.22866759, "story": 0.18346731, "thumbnail": 0.06535919, "thumbnail image": 0.07428995, "treasure": 0.19606277, "wives": 0.14480826, "work": 0.22866759}}
+{"term": "part bar", "context": {"bar": 0.52458743, "part": 0.41947699, "part part": 0.49511514, "part part part": 0.55109716}}
+{"term": "part bar part", "context": {"bar": 0.64448717, "part": 0.4586092, "part part": 0.61181197}}
+{"term": "part despite", "context": {"despite": 0.55230004, "part": 0.39231639, "part part": 0.49742531, "part part part": 0.54186767}}
+{"term": "part despite despite", "context": {"despite": 0.8152453, "part": 0.5791158}}
+{"term": "part part", "context": {"bar": 0.17932566, "bar part": 0.30659023, "despite": 0.23059764, "despite despite": 0.27491356, "eng": 0.26387455, "listen": 0.00991052, "message": 0.28677262, "page": 0.09023621, "page part": 0.29671216, "part": 0.15482117, "part bar": 0.28504808, "part bar part": 0.31770609, "part despite": 0.29215675, "part part despite": 0.30151393, "part part part": 0.27772328, "plz": 0.19336286}}
+{"term": "part part bar", "context": {}}
+{"term": "part part despite", "context": {"despite": 0.53238156, "part": 0.37641375, "part part": 0.51133161, "part part part": 0.55984154}}
+{"term": "part part part", "context": {"bar": 0.21945414, "despite": 0.29904973, "despite despite": 0.38147822, "eng": 0.34935032, "part": 0.23380161, "part bar": 0.37433129, "part despite": 0.3754891, "part part": 0.3276637, "part part despite": 0.38948067}}
+{"term": "particular", "context": {}}
+{"term": "particularly", "context": {}}
+{"term": "pass", "context": {}}
+{"term": "past", "context": {"listen": 0.25826997, "news": 0.36783482, "news stories": 0.63919096, "stories": 0.62404254}}
+{"term": "past listen", "context": {}}
+{"term": "pdf", "context": {"support": 1.0}}
+{"term": "pdf support", "context": {}}
+{"term": "people", "context": {}}
+{"term": "per", "context": {}}
+{"term": "perfect", "context": {}}
+{"term": "performance", "context": {"claude": 0.20419757, "empirical": 0.41988386, "enhancement": 0.51567252, "evaluations": 0.41988386, "improve": 0.51567252, "models": 0.27177589}}
+{"term": "performance enhancement", "context": {}}
+{"term": "performance evaluations", "context": {"empirical": 1.0}}
+{"term": "person", "context": {}}
+{"term": "philosophy", "context": {"course": 1.0}}
+{"term": "phone", "context": {"listen": 0.38014536, "see": 0.63984709, "single": 0.66789611}}
+{"term": "php", "context": {}}
+{"term": "picture", "context": {}}
+{"term": "piece", "context": {}}
+{"term": "pix", "context": {"listen": 0.62121472, "part": 0.7836404}}
+{"term": "pixbu", "context": {"listen": 1.0}}
+{"term": "pixel", "context": {"part": 1.0}}
+{"term": "pixk", "context": {}}
+{"term": "pixo", "context": {}}
+{"term": "plac", "context": {}}
+{"term": "placation", "context": {}}
+{"term": "place", "context": {}}
+{"term": "plainly", "context": {}}
+{"term": "plc", "context": {}}
+{"term": "pld", "context": {}}
+{"term": "please", "context": {"any": 0.546016, "even": 0.54818693, "note": 0.63352791}}
+{"term": "please note", "context": {}}
+{"term": "plg", "context": {"listen": 0.57124272, "part": 0.82078118}}
+{"term": "plg plg", "context": {}}
+{"term": "plk", "context": {"listen": 1.0}}
+{"term": "plo", "context": {}}
+{"term": "pls", "context": {"listen": 0.40689918, "part": 0.51176247, "plz": 0.7566586}}
+{"term": "plz", "context": {"bar": 0.30041795, "image": 0.27108819, "listen": 0.14996939, "part": 0.26943238, "part part": 0.25930465, "pls": 0.45809778, "plz plz": 0.52846896, "thumbnail": 0.27694665, "thumbnail image": 0.32879212}}
+{"term": "plz part", "context": {"listen": 0.59439926, "part": 0.80417008}}
+{"term": "plz plz", "context": {"listen": 0.46060402, "plz": 0.88760573}}
+{"term": "point", "context": {}}
+{"term": "points", "context": {}}
+{"term": "policy", "context": {"anthropic": 0.41375464, "anthropic privacy": 0.67778303, "privacy": 0.60779705}}
+{"term": "portion", "context": {}}
+{"term": "position", "context": {}}
+{"term": "possible", "context": {}}
+{"term": "post", "context": {}}
+{"term": "posted", "context": {"follow": 0.44714624, "follow simonw": 0.48625966, "june": 0.36015814, "simon": 0.29089265, "simon willison": 0.44138541, "willison": 0.39301181}}
+{"term": "power", "context": {}}
+{"term": "powerful", "context": {"advanced": 0.43995748, "advanced applications": 0.46743651, "applications": 0.43995748, "engineering": 0.35243454, "more": 0.27041626, "prompt": 0.18289333, "prompt engineering": 0.4044662}}
+{"term": "practical", "context": {"focus": 0.61753148, "practicality": 0.61753148, "techniques": 0.48714448}}
+{"term": "practical techniques", "context": {"focus": 0.70710678, "practicality": 0.70710678}}
+{"term": "practicality", "context": {"focus": 0.49997187, "practical": 0.52751992, "practical techniques": 0.56634671, "techniques": 0.38859011}}
+{"term": "practices", "context": {"best": 1.0}}
+{"term": "president", "context": {}}
+{"term": "pressure", "context": {}}
+{"term": "prevent", "context": {}}
+{"term": "previous", "context": {}}
+{"term": "previously", "context": {"archive": 0.24442909, "com": 0.248323, "com archive": 0.27535108, "hosted": 0.23705256, "http": 0.23616617, "http simon": 0.27535108, "http simon incutio": 0.31758026, "incutio": 0.27535108, "incutio com": 0.30152547, "incutio com archive": 0.31758026, "simon": 0.20576372, "simon incutio": 0.30152547, "simon incutio com": 0.33656904}}
+{"term": "previously hosted", "context": {"archive": 0.2527336, "com": 0.25662702, "com archive": 0.28365169, "http": 0.24447173, "http simon": 0.28365169, "http simon incutio": 0.32587552, "incutio": 0.28365169, "incutio com": 0.30982277, "incutio com archive": 0.32587552, "simon": 0.21407311, "simon incutio": 0.30982277, "simon incutio com": 0.34486191}}
+{"term": "print", "context": {}}
+{"term": "prior", "context": {}}
+{"term": "privacy", "context": {"anthropic": 0.59902658, "policy": 0.80072914}}
+{"term": "privacy policy", "context": {"anthropic": 1.0}}
+{"term": "problem", "context": {"find": 0.26945107, "get": 0.19391535, "get rid": 0.37482194, "listen": 0.02965904, "similar": 0.42479192, "single": 0.31427465, "still": 0.40076397, "still find": 0.42009248, "way": 0.36347714}}
+{"term": "problems", "context": {}}
+{"term": "process", "context": {"applied": 0.43419436, "applied prompting": 0.48108299, "community": 0.41552216, "prompting": 0.3227553, "reasoning": 0.3783019, "walkthroughs": 0.40011554}}
+{"term": "processing", "context": {"batch": 1.0}}
+{"term": "produce", "context": {}}
+{"term": "production", "context": {"guides": 1.0}}
+{"term": "production guides", "context": {}}
+{"term": "products", "context": {}}
+{"term": "professional", "context": {}}
+{"term": "program", "context": {"listen": 1.0}}
+{"term": "programming", "context": {}}
+{"term": "projects", "context": {}}
+{"term": "prompt", "context": {"about": 0.07331581, "additional": 0.16231261, "applications": 0.11708457, "based": 0.17204478, "before": 0.17204478, "both": 0.2090444, "caching": 0.2090444, "claude": 0.04344399, "complex": 0.13778316, "course": 0.11804638, "each": 0.1504014, "engineering": 0.16273795, "engineering guide": 0.2090444, "engineering techniques": 0.2090444, "example": 0.1504014, "find": 0.02018592, "following": 0.11804638, "full": 0.17204478, "generate": 0.2090444, "get": 0.05643225, "guide": 0.1244854, "hacking": 0.2090444, "instruction": 0.2090444, "instructions": 0.2090444, "library": 0.11938651, "like": 0.0917584, "model": 0.07331581, "more": 0.06538811, "new": 0.09672749, "one": 0.17204478, "other": 0.14695639, "out": 0.11490552, "output": 0.16695721, "powerful": 0.10220708, "prompting": 0.06817374, "prompts": 0.10613516, "response": 0.18177695, "review": 0.2090444, "shot": 0.14695639, "simple": 0.16575762, "techniques": 0.09091776, "tools": 0.17204478, "tuning": 0.2090444, "use": 0.02509921, "using": 0.09110343}}
+{"term": "prompt caching", "context": {}}
+{"term": "prompt engineering", "context": {"course": 0.4571499, "guide": 0.44029573, "powerful": 0.42721247, "simple": 0.49990874, "techniques": 0.40587484}}
+{"term": "prompt engineering guide", "context": {}}
+{"term": "prompt engineering techniques", "context": {}}
+{"term": "prompt hacking", "context": {}}
+{"term": "prompt library", "context": {}}
+{"term": "prompt tuning", "context": {}}
+{"term": "prompted", "context": {}}
+{"term": "prompting", "context": {"applied": 0.36734663, "chain": 0.30544015, "examples": 0.29990746, "image": 0.1674678, "learn": 0.33143142, "models": 0.23245462, "process": 0.31312234, "prompt": 0.10948717, "reasoning": 0.28427757, "thought": 0.32107004, "use": 0.12333401, "walkthroughs": 0.30544015, "welcome": 0.29572482}}
+{"term": "prompts", "context": {"claude": 0.22828289, "get": 0.24042623, "prompt": 0.19233195, "tasks": 0.40247427, "techniques": 0.31231757, "use": 0.19503954, "using": 0.27070816, "various": 0.43502143, "various tasks": 0.54129085}}
+{"term": "protocol", "context": {"context": 0.52189681, "mcp": 0.49504555, "model": 0.39833982, "model context": 0.56910368}}
+{"term": "protocol mcp", "context": {"context": 0.59965548, "model": 0.46558544, "model context": 0.65087902}}
+{"term": "provide", "context": {"information": 1.0}}
+{"term": "provided", "context": {}}
+{"term": "provides", "context": {}}
+{"term": "providing", "context": {}}
+{"term": "public", "context": {}}
+{"term": "published", "context": {}}
+{"term": "purpose", "context": {}}
+{"term": "python", "context": {}}
+{"term": "quality", "context": {"model": 1.0}}
+{"term": "queries", "context": {}}
+{"term": "query", "context": {}}
+{"term": "question", "context": {"about": 0.32186247, "answer": 0.5819005, "listen": 0.18679502, "question listen": 0.55184862, "why": 0.46729764}}
+{"term": "question listen", "context": {"listen": 0.39939079, "question": 0.91678078}}
+{"term": "question why", "context": {"listen": 1.0}}
+{"term": "questions", "context": {"any": 0.4961452, "ask": 0.64599697, "following": 0.56010007, "listen": 0.15104888}}
+{"term": "quick", "context": {}}
+{"term": "quickly", "context": {}}
+{"term": "quickstart", "context": {"guide": 1.0}}
+{"term": "quickstart guide", "context": {}}
+{"term": "radio", "context": {"background": 0.42348659, "background listen": 0.43046733, "listen": 0.23679764, "news": 0.35271844, "news page": 0.39102424, "news report": 0.38888043, "report": 0.38825973}}
+{"term": "radio listen", "context": {"background": 0.41258802, "background listen": 0.41943342, "listen": 0.18511588, "news": 0.29878918, "news page": 0.38075506, "news report": 0.37865281, "page": 0.31469686, "report": 0.37804415}}
+{"term": "ran", "context": {}}
+{"term": "rather", "context": {}}
+{"term": "reach", "context": {"out": 1.0}}
+{"term": "reach out", "context": {}}
+{"term": "read", "context": {"article": 0.37040615, "entire": 0.59836145, "find": 0.27309355, "listen": 0.0934487, "news": 0.13764958, "page": 0.21087028, "whole": 0.59836145}}
+{"term": "reading", "context": {}}
+{"term": "ready", "context": {}}
+{"term": "real", "context": {"world": 1.0}}
+{"term": "really", "context": {"exciting": 0.66681525, "listen": 0.05208616, "news": 0.26281694, "news page": 0.39013666, "news report": 0.33256429, "page": 0.33244602, "report": 0.33203273}}
+{"term": "really exciting", "context": {"news": 0.36512586, "news page": 0.51529287, "news report": 0.44870044, "page": 0.4461652, "report": 0.4480635}}
+{"term": "reason", "context": {}}
+{"term": "reasoning", "context": {"chain": 0.44470485, "language": 0.44470485, "models": 0.32804463, "process": 0.42046028, "prompting": 0.32567796, "thought": 0.46261098}}
+{"term": "reasons", "context": {}}
+{"term": "received", "context": {}}
+{"term": "recently", "context": {}}
+{"term": "reduce", "context": {}}
+{"term": "reducing", "context": {"latency": 1.0}}
+{"term": "reducing latency", "context": {}}
+{"term": "refer", "context": {}}
+{"term": "reference", "context": {"api": 1.0}}
+{"term": "referenceprompt", "context": {"guidesapi": 0.52393709, "library": 0.45647034, "user": 0.45647034, "user guidesapi": 0.55566139}}
+{"term": "referenceprompt library", "context": {"guidesapi": 0.58830111, "user": 0.51687134, "user guidesapi": 0.62188891}}
+{"term": "refers", "context": {}}
+{"term": "regular", "context": {}}
+{"term": "related", "context": {}}
+{"term": "release", "context": {"notes": 1.0}}
+{"term": "release notes", "context": {}}
+{"term": "released", "context": {}}
+{"term": "relevant", "context": {}}
+{"term": "reliability", "context": {"llms": 1.0}}
+{"term": "remember", "context": {}}
+{"term": "report", "context": {"background": 0.1615504, "background listen": 0.17615263, "background thumbnail": 0.20792693, "background thumbnail image": 0.28029365, "english": 0.32101579, "ground": 0.21433121, "ground listen": 0.20487169, "image": 0.11455284, "internet": 0.22172643, "internet listen": 0.24831034, "listen": 0.00726396, "news": 0.0692701, "news news": 0.23239466, "news page": 0.1421154, "news report": 0.06668156, "page": 0.1060822, "radio": 0.20768046, "radio listen": 0.20621426, "really": 0.20738551, "really exciting": 0.23355575, "states": 0.17569715, "states listen": 0.17120419, "thumbnail": 0.16021531, "thumbnail image": 0.16321354, "united": 0.17107872, "united states": 0.19664196, "united states listen": 0.18606027, "web": 0.11471366}}
+{"term": "reports", "context": {}}
+{"term": "request", "context": {"api": 1.0}}
+{"term": "requests", "context": {}}
+{"term": "require", "context": {}}
+{"term": "required", "context": {}}
+{"term": "research", "context": {}}
+{"term": "researchers", "context": {}}
+{"term": "resources", "context": {"additional": 1.0}}
+{"term": "respond", "context": {}}
+{"term": "response", "context": {"claude": 0.71723647, "prompt": 0.69682985}}
+{"term": "responses", "context": {}}
+{"term": "rest", "context": {}}
+{"term": "result", "context": {}}
+{"term": "results", "context": {}}
+{"term": "return", "context": {}}
+{"term": "review", "context": {"prompt": 1.0}}
+{"term": "rid", "context": {"failed": 0.55694757, "find": 0.40188948, "get": 0.44177494, "way": 0.57717342}}
+{"term": "right", "context": {"click": 0.78095778, "find": 0.48400375, "page": 0.3947725}}
+{"term": "role", "context": {}}
+{"term": "run", "context": {}}
+{"term": "running", "context": {}}
+{"term": "safe", "context": {}}
+{"term": "same", "context": {"even": 0.48799019, "get": 0.36449966, "other": 0.54048871, "sex": 0.58041151}}
+{"term": "same sex", "context": {"even": 0.79432323, "get": 0.60749536}}
+{"term": "save", "context": {}}
+{"term": "say", "context": {}}
+{"term": "scale", "context": {}}
+{"term": "scenarios", "context": {}}
+{"term": "sco", "context": {}}
+{"term": "script", "context": {}}
+{"term": "search", "context": {}}
+{"term": "second", "context": {}}
+{"term": "section", "context": {}}
+{"term": "security", "context": {"compliance": 1.0}}
+{"term": "see", "context": {"article": 0.29295618, "built": 0.52354799, "let": 0.38554416, "listen": 0.13374402, "more": 0.21954906, "news": 0.11982396, "open": 0.4245354, "page": 0.15677343, "phone": 0.37270321, "web": 0.25935873}}
+{"term": "seen", "context": {}}
+{"term": "seg", "context": {"part": 1.0}}
+{"term": "select", "context": {}}
+{"term": "selection", "context": {}}
+{"term": "semantic", "context": {}}
+{"term": "send", "context": {}}
+{"term": "sending", "context": {}}
+{"term": "sent", "context": {}}
+{"term": "sentence", "context": {}}
+{"term": "separate", "context": {}}
+{"term": "series", "context": {}}
+{"term": "server", "context": {"without": 1.0}}
+{"term": "service", "context": {}}
+{"term": "set", "context": {"use": 1.0}}
+{"term": "setup", "context": {"initial": 1.0}}
+{"term": "several", "context": {}}
+{"term": "sex", "context": {"even": 0.59332604, "get": 0.43572483, "same": 0.67683682}}
+{"term": "share", "context": {}}
+{"term": "sheets", "context": {"add": 0.70710678, "google": 0.70710678}}
+{"term": "sheets add", "context": {"google": 1.0}}
+{"term": "short", "context": {}}
+{"term": "shot", "context": {"chain": 0.62106253, "few": 0.70649635, "prompt": 0.33932909}}
+{"term": "show", "context": {}}
+{"term": "showing", "context": {}}
+{"term": "shown", "context": {}}
+{"term": "shows", "context": {}}
+{"term": "significantly", "context": {}}
+{"term": "similar", "context": {"find": 0.33189427, "problem": 0.47687826, "single": 0.40192835, "still": 0.47930825, "still find": 0.52072115}}
+{"term": "similar problem", "context": {"find": 0.38978817, "single": 0.46191571, "still": 0.54160865, "still find": 0.58425947}}
+{"term": "simon", "context": {"archive": 0.20087943, "com": 0.20454934, "com archive": 0.23002264, "hosted": 0.19392723, "http": 0.19309183, "incutio": 0.23002264, "incutio com": 0.25469136, "incutio com archive": 0.2698226, "june": 0.23002264, "posted": 0.2754332, "previously": 0.19392723, "previously hosted": 0.20178412, "weblog": 0.33786107, "willison": 0.34886637, "willison posted": 0.39555749}}
+{"term": "simon incutio", "context": {"archive": 0.37543454, "com": 0.38016714, "com archive": 0.41301663, "hosted": 0.36646923, "http": 0.36539192, "previously": 0.36646923, "previously hosted": 0.37660121}}
+{"term": "simon incutio com", "context": {"archive": 0.45299205, "hosted": 0.44327682, "http": 0.44210941, "previously": 0.44327682, "previously hosted": 0.4542563}}
+{"term": "simon willison", "context": {"june": 0.50498374, "posted": 0.56654218, "weblog": 0.65116924}}
+{"term": "simon willison posted", "context": {"june": 1.0}}
+{"term": "simonw", "context": {"follow": 0.60064386, "june": 0.50117685, "twitter": 0.62293557}}
+{"term": "simple", "context": {"engineering": 0.60214158, "prompt": 0.42397337, "prompt engineering": 0.67651467}}
+{"term": "since", "context": {}}
+{"term": "single", "context": {"find": 0.2903457, "listen": 0.07647764, "most": 0.40491193, "parent": 0.46216742, "phone": 0.38745079, "problem": 0.31248509, "similar": 0.35598961, "similar problem": 0.39724615}}
+{"term": "single most", "context": {}}
+{"term": "single parent", "context": {"find": 1.0}}
+{"term": "single single", "context": {"find": 1.0}}
+{"term": "site", "context": {"listen": 0.1246377, "org": 0.52292276, "thumbnail": 0.39184714, "web": 0.56678564, "www": 0.48603198}}
+{"term": "site www", "context": {"org": 1.0}}
+{"term": "sitepoint", "context": {}}
+{"term": "sites", "context": {}}
+{"term": "situation", "context": {}}
+{"term": "size", "context": {}}
+{"term": "skip", "context": {"content": 0.492427, "main": 0.58019572, "main content": 0.64875926}}
+{"term": "slashdot", "context": {}}
+{"term": "small", "context": {}}
+{"term": "smaller", "context": {}}
+{"term": "software", "context": {}}
+{"term": "solve", "context": {}}
+{"term": "some", "context": {"about": 0.62251832, "here": 0.78260523}}
+{"term": "something", "context": {}}
+{"term": "sonnet", "context": {"claude": 1.0}}
+{"term": "soon", "context": {}}
+{"term": "source", "context": {"code": 0.70549926, "open": 0.70871066}}
+{"term": "source code", "context": {}}
+{"term": "special", "context": {}}
+{"term": "specialized", "context": {}}
+{"term": "specific", "context": {"use": 1.0}}
+{"term": "specified", "context": {}}
+{"term": "specifying", "context": {}}
+{"term": "speed", "context": {}}
+{"term": "stable", "context": {"diffusion": 1.0}}
+{"term": "stable diffusion", "context": {}}
+{"term": "standard", "context": {}}
+{"term": "standards", "context": {}}
+{"term": "start", "context": {}}
+{"term": "started", "context": {"get": 1.0}}
+{"term": "starting", "context": {}}
+{"term": "state", "context": {}}
+{"term": "states", "context": {"listen": 0.12625945, "news": 0.22408159, "news page": 0.29461774, "news report": 0.27770718, "news stories": 0.45125343, "report": 0.27718339, "stories": 0.43772856, "united": 0.54576416}}
+{"term": "states listen", "context": {"listen": 0.12287544, "news": 0.23777369, "news page": 0.30954328, "news report": 0.27535121, "news stories": 0.43294369, "page": 0.25170251, "report": 0.27481826, "stories": 0.41918231, "united": 0.50467483}}
+{"term": "status", "context": {"system": 1.0}}
+{"term": "step", "context": {}}
+{"term": "steps", "context": {"claude": 0.45480543, "next": 0.89059082}}
+{"term": "still", "context": {"find": 0.37571724, "problem": 0.49526907, "similar": 0.52763813, "similar problem": 0.57891546}}
+{"term": "still find", "context": {"problem": 0.52226787, "similar": 0.57666334, "similar problem": 0.62824809}}
+{"term": "stories", "context": {"about": 0.23559393, "listen": 0.09886959, "news": 0.17075081, "news news": 0.38737685, "news report": 0.14806479, "news stories": 0.22086762, "past": 0.40940994, "states": 0.32164971, "states listen": 0.30272794, "united": 0.31629575, "united states": 0.34593019, "united states listen": 0.31995}}
+{"term": "story", "context": {"listen": 0.37689059, "news": 0.53133401, "part": 0.75870788}}
+{"term": "strategies", "context": {}}
+{"term": "strengthen", "context": {"guardrails": 1.0}}
+{"term": "strengthen guardrails", "context": {}}
+{"term": "string", "context": {}}
+{"term": "structure", "context": {}}
+{"term": "structured", "context": {}}
+{"term": "stuart", "context": {}}
+{"term": "student", "context": {"find": 1.0}}
+{"term": "study", "context": {}}
+{"term": "stuff", "context": {}}
+{"term": "style", "context": {}}
+{"term": "subject", "context": {}}
+{"term": "subscribe", "context": {}}
+{"term": "success", "context": {"criteria": 0.70710678, "define": 0.70710678}}
+{"term": "success criteria", "context": {"define": 1.0}}
+{"term": "successful", "context": {}}
+{"term": "suggestions", "context": {"any": 1.0}}
+{"term": "summary", "context": {}}
+{"term": "support", "context": {"multilingual": 0.70710678, "pdf": 0.70710678}}
+{"term": "supports", "context": {}}
+{"term": "sure", "context": {"make": 1.0}}
+{"term": "switch", "context": {"theme": 1.0}}
+{"term": "switch theme", "context": {}}
+{"term": "system", "context": {"status": 1.0}}
+{"term": "system status", "context": {}}
+{"term": "systems", "context": {}}
+{"term": "table", "context": {}}
+{"term": "tag", "context": {}}
+{"term": "tags", "context": {"use": 0.38397, "using": 0.53135276, "xml": 0.7551366}}
+{"term": "take", "context": {}}
+{"term": "taking", "context": {}}
+{"term": "talk", "context": {"about": 1.0}}
+{"term": "task", "context": {}}
+{"term": "tasks", "context": {"complex": 0.57548561, "prompts": 0.45838779, "use": 0.31122445, "various": 0.60152829}}
+{"term": "teach", "context": {}}
+{"term": "team", "context": {}}
+{"term": "technical", "context": {}}
+{"term": "technique", "context": {}}
+{"term": "techniques", "context": {"articles": 0.39085219, "engineering": 0.29755049, "focus": 0.34715242, "new": 0.30134026, "practical": 0.37176285, "practicality": 0.34715242, "prompt": 0.14570804, "prompt engineering": 0.34415045, "prompts": 0.27620978, "use": 0.14633867, "using": 0.22644624}}
+{"term": "teenager", "context": {}}
+{"term": "tef", "context": {}}
+{"term": "tender", "context": {"listen": 1.0}}
+{"term": "terms", "context": {}}
+{"term": "test", "context": {"cases": 0.48021849, "develop": 0.56273056, "evaluate": 0.67284807}}
+{"term": "test cases", "context": {"develop": 1.0}}
+{"term": "text", "context": {"any": 0.26640834, "dalle": 0.35068036, "generation": 0.46616644, "image": 0.23717, "image models": 0.4084234, "like": 0.28312533, "models": 0.26116727, "type": 0.46616644}}
+{"term": "text generation", "context": {}}
+{"term": "thanks", "context": {}}
+{"term": "theme", "context": {"switch": 1.0}}
+{"term": "there", "context": {}}
+{"term": "thing", "context": {"listen": 1.0}}
+{"term": "things", "context": {}}
+{"term": "think", "context": {"claude": 0.53643059, "let": 0.84394444}}
+{"term": "thinking", "context": {"about": 1.0}}
+{"term": "thorough", "context": {}}
+{"term": "though", "context": {}}
+{"term": "thought", "context": {"chain": 0.58570521, "models": 0.41499657, "prompting": 0.43330205, "reasoning": 0.54495559}}
+{"term": "thought prompting", "context": {"chain": 1.0}}
+{"term": "thoughts", "context": {}}
+{"term": "three", "context": {}}
+{"term": "through", "context": {}}
+{"term": "thumbnail", "context": {"article": 0.28244501, "background": 0.26450284, "background listen": 0.21814482, "image": 0.30130088, "listen": 0.05795185, "news": 0.14661803, "news report": 0.19026485, "page": 0.10418743, "part": 0.13600357, "plz": 0.29270594, "report": 0.20080129, "site": 0.36593719, "thumbnail image": 0.28599102, "web": 0.32057879, "web site": 0.42073286}}
+{"term": "thumbnail image", "context": {"background": 0.38171185, "image": 0.3220076, "listen": 0.12630892, "news": 0.22373711, "news report": 0.2569737, "page": 0.19931428, "part": 0.1938033, "plz": 0.4356566, "report": 0.25645202, "thumbnail": 0.35854185, "web": 0.39643029}}
+{"term": "tim", "context": {}}
+{"term": "time", "context": {"first": 0.83759897, "get": 0.54628561}}
+{"term": "tip", "context": {}}
+{"term": "tips", "context": {}}
+{"term": "today", "context": {}}
+{"term": "together", "context": {}}
+{"term": "token", "context": {"counting": 1.0}}
+{"term": "token counting", "context": {}}
+{"term": "tokens", "context": {}}
+{"term": "too", "context": {}}
+{"term": "took", "context": {}}
+{"term": "tool", "context": {"calling": 0.30393772, "evaluation": 0.40742857, "function": 0.33882746, "function calling": 0.36923318, "use": 0.20732065, "use function": 0.40742857, "use function calling": 0.47272403, "using": 0.24091229}}
+{"term": "tool use", "context": {"calling": 0.53004745, "function": 0.57823769, "function calling": 0.62023453}}
+{"term": "tool use function", "context": {"calling": 1.0}}
+{"term": "tooling", "context": {}}
+{"term": "tools", "context": {"ides": 0.91481532, "prompt": 0.40387242}}
+{"term": "top", "context": {}}
+{"term": "topic", "context": {}}
+{"term": "topics", "context": {}}
+{"term": "training", "context": {}}
+{"term": "treasure", "context": {"listen": 0.51865237, "part": 0.85498522}}
+{"term": "troubleshooting", "context": {}}
+{"term": "true", "context": {}}
+{"term": "trust", "context": {}}
+{"term": "try", "context": {}}
+{"term": "trying", "context": {}}
+{"term": "tuning", "context": {"prompt": 1.0}}
+{"term": "tutorial", "context": {}}
+{"term": "twitter", "context": {"follow": 0.56419472, "follow simonw": 0.58381689, "simonw": 0.58381689}}
+{"term": "two", "context": {}}
+{"term": "type", "context": {"text": 1.0}}
+{"term": "under", "context": {}}
+{"term": "understand", "context": {}}
+{"term": "understanding", "context": {}}
+{"term": "unfortunately", "context": {}}
+{"term": "uni", "context": {}}
+{"term": "united", "context": {"listen": 0.11175315, "news": 0.20363873, "news report": 0.25400993, "news stories": 0.41702413, "report": 0.25351793, "states": 0.51264322, "states listen": 0.46590043, "stories": 0.40432005}}
+{"term": "united states", "context": {"listen": 0.17300904, "news": 0.27924795, "news page": 0.35585315, "news report": 0.33748758, "news stories": 0.52596603, "report": 0.33691872, "stories": 0.51127746}}
+{"term": "united states listen", "context": {"listen": 0.15815034, "news": 0.28199769, "news page": 0.35935721, "news report": 0.32250201, "news stories": 0.49236892, "page": 0.29701138, "report": 0.32192756, "stories": 0.47753571}}
+{"term": "unjustly", "context": {"listen": 0.67572006, "news": 0.73715832}}
+{"term": "unjustly listen", "context": {}}
+{"term": "update", "context": {}}
+{"term": "updated", "context": {"last": 1.0}}
+{"term": "urls", "context": {}}
+{"term": "usage", "context": {}}
+{"term": "use", "context": {"anthropic": 0.09603169, "any": 0.110282, "api": 0.10456969, "beta": 0.19558008, "calling": 0.15007489, "capabilities": 0.20063258, "case": 0.26770411, "cases": 0.20169148, "claude": 0.06403499, "code": 0.20331255, "computer": 0.19558008, "examples": 0.18442619, "find": 0.03543028, "function": 0.18315632, "function calling": 0.19558008, "guide": 0.14482007, "here": 0.14185791, "into": 0.19558008, "like": 0.12345606, "model": 0.07868439, "most": 0.16472429, "new": 0.12956745, "prompt": 0.03086909, "prompting": 0.09444968, "prompts": 0.13237144, "set": 0.26770411, "specific": 0.26770411, "tags": 0.19134312, "tasks": 0.18546007, "techniques": 0.11230216, "tool": 0.14448427, "various": 0.19558008, "xml": 0.18361065, "xml tags": 0.26770411}}
+{"term": "use beta", "context": {"computer": 1.0}}
+{"term": "use case", "context": {}}
+{"term": "use cases", "context": {"capabilities": 1.0}}
+{"term": "use examples", "context": {}}
+{"term": "use function", "context": {"calling": 0.71937694, "tool": 0.69461991}}
+{"term": "use function calling", "context": {"tool": 1.0}}
+{"term": "use prompt", "context": {}}
+{"term": "used", "context": {"create": 0.77627425, "here": 0.63039535}}
+{"term": "useful", "context": {}}
+{"term": "user", "context": {"guides": 0.37724906, "guidesapi": 0.33378596, "guidesapi referenceprompt": 0.38967932, "guidesapi referenceprompt library": 0.44557268, "library": 0.28445208, "new": 0.27590146, "referenceprompt": 0.33378596, "referenceprompt library": 0.3569838}}
+{"term": "user guides", "context": {}}
+{"term": "user guidesapi", "context": {"library": 0.51687134, "referenceprompt": 0.58830111, "referenceprompt library": 0.62188891}}
+{"term": "user guidesapi referenceprompt", "context": {"library": 1.0}}
+{"term": "users", "context": {}}
+{"term": "uses", "context": {}}
+{"term": "using", "context": {"answer": 0.31162142, "api": 0.19924308, "based": 0.33089966, "claude": 0.11933921, "content": 0.24097794, "evaluation": 0.33089966, "evaluation tool": 0.38183138, "one": 0.33089966, "prompt": 0.12540819, "prompts": 0.20563658, "tags": 0.29636429, "techniques": 0.19450085, "tool": 0.18791625, "xml": 0.31243335}}
+{"term": "using xml", "context": {}}
+{"term": "usually", "context": {}}
+{"term": "value", "context": {}}
+{"term": "values", "context": {}}
+{"term": "variety", "context": {}}
+{"term": "various", "context": {"prompts": 0.58592553, "tasks": 0.71136568, "use": 0.38813675}}
+{"term": "various tasks", "context": {"prompts": 1.0}}
+{"term": "version", "context": {}}
+{"term": "versions", "context": {}}
+{"term": "very", "context": {}}
+{"term": "via", "context": {"api": 1.0}}
+{"term": "video", "context": {}}
+{"term": "view", "context": {}}
+{"term": "viewpoint", "context": {"world": 1.0}}
+{"term": "vision", "context": {}}
+{"term": "visit", "context": {}}
+{"term": "walkthroughs", "context": {"applied": 0.47767849, "applied prompting": 0.52679537, "community": 0.45811895, "process": 0.4191299, "prompting": 0.32979851}}
+{"term": "want", "context": {"find": 0.54112881, "get": 0.58608996, "more": 0.60305735}}
+{"term": "war", "context": {"world": 1.0}}
+{"term": "way", "context": {"find": 0.33999703, "get": 0.35050795, "get rid": 0.54585515, "problem": 0.43468755, "rid": 0.52405638}}
+{"term": "ways", "context": {}}
+{"term": "web", "context": {"image": 0.25158669, "listen": 0.0700252, "news": 0.13006227, "news report": 0.14213361, "org": 0.3783537, "page": 0.17773808, "report": 0.14172343, "see": 0.33464999, "site": 0.52176233, "thumbnail": 0.31600853, "thumbnail image": 0.31170473, "www": 0.34439338}}
+{"term": "web site", "context": {"listen": 0.19635895, "org": 0.62298868, "thumbnail": 0.48258483, "www": 0.58347249}}
+{"term": "weblog", "context": {"simon": 0.46246411, "simon willison": 0.65751099, "willison": 0.59481614}}
+{"term": "week", "context": {}}
+{"term": "welcome", "context": {"claude": 0.32246273, "course": 0.44613701, "learn": 0.40800568, "learn prompting": 0.63817788, "prompting": 0.35105543}}
+{"term": "well", "context": {}}
+{"term": "whether", "context": {}}
+{"term": "while", "context": {}}
+{"term": "whole", "context": {"read": 1.0}}
+{"term": "why", "context": {"about": 0.29301859, "concerned": 0.50751423, "concerned about": 0.57552592, "despite": 0.28558974, "find": 0.22837134, "listen": 0.11611459, "question": 0.42206843}}
+{"term": "wide", "context": {}}
+{"term": "willison", "context": {"june": 0.4382516, "posted": 0.49916484, "simon": 0.46796564, "weblog": 0.58290493}}
+{"term": "willison posted", "context": {"june": 0.75901823, "simon": 0.65106937}}
+{"term": "window", "context": {}}
+{"term": "windows", "context": {}}
+{"term": "within", "context": {}}
+{"term": "without", "context": {"any": 0.5429649, "server": 0.83975539}}
+{"term": "witnesses", "context": {}}
+{"term": "wives", "context": {"bar": 0.38180812, "children": 0.66351422, "listen": 0.18630705, "married": 0.54997704, "part": 0.27710355}}
+{"term": "wives bar", "context": {}}
+{"term": "wives listen", "context": {}}
+{"term": "wives wives", "context": {}}
+{"term": "word", "context": {}}
+{"term": "words", "context": {}}
+{"term": "work", "context": {"part": 1.0}}
+{"term": "working", "context": {}}
+{"term": "works", "context": {}}
+{"term": "world", "context": {"article": 0.23300785, "cup": 0.37520697, "despite": 0.1884809, "internet": 0.25268336, "listen": 0.02741253, "nations": 0.33687061, "news": 0.11760019, "news page": 0.14848331, "page": 0.11980313, "real": 0.42469205, "viewpoint": 0.42469205, "war": 0.42469205}}
+{"term": "world cup", "context": {"nations": 1.0}}
+{"term": "world war", "context": {}}
+{"term": "write", "context": {}}
+{"term": "writing", "context": {}}
+{"term": "written", "context": {}}
+{"term": "wrong", "context": {}}
+{"term": "wrote", "context": {}}
+{"term": "www", "context": {"bar": 0.28769909, "com": 0.31608253, "listen": 0.13734801, "news": 0.22866059, "org": 0.46064479, "site": 0.43296558, "web": 0.3332648, "web site": 0.48523467}}
+{"term": "xfml", "context": {}}
+{"term": "xhtml", "context": {}}
+{"term": "xml", "context": {"tags": 0.74778036, "use": 0.36486386, "using": 0.55470614}}
+{"term": "xml tags", "context": {"use": 1.0}}
+{"term": "year", "context": {}}
+{"term": "years", "context": {}}
+{"term": "yes", "context": {}}
+{"term": "yesno", "context": {}}
+{"term": "yet", "context": {"married": 1.0}}
+{"term": "yet married", "context": {}}
+{"term": "yfrog", "context": {"bar": 0.90086624, "listen": 0.43409679}}
+{"term": "yfrog yfrog", "context": {}}
