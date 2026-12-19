@@ -1,0 +1,417 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	acs	16	0.12500000	1.18116837
+about	cookies	6	0.04687500	0.58185098
+about	experience	6	0.04687500	1.49962210
+about	experience learn	6	0.04687500	1.72276565
+about	experience learn more	6	0.04687500	2.01044772
+about	job	8	0.06250000	3.10906001
+about	learn	9	0.09531250	2.09135095
+about	learn more	7	0.07187500	2.28057148
+about	love	8	0.06250000	3.51452512
+about	managing	6	0.04687500	1.64272294
+about	more	8	0.09687500	2.26792550
+about	optimize	6	0.04687500	1.31730054
+about	proposition	6	0.04687500	1.43508358
+about	value	6	0.04687500	1.49962210
+about	value proposition	6	0.04687500	1.49962210
+about managing	cookies	6	0.04687500	1.17801993
+about managing	experience	6	0.04687500	2.09579104
+about managing	experience learn	6	0.04687500	2.31893459
+about managing	experience learn more	6	0.04687500	2.60661667
+about managing	learn	6	0.04687500	1.97784341
+about managing	learn more	6	0.04687500	2.44929641
+about managing	more	6	0.04687500	2.13815744
+about managing	optimize	6	0.04687500	1.91346949
+about managing	proposition	6	0.04687500	2.03125252
+about managing	value	6	0.04687500	2.09579104
+about managing	value proposition	6	0.04687500	2.09579104
+accept	close	6	0.04687500	7.20173652
+acs	canada	16	0.12500000	0.70949668
+acs	career	9	0.07031250	0.64669578
+acs	impacted	8	0.06250000	1.58496542
+acs	jobs	16	0.12500000	3.19440333
+acs	join	16	0.12500000	3.19440333
+acs	life	8	0.06250000	1.24849318
+acs	network	16	0.12500000	3.19440333
+acs	org	16	0.12500000	0.89181824
+acs	privacy	6	0.04687500	1.11496179
+acs	privacy seriously	6	0.04687500	1.24849318
+acs	program	13	0.10156250	1.53984498
+acs	relates	6	0.04687500	0.48635313
+acs	scholar	6	0.04687500	2.34710547
+acs	scholars	12	0.09375000	1.78748968
+acs	scholars impacted	8	0.06250000	2.09579104
+acs	scholars program	12	0.09375000	3.19440333
+acs	seriously	6	0.04687500	1.11496179
+acs	service	16	0.12500000	1.11496179
+acs	sixteenth	16	0.12500000	0.89181824
+acs	sixteenth street	16	0.12500000	0.89181824
+acs	store	16	0.12500000	3.19440333
+acs	street	16	0.12500000	0.79650806
+acs	takes	6	0.04687500	1.40264386
+acs	usa	16	0.12500000	0.89181824
+acs	usa service	16	0.12500000	1.24849318
+acs	washington	16	0.12500000	0.70949668
+acs org	canada	16	0.12500000	1.65655907
+acs org	service	16	0.12500000	2.06202418
+acs org	sixteenth	16	0.12500000	1.83888063
+acs org	sixteenth street	16	0.12500000	1.83888063
+acs org	street	16	0.12500000	1.74357045
+acs org	usa	16	0.12500000	1.83888063
+acs org	usa service	16	0.12500000	2.19555557
+acs org	washington	16	0.12500000	1.65655907
+acs scholars	career	9	0.07031250	2.83487052
+acs scholars	impacted	8	0.06250000	3.77314016
+acs scholars	life	8	0.06250000	3.43666793
+acs scholars	program	12	0.09375000	3.64797702
+acs scholars impacted	career	8	0.06250000	3.55541668
+acs scholars impacted	life	8	0.06250000	4.27499712
+acs takes	cookies	6	0.04687500	1.96647729
+acs takes	privacy	6	0.04687500	3.51285706
+acs takes	privacy seriously	6	0.04687500	3.64638846
+acs takes	relates	6	0.04687500	2.88424840
+acs takes	seriously	6	0.04687500	3.51285706
+age	tell	8	0.06250000	5.12229498
+age	tell yourself	8	0.06250000	5.81544216
+age	yourself	8	0.06250000	5.12229498
+all	back	8	0.06250000	5.12229498
+all	profiles	8	0.06250000	4.96814430
+all profiles	back	8	0.06250000	5.81544216
+alumni	profiles	12	0.09375000	5.66129148
+america	canada	16	0.12500000	2.31893459
+america	north	17	0.14062500	3.78219000
+america	outside	16	0.12500000	3.41754688
+america	outside north	16	0.12500000	4.11069406
+american	chemical	16	0.12500000	3.30271432
+american	chemical society	16	0.12500000	3.92106029
+american	copyright	16	0.12500000	2.96763001
+american	program	5	0.03906250	2.14931969
+american	society	16	0.12500000	3.29787170
+american chemical	copyright	16	0.12500000	3.59081860
+american chemical	program	5	0.03906250	2.77250828
+american chemical	society	16	0.12500000	3.92106029
+american chemical society	copyright	16	0.12500000	4.15721408
+american chemical society	program	5	0.03906250	3.33890376
+back	profiles	8	0.06250000	4.56267919
+benefits	member	16	0.12500000	6.22090726
+better	cookies	6	0.04687500	1.37869062
+better	remember	6	0.04687500	2.43956258
+better	remember users	6	0.04687500	2.70192685
+better	understand	6	0.04687500	2.70192685
+better	understand ways	6	0.04687500	2.80728736
+better	use	6	0.04687500	1.85940227
+better	use cookies	6	0.04687500	2.17129860
+better	users	6	0.04687500	2.60661667
+better	ways	6	0.04687500	2.51960529
+better understand	cookies	6	0.04687500	1.63000505
+better understand	remember	6	0.04687500	2.69087701
+better understand	remember users	6	0.04687500	2.95324128
+better understand	use	6	0.04687500	2.11071669
+better understand	use cookies	6	0.04687500	2.42261302
+better understand	users	6	0.04687500	2.85793110
+better understand	ways	6	0.04687500	2.77091972
+better understand ways	cookies	6	0.04687500	1.78415573
+better understand ways	remember	6	0.04687500	2.84502769
+better understand ways	remember users	6	0.04687500	3.10739196
+better understand ways	use	6	0.04687500	2.26486737
+better understand ways	use cookies	6	0.04687500	2.57676370
+better understand ways	users	6	0.04687500	3.01208178
+canada	north	16	0.12500000	2.59656633
+canada	north america	16	0.12500000	3.04285343
+canada	org	16	0.12500000	1.43341552
+canada	outside	16	0.12500000	2.34970625
+canada	outside north	16	0.12500000	3.04285343
+canada	outside north america	16	0.12500000	3.73600061
+canada	service acs	16	0.12500000	1.79009047
+canada	service acs org	16	0.12500000	1.94424115
+canada	usa service acs	16	0.12500000	1.94424115
+career	exciting	8	0.06250000	2.83149784
+career	exciting part	8	0.06250000	3.14995157
+career	far	8	0.06250000	2.12830032
+career	impacted	8	0.06250000	2.63912595
+career	life	8	0.06250000	2.30265371
+career	most	8	0.06250000	2.28495413
+career	most exciting	8	0.06250000	3.14995157
+career	most exciting part	8	0.06250000	3.55541668
+career	part	8	0.06250000	1.51234278
+career	scholars	9	0.07031250	2.55396814
+career	scholars impacted	8	0.06250000	3.14995157
+chemical	copyright	16	0.12500000	2.97247264
+chemical	program	6	0.04687500	2.33648387
+chemical	sciences	5	0.11458333	4.76423211
+chemical	society	16	0.12500000	3.30271432
+chemical society	copyright	16	0.12500000	3.59081860
+chemical society	program	5	0.03906250	2.77250828
+chemistry	libretexts	14	0.21875000	5.12926365
+chemistry	research	5	0.11458333	5.12926365
+chemistry	science	5	0.03906250	5.12926365
+content	main	31	0.42708333	3.60594749
+content	skip	31	0.42708333	3.20048238
+cookies	experience	6	0.04687500	0.86786500
+cookies	experience learn	6	0.04687500	1.09100855
+cookies	experience learn more	6	0.04687500	1.37869062
+cookies	learn	6	0.04687500	0.74991737
+cookies	learn more	6	0.04687500	1.22137037
+cookies	learn more about	6	0.04687500	1.49647366
+cookies	managing	6	0.04687500	1.01096584
+cookies	more	6	0.04687500	0.91023139
+cookies	more about	6	0.04687500	1.32112077
+cookies	more about managing	6	0.04687500	1.49647366
+cookies	optimize	6	0.04687500	0.68554344
+cookies	policy	7	0.13020833	3.57591520
+cookies	privacy	6	0.04687500	1.49647366
+cookies	privacy seriously	6	0.04687500	1.63000505
+cookies	relates	6	0.04687500	0.86786500
+cookies	remember	6	0.04687500	1.01096584
+cookies	remember users	6	0.04687500	1.27333011
+cookies	remember users better	6	0.04687500	1.63000505
+cookies	seriously	6	0.04687500	1.49647366
+cookies	takes	6	0.04687500	1.78415573
+cookies	understand	6	0.04687500	1.27333011
+cookies	understand ways	6	0.04687500	1.37869062
+cookies	use	7	0.13020833	1.45245677
+cookies	use cookies	6	0.04687500	0.74270186
+cookies	users	6	0.04687500	1.17801993
+cookies	users better	6	0.04687500	1.49647366
+cookies	users better understand	6	0.04687500	1.78415573
+cookies	ways	6	0.04687500	1.09100855
+copyright	society	16	0.12500000	2.96763001
+cup	world	5	0.06287202	5.76514142
+current	recipients	12	0.09375000	6.50858934
+currently	working	8	0.06250000	6.91405445
+each	other	5	0.08750000	6.57758221
+educators	students	16	0.12500000	6.22090726
+exciting	far	8	0.06250000	3.37672489
+exciting	most	9	0.07031250	3.65116173
+exciting	part	8	0.06250000	2.76076735
+exciting part	far	8	0.06250000	3.69517862
+exciting part	most	8	0.06250000	3.85183243
+experience	improve	6	0.04687500	2.09579104
+experience	learn	6	0.04687500	1.66768848
+experience	learn more	6	0.04687500	2.13914148
+experience	learn more about	6	0.04687500	2.41424477
+experience	managing	6	0.04687500	1.92873696
+experience	more	6	0.04687500	1.82800251
+experience	more about	6	0.04687500	2.23889189
+experience	more about managing	6	0.04687500	2.41424477
+experience	optimize	6	0.04687500	1.60331456
+experience	proposition	6	0.04687500	1.72109759
+experience	value	6	0.04687500	1.78563612
+experience	value proposition	6	0.04687500	1.78563612
+experience learn	improve	6	0.04687500	2.31893459
+experience learn	managing	6	0.04687500	2.15188051
+experience learn	more	6	0.04687500	2.05114606
+experience learn	more about	6	0.04687500	2.46203544
+experience learn	more about managing	6	0.04687500	2.63738833
+experience learn	optimize	6	0.04687500	1.82645811
+experience learn	proposition	6	0.04687500	1.94424115
+experience learn	value	6	0.04687500	2.00877967
+experience learn	value proposition	6	0.04687500	2.00877967
+experience learn more	improve	6	0.04687500	2.60661667
+experience learn more	managing	6	0.04687500	2.43956258
+experience learn more	optimize	6	0.04687500	2.11414018
+experience learn more	proposition	6	0.04687500	2.23192322
+experience learn more	value	6	0.04687500	2.29646174
+experience learn more	value proposition	6	0.04687500	2.29646174
+failed	part	5	0.06696429	4.17783337
+far	most	8	0.06250000	2.83018118
+far	most exciting	8	0.06250000	3.69517862
+far	most exciting part	8	0.06250000	4.10064373
+far	part	9	0.14583333	2.90486769
+find	single	5	0.13839286	6.11912457
+get	involved	16	0.12500000	5.46713546
+get	know	17	0.14062500	5.46713546
+high	school	5	0.03906250	7.38405807
+impacted	life	8	0.06250000	3.35870638
+impacted	scholars	8	0.06250000	3.49223778
+improve	learn	6	0.04687500	1.97784341
+improve	learn more	6	0.04687500	2.44929641
+improve	learn more about	6	0.04687500	2.72439970
+improve	optimize	6	0.04687500	1.91346949
+improve	proposition	6	0.04687500	2.03125252
+improve	serve	6	0.04687500	3.19440333
+improve	value	6	0.04687500	2.09579104
+improve	value proposition	6	0.04687500	2.09579104
+job	love	8	0.06250000	5.12229498
+job	love about	8	0.06250000	5.81544216
+learn	managing	6	0.04687500	1.81078933
+learn	more	8	0.15520833	2.90733870
+learn	more about	7	0.07187500	2.54838827
+learn	more about managing	6	0.04687500	2.29629714
+learn	optimize	6	0.04687500	1.48536693
+learn	proposition	6	0.04687500	1.60314996
+learn	value	6	0.04687500	1.66768848
+learn	value proposition	6	0.04687500	1.66768848
+learn more	managing	6	0.04687500	2.28224233
+learn more	optimize	6	0.04687500	1.95681993
+learn more	proposition	6	0.04687500	2.07460296
+learn more	value	6	0.04687500	2.13914148
+learn more	value proposition	6	0.04687500	2.13914148
+learn more about	managing	6	0.04687500	2.55734562
+learn more about	optimize	6	0.04687500	2.23192322
+learn more about	proposition	6	0.04687500	2.34970625
+learn more about	value	6	0.04687500	2.41424477
+learn more about	value proposition	6	0.04687500	2.41424477
+life	scholars	8	0.06250000	3.15576554
+life	scholars impacted	8	0.06250000	3.86953201
+likely	most	8	0.06250000	3.85183243
+likely	voted	8	0.06250000	4.71682987
+likely	voted most	8	0.06250000	5.81544216
+listen	news	5	0.13839286	3.94905063
+listen	part	5	0.06696429	2.21305473
+listen	plz	5	0.06696429	3.78167065
+listen	plz part	5	0.06696429	3.78167065
+listen	question	5	0.13839286	4.88028294
+main	skip	31	0.42708333	3.20048238
+main content	skip	31	0.42708333	3.89362956
+managing	more	6	0.04687500	1.97110336
+managing	more about	6	0.04687500	2.38199273
+managing	optimize	6	0.04687500	1.74641540
+managing	proposition	6	0.04687500	1.86419844
+managing	value proposition	6	0.04687500	1.92873696
+map	site	16	0.12500000	6.22090726
+membership	renew	16	0.12500000	6.22090726
+more	optimize	6	0.04687500	1.64568095
+more	proposition	6	0.04687500	1.76346399
+more	value	6	0.04687500	1.82800251
+more	value proposition	6	0.04687500	1.82800251
+more about	optimize	6	0.04687500	2.05657033
+more about	proposition	6	0.04687500	2.17435337
+more about	value	6	0.04687500	2.23889189
+more about	value proposition	6	0.04687500	2.23889189
+more about managing	optimize	6	0.04687500	2.23192322
+more about managing	proposition	6	0.04687500	2.34970625
+more about managing	value	6	0.04687500	2.41424477
+more about managing	value proposition	6	0.04687500	2.41424477
+most	part	8	0.06250000	2.21422364
+most	voted	8	0.06250000	3.85183243
+most exciting	part	8	0.06250000	3.07922108
+most likely	voted	8	0.06250000	5.81544216
+news	stories	7	0.07849702	5.18789226
+news	world	5	0.13430060	4.80389321
+north	outside	16	0.12500000	3.69517862
+north america	outside	16	0.12500000	4.14146572
+one	two	6	0.09687500	6.47579951
+optimize	proposition	6	0.04687500	1.53877604
+optimize	serve	6	0.04687500	2.70192685
+optimize	value	6	0.04687500	1.60331456
+optimize	value proposition	6	0.04687500	1.60331456
+org	service	16	0.12500000	1.83888063
+org	service acs	16	0.12500000	1.97241202
+org	sixteenth street	16	0.12500000	1.61573708
+org	street	16	0.12500000	1.52042690
+org	usa	16	0.12500000	1.61573708
+org	usa service	16	0.12500000	1.97241202
+org	usa service acs	16	0.12500000	2.12656270
+org	washington	16	0.12500000	1.43341552
+page	share	8	0.06250000	6.91405445
+part	part part	6	0.15029762	3.80934726
+part	part part part	6	0.15029762	3.80934726
+part	plz	5	0.06696429	3.07922108
+part	plz part	5	0.06696429	3.07922108
+part part	part part part	5	0.06696429	4.49117331
+plz	plz part	5	0.06696429	4.64783700
+press	room	16	0.12500000	6.22090726
+privacy	relates	6	0.04687500	2.41424477
+privacy	seriously	6	0.04687500	3.04285343
+privacy	takes	6	0.04687500	3.33053551
+privacy	use	6	0.04687500	1.97718530
+privacy	use cookies	6	0.04687500	2.28908163
+privacy seriously	relates	6	0.04687500	2.54777617
+privacy seriously	takes	6	0.04687500	3.46406690
+privacy seriously	use	6	0.04687500	2.11071669
+privacy seriously	use cookies	6	0.04687500	2.42261302
+profile	scholar	8	0.06250000	6.35443866
+program	scholars	12	0.09375000	3.36707463
+program	society	5	0.03906250	2.14931969
+proposition	serve	6	0.04687500	2.81970988
+proposition	value	6	0.04687500	1.72109759
+relates	remember	6	0.04687500	1.92873696
+relates	remember users	6	0.04687500	2.19110122
+relates	remember users better	6	0.04687500	2.54777617
+relates	seriously	6	0.04687500	2.41424477
+relates	takes	6	0.04687500	2.70192685
+relates	use	6	0.04687500	1.34857664
+relates	use cookies	6	0.04687500	1.66047297
+relates	users	6	0.04687500	2.09579104
+relates	users better	6	0.04687500	2.41424477
+relates	users better understand	6	0.04687500	2.70192685
+remember	understand	6	0.04687500	2.33420207
+remember	understand ways	6	0.04687500	2.43956258
+remember	use	6	0.04687500	1.49167749
+remember	use cookies	6	0.04687500	1.80357382
+remember	users	6	0.04687500	2.23889189
+remember	users better	6	0.04687500	2.55734562
+remember	users better understand	6	0.04687500	2.84502769
+remember	ways	6	0.04687500	2.15188051
+remember users	understand	6	0.04687500	2.59656633
+remember users	understand ways	6	0.04687500	2.70192685
+remember users	use	6	0.04687500	1.75404175
+remember users	use cookies	6	0.04687500	2.06593808
+remember users	ways	6	0.04687500	2.41424477
+remember users better	understand	6	0.04687500	2.95324128
+remember users better	understand ways	6	0.04687500	3.05860179
+remember users better	use	6	0.04687500	2.11071669
+remember users better	use cookies	6	0.04687500	2.42261302
+remember users better	ways	6	0.04687500	2.77091972
+ryan	shenvi	5	0.05952381	6.96284461
+seriously	takes	6	0.04687500	3.33053551
+seriously	use	6	0.04687500	1.97718530
+seriously	use cookies	6	0.04687500	2.28908163
+serve	value	6	0.04687500	2.88424840
+serve	value proposition	6	0.04687500	2.88424840
+service	sixteenth	16	0.12500000	1.83888063
+service	sixteenth street	16	0.12500000	1.83888063
+service	street	16	0.12500000	1.74357045
+service	usa	16	0.12500000	1.83888063
+service	washington	16	0.12500000	1.65655907
+service acs	sixteenth	16	0.12500000	1.97241202
+service acs	sixteenth street	16	0.12500000	1.97241202
+service acs	street	16	0.12500000	1.87710184
+service acs	usa	16	0.12500000	1.97241202
+service acs	washington	16	0.12500000	1.79009047
+service acs org	sixteenth	16	0.12500000	2.12656270
+service acs org	sixteenth street	16	0.12500000	2.12656270
+service acs org	street	16	0.12500000	2.03125252
+service acs org	usa	16	0.12500000	2.12656270
+service acs org	washington	16	0.12500000	1.94424115
+sixteenth	street	16	0.12500000	1.52042690
+sixteenth	usa	16	0.12500000	1.61573708
+sixteenth	usa service	16	0.12500000	1.97241202
+sixteenth	usa service acs	16	0.12500000	2.12656270
+sixteenth	washington	16	0.12500000	1.43341552
+sixteenth street	usa	16	0.12500000	1.61573708
+sixteenth street	usa service	16	0.12500000	1.97241202
+sixteenth street	usa service acs	16	0.12500000	2.12656270
+sixteenth street	washington	16	0.12500000	1.43341552
+state	university	5	0.04687500	7.20173652
+states	united	5	0.07068452	6.79099435
+street	usa	16	0.12500000	1.52042690
+street	usa service	16	0.12500000	1.87710184
+street	usa service acs	16	0.12500000	2.03125252
+street	washington	16	0.12500000	1.33810534
+tell	yourself	8	0.06250000	5.52776008
+terms	use	17	0.20833333	4.05662684
+understand	use	6	0.04687500	1.75404175
+understand	use cookies	6	0.04687500	2.06593808
+understand	users	6	0.04687500	2.50125615
+understand	users better	6	0.04687500	2.81970988
+understand	ways	6	0.04687500	2.41424477
+understand ways	use	6	0.04687500	1.85940227
+understand ways	use cookies	6	0.04687500	2.17129860
+understand ways	users	6	0.04687500	2.60661667
+understand ways	users better	6	0.04687500	2.92507040
+usa	washington	16	0.12500000	1.43341552
+usa service	washington	16	0.12500000	1.79009047
+usa service acs	washington	16	0.12500000	1.94424115
+use	users	6	0.04687500	1.65873157
+use	users better	6	0.04687500	1.97718530
+use	users better understand	6	0.04687500	2.26486737
+use	ways	6	0.04687500	1.57172019
+use cookies	users	6	0.04687500	1.97062790
+use cookies	users better	6	0.04687500	2.28908163
+use cookies	users better understand	6	0.04687500	2.57676370
+use cookies	ways	6	0.04687500	1.88361652
+users	ways	6	0.04687500	2.31893459
+users better	ways	6	0.04687500	2.63738833
+users better understand	ways	6	0.04687500	2.92507040
