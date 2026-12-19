@@ -1,0 +1,2457 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	all	6	0.03164141	0.73795936
+about	com	8	0.03698752	2.52312854
+about	into	5	0.04574275	4.11828742
+about	learn	7	0.18560606	4.35689213
+about	listen	7	0.04489899	0.49038704
+about	more	9	0.21593325	2.94501656
+about	music	7	0.03425802	0.87678589
+about	new	5	0.03766304	1.45280641
+about	news	8	0.05184343	1.06969253
+about	news stories	6	0.04111111	2.52487922
+about	question	5	0.03444444	2.72510897
+about	situation	5	0.03416667	4.12894423
+about	song	5	0.02469697	3.92926117
+about	stories	7	0.04805556	1.73803607
+about	teoria	6	0.02941176	2.34326381
+about	teoria com	6	0.02941176	2.88226031
+about	time	5	0.18090909	4.12749804
+about teoria	com	6	0.02941176	5.92175978
+above	image	8	0.05587121	4.55441141
+above	image listen	6	0.04198232	6.10089147
+above	listen	14	0.10101010	2.57391328
+above	question	6	0.04513889	4.26822643
+above	report	9	0.06597222	3.09321116
+above image	listen	8	0.05587121	3.21185111
+above image	question	5	0.03472222	5.23597126
+above image listen	listen	6	0.04198232	3.69518359
+above report	listen	7	0.04861111	3.69518359
+accepting	allmusic	8	0.08333333	2.17543567
+accepting	free	8	0.08333333	3.20333244
+accepting	free now	7	0.07291667	4.44411921
+accepting	now	8	0.08333333	3.94570361
+accepting	paypal	7	0.07291667	4.03865411
+accepting	support	7	0.07291667	3.85105549
+accepting	support allmusic	7	0.07291667	3.99213409
+accepting paypal	allmusic	7	0.07291667	2.25547838
+accepting paypal	free	7	0.07291667	3.28337514
+accepting paypal	free now	7	0.07291667	4.65769331
+accepting paypal	now	7	0.07291667	4.02574632
+accepting paypal	support	7	0.07291667	4.06462959
+accepting paypal	support allmusic	7	0.07291667	4.20570819
+accidentals	key	6	0.18181818	4.69463305
+accidentals	key signatures	5	0.17803030	6.20829073
+accidentals	sharps	5	0.01893939	4.88248513
+accidentals	signatures	5	0.17803030	5.47524705
+accompaniment	melody	8	0.03030303	4.64614064
+accompaniment	piano	7	0.02651515	2.44984889
+accompaniment	piano solo	6	0.02272727	3.97981361
+accompaniment	read	6	0.02272727	2.97057385
+accompaniment	solo	7	0.02651515	3.77889062
+accompaniment	staff	6	0.02272727	3.10236271
+accompaniment	treble	7	0.02651515	3.24630009
+accompaniment	treble staff	6	0.02272727	4.76257294
+accompaniment	used	6	0.02272727	3.42615063
+accompaniment	vocal	7	0.02651515	4.48385954
+accompaniment	vocal accompaniment	6	0.02272727	4.37109408
+accompaniment	vocalist	6	0.02272727	4.53942939
+account	address	8	0.05333333	4.35318392
+account	email	8	0.05333333	3.80263345
+account	email address	8	0.05333333	4.66214766
+account	enter	8	0.05333333	4.52861627
+account	please	8	0.05333333	4.52861627
+account	please enter	8	0.05333333	4.66214766
+account	send	8	0.05333333	4.09828919
+account email	address	8	0.05333333	4.50733460
+account email	email	8	0.05333333	3.95678413
+account email	enter	8	0.05333333	4.68276695
+account email	please	8	0.05333333	4.68276695
+account email	please enter	8	0.05333333	4.81629834
+account email	send	8	0.05333333	4.25243987
+account email address	email	8	0.05333333	3.95678413
+account email address	enter	8	0.05333333	4.68276695
+account email address	instructions	8	0.05333333	4.81629834
+account email address	please	8	0.05333333	4.68276695
+account email address	please enter	8	0.05333333	4.81629834
+account email address	send	8	0.05333333	4.25243987
+address	email	22	0.13515152	4.42350466
+address	enter	8	0.05333333	4.21965253
+address	instructions	8	0.05333333	4.35318392
+address	please	8	0.05333333	4.21965253
+address	please enter	8	0.05333333	4.35318392
+address	send	8	0.05333333	3.78932545
+ads	allmusic	10	0.10416667	2.25547838
+ads	allmusic subscriber	10	0.10416667	4.48333993
+ads	only	10	0.10416667	3.56929365
+ads	remove	10	0.10416667	4.30101837
+ads	site	10	0.10416667	3.10066172
+ads	subscriber	10	0.10416667	4.48333993
+advanced	album	11	0.11458333	3.94439176
+advanced	album search	11	0.11458333	6.50967164
+advanced	piano	6	0.02272727	1.96335537
+advanced	piano solo	6	0.02272727	3.64747076
+advanced	search	11	0.11458333	5.10614690
+advanced	solo	6	0.02272727	3.29239710
+advanced album	search	11	0.11458333	6.38570239
+advanced piano	solo	6	0.02272727	6.18968930
+after	first	5	0.02815547	6.48777349
+ages	all	5	0.01893939	4.29270437
+ago	days	13	0.08666667	7.35583605
+ago	released	5	0.04170455	6.74549804
+ago	years	6	0.04837121	5.94034162
+agree	clicking	6	0.04000000	4.05219943
+agree	clicking submit	6	0.04000000	4.33988150
+agree	com	12	0.05882353	2.90426601
+agree	com uses	12	0.05882353	3.82905588
+agree	com uses cookies	12	0.05882353	4.05219943
+agree	cookies	12	0.05882353	2.44276152
+agree	cookies read	12	0.05882353	2.95358714
+agree	policy	6	0.04000000	2.33571125
+agree	privacy	18	0.09882353	3.26808047
+agree	privacy policy	18	0.09882353	3.38926603
+agree	read	12	0.05882353	2.51802945
+agree	site	12	0.05882353	1.87492743
+agree	submit	6	0.04000000	4.05219943
+agree	teoria com	12	0.05882353	3.49258364
+agree	teoria com uses	12	0.05882353	4.05219943
+agree	terms	6	0.04000000	3.12760989
+agree	use	18	0.09882353	3.00101199
+agree	uses	12	0.05882353	3.49258364
+agree	uses cookies	12	0.05882353	3.64673432
+agree	using	12	0.05882353	2.94337377
+ain	hood	8	0.05333333	6.76220849
+ain	status	8	0.05333333	7.16767360
+album	all	5	0.04833333	0.86424359
+album	band	7	0.06916667	4.13727156
+album	debut	9	0.08625000	4.80727305
+album	fifth	6	0.06250000	5.22394725
+album	first	11	0.10333333	3.81915126
+album	handful	5	0.05208333	5.22394725
+album	here	5	0.04083333	2.89290661
+album	made	5	0.04458333	3.62290068
+album	mood	12	0.12125000	5.22394725
+album	most	5	0.04833333	1.72231751
+album	new	11	0.07708333	1.87164378
+album	over	5	0.04833333	3.48126534
+album	released	5	0.03507576	4.44050934
+album	rock	7	0.07291667	2.50037945
+album	search	11	0.11458333	3.82042251
+album	second	7	0.07291667	4.75178422
+album	solo	5	0.04833333	2.76122851
+album	theme	11	0.11458333	4.17821179
+album	week	10	0.06666667	3.18272692
+album	yet	5	0.04833333	5.22394725
+albums	allmusic	6	0.06250000	2.64934435
+albums	favorite	5	0.04833333	5.99531741
+albums	new	7	0.07291667	3.58959612
+albums	year	7	0.06916667	4.29776601
+all	arrangement	6	0.02272727	0.38068137
+all	arrangements	5	0.02556818	2.83495105
+all	articles	11	0.11458333	4.29270437
+all	artists	12	0.08333333	2.68326646
+all	artists labels	12	0.08333333	3.19409209
+all	beginner	6	0.02272727	1.44973486
+all	browse	8	0.05555556	2.81679785
+all	choice	11	0.11458333	2.79692578
+all	country	5	0.03791667	2.20923333
+all	early	6	0.02618577	0.88862854
+all	editors	11	0.11458333	3.13525159
+all	editors choice	11	0.11458333	4.29270437
+all	fans	12	0.08333333	3.19409209
+all	featured	13	0.13541667	2.83772799
+all	featured new	13	0.13541667	3.59955719
+all	featured new releases	13	0.13541667	4.29270437
+all	features	7	0.04436759	3.66404622
+all	filters	12	0.11837121	4.09058019
+all	first	6	0.05587121	2.27299764
+all	followers	12	0.08333333	3.19409209
+all	four	5	0.04574275	3.59955719
+all	genres	10	0.06944444	0.82853219
+all	halloween	5	0.01893939	2.05199469
+all	here	6	0.05239899	2.21105231
+all	intermediate	5	0.01893939	0.59883738
+all	items	7	0.04861111	3.19409209
+all	key	6	0.02964427	0.96530833
+all	labels	12	0.08333333	2.90641001
+all	levels	10	0.03787879	2.40563473
+all	levels music	8	0.03030303	2.21326283
+all	listen	7	0.04976307	0.00000000
+all	more	6	0.03598485	0.00000000
+all	most	6	0.04718622	0.76705501
+all	music	18	0.07509881	0.43305666
+all	new	16	0.14678030	1.58445075
+all	new releases	13	0.13541667	3.19409209
+all	news	5	0.03791667	0.00000000
+all	news page	5	0.03791667	0.47932569
+all	news report	5	0.03791667	0.08843869
+all	one	8	0.04384881	1.82264458
+all	out	5	0.02581105	1.43507429
+all	over	9	0.07611111	3.00409527
+all	page	8	0.05531566	0.55674880
+all	piano	11	0.04623925	0.45665138
+all	piano sheet	8	0.03030303	1.87233625
+all	piano sheet music	8	0.03030303	1.94132912
+all	piece	7	0.02651515	1.13927846
+all	releases	13	0.13541667	2.42683693
+all	report	5	0.03791667	0.03803387
+all	results	12	0.08333333	2.67571926
+all	see	14	0.09378788	2.60550338
+all	sheet	10	0.03787879	1.76697573
+all	sheet music	10	0.03787879	1.81616597
+all	song	6	0.03598155	3.07697380
+all	theory	10	0.03787879	0.73954358
+all	time	5	0.03507576	1.25840036
+all	view	15	0.09469697	2.00286685
+all	world	8	0.04928030	1.46451619
+all	written	5	0.02239789	1.64957724
+all editors	choice	11	0.11458333	6.29344853
+all featured	new	13	0.13541667	3.73472664
+all featured	new releases	13	0.13541667	5.42494847
+all featured	releases	13	0.13541667	4.65769331
+all featured new	releases	13	0.13541667	5.75630560
+all levels	music	8	0.03030303	2.40616685
+all levels	piano	8	0.03030303	2.91473742
+all levels	piano sheet	8	0.03030303	4.75300349
+all levels	piano sheet music	8	0.03030303	4.82199637
+all levels	sheet	8	0.03030303	4.42449943
+all levels	sheet music	8	0.03030303	4.47368967
+all levels	theory	8	0.03030303	3.39706727
+all levels music	music	8	0.03030303	2.40616685
+all levels music	piano	8	0.03030303	2.91473742
+all levels music	piano sheet	8	0.03030303	4.75300349
+all levels music	piano sheet music	8	0.03030303	4.82199637
+all levels music	sheet	8	0.03030303	4.42449943
+all levels music	sheet music	8	0.03030303	4.47368967
+all levels music	theory	8	0.03030303	3.39706727
+all over	country	5	0.03791667	5.01990821
+all over	news	5	0.03791667	2.33891661
+all over	news page	5	0.03791667	3.29000057
+all over	news report	5	0.03791667	2.89911357
+all over	page	5	0.03791667	2.98975846
+all over	report	5	0.03791667	2.84870875
+all results	see	12	0.08333333	6.30229287
+allmusic	bands	14	0.14583333	1.33918765
+allmusic	become	10	0.10416667	2.10132770
+allmusic	best	5	0.05208333	1.23442367
+allmusic	free	11	0.11458333	1.33314533
+allmusic	free now	7	0.07291667	2.25547838
+allmusic	free now accepting	7	0.07291667	2.66094349
+allmusic	genres	14	0.14583333	1.32500301
+allmusic	genres bands	14	0.14583333	1.56233120
+allmusic	loves	9	0.09375000	3.53641223
+allmusic	now	9	0.09375000	1.87484581
+allmusic	now accepting	8	0.08333333	2.51576148
+allmusic	now accepting paypal	7	0.07291667	2.66094349
+allmusic	paypal	7	0.07291667	1.85001327
+allmusic	picks	13	0.13541667	2.50131334
+allmusic	poll	8	0.08333333	2.90780357
+allmusic	rating	12	0.12500000	3.53641223
+allmusic	readers	9	0.09375000	3.10896821
+allmusic	readers poll	8	0.08333333	4.04723785
+allmusic	record	14	0.14583333	1.48228849
+allmusic	record reviews	14	0.14583333	1.74465276
+allmusic	record reviews streaming	14	0.14583333	2.10132770
+allmusic	reissues	6	0.06250000	2.94862556
+allmusic	remove	10	0.10416667	2.25547838
+allmusic	reviews	14	0.14583333	1.40309145
+allmusic	reviews streaming	14	0.14583333	1.85001327
+allmusic	reviews streaming songs	14	0.14583333	2.25547838
+allmusic	songs	14	0.14583333	1.43455829
+allmusic	songs genres	14	0.14583333	1.74465276
+allmusic	songs genres bands	14	0.14583333	1.85001327
+allmusic	staff	14	0.14583333	2.16648484
+allmusic	staff picks	13	0.13541667	3.43413338
+allmusic	streaming	14	0.14583333	1.56233120
+allmusic	streaming songs	14	0.14583333	1.85001327
+allmusic	streaming songs genres	14	0.14583333	2.10132770
+allmusic	streams	5	0.05208333	4.04723785
+allmusic	subscriber	10	0.10416667	2.43779994
+allmusic	support	10	0.10416667	2.01908960
+allmusic	usd	10	0.10416667	2.43779994
+allmusic	vote	5	0.05208333	3.35409067
+allmusic	year	10	0.10416667	1.75700755
+allmusic loves	reissues	6	0.06250000	7.29675064
+allmusic readers	poll	8	0.08333333	6.96824658
+allmusic record	bands	14	0.14583333	2.35510822
+allmusic record	genres	14	0.14583333	2.34092359
+allmusic record	genres bands	14	0.14583333	2.57825177
+allmusic record	reviews	14	0.14583333	2.41901202
+allmusic record	reviews streaming	14	0.14583333	2.86593384
+allmusic record	reviews streaming songs	14	0.14583333	3.27139895
+allmusic record	songs	14	0.14583333	2.45047886
+allmusic record	songs genres	14	0.14583333	2.76057333
+allmusic record	songs genres bands	14	0.14583333	2.86593384
+allmusic record	streaming	14	0.14583333	2.57825177
+allmusic record	streaming songs	14	0.14583333	2.86593384
+allmusic record	streaming songs genres	14	0.14583333	3.11724827
+allmusic record reviews	bands	14	0.14583333	2.64279029
+allmusic record reviews	genres	14	0.14583333	2.62860566
+allmusic record reviews	genres bands	14	0.14583333	2.86593384
+allmusic record reviews	songs	14	0.14583333	2.73816093
+allmusic record reviews	songs genres	14	0.14583333	3.04825540
+allmusic record reviews	songs genres bands	14	0.14583333	3.15361592
+allmusic record reviews	streaming	14	0.14583333	2.86593384
+allmusic record reviews	streaming songs	14	0.14583333	3.15361592
+allmusic record reviews	streaming songs genres	14	0.14583333	3.40493035
+allmusic staff	picks	13	0.13541667	6.07624854
+allmusic subscriber	become	10	0.10416667	4.32918925
+allmusic subscriber	remove	10	0.10416667	4.48333993
+allmusic subscriber	usd	10	0.10416667	4.66566148
+allmusic subscriber	year	10	0.10416667	3.98486910
+already	member	8	0.05333333	6.02076730
+already	member sign	8	0.05333333	7.37531297
+already	sign	10	0.06666667	5.45839035
+alternative	indie	6	0.06250000	5.98992045
+alternative	indie rock	6	0.06250000	7.14259996
+alternative	rock	9	0.09375000	4.67034659
+alternative indie	rock	6	0.06250000	5.51764445
+alvira	guez	14	0.06862745	5.19651833
+alvira	jos	13	0.06372549	4.75468558
+alvira	jos rodr	13	0.06372549	5.44783276
+alvira	jos rodr guez	13	0.06372549	6.54644505
+alvira	rodr	14	0.06862745	5.17816919
+alvira	rodr guez	14	0.06862745	5.88966551
+andy	kellman	7	0.07291667	8.24121225
+any	hell	7	0.05180556	6.21964749
+any	idea	8	0.05875000	6.02174053
+any	like	5	0.03128788	5.14193059
+any	students	6	0.02272727	5.03248180
+any	time	5	0.01893939	3.66768963
+any idea	hell	7	0.05180556	7.48441981
+april	news	6	0.04000000	4.13067608
+arpeggios	hand	5	0.01893939	7.13842024
+arranged	here	6	0.02272727	5.44853623
+arranged	piano	6	0.02272727	3.81919369
+arranged	solo	5	0.01893939	4.96591387
+arranged here	piano	5	0.01893939	4.86064757
+arrangement	available	9	0.03409091	3.02089543
+arrangement	beginner	6	0.02272727	2.65197132
+arrangement	best	5	0.01893939	1.67052575
+arrangement	christmas	7	0.02651515	3.37165331
+arrangement	early	10	0.03787879	2.46004011
+arrangement	early intermediate	9	0.03409091	2.88814437
+arrangement	early intermediate level	5	0.01893939	4.80179366
+arrangement	early intermediate piano	7	0.02651515	4.10864648
+arrangement	easy	8	0.03030303	3.56704920
+arrangement	easy piano	8	0.03030303	4.24217787
+arrangement	intermediate	10	0.03787879	2.49422102
+arrangement	intermediate level	6	0.02272727	3.88550293
+arrangement	intermediate piano	7	0.02651515	3.52882798
+arrangement	intermediate piano solo	5	0.01893939	5.49494084
+arrangement	level	7	0.02651515	3.10043923
+arrangement	license	9	0.03409091	2.40508745
+arrangement	license only	9	0.03409091	3.41549930
+arrangement	main	5	0.01893939	2.51962425
+arrangement	major	6	0.02272727	1.97261281
+arrangement	mid	5	0.01893939	4.80179366
+arrangement	only	10	0.03787879	1.95985573
+arrangement	original	5	0.01893939	4.01333630
+arrangement	perfect	6	0.02272727	2.72495968
+arrangement	performance	9	0.03409091	3.56503103
+arrangement	performance piece	7	0.02651515	3.56964998
+arrangement	performed	5	0.01893939	3.60787119
+arrangement	pianists	9	0.03409091	2.91304192
+arrangement	piano	12	0.04545455	1.64177174
+arrangement	piano solo	9	0.03409091	3.03820507
+arrangement	piece	10	0.03787879	2.69818987
+arrangement	single	9	0.03409091	2.35748299
+arrangement	single user	9	0.03409091	3.61462797
+arrangement	single user license	9	0.03409091	4.05457926
+arrangement	solo	9	0.03409091	2.68313140
+arrangement	theme	6	0.02272727	2.83146867
+arrangement	user	9	0.03409091	3.40399169
+arrangement	user license	9	0.03409091	3.78014241
+arrangement	user license only	9	0.03409091	3.70318137
+arrangements	music	7	0.02651515	2.93069132
+arrangements	piano	5	0.01893939	3.10278965
+arrangements	time	5	0.03882576	4.89869712
+arrive	listen	9	0.06253788	2.06007360
+arrive	news	5	0.03156566	1.81186337
+arrive	page	7	0.04892677	2.90096015
+arrive	part	9	0.06253788	2.76957747
+arrive	part part	5	0.03791667	3.12738398
+arrive	thumbnail	6	0.04198232	3.94248400
+arrive	www	6	0.03535354	4.26139326
+article	background	5	0.03503788	3.51275015
+article	news	7	0.05208333	2.26911789
+article	page	5	0.03267974	2.45387000
+article	see	5	0.03188131	3.94990972
+article	share	8	0.05361111	5.41336504
+article	tags	10	0.06666667	6.71612629
+article	world	9	0.06313131	4.13563054
+artist	existing	12	0.08333333	7.41453368
+artist	new	12	0.08333333	4.14019175
+artists	labels	12	0.08333333	5.11194859
+artists	various	9	0.08333333	6.49824295
+artists	view	12	0.08333333	4.08057206
+artists	view all	12	0.08333333	4.63934418
+artists labels	view	12	0.08333333	4.59139768
+artists labels	view all	12	0.08333333	5.15016980
+attribution	commons	7	0.03431373	4.49517438
+attribution	creative	7	0.03431373	4.31285283
+attribution	creative commons	7	0.03431373	4.60053490
+attribution	international	7	0.03431373	4.23281012
+attribution	international license	7	0.03431373	4.31285283
+attribution	license	7	0.03431373	3.71442077
+attribution	noderivatives	7	0.03431373	4.31285283
+attribution	noncommercial	7	0.03431373	4.49517438
+attribution	noncommercial noderivatives	7	0.03431373	4.60053490
+attribution noncommercial	commons	7	0.03431373	4.74648881
+attribution noncommercial	creative	7	0.03431373	4.56416726
+attribution noncommercial	creative commons	7	0.03431373	4.85184933
+attribution noncommercial	international	7	0.03431373	4.48412455
+attribution noncommercial	international license	7	0.03431373	4.56416726
+attribution noncommercial	license	7	0.03431373	3.96573519
+attribution noncommercial	noderivatives	7	0.03431373	4.56416726
+attribution noncommercial noderivatives	commons	7	0.03431373	4.90063949
+attribution noncommercial noderivatives	creative	7	0.03431373	4.71831794
+attribution noncommercial noderivatives	creative commons	7	0.03431373	5.00600001
+attribution noncommercial noderivatives	international	7	0.03431373	4.63827523
+attribution noncommercial noderivatives	international license	7	0.03431373	4.71831794
+attribution noncommercial noderivatives	license	7	0.03431373	4.11988587
+available	license	10	0.03787879	3.54296045
+available	license only	9	0.03409091	4.44801178
+available	only	10	0.03787879	2.99236822
+available	sheetmusicplusloading	7	0.02651515	6.52745333
+available	single	11	0.04166667	3.59066617
+available	single user	10	0.03787879	4.75250097
+available	single user license	10	0.03787879	5.19245226
+available	user	11	0.04482323	4.71020001
+available	user license	10	0.03787879	4.91801541
+available	user license only	9	0.03409091	4.73569386
+average	rating	11	0.04166667	6.49824295
+average	sort	11	0.04166667	5.58559521
+average rating	sort	11	0.04166667	6.27874239
+award	classic	6	0.02941176	6.62219470
+award	merlot	6	0.02941176	5.19789102
+award	merlot classic	6	0.02941176	7.06969319
+award	music	6	0.02941176	2.96578264
+awards	gummy	8	0.05333333	8.55396796
+background	background listen	7	0.05239899	3.15916663
+background	ground	5	0.03851010	3.91545074
+background	ground listen	5	0.03851010	3.91545074
+background	image	5	0.04166667	3.23774857
+background	listen	14	0.09757576	1.51600680
+background	news	15	0.10424242	2.01758940
+background	news page	8	0.06222222	2.45266638
+background	news report	14	0.09729798	2.50884540
+background	radio	9	0.06226010	3.53263267
+background	radio listen	7	0.04864899	3.24792869
+background	report	14	0.09729798	2.45844057
+background	same	5	0.03819444	3.20868691
+background	thumbnail	6	0.04861111	3.10016403
+background listen	ground	5	0.03851010	4.10481231
+background listen	ground listen	5	0.03851010	4.10481231
+background listen	listen	13	0.09063131	1.63153906
+background listen	news	13	0.09063131	2.06703155
+background listen	news page	8	0.06222222	2.64202794
+background listen	news report	13	0.09063131	2.62722851
+background listen	page	8	0.06222222	2.34178583
+background listen	radio	7	0.04864899	3.47530449
+background listen	radio listen	7	0.04864899	3.43729026
+background listen	report	13	0.09063131	2.57682368
+background thumbnail	listen	5	0.03819444	2.20125856
+background thumbnail	news	6	0.04861111	2.87791311
+background thumbnail	news report	5	0.04166667	3.28395939
+background thumbnail	report	5	0.04166667	3.23355457
+bad	news	6	0.04138889	3.52515059
+bad	really	5	0.03444444	5.39156396
+band	metal	5	0.04458333	7.20733475
+band	rock	5	0.03795455	3.83083899
+band	watch	8	0.05333333	6.72182694
+bandcamp	collection	12	0.08333333	5.93603312
+bandcamp	music	12	0.08333333	3.25346471
+bandcamp	music collection	12	0.08333333	7.00906857
+bands	genres	14	0.14583333	2.11778003
+bands	record	14	0.14583333	2.27506551
+bands	record reviews	14	0.14583333	2.53742978
+bands	record reviews streaming	14	0.14583333	2.89410472
+bands	reviews	14	0.14583333	2.19586847
+bands	reviews streaming	14	0.14583333	2.64279029
+bands	reviews streaming songs	14	0.14583333	3.04825540
+bands	songs	14	0.14583333	2.22733531
+bands	songs genres	14	0.14583333	2.53742978
+bands	streaming	14	0.14583333	2.35510822
+bands	streaming songs	14	0.14583333	2.64279029
+bands	streaming songs genres	14	0.14583333	2.89410472
+bar	bar bar	10	0.07295455	4.08256385
+bar	bar bar bar	7	0.05555556	4.39619005
+bar	bar part	7	0.05180556	4.24070095
+bar	download	6	0.04513889	5.43026382
+bar	downloads	6	0.04166667	5.43026382
+bar	failed	10	0.06396762	3.29470188
+bar	listen	12	0.07646465	0.93174642
+bar	news	10	0.06976010	1.27547264
+bar	news page	7	0.04545455	1.79820720
+bar	note	5	0.03532609	2.78219956
+bar	page	10	0.06628788	1.87525931
+bar	part	19	0.12997772	2.17178483
+bar	part bar	6	0.04486111	4.04087827
+bar	part part	9	0.06281566	2.30281432
+bar	part part part	7	0.04892677	2.61583776
+bar	plz	14	0.10013889	3.01271000
+bar	plz bar	5	0.03444444	4.73711664
+bar	plz part	8	0.05527778	3.43519997
+bar	wives	10	0.06601010	3.48559855
+bar	yfrog	7	0.04545455	4.39096914
+bar bar	bar bar bar	6	0.04513889	5.65127981
+bar bar	part	10	0.07295455	3.05698749
+bar bar	part bar	5	0.03791667	5.33542686
+bar bar	plz	7	0.05180556	3.81637840
+bar bar bar	part	7	0.05555556	3.37061369
+bar part	part	7	0.04892677	3.15795183
+bar part	part part	5	0.03503788	3.68224510
+bar part	plz	5	0.03444444	3.90870501
+basic	phrase	5	0.03623188	8.31433704
+bass	clefs	5	0.18371697	4.95716702
+bass	ledger	6	0.18181818	4.94680424
+bass	ledger lines	6	0.18181818	5.65031420
+bass	line	5	0.02239789	5.65031420
+bass	lines	6	0.18181818	4.94680424
+bass	melody	6	0.02618577	3.30840880
+bass	treble	8	0.19508060	4.05029630
+bass clefs	treble	5	0.18371697	5.65709877
+beauty	ugly	8	0.05333333	8.55396796
+become	mere	10	0.10416667	4.84001487
+become	remove	10	0.10416667	4.14686769
+become	subscriber	10	0.10416667	4.32918925
+become	usd	10	0.10416667	4.32918925
+become	year	10	0.10416667	3.64839686
+beethoven	new	5	0.03882576	4.83333893
+beginner	best	5	0.01893939	2.73957924
+beginner	early	7	0.02651515	3.17241865
+beginner	early intermediate	6	0.02272727	3.55173275
+beginner	fun	5	0.01893939	4.62525267
+beginner	intermediate	8	0.03030303	3.34013096
+beginner	intermediate level	6	0.02272727	4.95455641
+beginner	late	8	0.03030303	4.03826568
+beginner	level	6	0.02272727	4.01534204
+beginner	major	5	0.01893939	2.85934474
+beginner	music	5	0.01893939	1.32678593
+beginner	pianists	7	0.02651515	3.73078098
+beginner	piano	8	0.03030303	2.30536012
+beginner	piano arrangement	5	0.01893939	4.24160660
+beginner	piece	5	0.01893939	3.07409617
+beginner	written	5	0.01893939	3.75314443
+believers	listen	7	0.05239899	3.69518359
+below	button	9	0.03409091	4.30304062
+below	click	9	0.03409091	4.15383210
+below	hear	9	0.03409091	4.06741491
+below	looking	9	0.03409091	4.40840113
+below	sample	9	0.03409091	4.54017041
+below	sample click	9	0.03409091	4.65971556
+below	sheetmusicplus	9	0.03409091	4.65971556
+below	sound	9	0.03409091	4.42123422
+below	sound sample	9	0.03409091	4.81386624
+below	sound sample click	9	0.03409091	4.81386624
+below	watch	5	0.03333333	5.65011426
+best	comments	6	0.04000000	3.68542877
+best	coverage	5	0.05208333	4.97091843
+best	dude	6	0.04000000	3.79542967
+best	early	6	0.02935606	2.47507734
+best	early intermediate	5	0.01893939	2.57028718
+best	early intermediate pianists	5	0.01893939	5.07172313
+best	easy piano	5	0.01893939	4.04210372
+best	editors	5	0.05208333	3.81896016
+best	intermediate	5	0.01893939	2.07100332
+best	intermediate pianists	5	0.01893939	4.54109488
+best	late	5	0.01893939	2.76913804
+best	late beginner	5	0.01893939	3.87780066
+best	music	5	0.03219697	1.05829017
+best	one	6	0.03223485	2.98711096
+best	pianists	5	0.01893939	2.59518473
+best	piano	5	0.01893939	1.03623248
+best	releases	6	0.06250000	3.12581298
+best	shut	6	0.04000000	3.94571187
+best	songs	9	0.06000000	2.26407090
+best	week	13	0.08666667	3.98601425
+best	worst	6	0.04000000	4.15543240
+best	worst comments	6	0.04000000	4.37857595
+best songs	week	8	0.05333333	6.28960408
+big	problem	5	0.03791667	4.90019082
+big	same	5	0.03791667	4.93950835
+big	same sex	5	0.03791667	5.68701648
+big	sex	5	0.03791667	5.32957707
+big problem	same	5	0.03791667	5.22719042
+big problem	same sex	5	0.03791667	5.97469855
+big problem	sex	5	0.03791667	5.61725914
+bit	get	6	0.04166667	4.00816093
+bit	http	10	0.07263889	6.68994466
+bit	little	9	0.06222222	6.01088774
+bit	more	7	0.04891304	3.05124551
+bit more	little	6	0.04166667	7.29823322
+black	market	8	0.05333333	8.55396796
+blog	link	12	0.08333333	6.46398792
+blog	website	12	0.08333333	6.72138650
+blues	jazz	6	0.03598485	8.94743151
+board	sounding	8	0.05333333	8.55396796
+both	covers	5	0.03882576	7.07408923
+both	harmonies	5	0.03882576	7.52756356
+both	melody	5	0.02239789	5.42671063
+bowie	david	5	0.04833333	8.65240804
+box	part	5	0.03472222	4.40468746
+breaks	tradition	6	0.04000000	8.84165004
+breihan	tom	6	0.04000000	8.84165004
+british	invasion	5	0.05208333	8.57768449
+browse	results	9	0.06250000	5.13257226
+browse	results titled	9	0.06250000	7.03723945
+browse	titled	9	0.06250000	5.93862716
+browse results	titled	9	0.06250000	7.29675064
+button	click	9	0.03409091	4.24712003
+button	hear	9	0.03409091	4.16070284
+button	looking	9	0.03409091	4.50168907
+button	sample	9	0.03409091	4.63345834
+button	sample click	9	0.03409091	4.75300349
+button	sheetmusicplus	9	0.03409091	4.75300349
+button	sound	9	0.03409091	4.51452216
+button	sound sample	9	0.03409091	4.90715417
+button	sound sample click	9	0.03409091	4.90715417
+button below	click	9	0.03409091	4.35248055
+button below	hear	9	0.03409091	4.26606336
+button below	looking	9	0.03409091	4.60704958
+button below	sample	9	0.03409091	4.73881886
+button below	sample click	9	0.03409091	4.85836401
+button below	sheetmusicplus	9	0.03409091	4.85836401
+button below	sound	9	0.03409091	4.61988267
+button below	sound sample	9	0.03409091	5.01251469
+button below	sound sample click	9	0.03409091	5.01251469
+buy	now	12	0.08333333	5.81750579
+cancels	new	5	0.03333333	4.14019175
+cancels	show	5	0.03333333	6.41390180
+caribbean	island	6	0.02941176	5.93025891
+caribbean	made	6	0.02941176	5.52268492
+caribbean	puerto	6	0.02941176	5.86182175
+caribbean	puerto rico	6	0.02941176	6.15340246
+caribbean	rico	6	0.02941176	5.86182175
+caribbean island	made	6	0.02941176	5.74582847
+caribbean island	puerto	6	0.02941176	6.08496530
+caribbean island	puerto rico	6	0.02941176	6.37654601
+caribbean island	rico	6	0.02941176	6.08496530
+cart	shopping	15	0.05681818	8.49067311
+case	missed	5	0.03333333	9.02397159
+changes	octave	6	0.02272727	7.86651880
+changes	save	12	0.08333333	7.86651880
+check	out	7	0.04233586	6.42209665
+children	wives	5	0.03503788	6.39605645
+choice	editors	14	0.14583333	5.37715780
+choice	makes	5	0.01893939	5.19483625
+choice	piano	5	0.01893939	1.56481070
+choice	piano recital	5	0.01893939	5.50499117
+choice	piano recital piece	5	0.01893939	6.29344853
+choice	piece	5	0.01893939	2.80355038
+choice	recital	6	0.02272727	4.90715417
+choice	recital piece	5	0.01893939	5.60030135
+chord	seventh	6	0.19096334	7.27844801
+chords	major	5	0.18148880	5.15059404
+chords	minor	9	0.19664032	5.23958865
+christmas	classical	5	0.03882576	4.83845944
+christmas	easy	5	0.01893939	4.73163036
+christmas	easy piano	5	0.01893939	5.40675904
+christmas	music	7	0.04640152	2.78840526
+christmas	new	6	0.04549242	3.24988089
+christmas	piano	7	0.02651515	2.73736004
+classic	merlot	6	0.02941176	5.44353971
+classic	music	7	0.03319964	3.33257572
+classic award	merlot	6	0.02941176	5.89103820
+classic award	music	6	0.02941176	3.65892982
+classical	highlights	7	0.07291667	5.48176712
+classical	music	7	0.05331851	2.37821050
+classical	new	7	0.07291667	3.17250609
+classical	recent	7	0.07291667	5.48176712
+classical	reviews	7	0.07291667	3.24308583
+classical highlights	recent	7	0.07291667	7.14259996
+classical reviews	new	7	0.07291667	4.83333893
+clefs	treble	5	0.18371697	4.96395159
+click	hear	9	0.03409091	4.01149432
+click	here	9	0.05071301	4.43534828
+click	looking	9	0.03409091	4.35248055
+click	member	5	0.03333333	4.72515584
+click	sample	9	0.03409091	4.48424983
+click	sheetmusicplus	9	0.03409091	4.60379498
+click	sound	10	0.03899287	4.49966169
+click	sound sample	9	0.03409091	4.75794566
+click here	member	5	0.03333333	7.19942230
+clicking	submit	6	0.04000000	6.06906131
+clicking	terms	6	0.04000000	5.14447178
+clicking	use	6	0.04000000	4.11341760
+clicking submit	terms	6	0.04000000	5.43215385
+clicking submit	use	6	0.04000000	4.40109967
+close	cookies	12	0.05882353	2.99479147
+close	cookies read	12	0.05882353	3.50561710
+close	information	12	0.05882353	3.89643309
+close	menu	17	0.06439394	5.42253971
+close	more	12	0.05882353	2.11379530
+close	more information	12	0.05882353	3.91108221
+close	policy	12	0.05882353	3.27340369
+close	privacy	12	0.05882353	3.30131663
+close	privacy policy	12	0.05882353	3.42250219
+close	read	12	0.05882353	3.07005940
+close	toggle	13	0.04924242	4.06156316
+close	toggle menu	13	0.04924242	5.99052375
+collection	music	14	0.09090909	3.36605293
+collection	view	10	0.06944444	4.43465296
+collections	other	12	0.08333333	6.95717346
+com	cookies	12	0.05882353	2.92602750
+com	music	8	0.03030303	1.15455501
+com	musicandtheory	10	0.03787879	4.37419727
+com	piano	7	0.02651515	1.52959418
+com	piano sheet	5	0.01893939	3.03138802
+com	piano sheet music	5	0.01893939	3.10038089
+com	published	5	0.02655229	5.92175978
+com	search	6	0.02941176	3.15832743
+com	search teoria	6	0.02941176	5.92175978
+com	sheet	6	0.02272727	2.88520551
+com	sheet music	6	0.02272727	2.93439575
+com	site	12	0.05882353	2.35819341
+com	teoria	12	0.05882353	3.43685313
+com	uses	12	0.05882353	3.97584963
+com	uses cookies	12	0.05882353	4.13000031
+com	using	12	0.05882353	3.42663976
+com uses	cookies	12	0.05882353	3.85081737
+com uses	site	12	0.05882353	3.28298328
+com uses	teoria	12	0.05882353	4.36164299
+com uses	using	12	0.05882353	4.35142963
+com uses cookies	site	12	0.05882353	3.50612683
+com uses cookies	teoria	12	0.05882353	4.58478654
+com uses cookies	using	12	0.05882353	4.57457318
+commented	most	5	0.03333333	5.15077830
+comments	dude	6	0.04000000	4.79276785
+comments	rest	12	0.08000000	6.06906131
+comments	show	12	0.08000000	5.72075462
+comments	week	6	0.04000000	4.21016254
+comments	worst	6	0.04000000	5.15277058
+commons	creative	7	0.03431373	4.20749231
+commons	international	7	0.03431373	4.12744960
+commons	international license	7	0.03431373	4.20749231
+commons	license	7	0.03431373	3.60906025
+commons	noderivatives	7	0.03431373	4.20749231
+commons	noncommercial	7	0.03431373	4.38981387
+commons	noncommercial noderivatives	7	0.03431373	4.49517438
+commons attribution	creative	7	0.03431373	4.56416726
+commons attribution	international	7	0.03431373	4.48412455
+commons attribution	international license	7	0.03431373	4.56416726
+commons attribution	license	7	0.03431373	3.96573519
+commons attribution	noderivatives	7	0.03431373	4.56416726
+commons attribution	noncommercial	7	0.03431373	4.74648881
+commons attribution	noncommercial noderivatives	7	0.03431373	4.85184933
+commons attribution noncommercial	creative	7	0.03431373	4.90063949
+commons attribution noncommercial	international	7	0.03431373	4.82059679
+commons attribution noncommercial	international license	7	0.03431373	4.90063949
+commons attribution noncommercial	license	7	0.03431373	4.30220743
+commons attribution noncommercial	noderivatives	7	0.03431373	4.90063949
+completely	faster	10	0.10416667	3.45372051
+completely	free	10	0.10416667	3.12922446
+completely	nearly	10	0.10416667	3.99271701
+completely	only	10	0.10416667	3.41514297
+completely	run	10	0.10416667	3.45372051
+completely	run faster	10	0.10416667	3.54073189
+completely	site	10	0.10416667	2.94651104
+confirm	password	8	0.05333333	6.76220849
+contact	phone	5	0.02952317	6.03943014
+contact	problem	5	0.03101010	5.61760498
+content	main	13	0.08724638	5.59713738
+content	skip	30	0.15393939	6.33232104
+cookies	information	12	0.05882353	3.36616462
+cookies	information close	12	0.05882353	3.51434513
+cookies	more	12	0.05882353	1.58352683
+cookies	more information	12	0.05882353	3.38081374
+cookies	more information close	12	0.05882353	3.51434513
+cookies	policy	12	0.05882353	2.74313522
+cookies	privacy	12	0.05882353	2.77104817
+cookies	privacy policy	12	0.05882353	2.89223372
+cookies	read	12	0.05882353	2.53979094
+cookies	site	12	0.05882353	1.89668892
+cookies	teoria	12	0.05882353	2.97534863
+cookies	teoria com	12	0.05882353	3.51434513
+cookies	teoria com uses	12	0.05882353	4.07396092
+cookies	use	12	0.05882353	2.50397969
+cookies	uses	12	0.05882353	3.51434513
+cookies	using	12	0.05882353	2.96513526
+cookies read	information	12	0.05882353	3.87699024
+cookies read	information close	12	0.05882353	4.02517076
+cookies read	more	12	0.05882353	2.09435245
+cookies read	more information	12	0.05882353	3.89163936
+cookies read	more information close	12	0.05882353	4.02517076
+cookies read	policy	12	0.05882353	3.25396085
+cookies read	privacy	12	0.05882353	3.28187379
+cookies read	privacy policy	12	0.05882353	3.40305935
+cookies read	site	12	0.05882353	2.40751454
+cookies read	use	12	0.05882353	3.01480531
+copy	get	5	0.03267974	5.69651717
+copyright	policy	12	0.08333333	5.73886750
+corban	goble	7	0.04666667	8.68749936
+counting	down	8	0.05333333	8.06846015
+country	listen	6	0.04170455	1.70693191
+country	news	9	0.06253788	2.54758671
+country	news page	7	0.04864899	3.24752927
+country	over	5	0.03791667	4.82625509
+country	page	5	0.03791667	2.69804689
+cover	story	8	0.05333333	6.85120186
+coverage	part	5	0.03156566	3.10996029
+coverage	special	5	0.03156566	7.09058543
+covered	gotcha	8	0.05333333	8.55396796
+covers	originals	5	0.05208333	8.02066948
+creative	international	7	0.03431373	3.94512805
+creative	international license	7	0.03431373	4.02517076
+creative	license	7	0.03431373	3.42673869
+creative	noderivatives	7	0.03431373	4.02517076
+creative	noncommercial	7	0.03431373	4.20749231
+creative	noncommercial noderivatives	7	0.03431373	4.31285283
+creative commons	international	7	0.03431373	4.23281012
+creative commons	international license	7	0.03431373	4.31285283
+creative commons	license	7	0.03431373	3.71442077
+creative commons	noderivatives	7	0.03431373	4.31285283
+creative commons	noncommercial	7	0.03431373	4.49517438
+creative commons	noncommercial noderivatives	7	0.03431373	4.60053490
+creative commons attribution	international	7	0.03431373	4.63827523
+creative commons attribution	international license	7	0.03431373	4.71831794
+creative commons attribution	license	7	0.03431373	4.11988587
+creative commons attribution	noderivatives	7	0.03431373	4.71831794
+creative commons attribution	noncommercial	7	0.03431373	4.90063949
+creative commons attribution	noncommercial noderivatives	7	0.03431373	5.00600001
+cross	hand	5	0.01893939	7.13842024
+cry	listen	5	0.03819444	3.69518359
+cup	world	7	0.04545455	5.80481684
+custom	getting	5	0.03472222	8.98314960
+date	release	11	0.11458333	7.78922713
+debut	new	5	0.04458333	3.75677478
+deming	mark	9	0.09375000	7.98989782
+despite	despite despite	7	0.04517677	3.85679111
+despite	doing	5	0.03472222	5.58360206
+despite	happening	5	0.03472222	4.84166472
+despite	interested	5	0.03156566	4.78609486
+despite	message	7	0.04864899	3.97554218
+despite	page	8	0.05527778	1.84696148
+despite	page part	8	0.05555556	3.71333953
+despite	part	17	0.11840909	2.23190553
+despite	part despite	14	0.09063131	3.86030820
+despite	part despite despite	6	0.04138889	4.19183157
+despite	part part	16	0.10799242	2.99800929
+despite	part part despite	11	0.06979798	3.99692484
+despite	part part part	14	0.09410354	3.42324697
+despite	problems	8	0.05559343	5.09486739
+despite	story	6	0.03823232	3.54795575
+despite	why	6	0.03851010	3.72433716
+despite	world	12	0.07962121	3.23516995
+despite despite	part	8	0.04896465	2.75839208
+despite despite	part despite	6	0.03823232	4.40672325
+despite despite	part part	8	0.04896465	3.61658026
+despite despite	part part despite	5	0.03128788	4.60408404
+despite despite	part part part	6	0.04138889	4.01139733
+dictation	new	5	0.02450980	4.83333893
+digest	sign	7	0.04666667	5.52659860
+digest	stereogum	10	0.06666667	6.88390543
+down	tracking	5	0.03333333	8.06846015
+dream	more	5	0.04083333	3.75705481
+dream	most	5	0.05208333	4.57192027
+dude	shut	13	0.08666667	5.82624083
+dude	week	6	0.04000000	4.32016344
+dude	worst	6	0.04000000	5.26277148
+dude	worst comments	6	0.04000000	5.48591503
+during	season	5	0.01893939	9.58928540
+each	married	7	0.05180556	4.39818396
+each	note	5	0.18840580	5.25882980
+each	notes	5	0.18840580	5.04768683
+each	other	11	0.08021135	5.04422666
+each	wives	5	0.03444444	3.63779231
+each other	married	7	0.05180556	6.23854577
+each other	wives	5	0.03444444	5.47815411
+ear	exercises	6	0.02941176	5.05479017
+ear	music	6	0.02941176	2.56031753
+ear	music theory	6	0.02941176	4.30697267
+ear	theory	6	0.02941176	3.55121795
+ear	training	6	0.02941176	5.41146512
+ear	training exercises	6	0.02941176	5.56561580
+ear training	exercises	6	0.02941176	5.46025528
+ear training	music	6	0.02941176	2.96578264
+ear training	music theory	6	0.02941176	4.71243777
+ear training	theory	6	0.02941176	3.95668306
+ear training exercises	music	6	0.02941176	3.25346471
+ear training exercises	music theory	6	0.02941176	5.00011985
+ear training exercises	theory	6	0.02941176	4.24436513
+early	elementary	7	0.02651515	3.85590392
+early	great	6	0.02272727	3.93942490
+early	intermediate	14	0.05303030	3.19698991
+early	intermediate level	7	0.02651515	4.40595026
+early	intermediate pianists	7	0.02651515	4.97393430
+early	intermediate piano	9	0.03409091	4.14643906
+early	intermediate piano arrangement	5	0.01893939	5.86123749
+early	late	10	0.03787879	3.55865240
+early	late beginner	6	0.02272727	4.15648940
+early	late elementary	5	0.01893939	4.47494313
+early	level	8	0.03376153	3.70834150
+early	mid	5	0.01893939	5.16809031
+early	one	5	0.03565547	3.18433253
+early	perfect	6	0.02272727	3.09125633
+early	performance	5	0.01893939	3.34354102
+early	performance piece	5	0.01893939	3.59947439
+early	pianists	8	0.03030303	3.16155554
+early	piano	14	0.05303030	2.16221907
+early	piano arrangement	7	0.02651515	3.87532201
+early	piano solo	8	0.03030303	3.28671868
+early	piece	9	0.03409091	2.95912601
+early	solo	8	0.03030303	2.93164502
+early	written	7	0.02651515	3.38685983
+early intermediate	elementary	5	0.01893939	4.05289646
+early intermediate	great	5	0.01893939	4.29056811
+early intermediate	late	8	0.03030303	3.86897362
+early intermediate	late beginner	6	0.02272727	4.68995418
+early intermediate	late elementary	5	0.01893939	5.00840791
+early intermediate	level	7	0.02651515	4.00020066
+early intermediate	perfect	6	0.02272727	3.62472111
+early intermediate	performance	5	0.01893939	3.87700580
+early intermediate	performance piece	5	0.01893939	4.13293917
+early intermediate	pianists	7	0.02651515	3.56148892
+early intermediate	piano	10	0.03787879	2.35921161
+early intermediate	piano arrangement	7	0.02651515	4.40878678
+early intermediate	piano solo	6	0.02272727	3.53250139
+early intermediate	piece	9	0.03409091	3.49259078
+early intermediate	solo	6	0.02272727	3.17742773
+early intermediate	written	5	0.01893939	3.58385237
+early intermediate level	piece	5	0.01893939	5.40624007
+early intermediate pianists	late	5	0.01893939	5.90040595
+early intermediate piano	perfect	6	0.02272727	5.09653764
+early intermediate piano	performance	5	0.01893939	5.34882233
+early intermediate piano	performance piece	5	0.01893939	5.60475570
+early intermediate piano	piece	5	0.01893939	4.37662065
+easy	major	5	0.01893939	3.48674054
+easy	music	6	0.02272727	2.13650329
+easy	piano	9	0.03409091	3.05053896
+easy	piano arrangement	7	0.02651515	5.20547464
+easy	piano solo	5	0.01893939	4.14686769
+easy	solo	5	0.01893939	3.79179403
+easy	written	5	0.01893939	4.38054023
+easy piano	major	5	0.01893939	4.16186921
+easy piano	music	5	0.01893939	2.62931041
+edit	profile	12	0.08333333	7.41453368
+editors	year	5	0.05208333	3.64839686
+eighth	notes	6	0.02729985	6.10670055
+electronic	pop	8	0.08333333	4.90141224
+electronic	pop rock	8	0.08333333	5.82707467
+electronic	rock	8	0.08333333	4.41903216
+electronic pop	rock	7	0.07291667	5.51764445
+elementary	great	5	0.01893939	5.14334544
+elementary	intermediate	5	0.01893939	3.55361260
+elementary	late	7	0.02651515	4.58821956
+elementary	level	5	0.01893939	4.51650575
+elementary	pianists	7	0.02651515	4.41426625
+elementary	piano	6	0.02272727	2.70116332
+elementary	written	5	0.01893939	4.43662970
+email	email address	8	0.05333333	3.80263345
+email	enter	8	0.05333333	3.66910206
+email	instructions	8	0.05333333	3.80263345
+email	password	8	0.05333333	3.95678413
+email	please	8	0.05333333	3.66910206
+email	please enter	8	0.05333333	3.80263345
+email	product	12	0.08000000	5.05539642
+email	reset	8	0.05333333	4.24509771
+email	send	8	0.05333333	3.23877497
+email	succumb	12	0.08000000	4.64993131
+email address	enter	8	0.05333333	4.52861627
+email address	instructions	8	0.05333333	4.66214766
+email address	please	8	0.05333333	4.52861627
+email address	please enter	8	0.05333333	4.66214766
+email address	send	8	0.05333333	4.09828919
+email product	succumb	12	0.08000000	7.04989057
+eng	eng eng	10	0.06660354	6.47577009
+eng	eng eng eng	10	0.06660354	6.47577009
+eng	part	6	0.04513889	2.85281940
+eng	plz	5	0.03472222	3.69218523
+eng eng	eng eng eng	10	0.06660354	6.94547747
+enjoy	music	6	0.02272727	4.35207700
+enter	please	8	0.05333333	4.39508488
+enter	send	8	0.05333333	3.96475780
+entire	listen	6	0.04198232	3.69518359
+erlewine	stephen	7	0.07291667	6.04398768
+erlewine	stephen thomas	7	0.07291667	7.14259996
+erlewine	thomas	7	0.07291667	5.99746766
+error	occurred	7	0.04666667	8.68749936
+essential	songs	5	0.03333333	4.93538551
+evaluation	premature	9	0.06000000	8.43618493
+even	same	7	0.04835749	5.44014629
+even	same sex	5	0.03444444	5.84838105
+even	sex	5	0.03444444	5.49094165
+every	friday	15	0.10083333	3.17795612
+every	important	12	0.08000000	2.76159594
+every	important memes	12	0.08000000	3.30724298
+every	important stories	12	0.08000000	3.04487871
+every	least	12	0.08000000	2.90734892
+every	least important	12	0.08000000	3.05778212
+every	least important memes	12	0.08000000	3.41260349
+every	memes	12	0.08000000	3.12492142
+every	most	12	0.08000000	2.61210352
+every	most important	12	0.08000000	2.98274693
+every	most important stories	12	0.08000000	3.12492142
+every	music	6	0.03219697	0.90324792
+every	stories	12	0.08000000	2.33621539
+every friday	important	12	0.08000000	2.90237545
+every friday	important memes	12	0.08000000	3.44802249
+every friday	important stories	12	0.08000000	3.18565822
+every friday	least	12	0.08000000	3.04812843
+every friday	least important	12	0.08000000	3.19856163
+every friday	least important memes	12	0.08000000	3.55338300
+every friday	memes	12	0.08000000	3.26570093
+every friday	most	12	0.08000000	2.75288303
+every friday	most important	12	0.08000000	3.12352644
+every friday	most important stories	12	0.08000000	3.26570093
+every friday	stories	12	0.08000000	2.47699490
+example	note	5	0.02239789	5.62469635
+example	one	5	0.02239789	5.58657483
+exciting	news	10	0.07295455	2.86890471
+exciting	news page	8	0.05587121	3.55320134
+exciting	page	8	0.05587121	3.25295923
+exciting	really	10	0.07295455	4.91898282
+exercises	music	6	0.02941176	2.04949191
+exercises	music theory	6	0.02941176	3.79614704
+exercises	music theory ear	6	0.02941176	5.74793735
+exercises	new	6	0.02941176	2.53075384
+exercises	theory	6	0.02941176	3.04039233
+exercises	theory ear	6	0.02941176	5.46025528
+exercises	theory ear training	6	0.02941176	6.15340246
+exercises	training	6	0.02941176	4.90063949
+explore	music	11	0.07638889	4.35207700
+facebook	sign	8	0.05333333	6.41390180
+failed	find	6	0.03823232	2.77473870
+failed	get	12	0.08476307	3.84243824
+failed	get rid	8	0.05902778	4.72807858
+failed	listen	13	0.09003788	1.90147514
+failed	part	6	0.03823232	1.75442986
+failed	question	6	0.04513889	3.71077835
+failed	rid	8	0.05902778	4.45616064
+failed	treasure	5	0.03444444	5.07042014
+failed	wives	5	0.02840909	3.44882673
+fans	view	12	0.08333333	4.59139768
+fans	view all	12	0.08333333	5.15016980
+faster	free	10	0.10416667	2.59022796
+faster	load	10	0.10416667	3.36623306
+faster	load more	10	0.10416667	3.79019275
+faster	load more quickly	10	0.10416667	4.01333630
+faster	more	10	0.10416667	2.09435245
+faster	more quickly	10	0.10416667	3.79019275
+faster	nearly	10	0.10416667	3.45372051
+faster	nearly completely	10	0.10416667	3.60787119
+faster	pages	10	0.10416667	3.04393574
+faster	quickly	10	0.10416667	3.45372051
+faster	run	10	0.10416667	2.91472401
+favorite	track	12	0.08333333	7.30194932
+featured	new	14	0.13920455	3.40595050
+featured	new releases	13	0.13541667	5.06858437
+featured	releases	13	0.13541667	4.30132922
+featured	track	5	0.03472222	4.94342123
+featured new	releases	13	0.13541667	5.06315842
+features	music	5	0.03882576	3.58999351
+feel	like	5	0.02181818	6.91096953
+field	left	5	0.05208333	7.62949685
+film	theatre	6	0.02272727	9.40696384
+filter	results	10	0.03787879	6.49069574
+filters	reset	7	0.02651515	5.35228867
+find	game	5	0.03472222	5.42499629
+find	get	9	0.06569444	2.77599834
+find	get rid	6	0.04513889	3.64822031
+find	idea	5	0.03128788	3.49841665
+find	issue	8	0.05239899	4.91658322
+find	listen	5	0.03128788	0.03288116
+find	match	5	0.03791667	4.73184911
+find	money	5	0.03819444	4.73184911
+find	out	10	0.07674242	3.65701813
+find	phone	5	0.03791667	3.28730543
+find	problem	8	0.05875000	3.25424314
+find	rid	6	0.04513889	3.37630237
+find	same	5	0.03128788	2.66350028
+find	similar	5	0.03156566	4.53661133
+find	similar problem	5	0.03444444	5.42499629
+find	single	14	0.10214834	3.38493374
+find	single match	5	0.03791667	5.42499629
+find	single single	9	0.06365196	4.98964802
+find	single single thing	5	0.03472222	5.42499629
+find	single thing	8	0.05555556	4.86538051
+find	student	5	0.03188131	5.42499629
+find	thing	9	0.05934343	4.27119759
+find	wealth	6	0.04513889	4.81189182
+find	why	5	0.03503788	3.47124055
+find	wrong	5	0.03128788	4.62660967
+find	wrong idea	5	0.03128788	5.42499629
+finger	numbers	5	0.01893939	9.58928540
+first	measures	5	0.02462606	6.48777349
+first	new	5	0.04141304	2.51417883
+first	phrase	5	0.03154305	5.72293438
+first	second	6	0.04400220	5.51053291
+first	single	7	0.05099638	3.75303948
+first	time	6	0.04111111	3.61223768
+flat	major	5	0.02931489	5.88463581
+flats	key	5	0.02239789	5.03954416
+flats	sharps	6	0.02618577	7.64540865
+folk	rock	7	0.06628788	5.51764445
+follow	indicate	6	0.02272727	5.88308873
+follow	lyrics	6	0.02272727	5.48323216
+follow	lyrics indicate	6	0.02272727	6.24746342
+follow	notes	6	0.02272727	4.04581242
+follow	piano	5	0.01893939	2.61743788
+follow	teoriaeng	7	0.03431373	6.24746342
+follow	tweet	7	0.03431373	6.24746342
+follow teoriaeng	tweet	7	0.03431373	7.89637177
+followers	view	12	0.08333333	4.59139768
+followers	view all	12	0.08333333	5.15016980
+following	listen	10	0.06632576	2.85616006
+following	questions	8	0.05559343	6.74319591
+following	year	5	0.03156566	4.01277487
+following questions	listen	8	0.05559343	3.69518359
+forgot	password	8	0.05333333	6.06906131
+forgot	sign	8	0.05333333	5.72075462
+form	music	6	0.04001976	4.35207700
+four	members	5	0.04574275	7.05276304
+fred	thomas	8	0.08333333	7.09607995
+free	nearly	10	0.10416667	3.12922446
+free	nearly completely	10	0.10416667	3.28337514
+free	now	8	0.08333333	2.78495954
+free	now accepting	8	0.08333333	3.54365824
+free	now accepting paypal	7	0.07291667	3.68884025
+free	only	10	0.10416667	2.55165042
+free	pages	10	0.10416667	2.71943969
+free	paypal	7	0.07291667	2.87791004
+free	run	10	0.10416667	2.59022796
+free	run faster	10	0.10416667	2.67723934
+free	site	10	0.10416667	2.08301850
+free	support	10	0.10416667	3.04698637
+free	support allmusic	10	0.10416667	3.18806496
+free now	paypal	7	0.07291667	4.25222821
+free now	support	7	0.07291667	4.06462959
+free now	support allmusic	7	0.07291667	4.20570819
+free now accepting	paypal	7	0.07291667	4.65769331
+free now accepting	support	7	0.07291667	4.47009470
+free now accepting	support allmusic	7	0.07291667	4.61117330
+friday	important	12	0.08000000	2.63695641
+friday	important memes	12	0.08000000	3.18260345
+friday	important memes every	12	0.08000000	3.40574701
+friday	important stories	12	0.08000000	2.92023919
+friday	least	13	0.08666667	2.86275210
+friday	least important	12	0.08000000	2.93314259
+friday	least important memes	12	0.08000000	3.28796397
+friday	memes	12	0.08000000	3.00028190
+friday	memes every	12	0.08000000	3.28796397
+friday	most	12	0.08000000	2.48746399
+friday	most important	12	0.08000000	2.85810741
+friday	most important stories	12	0.08000000	3.00028190
+friday	stories	12	0.08000000	2.21157587
+fun	halloween	7	0.02651515	5.74630629
+fun	perfect	5	0.02556818	4.99834562
+fun	piano	5	0.01893939	2.92190591
+fun	piece	6	0.02272727	4.34296715
+fun	play	5	0.01893939	6.55193145
+genre	sort	9	0.03409091	6.27874239
+genres	record	14	0.14583333	2.26088088
+genres	record reviews	14	0.14583333	2.52324514
+genres	record reviews streaming	14	0.14583333	2.87992009
+genres	reviews	14	0.14583333	2.18168384
+genres	reviews streaming	14	0.14583333	2.62860566
+genres	reviews streaming songs	14	0.14583333	3.03407077
+genres	songs	14	0.14583333	2.21315067
+genres	streaming	14	0.14583333	2.34092359
+genres	streaming songs	14	0.14583333	2.62860566
+genres	styles	11	0.11458333	4.82583024
+genres	view	10	0.06944444	2.22583779
+genres	view all	10	0.06944444	2.78460991
+genres bands	record	14	0.14583333	2.49820906
+genres bands	record reviews	14	0.14583333	2.76057333
+genres bands	record reviews streaming	14	0.14583333	3.11724827
+genres bands	reviews	14	0.14583333	2.41901202
+genres bands	reviews streaming	14	0.14583333	2.86593384
+genres bands	reviews streaming songs	14	0.14583333	3.27139895
+genres bands	songs	14	0.14583333	2.45047886
+genres bands	streaming	14	0.14583333	2.57825177
+genres bands	streaming songs	14	0.14583333	2.86593384
+get	listen	10	0.07263889	1.14667171
+get	little	6	0.04166667	4.19392236
+get	little bit	6	0.04166667	5.00336999
+get	music	7	0.03598485	1.10116266
+get	phone	7	0.04313428	3.68775368
+get	piano	5	0.02181818	1.10937890
+get	problem	9	0.06569444	3.63748723
+get	question	5	0.03472222	2.90834068
+get	question failed	5	0.03472222	5.00336999
+get	real	5	0.03472222	4.53837890
+get	rid	12	0.08337121	4.26138217
+get	same	8	0.05527778	3.50416138
+get	same sex	7	0.04833333	4.11741998
+get	sex	7	0.04833333	3.75998057
+get	want	7	0.04202020	5.32445639
+get rid	listen	9	0.06569444	2.29367782
+get rid	problem	8	0.05875000	4.77325620
+get rid	question	5	0.03819444	4.25114304
+gift	given	12	0.08333333	6.46545312
+gift	guide	6	0.06250000	7.15860031
+gift	send	10	0.06944444	4.91279723
+gifts	given	12	0.08333333	7.41453368
+great	intermediate	5	0.01893939	3.79128425
+great	pianists	5	0.01893939	4.31546567
+great	piano	5	0.01893939	2.75651341
+great	piece	5	0.01893939	3.99525309
+great	play	5	0.01893939	6.38653896
+ground	listen	6	0.04229798	1.93372947
+ground	news	6	0.04229798	2.36922196
+ground	news report	6	0.04229798	2.92941892
+ground	report	6	0.04229798	2.87901410
+ground listen	listen	6	0.04229798	1.93372947
+ground listen	news	6	0.04229798	2.36922196
+ground listen	news report	6	0.04229798	2.92941892
+ground listen	report	6	0.04229798	2.87901410
+guez	jos	13	0.06372549	5.16015069
+guez	jos rodr	13	0.06372549	5.85329787
+guez	rodr	14	0.06862745	5.58363430
+guez alvira	jos	13	0.06372549	5.46025528
+guez alvira	jos rodr	13	0.06372549	6.15340246
+guez alvira	rodr	14	0.06862745	5.88373889
+halloween	more	6	0.02272727	2.52087097
+halloween	music	6	0.02272727	2.29368887
+halloween	sheet	5	0.01893939	4.12969989
+halloween	sheet music	5	0.01893939	4.17889013
+halloween	spooky	6	0.02272727	6.74243991
+halloween	time	7	0.02651515	4.03447780
+hand	left	9	0.03754941	5.86304519
+hand	left hand	5	0.02239789	6.03980795
+hand	melody	5	0.02239789	4.64026552
+hand	movement	8	0.03030303	7.13842024
+hand	right	9	0.04674133	6.46630448
+hand	right hand	5	0.02239789	6.03980795
+hands	smaller	5	0.01893939	9.58928540
+happening	world	5	0.03819444	5.15818967
+harmonic	interval	6	0.02272727	5.69197885
+harmonic	largest	6	0.02272727	5.69197885
+harmonic	melodic	7	0.04034914	6.73343272
+harmonic	middle	5	0.01893939	6.73343272
+harmonic	minor	6	0.18181818	5.29935853
+harmonic	one	5	0.02005348	3.48102775
+harmonic	pianists	6	0.02272727	3.74606870
+harmonic interval	largest	5	0.01893939	8.36550997
+harmonies	simple	5	0.01893939	5.65859727
+harmony	melody	5	0.03277339	6.92340792
+having	having having	5	0.03819444	6.58525432
+having	having having having	5	0.03819444	6.58525432
+having	part	5	0.03819444	2.79524955
+having	part part	5	0.03819444	3.65343772
+having	part part part	5	0.03819444	4.21634087
+having having	having having having	5	0.03819444	7.50154506
+hear	more	13	0.09057971	3.01824778
+hear	sample	9	0.03409091	4.39783263
+hear	sample click	9	0.03409091	4.51737778
+hear	sheetmusicplus	9	0.03409091	4.51737778
+hear	sound	9	0.03409091	4.27889645
+hear	sound sample	9	0.03409091	4.67152846
+hear	sound sample click	9	0.03409091	4.67152846
+heather	phares	8	0.08333333	8.10768086
+heavy	rotation	8	0.05333333	8.55396796
+heed	listen	8	0.05559343	2.85478792
+heed	plz	5	0.03472222	4.19533667
+heed	wives	5	0.03851010	5.18851624
+hell	idea	7	0.05180556	6.06210680
+help	music	6	0.02272727	4.35207700
+here	member	5	0.03333333	4.66544082
+here	member click	5	0.03333333	6.48999011
+here	music	5	0.01893939	1.25278171
+here	piano	11	0.04454545	2.61661830
+here	piano solo	5	0.01893939	3.44546767
+here	pop	5	0.05208333	3.91233014
+here	sign	5	0.03333333	3.87992032
+here	solo	5	0.01893939	3.09039401
+high	low	11	0.04166667	6.02823932
+high	price	11	0.04166667	6.31592139
+high	price low	11	0.04166667	6.72138650
+high	sort	11	0.04166667	4.89244803
+highlights	recent	7	0.07291667	6.04398768
+highlights	recent classical	7	0.07291667	7.14259996
+hip	hop	16	0.12791667	6.59963379
+hip	hop rap	9	0.06250000	6.99746944
+hip	rap	9	0.06250000	5.89885715
+hip hop	rap	9	0.06250000	7.29675064
+history	music	8	0.04098039	3.46196324
+history	revision	6	0.02941176	7.92732201
+history	today	6	0.02941176	6.78667634
+hood	status	8	0.05333333	6.76220849
+hood	status ain	8	0.05333333	7.45535567
+hop	rap	9	0.06250000	6.18270255
+http	listen	5	0.03819444	2.62984609
+human	league	5	0.03333333	9.02397159
+idea	like	5	0.03474638	5.08923443
+idea	wrong	6	0.03823232	6.56278301
+image	listen	11	0.08017677	1.81674088
+image	news	10	0.07007576	2.11757649
+image	news report	9	0.06313131	2.57341343
+image	page	5	0.03188131	1.98086147
+image	question	5	0.03472222	3.47967650
+image	report	10	0.07007576	2.62736862
+image	thumbnail	11	0.07702020	4.05750902
+image listen	listen	6	0.04198232	3.00203641
+important	important memes	12	0.08000000	2.99768563
+important	important memes every	12	0.08000000	3.22082918
+important	important stories	12	0.08000000	2.73532136
+important	least	14	0.09333333	2.75194224
+important	least important	14	0.09333333	2.90237545
+important	least important memes	12	0.08000000	3.10304614
+important	memes	14	0.09333333	2.96951475
+important	memes every	12	0.08000000	3.10304614
+important	memes every friday	12	0.08000000	3.22082918
+important	most	17	0.11391304	2.65595491
+important	most important	14	0.09333333	2.82734026
+important	most important stories	12	0.08000000	2.81536407
+important	stories	14	0.09333333	2.18080872
+important memes	important stories	12	0.08000000	3.28096840
+important memes	least	12	0.08000000	3.14343861
+important memes	most	12	0.08000000	2.84819321
+important memes	most important	12	0.08000000	3.21883662
+important memes	most important stories	12	0.08000000	3.36101111
+important memes	stories	12	0.08000000	2.57230508
+important memes every	important stories	12	0.08000000	3.50411196
+important memes every	least	12	0.08000000	3.36658216
+important memes every	most	12	0.08000000	3.07133676
+important memes every	most important	12	0.08000000	3.44198017
+important memes every	most important stories	12	0.08000000	3.58415466
+important memes every	stories	12	0.08000000	2.79544863
+important stories	least	12	0.08000000	2.88107434
+important stories	least important	12	0.08000000	3.03150754
+important stories	least important memes	12	0.08000000	3.38632892
+important stories	memes	12	0.08000000	3.09864685
+important stories	memes every	12	0.08000000	3.38632892
+important stories	memes every friday	12	0.08000000	3.50411196
+important stories	most	12	0.08000000	2.58582894
+includes	major	5	0.01893939	5.88463581
+including	year	5	0.05208333	5.59430701
+indicate	lyrics	6	0.02272727	6.08113331
+indicate	notes	7	0.02997365	4.92046657
+indicate	piano	6	0.02272727	3.39766058
+indie	more	5	0.05208333	3.24425803
+indie	rock	8	0.08333333	4.65264701
+information	more	13	0.06576797	2.59675950
+information	policy	12	0.05882353	3.64477684
+information	privacy	12	0.05882353	3.67268978
+information	privacy policy	12	0.05882353	3.79387534
+information	read	12	0.05882353	3.44143255
+information close	more	12	0.05882353	2.63334895
+information close	policy	12	0.05882353	3.79295735
+information close	privacy	12	0.05882353	3.82087029
+information close	privacy policy	12	0.05882353	3.94205585
+information close	read	12	0.05882353	3.58961306
+inspired	production	6	0.06250000	8.39536293
+instructions	password	8	0.05333333	4.81629834
+instructions	reset	8	0.05333333	5.10461193
+instructions	send	8	0.05333333	4.09828919
+interested	why	6	0.03851010	6.42168768
+intermediate	late	10	0.03787879	3.59283331
+intermediate	late beginner	6	0.02272727	4.19067031
+intermediate	late elementary	5	0.01893939	4.50912404
+intermediate	level	10	0.03787879	3.85759174
+intermediate	main	5	0.01893939	2.92010182
+intermediate	music	7	0.02651515	0.99468224
+intermediate	perfect	6	0.02272727	3.12543725
+intermediate	performance	5	0.01893939	3.37772193
+intermediate	performance piece	5	0.01893939	3.63365531
+intermediate	pianists	7	0.02651515	3.06220506
+intermediate	piano	13	0.04924242	2.12229202
+intermediate	piano arrangement	7	0.02651515	3.90950292
+intermediate	piano solo	12	0.04545455	3.72636470
+intermediate	piano solo arrangement	7	0.02651515	4.95095680
+intermediate	piece	9	0.03409091	2.99330692
+intermediate	solo	12	0.04545455	3.37129104
+intermediate	solo arrangement	7	0.02651515	4.44013117
+intermediate	students	5	0.01893939	3.42731887
+intermediate	theme	5	0.01893939	3.04962468
+intermediate	written	6	0.02272727	3.26689007
+intermediate level	piano	6	0.02272727	3.25120965
+intermediate level	piece	5	0.01893939	4.30762778
+intermediate pianists	late	5	0.01893939	5.36977770
+intermediate piano	perfect	6	0.02272727	4.51671915
+intermediate piano	performance	5	0.01893939	4.76900384
+intermediate piano	performance piece	5	0.01893939	5.02493721
+intermediate piano	piece	5	0.01893939	3.79680216
+intermediate piano	solo	8	0.03030303	4.35710784
+intermediate piano	solo arrangement	5	0.01893939	5.49494084
+international	license	7	0.03431373	3.34669599
+international	noderivatives	7	0.03431373	3.94512805
+international	noncommercial	7	0.03431373	4.12744960
+international	noncommercial noderivatives	7	0.03431373	4.23281012
+international license	noderivatives	7	0.03431373	4.02517076
+international license	noncommercial	7	0.03431373	4.20749231
+international license	noncommercial noderivatives	7	0.03431373	4.31285283
+internet	listen	10	0.06660354	2.44853269
+internet	news	11	0.07354798	2.98320551
+internet	news report	7	0.04577020	3.06909775
+internet	report	7	0.04577020	3.01869293
+internet listen	listen	6	0.04198232	2.24341130
+internet listen	news	7	0.04577020	2.76528841
+internet listen	news report	7	0.04577020	3.32548536
+internet listen	report	7	0.04577020	3.27508054
+interval	largest	6	0.02272727	7.32405609
+interval	largest harmonic	5	0.01893939	8.36550997
+into	music	5	0.02585639	2.37857116
+into	new	5	0.04545455	3.42398815
+into	note	5	0.03277339	4.58139670
+into	two	5	0.03623188	5.61385912
+island	made	6	0.02941176	5.52268492
+island	puerto	6	0.02941176	5.86182175
+island	puerto rico	6	0.02941176	6.15340246
+island	rico	6	0.02941176	5.86182175
+issue	single	5	0.03472222	4.94412039
+items	view	7	0.04861111	4.59139768
+items	view all	7	0.04861111	5.15016980
+jan25	listen	7	0.05500000	1.97744830
+jan25	news	8	0.05990196	2.49831685
+jan25	news page	8	0.05990196	3.44940081
+jan25	news report	5	0.03587418	2.54582247
+jan25	page	8	0.05990196	3.14915869
+jan25	report	5	0.03587418	2.49541765
+jos	rodr	13	0.06372549	5.14180155
+jos	rodr guez	13	0.06372549	5.85329787
+jos	rodr guez alvira	13	0.06372549	6.58418538
+jurek	thom	6	0.06250000	8.39536293
+just	like	7	0.03570707	5.73853557
+just	new	5	0.03823232	3.72923755
+just	part	6	0.04138889	3.37991722
+key	major	10	0.05739944	3.21800553
+key	minor	10	0.05048245	3.09840892
+key	sharps	6	0.02618577	4.81203110
+key	signature	10	0.20154228	5.81386463
+key	signatures	7	0.19252306	5.15908310
+key	sort	9	0.03409091	3.09110828
+key	written	7	0.02997365	3.46208929
+keys	major	6	0.03410060	4.81591666
+keys	minor	8	0.04167635	5.02534800
+keys	piano	5	0.02351197	3.42012335
+known	piano	5	0.01893939	4.86064757
+labels	view	12	0.08333333	4.30371561
+labels	view all	12	0.08333333	4.86248773
+language	listen	6	0.04486111	3.07924516
+language	own	5	0.03819444	6.15687911
+large	print	5	0.01893939	8.10768086
+large	written	6	0.02272727	6.17229970
+large print	written	5	0.01893939	6.77843550
+last	main	5	0.02239789	6.61396881
+late	level	5	0.01893939	3.86257929
+late	major	5	0.01893939	2.88890354
+late	pianists	7	0.02651515	3.76033978
+late	piano	8	0.03030303	2.33491892
+late	piano solo	6	0.02272727	3.73135225
+late	solo	6	0.02272727	3.37627858
+late	written	5	0.01893939	3.78270323
+late beginner	pianists	5	0.01893939	4.53253017
+late beginner	piano	5	0.01893939	2.97357792
+late elementary	pianists	5	0.01893939	5.03330546
+latest	sort	11	0.04166667	6.27874239
+learn	more	7	0.18560606	3.41483359
+learn	music	6	0.02272727	1.08759067
+learn	students	6	0.02272727	3.85669953
+learn	time	5	0.17803030	4.73261705
+least	memes	14	0.09333333	3.11526773
+least	memes every	12	0.08000000	3.24879912
+least	memes every friday	12	0.08000000	3.36658216
+least	most	14	0.09333333	2.60244982
+least	most important	14	0.09333333	2.97309324
+least	most important stories	12	0.08000000	2.96111705
+least	stories	14	0.09333333	2.32656170
+least important	memes	14	0.09333333	3.26570093
+least important	memes every	12	0.08000000	3.39923232
+least important	memes every friday	12	0.08000000	3.51701536
+least important	most	14	0.09333333	2.75288303
+least important	most important	14	0.09333333	3.12352644
+least important	most important stories	12	0.08000000	3.11155025
+least important	stories	14	0.09333333	2.47699490
+least important memes	most	12	0.08000000	2.95355372
+least important memes	most important	12	0.08000000	3.32419714
+least important memes	most important stories	12	0.08000000	3.46637163
+least important memes	stories	12	0.08000000	2.67766560
+ledger	lines	7	0.18560606	5.94112165
+left	right	5	0.02239789	6.22171923
+left	right hand	5	0.02239789	6.53088456
+left hand	right	5	0.02239789	6.91517273
+left hand	right hand	5	0.02239789	7.22433807
+level	piano	7	0.02651515	2.46614596
+level	piece	5	0.01893939	3.36841341
+level	sort	9	0.03409091	4.13555521
+level	syncopation	5	0.02585639	6.85831156
+levels	music	8	0.03030303	2.24186380
+levels	piano	8	0.03030303	2.75043437
+levels	piano sheet	8	0.03030303	4.58870044
+levels	piano sheet music	8	0.03030303	4.65769331
+levels	sheet	8	0.03030303	4.26019638
+levels	sheet music	8	0.03030303	4.30938662
+levels	theory	8	0.03030303	3.23276422
+levels music	music	8	0.03030303	2.27263546
+levels music	piano	8	0.03030303	2.78120602
+levels music	piano sheet	8	0.03030303	4.61947210
+levels music	piano sheet music	8	0.03030303	4.68846497
+levels music	sheet	8	0.03030303	4.29096803
+levels music	sheet music	8	0.03030303	4.34015828
+levels music	theory	8	0.03030303	3.26353588
+license	noderivatives	7	0.03431373	3.42673869
+license	noncommercial	7	0.03431373	3.60906025
+license	noncommercial noderivatives	7	0.03431373	3.71442077
+license	only	11	0.04166667	2.47187042
+license	single	12	0.04545455	3.06186957
+license	single user	12	0.04545455	4.31901455
+license	studio	5	0.01893939	5.91164534
+license	used	9	0.03409091	2.90124659
+license	user	12	0.04545455	4.10837827
+license only	only	9	0.03409091	3.28161157
+license only	person	9	0.03409091	4.52416192
+license only	single	9	0.03409091	3.78459935
+license only	single user	9	0.03409091	5.04174433
+license only	used	9	0.03409091	3.91165844
+license only	user	9	0.03409091	4.83110805
+like	listen	5	0.03156566	1.52769335
+like	make	5	0.01893939	5.93517467
+like	out	6	0.03223485	4.27558481
+like	piano	5	0.01893939	2.18233170
+like	sound	5	0.02527668	4.42742952
+like	world	5	0.02525253	3.41418305
+link	listen	7	0.04892677	2.21211385
+link	website	12	0.08333333	6.46398792
+linking	listen	8	0.05618687	1.96721386
+linking	news	11	0.07702020	2.71809103
+linking	news page	8	0.05618687	3.35379031
+linking	news report	5	0.02840909	2.28092943
+linking	page	8	0.05618687	3.05354820
+linking	report	7	0.04229798	2.62855474
+listen	listen listen	13	0.08827317	3.19710515
+listen	look	8	0.04608586	3.69518359
+listen	matter	9	0.06077317	3.69518359
+listen	message	10	0.06979798	2.44809773
+listen	new	5	0.03791667	0.00000000
+listen	news	19	0.12997772	0.16269322
+listen	news listen	5	0.03444444	2.85725077
+listen	news news	9	0.06194444	2.67425009
+listen	news news stories	5	0.03444444	3.69518359
+listen	news page	19	0.12997772	1.11377718
+listen	news page jan25	8	0.05990196	2.53273201
+listen	news page thumbnail	6	0.04198232	2.30888923
+listen	news report	19	0.12997772	0.72289018
+listen	news stories	16	0.10771465	1.66195232
+listen	note	14	0.09698232	2.05702635
+listen	note listen	5	0.03444444	3.69518359
+listen	org	9	0.05965909	1.96620053
+listen	own	6	0.04861111	1.98220500
+listen	page	19	0.12997772	0.81353507
+listen	page jan25	8	0.05990196	2.53273201
+listen	page thumbnail	5	0.03503788	2.10209482
+listen	part	20	0.13487968	0.47372467
+listen	part part	12	0.08132873	0.82602905
+listen	part part part	8	0.05355095	0.97106643
+listen	past	13	0.08688131	2.09248246
+listen	past listen	5	0.03472222	2.30888923
+listen	phone	17	0.11720291	2.68600868
+listen	pix	9	0.06569444	3.09933214
+listen	pixbu	11	0.07327020	3.21252983
+listen	pixbu listen	5	0.03128788	3.69518359
+listen	pixel	5	0.03819444	3.69518359
+listen	plg	11	0.07327020	2.55422712
+listen	plk	7	0.04864899	3.69518359
+listen	plo	5	0.03819444	2.99791269
+listen	pls	5	0.02636661	2.87832419
+listen	plz	16	0.10424242	1.31779085
+listen	plz listen	5	0.03472222	2.90672623
+listen	plz part	8	0.05239899	1.64663608
+listen	plz plz	10	0.06601010	2.28292846
+listen	program	6	0.03851010	3.69518359
+listen	question	17	0.11664439	2.11875707
+listen	question failed	5	0.03472222	3.00203641
+listen	question listen	8	0.05902778	3.00203641
+listen	question why	5	0.03472222	3.00203641
+listen	questions	9	0.06253788	3.05915919
+listen	radio	16	0.10914439	2.01844349
+listen	radio listen	14	0.09178327	1.80718770
+listen	read	6	0.03851010	0.35109788
+listen	real	6	0.04138889	2.71267789
+listen	really	7	0.04660651	1.18714844
+listen	report	19	0.12997772	0.67248536
+listen	response	8	0.05212121	2.61877992
+listen	rid	9	0.06569444	2.02175987
+listen	sample	8	0.03030303	1.51194525
+listen	see	13	0.08511661	1.91096914
+listen	site	6	0.04166667	0.00000000
+listen	states	13	0.08688131	1.78258312
+listen	states listen	8	0.04868687	1.52755355
+listen	stories	16	0.10771465	0.71902984
+listen	thing	6	0.03851010	2.10896397
+listen	thumbnail	11	0.08017677	1.52500566
+listen	thumbnail image	7	0.05239899	2.19513034
+listen	treasure	5	0.03444444	2.52901315
+listen	united	14	0.09382576	1.82513237
+listen	united states	14	0.09382576	2.00553529
+listen	united states listen	8	0.04868687	1.66770438
+listen	unjustly	8	0.05698529	3.20390256
+listen	web	9	0.06944444	1.01282606
+listen	web site	7	0.05208333	1.63973526
+listen	why	7	0.04833333	2.06311958
+listen	wives	14	0.09001857	2.06072651
+listen	word	5	0.03156566	3.69518359
+listen	world	5	0.03476010	0.51794115
+listen	www	12	0.08192216	2.03730095
+listen	year	5	0.03476010	0.30743132
+listen	yfrog	6	0.04166667	2.56887753
+listen listen	part	8	0.05698529	3.46896601
+little	more	6	0.04166667	3.07666428
+little bit	more	6	0.04166667	3.88611192
+load	more	20	0.17083333	3.04055774
+load	more quickly	10	0.10416667	4.24170179
+load	pages	10	0.10416667	3.49544479
+load	quickly	10	0.10416667	3.90522956
+load	run	10	0.10416667	3.36623306
+load	run faster	10	0.10416667	3.45324443
+load more	pages	10	0.10416667	3.91940448
+load more	quickly	10	0.10416667	4.32918925
+load more	run	10	0.10416667	3.79019275
+load more	run faster	10	0.10416667	3.87720412
+load more quickly	pages	10	0.10416667	4.14254803
+load more quickly	run	10	0.10416667	4.01333630
+load more quickly	run faster	10	0.10416667	4.10034767
+location	shown	12	0.08333333	8.10768086
+log	out	12	0.08333333	6.42209665
+long	new	5	0.03190547	4.83333893
+looking	sample	9	0.03409091	4.73881886
+looking	sample click	9	0.03409091	4.85836401
+looking	sound	9	0.03409091	4.61988267
+looking	sound sample	9	0.03409091	5.01251469
+looking	sound sample click	9	0.03409091	5.01251469
+lot	there	6	0.05270092	8.56589653
+loves	reissues	6	0.06250000	6.38045991
+low	price	11	0.04166667	6.31592139
+low	price high	11	0.04166667	6.72138650
+low	sort	11	0.04166667	4.89244803
+lyrics	melody	5	0.02585639	5.18955649
+lyrics	notes	7	0.02997365	4.52061001
+lyrics	part	5	0.02239789	2.52724511
+lyrics	piano	6	0.02272727	2.99780402
+lyrics indicate	notes	6	0.02272727	5.00808827
+lyrics indicate	piano	6	0.02272727	3.76203528
+made	puerto	6	0.02941176	5.45424775
+made	puerto rico	6	0.02941176	5.74582847
+made	rico	6	0.02941176	5.45424775
+main	piano	6	0.02272727	2.06765253
+main	piano solo	6	0.02272727	3.75176793
+main	piano solo arrangement	5	0.01893939	5.33303497
+main	skip	12	0.08000000	5.24679549
+main	solo	6	0.02272727	3.39669427
+main	solo arrangement	5	0.01893939	4.82220934
+main	theme	9	0.03754941	4.45258859
+main content	skip	12	0.08000000	6.78132953
+major	minor	11	0.21681973	4.62662071
+major	pianists	5	0.01893939	2.71495023
+major	piano	9	0.04792490	2.08438911
+major	piano arrangement	6	0.02272727	3.74456965
+major	sonata	6	0.04347826	5.88463581
+make	sure	5	0.03131203	8.61349054
+makes	piece	5	0.01893939	5.00077496
+makes	recital	5	0.01893939	6.92205719
+many	more	6	0.05182971	4.26780012
+many	piano	5	0.01893939	3.54246913
+married	other	7	0.05180556	5.12243979
+married	same sex	5	0.03791667	4.92647055
+married	sex	5	0.03791667	4.56903114
+married	single	5	0.03444444	3.62115755
+married	wives	9	0.05878788	4.68776108
+match	single	5	0.03791667	5.17089371
+melody	notes	6	0.02618577	3.76479515
+melody	piano	5	0.01893939	2.19477009
+melody	same	5	0.03388747	4.24172642
+melody	simple	7	0.03343215	4.67613523
+member	sign	8	0.05333333	5.05935614
+members	only	6	0.04057971	4.27970204
+members	post	5	0.03333333	6.16693152
+members only	post	5	0.03333333	7.44499289
+memes	most	14	0.09333333	2.82002233
+memes	most important	14	0.09333333	3.19066575
+memes	most important stories	12	0.08000000	3.17868955
+memes	stories	14	0.09333333	2.54413421
+memes every	most	12	0.08000000	2.95355372
+memes every	most important	12	0.08000000	3.32419714
+memes every	most important stories	12	0.08000000	3.46637163
+memes every	stories	12	0.08000000	2.67766560
+memes every friday	most	12	0.08000000	3.07133676
+memes every friday	most important	12	0.08000000	3.44198017
+memes every friday	most important stories	12	0.08000000	3.58415466
+memes every friday	stories	12	0.08000000	2.79544863
+memorable	most	7	0.05331851	5.15077830
+menu	toggle	13	0.04924242	5.86856534
+menu close	toggle	13	0.04924242	6.70481337
+mere	usd	10	0.10416667	5.17648711
+mere	year	10	0.10416667	4.49569472
+merlot	music	6	0.02941176	1.78712765
+merlot	peer	6	0.02941176	4.63827523
+merlot	peer reviewed	6	0.02941176	5.19789102
+merlot	peer reviewed web	6	0.02941176	5.89103820
+merlot	reviewed	6	0.02941176	4.97474746
+merlot	reviewed web	6	0.02941176	5.48557309
+merlot	reviewed web site	6	0.02941176	5.89103820
+merlot	site	6	0.02941176	2.32747183
+merlot	web	6	0.02941176	3.04269553
+merlot	web site	6	0.02941176	3.95728680
+merlot classic	music	6	0.02941176	3.65892982
+merlot classic award	music	6	0.02941176	4.35207700
+message	part	13	0.08799540	3.38928101
+message	part part	6	0.03646762	3.36660938
+meter	simple	6	0.19219368	6.77373886
+minor	piano	6	0.02272727	1.34713183
+minor	piece	6	0.02618577	2.72752203
+minor	written	7	0.02651515	3.41907045
+mobile	switch	12	0.08333333	6.31592139
+mobile	view	12	0.08333333	4.99686279
+mobile view	switch	12	0.08333333	7.00906857
+money	wealth	5	0.03819444	7.41453368
+monger	timothy	7	0.07291667	8.24121225
+more	music	8	0.03664032	0.00195579
+more	news	8	0.05333333	0.15596722
+more	one	9	0.06031126	2.42797053
+more	out	6	0.02906456	1.84034578
+more	pages	10	0.10416667	2.22356418
+more	piano	6	0.02272727	0.03294282
+more	piano sheet	6	0.02272727	1.87120890
+more	piano sheet music	6	0.02272727	1.94020177
+more	picks	11	0.11458333	2.86628051
+more	policy	12	0.05882353	1.86213905
+more	privacy	12	0.05882353	1.89005199
+more	privacy policy	12	0.05882353	2.01123754
+more	quickly	10	0.10416667	2.63334895
+more	read	14	0.07215686	1.86309522
+more	rock	6	0.05615942	1.59456850
+more	run	10	0.10416667	2.09435245
+more	run faster	10	0.10416667	2.18136383
+more	sheet	6	0.02272727	1.54270483
+more	sheet music	6	0.02272727	1.59189508
+more	staff	12	0.11837121	2.48986723
+more	staff picks	11	0.11458333	3.79910054
+more	use	14	0.07331628	1.84322430
+more information	policy	12	0.05882353	3.65942596
+more information	privacy	12	0.05882353	3.68733890
+more information	privacy policy	12	0.05882353	3.80852446
+more information	read	12	0.05882353	3.45608167
+more information	use	12	0.05882353	3.42027042
+more information close	policy	12	0.05882353	3.79295735
+more information close	privacy	12	0.05882353	3.82087029
+more information close	privacy policy	12	0.05882353	3.94205585
+more information close	read	12	0.05882353	3.58961306
+more information close	use	12	0.05882353	3.55380181
+more quickly	pages	10	0.10416667	3.91940448
+more quickly	run	10	0.10416667	3.79019275
+more quickly	run faster	10	0.10416667	3.87720412
+more staff	picks	11	0.11458333	6.07624854
+most	music	7	0.03918972	0.64074037
+most	one	11	0.05117424	2.83520715
+most	popular	11	0.07132576	5.15077830
+most	stories	14	0.09333333	2.03131630
+most important	stories	14	0.09333333	2.40195972
+music	music theory	10	0.05862978	1.99152234
+music	musicandtheory	8	0.03030303	2.58137094
+music	musicandtheory com	8	0.03030303	2.82060063
+music	new	17	0.12344697	1.47069812
+music	open	23	0.16666667	3.05675442
+music	open music	6	0.04347826	2.35964684
+music	open music theory	6	0.04347826	3.09931403
+music	original	7	0.02651515	3.20694470
+music	out	6	0.02848485	1.59301648
+music	pages	5	0.01893939	0.29163399
+music	perfect	7	0.02651515	1.73624652
+music	piano	18	0.06818182	0.90437301
+music	piano sheet	18	0.06818182	2.74263909
+music	piano sheet music	12	0.04545455	2.40616685
+music	pieces	5	0.03882576	3.61130177
+music	pop	10	0.08514493	2.26592687
+music	pop rock	6	0.04347826	2.51949554
+music	reference	6	0.02941176	3.25346471
+music	resources	5	0.01893939	4.35207700
+music	reviews	5	0.05208333	0.67831119
+music	rock	7	0.05389493	1.32622833
+music	series	5	0.02239789	4.35207700
+music	sheet	19	0.07196970	2.46820225
+music	sheet music	13	0.04924242	2.13790287
+music	song	6	0.03194335	3.01730390
+music	story	6	0.02272727	1.79631502
+music	students	6	0.02272727	2.06629903
+music	tagged	11	0.07638889	4.35207700
+music	takes	7	0.02997365	4.35207700
+music	teor	6	0.02941176	1.82634836
+music	teoria	6	0.02941176	1.17402317
+music	theory	44	0.25401070	2.70190131
+music	theory ear	6	0.02941176	2.96578264
+music	theory ear training	6	0.02941176	3.65892982
+music	theory reference	6	0.02941176	4.35207700
+music	theory tutorials	6	0.02941176	4.35207700
+music	theory web	6	0.02941176	2.96578264
+music	through	5	0.02239789	3.73927895
+music	today	7	0.03319964	3.33257572
+music	traditional	5	0.02556818	4.35207700
+music	training	6	0.02941176	2.40616685
+music	training exercises	6	0.02941176	2.56031753
+music	tutorials	6	0.02941176	3.25346471
+music	variety	5	0.02239789	4.35207700
+music	web	6	0.02941176	0.81058715
+music history	today	6	0.02941176	8.00848906
+music theory	open	23	0.16666667	4.80340955
+music theory	pop rock	5	0.03623188	4.08382911
+music theory	reference	6	0.02941176	5.00011985
+music theory	rock	5	0.03623188	2.67578660
+music theory	teor	6	0.02941176	3.57300349
+music theory	teoria	6	0.02941176	2.92067830
+music theory	training	6	0.02941176	4.15282199
+music theory	training exercises	6	0.02941176	4.30697267
+music theory	tutorials	6	0.02941176	5.00011985
+music theory	web	6	0.02941176	2.55724228
+music theory ear	training	6	0.02941176	6.10461230
+music theory ear	training exercises	6	0.02941176	6.25876298
+music theory web	teor	6	0.02941176	5.93025891
+music theory web	teoria	6	0.02941176	5.27793372
+musical	perfect	5	0.01893939	6.63698269
+musicandtheory	piano	7	0.02651515	2.95641011
+musicandtheory	piano sheet	5	0.01893939	4.45820395
+musicandtheory	piano sheet music	5	0.01893939	4.52719683
+musicandtheory	sheet	6	0.02272727	4.31202144
+musicandtheory	sheet music	6	0.02272727	4.36121169
+musicandtheory com	piano	7	0.02651515	3.19563980
+musicandtheory com	piano sheet	5	0.01893939	4.69743364
+musicandtheory com	piano sheet music	5	0.01893939	4.76642651
+musicandtheory com	sheet	6	0.02272727	4.55125113
+musicandtheory com	sheet music	6	0.02272727	4.60044138
+navigation	teor	13	0.06372549	5.93025891
+navigation	toggle	13	0.06372549	6.01166618
+navigation teor	toggle	13	0.06372549	6.70481337
+nearly	only	10	0.10416667	3.41514297
+nearly	run	10	0.10416667	3.45372051
+nearly	run faster	10	0.10416667	3.54073189
+nearly	site	10	0.10416667	2.94651104
+nearly completely	only	10	0.10416667	3.56929365
+nearly completely	run	10	0.10416667	3.60787119
+nearly completely	run faster	10	0.10416667	3.69488257
+nearly completely	site	10	0.10416667	3.10066172
+new	news	6	0.04513889	0.24322968
+new	page	5	0.02952317	0.46950285
+new	pieces	6	0.04261364	4.18565413
+new	releases	13	0.13541667	2.96747149
+new	reviews	10	0.10416667	1.85272030
+new	set	5	0.04833333	4.83333893
+new	shares	6	0.05125000	4.83333893
+new	show	5	0.03333333	2.91641632
+new	single	5	0.04083333	1.87634907
+new	themes	5	0.04891304	4.83333893
+new	time	6	0.02876263	1.60060154
+new	wave	6	0.06250000	4.83333893
+new	web	5	0.03472222	1.45783422
+new	world	7	0.05180556	2.05512368
+new	york	8	0.07208333	4.83333893
+new classical	reviews	7	0.07291667	4.90391867
+news	news listen	7	0.04517677	3.56397851
+news	news news	6	0.04111111	2.69978308
+news	news page	19	0.12997772	1.54926967
+news	news page jan25	8	0.05990196	2.96822451
+news	news page listen	5	0.03819444	4.13067608
+news	news page thumbnail	7	0.04892677	2.89745771
+news	news report	19	0.12997772	1.15838267
+news	news stories	14	0.09382576	1.95939866
+news	news stories about	5	0.03416667	4.13067608
+news	org	8	0.06250000	2.44821304
+news	over	5	0.03791667	2.14526349
+news	page	19	0.12997772	1.24902756
+news	page jan25	8	0.05990196	2.96822451
+news	page listen	5	0.03819444	4.13067608
+news	page thumbnail	8	0.05271465	2.94605092
+news	part	9	0.05938131	0.08881363
+news	past	13	0.08688131	2.52797495
+news	past listen	5	0.03472222	2.74438172
+news	phone	7	0.04861111	2.24144658
+news	plz	8	0.05531566	1.11962014
+news	radio	16	0.10914439	2.45393599
+news	radio listen	14	0.09178327	2.24268019
+news	really	13	0.09063131	2.28770056
+news	really exciting	9	0.06628788	2.58615772
+news	report	19	0.12997772	1.10797785
+news	response	6	0.03823232	2.74438172
+news	see	8	0.05355095	1.88307302
+news	site	8	0.05902778	0.57057593
+news	situation	5	0.03444444	2.74639989
+news	states	14	0.09382576	2.29497206
+news	states listen	9	0.05563131	2.09638291
+news	still	5	0.03819444	4.13067608
+news	stories	16	0.10771465	1.15452234
+news	stories about	6	0.04111111	4.13067608
+news	thumbnail	15	0.10479798	2.22829886
+news	thumbnail image	9	0.06313131	2.81695241
+news	united	14	0.09382576	2.26062487
+news	united states	14	0.09382576	2.44102778
+news	united states listen	9	0.05563131	2.23653374
+news	unjustly	5	0.03615196	3.18433301
+news	web	11	0.08333333	1.63064011
+news	web site	8	0.05902778	2.20039090
+news	world	8	0.05531566	1.41801942
+news	www	13	0.08886661	2.55416033
+news	year	5	0.03476010	0.74292381
+news news	report	5	0.03444444	3.03264451
+news news	stories	5	0.03444444	3.26706647
+news page	news report	17	0.11608883	1.99645926
+news page	org	5	0.03156566	2.71620015
+news page	over	5	0.03791667	3.09634745
+news page	page	14	0.09757576	1.91337755
+news page	part	5	0.03476010	0.50438821
+news page	radio	11	0.07094994	2.97432287
+news page	radio listen	11	0.07094994	2.93630864
+news page	really	8	0.05587121	2.75503400
+news page	really exciting	8	0.05587121	3.36628387
+news page	report	17	0.11608883	1.94605444
+news page	states	7	0.04202020	2.44276710
+news page	states listen	7	0.04202020	2.76687114
+news page	thumbnail	7	0.04892677	2.41767296
+news page	united states	8	0.04896465	2.74177085
+news page	united states listen	7	0.04202020	2.90702198
+news page	web	5	0.03819444	1.80156550
+news page	www	6	0.04166667	2.74780929
+news page jan25	news report	5	0.03587418	3.01573013
+news page jan25	report	5	0.03587418	2.96532531
+news page thumbnail	news report	6	0.03851010	3.21825060
+news page thumbnail	report	6	0.03851010	3.16784577
+news report	news stories	11	0.07327020	2.27231020
+news report	page	17	0.11608883	1.69621715
+news report	page jan25	5	0.03587418	3.01573013
+news report	page thumbnail	7	0.04229798	3.28609386
+news report	past	6	0.04198232	2.36087759
+news report	radio	14	0.09178327	2.84089138
+news report	radio listen	14	0.09178327	2.80287715
+news report	really	13	0.09063131	2.84789752
+news report	really exciting	9	0.06628788	3.14635467
+news report	report	17	0.11813131	1.57260860
+news report	response	5	0.03128788	3.10412813
+news report	states	12	0.08021465	2.69843572
+news report	states listen	8	0.04896465	2.52893218
+news report	stories	11	0.07327020	1.32938773
+news report	thumbnail	12	0.08396465	2.56685715
+news report	thumbnail image	8	0.05618687	3.26061556
+news report	united	12	0.08021465	2.66408853
+news report	united states	12	0.08021465	2.84449144
+news report	united states listen	8	0.04896465	2.66908301
+news report	web	7	0.05555556	1.78537195
+news report	web site	5	0.03472222	2.22995960
+news report	world	6	0.03823232	1.60884171
+news stories	past	13	0.08688131	4.21511152
+news stories	past listen	5	0.03472222	4.43151829
+news stories	report	7	0.04861111	1.81160351
+news stories	situation	5	0.03444444	4.43353645
+news stories	states	9	0.05563131	3.45941544
+news stories	states listen	7	0.04174242	3.49629123
+news stories	stories	8	0.05184343	2.11040163
+news stories	united	9	0.05563131	3.42506824
+news stories	united states	9	0.05563131	3.60547115
+news stories	united states listen	7	0.04174242	3.63644206
+newsletter	signing	8	0.05333333	7.16767360
+newsletter	thank	8	0.05333333	7.16767360
+noderivatives	noncommercial	7	0.03431373	4.20749231
+note	one	7	0.03343215	3.57655399
+note	part	7	0.04805556	2.06435924
+note	plz	6	0.04166667	3.02343304
+notes	only	5	0.02239789	2.04619103
+notes	part	5	0.01893939	0.92210261
+notes	piano	5	0.01893939	1.37806272
+notes	simple	5	0.02697047	3.64465256
+notes	staff	6	0.18181818	4.44649032
+now	out	5	0.03333333	3.21563084
+now	paypal	7	0.07291667	3.62028121
+now	playing	12	0.08333333	5.81750579
+now	subscribe	10	0.07097222	5.81750579
+now	support	7	0.07291667	3.43268260
+now	support allmusic	7	0.07291667	3.57376119
+now accepting	paypal	7	0.07291667	4.37897991
+now accepting	support	7	0.07291667	4.19138130
+now accepting	support allmusic	7	0.07291667	4.33245990
+now accepting paypal	support	7	0.07291667	4.47009470
+now accepting paypal	support allmusic	7	0.07291667	4.61117330
+number	ones	14	0.09333333	7.99435217
+one	only	8	0.05047760	3.03177536
+one	select	7	0.07291667	5.86135350
+one	single	5	0.03507576	3.17074364
+one	two	8	0.06085310	5.10763844
+only	person	9	0.03409091	2.96315784
+only	post	7	0.04666667	4.11854665
+only	single	10	0.03787879	2.32895578
+only	single user	10	0.03787879	3.58610076
+only	single user license	10	0.03787879	4.02605205
+only	site	10	0.10416667	2.36893700
+only	two	5	0.03676955	3.68517689
+only	used	9	0.03409091	2.35065437
+only	user	10	0.03787879	3.37546448
+only	user license	10	0.03787879	3.75161520
+only	user license only	9	0.03409091	3.56929365
+only	whom	9	0.03409091	3.16382854
+open	pop	5	0.03623188	3.17864564
+open	pop rock	5	0.03623188	4.10430808
+open	rock	5	0.03623188	2.69626557
+open	theory	23	0.16666667	4.04765484
+open music	pop	5	0.03623188	3.82527280
+open music	pop rock	5	0.03623188	4.75093524
+open music	rock	5	0.03623188	3.34289273
+open music	theory	23	0.16666667	4.69428201
+open music theory	pop	5	0.03623188	4.56494000
+open music theory	pop rock	5	0.03623188	5.49060244
+open music theory	rock	5	0.03623188	4.08255993
+options	select	5	0.01893939	7.82284374
+optionsloading	select	5	0.01893939	7.82284374
+order	pre	10	0.06944444	8.29000242
+org	page	7	0.04577020	2.78752159
+org	site	5	0.03503788	2.63122131
+org	web site	5	0.03503788	4.26103628
+org	www	10	0.06660354	4.84800534
+original	piano	5	0.01893939	3.37904302
+original	piano solo	5	0.01893939	5.06315842
+other	own	5	0.02556818	4.60169142
+other	piano	5	0.02239789	2.39625838
+out	see	5	0.03419082	3.72581726
+out	time	5	0.02902668	3.19849781
+out	world	6	0.03507576	3.25389422
+over	page	5	0.03791667	2.79610534
+own	share	5	0.02209596	4.74457594
+own	start	13	0.08712121	6.93369877
+own	students	5	0.01893939	4.46559924
+own	time	6	0.02904040	3.71057263
+page	page part	10	0.07263889	3.17937231
+page	page part part	6	0.04513889	3.39522357
+page	part	18	0.11904040	1.43513886
+page	part despite	6	0.04166667	2.28112574
+page	part part	11	0.07642677	1.85019707
+page	part part part	6	0.04198232	1.81401587
+page	phone	6	0.04513889	2.81818045
+page	plz	9	0.06601010	1.94721377
+page	radio listen	11	0.07094994	2.63606652
+page	really	8	0.05587121	2.45479189
+page	really exciting	8	0.05587121	3.06604176
+page	report	17	0.11608883	1.64581233
+page	site	5	0.03156566	0.59547934
+page	states listen	7	0.04202020	2.46662903
+page	story	6	0.04486111	2.90576160
+page	thumbnail	8	0.05271465	2.19199955
+page	united states listen	7	0.04202020	2.60677986
+page	web	5	0.03503788	1.41506305
+page	web site	5	0.03156566	2.22529431
+page	www	7	0.04545455	2.53457855
+page jan25	report	5	0.03587418	2.96532531
+page part	page part part	6	0.04513889	5.25658908
+page part	part	11	0.07958333	2.89384610
+page part	part despite	6	0.04166667	4.14249125
+page part	part part	9	0.06597222	3.56446336
+page part part	part	6	0.04513889	3.01839310
+page part part	part part	6	0.04513889	3.87658127
+page thumbnail	report	7	0.04229798	3.23568904
+pages	quickly	10	0.10416667	3.58293224
+pages	run	10	0.10416667	3.04393574
+pages	run faster	10	0.10416667	3.13094712
+pages	sheet	5	0.01893939	2.30996657
+pages	sheet music	5	0.01893939	2.35915681
+part	part bar	7	0.05208333	3.16457561
+part	part despite	15	0.09757576	2.75522290
+part	part despite despite	7	0.04517677	3.10048747
+part	part having	5	0.03819444	3.30607517
+part	part part	19	0.12821301	1.99072664
+part	part part bar	6	0.04513889	4.40468746
+part	part part despite	12	0.07674242	2.91285984
+part	part part part	19	0.12821301	2.55362979
+part	piano	6	0.02272727	0.00000000
+part	pix	8	0.05351307	3.60374761
+part	pixbu	7	0.04545455	3.44459252
+part	plg	11	0.07642677	3.30590998
+part	plg part	7	0.04864899	4.40468746
+part	plo	6	0.03851010	3.71564706
+part	pls	6	0.03331105	3.82161895
+part	plz	18	0.12507576	2.20949514
+part	plz bar	5	0.03444444	3.71154028
+part	plz part	11	0.07642677	2.73358563
+part	plz part part	5	0.03472222	3.71154028
+part	plz plz	11	0.07989899	3.18338776
+part	plz plz part	7	0.04892677	3.43195542
+part	plz plz plz	5	0.03791667	3.50539012
+part	problems	5	0.03503788	3.45431741
+part	read	7	0.02967172	0.79987549
+part	report	5	0.03156566	0.00000000
+part	special	5	0.03156566	3.71154028
+part	special coverage	5	0.03156566	4.40468746
+part	staff	6	0.02272727	0.66503568
+part	story	10	0.06948232	2.96643221
+part	tender	7	0.04864899	4.40468746
+part	thumbnail	5	0.03503788	1.40670546
+part	treasure	6	0.04166667	3.42887075
+part	treble	6	0.02272727	0.65482238
+part	treble staff	6	0.02272727	2.32524592
+part	wives	10	0.07583333	2.59875237
+part	yfrog	6	0.04138889	3.27169241
+part bar	part part	6	0.04513889	3.87966294
+part despite	part part	14	0.09063131	3.53958177
+part despite	part part despite	6	0.04138889	4.19116602
+part despite	part part part	10	0.06601010	3.78549292
+part despite despite	part part	7	0.04517677	3.95867565
+part despite despite	part part part	5	0.03472222	4.25837572
+part having	part part	5	0.03819444	4.16426335
+part having	part part part	5	0.03819444	4.72716649
+part part	part part despite	12	0.07674242	3.77104802
+part part	part part part	18	0.12331105	3.37283497
+part part	plg	6	0.03823232	3.47144647
+part part	plz	11	0.07611111	2.57095796
+part part	plz part	8	0.05527778	3.26781179
+part part	plz part part	5	0.03472222	4.56972845
+part part	story	7	0.04517677	3.39413097
+part part despite	part part part	7	0.04517677	3.80407946
+part part part	plz	9	0.06250000	2.93683341
+password	reset	8	0.05333333	5.25876261
+password	sign	8	0.05333333	4.62214233
+past	report	6	0.04198232	2.31047277
+past	stories	13	0.08688131	3.27218905
+past listen	stories	5	0.03472222	3.48859581
+paul	simpson	6	0.06250000	8.39536293
+paypal	support	7	0.07291667	3.65916448
+paypal	support allmusic	7	0.07291667	3.80024308
+peer	reviewed	6	0.02941176	5.59378667
+peer	reviewed web	6	0.02941176	6.10461230
+peer	reviewed web site	6	0.02941176	6.51007741
+peer	site	6	0.02941176	2.94651104
+peer	web	6	0.02941176	3.66173473
+peer	web site	6	0.02941176	4.57632601
+peer reviewed	site	6	0.02941176	3.50612683
+peer reviewed	web	6	0.02941176	4.22135052
+peer reviewed	web site	6	0.02941176	5.13594180
+peer reviewed web	site	6	0.02941176	4.19927401
+perfect	performance	7	0.02651515	4.45575845
+perfect	performance piece	6	0.02272727	4.55754114
+perfect	pianists	6	0.02272727	3.64961866
+perfect	piano	8	0.03030303	2.37834848
+perfect	piano arrangement	6	0.02272727	4.49691652
+perfect	piece	8	0.03030303	3.61708816
+performance	pianists	6	0.02272727	4.08422490
+performance	piano	6	0.02272727	2.52527265
+performance	piece	9	0.03409091	4.16947744
+performance piece	pianists	5	0.01893939	4.15783672
+performance piece	piano	5	0.01893939	2.59888447
+performed	piano	6	0.02272727	3.15589947
+performed	piano solo	6	0.02272727	4.84001487
+performed	solo	6	0.02272727	4.48494121
+performed	vocal	5	0.01893939	5.00758857
+performed	vocal accompaniment	5	0.01893939	5.04897379
+person	prohibited	9	0.03409091	4.99416555
+person	purchased	9	0.03409091	4.81184399
+person	purchased reproduction	9	0.03409091	5.21730910
+person	purchased reproduction prohibited	9	0.03409091	5.50499117
+person	reproduction	9	0.03409091	5.21730910
+person	reproduction prohibited	9	0.03409091	5.50499117
+person	used	9	0.03409091	3.59320471
+person	user license only	9	0.03409091	4.81184399
+person	whom	9	0.03409091	4.40637889
+phrases	two	5	0.03388747	7.24998322
+pianists	piano arrangement	6	0.02272727	4.27953366
+pianists	piece	8	0.03030303	3.39970530
+pianists	play	5	0.01893939	5.32098753
+piano	piece	9	0.03409091	1.95853608
+piano	read	6	0.02272727	0.98920693
+piano	recital	7	0.02651515	3.62850388
+piano	recital piece	5	0.01893939	4.16750039
+piano	sheet	18	0.06818182	2.92270559
+piano	sheet music	18	0.06818182	2.97189583
+piano	simple	5	0.01893939	2.04510102
+piano	simplified	5	0.01893939	4.86064757
+piano	solo	16	0.06060606	2.62420228
+piano	solo arrangement	7	0.02651515	3.40536033
+piano	staff	6	0.02272727	1.12099579
+piano	students	9	0.03409091	2.98033470
+piano	theme	8	0.03376153	2.59293169
+piano	theory	13	0.04924242	1.56985103
+piano	treble	7	0.02651515	1.26493317
+piano	treble staff	6	0.02272727	2.78120602
+piano	used	6	0.02272727	1.44478371
+piano	vocal	7	0.02651515	2.50249262
+piano	vocal accompaniment	6	0.02272727	2.38972716
+piano	vocalist	6	0.02272727	2.55806247
+piano	world	5	0.01893939	1.07617900
+piano	written	8	0.03141711	2.55590630
+piano part	read	6	0.02272727	3.92608530
+piano part	staff	6	0.02272727	4.05787415
+piano part	treble	6	0.02272727	4.04766086
+piano part	treble staff	6	0.02272727	5.71808439
+piano part	vocalist	6	0.02272727	5.49494084
+piano recital	piece	6	0.02272727	5.49325145
+piano sheet	theory	11	0.04166667	3.24106303
+piano sheet music	theory	11	0.04166667	3.31005590
+piano solo	theme	7	0.02651515	4.03544148
+piano solo	used	6	0.02272727	3.12889910
+piano solo	vocal	6	0.02272727	4.03245734
+piano solo	vocal accompaniment	6	0.02272727	4.07384256
+piano solo arrangement	theme	6	0.02272727	5.64487939
+picks	staff	13	0.13541667	4.12138756
+piece	recital	6	0.02272727	4.71309289
+piece	students	6	0.02272727	3.81360927
+piece	time	5	0.01893939	2.44881710
+piece	world	5	0.01893939	2.31491869
+playlist	ultimate	8	0.05333333	8.55396796
+please	send	8	0.05333333	3.96475780
+please enter	send	8	0.05333333	4.09828919
+plg	plz	6	0.04138889	3.79431954
+plz	plz listen	6	0.04166667	4.90028175
+plz	plz part	11	0.07989899	3.87974594
+plz	plz plz	10	0.06948232	4.14542702
+plz	plz plz part	7	0.04892677	4.53368551
+plz	plz plz plz	8	0.05527778	4.98410042
+plz part	plz plz	8	0.05559343	4.93909686
+plz part	plz plz part	5	0.03156566	5.11210769
+policy	privacy	18	0.09882353	3.56845418
+policy	read	12	0.05882353	2.81840315
+policy	terms	6	0.04000000	3.42798360
+policy	use	18	0.09882353	3.30138570
+poll	readers	9	0.09375000	6.02997694
+pop	power	5	0.05208333	6.00002452
+pop	rock	19	0.17889493	4.17393812
+pop	rock music	5	0.03623188	6.00002452
+pop	songs	5	0.03594368	1.98683370
+pop	week	8	0.05333333	3.73566064
+popularity	sort	11	0.04166667	6.27874239
+post	punk	5	0.04833333	7.44499289
+price	sort	11	0.04166667	5.18013010
+price high	sort	11	0.04166667	5.58559521
+price low	sort	11	0.04166667	5.58559521
+print	written	5	0.01893939	6.08528832
+privacy	read	12	0.05882353	2.84631610
+privacy	terms	6	0.04000000	3.45589655
+privacy	use	18	0.09882353	3.32929864
+privacy policy	read	12	0.05882353	2.96750165
+privacy policy	terms	6	0.04000000	3.57708210
+privacy policy	use	18	0.09882353	3.45048420
+problem	rid	8	0.05875000	4.50133826
+problem	same	6	0.04486111	3.88532970
+problem	same sex	5	0.03791667	4.46465730
+problem	sex	5	0.03791667	4.10721789
+problem	similar	7	0.04517677	5.75661347
+problem	why	5	0.03819444	4.41898979
+product	succumb	12	0.08000000	6.35674339
+profile	share	12	0.08333333	6.55286471
+prohibited	purchased	9	0.03409091	5.60030135
+prohibited	purchased reproduction	9	0.03409091	6.00576646
+prohibited	reproduction	9	0.03409091	6.00576646
+prohibited	whom	9	0.03409091	5.19483625
+puerto	rico	7	0.03982843	6.09657085
+purchased	reproduction	9	0.03409091	5.82344491
+purchased	reproduction prohibited	9	0.03409091	6.11112698
+purchased	used	9	0.03409091	4.19934052
+purchased	whom	9	0.03409091	5.01251469
+purchased reproduction	used	9	0.03409091	4.60480562
+purchased reproduction	whom	9	0.03409091	5.41797980
+purchased reproduction prohibited	used	9	0.03409091	4.89248770
+purchased reproduction prohibited	whom	9	0.03409091	5.70566187
+question	question listen	8	0.05902778	5.50182592
+question	question why	5	0.03472222	5.50182592
+question	rid	5	0.03819444	3.97922510
+question	why	7	0.04861111	4.56863977
+quickly	run	10	0.10416667	3.45372051
+quickly	run faster	10	0.10416667	3.54073189
+radio	report	14	0.09178327	2.79048656
+radio listen	report	14	0.09178327	2.75247233
+range	through	5	0.01893939	8.80876459
+rating	sort	11	0.04166667	4.66930448
+read	site	14	0.06955585	2.13954498
+read	staff	6	0.02272727	1.79587143
+read	treble	6	0.02272727	1.78565813
+read	treble staff	6	0.02272727	3.45608167
+read	use	12	0.05882353	2.57924762
+read	used	7	0.02967172	2.38628802
+read	vocal	6	0.02272727	3.02321759
+read	vocal accompaniment	6	0.02272727	3.06460280
+read	vocalist	6	0.02272727	3.23293812
+readers	vote	5	0.05208333	6.35848101
+reading	skills	5	0.02228164	8.75893710
+reading	treble	5	0.02116756	4.93797610
+real	stories	5	0.03444444	3.70871974
+really	report	13	0.09063131	2.79749270
+really	see	5	0.03472222	3.49989747
+really exciting	report	9	0.06628788	3.09594985
+record	reviews	14	0.14583333	2.33896932
+record	reviews streaming	14	0.14583333	2.78589114
+record	reviews streaming songs	14	0.14583333	3.19135625
+record	songs	14	0.14583333	2.37043615
+record	songs genres	14	0.14583333	2.68053062
+record	songs genres bands	14	0.14583333	2.78589114
+record	streaming	14	0.14583333	2.49820906
+record	streaming songs	14	0.14583333	2.78589114
+record	streaming songs genres	14	0.14583333	3.03720557
+record reviews	songs	14	0.14583333	2.63280042
+record reviews	songs genres	14	0.14583333	2.94289489
+record reviews	songs genres bands	14	0.14583333	3.04825540
+record reviews	streaming	14	0.14583333	2.76057333
+record reviews	streaming songs	14	0.14583333	3.04825540
+record reviews	streaming songs genres	14	0.14583333	3.29956983
+record reviews streaming	songs	14	0.14583333	2.98947536
+record reviews streaming	songs genres	14	0.14583333	3.29956983
+record reviews streaming	songs genres bands	14	0.14583333	3.40493035
+reference	theory	6	0.02941176	4.24436513
+remove	site	10	0.10416667	3.10066172
+remove	subscriber	10	0.10416667	4.48333993
+report	response	5	0.03128788	3.05372330
+report	states	12	0.08021465	2.64803090
+report	states listen	8	0.04896465	2.47852735
+report	stories	7	0.04861111	0.86868103
+report	thumbnail	13	0.09090909	2.59591650
+report	thumbnail image	9	0.06313131	3.32674455
+report	united	12	0.08021465	2.61368370
+report	united states	12	0.08021465	2.79408662
+report	united states listen	8	0.04896465	2.61867819
+report	web	8	0.06250000	1.85275017
+report	web site	6	0.04166667	2.36187634
+report	world	6	0.03823232	1.55843688
+reproduction	whom	9	0.03409091	5.41797980
+reproduction prohibited	whom	9	0.03409091	5.70566187
+reset	send	8	0.05333333	4.54075345
+rest	show	12	0.08000000	6.41390180
+results	see	13	0.09027778	4.76535046
+results	see all	12	0.08333333	6.49069574
+results	titled	9	0.06250000	5.39208345
+review	year	8	0.08333333	5.59430701
+reviewed	site	6	0.02941176	3.28298328
+reviewed	web	6	0.02941176	3.99820697
+reviewed	web site	6	0.02941176	4.91279825
+reviewed web	site	6	0.02941176	3.79380890
+reviews	songs	14	0.14583333	2.29123911
+reviews	songs genres	14	0.14583333	2.60133358
+reviews	songs genres bands	14	0.14583333	2.70669410
+reviews	streaming	14	0.14583333	2.41901202
+reviews	streaming songs	14	0.14583333	2.70669410
+reviews	streaming songs genres	14	0.14583333	2.95800852
+reviews streaming	songs	14	0.14583333	2.73816093
+reviews streaming	songs genres	14	0.14583333	3.04825540
+reviews streaming	songs genres bands	14	0.14583333	3.15361592
+rock	roll	6	0.04807971	5.51764445
+rock	songs	7	0.05590580	1.94616855
+root	square	5	0.03819444	8.88783942
+same	sex	14	0.10073232	5.12361139
+same	share	5	0.03821860	4.68460739
+same	way	5	0.02843325	6.32580271
+sample	sound	9	0.03409091	4.75165195
+sample click	sheetmusicplus	9	0.03409091	5.10967844
+sample click	sound	9	0.03409091	4.87119710
+search	teoria	6	0.02941176	3.20764856
+search	teoria com	6	0.02941176	3.74664506
+search	write	7	0.03431373	6.38570239
+sendra	tim	5	0.05208333	8.57768449
+sessions	stereogum	8	0.05333333	7.41453368
+sheet	theory	12	0.04545455	2.99957034
+sheet music	theory	12	0.04545455	3.04876058
+sheetmusicplus	sound sample click	9	0.03409091	5.26382912
+shuffle	spooky	5	0.01893939	8.80082804
+shut	week	6	0.04000000	4.47044564
+shut	worst	6	0.04000000	5.41305368
+shut	worst comments	6	0.04000000	5.63619723
+sign	stereogum	7	0.04666667	5.14093612
+sign	stereogum digest	7	0.04666667	6.41390180
+signing	thank	8	0.05333333	7.16767360
+simple	used	5	0.02585639	3.48686712
+singer	songwriter	10	0.10099638	7.91544485
+single	single thing	6	0.04166667	5.01674303
+single	thing	8	0.05555556	4.64428422
+single	used	9	0.03409091	2.85364214
+single	user	12	0.04545455	4.06077381
+single	user license	12	0.04545455	4.43692453
+single	user license only	9	0.03409091	4.07228142
+single single	thing	5	0.03472222	6.25199079
+single user	used	9	0.03409091	4.11078712
+single user license	used	9	0.03409091	4.55073840
+site	teoria	12	0.05882353	2.40751454
+site	teoria com	12	0.05882353	2.94651104
+site	teoria com uses	12	0.05882353	3.50612683
+site	use	12	0.05882353	1.93614560
+site	uses	12	0.05882353	2.94651104
+site	uses cookies	12	0.05882353	3.10066172
+site	using	12	0.05882353	2.39730118
+site	view	10	0.06944444	2.29242874
+site	web	16	0.09917187	2.56639095
+situation	stories	5	0.03444444	3.49061398
+solo	theme	7	0.02651515	3.68036781
+solo	used	6	0.02272727	2.77382544
+solo	vocal	7	0.02651515	3.83153436
+solo	vocal accompaniment	6	0.02272727	3.71876889
+solo arrangement	theme	6	0.02272727	5.13405376
+song	two	5	0.02873518	5.80936828
+songs	streaming	14	0.14583333	2.45047886
+songs	week	8	0.05333333	2.67102163
+songs genres	streaming	14	0.14583333	2.76057333
+songs genres bands	streaming	14	0.14583333	2.86593384
+staff	treble	9	0.19318182	4.05751315
+staff	vocal	6	0.02272727	3.15500644
+staff	vocal accompaniment	6	0.02272727	3.19639166
+staff	vocalist	6	0.02272727	3.36472697
+states	stories	9	0.05563131	2.51649296
+states	united	14	0.09382576	4.28333483
+states listen	stories	7	0.04174242	2.55336876
+states listen	united	9	0.05563131	4.08474568
+stephen	thomas	7	0.07291667	5.99746766
+stephen	thomas erlewine	7	0.07291667	7.14259996
+stories	united	9	0.05563131	2.48214577
+stories	united states	9	0.05563131	2.66254868
+stories	united states listen	7	0.04174242	2.69351959
+story	tells	5	0.01893939	6.85120186
+straight	video	6	0.04057971	8.82726130
+students	teachers	6	0.02272727	7.12118587
+students	time	5	0.01893939	3.47061572
+students	want	5	0.01893939	5.95221867
+submit	terms	6	0.04000000	5.14447178
+submit	use	6	0.04000000	4.11341760
+subscriber	year	10	0.10416667	3.98486910
+switch	view	12	0.08333333	4.59139768
+teor	theory	6	0.02941176	2.81724878
+teor	theory web	6	0.02941176	5.23711173
+teor	toggle	13	0.06372549	4.95227461
+teor	toggle navigation	13	0.06372549	6.62340609
+teor	web	6	0.02941176	3.08191624
+teoria	theory	6	0.02941176	2.16492359
+teoria	theory web	6	0.02941176	4.58478654
+teoria	uses	12	0.05882353	4.02517076
+teoria	uses cookies	12	0.05882353	4.17932144
+teoria	using	12	0.05882353	3.47596089
+teoria	web	6	0.02941176	2.42959105
+teoria com	uses	12	0.05882353	4.56416726
+teoria com	uses cookies	12	0.05882353	4.71831794
+teoria com	using	12	0.05882353	4.01495739
+teoria com uses	using	12	0.05882353	4.57457318
+teoria music	theory	6	0.02941176	4.24436513
+teoria music	theory web	6	0.02941176	6.66422808
+teoria music	web	6	0.02941176	4.50903259
+teoria music theory	web	6	0.02941176	5.60764488
+teoriaeng	tweet	7	0.03431373	6.79775948
+teoriaeng	tweet follow	7	0.03431373	7.89637177
+terms	use	18	0.12333333	4.31483933
+theory	training	6	0.02941176	3.39706727
+theory	training exercises	6	0.02941176	3.55121795
+theory	tutorials	6	0.02941176	4.24436513
+theory	web	6	0.02941176	1.80148757
+theory ear	training	6	0.02941176	5.81693022
+theory ear	training exercises	6	0.02941176	5.97108090
+three	types	5	0.18840580	7.29193136
+thumbnail	web	5	0.03819444	2.69592323
+time	world	7	0.03886364	2.87306162
+time	year	8	0.04612374	2.83382050
+treble	vocal	6	0.02272727	3.14479314
+treble	vocal accompaniment	6	0.02272727	3.18617836
+treble	vocalist	6	0.02272727	3.35451368
+treble staff	vocal	6	0.02272727	4.81521668
+treble staff	vocal accompaniment	6	0.02272727	4.85660189
+treble staff	vocalist	6	0.02272727	5.02493721
+usd	year	10	0.10416667	3.98486910
+use	using	13	0.06606991	3.12076338
+used	user	9	0.03409091	3.90015084
+used	user license	9	0.03409091	4.27630156
+used	user license only	9	0.03409091	4.19934052
+used	vocal	6	0.02272727	3.47879436
+used	vocal accompaniment	6	0.02272727	3.52017958
+used	vocalist	6	0.02272727	3.68851489
+used	whom	9	0.03409091	3.79387541
+uses	using	12	0.05882353	4.01495739
+uses cookies	using	12	0.05882353	4.16910807
+vocal	vocal accompaniment	6	0.02272727	4.42373781
+vocal	vocalist	6	0.02272727	4.59207313
+vocal accompaniment	vocalist	6	0.02272727	4.63345834
+war	world	8	0.06194444	5.80481684
+web	wide	6	0.02941176	4.52173925
+web	world	10	0.05718954	2.92830329
+web	world wide	6	0.02941176	5.00150908
+web	www	5	0.03503788	3.10042241
+web	years	5	0.02450980	3.51231881
+web site	www	5	0.03503788	4.01501369
+week	worst	6	0.04000000	4.68016617
+week	worst comments	6	0.04000000	4.90330972
+wide	world	6	0.02941176	4.71891120
+wide	years	6	0.02829768	6.11160974
+wide web	world	6	0.02941176	5.19868104
+wide web	years	5	0.02450980	6.44767286
+world	years	5	0.02450980	3.70949076
+world wide	years	5	0.02450980	6.44767286
+world wide web	years	5	0.02450980	7.23613022
