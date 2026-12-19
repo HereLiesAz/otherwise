@@ -1,0 +1,31 @@
+{
+  "documents": 370,
+  "fields": [
+    {
+      "sector": "science",
+      "field": "physics",
+      "documents": 370,
+      "nodes": 7914,
+      "edges": 14486,
+      "nonempty_vectors": 3366
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "physics",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
