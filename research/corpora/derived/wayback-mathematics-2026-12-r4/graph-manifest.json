@@ -1,0 +1,31 @@
+{
+  "documents": 208,
+  "fields": [
+    {
+      "sector": "science",
+      "field": "mathematics",
+      "documents": 208,
+      "nodes": 3432,
+      "edges": 6656,
+      "nonempty_vectors": 1889
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "mathematics",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
