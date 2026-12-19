@@ -1,0 +1,31 @@
+{
+  "documents": 136,
+  "fields": [
+    {
+      "sector": "creative",
+      "field": "design",
+      "documents": 136,
+      "nodes": 3416,
+      "edges": 6791,
+      "nonempty_vectors": 1453
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "design",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
