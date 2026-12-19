@@ -1,0 +1,3771 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+11am	4pm	7	0.04605263	5.84751434
+11am	friday	7	0.04605263	6.25297945
+11am	monday	7	0.04605263	5.84751434
+11am	monday friday	7	0.04605263	6.54066152
+11am 4pm	friday	7	0.04605263	6.54066152
+11am 4pm	monday	7	0.04605263	6.13519641
+11am 4pm	monday friday	7	0.04605263	6.82834359
+4pm	friday	7	0.04605263	5.84751434
+4pm	friday 11am	7	0.04605263	6.54066152
+4pm	monday	7	0.04605263	5.44204923
+4pm	monday friday	7	0.04605263	6.13519641
+4pm	monday friday 11am	7	0.04605263	7.23380870
+about	after	8	0.02052989	1.78073984
+about	all	11	0.04938406	0.47576803
+about	any	8	0.02781250	1.47317791
+about	anything	9	0.05125000	3.88099834
+about	around	6	0.01531250	1.97451257
+about	because	10	0.04334239	2.87449621
+about	between	8	0.02042572	2.63079804
+about	black	10	0.04085884	2.35845247
+about	blue	5	0.01270833	4.58836003
+about	book	12	0.12532156	1.25725728
+about	books	13	0.03282156	0.14982775
+about	care	5	0.01260417	4.58836003
+about	change	5	0.01302989	4.58836003
+about	come	5	0.03437500	3.98871307
+about	country	5	0.01313406	2.59474430
+about	days	7	0.03381579	2.48329601
+about	death	10	0.03281250	3.74913966
+about	documentary	6	0.02302989	4.58836003
+about	each	5	0.01270833	1.39525516
+about	eight	6	0.02723684	4.58836003
+about	end	5	0.02031250	3.95056294
+about	feel	5	0.01679634	3.63761083
+about	first	8	0.02085145	0.61903489
+about	friends	6	0.01542572	4.58836003
+about	gone	5	0.01302083	4.58836003
+about	great	6	0.01575634	1.22689935
+about	here	8	0.02032156	0.16318102
+about	him	6	0.12460145	4.14565012
+about	history	6	0.01541667	2.15425229
+about	home	19	0.11318888	2.33401420
+about	human	5	0.01302989	0.00000000
+about	ideas	5	0.01313406	4.58836003
+about	into	5	0.01314312	0.00000000
+about	joke	6	0.01520833	4.58836003
+about	just	10	0.02542572	1.41274238
+about	know	8	0.02031250	0.30555776
+about	landscape	7	0.02209978	4.58836003
+about	learn	6	0.03698822	3.22394197
+about	learning	5	0.02473684	4.58836003
+about	life	11	0.03552989	1.62925082
+about	like	10	0.02563406	0.50508309
+about	listen	7	0.03572917	1.76043191
+about	literary	5	0.01250000	0.30419892
+about	little	7	0.01792572	1.64658410
+about	lives	8	0.02041667	3.16335116
+about	love	15	0.05356717	2.50442255
+about	magazine	19	0.12703399	2.43296916
+about	make	10	0.03656250	2.18099547
+about	makes	5	0.01270833	3.13196863
+about	many	9	0.02312500	1.72884159
+about	more	10	0.04365489	0.03993884
+about	most	16	0.04063406	0.73901067
+about	most talked	6	0.01500000	3.48974774
+about	much	9	0.03719656	1.76327637
+about	music	6	0.01585145	2.21345428
+about	nature	8	0.02064312	4.58836003
+about	new	13	0.11770833	0.61898062
+about	nothing	5	0.01678728	3.49436844
+about	novel	13	0.03313406	1.43117350
+about	often	5	0.02677083	3.97201826
+about	old	8	0.02791667	2.13696018
+about	one	17	0.04376812	0.11991073
+about	other	7	0.03209239	1.57237907
+about	over	7	0.01792572	1.01090538
+about	people	20	0.07636322	2.39229732
+about	perhaps	5	0.02688406	3.65470079
+about	person	6	0.01520833	3.00939975
+about	personal	6	0.01532156	2.82680890
+about	play	5	0.01679634	0.30175316
+about	poet	5	0.03289474	2.29994736
+about	poetry	5	0.02053728	0.00000000
+about	questions	9	0.10407156	4.58836003
+about	read	14	0.05857456	1.61126643
+about	reading	5	0.02666667	1.53733221
+about	recently	5	0.01270833	4.58836003
+about	school	8	0.03254934	4.07397286
+about	see	5	0.01270833	1.17302292
+about	series	7	0.01791667	2.72915928
+about	set	5	0.01302989	3.89521285
+about	sex	5	0.01302989	3.38407445
+about	some	5	0.09354167	2.28325484
+about	something	13	0.05126812	2.69537845
+about	specific	5	0.01270833	4.58836003
+about	stories	10	0.03722039	2.09310241
+about	story	11	0.02823822	1.60940769
+about	talk	12	0.07723303	4.23354603
+about	talked	9	0.02292572	3.50220483
+about	talking	10	0.02960145	4.22870605
+about	talks	8	0.11382652	4.58836003
+about	there	21	0.07533801	1.11401876
+about	things	9	0.02689145	2.87197371
+about	think	9	0.05147645	3.88715112
+about	thinking	9	0.02656250	4.58836003
+about	thought	7	0.03220562	4.58836003
+about	through	5	0.01645833	2.22096987
+about	time	7	0.01802989	0.17760454
+about	too	5	0.01270833	1.46198721
+about	two	9	0.04117134	1.68725641
+about	very	9	0.02335145	1.60558960
+about	way	7	0.01771739	1.23370551
+about	western	5	0.02042572	4.58836003
+about	while	9	0.03688406	3.22046824
+about	why	6	0.10343750	4.44570297
+about	woman	5	0.01689145	2.14995794
+about	work	5	0.02010417	1.03762772
+about	world	8	0.02449728	1.25541941
+about	write	5	0.01282156	3.50660874
+about	writing	7	0.03959239	2.21303517
+about	written	7	0.03198822	3.76428643
+about	wrote	7	0.02157156	3.54788229
+about	year	10	0.02572917	0.38224667
+about	years	9	0.12531250	2.63241044
+about	young	7	0.01813406	1.94361409
+about books	most	6	0.01500000	4.20278485
+about books	most talked	6	0.01500000	7.95007830
+about books	talked	6	0.01500000	7.53832597
+above	listen	5	0.03041667	6.45145761
+academy	american	20	0.12532895	2.28285718
+academy	american poets	20	0.12532895	2.65911074
+academy	american poets educator	19	0.11875000	4.50907308
+academy	american poets newsletter	19	0.11875000	5.20222026
+academy	american poets prize	6	0.03750000	4.59608446
+academy	educator	19	0.11875000	3.59278235
+academy	educator newsletter	19	0.11875000	3.81592590
+academy	lane	15	0.09375000	3.00499569
+academy	lane suite	15	0.09375000	3.12277872
+academy	maiden	15	0.09375000	2.89963517
+academy	maiden lane	15	0.09375000	3.12277872
+academy	maiden lane suite	15	0.09375000	3.25631011
+academy	newsletter	19	0.11875000	3.12387581
+academy	org	5	0.03125000	1.54045882
+academy	poets	20	0.12532895	2.10144248
+academy	poets educator	19	0.11875000	4.10360798
+academy	poets educator newsletter	19	0.11875000	4.50907308
+academy	poets newsletter	19	0.11875000	4.50907308
+academy	poets org	5	0.03125000	3.67616396
+academy	poets prize	6	0.03750000	4.16076639
+academy	prize	13	0.08125000	3.38386091
+academy	suite	15	0.09375000	2.89963517
+accordance	policy	5	0.01302083	3.82841941
+accordance	privacy	5	0.01302083	3.90941685
+accordance	privacy policy	5	0.01302083	4.06223415
+accordance	used	5	0.01302083	7.51621372
+across	country	5	0.02032156	8.28652864
+act	people	5	0.02020833	6.32378915
+add	list	6	0.01500000	7.59466892
+address	mail	11	0.02864583	9.50034508
+advertisers	contact	22	0.05500000	8.84801989
+advertising	affiliate	37	0.09750000	2.31647988
+advertising	amazon	37	0.09750000	1.62988471
+advertising	amazon services	37	0.09750000	2.44474676
+advertising	amazon services llc	37	0.09750000	2.61735951
+advertising	associates	37	0.09750000	2.34427623
+advertising	associates program	37	0.09750000	2.34427623
+advertising	designed	37	0.09750000	2.20494064
+advertising	llc	37	0.09750000	2.44474676
+advertising	llc associates	37	0.09750000	2.49903985
+advertising	llc associates program	37	0.09750000	2.49903985
+advertising	means	37	0.09750000	1.98307723
+advertising	program	37	0.09750000	2.11624270
+advertising	program designed	37	0.09750000	2.38939667
+advertising	provide	37	0.09750000	2.27561021
+advertising	services	37	0.09750000	2.39325024
+advertising	services llc	37	0.09750000	2.55645075
+advertising	services llc associates	37	0.09750000	2.61735951
+advertising	sites	37	0.09750000	2.50190518
+advertising program	affiliate	37	0.09750000	2.37363830
+advertising program	amazon	37	0.09750000	1.68704313
+advertising program	amazon services	37	0.09750000	2.50190518
+advertising program	amazon services llc	37	0.09750000	2.67451792
+advertising program	associates	37	0.09750000	2.40143465
+advertising program	associates program	37	0.09750000	2.40143465
+advertising program	designed	37	0.09750000	2.26209905
+advertising program	llc	37	0.09750000	2.50190518
+advertising program	llc associates	37	0.09750000	2.55619826
+advertising program	llc associates program	37	0.09750000	2.55619826
+advertising program	means	37	0.09750000	2.04023564
+advertising program	program	37	0.09750000	2.17340111
+advertising program	provide	37	0.09750000	2.33276863
+advertising program	services	37	0.09750000	2.45040865
+advertising program	services llc	37	0.09750000	2.61360917
+advertising program	services llc associates	37	0.09750000	2.67451792
+advertising program	sites	37	0.09750000	2.55906359
+advertising program designed	affiliate	37	0.09750000	2.31647988
+advertising program designed	amazon	37	0.09750000	1.62988471
+advertising program designed	amazon services	37	0.09750000	2.44474676
+advertising program designed	amazon services llc	37	0.09750000	2.61735951
+advertising program designed	associates	37	0.09750000	2.34427623
+advertising program designed	associates program	37	0.09750000	2.34427623
+advertising program designed	earn	37	0.09750000	2.58099186
+advertising program designed	earn commissions	37	0.09750000	2.58099186
+advertising program designed	llc	37	0.09750000	2.44474676
+advertising program designed	llc associates	37	0.09750000	2.49903985
+advertising program designed	llc associates program	37	0.09750000	2.49903985
+advertising program designed	means	37	0.09750000	1.98307723
+advertising program designed	program	37	0.09750000	2.11624270
+advertising program designed	provide	37	0.09750000	2.27561021
+advertising program designed	services	37	0.09750000	2.39325024
+advertising program designed	services llc	37	0.09750000	2.55645075
+advertising program designed	services llc associates	37	0.09750000	2.61735951
+advertising program designed	sites	37	0.09750000	2.50190518
+advice	craft	16	0.04000000	8.47332644
+affiliate	amazon	44	0.11500000	1.61668716
+affiliate	amazon com	7	0.01750000	2.56779431
+affiliate	amazon services	37	0.09750000	2.26646946
+affiliate	amazon services llc	37	0.09750000	2.43908220
+affiliate	associates	37	0.09750000	2.16599893
+affiliate	associates program	37	0.09750000	2.16599893
+affiliate	bookshop	7	0.01750000	2.43426292
+affiliate	bookshop org	7	0.01750000	2.43426292
+affiliate	com	7	0.01750000	2.49880144
+affiliate	designed	44	0.11500000	2.19174309
+affiliate	llc	37	0.09750000	2.26646946
+affiliate	llc associates	37	0.09750000	2.32076254
+affiliate	llc associates program	37	0.09750000	2.32076254
+affiliate	marginalian participates	7	0.01750000	1.62333270
+affiliate	means	44	0.11500000	1.96987967
+affiliate	org	7	0.01750000	0.96527171
+affiliate	participates	7	0.01750000	0.67887109
+affiliate	program	37	0.09750000	1.93796539
+affiliate	program designed	37	0.09750000	2.21111937
+affiliate	programs	7	0.01750000	2.64190228
+affiliate	programs designed	7	0.01750000	2.56779431
+affiliate	provide	44	0.11500000	2.26241266
+affiliate	services	37	0.09750000	2.21497294
+affiliate	services llc	37	0.09750000	2.37817345
+affiliate	services llc associates	37	0.09750000	2.43908220
+affiliate	sites	7	0.01750000	0.60597638
+affiliate advertising	amazon	37	0.09750000	1.68704313
+affiliate advertising	amazon services	37	0.09750000	2.50190518
+affiliate advertising	amazon services llc	37	0.09750000	2.67451792
+affiliate advertising	associates	37	0.09750000	2.40143465
+affiliate advertising	associates program	37	0.09750000	2.40143465
+affiliate advertising	designed	37	0.09750000	2.26209905
+affiliate advertising	llc	37	0.09750000	2.50190518
+affiliate advertising	llc associates	37	0.09750000	2.55619826
+affiliate advertising	llc associates program	37	0.09750000	2.55619826
+affiliate advertising	means	37	0.09750000	2.04023564
+affiliate advertising	program	37	0.09750000	2.17340111
+affiliate advertising	program designed	37	0.09750000	2.44655508
+affiliate advertising	provide	37	0.09750000	2.33276863
+affiliate advertising	services	37	0.09750000	2.45040865
+affiliate advertising	services llc	37	0.09750000	2.61360917
+affiliate advertising	services llc associates	37	0.09750000	2.67451792
+affiliate advertising	sites	37	0.09750000	2.55906359
+affiliate advertising program	amazon	37	0.09750000	1.74766775
+affiliate advertising program	amazon services	37	0.09750000	2.56252980
+affiliate advertising program	amazon services llc	37	0.09750000	2.73514254
+affiliate advertising program	associates	37	0.09750000	2.46205927
+affiliate advertising program	associates program	37	0.09750000	2.46205927
+affiliate advertising program	designed	37	0.09750000	2.32272368
+affiliate advertising program	llc	37	0.09750000	2.56252980
+affiliate advertising program	llc associates	37	0.09750000	2.61682288
+affiliate advertising program	llc associates program	37	0.09750000	2.61682288
+affiliate advertising program	means	37	0.09750000	2.10086026
+affiliate advertising program	program	37	0.09750000	2.23402573
+affiliate advertising program	provide	37	0.09750000	2.39339325
+affiliate advertising program	services	37	0.09750000	2.51103327
+affiliate advertising program	services llc	37	0.09750000	2.67423379
+affiliate advertising program	services llc associates	37	0.09750000	2.73514254
+affiliate advertising program	sites	37	0.09750000	2.61968821
+affiliate programs	amazon	7	0.01750000	2.03534982
+affiliate programs	amazon com	7	0.01750000	4.86918822
+affiliate programs	bookshop	7	0.01750000	4.73565683
+affiliate programs	bookshop org	7	0.01750000	4.73565683
+affiliate programs	com	7	0.01750000	4.80019535
+affiliate programs	designed	7	0.01750000	2.61040575
+affiliate programs	marginalian participates	7	0.01750000	3.92472661
+affiliate programs	means	7	0.01750000	2.38854233
+affiliate programs	org	7	0.01750000	3.26666561
+affiliate programs	participates	7	0.01750000	2.98026500
+affiliate programs	provide	7	0.01750000	2.68107532
+affiliate programs	sites	7	0.01750000	2.90737029
+affiliate programs designed	amazon	7	0.01750000	1.95530711
+affiliate programs designed	amazon com	7	0.01750000	4.78914551
+affiliate programs designed	bookshop	7	0.01750000	4.65561412
+affiliate programs designed	bookshop org	7	0.01750000	4.65561412
+affiliate programs designed	com	7	0.01750000	4.72015264
+affiliate programs designed	earn	7	0.01750000	2.90641426
+affiliate programs designed	earn commissions	7	0.01750000	2.90641426
+affiliate programs designed	marginalian participates	7	0.01750000	3.84468390
+affiliate programs designed	means	7	0.01750000	2.30849963
+affiliate programs designed	org	7	0.01750000	3.18662291
+affiliate programs designed	participates	7	0.01750000	2.90022229
+affiliate programs designed	provide	7	0.01750000	2.60103261
+affiliate programs designed	sites	7	0.01750000	2.82732758
+african	american	6	0.02678728	5.10504814
+after	all	13	0.04742301	2.87273879
+after	continues	5	0.01260417	7.02585096
+after	home	6	0.01542572	2.77848373
+after	just	10	0.03797507	4.25140167
+after	long	7	0.03197917	4.75978431
+after	named	5	0.01271739	7.02585096
+after	one	8	0.03834239	2.42505216
+after	season	5	0.01291667	6.15210764
+after	university	5	0.02495423	3.71894655
+after	year	9	0.03697917	3.18246705
+after	years	9	0.04834239	4.11739959
+afternoon	one	5	0.03063406	4.60799817
+again	make	6	0.02689145	5.92994648
+again	time	6	0.04052083	5.04355561
+age	teen	6	0.01562500	10.10648088
+agendaangle	downangle	16	0.10526316	3.41139786
+agendaangle	downangle leftanglerightarrow	16	0.10526316	3.76807280
+agendaangle	downangle leftanglerightarrow downarrowrightbarscalendarcaret	16	0.10526316	4.32768859
+agendaangle	downarrowrightbarscalendarcaret	16	0.10526316	3.51675837
+agendaangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	3.76807280
+agendaangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.92222348
+agendaangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	3.41139786
+agendaangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.51675837
+agendaangle	leftanglerightarrow	16	0.10526316	3.51675837
+agendaangle	leftanglerightarrow downarrowrightbarscalendarcaret	16	0.10526316	3.92222348
+agendaangle	leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	4.32768859
+agendaangle	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.22907630
+agendaangle downangle	downarrowrightbarscalendarcaret	16	0.10526316	3.80444044
+agendaangle downangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	4.05575487
+agendaangle downangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.20990555
+agendaangle downangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	3.69907993
+agendaangle downangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.80444044
+agendaangle downangle	leftanglerightarrow	16	0.10526316	3.80444044
+agendaangle downangle	leftanglerightarrow downarrowrightbarscalendarcaret	16	0.10526316	4.20990555
+agendaangle downangle	leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	4.61537066
+agendaangle downangle	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.51675837
+agendaangle downangle leftanglerightarrow	downarrowrightbarscalendarcaret	16	0.10526316	4.20990555
+agendaangle downangle leftanglerightarrow	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	4.46121998
+agendaangle downangle leftanglerightarrow	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.61537066
+agendaangle downangle leftanglerightarrow	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	4.10454504
+agendaangle downangle leftanglerightarrow	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.20990555
+agendaangle downangle leftanglerightarrow	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.92222348
+ago	just	5	0.02688406	4.95825821
+ago	long	5	0.02020833	5.35304759
+ago	time	5	0.01260417	3.30934477
+ago	years	12	0.05908062	5.37024650
+agree	agreement	8	0.02083333	4.84898551
+agree	cookie	8	0.02083333	5.25445062
+agree	cookie statement	8	0.02083333	5.38798201
+agree	policy	8	0.02083333	2.72980712
+agree	policy cookie	8	0.02083333	5.54213269
+agree	policy cookie statement	8	0.02083333	5.72445425
+agree	privacy	8	0.02083333	2.81080456
+agree	privacy policy	8	0.02083333	2.96362186
+agree	privacy policy cookie	8	0.02083333	5.72445425
+agree	signing	8	0.02083333	5.94759780
+agree	user	8	0.02083333	4.84898551
+agree	user agreement	8	0.02083333	4.93599689
+agreement	cookie	8	0.02083333	5.25445062
+agreement	cookie statement	8	0.02083333	5.38798201
+agreement	policy	8	0.02083333	2.72980712
+agreement	policy cookie	8	0.02083333	5.54213269
+agreement	policy cookie statement	8	0.02083333	5.72445425
+agreement	privacy	8	0.02083333	2.81080456
+agreement	privacy policy	8	0.02083333	2.96362186
+agreement	privacy policy cookie	8	0.02083333	5.72445425
+agreement	signing	8	0.02083333	5.94759780
+agreement	statement	8	0.02083333	5.13666758
+agreement	user	8	0.02083333	4.84898551
+alex	ross	6	0.01562500	10.10648088
+alive	everything	6	0.01542572	9.52580478
+alive	most	5	0.01250000	4.49757749
+all	america	6	0.02260417	2.39407054
+all	another	5	0.01250000	2.39128535
+all	art	5	0.01271739	2.07082003
+all	articles	11	0.06441886	4.19125160
+all	because	7	0.01760417	2.22827404
+all	best	6	0.04343750	1.47370066
+all	between	6	0.02938406	3.24922859
+all	book	12	0.03031250	0.09270794
+all	books	8	0.03460145	0.45741116
+all	browse	7	0.04605263	2.33644198
+all	come	5	0.01282156	3.25728488
+all	conviction	5	0.02688406	4.84313342
+all	country	6	0.02292572	3.40656861
+all	create	7	0.03723684	4.84313342
+all	day	7	0.07234101	2.18759081
+all	don	8	0.04886322	2.78110247
+all	even	7	0.03938406	2.99804539
+all	events	9	0.05921053	3.45683906
+all	experience	5	0.02495423	3.46779070
+all	given	5	0.01270833	4.04808859
+all	great	5	0.02698822	2.01983053
+all	guides	6	0.03947368	2.80625149
+all	here	7	0.05333333	1.38283364
+all	human	5	0.01282156	0.17336621
+all	humanity	5	0.01282156	4.84313342
+all	just	7	0.01781250	1.31165479
+all	knowledge	5	0.01625000	4.84313342
+all	levels	5	0.02076206	4.84313342
+all	life	9	0.03493040	1.86700727
+all	like	15	0.05283967	1.48319693
+all	literature	6	0.01500000	1.58077248
+all	love	6	0.01521739	1.50069846
+all	more	14	0.03563406	0.09169876
+all	most	6	0.01542572	0.02521403
+all	must	5	0.06938406	4.67748623
+all	new	9	0.03730072	0.00000000
+all	now	9	0.04437500	1.86247645
+all	once	6	0.02958333	3.57199427
+all	one	15	0.05241395	0.55495128
+all	other	5	0.04105072	2.07334197
+all	out	10	0.03324728	1.19028398
+all	over	15	0.09480072	2.93121901
+all	past	11	0.06431469	2.88412255
+all	past events	9	0.05921053	4.84313342
+all	people	6	0.01564312	1.06160043
+all	personal	5	0.04083333	4.06182018
+all	place	6	0.03687500	3.60375933
+all	podcasts	9	0.05921053	1.89855313
+all	poem	8	0.05197368	2.11806984
+all	poem guides	6	0.03947368	3.74452113
+all	poems	9	0.05921053	2.29618230
+all	poets	13	0.09561404	1.47173340
+all	posts	11	0.06431469	3.90513808
+all	pretty	6	0.01532156	3.70038215
+all	read	9	0.05146739	1.73668776
+all	same	7	0.03188406	3.38749587
+all	see	10	0.03734101	2.50563052
+all	something	7	0.10604167	3.67691491
+all	take	5	0.01250000	3.98431344
+all	there	6	0.02948822	0.43079844
+all	things	12	0.03814145	3.47624036
+all	though	6	0.04333333	4.84313342
+all	time	16	0.05867134	1.61229826
+all	try	5	0.03802083	4.84313342
+all	two	7	0.03916667	1.89211349
+all	video	9	0.05921053	3.78226146
+all	videos	9	0.05921053	3.54385044
+all	war	5	0.02473684	3.82580231
+all	way	13	0.05878456	2.68781148
+all	well	8	0.02042572	2.04356980
+all	women	5	0.02042572	2.49150479
+all	work	7	0.06010417	2.38755319
+all	world	9	0.06543478	2.49268456
+all	year	7	0.02198822	0.47990189
+all over	world	7	0.06021739	6.32385026
+all past	events	9	0.05921053	7.38795938
+all poem	browse	6	0.03947368	5.82572955
+all poem	guides	6	0.03947368	6.44968974
+all poem guides	browse	6	0.03947368	6.51887673
+almost	one	5	0.02688406	3.91308368
+almost	too	5	0.02697917	6.49533932
+along	people	5	0.02020833	6.32378915
+already	below	6	0.10000000	5.47759417
+already	sign	6	0.10000000	5.43427530
+already	subscriber	6	0.10000000	5.76527624
+already	subscriber sign	6	0.10000000	6.17074135
+always	one	5	0.04833333	4.13697419
+always	there	7	0.02907895	4.07989610
+amazon	any	14	0.03500000	1.63493685
+amazon	any link	14	0.03500000	2.32303189
+amazon	associates	37	0.09750000	1.47940376
+amazon	associates program	37	0.09750000	1.47940376
+amazon	book	38	0.10000000	0.96344100
+amazon	bookshop	7	0.01750000	1.74766775
+amazon	bookshop org	7	0.01750000	1.74766775
+amazon	brain	23	0.06250000	1.58769554
+amazon	brain pickings	23	0.06250000	1.61787977
+amazon	brain pickings participates	23	0.06250000	2.03534982
+amazon	buy	37	0.09750000	1.79175536
+amazon	com	7	0.01750000	1.81220627
+amazon	com affiliate	7	0.01750000	1.95530711
+amazon	com affiliate programs	7	0.01750000	2.12236120
+amazon	commissions	37	0.09750000	1.87027007
+amazon	designed	7	0.01750000	0.00000000
+amazon	earn	37	0.09750000	1.71611939
+amazon	earn commissions	37	0.09750000	1.71611939
+amazon	get	12	0.03260870	1.16357103
+amazon	here	37	0.09750000	1.66324754
+amazon	human	37	0.09750000	1.87921367
+amazon	human terms	37	0.09750000	2.05259163
+amazon	link	37	0.09750000	2.12119637
+amazon	linking	37	0.09750000	1.87027007
+amazon	llc	37	0.09750000	1.57987429
+amazon	llc associates	37	0.09750000	1.63416737
+amazon	llc associates program	37	0.09750000	1.63416737
+amazon	marginalian	21	0.05250000	2.03534982
+amazon	marginalian participates	21	0.05250000	2.03534982
+amazon	means	44	0.11500000	1.28328450
+amazon	more	38	0.10010417	0.80173126
+amazon	more human	37	0.09750000	2.15795214
+amazon	more human terms	37	0.09750000	2.15795214
+amazon	org	7	0.01750000	0.27867654
+amazon	participates	44	0.11500000	1.87500717
+amazon	pickings	23	0.06250000	1.53360881
+amazon	pickings participates	23	0.06250000	1.95530711
+amazon	program	37	0.09750000	1.25137022
+amazon	program designed	37	0.09750000	1.52452420
+amazon	programs	7	0.01750000	1.95530711
+amazon	programs designed	7	0.01750000	1.88119914
+amazon	provide	7	0.01750000	0.00000000
+amazon	receive	25	0.06489130	1.79429578
+amazon	services	37	0.09750000	1.52837776
+amazon	services llc	37	0.09750000	1.69157828
+amazon	services llc associates	37	0.09750000	1.75248703
+amazon	sites	37	0.09750000	1.63703270
+amazon	terms	37	0.09750000	1.72101106
+amazon	whenever	37	0.09750000	1.95137010
+amazon com	bookshop	7	0.01750000	4.58150615
+amazon com	bookshop org	7	0.01750000	4.58150615
+amazon com	designed	7	0.01750000	2.45625507
+amazon com	marginalian	7	0.01750000	3.77057593
+amazon com	marginalian participates	7	0.01750000	3.77057593
+amazon com	means	7	0.01750000	2.23439165
+amazon com	org	7	0.01750000	3.11251493
+amazon com	participates	7	0.01750000	2.82611432
+amazon com	programs	7	0.01750000	4.78914551
+amazon com	programs designed	7	0.01750000	4.71503754
+amazon com	provide	7	0.01750000	2.52692464
+amazon com affiliate	bookshop	7	0.01750000	4.73565683
+amazon com affiliate	bookshop org	7	0.01750000	4.73565683
+amazon com affiliate	designed	7	0.01750000	2.61040575
+amazon com affiliate	marginalian	7	0.01750000	3.92472661
+amazon com affiliate	marginalian participates	7	0.01750000	3.92472661
+amazon com affiliate	means	7	0.01750000	2.38854233
+amazon com affiliate	org	7	0.01750000	3.26666561
+amazon com affiliate	participates	7	0.01750000	2.98026500
+amazon com affiliate	programs	7	0.01750000	4.94329619
+amazon com affiliate	programs designed	7	0.01750000	4.86918822
+amazon com affiliate	provide	7	0.01750000	2.68107532
+amazon com affiliate	sites	7	0.01750000	2.90737029
+amazon services	associates	37	0.09750000	2.29426581
+amazon services	associates program	37	0.09750000	2.29426581
+amazon services	brain	23	0.06250000	2.40255759
+amazon services	brain pickings	23	0.06250000	2.43274182
+amazon services	brain pickings participates	23	0.06250000	2.85021187
+amazon services	designed	37	0.09750000	2.15493022
+amazon services	llc	37	0.09750000	2.39473634
+amazon services	llc associates	37	0.09750000	2.44902943
+amazon services	llc associates program	37	0.09750000	2.44902943
+amazon services	marginalian	14	0.03500000	2.44474676
+amazon services	marginalian participates	14	0.03500000	2.44474676
+amazon services	participates	37	0.09750000	2.52478947
+amazon services	pickings	23	0.06250000	2.34847087
+amazon services	pickings participates	23	0.06250000	2.77016916
+amazon services	program	37	0.09750000	2.06623228
+amazon services	program designed	37	0.09750000	2.33938625
+amazon services llc	associates	37	0.09750000	2.46687856
+amazon services llc	associates program	37	0.09750000	2.46687856
+amazon services llc	brain	23	0.06250000	2.57517033
+amazon services llc	brain pickings	23	0.06250000	2.60535456
+amazon services llc	brain pickings participates	23	0.06250000	3.02282461
+amazon services llc	designed	37	0.09750000	2.32754296
+amazon services llc	marginalian	14	0.03500000	2.61735951
+amazon services llc	marginalian participates	14	0.03500000	2.61735951
+amazon services llc	participates	37	0.09750000	2.69740221
+amazon services llc	pickings	23	0.06250000	2.52108361
+amazon services llc	pickings participates	23	0.06250000	2.94278191
+amazon services llc	program	37	0.09750000	2.23884502
+amazon services llc	program designed	37	0.09750000	2.51199899
+ambroggio	prize	15	0.09375000	6.63946291
+america	black	5	0.02010417	4.34905230
+america	book	5	0.09333333	3.66234761
+america	one	6	0.12565789	3.87436413
+american	educator	19	0.11875000	3.49561023
+american	educator newsletter	19	0.11875000	3.71875378
+american	including	5	0.09364583	5.10504814
+american	lane	15	0.09375000	2.90782356
+american	lane suite	15	0.09375000	3.02560660
+american	maiden	15	0.09375000	2.80246305
+american	maiden lane	15	0.09375000	3.02560660
+american	maiden lane suite	15	0.09375000	3.15913799
+american	many	5	0.02428728	2.29456820
+american	more	7	0.02906250	0.14976030
+american	new	21	0.10938406	1.06232407
+american	new york	18	0.10157156	2.57850023
+american	newsletter	19	0.11875000	3.02670369
+american	one	5	0.02020833	0.00000000
+american	org	6	0.03750000	1.62560826
+american	poetry	6	0.03750000	0.15415043
+american	poets	20	0.12532895	2.00427036
+american	poets educator	19	0.11875000	4.00643585
+american	poets educator newsletter	19	0.11875000	4.41190096
+american	poets newsletter	19	0.11875000	4.41190096
+american	poets org	6	0.03750000	3.76131339
+american	poets prize	6	0.03750000	4.06359426
+american	prize	14	0.08385417	3.31823715
+american	prize academy	9	0.05625000	4.00643585
+american	suite	15	0.09375000	2.80246305
+american	york	18	0.10157156	2.30839508
+american poets	educator	19	0.11875000	3.87186378
+american poets	educator newsletter	19	0.11875000	4.09500733
+american poets	lane	15	0.09375000	3.28407712
+american poets	lane suite	15	0.09375000	3.40186015
+american poets	maiden	15	0.09375000	3.17871660
+american poets	maiden lane	15	0.09375000	3.40186015
+american poets	maiden lane suite	15	0.09375000	3.53539154
+american poets	new	15	0.09375000	1.28434413
+american poets	new york	15	0.09375000	2.87462190
+american poets	newsletter	19	0.11875000	3.40295724
+american poets	org	6	0.03750000	2.00186181
+american poets	poets	9	0.05625000	1.57938809
+american poets	poets org	6	0.03750000	4.13756695
+american poets	prize	13	0.08125000	3.66294234
+american poets	prize academy	9	0.05625000	4.38268940
+american poets	suite	15	0.09375000	3.17871660
+american poets	york	15	0.09375000	2.60451675
+american poets educator	newsletter	19	0.11875000	5.30684101
+american poets prize	poets	5	0.03125000	4.13517608
+among	most	9	0.02323822	4.78959752
+among	other	6	0.01552989	5.45592163
+angeles	los	15	0.06515351	8.67860692
+another	here	5	0.01250000	2.96664370
+another	more	7	0.01792572	2.43927665
+another	one	17	0.06500906	3.80494807
+another	pod	5	0.01270833	7.87777636
+another	year	8	0.02447917	3.62186018
+any	because	7	0.01791667	3.81742178
+any	book	18	0.04510417	2.06167437
+any	buy	14	0.03500000	2.66167997
+any	here	14	0.03500000	2.53317215
+any	idea	5	0.01625000	6.41468539
+any	link	14	0.03500000	2.99112098
+any	more	6	0.01573822	0.84604132
+any	one	8	0.02823822	1.50800703
+any	other	9	0.04448822	3.72531000
+any	out	5	0.01646739	2.05924506
+any	percentage	14	0.03500000	2.59247837
+any	perhaps	5	0.02020833	5.19558775
+any	receive	14	0.03500000	3.07135914
+any	see	5	0.01646739	3.25847248
+any	small	14	0.03500000	2.62579550
+any	small percentage	14	0.03500000	2.65536484
+any	there	6	0.02270833	1.74109136
+any	whenever	14	0.03500000	2.82129471
+any	without	5	0.02042572	5.85792449
+any	writing	5	0.02000000	3.35645584
+any link	book	14	0.03500000	2.49614285
+any link	buy	14	0.03500000	3.34977501
+any link	here	14	0.03500000	3.22126720
+any link	percentage	14	0.03500000	3.28057342
+any link	receive	14	0.03500000	3.75945418
+any link	small	14	0.03500000	3.31389055
+any link	small percentage	14	0.03500000	3.34345989
+any link	whenever	14	0.03500000	3.50938975
+anything	books	5	0.01250000	2.80738659
+anything	else	7	0.01750000	6.12725107
+anything	more	6	0.02271739	3.00967002
+anything else	books	5	0.01250000	4.92573525
+app	mobile	16	0.10526316	6.40713013
+app	poetry	16	0.10526316	3.18150215
+app	poetry mobile	16	0.10526316	7.10027731
+apple	free	5	0.08333333	3.49030880
+apple	free stitcher	5	0.08333333	3.79982150
+apple	google	5	0.08333333	3.44635168
+apple	google play	5	0.08333333	3.79982150
+apple	play	5	0.08333333	3.41748742
+apple	podcasts	7	0.10657895	3.74561296
+apple	podcasts google	5	0.08333333	4.02296505
+apple	podcasts google play	5	0.08333333	4.15649644
+apple	stitcher	5	0.08333333	3.70451132
+apple	subscribe	5	0.08333333	2.63126591
+apple podcasts	free	5	0.08333333	3.87449651
+apple podcasts	free stitcher	5	0.08333333	4.18400921
+apple podcasts	google	5	0.08333333	3.83053939
+apple podcasts	google play	5	0.08333333	4.18400921
+apple podcasts	play	5	0.08333333	3.80167513
+apple podcasts	stitcher	5	0.08333333	4.08869903
+apple podcasts	subscribe	5	0.08333333	3.01545362
+apple podcasts google	free	5	0.08333333	4.21096875
+apple podcasts google	free stitcher	5	0.08333333	4.52048144
+apple podcasts google	play	5	0.08333333	4.13814737
+apple podcasts google	stitcher	5	0.08333333	4.42517126
+apple podcasts google	subscribe	5	0.08333333	3.35192586
+appreciated	maintain	12	0.03260870	5.04636553
+appreciated	much	12	0.03260870	4.58147173
+appreciated	policy	5	0.01358696	2.50666357
+appreciated	privacy	5	0.01358696	2.58766101
+appreciated	privacy policy	5	0.01358696	2.74047831
+appreciated	site	12	0.03260870	4.41148691
+appreciated	very	12	0.03260870	4.88934213
+appreciated	very much	12	0.03260870	5.73263983
+appreciated privacy	maintain	5	0.01358696	5.08718753
+appreciated privacy	much	5	0.01358696	4.62229372
+appreciated privacy	policy	5	0.01358696	3.42295430
+appreciated privacy	site	5	0.01358696	4.45230891
+appreciated privacy	very	5	0.01358696	4.93016413
+appreciated privacy	very much	5	0.01358696	5.77346183
+appreciated privacy policy	maintain	5	0.01358696	5.26950908
+appreciated privacy policy	much	5	0.01358696	4.80461528
+appreciated privacy policy	site	5	0.01358696	4.63463047
+appreciated privacy policy	very	5	0.01358696	5.11248569
+appreciated privacy policy	very much	5	0.01358696	5.95578338
+april	published	6	0.01543478	7.04580757
+archive	magazine	18	0.12442982	4.84676260
+archive	poetry	17	0.11151316	3.16177022
+archive	poetry magazine	16	0.10526316	4.82564169
+around	one	8	0.04220562	3.00803452
+around	other	7	0.03187500	4.49005820
+around	time	6	0.02959239	3.59756691
+around	way	5	0.01711790	4.12375940
+around	white	5	0.04083333	6.15232610
+around	world	7	0.03210145	4.45023449
+art	into	9	0.02313406	2.81060896
+art	love	8	0.02064312	4.50257723
+art	making	5	0.02053728	7.54006924
+art	music	5	0.01325634	4.98637852
+art	new	5	0.02709239	2.10173294
+art	photography	18	0.05916667	7.54006924
+art	work	5	0.02687500	4.27960632
+article	email	42	0.10978261	6.67531585
+article	next	14	0.03500000	6.88047690
+article	previous	18	0.04510417	6.88047690
+article	print	41	0.10706522	6.60351195
+article	read	5	0.01668478	2.64757989
+article	share	30	0.07978261	4.09898273
+articles	home	9	0.05921053	5.13576037
+artists	biography	6	0.10000000	3.05375382
+artists	biography interviews	6	0.10000000	3.23607537
+artists	interviews	6	0.10000000	2.97371111
+artists	paris	6	0.10000000	2.69133153
+artists	paris review	6	0.10000000	2.98466836
+artists	paris review writers	6	0.10000000	3.34143589
+artists	quotes	6	0.10000000	3.05375382
+artists	quotes biography	6	0.10000000	3.34143589
+artists	quotes biography interviews	6	0.10000000	3.59275032
+artists	review	6	0.10000000	2.65623319
+artists	review writers	6	0.10000000	3.23607537
+artists	review writers quotes	6	0.10000000	3.59275032
+artists	writers	8	0.10521739	2.74411459
+artists	writers quotes	6	0.10000000	3.34143589
+artists	writers quotes biography	6	0.10000000	3.74690100
+asked	poet	5	0.03912090	7.07362773
+associates	brain	23	0.06250000	2.30208706
+associates	brain pickings	23	0.06250000	2.33227129
+associates	brain pickings participates	23	0.06250000	2.74974134
+associates	designed	37	0.09750000	2.05445969
+associates	llc	37	0.09750000	2.29426581
+associates	marginalian	14	0.03500000	2.34427623
+associates	marginalian participates	14	0.03500000	2.34427623
+associates	participates	37	0.09750000	2.42431894
+associates	pickings	23	0.06250000	2.24800034
+associates	pickings participates	23	0.06250000	2.66969863
+associates	program	37	0.09750000	1.96576175
+associates	program designed	37	0.09750000	2.23891572
+associates	provide	37	0.09750000	2.12512926
+associates	services	37	0.09750000	2.24276929
+associates	services llc	37	0.09750000	2.40596980
+associates program	brain	23	0.06250000	2.30208706
+associates program	brain pickings	23	0.06250000	2.33227129
+associates program	brain pickings participates	23	0.06250000	2.74974134
+associates program	designed	37	0.09750000	2.05445969
+associates program	llc	37	0.09750000	2.29426581
+associates program	marginalian	14	0.03500000	2.34427623
+associates program	marginalian participates	14	0.03500000	2.34427623
+associates program	participates	37	0.09750000	2.42431894
+associates program	pickings	23	0.06250000	2.24800034
+associates program	pickings participates	23	0.06250000	2.66969863
+associates program	program	37	0.09750000	1.96576175
+associates program	program designed	37	0.09750000	2.23891572
+associates program	provide	37	0.09750000	2.12512926
+associates program	services	37	0.09750000	2.24276929
+associates program	services llc	37	0.09750000	2.40596980
+atlantic	created	22	0.05500000	5.44682251
+atlantic	electric	22	0.05500000	5.62914407
+atlantic	electric literature	22	0.05500000	5.85228762
+atlantic	grove	22	0.05500000	5.62914407
+atlantic	literature	22	0.05500000	5.27550403
+atwood	margaret	7	0.03187500	9.39353108
+audio	day	9	0.05921053	4.56172541
+audio	poem	9	0.05921053	4.82285809
+audio	poems	17	0.11151316	5.50365199
+audio poem	day	9	0.05921053	5.91841930
+author	books	7	0.02875000	3.22345188
+author	collections	5	0.03190789	6.91382180
+author	life	5	0.01302083	3.83149902
+author	new	7	0.02607456	2.31780290
+author	poetry	7	0.04506579	3.02731671
+author	working	5	0.01291667	6.65764973
+available	good	5	0.01291667	6.09992278
+available	now	6	0.01531250	5.09103823
+available	widely	5	0.01302083	9.13570197
+award	book	14	0.06928728	2.33239997
+award	first	9	0.05282895	3.21643496
+award	first book	8	0.05032895	6.25612427
+award	james	15	0.09375000	5.01772203
+award	james laughlin	15	0.09375000	6.25612427
+award	laughlin	15	0.09375000	5.56297709
+award	walt	10	0.06250000	5.11717706
+award	walt whitman	10	0.06250000	6.25612427
+award	whitman	10	0.06250000	5.50306884
+award	winning	5	0.09333333	5.88536315
+awards	foundation	7	0.04605263	5.08001829
+awards	grants	9	0.05921053	8.19888960
+away	look	5	0.01270833	7.66178857
+back	biblioexpenses	23	0.05793478	1.97761603
+back	biblioexpenses privacy	23	0.05793478	2.13100198
+back	biblioexpenses privacy policy	23	0.05793478	2.08570372
+back	book	5	0.01282156	0.00000000
+back	college	13	0.08125000	3.28487519
+back	college poetry	13	0.08125000	3.89635798
+back	college poetry prizes	13	0.08125000	4.30182308
+back	colossal	23	0.05793478	1.88425228
+back	colossal biblioexpenses	23	0.05793478	2.02778417
+back	colossal biblioexpenses privacy	23	0.05793478	2.18973547
+back	get	5	0.02677083	1.44101882
+back	goes	23	0.05793478	1.84466861
+back	goes straight	23	0.05793478	1.91249244
+back	into	28	0.07814312	1.48274605
+back	issues	7	0.12116228	3.49059125
+back	life	6	0.05105072	2.39830644
+back	like	6	0.05115489	1.60262958
+back	look	7	0.11497068	4.54608291
+back	more	8	0.02792572	0.00000000
+back	once	5	0.01282156	2.88774795
+back	own	25	0.06325634	1.69023931
+back	own colossal	23	0.05793478	1.92984495
+back	own colossal biblioexpenses	23	0.05793478	2.08060271
+back	percentage	23	0.05793478	1.67673312
+back	poetry	13	0.08125000	0.81726245
+back	poetry prizes	13	0.08125000	3.60867590
+back	policy	23	0.05793478	1.41364889
+back	policy tldr	21	0.05250000	1.73687373
+back	price	23	0.05793478	1.52543063
+back	privacy	23	0.05793478	1.49464633
+back	privacy policy	23	0.05793478	1.64746364
+back	privacy policy tldr	21	0.05250000	1.81691643
+back	prizes	13	0.08125000	3.04906012
+back	small	24	0.06053895	1.75401926
+back	small percentage	23	0.05793478	1.73961959
+back	straight	24	0.06053895	1.95234841
+back	time	5	0.01282156	0.24331173
+back	tldr	21	0.05250000	1.69913340
+back	top	22	0.05500000	4.78709419
+back	university	13	0.08125000	2.86855320
+back	university college	13	0.08125000	3.60867590
+back	university college poetry	13	0.08125000	4.30182308
+back	way	5	0.02782895	2.09184578
+back into	biblioexpenses	23	0.05793478	2.70051306
+back into	biblioexpenses privacy	23	0.05793478	2.85389901
+back into	biblioexpenses privacy policy	23	0.05793478	2.80860075
+back into	colossal	23	0.05793478	2.60714931
+back into	colossal biblioexpenses	23	0.05793478	2.75068120
+back into	colossal biblioexpenses privacy	23	0.05793478	2.91263250
+back into	goes	23	0.05793478	2.56756564
+back into	goes straight	23	0.05793478	2.63538947
+back into	own	23	0.05793478	2.32525891
+back into	own colossal	23	0.05793478	2.65274198
+back into	own colossal biblioexpenses	23	0.05793478	2.80349974
+back into	percentage	23	0.05793478	2.39963015
+back into	policy	23	0.05793478	2.13654592
+back into	policy tldr	21	0.05250000	2.45977076
+back into	price	23	0.05793478	2.24832766
+back into	privacy	23	0.05793478	2.21754336
+back into	privacy policy	23	0.05793478	2.37036067
+back into	privacy policy tldr	21	0.05250000	2.53981346
+back into	small	23	0.05793478	2.43294728
+back into	small percentage	23	0.05793478	2.46251662
+back into	straight	23	0.05793478	2.63127643
+back into	tldr	21	0.05250000	2.42203043
+background	news	5	0.01625000	6.74020190
+bad	good	7	0.03187500	6.87539295
+bad	writing	6	0.01500000	5.66195697
+baldwin	james	8	0.04219656	7.07631918
+bar	listen	5	0.03041667	5.71803653
+bar	part	6	0.03291667	7.08742773
+bard	college	5	0.03052083	6.74772718
+based	one	6	0.01532156	4.60799817
+became	one	5	0.02709239	4.60799817
+because	books	8	0.02021739	2.44928344
+because	least	6	0.01500000	5.57138196
+because	like	6	0.01510417	2.76012993
+because	matter	6	0.01500000	7.37235809
+because	more	5	0.02032156	2.05930385
+because	novel	6	0.01510417	3.42958050
+because	one	8	0.02031250	2.13623964
+because	too	5	0.02032156	4.71540961
+because	way	8	0.02032156	4.15483915
+become	member	19	0.10375000	8.00384550
+become	one	5	0.02418311	2.94214521
+before	like	6	0.02970562	4.56822565
+before	there	7	0.04787090	4.57627013
+began	first	5	0.01313406	4.98484192
+began	new	7	0.01802083	3.57032109
+behind	mic	15	0.03750000	9.23101215
+below	sign	6	0.10000000	5.43427530
+below	subscriber	6	0.10000000	5.76527624
+below	subscriber sign	6	0.10000000	6.17074135
+bequest	make	15	0.09375000	6.84896540
+best	book	10	0.02510417	0.77564538
+best	books	31	0.15948822	2.85694945
+best	decade	17	0.04260417	5.45355033
+best	down	5	0.02709239	5.32429155
+best	fiction	6	0.01510417	2.27478829
+best	friend	5	0.02032156	5.71459719
+best	get	6	0.01563406	1.62278450
+best	here	5	0.01270833	0.81999383
+best	jokes	8	0.02083333	5.71459719
+best	like	9	0.04093750	2.09944491
+best	list	7	0.01781250	3.33381349
+best	most	6	0.05770833	2.21604284
+best	movies	13	0.03364583	4.46849056
+best	new	23	0.14052083	1.92236372
+best	new yorker	19	0.04947917	3.79821316
+best	new yorker writers	12	0.03125000	4.58858593
+best	one	13	0.03324728	0.97121532
+best	past	5	0.01293478	2.15171822
+best	podcasts	7	0.01822917	1.59194044
+best	reflect	9	0.02343750	3.30140223
+best	reviewed	22	0.05500000	4.63125238
+best	reviewed books	18	0.04500000	4.63467704
+best	shows	7	0.01802083	5.17079530
+best	some	6	0.01541667	1.60653420
+best	time	5	0.01302989	0.97905674
+best	very	5	0.02687500	2.87236420
+best	weekjanuary	5	0.01250000	3.22969054
+best	world	8	0.02406250	2.36374899
+best	writers	12	0.03125000	1.70604209
+best	writers reflect	9	0.02343750	3.83428433
+best	year	20	0.05209239	2.21387749
+best	yorker	19	0.04947917	3.61420951
+best	yorker writers	12	0.03125000	4.26767821
+best	yorker writers reflect	9	0.02343750	4.41531421
+best books	new	5	0.01291667	4.11776385
+best movies	new	5	0.01302083	4.11776385
+best reviewed	book	10	0.02500000	3.23475240
+best reviewed	book marks	10	0.02500000	6.16295921
+best reviewed	books	18	0.04500000	4.05490689
+best reviewed	weekjanuary	5	0.01250000	5.69295558
+best reviewed books	book	10	0.02500000	3.44060446
+best reviewed books	book marks	10	0.02500000	6.36881126
+best reviewed books	marks	10	0.02500000	6.48160676
+best reviewed books	weekjanuary	5	0.01250000	5.89880764
+better	now	6	0.01542572	6.08201986
+between	bridge	5	0.02043478	7.88099597
+between	gap	5	0.01302083	7.88099597
+between	new	5	0.02020833	2.14950181
+between	relationship	7	0.01836051	7.88099597
+between	two	9	0.02282156	4.38985561
+beyond	page	16	0.04000000	6.90942741
+biblioexpenses	colossal	23	0.05793478	2.66796291
+biblioexpenses	goes	23	0.05793478	2.62837925
+biblioexpenses	goes straight	23	0.05793478	2.69620308
+biblioexpenses	goes straight back	23	0.05793478	2.74765030
+biblioexpenses	into	23	0.05793478	1.96723266
+biblioexpenses	own	23	0.05793478	2.38607252
+biblioexpenses	own colossal	23	0.05793478	2.71355559
+biblioexpenses	policy	23	0.05793478	2.19735953
+biblioexpenses	policy tldr	21	0.05250000	2.52058436
+biblioexpenses	privacy	23	0.05793478	2.27835697
+biblioexpenses	privacy policy	23	0.05793478	2.43117428
+biblioexpenses	privacy policy tldr	21	0.05250000	2.60062707
+biblioexpenses	safe	21	0.05250000	2.55980508
+biblioexpenses	safe there	21	0.05250000	2.60062707
+biblioexpenses	straight	23	0.05793478	2.69209004
+biblioexpenses	straight back	23	0.05793478	2.74765030
+biblioexpenses	straight back into	23	0.05793478	2.79711986
+biblioexpenses	there	21	0.05250000	1.94316808
+biblioexpenses	tldr	21	0.05250000	2.48284404
+biblioexpenses privacy	colossal	23	0.05793478	2.82134887
+biblioexpenses privacy	goes	23	0.05793478	2.78176520
+biblioexpenses privacy	goes straight	23	0.05793478	2.84958903
+biblioexpenses privacy	goes straight back	23	0.05793478	2.90103626
+biblioexpenses privacy	into	23	0.05793478	2.12061861
+biblioexpenses privacy	own	23	0.05793478	2.53945848
+biblioexpenses privacy	own colossal	23	0.05793478	2.86694154
+biblioexpenses privacy	policy	23	0.05793478	2.35074549
+biblioexpenses privacy	policy tldr	21	0.05250000	2.67397032
+biblioexpenses privacy	safe	21	0.05250000	2.71319103
+biblioexpenses privacy	safe there	21	0.05250000	2.75401303
+biblioexpenses privacy	straight	23	0.05793478	2.84547599
+biblioexpenses privacy	straight back	23	0.05793478	2.90103626
+biblioexpenses privacy	straight back into	23	0.05793478	2.95050582
+biblioexpenses privacy	there	21	0.05250000	2.09655403
+biblioexpenses privacy	tldr	21	0.05250000	2.63622999
+biblioexpenses privacy policy	colossal	23	0.05793478	2.77605061
+biblioexpenses privacy policy	goes	23	0.05793478	2.73646694
+biblioexpenses privacy policy	goes straight	23	0.05793478	2.80429077
+biblioexpenses privacy policy	goes straight back	23	0.05793478	2.85573800
+biblioexpenses privacy policy	into	23	0.05793478	2.07532035
+biblioexpenses privacy policy	nefarious	21	0.05250000	2.99639684
+biblioexpenses privacy policy	nefarious third	21	0.05250000	3.11417987
+biblioexpenses privacy policy	nefarious third parties	21	0.05250000	3.24771127
+biblioexpenses privacy policy	own	23	0.05793478	2.49416021
+biblioexpenses privacy policy	own colossal	23	0.05793478	2.82164328
+biblioexpenses privacy policy	safe	21	0.05250000	2.66789277
+biblioexpenses privacy policy	safe there	21	0.05250000	2.70871476
+biblioexpenses privacy policy	straight	23	0.05793478	2.80017773
+biblioexpenses privacy policy	straight back	23	0.05793478	2.85573800
+biblioexpenses privacy policy	straight back into	23	0.05793478	2.90520756
+biblioexpenses privacy policy	there	21	0.05250000	2.05125577
+biblioexpenses privacy policy	tldr	21	0.05250000	2.59093173
+big	one	8	0.02052989	3.69484494
+big	table	5	0.01270833	7.50773285
+big	time	7	0.01792572	4.50376822
+biographies	featured	7	0.04605263	7.03965269
+biography	interviews	6	0.10000000	3.20032689
+biography	interviews artists	6	0.10000000	3.28036959
+biography	paris	6	0.10000000	2.91794731
+biography	paris review	6	0.10000000	3.21128413
+biography	paris review writers	6	0.10000000	3.56805167
+biography	quotes	6	0.10000000	3.28036959
+biography	review	6	0.10000000	2.88284897
+biography	review writers	6	0.10000000	3.46269115
+biography	review writers quotes	6	0.10000000	3.81936609
+biography	writers	6	0.10000000	2.91987195
+biography	writers quotes	6	0.10000000	3.56805167
+biography interviews	paris	6	0.10000000	3.10026886
+biography interviews	paris review	6	0.10000000	3.39360569
+biography interviews	paris review writers	6	0.10000000	3.75037322
+biography interviews	quotes	6	0.10000000	3.46269115
+biography interviews	review	6	0.10000000	3.06517053
+biography interviews	review writers	6	0.10000000	3.64501271
+biography interviews	review writers quotes	6	0.10000000	4.00168765
+biography interviews	writers	6	0.10000000	3.10219351
+biography interviews	writers quotes	6	0.10000000	3.75037322
+biography interviews artists	paris	6	0.10000000	3.20562938
+biography interviews artists	paris review	6	0.10000000	3.49896621
+biography interviews artists	paris review writers	6	0.10000000	3.85573374
+biography interviews artists	quotes	6	0.10000000	3.56805167
+biography interviews artists	review	6	0.10000000	3.17053104
+biography interviews artists	review writers	6	0.10000000	3.75037322
+biography interviews artists	review writers quotes	6	0.10000000	4.10704817
+biography interviews artists	writers	6	0.10000000	3.20755403
+biography interviews artists	writers quotes	6	0.10000000	3.85573374
+bit	get	5	0.02687500	4.74466141
+bit	little	8	0.03438406	6.00430964
+bit	more	8	0.03438406	3.50758586
+bit more	little	5	0.02666667	7.02734033
+black	first	6	0.03054634	3.32781858
+black	history	7	0.04098684	5.45901653
+black	history month	6	0.03848684	6.91532235
+black	month	6	0.03848684	4.52301114
+black	one	5	0.02418311	1.85362206
+black	people	5	0.03427083	3.91805307
+black	way	5	0.02042572	3.70291623
+black	white	7	0.01792572	4.73155038
+black	woman	7	0.03303728	5.14774948
+black	women	5	0.02042572	4.56369372
+black	young	5	0.02020833	4.37887964
+black history	month	6	0.03848684	6.81272545
+blog	harriet	7	0.04605263	8.19888960
+blogger	featured	13	0.08552632	7.03965269
+body	human	5	0.02742301	5.63445790
+book	books	14	0.03907895	0.42933349
+book	buy	44	0.11500000	2.12994607
+book	channel	13	0.03250000	3.59475514
+book	collection	5	0.02010417	4.10098569
+book	didion	5	0.01250000	3.22510913
+book	dreams	6	0.01500000	4.69336743
+book	experience	6	0.01500000	2.80903142
+book	fiction	6	0.01520833	1.26043140
+book	first	13	0.07054634	1.94288861
+book	great	6	0.01500000	1.28271409
+book	help	5	0.01250000	4.69336743
+book	here	50	0.13000000	2.12404057
+book	hub	5	0.01250000	0.73191954
+book	human terms	44	0.11500000	2.39078233
+book	into	5	0.10169956	1.44462423
+book	joan	5	0.01250000	3.22510913
+book	joan didion	5	0.01250000	4.69336743
+book	just	16	0.04010417	1.97346857
+book	keep	5	0.01657895	2.00653608
+book	latest	10	0.05763158	3.65433388
+book	like	7	0.01814312	0.26445983
+book	link	44	0.11500000	2.45938708
+book	link here	7	0.01750000	2.61392589
+book	literary	5	0.01260417	0.41750512
+book	literary hub	5	0.01250000	3.16731112
+book	marks	22	0.05500000	3.57971726
+book	means	44	0.11500000	1.45639546
+book	more	5	0.01250000	0.00000000
+book	more human terms	44	0.11500000	2.49614285
+book	most	12	0.03407156	0.66787445
+book	national	7	0.02145833	2.04671075
+book	need	10	0.02500000	2.97060083
+book	new	6	0.09968750	0.55781849
+book	news	6	0.01500000	1.28626645
+book	novel	5	0.01282156	0.58674717
+book	once	5	0.01282156	2.58614511
+book	one	15	0.12670123	1.28784431
+book	out	7	0.09843750	2.12596678
+book	parts	5	0.01260417	3.57741915
+book	people	9	0.02282156	1.28950911
+book	picks	6	0.01531250	4.69336743
+book	read	17	0.15177083	2.66834504
+book	reading	10	0.03916667	2.02675130
+book	receive	10	0.02531250	1.02599146
+book	review	12	0.07679825	1.54695177
+book	reviewed	10	0.02500000	2.82156525
+book	reviewed books	10	0.02500000	3.02566061
+book	reviews	14	0.06763158	3.32622415
+book	right	17	0.12333333	3.73536203
+book	seems	5	0.02687500	3.47056394
+book	small	8	0.02000000	0.34486175
+book	small percentage	7	0.01750000	0.24089969
+book	some	7	0.02587529	1.10314357
+book	terms	44	0.11500000	2.05920177
+book	there	5	0.01250000	0.00000000
+book	virtual	13	0.03250000	3.59475514
+book	weekjanuary	5	0.01250000	2.20846078
+book	whenever	44	0.11500000	2.28956081
+book	while	5	0.01250000	2.24342486
+book	world	6	0.09605072	2.72674104
+book	written	5	0.04093750	4.11597249
+book	wrote	5	0.02666667	3.86492835
+book award	first	7	0.04407895	5.84860448
+book channel	virtual	13	0.03250000	8.27550070
+book marks	books	10	0.02500000	2.91083223
+book marks	need	10	0.02500000	5.89880764
+book marks	read	10	0.02500000	3.79305597
+book marks	reviewed	10	0.02500000	5.74977206
+book marks	reviewed books	10	0.02500000	5.95386741
+book marks	weekjanuary	5	0.01250000	5.13666758
+book reviews	latest	8	0.05263158	7.76224887
+bookmarks	daily	15	0.03750000	5.62506150
+bookmarks	daily giveaway	15	0.03750000	7.43925268
+bookmarks	giveaway	15	0.03750000	6.36311324
+bookmarks daily	giveaway	15	0.03750000	7.46172553
+books	city	6	0.02625000	2.36460216
+books	commissions	7	0.01750000	0.55809735
+books	critics	5	0.01291667	3.82443839
+books	damn	12	0.03000000	4.23258807
+books	earn	7	0.01750000	0.40394667
+books	earn commissions	7	0.01750000	0.40394667
+books	else	5	0.01250000	2.50523830
+books	exclusively	5	0.01281250	4.92573525
+books	favorite	7	0.01813406	3.34092377
+books	four	6	0.02282156	4.29396957
+books	great	6	0.03313406	2.30759340
+books	harriet	9	0.05921053	4.35037110
+books	here	5	0.01271739	0.03184439
+books	hub	14	0.03500000	1.99390678
+books	human	7	0.01750000	0.56704095
+books	human terms	7	0.01750000	0.74041891
+books	least	5	0.02666667	3.70012327
+books	library	19	0.11125000	3.11143417
+books	library texts	17	0.10625000	3.82712296
+books	life	5	0.01250000	0.92198033
+books	linking	7	0.01750000	0.55809735
+books	list	6	0.01521739	2.38749002
+books	literary	13	0.03250000	1.59708558
+books	literary hub	13	0.03250000	4.35519039
+books	make	5	0.01250000	1.44507621
+books	many	13	0.03250000	2.40654261
+books	many damn	12	0.03000000	4.92573525
+books	marks	10	0.02500000	3.02362772
+books	means	7	0.01750000	0.00000000
+books	more	32	0.15833333	1.66570124
+books	more human	7	0.01750000	0.84577942
+books	more human terms	7	0.01750000	0.84577942
+books	most	12	0.03385417	0.89384140
+books	most talked	6	0.01500000	3.82712296
+books	most talked about	6	0.01500000	4.92573525
+books	music	5	0.01291667	2.34608703
+books	network	14	0.03500000	3.80359246
+books	new	25	0.15510417	1.23224295
+books	new york	8	0.11208333	2.49766643
+books	new yorker	5	0.01302083	1.67435014
+books	noted	15	0.09375000	4.92573525
+books	one	9	0.04073822	0.38554717
+books	other	6	0.01521739	1.16357425
+books	out	8	0.02375000	0.93649530
+books	poetry	7	0.03625000	0.00000000
+books	published	8	0.02815051	2.45375504
+books	read	12	0.04512228	1.68771735
+books	reviewed	18	0.04500000	3.64171974
+books	sites	7	0.01750000	0.32485999
+books	some	8	0.02032156	1.09390538
+books	talked	6	0.01500000	3.41537062
+books	talked about	6	0.01500000	4.23258807
+books	terms	7	0.01750000	0.40883834
+books	texts	17	0.10625000	3.53944089
+books	times	5	0.09333333	3.06638191
+books	two	7	0.12000000	3.09438102
+books	week	5	0.01281250	1.89017762
+books	weekjanuary	5	0.01250000	2.44082860
+books	whenever	7	0.01750000	0.63919738
+books	writers	7	0.01802989	0.36719178
+books	year	10	0.02938406	0.85244893
+books	york	8	0.11208333	2.22756128
+books	yorker	5	0.01302083	1.49034650
+books more	library	17	0.10625000	5.23065979
+books more	library texts	17	0.10625000	5.99233369
+books more	texts	17	0.10625000	5.70465162
+books network	new	14	0.03500000	4.11776385
+bookshop	com	7	0.01750000	4.51251327
+bookshop	com affiliate	7	0.01750000	4.65561412
+bookshop	com affiliate programs	7	0.01750000	4.82266820
+bookshop	designed	7	0.01750000	2.32272368
+bookshop	marginalian	7	0.01750000	3.63704454
+bookshop	marginalian participates	7	0.01750000	3.63704454
+bookshop	org	7	0.01750000	2.97898354
+bookshop	participates	7	0.01750000	2.69258293
+bookshop	programs	7	0.01750000	4.65561412
+bookshop	programs designed	7	0.01750000	4.58150615
+bookshop org	com	7	0.01750000	4.51251327
+bookshop org	com affiliate	7	0.01750000	4.65561412
+bookshop org	com affiliate programs	7	0.01750000	4.82266820
+bookshop org	designed	7	0.01750000	2.32272368
+bookshop org	marginalian	7	0.01750000	3.63704454
+bookshop org	marginalian participates	7	0.01750000	3.63704454
+bookshop org	participates	7	0.01750000	2.69258293
+bookshop org	programs	7	0.01750000	4.65561412
+bookshop org	programs designed	7	0.01750000	4.58150615
+bookshop org	provide	7	0.01750000	2.39339325
+bookstores	libraries	17	0.04625000	9.02129161
+both	love	6	0.03710145	6.48966954
+both	revolutionary	5	0.01302083	8.94088741
+box	new	5	0.01666667	4.11776385
+brad	listi	12	0.03000000	8.06786134
+brad	otherppl	12	0.03000000	7.66239623
+brad listi	otherppl	12	0.03000000	8.35554341
+brain	fraction	12	0.03260870	3.22267623
+brain	helps	12	0.03260870	3.21679612
+brain	helps support	12	0.03260870	3.48504050
+brain	llc	23	0.06250000	2.40255759
+brain	llc associates	23	0.06250000	2.45685067
+brain	llc associates program	23	0.06250000	2.45685067
+brain	offsetting	12	0.03260870	3.22267623
+brain	participates	23	0.06250000	2.53261072
+brain	percentage	12	0.03260870	1.89464950
+brain	pickings	25	0.06750000	2.87793897
+brain	pickings participates	23	0.06250000	3.22267623
+brain	price	12	0.03260870	1.74334700
+brain	services	23	0.06250000	2.35106106
+brain	services llc	23	0.06250000	2.51426158
+brain	services llc associates	23	0.06250000	2.57517033
+brain	small	12	0.03260870	1.92796663
+brain	small percentage	12	0.03260870	1.95753597
+brain	support	12	0.03260870	3.48504050
+brain pickings	fraction	12	0.03260870	3.25286046
+brain pickings	helps	12	0.03260870	3.24698035
+brain pickings	helps support	12	0.03260870	3.51522472
+brain pickings	llc	23	0.06250000	2.43274182
+brain pickings	llc associates	23	0.06250000	2.48703490
+brain pickings	llc associates program	23	0.06250000	2.48703490
+brain pickings	offsetting	12	0.03260870	3.25286046
+brain pickings	participates	23	0.06250000	2.56279495
+brain pickings	percentage	12	0.03260870	1.92483373
+brain pickings	price	12	0.03260870	1.77353123
+brain pickings	program	23	0.06250000	2.10423775
+brain pickings	services	23	0.06250000	2.38124529
+brain pickings	services llc	23	0.06250000	2.54444581
+brain pickings	services llc associates	23	0.06250000	2.60535456
+brain pickings	small	12	0.03260870	1.95815086
+brain pickings	small percentage	12	0.03260870	1.98772020
+brain pickings	support	12	0.03260870	3.51522472
+brain pickings	takes	12	0.03260870	3.29877016
+brain pickings participates	llc	23	0.06250000	2.85021187
+brain pickings participates	llc associates	23	0.06250000	2.90450495
+brain pickings participates	llc associates program	23	0.06250000	2.90450495
+brain pickings participates	program	23	0.06250000	2.52170781
+brain pickings participates	services	23	0.06250000	2.79871535
+brain pickings participates	services llc	23	0.06250000	2.96191586
+brain pickings participates	services llc associates	23	0.06250000	3.02282461
+brainpickings	https	21	0.05706522	4.79190225
+brainpickings	https www	21	0.05706522	5.50626207
+brainpickings	org	21	0.05706522	4.36527790
+brainpickings	www	21	0.05706522	5.14050747
+brainpickings org	https	21	0.05706522	5.07958432
+brainpickings org	https www	21	0.05706522	5.79394414
+brainpickings org	www	21	0.05706522	5.42818955
+bring	into	5	0.01667572	4.98458690
+broads	criminal	6	0.01500000	10.14730288
+brody	richard	13	0.03385417	9.33329099
+brooks	gwendolyn	6	0.03848684	9.20503666
+browse	guides	6	0.03947368	4.48199481
+browse	issues	16	0.10526316	4.87383039
+browse	more	18	0.11743421	2.96001848
+browse	more issues	15	0.09868421	6.51887673
+browse	poem	6	0.03947368	3.51870986
+browse	poem guides	6	0.03947368	5.42026444
+browse all	guides	6	0.03947368	6.04422464
+browse all	poem	6	0.03947368	5.08093969
+browse all	poem guides	6	0.03947368	6.98249427
+browse all poem	guides	6	0.03947368	7.14283692
+browse more	issues	15	0.09868421	6.55384326
+business	tech	8	0.02083333	9.81879881
+buy	harpercollins	6	0.01500000	3.24441450
+buy	here	13	0.03250000	1.59137837
+buy	human	44	0.11500000	3.07103654
+buy	human terms	44	0.11500000	3.24441450
+buy	june	6	0.01500000	3.20882355
+buy	link	44	0.11500000	3.31301924
+buy	link here	7	0.01750000	3.46755805
+buy	means	44	0.11500000	2.31002762
+buy	more	44	0.11500000	1.96719519
+buy	more human	44	0.11500000	3.34977501
+buy	more human terms	44	0.11500000	3.34977501
+buy	morrow	6	0.01500000	3.26122161
+buy	morrow harpercollins	6	0.01500000	3.34977501
+buy	receive	8	0.02021739	1.65486846
+buy	terms	44	0.11500000	2.91283393
+buy	whenever	44	0.11500000	3.14319297
+buy	william	6	0.01500000	3.14910432
+buy	william morrow	6	0.01500000	3.36846714
+buy	william morrow harpercollins	6	0.01500000	3.46755805
+call	paul	12	0.03000000	7.66239623
+call	phone	12	0.03000000	8.06786134
+came	first	5	0.01270833	4.77444756
+came	out	8	0.02449561	5.28060982
+caplan	walker	5	0.01250000	10.32962443
+celebrate	poets	5	0.03223684	3.56056593
+celebrate	ways	15	0.09375000	7.58864876
+center	press	11	0.06875000	7.47426394
+century	twentieth	7	0.01781250	9.97545262
+channel	virtual	13	0.03250000	7.17688841
+channel	virtual book	13	0.03250000	8.27550070
+characters	female	7	0.01760417	8.37612831
+characters	unlikeable	6	0.01500000	7.89382050
+characters	unlikeable female	6	0.01500000	8.99243279
+check	out	7	0.02190217	5.69853060
+children	foundation	17	0.10786732	4.63522951
+children	own	5	0.02021739	2.45760060
+children	poems	7	0.04605263	4.10471818
+children	poetry	16	0.10526316	2.98420857
+children	poetry foundation	16	0.10526316	4.87978190
+ciabattari	jane	5	0.01250000	9.61585797
+cinema	current	5	0.01302083	7.45558910
+city	new	17	0.10074728	2.90158000
+city	new york	14	0.08928895	4.37112027
+city	one	8	0.03437500	2.31652865
+city	york	14	0.08928895	4.10101512
+civil	rights	6	0.01949561	9.19178410
+civil	war	6	0.01950467	7.93681330
+classic	reviews	6	0.01500000	7.27413479
+click	google	18	0.04500000	2.65066414
+click	google opens	18	0.04500000	4.31346727
+click	linkedin	22	0.05500000	4.05812058
+click	linkedin opens	22	0.05500000	4.24326302
+click	new	22	0.05500000	1.19264915
+click	new window	22	0.05500000	2.95016243
+click	opens	22	0.05500000	3.31685415
+click	pinterest	22	0.05500000	4.05812058
+click	pinterest opens	22	0.05500000	4.24326302
+click	pocket	22	0.05500000	4.13114572
+click	pocket opens	22	0.05500000	4.31346727
+click	reddit	22	0.05500000	4.05812058
+click	reddit opens	22	0.05500000	4.24326302
+click	share	22	0.05500000	2.76943866
+click	tumblr	22	0.05500000	4.13114572
+click	tumblr opens	22	0.05500000	4.31346727
+click	twitter	22	0.05500000	3.72592093
+click	twitter opens	22	0.05500000	4.31346727
+click	window	22	0.05500000	2.89585044
+clifton	lucille	5	0.03223684	9.38224312
+clint	eastwood	5	0.01281250	10.30493182
+collection	well	5	0.01625000	6.23377842
+collections	poetry	7	0.04506579	3.74477425
+college	poetry	14	0.08750000	2.64412734
+college	poetry prizes	13	0.08125000	5.36143282
+college	prizes	13	0.08125000	4.80181703
+college	university	14	0.08750000	4.69541808
+college poetry	prizes	13	0.08125000	5.41329982
+college poetry	university	13	0.08125000	5.23279290
+college poetry prizes	university	13	0.08125000	5.63825801
+color	women	7	0.01791667	7.48692933
+colossal	goes	23	0.05793478	2.53501550
+colossal	goes straight	23	0.05793478	2.60283933
+colossal	goes straight back	23	0.05793478	2.65428655
+colossal	into	23	0.05793478	1.87386891
+colossal	own	23	0.05793478	2.29270877
+colossal	policy	23	0.05793478	2.10399578
+colossal	policy tldr	21	0.05250000	2.42722061
+colossal	price	23	0.05793478	2.21577752
+colossal	privacy	23	0.05793478	2.18499322
+colossal	privacy policy	23	0.05793478	2.33781052
+colossal	privacy policy tldr	21	0.05250000	2.50726332
+colossal	safe	21	0.05250000	2.46644133
+colossal	safe there	21	0.05250000	2.50726332
+colossal	straight	23	0.05793478	2.59872629
+colossal	straight back	23	0.05793478	2.65428655
+colossal	straight back into	23	0.05793478	2.70375611
+colossal	there	21	0.05250000	1.84980432
+colossal	tldr	21	0.05250000	2.38948028
+colossal biblioexpenses	goes	23	0.05793478	2.67854739
+colossal biblioexpenses	goes straight	23	0.05793478	2.74637122
+colossal biblioexpenses	goes straight back	23	0.05793478	2.79781845
+colossal biblioexpenses	into	23	0.05793478	2.01740080
+colossal biblioexpenses	own	23	0.05793478	2.43624067
+colossal biblioexpenses	policy	23	0.05793478	2.24752768
+colossal biblioexpenses	policy tldr	21	0.05250000	2.57075251
+colossal biblioexpenses	price	23	0.05793478	2.35930941
+colossal biblioexpenses	privacy	23	0.05793478	2.32852512
+colossal biblioexpenses	privacy policy	23	0.05793478	2.48134242
+colossal biblioexpenses	privacy policy tldr	21	0.05250000	2.65079522
+colossal biblioexpenses	safe	21	0.05250000	2.60997322
+colossal biblioexpenses	safe there	21	0.05250000	2.65079522
+colossal biblioexpenses	straight	23	0.05793478	2.74225818
+colossal biblioexpenses	straight back	23	0.05793478	2.79781845
+colossal biblioexpenses	straight back into	23	0.05793478	2.84728801
+colossal biblioexpenses	there	21	0.05250000	1.99333622
+colossal biblioexpenses	tldr	21	0.05250000	2.53301218
+colossal biblioexpenses privacy	goes	23	0.05793478	2.84049869
+colossal biblioexpenses privacy	goes straight	23	0.05793478	2.90832252
+colossal biblioexpenses privacy	goes straight back	23	0.05793478	2.95976974
+colossal biblioexpenses privacy	into	23	0.05793478	2.17935210
+colossal biblioexpenses privacy	own	23	0.05793478	2.59819196
+colossal biblioexpenses privacy	policy	23	0.05793478	2.40947897
+colossal biblioexpenses privacy	policy tldr	21	0.05250000	2.73270380
+colossal biblioexpenses privacy	price	23	0.05793478	2.52126071
+colossal biblioexpenses privacy	safe	21	0.05250000	2.77192452
+colossal biblioexpenses privacy	safe there	21	0.05250000	2.81274651
+colossal biblioexpenses privacy	straight	23	0.05793478	2.90420948
+colossal biblioexpenses privacy	straight back	23	0.05793478	2.95976974
+colossal biblioexpenses privacy	straight back into	23	0.05793478	3.00923930
+colossal biblioexpenses privacy	there	21	0.05250000	2.15528752
+colossal biblioexpenses privacy	tldr	21	0.05250000	2.69496348
+com	designed	7	0.01750000	2.38726220
+com	marginalian	7	0.01750000	3.70158306
+com	marginalian participates	7	0.01750000	3.70158306
+com	means	7	0.01750000	2.16539878
+com	org	7	0.01750000	3.04352206
+com	participates	7	0.01750000	2.75712145
+com	programs	7	0.01750000	4.72015264
+com	programs designed	7	0.01750000	4.64604467
+com	provide	7	0.01750000	2.45793177
+com affiliate	designed	7	0.01750000	2.53036304
+com affiliate	marginalian	7	0.01750000	3.84468390
+com affiliate	marginalian participates	7	0.01750000	3.84468390
+com affiliate	means	7	0.01750000	2.30849963
+com affiliate	org	7	0.01750000	3.18662291
+com affiliate	participates	7	0.01750000	2.90022229
+com affiliate	programs	7	0.01750000	4.86325348
+com affiliate	programs designed	7	0.01750000	4.78914551
+com affiliate	provide	7	0.01750000	2.60103261
+com affiliate	sites	7	0.01750000	2.82732758
+com affiliate programs	designed	7	0.01750000	2.69741712
+com affiliate programs	marginalian	7	0.01750000	4.01173799
+com affiliate programs	marginalian participates	7	0.01750000	4.01173799
+com affiliate programs	means	7	0.01750000	2.47555371
+com affiliate programs	org	7	0.01750000	3.35367699
+com affiliate programs	participates	7	0.01750000	3.06727638
+com affiliate programs	provide	7	0.01750000	2.76808670
+com affiliate programs	sites	7	0.01750000	2.99438166
+come	time	6	0.01541667	4.15103924
+coming	out	5	0.02688406	5.69853060
+comment	write	10	0.02500000	9.22247382
+comments	list	5	0.01250000	6.49605663
+comments	loading	10	0.02500000	9.23101215
+commissions	earn	44	0.11500000	2.98645697
+commissions	human	44	0.11500000	3.14955125
+commissions	human terms	44	0.11500000	3.32292921
+commissions	linking	44	0.11500000	3.14060765
+commissions	means	44	0.11500000	2.38854233
+commissions	more	44	0.11500000	2.04570991
+commissions	more human	44	0.11500000	3.42828972
+commissions	more human terms	44	0.11500000	3.42828972
+commissions	provide	44	0.11500000	2.68107532
+commissions	sites	44	0.11500000	2.90737029
+commissions	terms	44	0.11500000	2.99134864
+community	people	5	0.02495423	6.32378915
+content	main	19	0.06406250	6.70950292
+content	skip	35	0.16932566	6.83922557
+cookie	policy	8	0.02083333	3.13527223
+cookie	privacy	8	0.02083333	3.21626967
+cookie	privacy policy	8	0.02083333	3.36908697
+cookie	statement	8	0.02083333	5.54213269
+cookie	user	8	0.02083333	5.25445062
+cookie	user agreement	8	0.02083333	5.34146200
+cookie statement	policy	8	0.02083333	3.26880362
+cookie statement	privacy	8	0.02083333	3.34980106
+cookie statement	privacy policy	8	0.02083333	3.50261836
+cookie statement	user	8	0.02083333	5.38798201
+cookie statement	user agreement	8	0.02083333	5.47499339
+cookies	crumbs	21	0.05250000	4.17604104
+cookies	internet	21	0.05250000	4.29127630
+cookies	internet uses	21	0.05250000	5.42880401
+cookies	rest	21	0.05250000	4.73565683
+cookies	shedding	21	0.05250000	4.25014901
+cookies	shedding crumbs	21	0.05250000	4.17604104
+cookies	uses	21	0.05250000	5.71648608
+cookies	watch	21	0.05250000	4.10688110
+cosmic	library	7	0.01750000	6.32927208
+country	into	5	0.02076206	3.44888981
+country	like	6	0.01928728	3.91877569
+course	more	5	0.01282156	2.73847294
+course	one	5	0.02097945	3.30827010
+course	only	6	0.02250000	6.80194495
+course	over	5	0.02065789	5.07648759
+courtesy	photograph	5	0.02719656	9.09831141
+craft	criticism	16	0.04000000	7.78017926
+created	electric	22	0.05500000	5.44682251
+created	electric literature	22	0.05500000	5.66996606
+created	grove	22	0.05500000	5.44682251
+created	grove atlantic	22	0.05500000	5.66996606
+created	literature	22	0.05500000	5.09318247
+creative	mind	15	0.09375000	6.60157122
+creative	poetry	16	0.10032895	3.42928652
+creative	writing	6	0.04084978	5.05201052
+creative mind	poetry	15	0.09375000	4.28011444
+crime	true	21	0.05291667	8.88663473
+crimereads	daily	15	0.03750000	5.62506150
+crimereads	daily giveaway	15	0.03750000	7.43925268
+crimereads	giveaway	15	0.03750000	6.36311324
+crimereads daily	giveaway	15	0.03750000	7.46172553
+criticism	literary	16	0.04000000	5.35231614
+critics	more	5	0.01302083	3.43735187
+critics	music	5	0.01291667	6.61588954
+crouch	ian	7	0.01822917	9.95233020
+crumbs	internet	21	0.05250000	3.73166051
+crumbs	internet uses	21	0.05250000	4.86918822
+crumbs	lurking	21	0.05250000	3.69053322
+crumbs	nefarious third	21	0.05250000	3.48289386
+crumbs	nefarious third parties	21	0.05250000	3.61642525
+crumbs	parties	21	0.05250000	3.85758731
+crumbs	parties lurking	21	0.05250000	3.95289749
+crumbs	rest	21	0.05250000	4.17604104
+crumbs	shedding	21	0.05250000	3.69053322
+crumbs	third	21	0.05250000	3.61642525
+crumbs	third parties	21	0.05250000	3.77057593
+crumbs	third parties lurking	21	0.05250000	3.85758731
+crumbs	watch	21	0.05250000	3.54726531
+cultural	music	5	0.01291667	7.71718639
+culture	news	16	0.04000000	6.12276654
+culture	pop	8	0.03416667	8.54903827
+current	issue	20	0.20833333	6.55585574
+daily	fiction	15	0.03750000	4.19323518
+daily	get	14	0.03520833	3.44369216
+daily	get lithub	12	0.03000000	6.03052661
+daily	giveaway	21	0.05250000	5.29085942
+daily	hub	10	0.02500000	3.45537308
+daily	inbox	12	0.03000000	4.93191432
+daily	lit	10	0.02500000	3.87296729
+daily	lit hub	10	0.02500000	4.18207180
+daily	lithub	22	0.05500000	5.75427324
+daily	subscribe	12	0.03000000	2.23088187
+daily	thrill	16	0.04000000	6.72367379
+damn	many	12	0.03000000	6.16177318
+damn books	many	12	0.03000000	6.85492036
+dark	like	5	0.01635417	4.87066728
+dark	year	6	0.01520833	4.67148829
+daughter	one	5	0.03834978	4.60799817
+david	markson	5	0.01250000	10.32962443
+day	every	22	0.08105072	4.04667730
+day	important	12	0.03000000	3.59046432
+day	important stories	12	0.03000000	3.97250915
+day	important stories every	12	0.03000000	4.30898139
+day	internet	12	0.03000000	2.83498145
+day	literary	12	0.03000000	2.50972693
+day	literary internet	12	0.03000000	3.43351265
+day	most	18	0.08803895	2.84224269
+day	most important	12	0.03000000	3.72119472
+day	most important stories	12	0.03000000	4.12665983
+day	new	7	0.02231717	0.28618650
+day	one	8	0.04220562	1.41361768
+day	poem	39	0.26041667	4.80490112
+day	present	5	0.01281250	5.03657878
+day	review	6	0.01500000	1.13887204
+day	stories	12	0.03000000	3.20750221
+day	stories every	12	0.03000000	3.97250915
+day	year	5	0.01700467	1.29816883
+days	few	5	0.04115489	6.17649542
+days	fire	5	0.03289474	5.43760175
+days	long	6	0.03549890	5.06771173
+days	long nights	5	0.03289474	5.61992331
+days	nights	6	0.03549890	5.48774418
+days	perfect	5	0.03289474	5.42501464
+days	snowy	5	0.03289474	5.43760175
+dear	poet	15	0.09375000	5.97501545
+dear	poet project	15	0.09375000	7.21610913
+dear	project	15	0.09375000	6.11749684
+dear poet	project	15	0.09375000	7.21610913
+death	life	9	0.03063406	5.41795200
+death	year	5	0.01250000	3.59731321
+decade	past	5	0.01270833	5.26181312
+decades	two	6	0.11031250	6.23650711
+deeply	human	5	0.01250000	5.63445790
+designed	earn	44	0.11500000	2.45625507
+designed	earn commissions	44	0.11500000	2.45625507
+designed	llc	37	0.09750000	2.15493022
+designed	llc associates	37	0.09750000	2.20922330
+designed	llc associates program	37	0.09750000	2.20922330
+designed	means	44	0.11500000	1.85834043
+designed	org	7	0.01750000	0.85373246
+designed	program	37	0.09750000	1.82642615
+designed	programs	7	0.01750000	2.53036304
+designed	provide	44	0.11500000	2.15087342
+designed	services	37	0.09750000	2.10343369
+designed	services llc	37	0.09750000	2.26663421
+designed	services llc associates	37	0.09750000	2.32754296
+designed	sites	44	0.11500000	2.37716838
+despite	still	6	0.02250000	7.92699729
+dialogue	draft	16	0.04000000	6.68156697
+dialogue	first	16	0.04000000	4.46231012
+dialogue	first draft	16	0.04000000	7.08703208
+dialogue	writing	16	0.04000000	5.41509689
+didion	joan	11	0.04177083	8.59957752
+didn	make	5	0.02677083	6.20331391
+didn	see	5	0.02428728	6.15474634
+different	very	5	0.01250000	6.72192360
+director	film	5	0.01324728	8.87616254
+disco	literary	12	0.03000000	6.04546332
+don	even	5	0.02687500	4.67704441
+don	great	5	0.02730978	4.09283850
+don	just	7	0.03573822	4.06913881
+don	know	10	0.05375000	3.59460200
+don	mean	5	0.02461623	6.90429707
+don	old	5	0.02032156	4.13535562
+don	one	7	0.01781250	1.53684262
+don	say	5	0.02000000	5.83922720
+don	see	5	0.01271739	3.48967247
+don	some	9	0.03729167	3.67955479
+don	think	7	0.03198822	5.72733160
+don	well	5	0.02687500	4.37913481
+donald	trump	11	0.10927083	8.16152357
+donate	now	15	0.09375000	6.08201986
+down	time	5	0.01293478	4.42292801
+downangle	downarrowrightbarscalendarcaret	16	0.10526316	3.69907993
+downangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	3.95039436
+downangle	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.10454504
+downangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	3.59371941
+downangle	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.69907993
+downangle	leftanglerightarrow	16	0.10526316	3.69907993
+downangle	leftanglerightarrow downarrowrightbarscalendarcaret	16	0.10526316	4.10454504
+downangle	leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	4.51001014
+downangle	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.41139786
+downangle leftanglerightarrow	downarrowrightbarscalendarcaret	16	0.10526316	4.05575487
+downangle leftanglerightarrow	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	4.30706930
+downangle leftanglerightarrow	downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.46121998
+downangle leftanglerightarrow	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	3.95039436
+downangle leftanglerightarrow	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.05575487
+downangle leftanglerightarrow	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.76807280
+downangle leftanglerightarrow downarrowrightbarscalendarcaret	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	4.51001014
+downangle leftanglerightarrow downarrowrightbarscalendarcaret	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.61537066
+downangle leftanglerightarrow downarrowrightbarscalendarcaret	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.32768859
+downarrowrightbarscalendarcaret	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	16	0.10526316	3.69907993
+downarrowrightbarscalendarcaret	downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.80444044
+downarrowrightbarscalendarcaret	leftanglerightarrow	16	0.10526316	3.80444044
+downarrowrightbarscalendarcaret	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.51675837
+downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	leftanglerightarrow	16	0.10526316	4.05575487
+downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.76807280
+downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	leftanglerightarrow	16	0.10526316	4.20990555
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	leftanglerightarrow	16	0.10526316	3.69907993
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	leftanglerightarrow downarrowrightbarscalendarcaret	16	0.10526316	4.10454504
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.41139786
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	leftanglerightarrow	16	0.10526316	3.80444044
+downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	leftanglerightarrow downarrowrightbarscalendarcaret	16	0.10526316	4.20990555
+draft	first	16	0.04000000	4.74999219
+draft	writing	16	0.04000000	5.70277896
+during	more	5	0.01282156	4.53061656
+dwyer	murphy	5	0.01250000	10.32962443
+each	every	6	0.02291667	3.98503753
+each	more	5	0.01250000	1.32098239
+each	one	9	0.03052083	2.29104487
+each	other	16	0.08431279	5.06992386
+each	reading	8	0.02041667	3.80189966
+each	three	5	0.01281250	4.57249580
+each	through	6	0.02270833	5.07450014
+each	two	6	0.05750000	4.55292924
+each	week	10	0.03322917	5.03743939
+earn	human	44	0.11500000	2.99540057
+earn	human terms	44	0.11500000	3.16877853
+earn	linking	44	0.11500000	2.98645697
+earn	means	44	0.11500000	2.23439165
+earn	more	44	0.11500000	1.89155923
+earn	more human	44	0.11500000	3.27413904
+earn	more human terms	44	0.11500000	3.27413904
+earn	program designed	37	0.09750000	2.47563135
+earn	programs designed	7	0.01750000	2.83230629
+earn	provide	44	0.11500000	2.52692464
+earn	sites	44	0.11500000	2.75321961
+earn commissions	human	44	0.11500000	2.99540057
+earn commissions	human terms	44	0.11500000	3.16877853
+earn commissions	linking	44	0.11500000	2.98645697
+earn commissions	means	44	0.11500000	2.23439165
+earn commissions	more	44	0.11500000	1.89155923
+earn commissions	more human	44	0.11500000	3.27413904
+earn commissions	more human terms	44	0.11500000	3.27413904
+earn commissions	program designed	37	0.09750000	2.47563135
+earn commissions	programs designed	7	0.01750000	2.83230629
+earn commissions	provide	44	0.11500000	2.52692464
+earn commissions	sites	44	0.11500000	2.75321961
+earn commissions	terms	44	0.11500000	2.83719796
+editor	emily	12	0.03000000	4.95199337
+editor	emily temple	12	0.03000000	5.14870366
+editor	first	7	0.01750000	2.75335580
+editor	first novel	7	0.01750000	4.31121418
+editor	guest	5	0.03289474	6.89790352
+editor	hub	14	0.03500000	3.96607505
+editor	lightness	7	0.01750000	4.17098483
+editor	lit	12	0.03000000	4.22951857
+editor	lit hub	12	0.03000000	4.53862308
+editor	managing	8	0.03416667	5.25488931
+editor	note	5	0.03289474	6.89790352
+editor	novel	7	0.01750000	3.10235618
+editor	senior	7	0.03166667	5.68345942
+editor	temple	12	0.03000000	4.95199337
+editors	letters	18	0.11842105	4.49758762
+editors	magazine	18	0.11842105	4.06374804
+editors	poetry	18	0.11842105	2.48835497
+editors	poetry magazine	18	0.11842105	4.20990555
+editors	submit	18	0.11842105	4.90305273
+editors	submit poetry	18	0.11842105	4.67990918
+educator	newsletter	19	0.11875000	4.39055027
+educator	poets	19	0.11875000	3.31419553
+educator newsletter	poets	19	0.11875000	3.53733908
+electric	grove	22	0.05500000	5.62914407
+electric	grove atlantic	22	0.05500000	5.85228762
+electric	literature	22	0.05500000	5.27550403
+electric literature	grove	22	0.05500000	5.85228762
+electric literature	grove atlantic	22	0.05500000	6.07543117
+else	into	5	0.01282156	2.58948928
+else	like	5	0.02000000	3.57766097
+else	love	5	0.01250000	4.36998223
+else	much	6	0.01521739	4.19026654
+else	pretty	5	0.01250000	6.56284401
+else	pretty much	5	0.01250000	7.90912749
+else	something	7	0.02510417	5.30211071
+email	required	10	0.02500000	7.25854272
+emergence	magazine	16	0.04000000	5.85550751
+emily	hub	11	0.02750000	4.33525502
+emily	lit	11	0.02750000	4.75284923
+emily	lit hub	11	0.02750000	5.06195373
+emily	managing	7	0.01750000	5.19618171
+emily	managing editor	7	0.01750000	5.31102097
+emily	senior	5	0.01250000	5.36426548
+emily	senior editor	5	0.01250000	5.71648608
+emily	temple	15	0.03750000	5.78547895
+emily temple	hub	11	0.02750000	4.53196531
+emily temple	lit	11	0.02750000	4.94955952
+emily temple	lit hub	11	0.02750000	5.25866403
+emily temple	managing	7	0.01750000	5.39289201
+emily temple	managing editor	7	0.01750000	5.50773126
+emily temple	senior	5	0.01250000	5.56097578
+emily temple	senior editor	5	0.01250000	5.91319637
+emilytemple	https	6	0.01500000	4.79190225
+emilytemple	https www	6	0.01500000	5.50626207
+emilytemple	net	6	0.01500000	6.96924905
+emilytemple	www	6	0.01500000	5.14050747
+emilytemple net	https	6	0.01500000	5.07958432
+emilytemple net	https www	6	0.01500000	5.79394414
+emilytemple net	www	6	0.01500000	5.42818955
+empty	field	12	0.03000000	7.18979182
+empty	human	12	0.03000000	4.53584561
+empty	leave	12	0.03000000	6.91847672
+end	year	7	0.01812500	4.64987313
+episode	play	15	0.09868421	5.74758528
+essays	personal	8	0.02010417	8.36454109
+even	little	5	0.02719656	4.81198161
+even	more	13	0.06168478	3.13420468
+even	most	8	0.02085145	2.82037146
+even	one	5	0.02709239	2.38880195
+even	own	5	0.01292572	2.44419710
+even	some	7	0.01782156	3.37380062
+even	there	6	0.01541667	2.27602712
+events	past	9	0.05921053	5.34625974
+events	upcoming	9	0.05921053	7.38795938
+ever	one	9	0.03407156	4.14214044
+ever	read	5	0.02021739	4.82018148
+every	here	5	0.02000000	2.14740686
+every	important	12	0.03000000	4.26058091
+every	important stories	12	0.03000000	4.64262574
+every	internet	12	0.03000000	3.50509804
+every	literary	12	0.03000000	3.17984352
+every	literary internet	12	0.03000000	4.10362924
+every	more	5	0.01291667	0.82231784
+every	most	13	0.03260417	2.51902005
+every	most important	12	0.03000000	4.39131131
+every	most important stories	12	0.03000000	4.79677642
+every	one	9	0.03052083	1.75959049
+every	stories	13	0.03271739	3.96432820
+every	there	5	0.01281250	1.34263115
+every	time	5	0.02032156	2.29743168
+every	week	9	0.03041667	4.41754772
+every	year	8	0.02052083	2.15623792
+every day	important	12	0.03000000	4.92897614
+every day	important stories	12	0.03000000	5.31102097
+every day	internet	12	0.03000000	4.17349327
+every day	literary	12	0.03000000	3.84823875
+every day	literary internet	12	0.03000000	4.77202447
+every day	most	12	0.03000000	3.10417257
+every day	most important	12	0.03000000	5.05970654
+every day	most important stories	12	0.03000000	5.46517165
+every day	stories	12	0.03000000	4.54601403
+everyday	life	6	0.01918478	6.32586952
+exciting	really	5	0.03041667	8.04554281
+experience	one	5	0.02688406	3.30714544
+experience	reading	6	0.01500000	4.63657490
+experience	woman	5	0.01689145	5.82456478
+facebook	find	16	0.10526316	4.97250759
+facebook	like	15	0.03750000	3.04471069
+facebook	new	24	0.06000000	2.10432389
+facebook	new window	24	0.06000000	3.86183718
+facebook	opens	24	0.06000000	4.22852890
+facebook	share	25	0.06657895	3.78515726
+facebook	window	24	0.06000000	3.80752519
+facebook opens	new	24	0.06000000	2.73146949
+facebook opens	new window	24	0.06000000	4.48898278
+facebook opens	share	24	0.06000000	4.30825900
+facebook opens	window	24	0.06000000	4.43467079
+family	home	6	0.01541667	5.87194930
+famous	most	5	0.01282156	4.61267514
+famous	writers	5	0.01270833	4.70718658
+fantasy	fiction	5	0.01250000	5.60196124
+fantasy	science	5	0.01250000	8.19224730
+fantasy	science fiction	5	0.01250000	9.23101215
+far	too	5	0.01292572	7.18672231
+farrar	giroux	5	0.06250000	6.92842705
+farrar	straus	5	0.06250000	7.33389216
+farrar straus	giroux	5	0.06250000	7.62157423
+fascinating	most	5	0.01358696	5.30139714
+favorite	new	5	0.01302083	2.20171118
+favorite	new yorker	5	0.01302083	5.12136467
+favorite	one	7	0.01824728	3.02941103
+favorite	year	5	0.01302083	3.48556181
+favorite	yorker	5	0.01302083	4.93736102
+featured	podcasts	8	0.05263158	3.97728936
+featured	podcasts videos	8	0.05263158	7.03965269
+featured	poems	7	0.04605263	4.24138714
+featured	videos	8	0.05263158	5.62258667
+featured podcasts	videos	8	0.05263158	7.47497076
+featuring	filreis	10	0.06578947	7.28259887
+featuring	hosted	10	0.06578947	7.28259887
+feel	like	9	0.02666667	5.03965850
+feeling	know	5	0.01625000	4.99076949
+feeling	little	5	0.01250000	6.19443121
+feels	like	11	0.03166667	5.13815910
+feels	novel	6	0.01510417	5.06731571
+feels like	new	5	0.01270833	4.11776385
+felt	like	7	0.02187500	5.52815428
+female	unlikeable	6	0.01500000	8.27230070
+female characters	unlikeable	6	0.01500000	9.04869059
+festival	film	5	0.02719656	8.87616254
+few	one	6	0.02927083	3.21438116
+few	world	5	0.01270833	4.09589962
+few	years	8	0.03480978	4.84828274
+fiction	fiction non	22	0.05500000	6.45941148
+fiction	non	22	0.05500000	6.26525546
+fiction	non fiction	22	0.05500000	6.26525546
+fiction	podcast	6	0.01500000	3.89561953
+fiction	podcast fiction	6	0.01500000	5.60196124
+fiction	podcast fiction non	6	0.01500000	6.70057353
+fiction	poetry	21	0.09918311	2.72230267
+fiction	science	9	0.02282156	6.26378566
+fiction	women	6	0.01500000	4.04019999
+fiction	work	6	0.04364583	3.92502195
+fiction non	podcast	6	0.01500000	5.80190383
+fiction non fiction	podcast	6	0.01500000	7.34234887
+field	human	12	0.03000000	4.46870631
+field	leave	13	0.03625000	7.04057942
+field empty	human	12	0.03000000	4.94131072
+field empty	leave	12	0.03000000	7.32394183
+filed	under	41	0.10706522	7.95873753
+film	set	5	0.01302989	8.18301536
+films	made	5	0.01302083	8.42325106
+films	six	5	0.01302083	6.49196584
+filreis	hosted	10	0.06578947	7.28259887
+finally	man	5	0.01282156	6.92399471
+finally	time	7	0.01781250	5.01035464
+find	instagram	16	0.10526316	6.42382863
+find	one	5	0.04083333	1.88597247
+find	out	5	0.01645833	2.06783809
+find	poems	18	0.11250000	4.51873140
+find	poets	18	0.11250000	3.21506222
+find	time	5	0.02043478	2.13828061
+find	twitter	17	0.10786732	4.90041319
+fire	long	5	0.03289474	5.33244231
+fire	long nights	5	0.03289474	5.96084303
+fire	nights	5	0.03289474	5.75247476
+fire	snowy	5	0.03289474	5.77852147
+fire	snowy days	5	0.03289474	5.96084303
+first	hub	7	0.01750000	2.22362883
+first	lightness	7	0.01750000	3.12168579
+first	lit	7	0.01750000	2.64122303
+first	lit hub	7	0.01750000	2.95032754
+first	managing	6	0.01500000	3.38238996
+first	managing editor	6	0.01500000	3.49722922
+first	met	5	0.03900768	5.84860448
+first	morrow	6	0.01500000	3.56282650
+first	morrow harpercollins	6	0.01500000	3.65137990
+first	most	6	0.03312500	1.79493683
+first	new	6	0.02302989	0.24780825
+first	novel	16	0.04020833	2.88493052
+first	office	5	0.02473684	5.84860448
+first	one	8	0.02493945	0.81770064
+first	out	7	0.02199728	1.78270093
+first	person	8	0.02781250	4.87328623
+first	place	6	0.01564312	3.75172752
+first	published	9	0.02260417	3.15719322
+first	read	5	0.02709239	2.10046331
+first	season	7	0.01802989	5.30837371
+first	story	7	0.01782156	2.40938444
+first	time	12	0.13302989	3.43639183
+first	two	6	0.01950467	2.20041253
+first	william	7	0.01750000	3.60485989
+first	william morrow	7	0.01750000	3.82422271
+first	william morrow harpercollins	6	0.01500000	3.76916294
+first	women	6	0.01532156	3.20944159
+first	work	5	0.01281250	1.84736634
+first	writing	18	0.04918311	3.69019301
+first	year	6	0.01596467	1.16524428
+first draft	writing	16	0.04000000	6.10824407
+first novel	harpercollins	6	0.01500000	5.10387776
+first novel	hub	7	0.01750000	3.78148720
+first novel	lightness	7	0.01750000	4.67954417
+first novel	lit	7	0.01750000	4.19908141
+first novel	lit hub	7	0.01750000	4.50818592
+first novel	managing	6	0.01500000	4.94024834
+first novel	managing editor	6	0.01500000	5.05508760
+first novel	morrow	7	0.01750000	5.27483556
+first novel	morrow harpercollins	6	0.01500000	5.20923828
+first novel	published	7	0.01750000	4.45911822
+first novel	william	7	0.01750000	5.16271826
+first novel	william morrow	7	0.01750000	5.38208109
+first novel	william morrow harpercollins	6	0.01500000	5.32702131
+five	stories	5	0.01281250	5.94197754
+five	twenty	6	0.01573822	8.90049552
+follow	twitter	20	0.05043478	6.65103564
+forgot	password	6	0.10000000	8.25018289
+found	myself	5	0.01689145	10.02854566
+foundation	know	18	0.11842105	3.38690464
+foundation	know subscribe	18	0.11842105	3.96078671
+foundation	logo	15	0.09868421	4.80808457
+foundation	news	10	0.06578947	3.97800554
+foundation	newsletters	18	0.11842105	3.96078671
+foundation	poetry	20	0.13125000	2.20856212
+foundation	stay	18	0.11842105	3.70712935
+foundation	subscribe	18	0.11842105	2.78695407
+foundation children	poetry	16	0.10526316	4.28011444
+foundation logo	poetry	15	0.09868421	4.28011444
+foundation newsletters	know	18	0.11842105	3.95187643
+foundation newsletters	know subscribe	18	0.11842105	4.52575850
+foundation newsletters	poetry	18	0.11842105	2.67067653
+foundation newsletters	stay	18	0.11842105	4.27210114
+foundation newsletters	subscribe	18	0.11842105	3.35192586
+four	series	5	0.02010417	7.35187675
+fraction	helps	12	0.03260870	4.23499526
+fraction	helps support	12	0.03260870	4.50323964
+fraction	helps support brain	12	0.03260870	4.72638319
+fraction	maintain	12	0.03260870	4.31399764
+fraction	offsetting	12	0.03260870	4.24087537
+fraction	pickings	12	0.03260870	3.16858951
+fraction	site	12	0.03260870	3.67911902
+fraction	support	12	0.03260870	4.50323964
+fraction	support brain	12	0.03260870	4.72638319
+fraction	support brain pickings	12	0.03260870	4.72638319
+fraction	takes	12	0.03260870	4.28678507
+francisco	san	6	0.03375000	9.33637266
+free	get	7	0.01792572	1.86537904
+free	google	5	0.08333333	3.16435176
+free	google play	5	0.08333333	3.51782157
+free	play	5	0.08333333	3.13548749
+free	podcasts	5	0.08333333	3.21757566
+free	podcasts google	5	0.08333333	3.74096512
+free	podcasts google play	5	0.08333333	3.87449651
+free	stitcher	5	0.08333333	3.42251139
+free	stitcher apple	5	0.08333333	3.74096512
+free	stitcher apple podcasts	5	0.08333333	4.21096875
+free	subscribe	8	0.10520833	2.58235987
+free	world	5	0.01250000	1.81463249
+free stitcher	google	5	0.08333333	3.47386445
+free stitcher	google play	5	0.08333333	3.82733426
+free stitcher	play	5	0.08333333	3.44500019
+free stitcher	podcasts	5	0.08333333	3.52708836
+free stitcher	podcasts google	5	0.08333333	4.05047781
+free stitcher	podcasts google play	5	0.08333333	4.18400921
+free stitcher	subscribe	5	0.08333333	2.65877868
+free stitcher apple	google	5	0.08333333	3.83053939
+free stitcher apple	google play	5	0.08333333	4.18400921
+free stitcher apple	play	5	0.08333333	3.80167513
+free stitcher apple	podcasts	5	0.08333333	3.88376330
+free stitcher apple	podcasts google	5	0.08333333	4.40715276
+free stitcher apple	podcasts google play	5	0.08333333	4.54068415
+free stitcher apple	subscribe	5	0.08333333	3.01545362
+friday	monday	7	0.04605263	5.84751434
+friday 11am	monday	7	0.04605263	6.54066152
+friday 11am 4pm	monday	7	0.04605263	7.23380870
+front	row	5	0.01302083	10.28880244
+full	like	5	0.02709239	3.27797169
+full	site	44	0.11500000	5.43956499
+full	view	44	0.11500000	5.88492228
+full site	view	44	0.11500000	6.68942567
+further	into	7	0.01792572	4.98458690
+genre	into	10	0.02500000	2.78736232
+genre	presents	10	0.02500000	5.47793390
+genre	presents voyage	10	0.02500000	6.05295832
+genre	presents voyage into	10	0.02500000	6.74610550
+genre	tor	10	0.02500000	5.24202810
+genre	tor presents	10	0.02500000	5.64749321
+genre	tor presents voyage	10	0.02500000	6.34064039
+genre	voyage	10	0.02500000	5.64749321
+genre	voyage into	10	0.02500000	6.05295832
+get	helps	13	0.03510870	3.51712902
+get	helps support	12	0.03260870	3.71150355
+get	helps support brain	12	0.03260870	3.93464710
+get	here	13	0.03521286	2.13863876
+get	inbox	12	0.03000000	4.22232918
+get	into	5	0.03482456	1.69364539
+get	involved	15	0.09375000	6.01408864
+get	just	7	0.01760417	2.47084517
+get	know	6	0.01541667	1.45549909
+get	link	12	0.03260870	2.51975516
+get	lithub	12	0.03000000	4.43855228
+get	lithub daily	12	0.03000000	4.91547636
+get	little	6	0.02938406	3.56652818
+get	more	6	0.02927083	1.06594369
+get	new	6	0.01573822	0.03259186
+get	new yorker	5	0.01302083	2.76270354
+get	one	5	0.01293478	0.32665375
+get	out	8	0.03470562	2.40416769
+get	percentage	12	0.03260870	2.12111255
+get	price	12	0.03260870	1.96981006
+get	reading	5	0.01250000	2.20537512
+get	same	5	0.02677083	4.38365795
+get	small	12	0.03260870	2.15442968
+get	small percentage	12	0.03260870	2.18399902
+get	want	5	0.03041667	3.51245988
+get	well	5	0.01270833	2.73998785
+get	yorker	5	0.01302083	2.57869990
+get lithub	inbox	12	0.03000000	6.96924905
+get lithub daily	inbox	12	0.03000000	7.66239623
+getty	photograph	6	0.01562500	9.09831141
+giroux	straus	5	0.06250000	6.92842705
+giveaway	today	7	0.01750000	7.46172553
+given	time	6	0.01543478	4.95188737
+glossary	poetic	16	0.10526316	6.35827641
+glossary	poetic terms	16	0.10526316	7.08067895
+glossary	terms	17	0.11151316	4.41572376
+goes	into	26	0.06543478	1.95602126
+goes	much	7	0.01781250	2.08433406
+goes	own	23	0.05793478	2.25312510
+goes	own colossal	23	0.05793478	2.58060817
+goes	own colossal biblioexpenses	23	0.05793478	2.73136593
+goes	percentage	23	0.05793478	2.32749634
+goes	price	23	0.05793478	2.17619385
+goes	privacy	23	0.05793478	2.14540955
+goes	privacy policy	23	0.05793478	2.29822686
+goes	privacy policy tldr	21	0.05250000	2.46767965
+goes	receive	23	0.05793478	2.80637711
+goes	small	23	0.05793478	2.36081347
+goes	small percentage	23	0.05793478	2.39038281
+goes	straight	23	0.05793478	2.55914262
+goes	straight back	23	0.05793478	2.61470289
+goes	straight back into	23	0.05793478	2.66417244
+goes straight	into	23	0.05793478	1.90210907
+goes straight	own	23	0.05793478	2.32094893
+goes straight	own colossal	23	0.05793478	2.64843200
+goes straight	own colossal biblioexpenses	23	0.05793478	2.79918976
+goes straight	percentage	23	0.05793478	2.39532017
+goes straight	policy	23	0.05793478	2.13223594
+goes straight	policy tldr	21	0.05250000	2.45546078
+goes straight	price	23	0.05793478	2.24401768
+goes straight	privacy	23	0.05793478	2.21323338
+goes straight	privacy policy	23	0.05793478	2.36605069
+goes straight	privacy policy tldr	21	0.05250000	2.53550348
+goes straight	receive	23	0.05793478	2.87420094
+goes straight	small	23	0.05793478	2.42863730
+goes straight	small percentage	23	0.05793478	2.45820664
+goes straight back	into	23	0.05793478	1.95355630
+goes straight back	own	23	0.05793478	2.37239616
+goes straight back	own colossal	23	0.05793478	2.69987923
+goes straight back	own colossal biblioexpenses	23	0.05793478	2.85063699
+goes straight back	percentage	23	0.05793478	2.44676740
+goes straight back	policy	23	0.05793478	2.18368317
+goes straight back	policy tldr	21	0.05250000	2.50690800
+goes straight back	price	23	0.05793478	2.29546491
+goes straight back	privacy	23	0.05793478	2.26468061
+goes straight back	privacy policy	23	0.05793478	2.41749791
+goes straight back	privacy policy tldr	21	0.05250000	2.58695071
+goes straight back	receive	23	0.05793478	2.92564816
+goes straight back	small	23	0.05793478	2.48008453
+goes straight back	small percentage	23	0.05793478	2.50965387
+goes straight back	tldr	21	0.05250000	2.46916767
+good	here	5	0.01282156	2.37532209
+good	old	5	0.02418311	4.66608631
+good	one	7	0.01791667	1.89943190
+good	sometimes	5	0.01291667	7.26105543
+good	thing	6	0.09604167	6.73051595
+good	time	9	0.03073822	3.38377591
+good	too	6	0.02947917	4.97610846
+google	new	18	0.04500000	0.84552281
+google	new window	18	0.04500000	2.60303609
+google	opens	18	0.04500000	2.96972781
+google	play	5	0.08333333	3.09153037
+google	podcasts	5	0.08333333	3.17361854
+google	share	18	0.04500000	2.42231232
+google	stitcher	5	0.08333333	3.37855427
+google	stitcher apple	5	0.08333333	3.69700800
+google	stitcher apple podcasts	5	0.08333333	4.16701163
+google	subscribe	5	0.08333333	2.30530886
+google	window	18	0.04500000	2.54872410
+google opens	new	18	0.04500000	2.50832594
+google opens	new window	18	0.04500000	4.26583923
+google opens	share	18	0.04500000	4.08511545
+google opens	window	18	0.04500000	4.21152724
+google play	podcasts	5	0.08333333	3.52708836
+google play	stitcher	5	0.08333333	3.73202408
+google play	stitcher apple	5	0.08333333	4.05047781
+google play	stitcher apple podcasts	5	0.08333333	4.52048144
+google play	subscribe	5	0.08333333	2.65877868
+great	like	5	0.01281250	1.95987200
+great	make	7	0.02552989	3.97011183
+great	more	5	0.01302989	0.97915907
+great	new	6	0.01541667	0.73450949
+great	one	8	0.04188406	2.22419991
+great	other	11	0.05000000	4.16407261
+great	out	5	0.02010417	2.58075415
+great	there	5	0.02698822	2.23572419
+great	words	5	0.02000000	6.03830754
+great	year	6	0.11032156	3.98631029
+ground	listen	6	0.03291667	5.10387776
+ground	news	6	0.03291667	5.39262205
+ground	news report	5	0.03041667	6.16868866
+ground	report	5	0.03041667	6.16868866
+ground listen	listen	6	0.03291667	5.10387776
+ground listen	news	6	0.03291667	5.39262205
+ground listen	news report	5	0.03041667	6.16868866
+ground listen	report	5	0.03041667	6.16868866
+group	one	5	0.01260417	4.60799817
+grove	literature	22	0.05500000	5.27550403
+grove atlantic	literature	22	0.05500000	5.49864758
+guide	poem	7	0.04605263	6.17955198
+guides	poem	16	0.10526316	5.12349931
+guin	ursula	6	0.01500000	10.14730288
+hard	now	5	0.01625000	5.10338783
+hard	time	5	0.02698822	5.08124229
+harpercollins	here	6	0.01500000	3.11590668
+harpercollins	june	6	0.01500000	5.50654175
+harpercollins	lightness	6	0.01500000	4.96364842
+harpercollins	morrow	6	0.01500000	5.55893981
+harpercollins	novel	6	0.01500000	3.89501976
+harpercollins	published	6	0.01500000	4.74322247
+harpercollins	william	6	0.01500000	5.44682251
+harpercollins	william morrow	6	0.01500000	5.66618534
+harvey	weinstein	5	0.01270833	10.31309513
+haven	one	5	0.01250000	4.60799817
+head	over	6	0.02293478	6.39166162
+hear	one	6	0.01563406	4.60799817
+helen	rosner	5	0.01302083	10.28880244
+helps	offsetting	12	0.03260870	4.23499526
+helps	percentage	12	0.03260870	2.90696852
+helps	pickings	12	0.03260870	3.16270940
+helps	price	12	0.03260870	2.75566603
+helps	small	12	0.03260870	2.94028565
+helps	small percentage	12	0.03260870	2.96985499
+helps	support	12	0.03260870	4.49735952
+helps	support brain	12	0.03260870	4.72050307
+helps	support brain pickings	12	0.03260870	4.72050307
+helps support	offsetting	12	0.03260870	4.50323964
+helps support	percentage	12	0.03260870	3.17521290
+helps support	pickings	12	0.03260870	3.43095377
+helps support	price	12	0.03260870	3.02391041
+helps support	small	12	0.03260870	3.20853003
+helps support	small percentage	12	0.03260870	3.23809937
+helps support brain	offsetting	12	0.03260870	4.72638319
+helps support brain	percentage	12	0.03260870	3.39835645
+helps support brain	pickings	12	0.03260870	3.65409733
+helps support brain	price	12	0.03260870	3.24705396
+helps support brain	small	12	0.03260870	3.43167358
+helps support brain	small percentage	12	0.03260870	3.46124292
+here	june	6	0.01500000	3.08031573
+here	least	5	0.01250000	3.43519409
+here	link	44	0.11500000	3.18451143
+here	list	7	0.01781250	3.03770807
+here	listen	8	0.05263158	2.97791260
+here	literary	5	0.01250000	1.13433066
+here	love	7	0.02510417	2.57665171
+here	morrow harpercollins	6	0.01500000	3.22126720
+here	one	5	0.02666667	0.45455121
+here	percentage	44	0.11500000	2.78586882
+here	please	5	0.05532156	5.41849177
+here	price	44	0.11500000	2.63456633
+here	price privacy	9	0.02445652	3.62673230
+here	price privacy policy	9	0.02445652	3.80905386
+here	receive	33	0.08499547	2.96241543
+here	small	44	0.11500000	2.81918595
+here	small percentage	44	0.11500000	2.84875529
+here	some	11	0.04197917	2.31215307
+here	still	5	0.01635417	3.28461869
+here	there	7	0.01760417	0.49030139
+here	very	5	0.02687500	2.57625878
+here	well	6	0.09604167	4.16691516
+here	whenever	7	0.01750000	1.13195391
+here	william morrow harpercollins	6	0.01500000	3.33905023
+high	school	7	0.02189312	8.85820875
+him	love	5	0.02688406	4.81418250
+him	went	6	0.02937500	6.44479434
+him	year	5	0.01313406	2.70899303
+history	literature	6	0.01500000	4.42343523
+history	mission	6	0.03750000	7.68579617
+history	month	6	0.03848684	5.29348496
+history	most	6	0.01552989	2.87460687
+history	much	5	0.01291667	3.80301475
+home	into	5	0.02032156	1.01286541
+home	learn	17	0.10776316	5.57686747
+home	magazine	16	0.10526316	3.52856722
+home	more	6	0.01552989	0.28997942
+home	podcasts	9	0.05921053	2.92736901
+home	poems	16	0.10526316	3.90036233
+home	poetry	16	0.10526316	1.95317415
+home	poetry magazine	16	0.10526316	3.67472473
+home	poets	9	0.05921053	2.02132900
+home	prose	7	0.04605263	4.04433252
+home	town	7	0.03593750	5.51295820
+home	video	9	0.05921053	4.81107734
+home	visit	9	0.05105263	5.87194930
+hope	one	6	0.02938406	4.60799817
+house	there	5	0.05307018	4.64799896
+house	white	5	0.02697917	6.69776604
+https	net	6	0.01500000	4.38643714
+https	org	44	0.11456522	3.81556004
+https	themarginalian	23	0.05750000	4.79190225
+https	themarginalian org	23	0.05750000	5.07958432
+https	www	51	0.14623188	4.83483897
+https	www brainpickings	21	0.05706522	5.48504943
+https	www brainpickings org	21	0.05706522	6.17819661
+https	www emilytemple	6	0.01500000	5.48504943
+https	www emilytemple net	6	0.01500000	6.17819661
+https	www themarginalian	23	0.05750000	5.48504943
+https	www themarginalian org	23	0.05750000	6.17819661
+https www	net	6	0.01500000	5.10079696
+https www	org	44	0.11456522	4.52991986
+https www	themarginalian	23	0.05750000	5.50626207
+https www	themarginalian org	23	0.05750000	5.79394414
+https www brainpickings	org	21	0.05706522	5.75157226
+https www emilytemple	net	6	0.01500000	8.35554341
+https www themarginalian	org	23	0.05750000	5.75157226
+hub	lightness	7	0.01750000	3.64125786
+hub	lit	22	0.05500000	4.30592740
+hub	literary	23	0.13833333	4.48795302
+hub	managing	6	0.01500000	3.90196203
+hub	managing editor	6	0.01500000	4.01680129
+hub	most	5	0.09333333	3.35039792
+hub	novel	7	0.01750000	2.57262920
+hub	published	7	0.01750000	3.42083191
+hub	radio	15	0.03750000	4.88153421
+hub	senior	5	0.01250000	4.22419648
+hub	senior editor	5	0.01250000	4.57641708
+hub	temple	11	0.02750000	4.33525502
+hub daily	lit	10	0.02500000	6.78577075
+hub radio	lit	15	0.03750000	6.78577075
+human	leave	12	0.03000000	4.19739121
+human	linking	44	0.11500000	3.14955125
+human	means	44	0.11500000	2.39748593
+human	more	44	0.11500000	2.05465350
+human	most	6	0.01586051	0.84433416
+human	one	5	0.01347373	0.00000000
+human	terms	45	0.11760417	3.02268458
+human	whenever	44	0.11500000	3.23065128
+human terms	linking	44	0.11500000	3.32292921
+human terms	means	44	0.11500000	2.57086389
+human terms	more	44	0.11500000	2.22803146
+human terms	whenever	44	0.11500000	3.40402924
+hundred	one	5	0.02677083	3.07019092
+hundred	six	5	0.02708333	5.65891132
+hundred	three	5	0.04125906	6.65218779
+hundred	two	5	0.01666667	4.22479758
+hundred	years	5	0.01282156	3.79460060
+identity	much	5	0.01250000	6.41405319
+important	internet	12	0.03000000	4.04276286
+important	literary	12	0.03000000	3.71750834
+important	literary internet	12	0.03000000	4.64129406
+important	most	15	0.03770833	3.20212589
+important	stories	12	0.03000000	4.41528362
+important	stories every	12	0.03000000	5.18029056
+important	stories every day	12	0.03000000	5.33444124
+important stories	internet	12	0.03000000	4.42480769
+important stories	literary	12	0.03000000	4.09955318
+important stories	literary internet	12	0.03000000	5.02333890
+important stories	most	12	0.03000000	3.35548699
+important stories every	internet	12	0.03000000	4.76127993
+important stories every	literary	12	0.03000000	4.43602541
+important stories every	literary internet	12	0.03000000	5.35981113
+important stories every	most	12	0.03000000	3.69195923
+importantly	most	5	0.01250000	5.30139714
+inbox	lithub	12	0.03000000	6.08685987
+inbox	lithub daily	12	0.03000000	6.56378394
+independent	most	5	0.01260417	5.30139714
+internet	literary	12	0.03000000	2.96202547
+internet	most	12	0.03000000	2.21795929
+internet	most important	12	0.03000000	4.17349327
+internet	most important stories	12	0.03000000	4.57895837
+internet	rest	21	0.05250000	4.29127630
+internet	shedding crumbs	21	0.05250000	3.73166051
+internet	stories	13	0.03250000	3.73984346
+internet	stories every	12	0.03000000	4.42480769
+internet	stories every day	12	0.03000000	4.57895837
+internet	uses	21	0.05250000	5.27210555
+internet uses	rest	21	0.05250000	5.42880401
+internet uses	shedding crumbs	21	0.05250000	4.86918822
+interviews	paris	6	0.10000000	2.83790460
+interviews	paris review	6	0.10000000	3.13124143
+interviews	paris review writers	6	0.10000000	3.48800896
+interviews	quotes	6	0.10000000	3.20032689
+interviews	quotes biography	6	0.10000000	3.48800896
+interviews	review	6	0.10000000	2.80280626
+interviews	review writers	6	0.10000000	3.38264844
+interviews	review writers quotes	6	0.10000000	3.73932339
+interviews	writers	6	0.10000000	2.83982925
+interviews	writers quotes	6	0.10000000	3.48800896
+interviews	writers quotes biography	6	0.10000000	3.89347407
+interviews artists	paris	6	0.10000000	2.91794731
+interviews artists	paris review	6	0.10000000	3.21128413
+interviews artists	paris review writers	6	0.10000000	3.56805167
+interviews artists	quotes	6	0.10000000	3.28036959
+interviews artists	quotes biography	6	0.10000000	3.56805167
+interviews artists	review	6	0.10000000	2.88284897
+interviews artists	review writers	6	0.10000000	3.46269115
+interviews artists	review writers quotes	6	0.10000000	3.81936609
+interviews artists	writers	6	0.10000000	2.91987195
+interviews artists	writers quotes	6	0.10000000	3.56805167
+interviews artists	writers quotes biography	6	0.10000000	3.97351677
+into	just	5	0.01250000	1.09893645
+into	life	8	0.03233362	1.93121087
+into	like	10	0.03678895	1.26258561
+into	love	11	0.04357456	2.69418652
+into	more	6	0.03335145	0.16695160
+into	much	7	0.02521739	1.77082090
+into	new	8	0.02782156	0.00000000
+into	now	5	0.02032156	1.22293597
+into	off	7	0.03969656	2.73650646
+into	one	11	0.11658062	1.49581500
+into	other	5	0.01302989	1.06723301
+into	out	9	0.04447917	1.62278533
+into	own	27	0.08252717	1.94578819
+into	own colossal	23	0.05793478	1.91946158
+into	own colossal biblioexpenses	23	0.05793478	2.07021934
+into	past	6	0.02959239	2.24930519
+into	people	6	0.02948822	1.83701398
+into	percentage	23	0.05793478	1.66634975
+into	play	6	0.02260417	0.99495335
+into	policy	23	0.05793478	1.40326552
+into	policy tldr	21	0.05250000	1.72649036
+into	presents	11	0.02771739	3.12645236
+into	presents voyage	10	0.02500000	3.59829253
+into	price	23	0.05793478	1.51504726
+into	privacy	23	0.05793478	1.48426296
+into	privacy policy	23	0.05793478	1.63708027
+into	privacy policy tldr	21	0.05250000	1.80653306
+into	small percentage	23	0.05793478	1.72923622
+into	some	8	0.04671601	1.98516164
+into	something	5	0.01281250	1.70495754
+into	song	5	0.02042572	4.98458690
+into	straight	24	0.06053895	1.94196504
+into	straight back	23	0.05793478	1.95355630
+into	time	6	0.01586051	0.44563259
+into	tldr	21	0.05250000	1.68875003
+into	together	5	0.02053895	4.98458690
+into	too	5	0.01260417	1.84998358
+into	tor	10	0.02500000	2.78736232
+into	tor presents	10	0.02500000	3.19282743
+into	tor presents voyage	10	0.02500000	3.88597461
+into	voyage	10	0.02500000	3.19282743
+into	walk	6	0.02722945	4.98458690
+into	way	7	0.03960145	2.43425138
+into	white	5	0.01260417	2.44860556
+into	years	6	0.01573822	0.95391913
+into genre	presents	10	0.02500000	5.88339901
+into genre	presents voyage	10	0.02500000	6.45842342
+into genre	tor	10	0.02500000	5.64749321
+into genre	tor presents	10	0.02500000	6.05295832
+into genre	tor presents voyage	10	0.02500000	6.74610550
+into genre	voyage	10	0.02500000	6.05295832
+iris	murdoch	5	0.01250000	10.32962443
+issue	january	6	0.03947368	6.61648036
+issue	poetry	8	0.06271930	2.17991091
+issue	view	18	0.11842105	5.22479946
+issue	winter	5	0.08333333	6.22871483
+issues	more	16	0.10493421	2.88244032
+issues	recent	16	0.11535088	6.40245304
+james	laughlin	15	0.09375000	6.38317200
+james	laughlin award	15	0.09375000	7.07631918
+jane	mayer	5	0.01302083	9.61585797
+jean	luc	5	0.01302083	10.28880244
+jobs	poets	15	0.09375000	4.92363344
+john	poet	5	0.03289474	7.07362773
+july	published	5	0.01293478	7.04580757
+june	lightness	6	0.01500000	4.92805747
+june	morrow	6	0.01500000	5.52334886
+june	morrow harpercollins	6	0.01500000	5.61190226
+june	published	8	0.02043478	5.01681981
+june	william	6	0.01500000	5.41123157
+june	william morrow	6	0.01500000	5.63059439
+june	william morrow harpercollins	6	0.01500000	5.72968530
+just	know	5	0.01260417	1.68396270
+just	life	5	0.04093750	3.62653694
+just	like	9	0.02689145	2.40858349
+just	little	5	0.01302989	3.18320729
+just	new	5	0.01282156	0.25751273
+just	one	9	0.02292572	1.32887871
+just	out	7	0.03197917	2.75223616
+just	people	5	0.02021739	2.91895325
+just	read	5	0.01646739	2.19796204
+just	right	16	0.04010417	4.36255811
+just	right book	14	0.03500000	6.44397399
+just	same	5	0.01677989	4.34641153
+just	through	6	0.01542572	4.01178844
+just	time	6	0.01520833	1.86303101
+just	too	5	0.02688406	4.06687669
+just	went	6	0.04741228	5.77998271
+kaplan	life	14	0.03500000	4.93957516
+kaplan	literary	14	0.03500000	4.65916896
+kaplan	literary life	14	0.03500000	6.81509837
+kaplan	mitchell	14	0.03500000	6.52741629
+keep	one	5	0.02688406	2.40456664
+keep	reading	6	0.10000000	5.63111609
+keep	want	6	0.10000000	6.04893879
+keep reading	want	6	0.10000000	6.93873361
+kids	poems	5	0.03125000	6.22730262
+kind	like	6	0.01552989	4.49419069
+kind	one	5	0.01282156	3.38239591
+kind	some	6	0.01532156	4.96437154
+know	like	5	0.02021739	1.24065874
+know	little	5	0.01250000	2.25903024
+know	more	8	0.02760417	0.55454455
+know	never	7	0.02188406	4.91216749
+know	newsletters	18	0.11842105	3.61540420
+know	now	6	0.02927083	2.16457269
+know	old	5	0.03427083	3.31498526
+know	one	13	0.05502551	1.32175625
+know	only	6	0.01510417	3.45263313
+know	out	5	0.02010417	1.40541896
+know	people	7	0.02542572	2.26551185
+know	poetry	21	0.14758772	1.98049841
+know	poetry foundation	18	0.11842105	3.65589556
+know	poetry foundation newsletters	18	0.11842105	4.17501998
+know	seems	5	0.02698822	4.34271502
+know	some	7	0.03197917	2.18288683
+know	stay	19	0.12092105	3.38263819
+know	subscribe	18	0.11842105	2.44157155
+know	time	5	0.01271739	0.80149829
+know	well	5	0.04104167	3.45954341
+know subscribe	newsletters	18	0.11842105	4.18928626
+know subscribe	poetry	18	0.11842105	2.33420429
+know subscribe	poetry foundation	18	0.11842105	4.22977763
+know subscribe	poetry foundation newsletters	18	0.11842105	4.74890205
+know subscribe	stay	18	0.11842105	3.93562890
+lane	maiden	15	0.09375000	3.81491174
+lane	new	15	0.09375000	1.92053927
+lane	new york	15	0.09375000	3.51081704
+lane	poets	15	0.09375000	2.72640886
+lane	suite	15	0.09375000	3.81491174
+lane	york	15	0.09375000	3.24071189
+lane suite	maiden	15	0.09375000	3.93269478
+lane suite	new	15	0.09375000	2.03832231
+lane suite	new york	15	0.09375000	3.62860008
+lane suite	poets	15	0.09375000	2.84419190
+lane suite	york	15	0.09375000	3.35849493
+larson	sarah	7	0.01822917	9.43014082
+last	one	6	0.01542572	2.26658113
+last	over	5	0.03062500	4.73602470
+last	two	5	0.03438406	4.69664655
+last	year	17	0.04386322	4.10523715
+last	years	7	0.03606717	4.57652237
+late	world	5	0.02494518	6.32385026
+later	years	9	0.04448822	6.06859287
+latest	reviews	8	0.05263158	6.14434688
+latest book	reviews	8	0.05263158	7.27413479
+least	one	9	0.03666667	3.70083992
+leftanglerightarrow	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.51675837
+leftanglerightarrow downarrowrightbarscalendarcaret	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	3.92222348
+leftanglerightarrow downarrowrightbarscalendarcaret downcartchildrenhighlightlearningresourceslistmapmarkeropenbookp1pinpoetry	magazineprintquoteleftquoterightslideshowtagaudiotagvideoteenstrash	16	0.10526316	4.32768859
+less	little	6	0.02260417	6.04248693
+less	more	5	0.01281250	2.97805015
+less	much	7	0.02510417	5.53409937
+letters	magazine	18	0.11842105	4.06374804
+letters	poetry	18	0.11842105	2.48835497
+letters	poetry magazine	18	0.11842105	4.20990555
+letters	submit	18	0.11842105	4.90305273
+letters	submit poetry	18	0.11842105	4.67990918
+library	more	19	0.11125000	2.71631548
+library	public	7	0.01771739	4.92706462
+library	texts	17	0.10625000	4.94297772
+library	texts books	17	0.10625000	5.63612490
+library	texts books more	17	0.10625000	6.32927208
+library texts	more	17	0.10625000	3.43200427
+library texts books	more	17	0.10625000	4.53061656
+lic	reading	6	0.01500000	5.42229862
+lic	reading series	6	0.01500000	9.04869059
+lic	series	6	0.01500000	7.01180866
+lic reading	series	6	0.01500000	8.11042095
+life	literary	14	0.03500000	3.07132783
+life	love	5	0.02087529	3.29956159
+life	meaning	6	0.01940051	6.32586952
+life	mitchell	14	0.03500000	4.93957516
+life	mitchell kaplan	14	0.03500000	5.22725723
+life	new	5	0.02395833	0.76459650
+life	one	8	0.02064312	1.10589650
+life	out	5	0.02698822	2.46444769
+life	own	7	0.02521739	2.10147708
+life	real	11	0.04229167	6.32586952
+life	there	5	0.01281250	1.07996478
+life	time	5	0.02043478	2.04032149
+life	writing	10	0.03260417	3.75634778
+life	years	6	0.02969656	2.93014045
+light	new	7	0.19096301	4.11776385
+lightness	lit	7	0.01750000	4.05885207
+lightness	lit hub	7	0.01750000	4.36795657
+lightness	managing editor	6	0.01500000	4.91485826
+lightness	morrow	7	0.01750000	5.13460622
+lightness	morrow harpercollins	6	0.01500000	5.06900893
+lightness	novel	7	0.01750000	3.47068617
+lightness	published	7	0.01750000	4.31888888
+lightness	william	7	0.01750000	5.02248892
+lightness	william morrow	7	0.01750000	5.24185175
+lightness	william morrow harpercollins	6	0.01500000	5.18679197
+like	look	8	0.03200467	3.80047167
+like	looks	6	0.04084978	5.52815428
+like	love	7	0.02178728	2.54460673
+like	man	7	0.01782156	3.34818919
+like	maybe	6	0.02250000	5.52815428
+like	more	12	0.03427989	0.73797668
+like	most	6	0.02916667	1.34722485
+like	much	8	0.02750000	2.40104040
+like	new	8	0.02063406	0.00000000
+like	novel	6	0.01510417	1.58537670
+like	often	6	0.02281250	4.75180816
+like	once	5	0.01314312	3.44570212
+like	one	9	0.03730072	0.89981213
+like	other	7	0.03220562	2.51569519
+like	out	9	0.03720562	1.98779152
+like	own	5	0.02709239	1.37548089
+like	past	5	0.01677989	2.22553652
+like	people	7	0.01825634	1.90110280
+like	say	5	0.03802083	5.10548640
+like	seems	9	0.03742301	4.63643999
+like	some	7	0.02510417	1.90767595
+like	something	9	0.03042572	3.11339213
+like	sound	5	0.01292572	5.52815428
+like	sounds	10	0.02552989	5.52815428
+like	still	10	0.03667572	4.20191358
+like	there	7	0.05000906	1.64403243
+like	through	8	0.02437500	3.55349021
+like	time	10	0.04687500	2.07285226
+like	too	7	0.03197917	3.32460817
+like	very	6	0.01543478	2.13134838
+like	want	7	0.03563406	3.18483668
+like	ways	5	0.01303895	3.12493675
+like	well	5	0.01282156	2.26292351
+like	woman	6	0.02635417	3.53457116
+like	world	5	0.02010417	1.99757856
+like	wrote	5	0.01282156	3.96742883
+like	year	5	0.01291667	0.63293415
+link	new	6	0.01875000	0.07004513
+link	percentage	44	0.11500000	3.24381765
+link	receive	32	0.08239130	3.38924619
+link	small	44	0.11500000	3.27713478
+link	small percentage	44	0.11500000	3.30670412
+link	subscription	6	0.10000000	5.87644061
+link	whenever	7	0.01750000	1.58990274
+link here	percentage	7	0.01750000	3.39835645
+link here	price	7	0.01750000	3.24705396
+link here	receive	7	0.01750000	3.87723722
+link here	small	7	0.01750000	3.43167358
+link here	small percentage	7	0.01750000	3.46124292
+link here	whenever	7	0.01750000	3.62717279
+linkedin	new	24	0.06000000	2.33999062
+linkedin	new window	24	0.06000000	4.09750391
+linkedin	opens	24	0.06000000	4.46419563
+linkedin	share	24	0.06000000	3.91678014
+linkedin	window	24	0.06000000	4.04319192
+linkedin opens	new	24	0.06000000	2.52513306
+linkedin opens	new window	24	0.06000000	4.28264634
+linkedin opens	share	24	0.06000000	4.10192257
+linkedin opens	window	24	0.06000000	4.22833435
+linking	means	44	0.11500000	2.38854233
+linking	more	44	0.11500000	2.04570991
+linking	more human	44	0.11500000	3.42828972
+linking	more human terms	44	0.11500000	3.42828972
+linking	sites	44	0.11500000	2.90737029
+linking	terms	44	0.11500000	2.99134864
+list	one	5	0.01291667	1.90583248
+list	own	5	0.01250000	2.66847124
+list	reading	6	0.01500000	3.96827695
+list	some	6	0.01531250	3.47982624
+list	way	5	0.02000000	4.36119996
+list	well	6	0.01520833	4.50015370
+list	year	9	0.02333333	3.29081327
+listen	news	6	0.03291667	3.83028555
+listen	news page	6	0.03291667	5.06516325
+listen	news report	6	0.03291667	4.68534057
+listen	page	6	0.03291667	3.99951105
+listen	part	6	0.03291667	4.83194405
+listen	plg	5	0.03041667	6.45145761
+listen	plz	6	0.03291667	5.79702494
+listen	question	5	0.02666667	6.45145761
+listen	radio	5	0.02666667	4.62388869
+listen	really	5	0.04458333	5.43900744
+listen	report	6	0.03291667	4.68534057
+listen	thumbnail	5	0.03041667	5.75831043
+listening	watching	7	0.01822917	8.56603584
+listening	week	7	0.01822917	6.57622702
+listi	otherppl	12	0.03000000	7.66239623
+lists	reading	22	0.05500000	6.52091091
+lit	managing	6	0.01500000	4.31955624
+lit	managing editor	6	0.01500000	4.43439549
+lit	novel	7	0.01750000	2.99022341
+lit	published	6	0.01500000	3.68427544
+lit	radio	15	0.03750000	5.29912842
+lit	senior	5	0.01250000	4.64179069
+lit	senior editor	5	0.01250000	4.99401128
+lit	temple	11	0.02750000	4.75284923
+lit hub	managing	6	0.01500000	4.62866074
+lit hub	managing editor	6	0.01500000	4.74350000
+lit hub	novel	7	0.01750000	3.29932792
+lit hub	published	7	0.01750000	4.14753063
+lit hub	radio	15	0.03750000	5.60823293
+lit hub	senior	5	0.01250000	4.95089520
+lit hub	senior editor	5	0.01250000	5.30311579
+lit hub	temple	11	0.02750000	5.06195373
+literary	mitchell	14	0.03500000	4.65916896
+literary	mitchell kaplan	14	0.03500000	4.94685104
+literary	most	14	0.11583333	3.24365977
+literary	most important	12	0.03000000	3.84823875
+literary	most important stories	12	0.03000000	4.25370386
+literary	new	5	0.01250000	0.00000000
+literary	stories	12	0.03000000	3.33454623
+literary	stories every	12	0.03000000	4.09955318
+literary	stories every day	12	0.03000000	4.25370386
+literary hub	new	5	0.01250000	2.59170755
+literary internet	most	12	0.03000000	2.81649049
+literary internet	most important	12	0.03000000	4.77202447
+literary internet	most important stories	12	0.03000000	5.17748958
+literary internet	stories	12	0.03000000	4.25833195
+literary internet	stories every	12	0.03000000	5.02333890
+literary internet	stories every day	12	0.03000000	5.17748958
+literary life	mitchell	14	0.03500000	6.81509837
+literary life	mitchell kaplan	14	0.03500000	7.10278044
+literature	other	5	0.02666667	3.68375635
+literature	some	7	0.06000000	4.13577434
+lithub	subscribe	12	0.03000000	3.38582741
+lithub daily	subscribe	12	0.03000000	3.86275148
+little	more	15	0.08042572	3.08993789
+little	one	6	0.02293478	1.91264008
+little	out	5	0.01303895	2.43845883
+little	there	5	0.02709239	2.53026726
+little bit	more	6	0.02938406	4.53061656
+lives	poetry	5	0.03223684	3.31186397
+lives	poets	5	0.03223684	3.95538297
+living	world	5	0.01292572	6.32385026
+llc	marginalian	14	0.03500000	2.44474676
+llc	marginalian participates	14	0.03500000	2.44474676
+llc	participates	37	0.09750000	2.52478947
+llc	pickings	23	0.06250000	2.34847087
+llc	pickings participates	23	0.06250000	2.77016916
+llc	program	37	0.09750000	2.06623228
+llc	program designed	37	0.09750000	2.33938625
+llc	services	37	0.09750000	2.34323982
+llc associates	marginalian	14	0.03500000	2.49903985
+llc associates	marginalian participates	14	0.03500000	2.49903985
+llc associates	participates	37	0.09750000	2.57908255
+llc associates	pickings	23	0.06250000	2.40276395
+llc associates	pickings participates	23	0.06250000	2.82446225
+llc associates	program	37	0.09750000	2.12052536
+llc associates	program designed	37	0.09750000	2.39367933
+llc associates	provide	37	0.09750000	2.27989287
+llc associates	services	37	0.09750000	2.39753290
+llc associates program	marginalian	14	0.03500000	2.49903985
+llc associates program	marginalian participates	14	0.03500000	2.49903985
+llc associates program	participates	37	0.09750000	2.57908255
+llc associates program	pickings	23	0.06250000	2.40276395
+llc associates program	pickings participates	23	0.06250000	2.82446225
+llc associates program	program	37	0.09750000	2.12052536
+llc associates program	program designed	37	0.09750000	2.39367933
+llc associates program	provide	37	0.09750000	2.27989287
+llc associates program	services	37	0.09750000	2.39753290
+logo	poetry	15	0.09868421	3.18150215
+logo	poetry foundation	15	0.09868421	5.07707549
+long	nights	6	0.03549890	5.38258474
+long	perfect	6	0.03539474	5.39310566
+long	snowy	5	0.03289474	5.33244231
+long	snowy days	5	0.03289474	5.51476387
+long	time	8	0.03855978	3.47362511
+long	ultimately	5	0.01250000	7.12420178
+long nights	perfect	5	0.03289474	5.94825591
+long nights	snowy	5	0.03289474	5.96084303
+long nights	snowy days	5	0.03289474	6.14316458
+look	one	5	0.02042572	2.43122878
+looking	more	5	0.01250000	4.53061656
+loud	out	17	0.10786732	4.61614412
+loud	poetry	16	0.10526316	3.17328944
+loud	poetry out	16	0.10526316	7.09206460
+love	much	10	0.02553895	3.58938400
+love	new	5	0.01281250	0.60331121
+love	one	9	0.02303895	1.68031050
+love	out	6	0.02282156	2.76136232
+love	story	7	0.01792572	3.35708711
+love	there	6	0.01543478	1.73077675
+love	work	8	0.03564145	3.81232899
+lurking	nefarious	21	0.05250000	3.43921879
+lurking	nefarious third	21	0.05250000	3.55700183
+lurking	nefarious third parties	21	0.05250000	3.69053322
+lurking	parties	21	0.05250000	3.93169528
+lurking	safe	21	0.05250000	3.11071473
+lurking	safe there	21	0.05250000	3.15153672
+lurking	shedding	21	0.05250000	3.76464119
+lurking	shedding crumbs	21	0.05250000	3.69053322
+lurking	there	21	0.05250000	2.49407772
+lurking	third	21	0.05250000	3.69053322
+lurking	third parties	21	0.05250000	3.84468390
+lurking	watch	21	0.05250000	3.62137328
+made	poems	5	0.02903318	5.85678712
+magazine	new	5	0.05500000	1.12525147
+magazine	podcast	9	0.05921053	4.42360264
+magazine	podcastjanuary	5	0.03289474	4.75689522
+magazine	poetry	19	0.12500000	2.10858261
+magazine	prose	11	0.07236842	4.47987586
+magazine	submit poetry	18	0.11842105	4.24606960
+magazine archive	poetry	16	0.10526316	4.28011444
+magazine home	poetry	16	0.10526316	4.28011444
+magazine podcast	poetry	9	0.05921053	4.28011444
+magazine podcastjanuary	poetry	5	0.03289474	4.28011444
+maiden	new	15	0.09375000	1.81517876
+maiden	new york	15	0.09375000	3.40545653
+maiden	poets	15	0.09375000	2.62104835
+maiden	suite	15	0.09375000	3.70955123
+maiden	york	15	0.09375000	3.13535138
+maiden lane	new	15	0.09375000	2.03832231
+maiden lane	new york	15	0.09375000	3.62860008
+maiden lane	poets	15	0.09375000	2.84419190
+maiden lane	suite	15	0.09375000	3.93269478
+maiden lane	york	15	0.09375000	3.35849493
+maiden lane suite	new	15	0.09375000	2.17185370
+maiden lane suite	new york	15	0.09375000	3.76213147
+maiden lane suite	poets	15	0.09375000	2.97772329
+maiden lane suite	york	15	0.09375000	3.49202632
+main	skip	19	0.06406250	6.46695754
+main content	skip	19	0.06406250	7.16010472
+maintain	much	12	0.03260870	3.92222610
+maintain	much appreciated	12	0.03260870	5.22071892
+maintain	much appreciated privacy	5	0.01358696	5.26950908
+maintain	offsetting	12	0.03260870	4.31399764
+maintain	privacy	5	0.01358696	1.92841538
+maintain	privacy policy	5	0.01358696	2.08123268
+maintain	site	12	0.03260870	3.75224129
+maintain	takes	12	0.03260870	4.35990734
+maintain	very	12	0.03260870	4.23009651
+maintain	very much	12	0.03260870	5.07339420
+maintain	very much appreciated	12	0.03260870	5.43202801
+make	more	7	0.01791667	1.40996025
+make	new	5	0.04512061	1.92071539
+make	one	8	0.02781250	1.92709605
+make	out	6	0.02303895	2.82932915
+make	sense	5	0.01689145	5.94200072
+make	time	9	0.03041667	2.96116960
+make	way	6	0.02281250	3.74707280
+makes	more	5	0.01314312	3.10786533
+makes	most	6	0.01586051	4.06658000
+makes	some	5	0.01281250	4.56361283
+male	white	5	0.02010417	7.78534430
+man	old	6	0.01552989	4.75712204
+man	one	5	0.02698822	2.84302488
+man	story	5	0.02687500	4.76654674
+man	way	6	0.01542572	4.30181445
+man	white	6	0.01531250	5.45363985
+man	young	5	0.02687500	5.54363786
+managing	novel	6	0.01500000	3.73139034
+managing	temple	7	0.01750000	5.19618171
+managing editor	novel	6	0.01500000	3.84622960
+managing editor	temple	7	0.01750000	5.31102097
+many	more	6	0.02645833	1.80575500
+many	one	6	0.01573822	1.36365789
+many	ones	5	0.01281250	5.71906972
+many	other	7	0.01813406	3.26811225
+many	people	8	0.03480072	3.87299463
+many	there	6	0.01541667	1.79404353
+many	things	5	0.01313406	4.42193445
+many	time	8	0.10135417	4.17075484
+many	too	5	0.01302989	3.75353564
+many	year	5	0.01281250	1.95160301
+marginalian	org	7	0.01750000	2.16805333
+marginalian	participates	21	0.05250000	2.98026500
+marginalian	program	14	0.03500000	2.11624270
+marginalian	services	14	0.03500000	2.39325024
+marginalian	services llc	14	0.03500000	2.55645075
+marginalian	services llc associates	14	0.03500000	2.61735951
+marginalian participates	org	7	0.01750000	2.16805333
+marginalian participates	program	14	0.03500000	2.11624270
+marginalian participates	services	14	0.03500000	2.39325024
+marginalian participates	services llc	14	0.03500000	2.55645075
+marginalian participates	services llc associates	14	0.03500000	2.61735951
+maria	popova	41	0.10706522	8.18191492
+maris	review	12	0.03000000	5.36775562
+marks	read	10	0.02500000	3.90585146
+marks	reviewed books	10	0.02500000	6.06666291
+marks	weekjanuary	5	0.01250000	5.24946308
+materials	teachers	19	0.11875000	8.07833264
+means	more	44	0.11500000	1.29364459
+means	more human	44	0.11500000	2.67622441
+means	more human terms	44	0.11500000	2.67622441
+means	program	37	0.09750000	1.60456274
+means	program designed	37	0.09750000	1.87771671
+means	programs	7	0.01750000	2.30849963
+means	programs designed	7	0.01750000	2.23439165
+means	provide	44	0.11500000	1.92901000
+means	sites	44	0.11500000	2.15530497
+means	terms	44	0.11500000	2.23928332
+means	whenever	44	0.11500000	2.46964236
+media	partnerships	16	0.10526316	7.77012173
+media	social	11	0.05635417	7.38018006
+men	women	8	0.02084239	7.48692933
+menu	show	16	0.10526316	8.19888960
+mfa	university	5	0.03223684	6.33140519
+mind	never	5	0.02000000	6.78104874
+mind	poetry	15	0.09375000	3.48561477
+miss	really	5	0.02000000	8.04554281
+mobile	poetry	16	0.10526316	3.58696726
+mobile app	poetry	16	0.10526316	4.28011444
+molly	odintz	5	0.01250000	10.32962443
+month	national	15	0.09375000	5.64058737
+month	national poetry	15	0.09375000	6.81272545
+month	poetry	15	0.09375000	2.77811848
+month	read	5	0.02428728	2.95528415
+more	much	14	0.04047840	1.79008526
+more	new	9	0.04137228	0.00000000
+more	news	5	0.01260417	0.94949283
+more	now	7	0.11291667	2.48393342
+more	once	9	0.03709239	3.48567813
+more	one	21	0.09990489	0.88748029
+more	out	7	0.01836051	0.28399609
+more	parts	5	0.01293478	3.44056084
+more	past	5	0.09397645	2.95086179
+more	people	8	0.02427083	1.18832798
+more	podcasts	5	0.02666667	0.78835127
+more	press	7	0.04324561	2.91642323
+more	read	42	0.17364393	2.64022927
+more	review	6	0.01562500	0.00000000
+more	see	9	0.02345562	1.72813146
+more	some	5	0.01292572	0.24632388
+more	something	5	0.01302989	1.26781199
+more	sum	5	0.01293478	3.83746937
+more	terms	45	0.12125000	1.94937330
+more	texts	17	0.10625000	3.14432219
+more	texts books	17	0.10625000	3.83746937
+more	there	9	0.10429801	1.38154281
+more	time	6	0.02959239	0.61534733
+more	two	6	0.02959239	1.29928786
+more	usual	5	0.01282156	4.53061656
+more	view	5	0.01282156	0.91581712
+more	whenever	44	0.11500000	2.12680994
+more	women	6	0.01573822	1.91828525
+more	work	7	0.02542572	1.21471860
+more	world	8	0.02813406	1.33609461
+more	year	10	0.04364583	0.85298578
+more	years	7	0.10250000	2.37371914
+more human	terms	44	0.11500000	3.27903071
+more human	whenever	44	0.11500000	3.50938975
+more human terms	whenever	44	0.11500000	3.50938975
+morrow	novel	7	0.01750000	4.06597756
+morrow	published	7	0.01750000	4.91418027
+morrow	william	7	0.01750000	5.61778031
+morrow harpercollins	novel	6	0.01500000	4.00038028
+morrow harpercollins	published	6	0.01500000	4.84858299
+morrow harpercollins	william	6	0.01500000	5.55218303
+most	music	8	0.02106884	3.21102565
+most	new	8	0.11573822	1.31513887
+most	novel	6	0.01532156	1.37290977
+most	one	26	0.21717630	2.43475169
+most	original	5	0.01292572	5.30139714
+most	people	8	0.03492301	2.32297906
+most	perhaps	8	0.02129529	4.13469035
+most	popular	5	0.09375906	4.90938639
+most	read	9	0.05864583	2.32551958
+most	some	13	0.04750906	2.31880537
+most	stories	16	0.04041667	2.88852491
+most	stories every	12	0.03000000	3.35548699
+most	stories every day	12	0.03000000	3.50963767
+most	talked	6	0.01500000	3.79103252
+most	talked about	6	0.01500000	4.60824996
+most	talked about books	6	0.01500000	5.30139714
+most	time	7	0.01802989	0.89064165
+most	world	10	0.02596467	2.02663124
+most	writing	5	0.03052083	2.66584483
+most	year	13	0.11812500	2.61940193
+most important	stories	12	0.03000000	4.54601403
+most important	stories every	12	0.03000000	5.31102097
+most important	stories every day	12	0.03000000	5.46517165
+movies	music	5	0.01302083	5.52174117
+movies	new	7	0.01822917	2.25879087
+movies	new yorker	5	0.01302083	4.84197212
+movies	some	5	0.01302083	3.81639570
+movies	year	5	0.01302083	3.20616926
+movies	yorker	5	0.01302083	4.65796848
+much	one	5	0.01292572	0.72591777
+much	policy	5	0.01358696	1.38252413
+much	pretty	8	0.02021739	5.54858426
+much	privacy	5	0.01358696	1.46352157
+much	privacy policy	5	0.01358696	1.61633888
+much	sense	5	0.02494518	5.89696153
+much	site	12	0.03260870	3.28734748
+much	takes	12	0.03260870	3.89501354
+much	there	5	0.01282156	1.16885517
+much	time	5	0.01292572	1.67048617
+much	too	13	0.04750906	4.60634281
+much	very	17	0.04510870	4.08969875
+much	year	5	0.01291667	1.51883306
+much appreciated	policy	5	0.01358696	2.68101695
+much appreciated	privacy	5	0.01358696	2.76201439
+much appreciated	privacy policy	5	0.01358696	2.91483170
+much appreciated	site	12	0.03260870	4.58584030
+much appreciated	takes	12	0.03260870	5.19350636
+much appreciated	very	12	0.03260870	5.06369552
+much appreciated privacy	policy	5	0.01358696	3.60527585
+much appreciated privacy	site	5	0.01358696	4.63463047
+much appreciated privacy	takes	5	0.01358696	5.24229652
+much appreciated privacy	very	5	0.01358696	5.11248569
+music	one	5	0.02719656	2.77292190
+music	over	5	0.04125906	4.97336561
+must	read	5	0.01250000	3.92838331
+name	required	10	0.02500000	8.94333007
+national	poetry	15	0.09375000	3.10797636
+national	poetry month	15	0.09375000	7.14258333
+near	poetry	19	0.11875000	4.28011444
+nearly	save	5	0.08333333	6.75774707
+nearly	subscribe	5	0.08333333	4.26821659
+need	one	5	0.01250000	2.19208439
+need	read	13	0.03250000	4.34755665
+need	reviews	13	0.03250000	5.81373245
+need	weekjanuary	5	0.01250000	5.42880401
+nefarious	parties	21	0.05250000	3.60627288
+nefarious	parties lurking	21	0.05250000	3.70158306
+nefarious	policy	21	0.05250000	2.32434201
+nefarious	policy tldr	21	0.05250000	2.74607161
+nefarious	privacy policy	21	0.05250000	2.55815675
+nefarious	privacy policy tldr	21	0.05250000	2.82611432
+nefarious	safe	21	0.05250000	2.78529233
+nefarious	safe there	21	0.05250000	2.82611432
+nefarious	shedding	21	0.05250000	3.43921879
+nefarious	shedding crumbs	21	0.05250000	3.36511082
+nefarious	there	21	0.05250000	2.16865532
+nefarious	third	21	0.05250000	3.36511082
+nefarious	third parties	21	0.05250000	3.51926150
+nefarious	third parties lurking	21	0.05250000	3.60627288
+nefarious	tldr	21	0.05250000	2.70833129
+nefarious	watch	21	0.05250000	3.29595088
+nefarious third	parties	21	0.05250000	3.72405591
+nefarious third	parties lurking	21	0.05250000	3.81936609
+nefarious third	policy	21	0.05250000	2.44212504
+nefarious third	policy tldr	21	0.05250000	2.86385465
+nefarious third	privacy policy	21	0.05250000	2.67593979
+nefarious third	privacy policy tldr	21	0.05250000	2.94389736
+nefarious third	safe	21	0.05250000	2.90307536
+nefarious third	safe there	21	0.05250000	2.94389736
+nefarious third	shedding	21	0.05250000	3.55700183
+nefarious third	shedding crumbs	21	0.05250000	3.48289386
+nefarious third	there	21	0.05250000	2.28643836
+nefarious third	tldr	21	0.05250000	2.82611432
+nefarious third	watch	21	0.05250000	3.41373392
+nefarious third parties	policy	21	0.05250000	2.57565644
+nefarious third parties	policy tldr	21	0.05250000	2.99738604
+nefarious third parties	privacy policy	21	0.05250000	2.80947118
+nefarious third parties	privacy policy tldr	21	0.05250000	3.07742875
+nefarious third parties	safe	21	0.05250000	3.03660675
+nefarious third parties	safe there	21	0.05250000	3.07742875
+nefarious third parties	shedding	21	0.05250000	3.69053322
+nefarious third parties	shedding crumbs	21	0.05250000	3.61642525
+nefarious third parties	there	21	0.05250000	2.41996975
+nefarious third parties	tldr	21	0.05250000	2.95964571
+nefarious third parties	watch	21	0.05250000	3.54726531
+neither	nor	5	0.01282156	10.30422511
+net	www	6	0.01500000	4.73504237
+net	www emilytemple	6	0.01500000	7.66239623
+network	new	15	0.03750000	3.06461394
+network	new books	14	0.03500000	8.17786223
+new	nonfiction	8	0.02010417	4.11776385
+new	novel	9	0.26532156	3.04095814
+new	old	6	0.03355978	1.85046852
+new	one	6	0.02947917	0.00000000
+new	ones	5	0.02708333	3.73041049
+new	opens	24	0.06000000	1.59872420
+new	orleans	6	0.03043311	4.11776385
+new	out	11	0.04197917	0.69811484
+new	over	5	0.02677083	0.94138538
+new	past	6	0.01949561	0.96515439
+new	pinterest	24	0.06000000	2.33999062
+new	pinterest opens	24	0.06000000	2.52513306
+new	pocket	22	0.05500000	2.32600438
+new	pocket opens	22	0.05500000	2.50832594
+new	poems	5	0.03190789	0.95256686
+new	poetry	5	0.03190789	0.00000000
+new	poets	18	0.14375000	1.15411989
+new	print	8	0.03416667	2.69861125
+new	public	5	0.02709239	3.14026260
+new	read	11	0.03552083	0.64048914
+new	recommends	7	0.01822917	3.01915156
+new	reddit	24	0.06000000	2.33999062
+new	reddit opens	24	0.06000000	2.52513306
+new	reflect	13	0.03385417	2.07229367
+new	releases	7	0.01823822	2.10479614
+new	review	6	0.12416667	1.45179114
+new	secret	6	0.01500000	4.11776385
+new	series	5	0.01291667	1.93135019
+new	share	24	0.06000000	1.05130870
+new	some	10	0.06812500	1.49559594
+new	staff	9	0.02355072	2.73146949
+new	staff writer	7	0.01834239	3.01915156
+new	state	7	0.04312500	3.58530869
+new	story	5	0.17438406	2.95939507
+new	suite	15	0.09375000	1.81517876
+new	times	14	0.17034539	2.86006131
+new	tumblr	22	0.05500000	2.32600438
+new	tumblr opens	22	0.05500000	2.50832594
+new	twenty	5	0.01302989	3.32574221
+new	twitter	22	0.05500000	1.92077960
+new	twitter opens	22	0.05500000	2.50832594
+new	voices	6	0.05781250	3.44739670
+new	ways	9	0.03740489	2.76840682
+new	went	6	0.01531250	2.32356078
+new	why	6	0.01586051	2.09997143
+new	window	24	0.06000000	1.17772048
+new	work	5	0.04104167	1.28069226
+new	writer	7	0.01834239	2.31097388
+new	writers	17	0.08645833	1.12685198
+new	writers reflect	13	0.03385417	2.60517577
+new	writing	7	0.03605072	1.64872899
+new	year	22	0.06471301	0.83398744
+new	york	56	0.39404224	2.67680535
+new	york city	14	0.08928895	4.11776385
+new	york times	13	0.16774123	4.11776385
+new	yorker	26	0.06793478	2.33437263
+new	yorker recommends	7	0.01822917	4.11776385
+new	yorker writers	14	0.03645833	2.82499555
+new	yorker writers reflect	13	0.03385417	3.18620565
+new	young	7	0.01791667	1.46095746
+new window	opens	24	0.06000000	3.35623748
+new window	pinterest	24	0.06000000	4.09750391
+new window	pinterest opens	24	0.06000000	4.28264634
+new window	pocket	22	0.05500000	4.08351767
+new window	pocket opens	22	0.05500000	4.26583923
+new window	reddit	24	0.06000000	4.09750391
+new window	reddit opens	24	0.06000000	4.28264634
+new window	share	24	0.06000000	2.80882199
+new window	tumblr	22	0.05500000	4.08351767
+new window	tumblr opens	22	0.05500000	4.26583923
+new window	twitter	22	0.05500000	3.67829288
+new window	twitter opens	22	0.05500000	4.26583923
+new york	poets	18	0.14375000	2.74439766
+new york	suite	15	0.09375000	3.40545653
+new york	times	13	0.16774123	4.43493345
+new yorker	read	5	0.01302083	2.55657388
+new yorker	recommends	7	0.01822917	5.93880505
+new yorker	reflect	13	0.03385417	4.99194715
+new yorker	staff	9	0.02355072	5.65112298
+new yorker	staff writer	7	0.01834239	5.93880505
+new yorker	writer	7	0.01834239	5.23062736
+new yorker	writers	14	0.03645833	3.18301292
+new yorker	writers reflect	13	0.03385417	5.52482925
+new yorker	year	15	0.03906250	3.24884166
+new yorker writers	reflect	13	0.03385417	6.24185226
+new yorker writers	year	12	0.03125000	4.27560321
+news	news page	6	0.03291667	5.35390754
+news	news report	6	0.03291667	4.97408487
+news	one	6	0.01552083	1.23503020
+news	page	6	0.03291667	4.28825535
+news	radio	5	0.02666667	4.91263298
+news	report	6	0.03291667	4.97408487
+news	thumbnail	5	0.03041667	6.04705472
+news page	news report	6	0.03291667	6.20896256
+news page	report	6	0.03291667	6.20896256
+news report	page	6	0.03291667	5.14331037
+newsletter	poets	19	0.11875000	2.84528899
+newsletter	poets educator	19	0.11875000	4.90137590
+newsletter	sign	20	0.11770833	4.73341458
+newsletters	poetry	18	0.11842105	2.33420429
+newsletters	poetry foundation	18	0.11842105	4.22977763
+newsletters	stay	18	0.11842105	3.93562890
+newsletters	subscribe	18	0.11842105	3.01545362
+nights	perfect	5	0.03289474	5.73988765
+nights	snowy	5	0.03289474	5.75247476
+nights	snowy days	5	0.03289474	5.93479632
+non	podcast	6	0.01500000	5.60774782
+non	podcast fiction	6	0.01500000	7.31408953
+non fiction	podcast	6	0.01500000	5.60774782
+non fiction	podcast fiction	6	0.01500000	7.31408953
+nothing	there	6	0.03334239	4.65124359
+novel	one	10	0.10625000	2.61604475
+novel	published	8	0.02000000	3.38379161
+novel	story	5	0.01270833	2.42023392
+novel	william	7	0.01750000	3.95386026
+novel	william morrow	7	0.01750000	4.17322309
+novel	william morrow harpercollins	6	0.01500000	4.11816331
+novel	writer	5	0.01271739	4.02457048
+november	published	5	0.01325634	7.04580757
+now	one	7	0.01792572	0.72090176
+now	out	6	0.10343750	3.56416495
+now	playing	5	0.01260417	6.08201986
+now	right	5	0.10093750	4.92362526
+now	subscribe	8	0.10520833	2.84397306
+now	there	6	0.01564312	1.03572481
+now	things	7	0.03541667	4.64100777
+now	time	8	0.10125906	3.39691552
+now	way	5	0.03416667	3.38406914
+october	published	7	0.01815217	7.04580757
+off	poetry	19	0.12434211	3.17380621
+off	shelf	15	0.09868421	5.82739588
+off	shelfdecember	5	0.03289474	5.82739588
+off	shelfjanuary	5	0.03289474	5.82739588
+off	time	6	0.04739583	3.48175598
+offsetting	pickings	12	0.03260870	3.16858951
+offsetting	price	12	0.03260870	2.76154615
+offsetting	support	12	0.03260870	4.50323964
+offsetting	support brain	12	0.03260870	4.72638319
+offsetting	support brain pickings	12	0.03260870	4.72638319
+offsetting	takes	12	0.03260870	4.28678507
+old	one	5	0.01292572	1.38659392
+old	year	17	0.12857790	4.47752568
+old	years	6	0.02667572	3.57172309
+olivia	rutigliano	6	0.01500000	10.14730288
+one	only	11	0.04209239	3.52421331
+one	other	6	0.04375906	1.90209687
+one	others	5	0.01313406	4.60799817
+one	out	9	0.02678895	0.73916516
+one	over	5	0.03492873	1.69761635
+one	own	7	0.04615489	0.98807479
+one	people	5	0.01282156	0.62756221
+one	person	9	0.03073822	3.73270134
+one	place	7	0.03209239	3.22970924
+one	poetry	5	0.02793311	0.00000000
+one	poets	5	0.03223684	0.14938849
+one	public	5	0.02719656	3.63433441
+one	read	12	0.11875906	2.33770080
+one	really	5	0.01270833	2.34044585
+one	reason	5	0.01250000	3.40152849
+one	releases	5	0.01302083	2.25806145
+one	second	5	0.02010417	4.60799817
+one	see	5	0.01292572	1.20962260
+one	series	5	0.01281250	2.41348730
+one	social	5	0.02687500	3.47759681
+one	some	10	0.03969656	1.44575049
+one	table	7	0.03947917	4.32892827
+one	talking	5	0.01281250	3.41094213
+one	talking about	5	0.01281250	4.60799817
+one	there	11	0.02835145	0.15635032
+one	thing	7	0.02200634	2.60400718
+one	things	9	0.02302989	2.73659655
+one	thousand	6	0.02937500	4.60799817
+one	time	6	0.03355978	0.81854007
+one	two	9	0.06950467	2.23054617
+one	until	5	0.01292572	4.60799817
+one	very	5	0.02709239	1.77382161
+one	way	6	0.02314312	1.52049431
+one	week	8	0.02802083	2.35496757
+one	woman	7	0.03187500	2.80461066
+one	women	7	0.01802083	2.13110292
+one	words	5	0.02020833	3.92001896
+one	writers	5	0.04083333	0.86692244
+one	year	17	0.15270833	2.18278935
+one	years	5	0.02666667	1.10465231
+online	week	5	0.01302083	7.26937420
+only	out	5	0.02032156	3.88656104
+only	there	8	0.02440051	3.42997907
+opens	pinterest	24	0.06000000	4.46419563
+opens	pocket	22	0.05500000	4.45020939
+opens	reddit	24	0.06000000	4.46419563
+opens	share	24	0.06000000	3.17551371
+opens	tumblr	22	0.05500000	4.45020939
+opens	twitter	22	0.05500000	4.04498461
+opens	window	24	0.06000000	3.30192549
+org	participates	7	0.01750000	1.22359172
+org	poets	16	0.10000000	2.42502281
+org	programs	7	0.01750000	3.18662291
+org	programs designed	7	0.01750000	3.11251493
+org	provide	7	0.01750000	0.92440204
+org	themarginalian	23	0.05750000	4.36527790
+org	www	47	0.13998188	4.36453404
+org	www brainpickings	21	0.05706522	5.05842508
+org	www themarginalian	23	0.05750000	5.05842508
+other	over	6	0.01563406	2.65651342
+other	people	9	0.04084239	3.54890976
+other	recent	6	0.01885417	4.40811827
+other	see	5	0.01250000	2.93888674
+other	side	8	0.02471301	6.37075314
+other	stories	6	0.01510417	2.97360931
+other	very	5	0.01260417	2.77135111
+other	way	6	0.02959239	3.52906919
+other	work	9	0.03677083	3.42379870
+out	people	5	0.01270833	1.70922462
+out	poetry	17	0.11151316	1.83743456
+out	some	6	0.09614583	3.42088458
+out	something	5	0.01292572	2.42769947
+out	take	5	0.01700467	5.14747011
+out	there	14	0.03563406	1.47550647
+out	too	5	0.02688406	3.32143331
+out	turned	6	0.01927989	5.69853060
+out	turns	5	0.01271739	5.69853060
+out	way	8	0.02063406	2.49627238
+out	woman	6	0.04052083	4.13513734
+out loud	poetry	16	0.10526316	4.28011444
+over	people	5	0.02688406	3.15163116
+over	time	5	0.09365489	3.62849177
+over	well	5	0.01270833	3.11756082
+over	world	8	0.06293478	4.00225779
+over	years	16	0.13970562	4.54443887
+own	people	5	0.03438406	2.40945585
+own	policy	23	0.05793478	1.82210539
+own	policy tldr	21	0.05250000	2.14533022
+own	price	23	0.05793478	1.93388712
+own	privacy	23	0.05793478	1.90310283
+own	privacy policy	23	0.05793478	2.05592013
+own	privacy policy tldr	21	0.05250000	2.22537293
+own	read	7	0.01760417	1.22416828
+own	reading	5	0.01646739	1.87036673
+own	safe	21	0.05250000	2.18455093
+own	safe there	21	0.05250000	2.22537293
+own	self	5	0.02021739	4.61906792
+own	story	6	0.04355072	2.85772422
+own	straight	23	0.05793478	2.31683589
+own	straight back	23	0.05793478	2.37239616
+own	straight back into	23	0.05793478	2.42186572
+own	time	6	0.01542572	0.83667680
+own	tldr	21	0.05250000	2.10758989
+own	way	6	0.01542572	1.91026207
+own	world	6	0.02282156	1.99962955
+own colossal	policy	23	0.05793478	2.14958845
+own colossal	policy tldr	21	0.05250000	2.47281329
+own colossal	price	23	0.05793478	2.26137019
+own colossal	privacy	23	0.05793478	2.23058589
+own colossal	privacy policy	23	0.05793478	2.38340320
+own colossal	privacy policy tldr	21	0.05250000	2.55285599
+own colossal	safe	21	0.05250000	2.51203400
+own colossal	safe there	21	0.05250000	2.55285599
+own colossal	straight	23	0.05793478	2.64431896
+own colossal	straight back	23	0.05793478	2.69987923
+own colossal	straight back into	23	0.05793478	2.74934878
+own colossal	there	21	0.05250000	1.89539700
+own colossal	tldr	21	0.05250000	2.43507296
+own colossal biblioexpenses	policy	23	0.05793478	2.30034621
+own colossal biblioexpenses	policy tldr	21	0.05250000	2.62357105
+own colossal biblioexpenses	price	23	0.05793478	2.41212795
+own colossal biblioexpenses	privacy	23	0.05793478	2.38134365
+own colossal biblioexpenses	privacy policy	23	0.05793478	2.53416096
+own colossal biblioexpenses	privacy policy tldr	21	0.05250000	2.70361375
+own colossal biblioexpenses	safe	21	0.05250000	2.66279176
+own colossal biblioexpenses	safe there	21	0.05250000	2.70361375
+own colossal biblioexpenses	straight	23	0.05793478	2.79507672
+own colossal biblioexpenses	straight back	23	0.05793478	2.85063699
+own colossal biblioexpenses	straight back into	23	0.05793478	2.90010654
+own colossal biblioexpenses	there	21	0.05250000	2.04615476
+own colossal biblioexpenses	tldr	21	0.05250000	2.58583072
+page	problem	16	0.10526316	6.21628023
+page	report	6	0.03291667	5.14331037
+page	see	16	0.10526316	5.60829584
+paris	quotes	6	0.10000000	2.91794731
+paris	quotes biography	6	0.10000000	3.20562938
+paris	quotes biography interviews	6	0.10000000	3.45694381
+paris	review	16	0.23833333	3.38892675
+paris	review writers	6	0.10000000	3.10026886
+paris	review writers quotes	6	0.10000000	3.45694381
+paris	work	5	0.06916667	3.08771361
+paris	writers	7	0.11666667	2.71160035
+paris	writers quotes	6	0.10000000	3.20562938
+paris	writers quotes biography	6	0.10000000	3.61109449
+paris review	quotes	6	0.10000000	3.21128413
+paris review	quotes biography	6	0.10000000	3.49896621
+paris review	quotes biography interviews	6	0.10000000	3.75028063
+paris review	work	5	0.06916667	3.38105043
+paris review	writers	7	0.11666667	3.00493717
+paris review	writers quotes	6	0.10000000	3.49896621
+paris review	writers quotes biography	6	0.10000000	3.90443131
+paris review writers	quotes	6	0.10000000	3.56805167
+paris review writers	quotes biography	6	0.10000000	3.85573374
+paris review writers	quotes biography interviews	6	0.10000000	4.10704817
+part	part part	5	0.01625000	7.74186040
+part	plz	5	0.03041667	7.00843932
+part	story	5	0.01260417	3.95625896
+part	there	5	0.04114583	3.66265707
+participates	pickings	23	0.06250000	2.47852400
+participates	program	37	0.09750000	2.19628540
+participates	services	37	0.09750000	2.47329295
+participates	services llc	37	0.09750000	2.63649346
+participates	services llc associates	37	0.09750000	2.69740221
+parties	safe	21	0.05250000	3.27776881
+parties	safe there	21	0.05250000	3.31859081
+parties	shedding	21	0.05250000	3.93169528
+parties	shedding crumbs	21	0.05250000	3.85758731
+parties	there	21	0.05250000	2.66113181
+parties	third	21	0.05250000	3.85758731
+parties	watch	21	0.05250000	3.78842736
+parties lurking	safe	21	0.05250000	3.37307899
+parties lurking	safe there	21	0.05250000	3.41390099
+parties lurking	shedding	21	0.05250000	4.02700546
+parties lurking	shedding crumbs	21	0.05250000	3.95289749
+parties lurking	there	21	0.05250000	2.75644199
+parties lurking	third	21	0.05250000	3.95289749
+parties lurking	watch	21	0.05250000	3.88373754
+parts	sum	5	0.01293478	8.51223018
+past	present	7	0.01813406	6.19808414
+past	year	8	0.02470395	2.48577854
+past	years	9	0.10428895	4.59295929
+paul	phone	12	0.03000000	7.66239623
+paul	phone call	12	0.03000000	8.35554341
+people	system	5	0.02042572	6.32378915
+people	there	12	0.03792572	2.16309278
+people	through	6	0.02981884	4.55070748
+people	time	5	0.01302989	1.58824869
+people	too	5	0.01281250	3.20557964
+people	women	5	0.01302083	3.52191604
+people	young	7	0.02994518	4.18061960
+percentage	pickings	12	0.03260870	1.84056277
+percentage	policy	9	0.02445652	1.03405560
+percentage	price	44	0.11500000	2.69387255
+percentage	price privacy	9	0.02445652	3.68603853
+percentage	price privacy policy	9	0.02445652	3.86836008
+percentage	privacy	9	0.02445652	1.11505304
+percentage	privacy policy	9	0.02445652	1.26787035
+percentage	receive	32	0.08239130	2.99060358
+percentage	small	44	0.11500000	2.87849217
+percentage	straight	23	0.05793478	2.39120713
+percentage	straight back	23	0.05793478	2.44676740
+percentage	straight back into	23	0.05793478	2.49623696
+percentage	support	12	0.03260870	3.17521290
+percentage	support brain	12	0.03260870	3.39835645
+percentage	support brain pickings	12	0.03260870	3.39835645
+perfect	snowy	5	0.03289474	5.76593435
+perfect	snowy days	5	0.03289474	5.94825591
+personal	way	5	0.01293478	4.69525987
+photographs	well	5	0.02666667	7.03899434
+pickings	price	12	0.03260870	1.68926028
+pickings	program	23	0.06250000	2.01996680
+pickings	services	23	0.06250000	2.29697434
+pickings	services llc	23	0.06250000	2.46017486
+pickings	services llc associates	23	0.06250000	2.52108361
+pickings	small percentage	12	0.03260870	1.90344924
+pickings	support	12	0.03260870	3.43095377
+pickings	support brain	12	0.03260870	3.65409733
+pickings	takes	12	0.03260870	3.21449921
+pickings participates	program	23	0.06250000	2.44166510
+pickings participates	services	23	0.06250000	2.71867264
+pickings participates	services llc	23	0.06250000	2.88187315
+pickings participates	services llc associates	23	0.06250000	2.94278191
+pinterest	share	24	0.06000000	3.91678014
+pinterest	window	24	0.06000000	4.04319192
+pinterest opens	share	24	0.06000000	4.10192257
+pinterest opens	window	24	0.06000000	4.22833435
+place	there	6	0.01564312	2.96215012
+place	took	5	0.02709239	8.00844517
+play	podcasts	5	0.08333333	3.14475428
+play	podcasts google	5	0.08333333	3.66814374
+play	stitcher	5	0.08333333	3.34969001
+play	stitcher apple	5	0.08333333	3.66814374
+play	stitcher apple podcasts	5	0.08333333	4.13814737
+play	subscribe	5	0.08333333	2.27644460
+pocket	share	22	0.05500000	3.90279390
+pocket	window	22	0.05500000	4.02920568
+pocket opens	share	22	0.05500000	4.08511545
+pocket opens	window	22	0.05500000	4.21152724
+podcast	poetry	9	0.05921053	2.84820957
+podcast	poetry magazine	6	0.03947368	4.16429504
+podcast	speakeasy	6	0.01500000	7.34234887
+podcastjanuary	poetry	5	0.03289474	3.18150215
+podcastjanuary	poetry magazine	5	0.03289474	4.90305273
+podcasts	stitcher	5	0.08333333	3.43177818
+podcasts	stitcher apple	5	0.08333333	3.75023191
+podcasts	subscribe	5	0.08333333	2.35853277
+podcasts	videos	8	0.05263158	4.41260743
+podcasts google	stitcher	5	0.08333333	3.95516763
+podcasts google	stitcher apple	5	0.08333333	4.27362137
+podcasts google	subscribe	5	0.08333333	2.88192223
+podcasts google play	stitcher	5	0.08333333	4.08869903
+podcasts google play	stitcher apple	5	0.08333333	4.40715276
+podcasts google play	subscribe	5	0.08333333	3.01545362
+poem	reads	6	0.03947368	6.17955198
+poem	talk	5	0.03289474	4.97122346
+poem	teach	19	0.11875000	6.17955198
+poems	poets	15	0.09769737	2.87745761
+poems	teens	7	0.04605263	6.22730262
+poems	winter	6	0.03947368	5.09232269
+poet	project	15	0.09375000	5.97501545
+poet	read	5	0.03190789	3.48908711
+poetic	terms	17	0.11151316	4.81153186
+poetry	poetry magazine	18	0.11842105	2.20067290
+poetry	poets	9	0.05723684	0.39559259
+poetry	prizes	13	0.08125000	2.33420429
+poetry	prose	13	0.09561404	3.18303237
+poetry	shelf	15	0.09868421	3.18150215
+poetry	shelfdecember	5	0.03289474	3.18150215
+poetry	shelfjanuary	5	0.03289474	3.18150215
+poetry	stay	18	0.11842105	2.08054693
+poetry	submit	18	0.11842105	2.89382008
+poetry	submit poetry	18	0.11842105	2.67067653
+poetry	subscribe	18	0.11842105	1.16037165
+poetry	university	16	0.10000000	2.36133674
+poetry	university college	13	0.08125000	2.89382008
+poetry	work	5	0.05307018	1.70007014
+poetry	writing	5	0.04199561	1.96371780
+poetry	young	5	0.05307018	2.70919178
+poetry foundation	stay	18	0.11842105	3.97612027
+poetry foundation	subscribe	18	0.11842105	3.05594498
+poetry foundation newsletters	stay	18	0.11842105	4.49524469
+poetry foundation newsletters	subscribe	18	0.11842105	3.57506941
+poetry magazine	prose	11	0.07236842	4.62603337
+poetry magazine	submit	18	0.11842105	4.61537066
+poetry magazine	submit poetry	18	0.11842105	4.39222711
+poetry off	shelf	15	0.09868421	6.65399021
+poetry off	shelfdecember	5	0.03289474	6.65399021
+poetry off	shelfjanuary	5	0.03289474	6.65399021
+poetry prizes	university	13	0.08125000	4.94511083
+poetry prizes	university college	13	0.08125000	5.68523354
+poets	poets org	6	0.03750000	3.57989869
+poets	poets prize	5	0.03125000	3.69985801
+poets	prize	13	0.08125000	3.10527409
+poets	prize academy	9	0.05625000	3.82502115
+poets	shop	15	0.09375000	4.92363344
+poets	suite	15	0.09375000	2.62104835
+poets	writers	5	0.08333333	1.89590759
+poets	york	18	0.14375000	2.47429251
+policy	price	9	0.02445652	0.88275311
+policy	price privacy	9	0.02445652	3.42295430
+policy	privacy	91	0.33530392	3.47010924
+policy	receive	9	0.02445652	1.51293637
+policy	safe	21	0.05250000	1.99583794
+policy	safe there	21	0.05250000	2.03665994
+policy	site	8	0.02139946	1.66679459
+policy	small	9	0.02445652	1.06737273
+policy	small percentage	9	0.02445652	1.09694207
+policy	statement	8	0.02083333	3.01748919
+policy	straight	23	0.05793478	2.12812290
+policy	straight back	23	0.05793478	2.18368317
+policy	straight back into	23	0.05793478	2.23315273
+policy	there	22	0.05510417	1.42761310
+policy	tldr	21	0.05250000	1.91887690
+policy	used	5	0.01302083	3.82841941
+policy	user	8	0.02083333	2.72980712
+policy	user agreement	8	0.02083333	2.81681849
+policy	very	5	0.01358696	1.69039454
+policy	very much	5	0.01358696	2.53369224
+policy	very much appreciated	5	0.01358696	2.89232605
+policy cookie	privacy	8	0.02083333	3.50395174
+policy cookie	statement	8	0.02083333	5.82981476
+policy cookie	user	8	0.02083333	5.54213269
+policy cookie	user agreement	8	0.02083333	5.62914407
+policy cookie statement	privacy	8	0.02083333	3.68627329
+policy cookie statement	user	8	0.02083333	5.72445425
+policy cookie statement	user agreement	8	0.02083333	5.81146563
+policy tldr	privacy	21	0.05250000	2.03761467
+policy tldr	safe	21	0.05250000	2.41756755
+policy tldr	safe there	21	0.05250000	2.45838954
+policy tldr	straight	21	0.05250000	2.45134774
+policy tldr	straight back	21	0.05250000	2.50690800
+policy tldr	straight back into	21	0.05250000	2.55637756
+policy tldr	there	21	0.05250000	1.80093054
+policy tldr	third	21	0.05250000	2.99738604
+policy tldr	third parties	21	0.05250000	3.15153672
+policy tldr	third parties lurking	21	0.05250000	3.23854810
+popular	posts	18	0.04500000	6.62749309
+posts	rss	22	0.05500000	7.75356963
+presents	tor	10	0.02500000	5.47793390
+presents	voyage	10	0.02500000	5.88339901
+presents	voyage into	10	0.02500000	6.28886412
+presents	voyage into genre	10	0.02500000	6.57654619
+presents voyage	tor	10	0.02500000	6.05295832
+presents voyage into	tor	10	0.02500000	6.74610550
+press	releases	16	0.10526316	7.21424006
+price	privacy	9	0.02445652	0.96375055
+price	privacy policy	9	0.02445652	1.11656785
+price	receive	32	0.08239130	2.83930109
+price	small	44	0.11500000	2.72718968
+price	small percentage	44	0.11500000	2.75675902
+price	straight	23	0.05793478	2.23990464
+price	straight back	23	0.05793478	2.29546491
+price	straight back into	23	0.05793478	2.34493446
+price	support	12	0.03260870	3.02391041
+price	support brain	12	0.03260870	3.24705396
+price	support brain pickings	12	0.03260870	3.24705396
+price privacy	receive	9	0.02445652	4.16491929
+price privacy	small	9	0.02445652	3.71935566
+price privacy	small percentage	9	0.02445652	3.74892500
+price privacy policy	receive	9	0.02445652	4.34724085
+price privacy policy	small	9	0.02445652	3.90167721
+price privacy policy	small percentage	9	0.02445652	3.93124655
+privacy	receive	9	0.02445652	1.59393381
+privacy	safe	21	0.05250000	2.07683538
+privacy	safe there	21	0.05250000	2.11765738
+privacy	site	8	0.02139946	1.74779203
+privacy	small	9	0.02445652	1.14837017
+privacy	small percentage	9	0.02445652	1.17793951
+privacy	statement	8	0.02083333	3.09848663
+privacy	straight	23	0.05793478	2.20912034
+privacy	straight back	23	0.05793478	2.26468061
+privacy	straight back into	23	0.05793478	2.31415017
+privacy	there	21	0.05250000	1.46019838
+privacy	tldr	21	0.05250000	1.99987434
+privacy	used	5	0.01302083	3.90941685
+privacy	user	8	0.02083333	2.81080456
+privacy	user agreement	8	0.02083333	2.89781593
+privacy	very	5	0.01358696	1.77139198
+privacy	very much	5	0.01358696	2.61468968
+privacy	very much appreciated	5	0.01358696	2.97332349
+privacy policy	receive	9	0.02445652	1.74675111
+privacy policy	safe	21	0.05250000	2.22965269
+privacy policy	safe there	21	0.05250000	2.27047468
+privacy policy	site	8	0.02139946	1.90060934
+privacy policy	small	9	0.02445652	1.30118748
+privacy policy	small percentage	9	0.02445652	1.33075682
+privacy policy	statement	8	0.02083333	3.25130393
+privacy policy	straight	23	0.05793478	2.36193765
+privacy policy	straight back	23	0.05793478	2.41749791
+privacy policy	straight back into	23	0.05793478	2.46696747
+privacy policy	there	21	0.05250000	1.61301568
+privacy policy	tldr	21	0.05250000	2.15269165
+privacy policy	used	5	0.01302083	4.06223415
+privacy policy	user	8	0.02083333	2.96362186
+privacy policy	user agreement	8	0.02083333	3.05063324
+privacy policy	very	5	0.01358696	1.92420928
+privacy policy	very much	5	0.01358696	2.76750698
+privacy policy	very much appreciated	5	0.01358696	3.12614079
+privacy policy cookie	statement	8	0.02083333	6.01213632
+privacy policy cookie	user	8	0.02083333	5.72445425
+privacy policy cookie	user agreement	8	0.02083333	5.81146563
+privacy policy tldr	safe	21	0.05250000	2.49761025
+privacy policy tldr	safe there	21	0.05250000	2.53843225
+privacy policy tldr	straight	21	0.05250000	2.53139044
+privacy policy tldr	straight back	21	0.05250000	2.58695071
+privacy policy tldr	straight back into	21	0.05250000	2.63642027
+privacy policy tldr	there	21	0.05250000	1.88097325
+privacy policy tldr	third	21	0.05250000	3.07742875
+privacy policy tldr	third parties	21	0.05250000	3.23157943
+privacy policy tldr	third parties lurking	21	0.05250000	3.31859081
+prize	pulitzer	6	0.02635417	6.15425918
+prize	winner	5	0.02750000	6.63946291
+prize	winning	7	0.02543311	4.96857650
+prizes	university	13	0.08125000	4.38549504
+prizes	university college	13	0.08125000	5.12561775
+prizes	university college poetry	13	0.08125000	5.81876493
+probably	time	6	0.02916667	5.55256658
+problem	see	16	0.10526316	6.20461085
+program	program designed	37	0.09750000	2.01088218
+program	provide	37	0.09750000	1.89709573
+program	services	37	0.09750000	2.01473575
+program	services llc	37	0.09750000	2.17793627
+program	services llc associates	37	0.09750000	2.23884502
+program	sites	37	0.09750000	2.12339069
+program designed	provide	37	0.09750000	2.17024970
+program designed	services	37	0.09750000	2.28788972
+program designed	services llc	37	0.09750000	2.45109024
+program designed	services llc associates	37	0.09750000	2.51199899
+program designed	sites	37	0.09750000	2.39654466
+programs	provide	7	0.01750000	2.60103261
+programs	sites	7	0.01750000	2.82732758
+programs designed	provide	7	0.01750000	2.52692464
+programs designed	sites	7	0.01750000	2.75321961
+provide	services llc associates	37	0.09750000	2.39821254
+provide	sites	44	0.11500000	2.44783796
+published	william	7	0.01750000	4.80206297
+published	william morrow	7	0.01750000	5.02142580
+published	william morrow harpercollins	6	0.01500000	4.96636602
+pulitzer	winning	5	0.01645833	6.99241646
+quotes	review	6	0.10000000	2.88284897
+quotes	review writers	6	0.10000000	3.46269115
+quotes	writers	6	0.10000000	2.91987195
+quotes biography	review	6	0.10000000	3.17053104
+quotes biography	review writers	6	0.10000000	3.75037322
+quotes biography	writers	6	0.10000000	3.20755403
+quotes biography interviews	review	6	0.10000000	3.42184547
+quotes biography interviews	review writers	6	0.10000000	4.00168765
+quotes biography interviews	writers	6	0.10000000	3.45886845
+range	work	5	0.05520833	6.30369368
+read	reviews	13	0.03250000	3.70798079
+read	smart	6	0.01500000	5.80795899
+read	stanza	14	0.08750000	5.80795899
+read	stories	6	0.01520833	2.41768803
+read	weekjanuary	5	0.01250000	3.32305234
+read	year	7	0.01834239	1.26343523
+read	yorker	5	0.01302083	2.37257024
+reading	series	7	0.02125000	4.83233568
+reading	want	8	0.10510417	5.25924336
+reading	week	6	0.01541667	3.67038120
+reading	well	5	0.05500000	4.71188535
+reading	while	5	0.02666667	4.82865405
+reading	women	10	0.02500000	4.37136299
+really	there	6	0.01500000	2.95726702
+reason	some	6	0.02927083	5.65623416
+receive	small	32	0.08239130	3.02392071
+receive	small percentage	32	0.08239130	3.05349005
+recommended	stories	7	0.01822917	6.74323860
+recommends	yorker	7	0.01822917	5.75480140
+reddit	share	24	0.06000000	3.91678014
+reddit	window	24	0.06000000	4.04319192
+reddit opens	share	24	0.06000000	4.10192257
+reddit opens	window	24	0.06000000	4.22833435
+reflect	writers	13	0.03385417	3.35930842
+reflect	year	12	0.03522478	3.39583204
+reflect	yorker	13	0.03385417	4.80794351
+reflect	yorker writers	13	0.03385417	5.92094453
+released	year	6	0.01585145	5.40161448
+rest	shedding	21	0.05250000	4.25014901
+rest	shedding crumbs	21	0.05250000	4.17604104
+rest	uses	21	0.05250000	5.71648608
+rest	watch	21	0.05250000	4.10688110
+review	work	5	0.06916667	3.05261527
+review	writers	7	0.11666667	2.67650201
+review	writers quotes	6	0.10000000	3.17053104
+review	writers quotes biography	6	0.10000000	3.57599615
+reviewed	weekjanuary	5	0.01250000	5.27976843
+reviewed books	weekjanuary	5	0.01250000	5.48386378
+reviews	weekjanuary	5	0.01250000	4.78922814
+revisit	time	5	0.01270833	5.55256658
+right	there	6	0.03677083	2.89083593
+right	think	5	0.02032156	5.45180594
+safe	there	21	0.05250000	1.84015126
+safe	third	21	0.05250000	3.03660675
+safe	third parties	21	0.05250000	3.19075743
+safe	third parties lurking	21	0.05250000	3.27776881
+safe	tldr	21	0.05250000	2.37982722
+safe there	third	21	0.05250000	3.07742875
+safe there	third parties	21	0.05250000	3.23157943
+safe there	third parties lurking	21	0.05250000	3.31859081
+safe there	tldr	21	0.05250000	2.42064921
+said	without	6	0.01521739	9.28179705
+same	sex	5	0.03041667	7.58106847
+same	time	12	0.03084239	4.06371298
+sarah	waters	5	0.01250000	9.43014082
+save	story	8	0.02083333	4.16781964
+save	storysave	7	0.01822917	6.75774707
+save	subscribe	6	0.10000000	4.16207513
+save nearly	subscribe	5	0.08333333	4.96136377
+see	thing	5	0.02375000	4.97001895
+self	world	5	0.02407895	5.71428614
+senior	temple	5	0.01250000	5.36426548
+senior editor	temple	5	0.01250000	5.71648608
+seven	year	5	0.01291667	5.40161448
+share	tumblr	22	0.05500000	3.90279390
+share	tumblr opens	22	0.05500000	4.08511545
+share	twitter	23	0.06157895	3.61055597
+share	twitter opens	22	0.05500000	4.08511545
+share	window	24	0.06000000	2.75451000
+shedding	third	21	0.05250000	3.69053322
+shedding	third parties	21	0.05250000	3.84468390
+shedding	third parties lurking	21	0.05250000	3.93169528
+shedding	watch	21	0.05250000	3.62137328
+shedding crumbs	third	21	0.05250000	3.61642525
+shedding crumbs	third parties	21	0.05250000	3.77057593
+shedding crumbs	third parties lurking	21	0.05250000	3.85758731
+shedding crumbs	watch	21	0.05250000	3.54726531
+short	stories	12	0.03031250	5.79782289
+short	story	19	0.04770833	6.04385440
+shows	year	5	0.01302083	4.53283473
+sign	subscriber	6	0.10000000	5.72195737
+signing	user	8	0.02083333	5.94759780
+signing	user agreement	8	0.02083333	6.03460918
+since	years	5	0.01657156	6.06859287
+site	takes	12	0.03260870	3.72502872
+site	very	12	0.03260870	3.59521789
+site	very much	12	0.03260870	4.43851559
+site	very much appreciated	12	0.03260870	4.79714940
+site	view	44	0.11500000	4.82307310
+site	view full	44	0.11500000	6.24406838
+six	time	5	0.05520833	3.89344043
+six	two	5	0.05520833	4.57738096
+six	year	5	0.13958333	4.67003622
+small	straight	23	0.05793478	2.42452426
+small	straight back	23	0.05793478	2.48008453
+small	straight back into	23	0.05793478	2.52955409
+small	support	12	0.03260870	3.20853003
+small	support brain	12	0.03260870	3.43167358
+small	support brain pickings	12	0.03260870	3.43167358
+small	town	6	0.01552083	4.31252591
+small percentage	straight	23	0.05793478	2.45409360
+small percentage	straight back	23	0.05793478	2.50965387
+small percentage	straight back into	23	0.05793478	2.55912343
+small percentage	support	12	0.03260870	3.23809937
+small percentage	support brain	12	0.03260870	3.46124292
+small percentage	support brain pickings	12	0.03260870	3.46124292
+some	still	5	0.01291667	3.64200360
+some	there	12	0.04489583	2.01985991
+some	time	8	0.04188406	2.44395969
+some	way	7	0.03198822	3.24800754
+some	world	5	0.01657156	2.28802595
+some	year	9	0.02333333	1.70798527
+something	there	17	0.06844656	3.45502973
+something	time	5	0.02032156	2.73419826
+space	wasn	5	0.01271739	10.31238263
+speaks	week	6	0.03947368	7.26937420
+spell	under	5	0.02677083	7.95873753
+staff	writer	9	0.02355072	6.75305390
+staff	yorker	9	0.02355072	5.46711933
+staff writer	yorker	7	0.01834239	5.75480140
+started	working	6	0.02734101	9.16005240
+state	university	6	0.03032156	5.44670609
+statement	user	8	0.02083333	5.13666758
+statement	user agreement	8	0.02083333	5.22367896
+states	united	20	0.10438406	8.20727612
+stay	subscribe	18	0.11842105	2.76179626
+still	there	13	0.03699728	3.74151576
+still	way	5	0.01270833	4.24005401
+stitcher	subscribe	5	0.08333333	2.56346850
+stitcher apple	subscribe	5	0.08333333	2.88192223
+stitcher apple podcasts	subscribe	5	0.08333333	3.35192586
+stories	telling	5	0.01666667	6.74323860
+stories	women	8	0.02010417	4.37574195
+story	storysave	7	0.01822917	5.84257702
+story	tells	6	0.09625906	6.53572420
+story	through	5	0.01270833	3.90976005
+story	two	5	0.01281250	2.46729948
+story	young	5	0.01270833	3.53544438
+straight back	tldr	21	0.05250000	2.46916767
+straight back into	tldr	21	0.05250000	2.51863723
+street	superior	16	0.10526316	6.35569796
+street	west	17	0.12192982	6.04578286
+street	west superior	16	0.10526316	7.04884514
+subscribing	thank	10	0.02500000	9.63647725
+suite	york	15	0.09375000	3.13535138
+superior	west	16	0.10526316	6.35569796
+superior street	west	16	0.10526316	7.04884514
+support brain pickings	takes	12	0.03260870	4.77229289
+takes	very	12	0.03260870	4.20288394
+takes	very much	12	0.03260870	5.04618164
+takes	very much appreciated	12	0.03260870	5.40481545
+ten	top	5	0.01270833	7.71703391
+ten	years	6	0.01927989	5.56228766
+terms	use	16	0.10526316	5.47625529
+terms	whenever	44	0.11500000	3.07244867
+themarginalian	www	23	0.05750000	5.14050747
+themarginalian org	www	23	0.05750000	5.42818955
+there	third	21	0.05250000	2.41996975
+there	third parties	21	0.05250000	2.57412043
+there	third parties lurking	21	0.05250000	2.66113181
+there	time	7	0.05375906	1.74075275
+there	tldr	21	0.05250000	1.76319022
+there	way	7	0.01782156	1.71023470
+there	within	6	0.04041667	5.05902708
+there	world	9	0.02657156	1.80736566
+there	year	6	0.01552083	0.34747169
+thing	whole	7	0.02145833	7.76003147
+things	very	5	0.01302083	4.28027963
+third	tldr	21	0.05250000	2.95964571
+third	watch	21	0.05250000	3.54726531
+third parties	tldr	21	0.05250000	3.11379639
+third parties	watch	21	0.05250000	3.70141599
+third parties lurking	tldr	21	0.05250000	3.20080777
+third parties lurking	watch	21	0.05250000	3.78842736
+three	weeks	5	0.05520833	7.75743735
+three	year	6	0.02968750	3.69442483
+three	years	8	0.02471301	4.17800678
+through	way	10	0.03347373	4.96869076
+through	world	8	0.02063406	4.18257118
+time	too	6	0.01552083	2.62611902
+time	week	6	0.05781250	4.02379271
+time	year	8	0.02459978	1.30156550
+times	york	13	0.16774123	4.16482830
+tor	voyage	10	0.02500000	5.64749321
+tor	voyage into	10	0.02500000	6.05295832
+tor	voyage into genre	10	0.02500000	6.34064039
+tor presents	voyage	10	0.02500000	6.05295832
+tor presents	voyage into	10	0.02500000	6.45842342
+tor presents	voyage into genre	10	0.02500000	6.74610550
+tumblr	window	22	0.05500000	4.02920568
+tumblr opens	window	22	0.05500000	4.21152724
+twitter	window	22	0.05500000	3.62398089
+twitter opens	window	22	0.05500000	4.21152724
+two	world	5	0.02032156	2.71668658
+two	year	9	0.06541667	2.96354557
+two	years	6	0.01927989	2.40880955
+two	young	6	0.01541667	3.42941851
+very	while	5	0.01358696	4.35536264
+video	watch	8	0.05263158	5.00766764
+voices	while	5	0.05520833	7.16322361
+walt	whitman	13	0.07021739	6.94461334
+walt	whitman award	10	0.06250000	7.58123931
+war	world	8	0.02417572	5.28357446
+watching	week	7	0.01822917	6.57622702
+way	world	6	0.01542572	2.83068558
+white	women	5	0.01270833	4.95917850
+white	young	5	0.01270833	4.78506448
+whose	work	5	0.02720562	6.30369368
+woman	young	8	0.02791667	5.37682968
+work	writers	5	0.05500000	2.86045239
+world	year	5	0.01324728	1.45390410
+writer	yorker	7	0.01834239	5.04662372
+writer	young	5	0.02042572	5.61360561
+writers	year	12	0.03125000	1.39305938
+writers	yorker	14	0.03645833	2.99900927
+writers reflect	year	11	0.02864583	3.72197231
+writers reflect	yorker	13	0.03385417	5.34082561
+year	year after	5	0.01260417	5.40161448
+year	yorker	15	0.03906250	3.06483802
+year	yorker writers	12	0.03125000	3.95469549
+year	yorker writers reflect	11	0.02864583	4.30300219
