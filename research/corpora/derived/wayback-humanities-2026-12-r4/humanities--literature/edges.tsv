@@ -1,0 +1,3083 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	book	6	0.14285714	4.85422126
+about	larb	9	0.21428571	4.42078230
+about	new	5	0.11904762	4.30253960
+access	book	7	0.16666667	3.13029577
+access	books	7	0.16666667	2.44515932
+access	conversation	7	0.16666667	3.98471110
+access	each	9	0.25757576	5.34201793
+access	each book	7	0.16666667	5.32221530
+access	events	5	0.11904762	3.29566322
+access	larb	8	0.19047619	2.42492310
+access	larb selected	7	0.16666667	5.32221530
+access	larb selected books	7	0.16666667	5.72768041
+access	new	5	0.16233766	2.73461836
+access	print	6	0.14285714	2.97084004
+access	redeem	10	0.45454545	5.32221530
+access	selected	7	0.16666667	5.03453323
+access	selected books	7	0.16666667	5.32221530
+access	token	10	0.45454545	5.72768041
+access token	redeem	10	0.45454545	7.24681148
+accessible	anglophone	10	0.45454545	2.64164129
+accessible	anglophone world	10	0.45454545	2.59285113
+accessible	classical	10	0.45454545	1.64838952
+accessible	classical masterpieces	10	0.45454545	2.74700181
+accessible	classical masterpieces now	10	0.45454545	2.64164129
+accessible	collection	10	0.45454545	2.80416022
+accessible	day	10	0.45454545	2.74700181
+accessible	digitization	10	0.45454545	2.30516905
+accessible	masterpieces	10	0.45454545	2.74700181
+accessible	masterpieces now	10	0.45454545	2.64164129
+accessible	most	10	0.45454545	2.42614596
+accessible	most readily	10	0.45454545	2.86478484
+accessible	now	10	0.45454545	2.22402805
+accessible	readily	10	0.45454545	2.99831623
+accessible	world	10	0.45454545	2.11578632
+accessible collection	anglophone	10	0.45454545	2.71063416
+accessible collection	anglophone world	10	0.45454545	2.66184400
+accessible collection	classical	10	0.45454545	1.71738239
+accessible collection	classical masterpieces	10	0.45454545	2.81599468
+accessible collection	classical masterpieces now	10	0.45454545	2.71063416
+accessible collection	day	10	0.45454545	2.81599468
+accessible collection	digitization	10	0.45454545	2.37416192
+accessible collection	masterpieces	10	0.45454545	2.81599468
+accessible collection	masterpieces now	10	0.45454545	2.71063416
+accessible collection	most	10	0.45454545	2.49513883
+accessible collection	most readily	10	0.45454545	2.93377771
+accessible collection	now	10	0.45454545	2.29302092
+accessible collection	readily	10	0.45454545	3.06730911
+accessible collection	world	10	0.45454545	2.18477919
+accompanying	article	5	0.14069264	7.03067655
+accompanying	box	5	0.14069264	7.72638456
+accompanying box	article	5	0.14069264	7.72382374
+account	all	7	0.16666667	2.22954051
+account	all larb	7	0.16666667	4.20380190
+account	before	7	0.16666667	4.30916241
+account	before joining	7	0.16666667	4.42694545
+account	create	8	0.19047619	3.87547967
+account	joining	7	0.16666667	4.42694545
+account	larb	7	0.16666667	2.37695111
+account	log	7	0.16666667	3.96263984
+account	offer	7	0.16666667	3.94143763
+account	offer please	7	0.16666667	4.02148034
+account	offer please create	7	0.16666667	4.10849172
+account	please	7	0.16666667	3.27666115
+account	please create	7	0.16666667	4.02148034
+account	settings	9	0.21428571	6.50638699
+account	user	10	0.45454545	6.50638699
+address	email	10	0.45454545	5.04168172
+address	username	10	0.45454545	5.35974183
+address	username email	10	0.45454545	7.24681148
+advanced	search	10	0.45454545	7.13433349
+advantage	all	7	0.16666667	2.76929430
+advantage	all larb	7	0.16666667	4.74355569
+advantage	create	7	0.16666667	4.28170206
+advantage	larb	7	0.16666667	2.91670490
+advantage	offer	7	0.16666667	4.48119142
+advantage	offer please	7	0.16666667	4.56123413
+advantage	offer please create	7	0.16666667	4.64824551
+advantage	please	7	0.16666667	3.81641494
+advantage	please create	7	0.16666667	4.56123413
+advantage	take	7	0.16666667	4.84891620
+aelius	after	5	0.22727273	4.65654431
+aelius	among	5	0.22727273	4.39418005
+aelius	aristides	5	0.22727273	4.76190483
+aelius	most	5	0.22727273	3.05475462
+aelius	most versatile	5	0.22727273	4.56123413
+aelius	most versatile authors	5	0.22727273	4.56123413
+aelius	versatile	5	0.22727273	4.47422275
+aelius	versatile authors	5	0.22727273	4.47422275
+aelius aristides	after	5	0.22727273	4.65654431
+aelius aristides	among	5	0.22727273	4.39418005
+aelius aristides	authors	5	0.22727273	4.39418005
+aelius aristides	most	5	0.22727273	3.05475462
+aelius aristides	most versatile	5	0.22727273	4.56123413
+aelius aristides	most versatile authors	5	0.22727273	4.56123413
+aelius aristides	versatile	5	0.22727273	4.47422275
+aelius aristides	versatile authors	5	0.22727273	4.47422275
+affiliates	channels	5	0.11904762	7.89343864
+affiliates	larb	5	0.11904762	4.12067770
+affiliates	larb channels	5	0.11904762	8.58658582
+after	among	5	0.22727273	4.17103649
+after	aristides	5	0.22727273	4.53876127
+after	authors	5	0.22727273	4.17103649
+after	most	5	0.22727273	2.83161107
+after	most versatile	5	0.22727273	4.33809058
+after	most versatile authors	5	0.22727273	4.33809058
+after	versatile	5	0.22727273	4.25107920
+after	versatile authors	5	0.22727273	4.25107920
+ago	announced	10	0.45454545	3.17493977
+ago	century	10	0.45454545	3.54963322
+ago	founding	10	0.45454545	3.00308951
+ago	james	10	0.45454545	2.94396978
+ago	james loeb	10	0.45454545	3.00308951
+ago	james loeb announced	10	0.45454545	3.54963322
+ago	loeb	10	0.45454545	2.02555516
+ago	loeb announced	10	0.45454545	3.30847116
+ago	loeb classical	10	0.45454545	2.25864904
+ago	loeb classical library	10	0.45454545	2.16333886
+ago	over	10	0.45454545	3.38257913
+ago james	announced	10	0.45454545	3.27024995
+ago james	century	10	0.45454545	3.64494340
+ago james	classical	10	0.45454545	2.05385462
+ago james	classical library	10	0.45454545	2.32926660
+ago james	founding	10	0.45454545	3.09839969
+ago james	loeb	10	0.45454545	2.12086534
+ago james	loeb announced	10	0.45454545	3.40378134
+ago james	loeb classical	10	0.45454545	2.35395922
+ago james	loeb classical library	10	0.45454545	2.25864904
+ago james	over	10	0.45454545	3.47788931
+ago james loeb	announced	10	0.45454545	3.27024995
+ago james loeb	century	10	0.45454545	3.64494340
+ago james loeb	classical	10	0.45454545	2.05385462
+ago james loeb	classical library	10	0.45454545	2.32926660
+ago james loeb	founding	10	0.45454545	3.09839969
+ago james loeb	library	10	0.45454545	2.10691314
+ago james loeb	loeb	10	0.45454545	2.12086534
+ago james loeb	loeb classical	10	0.45454545	2.35395922
+ago james loeb	loeb classical library	10	0.45454545	2.25864904
+ago james loeb	over	10	0.45454545	3.47788931
+alike	classical	10	0.45454545	1.36070744
+alike	classical library	10	0.45454545	1.63611942
+alike	digital	10	0.45454545	1.73748740
+alike	digital loeb	10	0.45454545	2.35395922
+alike	digital loeb classical	10	0.45454545	2.30516905
+alike	friends	10	0.45454545	2.45931973
+alike	general	10	0.45454545	2.21419728
+alike	general readers	10	0.45454545	2.40525251
+alike	library	10	0.45454545	1.41376596
+alike	loeb	10	0.45454545	1.42771815
+alike	loeb classical	10	0.45454545	1.66081204
+alike	loeb classical library	10	0.45454545	1.56550186
+alike	newcomers	10	0.45454545	2.57710277
+alike	newcomers scholars	10	0.45454545	2.51647815
+alike	newcomers scholars students	10	0.45454545	2.40525251
+alike	old friends	10	0.45454545	2.51647815
+alike	readers	10	0.45454545	2.35395922
+alike	scholars	10	0.45454545	2.51647815
+alike	scholars students	10	0.45454545	2.40525251
+alike	students	10	0.45454545	2.40525251
+all	ancient greek	10	0.45454545	2.50693004
+all	book	7	0.16666667	1.78134758
+all	care	10	0.45454545	2.43282207
+all	conversation	7	0.16666667	2.63576291
+all	create	7	0.16666667	2.30744068
+all	digital	7	0.16666667	0.45637320
+all	digital membership	7	0.16666667	2.76929430
+all	each	7	0.16666667	3.55775166
+all	each book	7	0.16666667	3.97326711
+all	edition	10	0.30303030	2.74949168
+all	edition tote	7	0.16666667	2.87465482
+all	finer	10	0.45454545	2.76929430
+all	finer things	10	0.45454545	2.76929430
+all	greek	10	0.45454545	1.60614349
+all	journal	7	0.16666667	0.69620406
+all	larb	8	0.19047619	1.07597491
+all	life	10	0.45454545	2.67398412
+all	life now	10	0.45454545	2.76929430
+all	limited	7	0.16666667	2.50693004
+all	limited edition	7	0.16666667	2.67398412
+all	limited edition tote	7	0.16666667	2.87465482
+all	literary	5	0.11904762	1.93875954
+all	membership	7	0.16666667	2.50693004
+all	offer	7	0.16666667	2.50693004
+all	offer please	7	0.16666667	2.58697275
+all	offer please create	7	0.16666667	2.67398412
+all	perks	7	0.16666667	2.29929067
+all	please	7	0.16666667	1.84215355
+all	please create	7	0.16666667	2.58697275
+all	print	7	0.16666667	1.77604253
+all	print membership	7	0.16666667	4.37873221
+all	reach	10	0.45454545	2.43282207
+all	roman	10	0.45454545	2.29306012
+all	roman world	10	0.45454545	2.76929430
+all	roman world within	10	0.45454545	2.87465482
+all	take	7	0.16666667	2.87465482
+all	take advantage	7	0.16666667	2.87465482
+all	things	10	0.45454545	2.67398412
+all	tote	7	0.16666667	1.70458357
+all	view	9	0.21428571	5.07187940
+all	within	10	0.45454545	2.67398412
+all	world	11	0.47835498	1.60134732
+all	world within	10	0.45454545	2.76929430
+all larb	create	7	0.16666667	4.28170206
+all larb	offer	7	0.16666667	4.48119142
+all larb	offer please	7	0.16666667	4.56123413
+all larb	offer please create	7	0.16666667	4.64824551
+all larb	please	7	0.16666667	3.81641494
+all larb	please create	7	0.16666667	4.56123413
+all larb	take	7	0.16666667	4.84891620
+all larb	take advantage	7	0.16666667	4.84891620
+alongside	english	10	0.45454545	3.23947829
+alongside	english translations	10	0.45454545	3.17493977
+alongside	enjoy	10	0.45454545	2.85648604
+alongside	familiar	10	0.45454545	3.00308951
+alongside	familiar ways	10	0.45454545	3.05715673
+alongside	greek	10	0.45454545	2.48179259
+alongside	latin	10	0.45454545	3.23947829
+alongside	latin texts	10	0.45454545	3.46262184
+alongside	texts	10	0.45454545	3.38257913
+alongside	translations	10	0.45454545	2.16333886
+alongside	ways	10	0.45454545	3.00308951
+alongside english	enjoy	10	0.45454545	2.76947466
+alongside english	familiar	10	0.45454545	2.91607814
+alongside english	familiar ways	10	0.45454545	2.97014536
+alongside english	greek	10	0.45454545	2.39478121
+alongside english	latin	10	0.45454545	3.15246691
+alongside english	latin texts	10	0.45454545	3.37561046
+alongside english	surprisingly	10	0.45454545	3.37561046
+alongside english	surprisingly new	10	0.45454545	3.55793202
+alongside english	surprisingly new ones	10	0.45454545	3.66329254
+alongside english	texts	10	0.45454545	3.29556776
+alongside english	translations	10	0.45454545	2.07632748
+alongside english	ways	10	0.45454545	2.91607814
+alongside english translations	enjoy	10	0.45454545	2.68943195
+alongside english translations	familiar	10	0.45454545	2.83603543
+alongside english translations	familiar ways	10	0.45454545	2.89010265
+alongside english translations	greek	10	0.45454545	2.31473850
+alongside english translations	latin	10	0.45454545	3.07242421
+alongside english translations	latin texts	10	0.45454545	3.29556776
+alongside english translations	new	10	0.45454545	3.12388460
+alongside english translations	new ones	10	0.45454545	3.83456426
+alongside english translations	surprisingly	10	0.45454545	3.29556776
+alongside english translations	surprisingly new	10	0.45454545	3.47788931
+alongside english translations	surprisingly new ones	10	0.45454545	3.58324983
+alongside english translations	texts	10	0.45454545	3.21552505
+alongside english translations	ways	10	0.45454545	2.83603543
+among	aristides	5	0.22727273	4.27639701
+among	authors	5	0.22727273	3.90867223
+among	most	5	0.22727273	2.56924680
+among	most versatile	5	0.22727273	4.07572631
+among	most versatile authors	5	0.22727273	4.07572631
+among	second	5	0.22727273	3.86355179
+among	second sophistic	5	0.22727273	4.07572631
+among	sophistic	5	0.22727273	3.95592512
+among	versatile	5	0.22727273	3.98871494
+among	versatile authors	5	0.22727273	3.98871494
+amount	custom	7	0.16666667	9.34872587
+ancient	bring	10	0.45454545	3.21552505
+ancient	greek	10	0.45454545	2.31473850
+ancient	intention	10	0.45454545	3.21552505
+ancient	reach	10	0.45454545	3.14141708
+ancient	roman	10	0.45454545	3.00165514
+ancient	roman world	10	0.45454545	3.47788931
+ancient	roman world within	10	0.45454545	3.58324983
+ancient	treasures	10	0.45454545	3.07242421
+ancient	within	10	0.45454545	3.38257913
+ancient	world	10	0.45454545	2.25888716
+ancient	world within	10	0.45454545	3.47788931
+ancient	written	10	0.45454545	3.00461722
+ancient	written treasures	10	0.45454545	3.00788568
+ancient greek	bring	10	0.45454545	3.21552505
+ancient greek	intention	10	0.45454545	3.21552505
+ancient greek	reach	10	0.45454545	3.14141708
+ancient greek	roman	10	0.45454545	3.00165514
+ancient greek	roman world	10	0.45454545	3.47788931
+ancient greek	roman world within	10	0.45454545	3.58324983
+ancient greek	treasures	10	0.45454545	3.07242421
+ancient greek	within	10	0.45454545	3.38257913
+ancient greek	world	10	0.45454545	2.25888716
+ancient greek	world within	10	0.45454545	3.47788931
+ancient greek	written	10	0.45454545	3.00461722
+ancient greek	written treasures	10	0.45454545	3.00788568
+angeles	blvd	9	0.21428571	2.62971272
+angeles	blvd ste	9	0.21428571	2.53874094
+angeles	books	14	0.33333333	2.39171407
+angeles	california	9	0.21428571	2.45535933
+angeles	form	9	0.21428571	3.27633988
+angeles	granting	9	0.21428571	3.03517783
+angeles	granting los	9	0.21428571	3.18932851
+angeles	http	9	0.21428571	2.72979618
+angeles	http lareviewofbooks	9	0.21428571	2.90164643
+angeles	http lareviewofbooks org	9	0.21428571	3.03517783
+angeles	lareviewofbooks	9	0.21428571	2.90164643
+angeles	lareviewofbooks org	9	0.21428571	3.03517783
+angeles	lareviewofbooks org permission	9	0.21428571	3.10928580
+angeles	los	14	0.33333333	2.64341156
+angeles	org	9	0.21428571	2.84102181
+angeles	org permission	9	0.21428571	2.90164643
+angeles	permission	9	0.21428571	2.78386340
+angeles	review	14	0.33333333	2.97575441
+angeles	states	9	0.21428571	2.46428796
+angeles	states http	9	0.21428571	2.72979618
+angeles	states http lareviewofbooks	9	0.21428571	2.90164643
+angeles	ste	9	0.21428571	2.49618133
+angeles	submitting	9	0.21428571	3.37165006
+angeles	sunset	9	0.21428571	2.72979618
+angeles	sunset blvd	9	0.21428571	2.67850288
+angeles	sunset blvd ste	9	0.21428571	2.58319270
+angeles	united	9	0.21428571	2.34999882
+angeles	united states	9	0.21428571	2.48696467
+angeles	united states http	9	0.21428571	2.72979618
+angeles california	blvd	9	0.21428571	2.91739479
+angeles california	blvd ste	9	0.21428571	2.82642301
+angeles california	books	9	0.21428571	2.23756339
+angeles california	http	9	0.21428571	3.01747825
+angeles california	http lareviewofbooks	9	0.21428571	3.18932851
+angeles california	http lareviewofbooks org	9	0.21428571	3.32285990
+angeles california	lareviewofbooks	9	0.21428571	3.18932851
+angeles california	lareviewofbooks org	9	0.21428571	3.32285990
+angeles california	lareviewofbooks org permission	9	0.21428571	3.39696787
+angeles california	los	9	0.21428571	2.48926088
+angeles california	org	9	0.21428571	3.12870389
+angeles california	org permission	9	0.21428571	3.18932851
+angeles california	permission	9	0.21428571	3.07154547
+angeles california	states	9	0.21428571	2.75197004
+angeles california	states http	9	0.21428571	3.01747825
+angeles california	states http lareviewofbooks	9	0.21428571	3.18932851
+angeles california	ste	9	0.21428571	2.78386340
+angeles california	sunset	9	0.21428571	3.01747825
+angeles california	sunset blvd	9	0.21428571	2.96618496
+angeles california	sunset blvd ste	9	0.21428571	2.87087478
+angeles california	united	9	0.21428571	2.63768089
+angeles california	united states	9	0.21428571	2.77464674
+angeles california	united states http	9	0.21428571	3.01747825
+angeles review	blvd	9	0.21428571	3.30135369
+angeles review	blvd ste	9	0.21428571	3.21038192
+angeles review	books	14	0.33333333	3.06335504
+angeles review	form	9	0.21428571	3.94798086
+angeles review	granting	9	0.21428571	3.70681880
+angeles review	granting los	9	0.21428571	3.86096948
+angeles review	los	14	0.33333333	3.31505254
+angeles review	los angeles	9	0.21428571	2.94098189
+angeles review	los angeles california	9	0.21428571	3.12700031
+angeles review	nonprofit	5	0.11904762	4.95958177
+angeles review	ste	9	0.21428571	3.16782230
+angeles review	submitting	9	0.21428571	4.04329104
+angeles review	sunset	9	0.21428571	3.40143715
+angeles review	sunset blvd	9	0.21428571	3.35014386
+angeles review	sunset blvd ste	9	0.21428571	3.25483368
+anglophone	classical	10	0.45454545	1.36070744
+anglophone	classical masterpieces	10	0.45454545	2.45931973
+anglophone	classical masterpieces now	10	0.45454545	2.35395922
+anglophone	collection	10	0.45454545	2.51647815
+anglophone	day	10	0.45454545	2.45931973
+anglophone	library	10	0.45454545	1.41376596
+anglophone	library remains	10	0.45454545	3.27024995
+anglophone	loeb	10	0.45454545	1.42771815
+anglophone	loeb library	10	0.45454545	3.74025358
+anglophone	loeb library remains	10	0.45454545	3.40378134
+anglophone	most	10	0.45454545	2.13846389
+anglophone	most readily	10	0.45454545	2.57710277
+anglophone	most readily accessible	10	0.45454545	2.64164129
+anglophone	readily	10	0.45454545	2.71063416
+anglophone	readily accessible	10	0.45454545	2.78474213
+anglophone	readily accessible collection	10	0.45454545	2.86478484
+anglophone	remains	10	0.45454545	3.04710640
+anglophone	world	10	0.45454545	1.82810425
+anglophone world	classical	10	0.45454545	1.31191728
+anglophone world	classical masterpieces	10	0.45454545	2.41052957
+anglophone world	classical masterpieces now	10	0.45454545	2.30516905
+anglophone world	collection	10	0.45454545	2.46768798
+anglophone world	day	10	0.45454545	2.41052957
+anglophone world	library	10	0.45454545	1.36497580
+anglophone world	library remains	10	0.45454545	3.22145979
+anglophone world	loeb	10	0.45454545	1.37892799
+anglophone world	loeb library	10	0.45454545	3.69146341
+anglophone world	loeb library remains	10	0.45454545	3.35499118
+anglophone world	masterpieces	10	0.45454545	2.41052957
+anglophone world	masterpieces now	10	0.45454545	2.30516905
+anglophone world	most	10	0.45454545	2.08967372
+anglophone world	most readily	10	0.45454545	2.52831260
+anglophone world	most readily accessible	10	0.45454545	2.59285113
+anglophone world	readily	10	0.45454545	2.66184400
+anglophone world	readily accessible	10	0.45454545	2.73595197
+anglophone world	readily accessible collection	10	0.45454545	2.81599468
+anglophone world	remains	10	0.45454545	2.99831623
+announced	century	10	0.45454545	3.17493977
+announced	century ago	10	0.45454545	3.27024995
+announced	century ago james	10	0.45454545	3.37561046
+announced	classical	10	0.45454545	1.58385100
+announced	classical library	10	0.45454545	1.85926298
+announced	founding	10	0.45454545	2.62839606
+announced	james	10	0.45454545	2.56927633
+announced	james loeb	10	0.45454545	2.62839606
+announced	library	10	0.45454545	1.63690952
+announced	loeb	10	0.45454545	1.65086171
+announced	loeb classical	10	0.45454545	1.88395559
+announced	loeb classical library	10	0.45454545	1.78864541
+announced	over	10	0.45454545	3.00788568
+another	crossed	10	0.45454545	2.61532398
+another	crossed yet	10	0.45454545	2.76192746
+another	digitization	10	0.45454545	2.37416192
+another	frontier	10	0.45454545	3.06730911
+another	frontier wall	10	0.45454545	3.30847116
+another	frontier wall street	10	0.45454545	3.50914186
+another	journal	10	0.45454545	2.33399320
+another	street	10	0.45454545	3.06730911
+another	street journal	10	0.45454545	3.14141708
+another	translations	10	0.45454545	1.92217680
+another	wall	10	0.45454545	3.06730911
+another	wall street	10	0.45454545	3.22145979
+another	wall street journal	10	0.45454545	3.30847116
+another	yet	10	0.45454545	2.81599468
+another frontier	crossed	10	0.45454545	2.85648604
+another frontier	crossed yet	10	0.45454545	3.00308951
+another frontier	digitization	10	0.45454545	2.61532398
+another frontier	journal	10	0.45454545	2.57515526
+another frontier	street	10	0.45454545	3.30847116
+another frontier	street journal	10	0.45454545	3.38257913
+another frontier	translations	10	0.45454545	2.16333886
+another frontier	wall	10	0.45454545	3.30847116
+another frontier	wall street	10	0.45454545	3.46262184
+another frontier	wall street journal	10	0.45454545	3.54963322
+another frontier	yet	10	0.45454545	3.05715673
+another frontier wall	crossed	10	0.45454545	3.17493977
+another frontier wall	crossed yet	10	0.45454545	3.32154324
+another frontier wall	digitization	10	0.45454545	2.93377771
+another frontier wall	journal	10	0.45454545	2.89360899
+another frontier wall	street	10	0.45454545	3.62692489
+another frontier wall	street journal	10	0.45454545	3.70103287
+another frontier wall	translations	10	0.45454545	2.48179259
+another frontier wall	yet	10	0.45454545	3.37561046
+architecture	art	5	0.11904762	7.48797353
+aristides	authors	5	0.22727273	4.27639701
+aristides	most	5	0.22727273	2.93697158
+aristides	most versatile	5	0.22727273	4.44345109
+aristides	most versatile authors	5	0.22727273	4.44345109
+aristides	versatile	5	0.22727273	4.35643972
+aristides	versatile authors	5	0.22727273	4.35643972
+around	world	8	0.19047619	4.82383652
+art	book	5	0.11904762	3.86096948
+art	journal	5	0.11904762	2.77582596
+art	print	5	0.11904762	3.85566443
+art	print quarterly	5	0.11904762	5.76520693
+art	print quarterly journal	5	0.11904762	6.61250480
+art	quarterly	5	0.11904762	3.80914441
+art	quarterly journal	5	0.11904762	3.94411985
+art	visual	5	0.11904762	7.48797353
+article	box	5	0.14069264	6.62521145
+article	listen	6	0.16450216	4.34077246
+article	see	5	0.14069264	6.51831365
+article	world	5	0.11904762	2.86246214
+artist	featured	7	0.16666667	9.34872587
+artists	more	5	0.11904762	6.63635601
+arts	larb	5	0.11904762	5.21928999
+authors	figure	5	0.22727273	3.83456426
+authors	important	5	0.22727273	3.70103287
+authors	important figure	5	0.22727273	3.76557139
+authors	most	5	0.22727273	2.56924680
+authors	most versatile	5	0.22727273	4.07572631
+authors	second	5	0.22727273	3.86355179
+authors	second sophistic	5	0.22727273	4.07572631
+authors	sophistic	5	0.22727273	3.95592512
+authors	versatile	5	0.22727273	3.98871494
+back	billing	7	0.16666667	5.43670287
+back	billing information	7	0.16666667	5.65984642
+back	information	7	0.16666667	5.65984642
+back	larb	7	0.16666667	3.60985208
+back	redirected	7	0.16666667	5.25438131
+background	listen	5	0.14069264	5.28559950
+background	news	5	0.14069264	5.88705667
+bar	listen	7	0.18831169	5.06015973
+bar	part	6	0.16450216	6.18988018
+bar	wives	5	0.11904762	7.43256750
+become	member	13	0.30952381	6.42710157
+before	create	7	0.16666667	4.38706258
+before	joining	7	0.16666667	5.07205975
+before	log	7	0.16666667	4.60775415
+before	offer	7	0.16666667	4.58655194
+before	offer please	7	0.16666667	4.66659465
+before	offer please create	7	0.16666667	4.75360602
+before	please	7	0.16666667	3.92177546
+before	please create	7	0.16666667	4.66659465
+before joining	create	7	0.16666667	4.50484561
+before joining	log	7	0.16666667	4.72553718
+before joining	offer	7	0.16666667	4.70433497
+before joining	offer please	7	0.16666667	4.78437768
+before joining	offer please create	7	0.16666667	4.87138906
+before joining	please	7	0.16666667	4.03955849
+before joining	please create	7	0.16666667	4.78437768
+billing	complete	7	0.16666667	5.10023063
+billing	continue	7	0.16666667	4.49224126
+billing	donation	7	0.16666667	5.10023063
+billing	enter	7	0.16666667	3.81077823
+billing	information	7	0.16666667	4.96669924
+billing	payment	7	0.16666667	5.43670287
+billing	redirected	7	0.16666667	4.56123413
+billing	redirected back	7	0.16666667	5.43670287
+billing	website	7	0.16666667	4.74355569
+billing information	complete	7	0.16666667	5.32337418
+billing information	donation	7	0.16666667	5.32337418
+billing information	enter	7	0.16666667	4.03392179
+billing information	larb	7	0.16666667	3.13984845
+billing information	redirected	7	0.16666667	4.78437768
+billing information	redirected back	7	0.16666667	5.65984642
+billing information	website	7	0.16666667	4.96669924
+billing payment	continue	7	0.16666667	6.79482635
+blvd	books	9	0.21428571	2.32853517
+blvd	california	9	0.21428571	2.83401318
+blvd	granting	9	0.21428571	3.41383168
+blvd	granting los	9	0.21428571	3.56798236
+blvd	granting los angeles	9	0.21428571	3.75030391
+blvd	los	9	0.21428571	2.58023266
+blvd	los angeles	9	0.21428571	2.64799476
+blvd	los angeles california	9	0.21428571	2.83401318
+blvd	los angeles review	9	0.21428571	3.40592650
+blvd	review	9	0.21428571	2.91257551
+blvd	states	9	0.21428571	2.84294181
+blvd	states http	9	0.21428571	3.10845003
+blvd	states http lareviewofbooks	9	0.21428571	3.28030029
+blvd	ste	9	0.21428571	2.87483518
+blvd	sunset	9	0.21428571	3.10845003
+blvd	united	9	0.21428571	2.72865267
+blvd	united states	9	0.21428571	2.86561852
+blvd	united states http	9	0.21428571	3.10845003
+blvd ste	books	9	0.21428571	2.23756339
+blvd ste	california	9	0.21428571	2.74304140
+blvd ste	granting	9	0.21428571	3.32285990
+blvd ste	granting los	9	0.21428571	3.47701058
+blvd ste	granting los angeles	9	0.21428571	3.65933214
+blvd ste	http	9	0.21428571	3.01747825
+blvd ste	http lareviewofbooks	9	0.21428571	3.18932851
+blvd ste	http lareviewofbooks org	9	0.21428571	3.32285990
+blvd ste	los	9	0.21428571	2.48926088
+blvd ste	los angeles	9	0.21428571	2.55702299
+blvd ste	los angeles california	9	0.21428571	2.74304140
+blvd ste	los angeles review	9	0.21428571	3.31495472
+blvd ste	review	9	0.21428571	2.82160373
+blvd ste	states	9	0.21428571	2.75197004
+blvd ste	states http	9	0.21428571	3.01747825
+blvd ste	states http lareviewofbooks	9	0.21428571	3.18932851
+blvd ste	sunset	9	0.21428571	3.01747825
+blvd ste	united	9	0.21428571	2.63768089
+blvd ste	united states	9	0.21428571	2.77464674
+blvd ste	united states http	9	0.21428571	3.01747825
+book	book club	7	0.16666667	4.15395661
+book	books	7	0.16666667	2.08252579
+book	club	9	0.21428571	4.11228391
+book	conversation	7	0.16666667	3.62207757
+book	credit	7	0.16666667	3.66029879
+book	credit book	7	0.16666667	3.86096948
+book	credit book club	7	0.16666667	4.67189970
+book	digital	7	0.16666667	1.44268786
+book	donor	7	0.16666667	3.56145295
+book	donor credit	7	0.16666667	4.95958177
+book	donor credit book	7	0.16666667	5.36504688
+book	each	7	0.16666667	4.54406633
+book	journal	7	0.16666667	1.68251872
+book	journal digital	7	0.16666667	3.57328741
+book	larb	5	0.11904762	1.59228594
+book	new	6	0.14285714	2.24415146
+book	print	7	0.16666667	2.76235719
+book	reckless	7	0.16666667	3.28560534
+book	reckless reader	7	0.16666667	3.28560534
+book	reckless reader card	7	0.16666667	3.28560534
+book	series	5	0.11904762	3.12433719
+book	tom	5	0.11904762	4.95958177
+book	tote	7	0.16666667	2.69089823
+book	tote print	7	0.16666667	3.35014386
+book club	credit	7	0.16666667	5.04659315
+book club	donor	7	0.16666667	4.94774731
+book club	donor credit	7	0.16666667	6.34587613
+book club	tom	5	0.11904762	6.34587613
+book club	tote	7	0.16666667	4.07719259
+book club	tote print	7	0.16666667	4.73643822
+books	california	9	0.21428571	2.15418178
+books	conversation	7	0.16666667	2.93694112
+books	edition	7	0.16666667	2.45283288
+books	edition tote	7	0.16666667	3.17583303
+books	form	9	0.21428571	2.97516233
+books	four	7	0.16666667	4.61091755
+books	granting	9	0.21428571	2.73400027
+books	granting los	9	0.21428571	2.88815095
+books	granting los angeles	9	0.21428571	3.07047251
+books	hong	8	0.19047619	3.95599158
+books	hong kong	8	0.19047619	4.67991042
+books	hong kong review	8	0.19047619	5.37305760
+books	imprints	7	0.16666667	3.29361606
+books	kong	8	0.19047619	4.23362332
+books	kong review	8	0.19047619	4.67991042
+books	larb	8	0.19047619	1.37715311
+books	larb selected	7	0.16666667	4.27444531
+books	limited	7	0.16666667	2.80810825
+books	limited edition	7	0.16666667	2.97516233
+books	limited edition tote	7	0.16666667	3.17583303
+books	los	14	0.33333333	2.34223401
+books	los angeles	14	0.33333333	2.40999611
+books	los angeles california	9	0.21428571	2.15418178
+books	los angeles review	14	0.33333333	3.16792785
+books	marginalia	8	0.19047619	4.67991042
+books	marginalia review	8	0.19047619	5.37305760
+books	nonprofit	5	0.11904762	3.98676324
+books	publishing	5	0.11904762	2.82361243
+books	review	14	0.33333333	2.67457685
+books	selected	7	0.16666667	3.98676324
+books	series	7	0.16666667	2.77567297
+books	ste	9	0.21428571	2.19500377
+books	sunset	9	0.21428571	2.42861862
+books	sunset blvd	9	0.21428571	2.37732533
+books	sunset blvd ste	9	0.21428571	2.28201515
+books	tote	7	0.16666667	2.00576177
+bookshelf	larb	9	0.21428571	5.21928999
+bookstores	card	7	0.16666667	3.04610690
+bookstores	digital	7	0.16666667	1.68869724
+bookstores	digital quarterly	7	0.16666667	3.73925408
+bookstores	digital quarterly journal	7	0.16666667	4.10697886
+bookstores	discounts	7	0.16666667	3.81929679
+bookstores	events	7	0.16666667	3.51551131
+bookstores	events invitations	7	0.16666667	4.51244397
+bookstores	invitations	7	0.16666667	4.35829329
+bookstores	journal	7	0.16666667	1.92852810
+bookstores	member	7	0.16666667	3.38257913
+bookstores	member card	7	0.16666667	3.81929679
+bookstores	newsletter	7	0.16666667	3.56798236
+bookstores	offers	7	0.16666667	3.73925408
+bookstores	offers discounts	7	0.16666667	3.81929679
+bookstores	participating	7	0.16666667	3.16870922
+bookstores	quarterly	7	0.16666667	2.96184655
+bookstores	quarterly journal	7	0.16666667	3.09682199
+bookstores	reader card	7	0.16666667	3.53161471
+bookstores	reckless reader card	7	0.16666667	3.53161471
+bookstores	weekly	7	0.16666667	2.79246418
+bookstores	weekly newsletter	7	0.16666667	3.54058338
+boundaries	continue	7	0.16666667	5.40853199
+boundaries	literary	7	0.16666667	5.16578389
+boundaries	push	7	0.16666667	6.57613715
+boundaries	push literary	7	0.16666667	7.26928433
+box	see	5	0.14069264	7.21402165
+bring	classical	10	0.45454545	1.79149036
+bring	classical library	10	0.45454545	2.06690234
+bring	greek	10	0.45454545	2.31473850
+bring	intention	10	0.45454545	3.21552505
+bring	library	10	0.45454545	1.84454888
+bring	loeb	10	0.45454545	1.85850107
+bring	loeb classical	10	0.45454545	2.09159495
+bring	loeb classical library	10	0.45454545	1.99628477
+bring	treasures	10	0.45454545	3.07242421
+bring	written	10	0.45454545	3.00461722
+bring	written treasures	10	0.45454545	3.00788568
+browse	buffet	10	0.45454545	3.20962533
+browse	else	10	0.45454545	3.15246691
+browse	everyone else	10	0.45454545	3.20962533
+browse	provide everyone else	10	0.45454545	3.27024995
+browse	reading	10	0.45454545	3.33478847
+browse	standard	10	0.45454545	4.09692852
+browse	weekly	10	0.45454545	3.53440152
+browse	weekly standard	10	0.45454545	4.43340076
+browse	wonderful	10	0.45454545	3.09839969
+browse	wonderful buffet	10	0.45454545	3.15246691
+browse weekly	buffet	10	0.45454545	3.43276888
+browse weekly	else	10	0.45454545	3.37561046
+browse weekly	everyone else	10	0.45454545	3.43276888
+browse weekly	provide everyone else	10	0.45454545	3.49339350
+browse weekly	reading	10	0.45454545	3.55793202
+browse weekly	standard	10	0.45454545	4.32007207
+browse weekly	wonderful	10	0.45454545	3.32154324
+browse weekly	wonderful buffet	10	0.45454545	3.37561046
+browse weekly standard	buffet	10	0.45454545	3.56630027
+browse weekly standard	else	10	0.45454545	3.50914186
+browse weekly standard	everyone else	10	0.45454545	3.56630027
+browse weekly standard	provide everyone else	10	0.45454545	3.62692489
+browse weekly standard	reading	10	0.45454545	3.69146341
+browse weekly standard	wonderful	10	0.45454545	3.45507464
+browse weekly standard	wonderful buffet	10	0.45454545	3.50914186
+browsing	continue	9	0.21428571	6.10167917
+browsing	larb	9	0.21428571	4.52614281
+browsing larb	continue	9	0.21428571	6.79482635
+buffet	doing research	10	0.45454545	2.73962170
+buffet	else	10	0.45454545	2.62183866
+buffet	everyone	10	0.45454545	2.80416022
+buffet	everyone else	10	0.45454545	2.67899708
+buffet	professionals doing research	10	0.45454545	2.62183866
+buffet	provide	10	0.45454545	2.73962170
+buffet	provide everyone	10	0.45454545	2.87315309
+buffet	provide everyone else	10	0.45454545	2.73962170
+buffet	reading	10	0.45454545	2.80416022
+buffet	research	10	0.45454545	2.80416022
+buffet	standard	10	0.45454545	3.56630027
+buffet	weekly	10	0.45454545	3.00377327
+buffet	weekly standard	10	0.45454545	3.90277251
+buffet	wonderful	10	0.45454545	2.56777144
+california	http	9	0.21428571	2.93409664
+california	http lareviewofbooks	9	0.21428571	3.10594690
+california	http lareviewofbooks org	9	0.21428571	3.23947829
+california	lareviewofbooks	9	0.21428571	3.10594690
+california	lareviewofbooks org	9	0.21428571	3.23947829
+california	lareviewofbooks org permission	9	0.21428571	3.31358626
+california	los	9	0.21428571	2.40587927
+california	los angeles	9	0.21428571	2.47364138
+california	org	9	0.21428571	3.04532228
+california	org permission	9	0.21428571	3.10594690
+california	permission	9	0.21428571	2.98816386
+california	states	9	0.21428571	2.66858843
+california	states http	9	0.21428571	2.93409664
+california	states http lareviewofbooks	9	0.21428571	3.10594690
+california	ste	9	0.21428571	2.70048179
+california	sunset	9	0.21428571	2.93409664
+california	sunset blvd	9	0.21428571	2.88280335
+california	sunset blvd ste	9	0.21428571	2.78749317
+california	united	9	0.21428571	2.55429928
+california	united states	9	0.21428571	2.69126513
+california	united states http	9	0.21428571	2.93409664
+card	credit	7	0.16666667	3.69273406
+card	debit	7	0.16666667	4.99201705
+card	debit credit	7	0.16666667	6.09062934
+card	digital	7	0.16666667	1.47512314
+card	digital quarterly	7	0.16666667	3.52567998
+card	digital quarterly journal	7	0.16666667	3.89340476
+card	discounts	7	0.16666667	3.60572269
+card	journal	7	0.16666667	1.71495400
+card	journal digital	7	0.16666667	3.60572269
+card	member	7	0.16666667	3.16900503
+card	newsletter	7	0.16666667	3.35440826
+card	offers	7	0.16666667	3.52567998
+card	offers discounts	7	0.16666667	3.60572269
+card	participating	7	0.16666667	2.95513512
+card	participating bookstores	7	0.16666667	2.99958688
+card	print	7	0.16666667	2.79479247
+card	quarterly	7	0.16666667	2.74827245
+card	quarterly journal	7	0.16666667	2.88324789
+card	reader	7	0.16666667	3.31804061
+card	reckless	7	0.16666667	3.31804061
+card	reckless reader	7	0.16666667	3.31804061
+card	tote	7	0.16666667	2.72333351
+card	tote print	7	0.16666667	3.38257913
+card	weekly	7	0.16666667	2.57889008
+card	weekly newsletter	7	0.16666667	3.32700928
+care	finer	10	0.45454545	3.40378134
+care	finer things	10	0.45454545	3.40378134
+care	life	10	0.45454545	3.30847116
+care	life now	10	0.45454545	3.40378134
+care	now	10	0.45454545	2.29302092
+care	reach	10	0.45454545	3.06730911
+care	roman	10	0.45454545	2.92754716
+care	roman world	10	0.45454545	3.40378134
+care	roman world within	10	0.45454545	3.50914186
+care	things	10	0.45454545	3.30847116
+care	within	10	0.45454545	3.30847116
+care	world	10	0.45454545	2.18477919
+care	world within	10	0.45454545	3.40378134
+center	press	9	0.21428571	6.66699298
+century	founding	10	0.45454545	3.00308951
+century	james	10	0.45454545	2.94396978
+century	james loeb	10	0.45454545	3.00308951
+century	james loeb announced	10	0.45454545	3.54963322
+century	loeb	10	0.45454545	2.02555516
+century	loeb announced	10	0.45454545	3.30847116
+century	over	10	0.45454545	3.38257913
+century ago	founding	10	0.45454545	3.09839969
+century ago	james	10	0.45454545	3.03927996
+century ago	james loeb	10	0.45454545	3.09839969
+century ago	james loeb announced	10	0.45454545	3.64494340
+century ago	loeb	10	0.45454545	2.12086534
+century ago	loeb announced	10	0.45454545	3.40378134
+century ago	loeb classical	10	0.45454545	2.35395922
+century ago	loeb classical library	10	0.45454545	2.25864904
+century ago	over	10	0.45454545	3.47788931
+century ago james	classical	10	0.45454545	2.15921514
+century ago james	classical library	10	0.45454545	2.43462712
+century ago james	founding	10	0.45454545	3.20376021
+century ago james	loeb	10	0.45454545	2.22622585
+century ago james	loeb announced	10	0.45454545	3.50914186
+century ago james	loeb classical	10	0.45454545	2.45931973
+century ago james	loeb classical library	10	0.45454545	2.36400955
+century ago james	over	10	0.45454545	3.58324983
+channel	china	8	0.19047619	9.21519448
+channels	larb	5	0.11904762	4.52614281
+children	listen	5	0.11904762	5.97874668
+city	foundation	5	0.22727273	5.86051711
+city	rise	5	0.22727273	5.01321925
+city	traditional	5	0.22727273	5.70636643
+city	traditional foundation	5	0.22727273	5.86051711
+classical	collection	10	0.45454545	1.52322637
+classical	digital	10	0.45454545	0.74423563
+classical	digital loeb	10	0.45454545	1.36070744
+classical	digitization	10	0.45454545	1.02423521
+classical	edited	10	0.45454545	1.51430272
+classical	enjoy	10	0.45454545	1.26539726
+classical	experience	10	0.45454545	1.26539726
+classical	founded	10	0.45454545	1.87153307
+classical	founding	10	0.45454545	1.41200074
+classical	general	10	0.45454545	1.22094550
+classical	general readers	10	0.45454545	1.41200074
+classical	general readers alike	10	0.45454545	1.46606796
+classical	home	10	0.45454545	2.48904283
+classical	home loeb	10	0.45454545	3.25782743
+classical	intention	10	0.45454545	1.79149036
+classical	invite	10	0.45454545	1.52322637
+classical	james	10	0.45454545	1.35288101
+classical	james loeb	10	0.45454545	1.41200074
+classical	james loeb announced	10	0.45454545	1.95854445
+classical	library	10	0.45454545	0.42051419
+classical	library founded	10	0.45454545	2.15921514
+classical	loeb	10	0.45454545	0.43446638
+classical	loeb announced	10	0.45454545	1.71738239
+classical	masterpieces	10	0.45454545	1.46606796
+classical	masterpieces now	10	0.45454545	1.36070744
+classical	most	10	0.45454545	1.14521211
+classical	most readily	10	0.45454545	1.58385100
+classical	most readily accessible	10	0.45454545	1.64838952
+classical	now	10	0.45454545	0.94309420
+classical	praise	10	0.45454545	2.05385462
+classical	professionals	10	0.45454545	1.46606796
+classical	professionals doing	10	0.45454545	1.46606796
+classical	professionals doing research	10	0.45454545	1.46606796
+classical	readers	10	0.45454545	1.36070744
+classical	readers alike	10	0.45454545	1.41200074
+classical	readily	10	0.45454545	1.71738239
+classical	readily accessible	10	0.45454545	1.79149036
+classical	readily accessible collection	10	0.45454545	1.87153307
+classical	transformative	10	0.45454545	1.31191728
+classical	transformative experience	10	0.45454545	1.31191728
+classical	translations	10	0.45454545	0.57225008
+classical	world	10	0.45454545	0.83485247
+classical	written	10	0.45454545	1.58058253
+classical	written treasures	10	0.45454545	1.58385100
+classical library	digital	10	0.45454545	1.01964761
+classical library	digital loeb	10	0.45454545	1.63611942
+classical library	doing	10	0.45454545	1.85926298
+classical library	doing research	10	0.45454545	1.85926298
+classical library	edited	10	0.45454545	1.78971470
+classical library	enjoy	10	0.45454545	1.54080924
+classical library	experience	10	0.45454545	1.54080924
+classical library	founded	10	0.45454545	2.14694505
+classical library	founding	10	0.45454545	1.68741272
+classical library	general	10	0.45454545	1.49635748
+classical library	general readers	10	0.45454545	1.68741272
+classical library	general readers alike	10	0.45454545	1.74147994
+classical library	greek	10	0.45454545	1.16611580
+classical library	home	10	0.45454545	2.76445481
+classical library	home loeb	10	0.45454545	3.53323941
+classical library	intention	10	0.45454545	2.06690234
+classical library	invite	10	0.45454545	1.79863835
+classical library	james	10	0.45454545	1.62829299
+classical library	james loeb	10	0.45454545	1.68741272
+classical library	james loeb announced	10	0.45454545	2.23395643
+classical library	jeffrey	10	0.45454545	2.23395643
+classical library	jeffrey henderson	10	0.45454545	2.32926660
+classical library	loeb	10	0.45454545	0.70987836
+classical library	loeb announced	10	0.45454545	1.99279437
+classical library	praise	10	0.45454545	2.32926660
+classical library	professionals	10	0.45454545	1.74147994
+classical library	professionals doing	10	0.45454545	1.74147994
+classical library	professionals doing research	10	0.45454545	1.74147994
+classical library	readers	10	0.45454545	1.63611942
+classical library	readers alike	10	0.45454545	1.68741272
+classical library	transformative	10	0.45454545	1.58732926
+classical library	transformative experience	10	0.45454545	1.58732926
+classical library	treasures	10	0.45454545	1.92380150
+classical library	written	10	0.45454545	1.85599451
+classical library	written treasures	10	0.45454545	1.85926298
+classical library founded	edited	10	0.45454545	3.55737662
+classical library founded	henderson	10	0.45454545	4.32007207
+classical library founded	james	10	0.45454545	3.39595491
+classical library founded	james loeb	10	0.45454545	3.45507464
+classical library founded	jeffrey	10	0.45454545	4.00161834
+classical library founded	jeffrey henderson	10	0.45454545	4.09692852
+classical library founded	loeb	10	0.45454545	2.47754028
+classical masterpieces	collection	10	0.45454545	2.62183866
+classical masterpieces	crossed	10	0.45454545	2.36400955
+classical masterpieces	crossed yet	10	0.45454545	2.51061303
+classical masterpieces	crossed yet another	10	0.45454545	2.68246328
+classical masterpieces	digitization	10	0.45454545	2.12284750
+classical masterpieces	most	10	0.45454545	2.24382440
+classical masterpieces	most readily	10	0.45454545	2.68246328
+classical masterpieces	most readily accessible	10	0.45454545	2.74700181
+classical masterpieces	now	10	0.45454545	2.04170649
+classical masterpieces	readily	10	0.45454545	2.81599468
+classical masterpieces	readily accessible	10	0.45454545	2.89010265
+classical masterpieces	readily accessible collection	10	0.45454545	2.97014536
+classical masterpieces	translations	10	0.45454545	1.67086237
+classical masterpieces	world	10	0.45454545	1.93346476
+classical masterpieces now	collection	10	0.45454545	2.51647815
+classical masterpieces now	crossed	10	0.45454545	2.25864904
+classical masterpieces now	crossed yet	10	0.45454545	2.40525251
+classical masterpieces now	crossed yet another	10	0.45454545	2.57710277
+classical masterpieces now	digitization	10	0.45454545	2.01748698
+classical masterpieces now	most	10	0.45454545	2.13846389
+classical masterpieces now	most readily	10	0.45454545	2.57710277
+classical masterpieces now	most readily accessible	10	0.45454545	2.64164129
+classical masterpieces now	readily	10	0.45454545	2.71063416
+classical masterpieces now	readily accessible	10	0.45454545	2.78474213
+classical masterpieces now	readily accessible collection	10	0.45454545	2.86478484
+classical masterpieces now	translations	10	0.45454545	1.56550186
+classical masterpieces now	world	10	0.45454545	1.82810425
+classical masterpieces now	yet	10	0.45454545	2.45931973
+classical masterpieces now	yet another	10	0.45454545	2.64164129
+classical masterpieces now	yet another frontier	10	0.45454545	2.86478484
+club	credit	7	0.16666667	4.75360602
+club	credit book	7	0.16666667	4.95427672
+club	donor	7	0.16666667	4.65476019
+club	donor credit	7	0.16666667	6.05288901
+club	donor credit book	7	0.16666667	6.45835412
+club	tom	5	0.11904762	6.05288901
+club	tote	7	0.16666667	3.78420547
+club	tote print	7	0.16666667	4.44345109
+collection	day	10	0.45454545	2.62183866
+collection	digitization	10	0.45454545	2.18000591
+collection	masterpieces	10	0.45454545	2.62183866
+collection	masterpieces now	10	0.45454545	2.51647815
+collection	most	10	0.45454545	2.30098282
+collection	most readily	10	0.45454545	2.73962170
+collection	most readily accessible	10	0.45454545	2.80416022
+collection	now	10	0.45454545	2.09886490
+collection	readily	10	0.45454545	2.87315309
+collection	readily accessible	10	0.45454545	2.94726106
+collection	world	10	0.45454545	1.99062317
+collective	greatness	5	0.22727273	4.64412179
+collective	illustrates	5	0.22727273	4.76190483
+collective	individual	5	0.22727273	4.89543622
+collective	individual virtues	5	0.22727273	5.04958690
+collective	individual virtues necessary	5	0.22727273	5.23190846
+collective	maintain	5	0.22727273	4.53876127
+collective	necessary	5	0.22727273	4.76190483
+collective	virtues	5	0.22727273	4.89543622
+collective	virtues necessary	5	0.22727273	5.04958690
+college	fellows	10	0.45454545	5.86051711
+college	harvard	10	0.45454545	5.44635974
+college	president	10	0.45454545	5.86051711
+community	literary	7	0.16666667	5.85893107
+community	support	7	0.16666667	6.33880896
+complete	donation	7	0.16666667	5.45690558
+complete	enter	7	0.16666667	4.16745318
+complete	information	7	0.16666667	5.32337418
+complete	taken	7	0.16666667	5.61105626
+complete	website	7	0.16666667	5.10023063
+content	jump	10	0.45454545	6.95912940
+continue	larb	9	0.21428571	2.91670490
+continue	literary	7	0.16666667	3.99817873
+continue	literary boundaries	7	0.16666667	6.10167917
+continue	payment	7	0.16666667	5.18538844
+continue	push	7	0.16666667	5.40853199
+continue	push literary	7	0.16666667	6.10167917
+continue	push literary boundaries	7	0.16666667	6.79482635
+continue browsing	larb	9	0.21428571	5.21928999
+conversation	each	7	0.16666667	5.39848166
+conversation	each book	7	0.16666667	5.81399710
+conversation	larb	5	0.11904762	2.44670127
+conversation	larb selected	7	0.16666667	5.81399710
+conversation	larb selected books	7	0.16666667	6.21946221
+conversation	selected	7	0.16666667	5.52631503
+conversation	selected books	7	0.16666667	5.81399710
+conversation	series	5	0.11904762	3.97875252
+create	joining	7	0.16666667	4.50484561
+create	larb	7	0.16666667	2.45485127
+create	log	7	0.16666667	4.04054001
+create	offer	7	0.16666667	4.01933780
+create	offer please	7	0.16666667	4.09938051
+create	please	7	0.16666667	3.35456131
+create	profile	10	0.45454545	6.58428716
+create	take advantage	7	0.16666667	4.38706258
+credit	debit	7	0.16666667	5.85221831
+credit	donor	7	0.16666667	4.45408949
+credit	journal	7	0.16666667	2.57515526
+credit	journal digital	7	0.16666667	4.46592395
+credit	print	7	0.16666667	3.65499373
+credit	tote	7	0.16666667	3.58353477
+credit	tote print	7	0.16666667	4.24278040
+credit book	digital	7	0.16666667	2.53599510
+credit book	donor	7	0.16666667	4.65476019
+credit book	journal	7	0.16666667	2.77582596
+credit book	journal digital	7	0.16666667	4.66659465
+credit book	print	7	0.16666667	3.85566443
+credit book	tote	7	0.16666667	3.78420547
+credit book	tote print	7	0.16666667	4.44345109
+credit book club	donor	7	0.16666667	5.46569040
+credit book club	tote	7	0.16666667	4.59513568
+credit book club	tote print	7	0.16666667	5.25438131
+credit card	debit	7	0.16666667	8.25011358
+crossed	digitization	10	0.45454545	1.92217680
+crossed	frontier	10	0.45454545	2.61532398
+crossed	frontier wall	10	0.45454545	2.85648604
+crossed	frontier wall street	10	0.45454545	3.05715673
+crossed	journal	10	0.45454545	1.88200808
+crossed	masterpieces	10	0.45454545	2.36400955
+crossed	masterpieces now	10	0.45454545	2.25864904
+crossed	now	10	0.45454545	1.84103580
+crossed	street	10	0.45454545	2.61532398
+crossed	street journal	10	0.45454545	2.68943195
+crossed	translations	10	0.45454545	1.47019168
+crossed	wall	10	0.45454545	2.61532398
+crossed	wall street	10	0.45454545	2.76947466
+crossed	wall street journal	10	0.45454545	2.85648604
+crossed	yet	10	0.45454545	2.36400955
+crossed	yet another	10	0.45454545	2.54633111
+crossed	yet another frontier	10	0.45454545	2.76947466
+crossed yet	digitization	10	0.45454545	2.06878028
+crossed yet	frontier	10	0.45454545	2.76192746
+crossed yet	frontier wall	10	0.45454545	3.00308951
+crossed yet	frontier wall street	10	0.45454545	3.20376021
+crossed yet	journal	10	0.45454545	2.02861156
+crossed yet	masterpieces	10	0.45454545	2.51061303
+crossed yet	masterpieces now	10	0.45454545	2.40525251
+crossed yet	now	10	0.45454545	1.98763927
+crossed yet	street	10	0.45454545	2.76192746
+crossed yet	street journal	10	0.45454545	2.83603543
+crossed yet	translations	10	0.45454545	1.61679515
+crossed yet	wall	10	0.45454545	2.76192746
+crossed yet	wall street	10	0.45454545	2.91607814
+crossed yet	wall street journal	10	0.45454545	3.00308951
+crossed yet another	digitization	10	0.45454545	2.24063053
+crossed yet another	frontier	10	0.45454545	2.93377771
+crossed yet another	frontier wall	10	0.45454545	3.17493977
+crossed yet another	frontier wall street	10	0.45454545	3.37561046
+crossed yet another	journal	10	0.45454545	2.20046181
+crossed yet another	masterpieces	10	0.45454545	2.68246328
+crossed yet another	masterpieces now	10	0.45454545	2.57710277
+crossed yet another	now	10	0.45454545	2.15948953
+crossed yet another	street	10	0.45454545	2.93377771
+crossed yet another	street journal	10	0.45454545	3.00788568
+crossed yet another	translations	10	0.45454545	1.78864541
+crossed yet another	wall	10	0.45454545	2.93377771
+crossed yet another	wall street	10	0.45454545	3.08792839
+crossed yet another	wall street journal	10	0.45454545	3.17493977
+currents	jewish	7	0.16666667	9.34872587
+day	library	10	0.45454545	1.51912648
+day	library remains	10	0.45454545	3.37561046
+day	loeb	10	0.45454545	1.53307867
+day	loeb library	10	0.45454545	3.84561409
+day	loeb library remains	10	0.45454545	3.50914186
+day	most	10	0.45454545	2.24382440
+day	most readily	10	0.45454545	2.68246328
+day	most readily accessible	10	0.45454545	2.74700181
+day	readily	10	0.45454545	2.81599468
+day	readily accessible	10	0.45454545	2.89010265
+day	readily accessible collection	10	0.45454545	2.97014536
+day	remains	10	0.45454545	3.15246691
+day	world	10	0.45454545	1.93346476
+decad	greatness	5	0.22727273	4.89543622
+decad	individual virtues	5	0.22727273	5.30090133
+decad	individual virtues necessary	5	0.22727273	5.48322288
+decad	maintain	5	0.22727273	4.79007570
+decad	necessary	5	0.22727273	5.01321925
+decad	virtues	5	0.22727273	5.14675065
+decad	virtues necessary	5	0.22727273	5.30090133
+december	loebs	8	0.36363636	6.11540936
+december	new	8	0.36363636	4.59022167
+december	new loebs	8	0.36363636	7.46995503
+declamations	hellenism	5	0.22727273	3.13048801
+declamations	hellenism produced	5	0.22727273	3.06986339
+declamations	hellenism produced speeches	5	0.22727273	2.95863775
+declamations	historical	5	0.22727273	2.81203428
+declamations	historical themes	5	0.22727273	2.95863775
+declamations	historical themes polemical	5	0.22727273	3.01270497
+declamations	hymns	5	0.22727273	2.90734446
+declamations	lectures	5	0.22727273	2.76758251
+declamations	polemical	5	0.22727273	2.90734446
+declamations	polemical works	5	0.22727273	3.01270497
+declamations	polemical works prose	5	0.22727273	3.13048801
+declamations	produced	5	0.22727273	3.01270497
+declamations	produced speeches	5	0.22727273	2.90734446
+declamations	prose	5	0.22727273	3.06986339
+declamations	prose hymns	5	0.22727273	3.06986339
+declamations	speeches	5	0.22727273	2.81203428
+declamations	themes	5	0.22727273	2.90734446
+declamations	themes polemical	5	0.22727273	2.95863775
+declamations	themes polemical works	5	0.22727273	3.06986339
+declamations	transmission	5	0.22727273	3.19502653
+declamations	works	5	0.22727273	2.95863775
+declamations	works prose	5	0.22727273	3.06986339
+declamations	works prose hymns	5	0.22727273	3.06986339
+despite	part	6	0.16450216	6.14502961
+despite	part despite	6	0.16450216	7.16457338
+despite	part part	6	0.16450216	6.59498244
+digital	donor	7	0.16666667	2.23647857
+digital	edition	7	0.16666667	1.81299496
+digital	edition tote	7	0.16666667	2.53599510
+digital	edition tote all	7	0.16666667	2.94146021
+digital	experience	10	0.45454545	1.64217722
+digital	free	7	0.16666667	2.50474256
+digital	general	10	0.45454545	1.59772546
+digital	general readers	10	0.45454545	1.78878070
+digital	general readers alike	10	0.45454545	1.84284792
+digital	invite	10	0.45454545	1.90000633
+digital	journal	7	0.16666667	0.35754434
+digital	library	10	0.45454545	0.79729415
+digital	limited	7	0.16666667	2.16827032
+digital	limited edition	7	0.16666667	2.33532441
+digital	limited edition tote	7	0.16666667	2.53599510
+digital	loeb	10	0.45454545	0.81124634
+digital	loeb classical	10	0.45454545	1.04434022
+digital	loeb classical library	10	0.45454545	0.94903004
+digital	member	10	0.23809524	2.16827032
+digital	member card	7	0.16666667	2.24831303
+digital	membership	7	0.16666667	2.16827032
+digital	newcomers scholars	10	0.45454545	1.90000633
+digital	newcomers scholars students	10	0.45454545	1.78878070
+digital	participating	7	0.16666667	1.59772546
+digital	participating bookstores	7	0.16666667	1.64217722
+digital	perks	7	0.16666667	1.96063096
+digital	praise	10	0.45454545	2.43063459
+digital	print	10	0.23809524	1.79405776
+digital	quarterly	7	0.16666667	1.39086280
+digital	quarterly journal	7	0.16666667	1.52583823
+digital	reader	7	0.16666667	1.96063096
+digital	reader card	7	0.16666667	1.96063096
+digital	readers	10	0.45454545	1.73748740
+digital	readers alike	10	0.45454545	1.78878070
+digital	receive	7	0.16666667	2.50474256
+digital	reckless	7	0.16666667	1.96063096
+digital	reckless reader	7	0.16666667	1.96063096
+digital	reckless reader card	7	0.16666667	1.96063096
+digital	scholars	10	0.45454545	1.90000633
+digital	scholars students	10	0.45454545	1.78878070
+digital	students	10	0.45454545	1.78878070
+digital	tote	7	0.16666667	1.36592385
+digital	tote all	7	0.16666667	2.78730953
+digital	tote print	7	0.16666667	2.02516948
+digital	transformative	10	0.45454545	1.68869724
+digital	transformative experience	10	0.45454545	1.68869724
+digital	winged	10	0.45454545	3.34692532
+digital	winged words	10	0.45454545	3.63460739
+digital	words	10	0.45454545	3.34692532
+digital library	winged	10	0.45454545	5.86051711
+digital library	winged words	10	0.45454545	6.14819919
+digital library	words	10	0.45454545	5.86051711
+digital loeb	enjoy	10	0.45454545	2.25864904
+digital loeb	experience	10	0.45454545	2.25864904
+digital loeb	general	10	0.45454545	2.21419728
+digital loeb	general readers	10	0.45454545	2.40525251
+digital loeb	general readers alike	10	0.45454545	2.45931973
+digital loeb	invite	10	0.45454545	2.51647815
+digital loeb	library	10	0.45454545	1.41376596
+digital loeb	newcomers scholars	10	0.45454545	2.51647815
+digital loeb	newcomers scholars students	10	0.45454545	2.40525251
+digital loeb	praise	10	0.45454545	3.04710640
+digital loeb	readers	10	0.45454545	2.35395922
+digital loeb	readers alike	10	0.45454545	2.40525251
+digital loeb	scholars	10	0.45454545	2.51647815
+digital loeb	scholars students	10	0.45454545	2.40525251
+digital loeb	students	10	0.45454545	2.40525251
+digital loeb	transformative	10	0.45454545	2.30516905
+digital loeb	transformative experience	10	0.45454545	2.30516905
+digital loeb classical	enjoy	10	0.45454545	2.20985887
+digital loeb classical	experience	10	0.45454545	2.20985887
+digital loeb classical	general	10	0.45454545	2.16540711
+digital loeb classical	general readers	10	0.45454545	2.35646235
+digital loeb classical	general readers alike	10	0.45454545	2.41052957
+digital loeb classical	invite	10	0.45454545	2.46768798
+digital loeb classical	library	10	0.45454545	1.36497580
+digital loeb classical	newcomers scholars	10	0.45454545	2.46768798
+digital loeb classical	newcomers scholars students	10	0.45454545	2.35646235
+digital loeb classical	praise	10	0.45454545	2.99831623
+digital loeb classical	professionals	10	0.45454545	2.41052957
+digital loeb classical	professionals doing	10	0.45454545	2.41052957
+digital loeb classical	professionals doing research	10	0.45454545	2.41052957
+digital loeb classical	readers	10	0.45454545	2.30516905
+digital loeb classical	readers alike	10	0.45454545	2.35646235
+digital loeb classical	scholars	10	0.45454545	2.46768798
+digital loeb classical	scholars students	10	0.45454545	2.35646235
+digital loeb classical	students	10	0.45454545	2.35646235
+digital loeb classical	transformative	10	0.45454545	2.25637889
+digital loeb classical	transformative experience	10	0.45454545	2.25637889
+digital membership	edition	7	0.16666667	4.12591606
+digital membership	edition tote	7	0.16666667	4.84891620
+digital membership	edition tote all	7	0.16666667	5.25438131
+digital membership	limited	7	0.16666667	4.48119142
+digital membership	limited edition	7	0.16666667	4.64824551
+digital membership	limited edition tote	7	0.16666667	4.84891620
+digital membership	perks	7	0.16666667	4.27355206
+digital membership	tote	7	0.16666667	3.67884495
+digital membership	tote all	7	0.16666667	5.10023063
+digital quarterly	journal	7	0.16666667	2.40810118
+digital quarterly	member	7	0.16666667	3.86215221
+digital quarterly	member card	7	0.16666667	4.29886987
+digital quarterly	participating	7	0.16666667	3.64828230
+digital quarterly	participating bookstores	7	0.16666667	3.69273406
+digital quarterly	reader	7	0.16666667	4.01118779
+digital quarterly	reader card	7	0.16666667	4.01118779
+digital quarterly	receive	7	0.16666667	4.55529940
+digital quarterly	reckless	7	0.16666667	4.01118779
+digital quarterly	reckless reader	7	0.16666667	4.01118779
+digital quarterly	reckless reader card	7	0.16666667	4.01118779
+digital quarterly journal	member	7	0.16666667	4.22987699
+digital quarterly journal	member card	7	0.16666667	4.66659465
+digital quarterly journal	participating	7	0.16666667	4.01600708
+digital quarterly journal	participating bookstores	7	0.16666667	4.06045884
+digital quarterly journal	receive	7	0.16666667	4.92302418
+digital quarterly journal	weekly	7	0.16666667	3.63976204
+digital quarterly journal	weekly newsletter	7	0.16666667	4.38788124
+digitization	frontier	10	0.45454545	2.37416192
+digitization	frontier wall	10	0.45454545	2.61532398
+digitization	frontier wall street	10	0.45454545	2.81599468
+digitization	masterpieces	10	0.45454545	2.12284750
+digitization	masterpieces now	10	0.45454545	2.01748698
+digitization	most readily accessible	10	0.45454545	2.30516905
+digitization	now	10	0.45454545	1.59987374
+digitization	readily accessible	10	0.45454545	2.44826990
+digitization	readily accessible collection	10	0.45454545	2.52831260
+digitization	translations	10	0.45454545	1.22902962
+digitization	wall	10	0.45454545	2.37416192
+digitization	wall street	10	0.45454545	2.52831260
+digitization	wall street journal	10	0.45454545	2.61532398
+digitization	yet	10	0.45454545	2.12284750
+digitization	yet another	10	0.45454545	2.30516905
+digitization	yet another frontier	10	0.45454545	2.52831260
+discounts	journal	7	0.16666667	2.48814388
+discounts	offers	7	0.16666667	4.29886987
+discounts	participating	7	0.16666667	3.72832501
+discounts	participating bookstores	7	0.16666667	3.77277677
+discounts	quarterly journal	7	0.16666667	3.65643778
+discounts	reader	7	0.16666667	4.09123050
+discounts	reader card	7	0.16666667	4.09123050
+discounts	reckless	7	0.16666667	4.09123050
+discounts	reckless reader	7	0.16666667	4.09123050
+discounts	reckless reader card	7	0.16666667	4.09123050
+doing	else	10	0.45454545	2.68246328
+doing	everyone	10	0.45454545	2.86478484
+doing	everyone else	10	0.45454545	2.73962170
+doing	experience	10	0.45454545	2.48179259
+doing	library	10	0.45454545	1.63690952
+doing	loeb classical library	10	0.45454545	1.78864541
+doing	professionals	10	0.45454545	2.68246328
+doing	provide	10	0.45454545	2.80024632
+doing	provide everyone	10	0.45454545	2.93377771
+doing	provide everyone else	10	0.45454545	2.80024632
+doing	research	10	0.45454545	2.86478484
+doing	transformative	10	0.45454545	2.52831260
+doing	transformative experience	10	0.45454545	2.52831260
+doing	wonderful	10	0.45454545	2.62839606
+doing	wonderful buffet	10	0.45454545	2.68246328
+doing research	else	10	0.45454545	2.68246328
+doing research	everyone	10	0.45454545	2.86478484
+doing research	everyone else	10	0.45454545	2.73962170
+doing research	experience	10	0.45454545	2.48179259
+doing research	library	10	0.45454545	1.63690952
+doing research	loeb classical library	10	0.45454545	1.78864541
+doing research	professionals	10	0.45454545	2.68246328
+doing research	provide	10	0.45454545	2.80024632
+doing research	provide everyone	10	0.45454545	2.93377771
+doing research	provide everyone else	10	0.45454545	2.80024632
+doing research	transformative	10	0.45454545	2.52831260
+doing research	transformative experience	10	0.45454545	2.52831260
+doing research	wonderful	10	0.45454545	2.62839606
+doing research	wonderful buffet	10	0.45454545	2.68246328
+donate	larb	8	0.19047619	4.20768908
+donate	literary	7	0.16666667	5.40694595
+donate	support	7	0.16666667	5.88682384
+donation	enter	7	0.16666667	4.16745318
+donation	information	7	0.16666667	5.32337418
+donation	taken	7	0.16666667	5.61105626
+donation	website	7	0.16666667	5.10023063
+donor	essential	7	0.16666667	6.85198477
+donor	events	8	0.19047619	4.19682403
+donor	print	7	0.16666667	3.55614790
+donor	website	7	0.16666667	4.54939967
+donor	writers	7	0.16666667	6.31298827
+ear	soap	7	0.16666667	9.34872587
+edited	founded	10	0.45454545	3.01838012
+edited	henderson	10	0.45454545	3.42384523
+edited	james	10	0.45454545	2.49972806
+edited	james loeb	10	0.45454545	2.55884779
+edited	jeffrey	10	0.45454545	3.10539150
+edited	jeffrey henderson	10	0.45454545	3.20070168
+edited	library	10	0.45454545	1.56736124
+edited	library founded	10	0.45454545	3.30606219
+edited	loeb	10	0.45454545	1.58131343
+edited	loeb classical	10	0.45454545	1.81440732
+edited	loeb classical library	10	0.45454545	1.71909714
+edited	michael	5	0.22727273	4.40467448
+edited	michael trapp	5	0.22727273	4.81013959
+edited	translated	11	0.47835498	4.40618392
+edited	trapp	5	0.22727273	4.40467448
+edited	yardley	6	0.27272727	4.81013959
+edition	imprints	7	0.16666667	4.34905961
+edition	journal	7	0.16666667	2.05282581
+edition	limited	7	0.16666667	3.86355179
+edition	loeb	5	0.22727273	1.81338064
+edition	membership	7	0.16666667	3.86355179
+edition	perks	7	0.16666667	3.65591243
+edition	print	7	0.16666667	3.13266429
+edition	quarterly	7	0.16666667	3.08614427
+edition	quarterly journal	7	0.16666667	3.22111971
+edition	receive	7	0.16666667	4.20002403
+edition	replaces	5	0.22727273	6.42850115
+edition	tote	7	0.16666667	3.06120532
+edition	tote all	7	0.16666667	4.48259100
+edition tote	imprints	7	0.16666667	5.07205975
+edition tote	limited	7	0.16666667	4.58655194
+edition tote	membership	7	0.16666667	4.58655194
+edition tote	perks	7	0.16666667	4.37891257
+edition tote	quarterly	7	0.16666667	3.80914441
+edition tote all	limited	7	0.16666667	4.99201705
+edition tote all	membership	7	0.16666667	4.99201705
+edition tote all	perks	7	0.16666667	4.78437768
+edition tote all	quarterly	7	0.16666667	4.21460952
+editor	general	10	0.45454545	4.51678237
+editor	more	10	0.45454545	5.94320883
+else	everyone	10	0.45454545	2.74700181
+else	experience	10	0.45454545	2.36400955
+else	professionals	10	0.45454545	2.56468025
+else	professionals doing	10	0.45454545	2.56468025
+else	professionals doing research	10	0.45454545	2.56468025
+else	provide	10	0.45454545	2.68246328
+else	provide everyone	10	0.45454545	2.81599468
+else	reading	10	0.45454545	2.74700181
+else	research	10	0.45454545	2.74700181
+else	transformative experience	10	0.45454545	2.41052957
+else	wonderful	10	0.45454545	2.51061303
+else	wonderful buffet	10	0.45454545	2.56468025
+email	http	9	0.21428571	3.19585503
+email	http lareviewofbooks	9	0.21428571	3.36770529
+email	http lareviewofbooks org	9	0.21428571	3.50123668
+email	lareviewofbooks	9	0.21428571	3.36770529
+email	lareviewofbooks org	9	0.21428571	3.50123668
+email	lareviewofbooks org permission	9	0.21428571	3.57534465
+email	org	9	0.21428571	3.30708066
+email	org permission	9	0.21428571	3.36770529
+email	permission	9	0.21428571	3.24992225
+email	states	9	0.21428571	2.93034681
+email	states http	9	0.21428571	3.19585503
+email	states http lareviewofbooks	9	0.21428571	3.36770529
+email	united	9	0.21428571	2.81605767
+email	united states	9	0.21428571	2.95302352
+email	united states http	9	0.21428571	3.19585503
+email	username	10	0.45454545	4.25322436
+email address	username	10	0.45454545	6.45835412
+eng	eng eng	5	0.11904762	9.68519811
+english	enjoy	10	0.45454545	2.54633111
+english	familiar	10	0.45454545	2.69293458
+english	familiar ways	10	0.45454545	2.74700181
+english	greek	10	0.45454545	2.17163766
+english	latin	10	0.45454545	2.92932336
+english	latin texts	10	0.45454545	3.15246691
+english	latin texts alongside	10	0.45454545	3.44014899
+english	surprisingly	10	0.45454545	3.15246691
+english	surprisingly new	10	0.45454545	3.33478847
+english	surprisingly new ones	10	0.45454545	3.44014899
+english	texts	10	0.45454545	3.07242421
+english	texts alongside	10	0.45454545	3.33478847
+english	translations	10	0.45454545	1.85318393
+english	ways	10	0.45454545	2.69293458
+english translations	enjoy	10	0.45454545	2.48179259
+english translations	familiar	10	0.45454545	2.62839606
+english translations	familiar ways	10	0.45454545	2.68246328
+english translations	greek	10	0.45454545	2.10709914
+english translations	latin	10	0.45454545	2.86478484
+english translations	latin texts	10	0.45454545	3.08792839
+english translations	latin texts alongside	10	0.45454545	3.37561046
+english translations	new	10	0.45454545	2.91624523
+english translations	new ones	10	0.45454545	3.62692489
+english translations	surprisingly	10	0.45454545	3.08792839
+english translations	surprisingly new	10	0.45454545	3.27024995
+english translations	surprisingly new ones	10	0.45454545	3.37561046
+english translations	texts	10	0.45454545	3.00788568
+english translations	texts alongside	10	0.45454545	3.27024995
+english translations	ways	10	0.45454545	2.62839606
+enjoy	greek	10	0.45454545	1.78864541
+enjoy	invite	10	0.45454545	2.42116797
+enjoy	latin	10	0.45454545	2.54633111
+enjoy	latin texts	10	0.45454545	2.76947466
+enjoy	latin texts alongside	10	0.45454545	3.05715673
+enjoy	library	10	0.45454545	1.31845578
+enjoy	loeb	10	0.45454545	1.33240797
+enjoy	loeb classical	10	0.45454545	1.56550186
+enjoy	loeb classical library	10	0.45454545	1.47019168
+enjoy	texts	10	0.45454545	2.68943195
+enjoy	texts alongside	10	0.45454545	2.95179622
+enjoy	texts alongside english	10	0.45454545	2.85648604
+enjoy	translations	10	0.45454545	1.47019168
+enter	esc	9	0.21428571	4.50392542
+enter	exit	9	0.21428571	4.50392542
+enter	information	7	0.16666667	4.03392179
+enter	password	9	0.40909091	4.69966999
+enter	please	9	0.40909091	3.78157908
+enter	press	9	0.21428571	3.68294486
+enter	redirected	7	0.16666667	3.62845668
+enter	redirected back	7	0.16666667	4.50392542
+enter	search	9	0.21428571	4.15028538
+enter	username	9	0.40909091	4.12093316
+enter	valid	9	0.40909091	4.72706897
+enter	valid username	9	0.40909091	5.01475104
+enter	website	7	0.16666667	3.81077823
+entitled	opinions	7	0.16666667	9.34872587
+esc	exit	9	0.21428571	5.87853562
+esc	press	9	0.21428571	5.05755507
+esc	press enter	9	0.21428571	6.38936124
+esc	search	9	0.21428571	5.52489558
+essay	memoir	5	0.11904762	9.68519811
+essays	historical	5	0.22727273	2.91854567
+essays	historical themes	5	0.22727273	3.06514915
+essays	historical themes polemical	5	0.22727273	3.11921637
+essays	hymns	5	0.22727273	3.01385585
+essays	interviews	5	0.11904762	4.62329376
+essays	new	6	0.14285714	2.19554553
+essays	polemical	5	0.22727273	3.01385585
+essays	polemical works	5	0.22727273	3.11921637
+essays	polemical works prose	5	0.22727273	3.23699940
+essays	prose	5	0.22727273	3.17637478
+essays	prose hymns	5	0.22727273	3.17637478
+essays	reviews	5	0.11904762	4.62329376
+essays	subjects	5	0.22727273	4.06367798
+essays	themes	5	0.22727273	3.01385585
+essays	themes polemical	5	0.22727273	3.06514915
+essays	themes polemical works	5	0.22727273	3.17637478
+essays	variety	5	0.22727273	3.52468148
+essays	wide	5	0.22727273	3.30153792
+essays	wide variety	5	0.22727273	3.37053080
+essays	works	5	0.22727273	3.06514915
+essays	works prose	5	0.22727273	3.17637478
+essays	works prose hymns	5	0.22727273	3.17637478
+events	invitations	7	0.16666667	4.61412359
+events	larb	9	0.21428571	2.68191229
+events	literary	10	0.28138528	4.28711515
+events	newsletter	7	0.16666667	3.82381267
+events	participating	7	0.16666667	3.42453953
+events	participating bookstores	7	0.16666667	3.46899129
+events	publishing	5	0.11904762	4.01058857
+events	publishing workshop	5	0.11904762	4.61412359
+events	series	8	0.19047619	4.09618050
+events	support	8	0.19047619	4.37679541
+events	weekly	7	0.16666667	3.04829449
+events	weekly newsletter	7	0.16666667	3.79641369
+events	workshop	5	0.11904762	4.67296409
+events invitations	newsletter	7	0.16666667	4.82074533
+events invitations	participating	7	0.16666667	4.42147219
+events invitations	participating bookstores	7	0.16666667	4.46592395
+events invitations	weekly	7	0.16666667	4.04522715
+events invitations	weekly newsletter	7	0.16666667	4.79334635
+events series	larb	5	0.11904762	3.11515584
+events series	literary	8	0.19047619	4.91794773
+events series	newly	5	0.11904762	5.97162604
+events series	publishing	5	0.11904762	5.03161878
+events series	publishing workshop	5	0.11904762	5.63515381
+events series	support	8	0.19047619	5.39782562
+events series	workshop	5	0.11904762	5.69399431
+everyone	experience	10	0.45454545	2.54633111
+everyone	professionals	10	0.45454545	2.74700181
+everyone	professionals doing	10	0.45454545	2.74700181
+everyone	professionals doing research	10	0.45454545	2.74700181
+everyone	provide	10	0.45454545	2.86478484
+everyone	reading	10	0.45454545	2.92932336
+everyone	research	10	0.45454545	2.92932336
+everyone	transformative	10	0.45454545	2.59285113
+everyone	transformative experience	10	0.45454545	2.59285113
+everyone	wonderful	10	0.45454545	2.69293458
+everyone	wonderful buffet	10	0.45454545	2.74700181
+everyone else	experience	10	0.45454545	2.42116797
+everyone else	professionals	10	0.45454545	2.62183866
+everyone else	professionals doing	10	0.45454545	2.62183866
+everyone else	professionals doing research	10	0.45454545	2.62183866
+everyone else	provide	10	0.45454545	2.73962170
+everyone else	reading	10	0.45454545	2.80416022
+everyone else	research	10	0.45454545	2.80416022
+everyone else	transformative	10	0.45454545	2.46768798
+everyone else	transformative experience	10	0.45454545	2.46768798
+everyone else	wonderful	10	0.45454545	2.56777144
+everyone else	wonderful buffet	10	0.45454545	2.62183866
+existing	subscriber	9	0.21428571	9.09741145
+exit	press	9	0.21428571	5.05755507
+exit	press enter	9	0.21428571	6.38936124
+exit	search	9	0.21428571	5.52489558
+experience	library	10	0.45454545	1.31845578
+experience	loeb	10	0.45454545	1.33240797
+experience	loeb classical	10	0.45454545	1.56550186
+experience	loeb classical library	10	0.45454545	1.47019168
+experience	professionals	10	0.45454545	2.36400955
+experience	professionals doing	10	0.45454545	2.36400955
+experience	professionals doing research	10	0.45454545	2.36400955
+experience	provide	10	0.45454545	2.48179259
+experience	provide everyone	10	0.45454545	2.61532398
+experience	provide everyone else	10	0.45454545	2.48179259
+experience	research	10	0.45454545	2.54633111
+experience	transformative	10	0.45454545	2.20985887
+familiar	latin	10	0.45454545	2.69293458
+familiar	latin texts	10	0.45454545	2.91607814
+familiar	latin texts alongside	10	0.45454545	3.20376021
+familiar	new	10	0.45454545	2.74439498
+familiar	new ones	10	0.45454545	3.45507464
+familiar	ones	10	0.45454545	3.60922532
+familiar	surprisingly	10	0.45454545	2.91607814
+familiar	surprisingly new	10	0.45454545	3.09839969
+familiar	surprisingly new ones	10	0.45454545	3.20376021
+familiar	texts	10	0.45454545	2.83603543
+familiar	texts alongside	10	0.45454545	3.09839969
+familiar	texts alongside english	10	0.45454545	3.00308951
+familiar	translations	10	0.45454545	1.61679515
+familiar	ways	10	0.45454545	2.45654581
+familiar ways	latin	10	0.45454545	2.74700181
+familiar ways	latin texts	10	0.45454545	2.97014536
+familiar ways	latin texts alongside	10	0.45454545	3.25782743
+familiar ways	new	10	0.45454545	2.79846220
+familiar ways	new ones	10	0.45454545	3.50914186
+familiar ways	ones	10	0.45454545	3.66329254
+familiar ways	surprisingly	10	0.45454545	2.97014536
+familiar ways	surprisingly new	10	0.45454545	3.15246691
+familiar ways	surprisingly new ones	10	0.45454545	3.25782743
+familiar ways	texts	10	0.45454545	2.89010265
+familiar ways	texts alongside	10	0.45454545	3.15246691
+familiar ways	texts alongside english	10	0.45454545	3.05715673
+familiar ways	translations	10	0.45454545	1.67086237
+feed	head	9	0.21428571	7.95919002
+feed	rss	10	0.45454545	7.95919002
+fellows	harvard	10	0.45454545	5.15867766
+fellows	harvard college	10	0.45454545	6.26598222
+fellows	president	10	0.45454545	5.57283504
+figure	hellenism	5	0.22727273	3.62692489
+figure	hellenism produced	5	0.22727273	3.56630027
+figure	hellenism produced speeches	5	0.22727273	3.45507464
+figure	important	5	0.22727273	3.62692489
+figure	most versatile authors	5	0.22727273	4.00161834
+figure	produced	5	0.22727273	3.50914186
+figure	produced speeches	5	0.22727273	3.40378134
+figure	second	5	0.22727273	3.78944382
+figure	second sophistic	5	0.22727273	4.00161834
+figure	sophistic	5	0.22727273	3.88181714
+figure	speeches	5	0.22727273	3.30847116
+figure	transmission	5	0.22727273	3.69146341
+figure	versatile authors	5	0.22727273	3.91460697
+find	single	7	0.16666667	8.80972937
+find	single single	5	0.11904762	8.80972937
+finer	gives	10	0.45454545	3.47788931
+finer	great	10	0.45454545	3.04710640
+finer	great pleasure	10	0.45454545	3.27024995
+finer	life	10	0.45454545	3.64494340
+finer	life now	10	0.45454545	3.74025358
+finer	now	10	0.45454545	2.62949316
+finer	reach	10	0.45454545	3.40378134
+finer	things	10	0.45454545	3.64494340
+finer things	gives	10	0.45454545	3.47788931
+finer things	great	10	0.45454545	3.04710640
+finer things	great pleasure	10	0.45454545	3.27024995
+finer things	life	10	0.45454545	3.64494340
+finer things	life now	10	0.45454545	3.74025358
+finer things	now	10	0.45454545	2.62949316
+finer things	pleasure	10	0.45454545	3.27024995
+finer things	reach	10	0.45454545	3.40378134
+following	listen	5	0.11904762	5.19028932
+following	questions	6	0.14285714	8.29060495
+following questions	listen	5	0.11904762	5.97874668
+forgot	password	10	0.45454545	7.03709094
+form	granting	9	0.21428571	4.06045884
+form	granting los	9	0.21428571	4.21460952
+form	granting los angeles	9	0.21428571	4.39693108
+form	los	9	0.21428571	3.22685983
+form	los angeles	9	0.21428571	3.29462193
+form	los angeles review	9	0.21428571	4.05255366
+form	review	9	0.21428571	3.55920267
+form	submitting	9	0.21428571	4.39693108
+forthcoming	loebs	5	0.22727273	7.21402165
+foundation	narrative	5	0.22727273	4.53876127
+foundation	rise	5	0.22727273	4.60775415
+foundation	rome	5	0.22727273	4.34538988
+foundation	traditional	5	0.22727273	5.30090133
+foundation	vivid narrative	5	0.22727273	4.60775415
+founded	henderson	10	0.45454545	3.78107557
+founded	james	10	0.45454545	2.85695840
+founded	james loeb	10	0.45454545	2.91607814
+founded	jeffrey	10	0.45454545	3.46262184
+founded	jeffrey henderson	10	0.45454545	3.55793202
+founded	library	10	0.45454545	1.92459159
+founded	loeb	10	0.45454545	1.93854378
+founded	loeb classical	10	0.45454545	2.17163766
+founded	loeb classical library	10	0.45454545	2.07632748
+founding	intention	10	0.45454545	2.83603543
+founding	james	10	0.45454545	2.39742608
+founding	james loeb	10	0.45454545	2.45654581
+founding	james loeb announced	10	0.45454545	3.00308951
+founding	library	10	0.45454545	1.46505926
+founding	loeb	10	0.45454545	1.47901145
+founding	loeb announced	10	0.45454545	2.76192746
+founding	loeb classical	10	0.45454545	1.71210533
+founding	loeb classical library	10	0.45454545	1.61679515
+founding	over	10	0.45454545	2.83603543
+four	larb	8	0.19047619	4.59068133
+fragments	testimonia	6	0.27272727	8.85624939
+free	keep	5	0.11904762	6.42710157
+free	larb	10	0.23809524	3.34748781
+free	newsletter	9	0.21428571	4.63534210
+free	online	7	0.16666667	6.35810870
+free	subscribe	9	0.21428571	4.90964605
+free	weekly	9	0.21428571	3.85982392
+free	weekly newsletter	9	0.21428571	4.60794313
+free weekly	larb	9	0.21428571	4.12067770
+free weekly	newsletter	9	0.21428571	5.51389251
+free weekly	subscribe	9	0.21428571	5.78819645
+free weekly newsletter	larb	9	0.21428571	4.52614281
+free weekly newsletter	subscribe	9	0.21428571	6.19366156
+friends	general	10	0.45454545	2.31955779
+friends	general readers	10	0.45454545	2.51061303
+friends	general readers alike	10	0.45454545	2.56468025
+friends	gives	10	0.45454545	2.89010265
+friends	great	10	0.45454545	2.45931973
+friends	great pleasure	10	0.45454545	2.68246328
+friends	newcomers	10	0.45454545	2.68246328
+friends	newcomers scholars	10	0.45454545	2.62183866
+friends	newcomers scholars students	10	0.45454545	2.51061303
+friends	old	10	0.45454545	2.62183866
+friends	pleasure	10	0.45454545	2.68246328
+friends	readers	10	0.45454545	2.45931973
+friends	readers alike	10	0.45454545	2.51061303
+friends	scholars	10	0.45454545	2.62183866
+friends	scholars students	10	0.45454545	2.51061303
+friends	students	10	0.45454545	2.51061303
+friends	welcome	10	0.45454545	2.68246328
+frontier	journal	10	0.45454545	2.33399320
+frontier	street	10	0.45454545	3.06730911
+frontier	street journal	10	0.45454545	3.14141708
+frontier	translations	10	0.45454545	1.92217680
+frontier	wall	10	0.45454545	3.06730911
+frontier	wall street	10	0.45454545	3.22145979
+frontier	wall street journal	10	0.45454545	3.30847116
+frontier	yet	10	0.45454545	2.81599468
+frontier	yet another	10	0.45454545	2.99831623
+frontier wall	journal	10	0.45454545	2.57515526
+frontier wall	street	10	0.45454545	3.30847116
+frontier wall	street journal	10	0.45454545	3.38257913
+frontier wall	translations	10	0.45454545	2.16333886
+frontier wall	yet	10	0.45454545	3.05715673
+frontier wall	yet another	10	0.45454545	3.23947829
+frontier wall street	journal	10	0.45454545	2.77582596
+frontier wall street	translations	10	0.45454545	2.36400955
+frontier wall street	yet	10	0.45454545	3.25782743
+frontier wall street	yet another	10	0.45454545	3.44014899
+gender	sexuality	5	0.11904762	9.68519811
+general	library	10	0.45454545	1.27400402
+general	loeb	10	0.45454545	1.28795621
+general	loeb classical	10	0.45454545	1.52105009
+general	loeb classical library	10	0.45454545	1.42573991
+general	more	10	0.45454545	3.50086180
+general	newcomers	10	0.45454545	2.43734083
+general	newcomers scholars	10	0.45454545	2.37671620
+general	newcomers scholars students	10	0.45454545	2.26549057
+general	old	10	0.45454545	2.37671620
+general	old friends	10	0.45454545	2.37671620
+general	readers	10	0.45454545	2.21419728
+general	readers alike	10	0.45454545	2.26549057
+general	scholars	10	0.45454545	2.37671620
+general	scholars students	10	0.45454545	2.26549057
+general	students	10	0.45454545	2.26549057
+general editor	more	10	0.45454545	6.63635601
+general readers	library	10	0.45454545	1.46505926
+general readers	loeb	10	0.45454545	1.47901145
+general readers	loeb classical	10	0.45454545	1.71210533
+general readers	loeb classical library	10	0.45454545	1.61679515
+general readers	newcomers	10	0.45454545	2.62839606
+general readers	newcomers scholars	10	0.45454545	2.56777144
+general readers	newcomers scholars students	10	0.45454545	2.45654581
+general readers	old	10	0.45454545	2.56777144
+general readers	old friends	10	0.45454545	2.56777144
+general readers	scholars	10	0.45454545	2.56777144
+general readers	scholars students	10	0.45454545	2.45654581
+general readers	students	10	0.45454545	2.45654581
+general readers alike	library	10	0.45454545	1.51912648
+general readers alike	loeb	10	0.45454545	1.53307867
+general readers alike	loeb classical	10	0.45454545	1.76617255
+general readers alike	loeb classical library	10	0.45454545	1.67086237
+general readers alike	newcomers	10	0.45454545	2.68246328
+general readers alike	newcomers scholars	10	0.45454545	2.62183866
+general readers alike	newcomers scholars students	10	0.45454545	2.51061303
+general readers alike	old	10	0.45454545	2.62183866
+general readers alike	old friends	10	0.45454545	2.62183866
+general readers alike	scholars	10	0.45454545	2.62183866
+general readers alike	scholars students	10	0.45454545	2.51061303
+general readers alike	students	10	0.45454545	2.51061303
+gives	great	10	0.45454545	2.78474213
+gives	great pleasure	10	0.45454545	3.00788568
+gives	life	10	0.45454545	3.38257913
+gives	life now	10	0.45454545	3.47788931
+gives	now	10	0.45454545	2.36712889
+gives	old	10	0.45454545	2.94726106
+gives	old friends	10	0.45454545	2.94726106
+gives	pleasure	10	0.45454545	3.00788568
+gives	things	10	0.45454545	3.38257913
+gives	welcome	10	0.45454545	3.00788568
+granting	los	9	0.21428571	2.98569777
+granting	los angeles	9	0.21428571	3.05345987
+granting	los angeles review	9	0.21428571	3.81139161
+granting	review	9	0.21428571	3.31804061
+granting	submitting	9	0.21428571	4.15576902
+granting	sunset	9	0.21428571	3.51391514
+granting	sunset blvd	9	0.21428571	3.46262184
+granting	sunset blvd ste	9	0.21428571	3.36731166
+granting los	review	9	0.21428571	3.47219129
+granting los	ste	9	0.21428571	3.43445097
+granting los	submitting	9	0.21428571	4.30991970
+granting los	sunset	9	0.21428571	3.66806582
+granting los	sunset blvd	9	0.21428571	3.61677252
+granting los	sunset blvd ste	9	0.21428571	3.52146234
+granting los angeles	review	9	0.21428571	3.65451285
+granting los angeles	ste	9	0.21428571	3.61677252
+granting los angeles	submitting	9	0.21428571	4.49224126
+granting los angeles	sunset	9	0.21428571	3.85038737
+granting los angeles	sunset blvd	9	0.21428571	3.79909408
+granting los angeles	sunset blvd ste	9	0.21428571	3.70378390
+great	historian	5	0.22727273	3.15246691
+great	historian presents	5	0.22727273	3.27024995
+great	life	10	0.45454545	2.95179622
+great	life now	10	0.45454545	3.04710640
+great	narrative	5	0.22727273	2.64164129
+great	newcomers	10	0.45454545	2.57710277
+great	newcomers scholars	10	0.45454545	2.51647815
+great	newcomers scholars students	10	0.45454545	2.40525251
+great	now	10	0.45454545	1.93634598
+great	old	10	0.45454545	2.51647815
+great	old friends	10	0.45454545	2.51647815
+great	pleasure	10	0.45454545	2.57710277
+great	presents	5	0.22727273	2.95179622
+great	roman	5	0.22727273	1.87772504
+great	roman historian	5	0.22727273	3.40378134
+great	roman historian presents	5	0.22727273	3.55793202
+great	rome	5	0.22727273	2.44826990
+great	things	10	0.45454545	2.95179622
+great	vivid	5	0.22727273	2.71063416
+great	vivid narrative	5	0.22727273	2.71063416
+great	welcome	10	0.45454545	2.57710277
+great pleasure	life	10	0.45454545	3.17493977
+great pleasure	life now	10	0.45454545	3.27024995
+great pleasure	newcomers	10	0.45454545	2.80024632
+great pleasure	newcomers scholars	10	0.45454545	2.73962170
+great pleasure	newcomers scholars students	10	0.45454545	2.62839606
+great pleasure	now	10	0.45454545	2.15948953
+great pleasure	old	10	0.45454545	2.73962170
+great pleasure	old friends	10	0.45454545	2.73962170
+great pleasure	scholars	10	0.45454545	2.73962170
+great pleasure	scholars students	10	0.45454545	2.62839606
+great pleasure	things	10	0.45454545	3.17493977
+great pleasure	welcome	10	0.45454545	2.80024632
+great roman	historian	5	0.22727273	4.89543622
+great roman	historian presents	5	0.22727273	5.01321925
+great roman	narrative	5	0.22727273	4.38461059
+great roman	presents	5	0.22727273	4.69476552
+great roman	rome	5	0.22727273	4.19123920
+great roman	vivid	5	0.22727273	4.45360347
+great roman	vivid narrative	5	0.22727273	4.45360347
+great roman historian	narrative	5	0.22727273	4.53876127
+great roman historian	presents	5	0.22727273	4.84891620
+great roman historian	rise	5	0.22727273	4.60775415
+great roman historian	rome	5	0.22727273	4.34538988
+great roman historian	vivid	5	0.22727273	4.60775415
+great roman historian	vivid narrative	5	0.22727273	4.60775415
+greatness	individual	5	0.22727273	4.89543622
+greatness	individual virtues	5	0.22727273	5.04958690
+greatness	individual virtues necessary	5	0.22727273	5.23190846
+greatness	maintain	5	0.22727273	4.53876127
+greatness	necessary	5	0.22727273	4.76190483
+greatness	virtues	5	0.22727273	4.89543622
+greatness	virtues necessary	5	0.22727273	5.04958690
+greek	invite	10	0.45454545	2.04647452
+greek	keyboard	10	0.45454545	2.68246328
+greek	latin	10	0.45454545	2.17163766
+greek	latin texts	10	0.45454545	2.39478121
+greek	latin texts alongside	10	0.45454545	2.68246328
+greek	library	10	0.45454545	0.94376234
+greek	loeb classical library	10	0.45454545	1.09549823
+greek	reach	10	0.45454545	2.24063053
+greek	roman	10	0.45454545	2.10086859
+greek	roman world	10	0.45454545	2.57710277
+greek	roman world within	10	0.45454545	2.68246328
+greek	show	10	0.45454545	3.78107557
+greek	texts	10	0.45454545	2.31473850
+greek	texts alongside	10	0.45454545	2.57710277
+greek	texts alongside english	10	0.45454545	2.48179259
+greek	translations	10	0.45454545	1.09549823
+greek	treasures	10	0.45454545	2.17163766
+greek	within	10	0.45454545	2.48179259
+greek	world	10	0.45454545	1.35810062
+greek	world within	10	0.45454545	2.57710277
+greek	written	10	0.45454545	2.10383068
+greek	written treasures	10	0.45454545	2.10709914
+greek keyboard	show	10	0.45454545	7.24681148
+harvard	president	10	0.45454545	5.15867766
+harvard	press	10	0.45454545	4.86654124
+harvard	university	11	0.47835498	5.87702664
+harvard	university press	10	0.45454545	6.54497202
+harvard college	president	10	0.45454545	6.26598222
+harvard university	press	10	0.45454545	6.66699298
+heed	listen	5	0.14069264	5.97874668
+hellenism	historical	5	0.22727273	3.17493977
+hellenism	historical themes	5	0.22727273	3.32154324
+hellenism	historical themes polemical	5	0.22727273	3.37561046
+hellenism	important	5	0.22727273	3.49339350
+hellenism	important figure	5	0.22727273	3.55793202
+hellenism	lectures	5	0.22727273	3.13048801
+hellenism	lectures declamations	5	0.22727273	3.17493977
+hellenism	produced	5	0.22727273	3.37561046
+hellenism	produced speeches	5	0.22727273	3.27024995
+hellenism	speeches	5	0.22727273	3.17493977
+hellenism	themes	5	0.22727273	3.27024995
+hellenism	themes polemical	5	0.22727273	3.32154324
+hellenism	themes polemical works	5	0.22727273	3.43276888
+hellenism	transmission	5	0.22727273	3.55793202
+hellenism produced	historical	5	0.22727273	3.11431515
+hellenism produced	historical themes	5	0.22727273	3.26091862
+hellenism produced	historical themes polemical	5	0.22727273	3.31498584
+hellenism produced	important	5	0.22727273	3.43276888
+hellenism produced	important figure	5	0.22727273	3.49730740
+hellenism produced	lectures	5	0.22727273	3.06986339
+hellenism produced	lectures declamations	5	0.22727273	3.11431515
+hellenism produced	polemical	5	0.22727273	3.20962533
+hellenism produced	polemical works	5	0.22727273	3.31498584
+hellenism produced	polemical works prose	5	0.22727273	3.43276888
+hellenism produced	speeches	5	0.22727273	3.11431515
+hellenism produced	themes	5	0.22727273	3.20962533
+hellenism produced	themes polemical	5	0.22727273	3.26091862
+hellenism produced	themes polemical works	5	0.22727273	3.37214426
+hellenism produced	transmission	5	0.22727273	3.49730740
+hellenism produced speeches	historical	5	0.22727273	3.00308951
+hellenism produced speeches	historical themes	5	0.22727273	3.14969299
+hellenism produced speeches	historical themes polemical	5	0.22727273	3.20376021
+hellenism produced speeches	important	5	0.22727273	3.32154324
+hellenism produced speeches	important figure	5	0.22727273	3.38608176
+hellenism produced speeches	lectures	5	0.22727273	2.95863775
+hellenism produced speeches	lectures declamations	5	0.22727273	3.00308951
+hellenism produced speeches	polemical	5	0.22727273	3.09839969
+hellenism produced speeches	polemical works	5	0.22727273	3.20376021
+hellenism produced speeches	polemical works prose	5	0.22727273	3.32154324
+hellenism produced speeches	themes	5	0.22727273	3.09839969
+hellenism produced speeches	themes polemical	5	0.22727273	3.14969299
+hellenism produced speeches	themes polemical works	5	0.22727273	3.26091862
+hellenism produced speeches	transmission	5	0.22727273	3.38608176
+hellenism produced speeches	works	5	0.22727273	3.14969299
+hellenism produced speeches	works prose	5	0.22727273	3.26091862
+hellenism produced speeches	works prose hymns	5	0.22727273	3.26091862
+help	keep	5	0.11904762	6.28037096
+help	keyboard	10	0.45454545	4.77629356
+help	larb	5	0.11904762	2.50761002
+help	literary	8	0.19047619	4.31040191
+help	need	10	0.45454545	5.58722378
+help	using	10	0.45454545	5.58722378
+help using	keyboard	10	0.45454545	5.45505201
+help using	need	10	0.45454545	6.26598222
+henderson	james	10	0.45454545	3.26242351
+henderson	james loeb	10	0.45454545	3.32154324
+henderson	jeffrey	10	0.45454545	3.86808695
+henderson	library founded	10	0.45454545	4.06875765
+henderson	loeb	10	0.45454545	2.34400889
+historian	narrative	5	0.22727273	4.13329617
+historian	presents	5	0.22727273	4.44345109
+historian	rise	5	0.22727273	4.20228904
+historian	roman	5	0.22727273	3.36937992
+historian	rome	5	0.22727273	3.93992477
+historian	vivid	5	0.22727273	4.20228904
+historian	vivid narrative	5	0.22727273	4.20228904
+historian presents	narrative	5	0.22727273	4.25107920
+historian presents	rise	5	0.22727273	4.32007207
+historian presents	roman	5	0.22727273	3.48716295
+historian presents	rome	5	0.22727273	4.05770781
+historian presents	vivid	5	0.22727273	4.32007207
+historian presents	vivid narrative	5	0.22727273	4.32007207
+historical	hymns	5	0.22727273	2.95179622
+historical	lectures	5	0.22727273	2.81203428
+historical	lectures declamations	5	0.22727273	2.85648604
+historical	polemical	5	0.22727273	2.95179622
+historical	polemical works	5	0.22727273	3.05715673
+historical	polemical works prose	5	0.22727273	3.17493977
+historical	produced	5	0.22727273	3.05715673
+historical	produced speeches	5	0.22727273	2.95179622
+historical	prose	5	0.22727273	3.11431515
+historical	prose hymns	5	0.22727273	3.11431515
+historical	speeches	5	0.22727273	2.85648604
+historical	themes	5	0.22727273	2.95179622
+historical	themes polemical	5	0.22727273	3.00308951
+historical	themes polemical works	5	0.22727273	3.11431515
+historical	works	5	0.22727273	3.00308951
+historical	works prose	5	0.22727273	3.11431515
+historical	works prose hymns	5	0.22727273	3.11431515
+historical themes	hymns	5	0.22727273	3.09839969
+historical themes	lectures	5	0.22727273	2.95863775
+historical themes	lectures declamations	5	0.22727273	3.00308951
+historical themes	polemical	5	0.22727273	3.09839969
+historical themes	polemical works	5	0.22727273	3.20376021
+historical themes	polemical works prose	5	0.22727273	3.32154324
+historical themes	produced	5	0.22727273	3.20376021
+historical themes	produced speeches	5	0.22727273	3.09839969
+historical themes	prose	5	0.22727273	3.26091862
+historical themes	prose hymns	5	0.22727273	3.26091862
+historical themes	speeches	5	0.22727273	3.00308951
+historical themes	works	5	0.22727273	3.14969299
+historical themes	works prose	5	0.22727273	3.26091862
+historical themes	works prose hymns	5	0.22727273	3.26091862
+historical themes polemical	hymns	5	0.22727273	3.15246691
+historical themes polemical	lectures	5	0.22727273	3.01270497
+historical themes polemical	lectures declamations	5	0.22727273	3.05715673
+historical themes polemical	produced	5	0.22727273	3.25782743
+historical themes polemical	produced speeches	5	0.22727273	3.15246691
+historical themes polemical	prose	5	0.22727273	3.31498584
+historical themes polemical	prose hymns	5	0.22727273	3.31498584
+historical themes polemical	speeches	5	0.22727273	3.05715673
+historical themes polemical	wide	5	0.22727273	3.44014899
+historical themes polemical	wide variety	5	0.22727273	3.50914186
+historical themes polemical	works	5	0.22727273	3.20376021
+historical themes polemical	works prose	5	0.22727273	3.31498584
+historical themes polemical	works prose hymns	5	0.22727273	3.31498584
+history	rome	5	0.22727273	5.03853706
+history	rome volume	5	0.22727273	7.93995866
+history	volume	5	0.22727273	6.84134637
+home	library	10	0.45454545	2.54210135
+home	loeb	10	0.45454545	2.55605354
+home	loeb classical	10	0.45454545	2.78914743
+home	loeb classical library	10	0.45454545	2.69383725
+home	member	9	0.21428571	3.80771701
+home loeb	library	10	0.45454545	3.31088595
+home loeb classical	library	10	0.45454545	4.40949824
+hong	kong	9	0.21428571	6.77647721
+hong	kong review	8	0.19047619	7.10498128
+hong	review	8	0.19047619	4.54003192
+hong kong	review	8	0.19047619	5.26395076
+hour	larb	6	0.14285714	4.12067770
+hour	larb radio	6	0.14285714	8.40426426
+hour	radio	6	0.14285714	7.10498128
+http	lareviewofbooks	9	0.21428571	3.38038374
+http	lareviewofbooks org	9	0.21428571	3.51391514
+http	lareviewofbooks org permission	9	0.21428571	3.58802311
+http	los	9	0.21428571	2.68031612
+http	los angeles	9	0.21428571	2.74807822
+http	los angeles california	9	0.21428571	2.93409664
+http	org	9	0.21428571	3.31975912
+http	org permission	9	0.21428571	3.38038374
+http	permission	9	0.21428571	3.26260071
+http	states	9	0.21428571	2.94302527
+http	ste	9	0.21428571	2.97491864
+http	sunset blvd ste	9	0.21428571	3.06193001
+http	united	9	0.21428571	2.82873613
+http	united states	9	0.21428571	2.96570198
+http lareviewofbooks	los	9	0.21428571	2.85216638
+http lareviewofbooks	los angeles	9	0.21428571	2.91992848
+http lareviewofbooks	los angeles california	9	0.21428571	3.10594690
+http lareviewofbooks	org	9	0.21428571	3.49160938
+http lareviewofbooks	org permission	9	0.21428571	3.55223400
+http lareviewofbooks	permission	9	0.21428571	3.43445097
+http lareviewofbooks	states	9	0.21428571	3.11487553
+http lareviewofbooks	ste	9	0.21428571	3.14676889
+http lareviewofbooks	sunset blvd ste	9	0.21428571	3.23378027
+http lareviewofbooks	united	9	0.21428571	3.00058638
+http lareviewofbooks	united states	9	0.21428571	3.13755224
+http lareviewofbooks org	los	9	0.21428571	2.98569777
+http lareviewofbooks org	los angeles	9	0.21428571	3.05345987
+http lareviewofbooks org	los angeles california	9	0.21428571	3.23947829
+http lareviewofbooks org	permission	9	0.21428571	3.56798236
+http lareviewofbooks org	states	9	0.21428571	3.24840692
+http lareviewofbooks org	ste	9	0.21428571	3.28030029
+http lareviewofbooks org	sunset blvd ste	9	0.21428571	3.36731166
+http lareviewofbooks org	united	9	0.21428571	3.13411777
+http lareviewofbooks org	united states	9	0.21428571	3.27108363
+hymns	lectures	5	0.22727273	2.90734446
+hymns	lectures declamations	5	0.22727273	2.95179622
+hymns	polemical	5	0.22727273	3.04710640
+hymns	polemical works	5	0.22727273	3.15246691
+hymns	polemical works prose	5	0.22727273	3.27024995
+hymns	prose	5	0.22727273	3.20962533
+hymns	subjects	5	0.22727273	4.09692852
+hymns	themes	5	0.22727273	3.04710640
+hymns	themes polemical	5	0.22727273	3.09839969
+hymns	themes polemical works	5	0.22727273	3.20962533
+hymns	variety	5	0.22727273	3.55793202
+hymns	wide	5	0.22727273	3.33478847
+hymns	wide variety	5	0.22727273	3.40378134
+hymns	works	5	0.22727273	3.09839969
+hymns	works prose	5	0.22727273	3.20962533
+illustrates	individual	5	0.22727273	5.01321925
+illustrates	individual virtues	5	0.22727273	5.16736993
+illustrates	individual virtues necessary	5	0.22727273	5.34969149
+illustrates	maintain	5	0.22727273	4.65654431
+illustrates	necessary	5	0.22727273	4.87968786
+illustrates	virtues	5	0.22727273	5.01321925
+illustrates	virtues necessary	5	0.22727273	5.16736993
+image	listen	5	0.14069264	5.97874668
+important	most versatile	5	0.22727273	3.86808695
+important	most versatile authors	5	0.22727273	3.86808695
+important	produced	5	0.22727273	3.37561046
+important	produced speeches	5	0.22727273	3.27024995
+important	second	5	0.22727273	3.65591243
+important	second sophistic	5	0.22727273	3.86808695
+important	sophistic	5	0.22727273	3.74828575
+important	speeches	5	0.22727273	3.17493977
+important	transmission	5	0.22727273	3.55793202
+important	versatile	5	0.22727273	3.78107557
+important	versatile authors	5	0.22727273	3.78107557
+important figure	most versatile	5	0.22727273	3.93262547
+important figure	most versatile authors	5	0.22727273	3.93262547
+important figure	produced	5	0.22727273	3.44014899
+important figure	produced speeches	5	0.22727273	3.33478847
+important figure	second	5	0.22727273	3.72045095
+important figure	second sophistic	5	0.22727273	3.93262547
+important figure	sophistic	5	0.22727273	3.81282427
+important figure	speeches	5	0.22727273	3.23947829
+important figure	transmission	5	0.22727273	3.62247054
+important figure	versatile	5	0.22727273	3.84561409
+important figure	versatile authors	5	0.22727273	3.84561409
+imprints	limited	7	0.16666667	4.70433497
+imprints	limited edition	7	0.16666667	4.87138906
+imprints	limited edition tote	7	0.16666667	5.07205975
+imprints	series	7	0.16666667	4.67189970
+imprints	tote	7	0.16666667	3.90198850
+individual	maintain	5	0.22727273	4.79007570
+individual	necessary	5	0.22727273	5.01321925
+individual	virtues	5	0.22727273	5.14675065
+individual	virtues necessary	5	0.22727273	5.30090133
+individual virtues	maintain	5	0.22727273	4.94422638
+individual virtues	necessary	5	0.22727273	5.16736993
+individual virtues necessary	maintain	5	0.22727273	5.12654794
+information	larb	7	0.16666667	3.13984845
+information	redirected	7	0.16666667	4.78437768
+information	redirected back	7	0.16666667	5.65984642
+intention	library	10	0.45454545	1.84454888
+intention	loeb	10	0.45454545	1.85850107
+intention	loeb classical	10	0.45454545	2.09159495
+intention	loeb classical library	10	0.45454545	1.99628477
+intention	treasures	10	0.45454545	3.07242421
+intention	written	10	0.45454545	3.00461722
+intention	written treasures	10	0.45454545	3.00788568
+interviews	literary	5	0.11904762	5.16578389
+interviews	new	5	0.11904762	4.30253960
+interviews	reviews	5	0.11904762	6.91260939
+invitations	newsletter	7	0.16666667	4.66659465
+invitations	participating	7	0.16666667	4.26732151
+invitations	participating bookstores	7	0.16666667	4.31177327
+invitations	weekly	7	0.16666667	3.89107647
+invitations	weekly newsletter	7	0.16666667	4.63919567
+invite	latin	10	0.45454545	2.80416022
+invite	latin texts	10	0.45454545	3.02730377
+invite	latin texts alongside	10	0.45454545	3.31498584
+invite	library	10	0.45454545	1.57628489
+invite	loeb	10	0.45454545	1.59023708
+invite	loeb classical	10	0.45454545	1.82333097
+invite	loeb classical library	10	0.45454545	1.72802079
+invite	texts	10	0.45454545	2.94726106
+invite	texts alongside	10	0.45454545	3.20962533
+invite	texts alongside english	10	0.45454545	3.11431515
+issue	journal	7	0.16666667	3.82791823
+issue	quarterly	8	0.19047619	4.99476808
+issue	quarterly journal	7	0.16666667	4.99621212
+james	jeffrey	10	0.45454545	2.94396978
+james	jeffrey henderson	10	0.45454545	3.03927996
+james	library	13	0.52597403	1.55189344
+james	library founded	10	0.45454545	3.14464048
+james	loeb	10	0.45454545	1.41989172
+james	loeb announced	10	0.45454545	2.70280773
+james	loeb classical	10	0.45454545	1.65298560
+james	loeb classical library	10	0.45454545	1.55767542
+james	over	10	0.45454545	2.77691570
+james loeb	jeffrey	10	0.45454545	3.00308951
+james loeb	jeffrey henderson	10	0.45454545	3.09839969
+james loeb	library	10	0.45454545	1.46505926
+james loeb	library founded	10	0.45454545	3.20376021
+james loeb	loeb	10	0.45454545	1.47901145
+james loeb	loeb classical	10	0.45454545	1.71210533
+james loeb	loeb classical library	10	0.45454545	1.61679515
+james loeb	over	10	0.45454545	2.83603543
+james loeb announced	library	10	0.45454545	2.01160297
+james loeb announced	loeb	10	0.45454545	2.02555516
+james loeb announced	loeb classical	10	0.45454545	2.25864904
+james loeb announced	loeb classical library	10	0.45454545	2.16333886
+james loeb announced	over	10	0.45454545	3.38257913
+jeffrey	library	10	0.45454545	2.01160297
+jeffrey	library founded	10	0.45454545	3.75030391
+jeffrey	loeb	10	0.45454545	2.02555516
+jeffrey	loeb classical library	10	0.45454545	2.16333886
+jeffrey henderson	library	10	0.45454545	2.10691314
+jeffrey henderson	library founded	10	0.45454545	3.84561409
+jeffrey henderson	loeb	10	0.45454545	2.12086534
+jeffrey henderson	loeb classical library	10	0.45454545	2.25864904
+join	larb	5	0.11904762	3.57063137
+join	membership	7	0.16666667	5.47159013
+join	upgrade	7	0.16666667	7.34339230
+join	upgrade membership	7	0.16666667	8.03653948
+joining	log	7	0.16666667	4.72553718
+joining	offer please	7	0.16666667	4.78437768
+joining	offer please create	7	0.16666667	4.87138906
+joining	please	7	0.16666667	4.03955849
+joining	please create	7	0.16666667	4.78437768
+journal	larb	5	0.11904762	0.50714242
+journal	member	11	0.26190476	2.50341136
+journal	member card	7	0.16666667	2.48814388
+journal	offers	7	0.16666667	2.40810118
+journal	offers discounts	7	0.16666667	2.48814388
+journal	participating	7	0.16666667	1.83755632
+journal	participating bookstores	7	0.16666667	1.88200808
+journal	perks	7	0.16666667	2.20046181
+journal	print	11	0.26190476	2.12919879
+journal	print quarterly	11	0.26190476	4.03874130
+journal	quarterly	11	0.26190476	2.08267878
+journal	reader	7	0.16666667	2.20046181
+journal	reader card	7	0.16666667	2.20046181
+journal	receive	8	0.19047619	2.87810481
+journal	reckless	7	0.16666667	2.20046181
+journal	reckless reader	7	0.16666667	2.20046181
+journal	reckless reader card	7	0.16666667	2.20046181
+journal	street	10	0.45454545	2.33399320
+journal	support	7	0.16666667	2.65628081
+journal	tote	7	0.16666667	1.60575470
+journal	tote print	7	0.16666667	2.26500033
+journal	translations	10	0.45454545	1.18886090
+journal	wall	10	0.45454545	2.33399320
+journal	wall street	10	0.45454545	2.48814388
+journal	weekly	7	0.16666667	1.46131128
+journal	weekly newsletter	7	0.16666667	2.20943048
+journal	yet	10	0.45454545	2.08267878
+journal	yet another	10	0.45454545	2.26500033
+journal	yet another frontier	10	0.45454545	2.48814388
+journal digital	print	7	0.16666667	3.56798236
+journal digital	reader	7	0.16666667	4.09123050
+journal digital	reader card	7	0.16666667	4.09123050
+journal digital	reckless	7	0.16666667	4.09123050
+journal digital	reckless reader	7	0.16666667	4.09123050
+journal digital	reckless reader card	7	0.16666667	4.09123050
+journal digital	tote	7	0.16666667	3.49652339
+journal digital	tote print	7	0.16666667	4.15576902
+jump	main	10	0.45454545	6.26598222
+jump	main navigation	10	0.45454545	6.95912940
+jump	navigation	10	0.45454545	6.26598222
+june	loebs	8	0.36363636	7.21402165
+keyboard	need	10	0.45454545	4.76190483
+keyboard	need help	10	0.45454545	5.45505201
+keyboard	need help using	10	0.45454545	6.14819919
+keyboard	show	10	0.45454545	5.04958690
+keyboard	show greek	10	0.45454545	6.14819919
+keyboard	using	10	0.45454545	4.76190483
+kong	review	8	0.19047619	4.81766366
+larb	literary	5	0.11904762	2.08617013
+larb	masthead	9	0.21428571	5.21928999
+larb	more	5	0.11904762	2.17044789
+larb	new	6	0.14285714	1.40524739
+larb	newsletter	9	0.21428571	2.73438334
+larb	offer	7	0.16666667	2.65434063
+larb	offer please	7	0.16666667	2.73438334
+larb	offer please create	7	0.16666667	2.82139472
+larb	perks	7	0.16666667	2.44670127
+larb	please	7	0.16666667	1.98956415
+larb	please create	7	0.16666667	2.73438334
+larb	print	7	0.16666667	1.92345313
+larb	print quarterly	5	0.11904762	3.49652339
+larb	publishing	8	0.19047619	3.13984845
+larb	publishing workshop	5	0.11904762	3.27337984
+larb	quarterly	6	0.14285714	1.72278243
+larb	quarterly journal	5	0.11904762	1.67543631
+larb	radio	6	0.14285714	3.92000701
+larb	radio hour	6	0.14285714	5.21928999
+larb	receive	8	0.19047619	3.12434426
+larb	redirected	7	0.16666667	2.73438334
+larb	redirected back	7	0.16666667	3.60985208
+larb	selected	7	0.16666667	3.83299563
+larb	selected books	7	0.16666667	4.12067770
+larb	series	5	0.11904762	2.28543312
+larb	subscribe	9	0.21428571	3.00868729
+larb	support	9	0.21428571	3.15383469
+larb	take	7	0.16666667	3.02206541
+larb	take advantage	7	0.16666667	3.02206541
+larb	weekly	9	0.21428571	1.95886516
+larb	weekly newsletter	9	0.21428571	2.70698437
+larb	workshop	5	0.11904762	3.33222034
+larb books	publishing	5	0.11904762	7.13575294
+lareviewofbooks	los	9	0.21428571	2.85216638
+lareviewofbooks	los angeles	9	0.21428571	2.91992848
+lareviewofbooks	los angeles california	9	0.21428571	3.10594690
+lareviewofbooks	org	9	0.21428571	3.49160938
+lareviewofbooks	org permission	9	0.21428571	3.55223400
+lareviewofbooks	permission	9	0.21428571	3.43445097
+lareviewofbooks	states	9	0.21428571	3.11487553
+lareviewofbooks	states http	9	0.21428571	3.38038374
+lareviewofbooks	united	9	0.21428571	3.00058638
+lareviewofbooks	united states	9	0.21428571	3.13755224
+lareviewofbooks	united states http	9	0.21428571	3.38038374
+lareviewofbooks org	los	9	0.21428571	2.98569777
+lareviewofbooks org	los angeles	9	0.21428571	3.05345987
+lareviewofbooks org	los angeles california	9	0.21428571	3.23947829
+lareviewofbooks org	permission	9	0.21428571	3.56798236
+lareviewofbooks org	states	9	0.21428571	3.24840692
+lareviewofbooks org	states http	9	0.21428571	3.51391514
+lareviewofbooks org	united	9	0.21428571	3.13411777
+lareviewofbooks org	united states	9	0.21428571	3.27108363
+lareviewofbooks org	united states http	9	0.21428571	3.51391514
+lareviewofbooks org permission	los	9	0.21428571	3.05980574
+lareviewofbooks org permission	los angeles	9	0.21428571	3.12756784
+lareviewofbooks org permission	los angeles california	9	0.21428571	3.31358626
+lareviewofbooks org permission	states	9	0.21428571	3.32251489
+lareviewofbooks org permission	states http	9	0.21428571	3.58802311
+lareviewofbooks org permission	united	9	0.21428571	3.20822575
+lareviewofbooks org permission	united states	9	0.21428571	3.34519160
+lareviewofbooks org permission	united states http	9	0.21428571	3.58802311
+latin	texts	10	0.45454545	3.07242421
+latin	texts alongside	10	0.45454545	3.33478847
+latin	texts alongside english	10	0.45454545	3.23947829
+latin	translations	10	0.45454545	1.85318393
+latin	ways	10	0.45454545	2.69293458
+latin texts	translations	10	0.45454545	2.07632748
+latin texts	ways	10	0.45454545	2.91607814
+latin texts alongside	translations	10	0.45454545	2.36400955
+latin texts alongside	ways	10	0.45454545	3.20376021
+learn	subscribe	10	0.45454545	6.88680874
+lectures	polemical	5	0.22727273	2.90734446
+lectures	polemical works	5	0.22727273	3.01270497
+lectures	polemical works prose	5	0.22727273	3.13048801
+lectures	produced	5	0.22727273	3.01270497
+lectures	produced speeches	5	0.22727273	2.90734446
+lectures	prose	5	0.22727273	3.06986339
+lectures	prose hymns	5	0.22727273	3.06986339
+lectures	speeches	5	0.22727273	2.81203428
+lectures	themes	5	0.22727273	2.90734446
+lectures	themes polemical	5	0.22727273	2.95863775
+lectures	themes polemical works	5	0.22727273	3.06986339
+lectures	transmission	5	0.22727273	3.19502653
+lectures	works	5	0.22727273	2.95863775
+lectures	works prose	5	0.22727273	3.06986339
+lectures	works prose hymns	5	0.22727273	3.06986339
+lectures declamations	polemical	5	0.22727273	2.95179622
+lectures declamations	polemical works	5	0.22727273	3.05715673
+lectures declamations	polemical works prose	5	0.22727273	3.17493977
+lectures declamations	produced	5	0.22727273	3.05715673
+lectures declamations	produced speeches	5	0.22727273	2.95179622
+lectures declamations	prose	5	0.22727273	3.11431515
+lectures declamations	prose hymns	5	0.22727273	3.11431515
+lectures declamations	speeches	5	0.22727273	2.85648604
+lectures declamations	themes	5	0.22727273	2.95179622
+lectures declamations	themes polemical	5	0.22727273	3.00308951
+lectures declamations	themes polemical works	5	0.22727273	3.11431515
+lectures declamations	transmission	5	0.22727273	3.23947829
+lectures declamations	works	5	0.22727273	3.00308951
+lectures declamations	works prose	5	0.22727273	3.11431515
+lectures declamations	works prose hymns	5	0.22727273	3.11431515
+library	loeb	10	0.45454545	0.48752490
+library	loeb announced	10	0.45454545	1.77044091
+library	loeb classical	10	0.45454545	0.72061878
+library	praise	10	0.45454545	2.10691314
+library	professionals	10	0.45454545	1.51912648
+library	professionals doing	10	0.45454545	1.51912648
+library	professionals doing research	10	0.45454545	1.51912648
+library	readers	10	0.45454545	1.41376596
+library	readers alike	10	0.45454545	1.46505926
+library	remains	10	0.45454545	2.10691314
+library	transformative	10	0.45454545	1.36497580
+library	transformative experience	10	0.45454545	1.36497580
+library	treasures	10	0.45454545	1.70144804
+library	winged	10	0.45454545	3.02320388
+library	winged words	10	0.45454545	3.31088595
+library	words	10	0.45454545	3.02320388
+library	world	11	0.47835498	0.93896616
+library	written	10	0.45454545	1.63364105
+library	written treasures	10	0.45454545	1.63690952
+library founded	loeb	10	0.45454545	2.22622585
+library founded	loeb classical	10	0.45454545	2.45931973
+library remains	loeb	10	0.45454545	2.34400889
+library remains	most	10	0.45454545	3.05475462
+library remains	most readily	10	0.45454545	3.49339350
+library remains	most readily accessible	10	0.45454545	3.55793202
+library remains	world	10	0.45454545	2.74439498
+life	now	10	0.45454545	2.53418298
+life	pleasure	10	0.45454545	3.17493977
+life	things	10	0.45454545	3.54963322
+life	welcome	10	0.45454545	3.17493977
+life now	pleasure	10	0.45454545	3.27024995
+life now	things	10	0.45454545	3.64494340
+life now	welcome	10	0.45454545	3.27024995
+limited	perks	7	0.16666667	4.01118779
+limited	quarterly	7	0.16666667	3.44141963
+limited	series	7	0.16666667	4.18639188
+limited	tote	7	0.16666667	3.41648069
+limited	tote all	7	0.16666667	4.83786637
+limited edition	membership	7	0.16666667	4.38588124
+limited edition	perks	7	0.16666667	4.17824188
+limited edition	quarterly	7	0.16666667	3.60847372
+limited edition	series	7	0.16666667	4.35344597
+limited edition	tote	7	0.16666667	3.58353477
+limited edition	tote all	7	0.16666667	5.00492045
+limited edition tote	membership	7	0.16666667	4.58655194
+limited edition tote	perks	7	0.16666667	4.37891257
+limited edition tote	quarterly	7	0.16666667	3.80914441
+limited edition tote	series	7	0.16666667	4.55411666
+listen	listen listen	5	0.11904762	5.97874668
+listen	news	8	0.21212121	3.45138671
+listen	news page	6	0.14285714	4.40321032
+listen	news report	7	0.18831169	4.07990404
+listen	news stories	7	0.18831169	5.06015973
+listen	page	6	0.14285714	4.18951566
+listen	part	7	0.16666667	3.87366271
+listen	past	5	0.11904762	4.54366215
+listen	phone	5	0.14069264	5.97874668
+listen	pixbu	6	0.16450216	5.97874668
+listen	plz	6	0.14285714	5.97874668
+listen	question	8	0.21212121	5.46996396
+listen	question listen	6	0.16450216	5.36072013
+listen	questions	5	0.11904762	5.19028932
+listen	radio	5	0.11904762	4.49714214
+listen	radio listen	5	0.11904762	5.28559950
+listen	report	8	0.21212121	4.14534922
+listen	see	7	0.18831169	5.06475744
+listen	states	5	0.11904762	2.18101282
+listen	stories	7	0.18831169	5.01093279
+listen	united	5	0.11904762	2.06672367
+listen	united states	5	0.11904762	2.20368953
+listen	unjustly	5	0.14069264	5.97874668
+listen	wives	7	0.16666667	5.43975018
+literary	new	7	0.18831169	3.01428903
+literary	publishing	6	0.14285714	4.18495464
+literary	publishing workshop	5	0.11904762	4.60616810
+literary	push	7	0.16666667	5.16578389
+literary	series	8	0.19047619	4.08822501
+literary	support	5	0.11904762	3.89883629
+literary	support new	5	0.11904762	6.55207825
+literary boundaries	push	7	0.16666667	7.26928433
+livius	livy	5	0.22727273	6.84134637
+livius	livy titus	5	0.22727273	7.93995866
+livius	titus	5	0.22727273	7.24681148
+livy	titus	5	0.22727273	7.24681148
+livy	titus livius	5	0.22727273	7.93995866
+loeb	loeb announced	10	0.45454545	1.78439310
+loeb	loeb classical	10	0.45454545	0.73457097
+loeb	loeb classical library	10	0.45454545	0.63926079
+loeb	newcomers scholars students	10	0.45454545	1.47901145
+loeb	over	10	0.45454545	1.85850107
+loeb	praise	10	0.45454545	2.12086534
+loeb	readers	10	0.45454545	1.42771815
+loeb	readers alike	10	0.45454545	1.47901145
+loeb	remains	10	0.45454545	2.12086534
+loeb	scholars students	10	0.45454545	1.47901145
+loeb	students	10	0.45454545	1.47901145
+loeb	transformative	10	0.45454545	1.37892799
+loeb	transformative experience	10	0.45454545	1.37892799
+loeb	world	10	0.45454545	0.90186318
+loeb announced	loeb classical	10	0.45454545	2.01748698
+loeb announced	loeb classical library	10	0.45454545	1.92217680
+loeb announced	over	10	0.45454545	3.14141708
+loeb classical	newcomers scholars students	10	0.45454545	1.71210533
+loeb classical	praise	10	0.45454545	2.35395922
+loeb classical	professionals	10	0.45454545	1.76617255
+loeb classical	professionals doing	10	0.45454545	1.76617255
+loeb classical	professionals doing research	10	0.45454545	1.76617255
+loeb classical	readers	10	0.45454545	1.66081204
+loeb classical	readers alike	10	0.45454545	1.71210533
+loeb classical	scholars students	10	0.45454545	1.71210533
+loeb classical	students	10	0.45454545	1.71210533
+loeb classical	transformative	10	0.45454545	1.61202187
+loeb classical	transformative experience	10	0.45454545	1.61202187
+loeb classical	written	10	0.45454545	1.88068713
+loeb classical	written treasures	10	0.45454545	1.88395559
+loeb classical library	newcomers scholars students	10	0.45454545	1.61679515
+loeb classical library	praise	10	0.45454545	2.25864904
+loeb classical library	professionals	10	0.45454545	1.67086237
+loeb classical library	professionals doing	10	0.45454545	1.67086237
+loeb classical library	professionals doing research	10	0.45454545	1.67086237
+loeb classical library	readers	10	0.45454545	1.56550186
+loeb classical library	readers alike	10	0.45454545	1.61679515
+loeb classical library	scholars students	10	0.45454545	1.61679515
+loeb classical library	students	10	0.45454545	1.61679515
+loeb classical library	transformative	10	0.45454545	1.51671169
+loeb classical library	transformative experience	10	0.45454545	1.51671169
+loeb classical library	treasures	10	0.45454545	1.85318393
+loeb classical library	written	10	0.45454545	1.78537695
+loeb classical library	written treasures	10	0.45454545	1.78864541
+loeb library	remains	10	0.45454545	4.43340076
+loeb library	world	10	0.45454545	3.21439861
+loeb library remains	most	10	0.45454545	3.18828601
+loeb library remains	most readily	10	0.45454545	3.62692489
+loeb library remains	most readily accessible	10	0.45454545	3.69146341
+loeb library remains	world	10	0.45454545	2.87792637
+loebs	new	10	0.45454545	4.55743184
+loebs december	new	8	0.36363636	5.68883396
+log	offer	7	0.16666667	4.24002937
+log	offer please	7	0.16666667	4.32007207
+log	offer please create	7	0.16666667	4.40708345
+log	please	7	0.16666667	3.57525288
+log	please create	7	0.16666667	4.32007207
+log	shibboleth	10	0.45454545	6.80497872
+los	los angeles review	9	0.21428571	2.97779259
+los	org	9	0.21428571	2.79154176
+los	org permission	9	0.21428571	2.85216638
+los	review	14	0.33333333	2.92627435
+los	states	9	0.21428571	2.41480791
+los	states http	9	0.21428571	2.68031612
+los	states http lareviewofbooks	9	0.21428571	2.85216638
+los	ste	9	0.21428571	2.44670127
+los	submitting	9	0.21428571	3.32217001
+los	sunset	9	0.21428571	2.68031612
+los	sunset blvd	9	0.21428571	2.62902283
+los	sunset blvd ste	9	0.21428571	2.53371265
+los	united	9	0.21428571	2.30051876
+los	united states	9	0.21428571	2.43748461
+los	united states http	9	0.21428571	2.68031612
+los angeles	los angeles review	9	0.21428571	3.04555469
+los angeles	org	9	0.21428571	2.85930386
+los angeles	org permission	9	0.21428571	2.91992848
+los angeles	permission	9	0.21428571	2.80214544
+los angeles	review	14	0.33333333	2.99403645
+los angeles	states	9	0.21428571	2.48257001
+los angeles	states http	9	0.21428571	2.74807822
+los angeles	states http lareviewofbooks	9	0.21428571	2.91992848
+los angeles	ste	9	0.21428571	2.51446337
+los angeles	submitting	9	0.21428571	3.38993211
+los angeles	sunset	9	0.21428571	2.74807822
+los angeles	sunset blvd	9	0.21428571	2.69678493
+los angeles	sunset blvd ste	9	0.21428571	2.60147475
+los angeles	united	9	0.21428571	2.36828086
+los angeles	united states	9	0.21428571	2.50524672
+los angeles	united states http	9	0.21428571	2.74807822
+los angeles california	los angeles review	9	0.21428571	3.23157311
+los angeles california	org	9	0.21428571	3.04532228
+los angeles california	org permission	9	0.21428571	3.10594690
+los angeles california	permission	9	0.21428571	2.98816386
+los angeles california	review	9	0.21428571	2.73822212
+los angeles california	states	9	0.21428571	2.66858843
+los angeles california	states http	9	0.21428571	2.93409664
+los angeles california	states http lareviewofbooks	9	0.21428571	3.10594690
+los angeles california	ste	9	0.21428571	2.70048179
+los angeles california	sunset	9	0.21428571	2.93409664
+los angeles california	sunset blvd	9	0.21428571	2.88280335
+los angeles california	sunset blvd ste	9	0.21428571	2.78749317
+los angeles california	united	9	0.21428571	2.55429928
+los angeles california	united states	9	0.21428571	2.69126513
+los angeles california	united states http	9	0.21428571	2.93409664
+los angeles review	nonprofit	5	0.11904762	5.06415457
+los angeles review	ste	9	0.21428571	3.27239511
+los angeles review	submitting	9	0.21428571	4.14786384
+los angeles review	sunset	9	0.21428571	3.50600996
+los angeles review	sunset blvd	9	0.21428571	3.45471666
+los angeles review	sunset blvd ste	9	0.21428571	3.35940648
+main	navigation	10	0.45454545	6.95912940
+maintain	necessary	5	0.22727273	4.65654431
+maintain	virtues	5	0.22727273	4.79007570
+maintain	virtues necessary	5	0.22727273	4.94422638
+marginalia	review	8	0.19047619	5.26395076
+masterpieces	most	10	0.45454545	2.24382440
+masterpieces	most readily	10	0.45454545	2.68246328
+masterpieces	most readily accessible	10	0.45454545	2.74700181
+masterpieces	now	10	0.45454545	2.04170649
+masterpieces	readily	10	0.45454545	2.81599468
+masterpieces	readily accessible	10	0.45454545	2.89010265
+masterpieces	readily accessible collection	10	0.45454545	2.97014536
+masterpieces	translations	10	0.45454545	1.67086237
+masterpieces	world	10	0.45454545	1.93346476
+masterpieces now	most	10	0.45454545	2.13846389
+masterpieces now	most readily	10	0.45454545	2.57710277
+masterpieces now	most readily accessible	10	0.45454545	2.64164129
+masterpieces now	readily	10	0.45454545	2.71063416
+masterpieces now	readily accessible	10	0.45454545	2.78474213
+masterpieces now	readily accessible collection	10	0.45454545	2.86478484
+masterpieces now	translations	10	0.45454545	1.56550186
+masterpieces now	world	10	0.45454545	1.82810425
+masterpieces now	yet	10	0.45454545	2.45931973
+masterpieces now	yet another	10	0.45454545	2.64164129
+masterpieces now	yet another frontier	10	0.45454545	2.86478484
+member	newsletter	7	0.16666667	3.69088049
+member	participating	7	0.16666667	3.29160736
+member	participating bookstores	7	0.16666667	3.33605912
+member	quarterly	8	0.19047619	3.21827608
+member	quarterly journal	11	0.26190476	3.67170525
+member	receive	5	0.11904762	3.86215221
+member	weekly	7	0.16666667	2.91536232
+member	weekly newsletter	7	0.16666667	3.66348152
+member card	newsletter	7	0.16666667	4.12759815
+member card	participating	7	0.16666667	3.72832501
+member card	participating bookstores	7	0.16666667	3.77277677
+member card	quarterly	7	0.16666667	3.52146234
+member card	quarterly journal	7	0.16666667	3.65643778
+member card	weekly	7	0.16666667	3.35207997
+member card	weekly newsletter	7	0.16666667	4.10019917
+membership	perks	7	0.16666667	4.01118779
+membership	print	7	0.16666667	3.48793965
+membership	tote	7	0.16666667	3.41648069
+membership	tote all	7	0.16666667	4.83786637
+membership	upgrade	7	0.16666667	6.09062934
+michael	translated	5	0.22727273	6.09865345
+michael	trapp	5	0.22727273	6.84134637
+michael trapp	translated	5	0.22727273	6.50411856
+more	news	10	0.45454545	4.87113610
+more	praise	10	0.45454545	4.33377092
+most	now	10	0.45454545	1.72085064
+most	read	5	0.14069264	5.13419616
+most	readily	10	0.45454545	2.49513883
+most	readily accessible	10	0.45454545	2.56924680
+most	readily accessible collection	10	0.45454545	2.64928951
+most	remains	10	0.45454545	2.83161107
+most	second	5	0.22727273	2.52412637
+most	second sophistic	5	0.22727273	2.73630089
+most	sophistic	5	0.22727273	2.61649969
+most	versatile	5	0.22727273	2.64928951
+most	versatile authors	5	0.22727273	2.64928951
+most	world	10	0.45454545	1.61260891
+most readily	now	10	0.45454545	2.15948953
+most readily	remains	10	0.45454545	3.27024995
+most readily	world	10	0.45454545	2.05124780
+most readily accessible	now	10	0.45454545	2.22402805
+most readily accessible	remains	10	0.45454545	3.33478847
+most readily accessible	world	10	0.45454545	2.11578632
+most versatile	second	5	0.22727273	4.03060588
+most versatile	second sophistic	5	0.22727273	4.24278040
+most versatile	sophistic	5	0.22727273	4.12297920
+most versatile authors	second	5	0.22727273	4.03060588
+most versatile authors	second sophistic	5	0.22727273	4.24278040
+most versatile authors	sophistic	5	0.22727273	4.12297920
+narrative	presents	5	0.22727273	3.93262547
+narrative	rise	5	0.22727273	3.69146341
+narrative	roman	5	0.22727273	2.85855429
+narrative	roman historian	5	0.22727273	4.38461059
+narrative	roman historian presents	5	0.22727273	4.53876127
+narrative	rome	5	0.22727273	3.42909915
+narrative	traditional	5	0.22727273	4.38461059
+narrative	traditional foundation	5	0.22727273	4.53876127
+narrative	vivid	5	0.22727273	3.69146341
+necessary	virtues	5	0.22727273	5.01321925
+need	using	10	0.45454545	5.57283504
+need help	using	10	0.45454545	6.26598222
+new	novel	6	0.16450216	5.68883396
+new	ones	10	0.45454545	3.89707449
+new	reviews	10	0.23809524	4.99568678
+new	support	5	0.11904762	3.03559199
+new	surprisingly	10	0.45454545	3.20392731
+new	translations	10	0.45454545	1.90464432
+new	ways	10	0.45454545	2.74439498
+new	writers	5	0.11904762	4.81336522
+new ones	surprisingly	10	0.45454545	3.91460697
+new ones	translations	10	0.45454545	2.61532398
+new ones	ways	10	0.45454545	3.45507464
+newcomers	old	10	0.45454545	2.73962170
+newcomers	old friends	10	0.45454545	2.73962170
+newcomers	pleasure	10	0.45454545	2.80024632
+newcomers	readers	10	0.45454545	2.57710277
+newcomers	readers alike	10	0.45454545	2.62839606
+newcomers	scholars	10	0.45454545	2.73962170
+newcomers	scholars students	10	0.45454545	2.62839606
+newcomers	students	10	0.45454545	2.62839606
+newcomers	welcome	10	0.45454545	2.80024632
+newcomers scholars	old	10	0.45454545	2.67899708
+newcomers scholars	old friends	10	0.45454545	2.67899708
+newcomers scholars	pleasure	10	0.45454545	2.73962170
+newcomers scholars	readers	10	0.45454545	2.51647815
+newcomers scholars	readers alike	10	0.45454545	2.56777144
+newcomers scholars	students	10	0.45454545	2.56777144
+newcomers scholars	welcome	10	0.45454545	2.73962170
+newcomers scholars students	old	10	0.45454545	2.56777144
+newcomers scholars students	old friends	10	0.45454545	2.56777144
+newcomers scholars students	pleasure	10	0.45454545	2.62839606
+newcomers scholars students	readers	10	0.45454545	2.40525251
+newcomers scholars students	readers alike	10	0.45454545	2.45654581
+newcomers scholars students	welcome	10	0.45454545	2.62839606
+newly	publishing	5	0.11904762	5.52631503
+newly	publishing workshop	5	0.11904762	6.12985005
+newly	series	5	0.11904762	5.14190333
+newly	workshop	5	0.11904762	6.18869055
+news	news page	6	0.14285714	5.00466749
+news	news report	6	0.14285714	4.40510784
+news	news stories	6	0.16450216	5.52644213
+news	page	6	0.14285714	4.79097283
+news	past	6	0.14285714	5.32744088
+news	radio	5	0.11904762	5.09859931
+news	radio listen	5	0.11904762	5.88705667
+news	report	7	0.18831169	4.62774703
+news	states	5	0.11904762	2.78246999
+news	stories	7	0.18831169	5.61238997
+news	thumbnail	5	0.14069264	5.48159156
+news	united	5	0.11904762	2.66818085
+news	united states	5	0.11904762	2.80514670
+news page	news report	6	0.14285714	5.75224418
+news page	page	5	0.11904762	5.95578761
+news page	report	6	0.14285714	5.69863000
+news report	page	6	0.14285714	5.53854952
+news report	report	6	0.14285714	5.09907034
+news report	states	5	0.11904762	3.53004668
+news report	thumbnail	5	0.14069264	6.22916825
+news report	united	5	0.11904762	3.41575753
+news report	united states	5	0.11904762	3.55272339
+news stories	past	5	0.11904762	6.87295171
+newsletter	participating	7	0.16666667	3.47701058
+newsletter	participating bookstores	7	0.16666667	3.52146234
+newsletter	subscribe	9	0.21428571	4.40190209
+newsletter	weekly	9	0.21428571	3.35207997
+next	step	7	0.16666667	7.15150130
+next	taken	7	0.16666667	6.45835412
+next	website	7	0.16666667	5.94752849
+next step	taken	7	0.16666667	6.86381922
+next step	website	7	0.16666667	6.35299360
+nonprofit	review	5	0.11904762	4.57080358
+now	pleasure	10	0.45454545	2.15948953
+now	readily	10	0.45454545	2.29302092
+now	readily accessible	10	0.45454545	2.36712889
+now	readily accessible collection	10	0.45454545	2.44717160
+now	things	10	0.45454545	2.53418298
+now	translations	10	0.45454545	1.14788862
+now	vote	7	0.16666667	4.93207825
+now	welcome	10	0.45454545	2.15948953
+now	yet	10	0.45454545	2.04170649
+now	yet another	10	0.45454545	2.22402805
+now	yet another frontier	10	0.45454545	2.44717160
+offer	please	7	0.16666667	3.55405068
+offer	please create	7	0.16666667	4.29886987
+offer	take	7	0.16666667	4.58655194
+offer	take advantage	7	0.16666667	4.58655194
+offer please	take	7	0.16666667	4.66659465
+offer please	take advantage	7	0.16666667	4.66659465
+offer please create	take	7	0.16666667	4.75360602
+offer please create	take advantage	7	0.16666667	4.75360602
+offers	participating	7	0.16666667	3.64828230
+offers	participating bookstores	7	0.16666667	3.69273406
+offers	quarterly	7	0.16666667	3.44141963
+offers	quarterly journal	7	0.16666667	3.57639507
+offers	reader	7	0.16666667	4.01118779
+offers	reader card	7	0.16666667	4.01118779
+offers	reckless	7	0.16666667	4.01118779
+offers	reckless reader	7	0.16666667	4.01118779
+offers	reckless reader card	7	0.16666667	4.01118779
+offers discounts	participating	7	0.16666667	3.72832501
+offers discounts	participating bookstores	7	0.16666667	3.77277677
+offers discounts	quarterly	7	0.16666667	3.52146234
+offers discounts	quarterly journal	7	0.16666667	3.65643778
+offers discounts	reader	7	0.16666667	4.09123050
+offers discounts	reader card	7	0.16666667	4.09123050
+offers discounts	reckless	7	0.16666667	4.09123050
+offers discounts	reckless reader	7	0.16666667	4.09123050
+offers discounts	reckless reader card	7	0.16666667	4.09123050
+old	pleasure	10	0.45454545	2.73962170
+old	readers	10	0.45454545	2.51647815
+old	readers alike	10	0.45454545	2.56777144
+old	scholars	10	0.45454545	2.67899708
+old	scholars students	10	0.45454545	2.56777144
+old	students	10	0.45454545	2.56777144
+old	welcome	10	0.45454545	2.73962170
+old friends	pleasure	10	0.45454545	2.73962170
+old friends	readers	10	0.45454545	2.51647815
+old friends	readers alike	10	0.45454545	2.56777144
+old friends	scholars	10	0.45454545	2.67899708
+old friends	scholars students	10	0.45454545	2.56777144
+old friends	students	10	0.45454545	2.56777144
+old friends	welcome	10	0.45454545	2.73962170
+ones	surprisingly	10	0.45454545	4.06875765
+ones	surprisingly new	10	0.45454545	4.25107920
+ones	ways	10	0.45454545	3.60922532
+online	print	8	0.19047619	5.42428035
+orations	volume	5	0.22727273	7.93995866
+org	permission	9	0.21428571	3.37382634
+org	states	9	0.21428571	3.05425091
+org	states http	9	0.21428571	3.31975912
+org	states http lareviewofbooks	9	0.21428571	3.49160938
+org	united	9	0.21428571	2.93996176
+org	united states	9	0.21428571	3.07692762
+org	united states http	9	0.21428571	3.31975912
+org permission	states	9	0.21428571	3.11487553
+org permission	states http	9	0.21428571	3.38038374
+org permission	states http lareviewofbooks	9	0.21428571	3.55223400
+org permission	united	9	0.21428571	3.00058638
+org permission	united states	9	0.21428571	3.13755224
+org permission	united states http	9	0.21428571	3.38038374
+page	part	6	0.16450216	5.59548948
+page	report	6	0.14285714	5.48493534
+part	part despite	6	0.16450216	6.14502961
+part	part part	8	0.21212121	5.82967282
+part	part part despite	5	0.11904762	6.55049472
+part	part part part	8	0.21212121	6.55049472
+part despite	part part	6	0.16450216	6.59498244
+part part	part part despite	5	0.11904762	7.00044755
+part part	part part part	8	0.21212121	7.00044755
+participating	quarterly	7	0.16666667	2.87087478
+participating	quarterly journal	7	0.16666667	3.00585021
+participating	reader	7	0.16666667	3.44064294
+participating	reader card	7	0.16666667	3.44064294
+participating	reckless reader	7	0.16666667	3.44064294
+participating	reckless reader card	7	0.16666667	3.44064294
+participating	weekly	7	0.16666667	2.70149240
+participating	weekly newsletter	7	0.16666667	3.44961161
+participating bookstores	quarterly	7	0.16666667	2.91532654
+participating bookstores	quarterly journal	7	0.16666667	3.05030197
+participating bookstores	reader	7	0.16666667	3.48509470
+participating bookstores	reader card	7	0.16666667	3.48509470
+participating bookstores	reckless reader	7	0.16666667	3.48509470
+participating bookstores	reckless reader card	7	0.16666667	3.48509470
+participating bookstores	weekly	7	0.16666667	2.74594416
+participating bookstores	weekly newsletter	7	0.16666667	3.49406337
+password	please	9	0.40909091	4.70530670
+password	please enter	9	0.40909091	5.65079658
+past	stories	5	0.11904762	6.82372477
+payment	redirected	7	0.16666667	5.25438131
+payment	secure	7	0.16666667	6.35299360
+payment	system	7	0.16666667	6.35299360
+payment system	redirected	7	0.16666667	6.17067204
+payment system	secure	7	0.16666667	7.26928433
+perks	print	7	0.16666667	3.28030029
+perks	print membership	7	0.16666667	5.88298997
+perks	tote	7	0.16666667	3.20884132
+perks	tote all	7	0.16666667	4.63022700
+permission	states	9	0.21428571	2.99709249
+permission	states http	9	0.21428571	3.26260071
+permission	states http lareviewofbooks	9	0.21428571	3.43445097
+permission	united	9	0.21428571	2.88280335
+permission	united states	9	0.21428571	3.01976920
+permission	united states http	9	0.21428571	3.26260071
+philosopher	plant	7	0.16666667	9.34872587
+philosophical	salon	7	0.16666667	9.34872587
+please	take	7	0.16666667	3.92177546
+please	take advantage	7	0.16666667	3.92177546
+please	username	9	0.40909091	4.12656987
+please	valid	9	0.40909091	4.73270567
+please	valid username	9	0.40909091	5.02038774
+please create	take	7	0.16666667	4.66659465
+please create	take advantage	7	0.16666667	4.66659465
+please enter	username	9	0.40909091	5.07205975
+please enter	valid	9	0.40909091	5.67819556
+please enter	valid username	9	0.40909091	5.96587763
+pleasure	scholars	10	0.45454545	2.73962170
+pleasure	scholars students	10	0.45454545	2.62839606
+pleasure	things	10	0.45454545	3.17493977
+pleasure	welcome	10	0.45454545	2.80024632
+podcast	real	7	0.16666667	6.86381922
+podcast	real word	7	0.16666667	7.96243151
+podcast	review	7	0.16666667	4.57080358
+podcast	word	7	0.16666667	7.26928433
+polemical	produced	5	0.22727273	3.15246691
+polemical	produced speeches	5	0.22727273	3.04710640
+polemical	prose	5	0.22727273	3.20962533
+polemical	prose hymns	5	0.22727273	3.20962533
+polemical	speeches	5	0.22727273	2.95179622
+polemical	themes	5	0.22727273	3.04710640
+polemical	wide	5	0.22727273	3.33478847
+polemical	wide variety	5	0.22727273	3.40378134
+polemical	works	5	0.22727273	3.09839969
+polemical	works prose	5	0.22727273	3.20962533
+polemical	works prose hymns	5	0.22727273	3.20962533
+polemical works	produced	5	0.22727273	3.25782743
+polemical works	produced speeches	5	0.22727273	3.15246691
+polemical works	prose	5	0.22727273	3.31498584
+polemical works	prose hymns	5	0.22727273	3.31498584
+polemical works	speeches	5	0.22727273	3.05715673
+polemical works	themes	5	0.22727273	3.15246691
+polemical works	variety	5	0.22727273	3.66329254
+polemical works	wide	5	0.22727273	3.44014899
+polemical works	wide variety	5	0.22727273	3.50914186
+polemical works prose	produced	5	0.22727273	3.37561046
+polemical works prose	produced speeches	5	0.22727273	3.27024995
+polemical works prose	speeches	5	0.22727273	3.17493977
+polemical works prose	themes	5	0.22727273	3.27024995
+polemical works prose	variety	5	0.22727273	3.78107557
+polemical works prose	wide	5	0.22727273	3.55793202
+polemical works prose	wide variety	5	0.22727273	3.62692489
+policy	privacy	10	0.45454545	8.34542376
+presents	rise	5	0.22727273	4.00161834
+presents	roman	5	0.22727273	3.16870922
+presents	roman historian	5	0.22727273	4.69476552
+presents	rome	5	0.22727273	3.73925408
+presents	vivid	5	0.22727273	4.00161834
+presents	vivid narrative	5	0.22727273	4.00161834
+press	search	9	0.21428571	4.70391503
+press	university	10	0.45454545	5.94799242
+press enter	search	9	0.21428571	6.03572120
+print	quarterly	12	0.28571429	3.24952863
+print	quarterly journal	11	0.26190476	3.29749269
+print	reader	7	0.16666667	3.28030029
+print	reader card	7	0.16666667	3.28030029
+print	reckless	7	0.16666667	3.28030029
+print	reckless reader	7	0.16666667	3.28030029
+print	reckless reader card	7	0.16666667	3.28030029
+print	support	7	0.16666667	3.73611928
+print	tote	7	0.16666667	2.68559318
+print quarterly	tote	7	0.16666667	4.59513568
+print quarterly journal	tote	7	0.16666667	5.44243354
+produced	speeches	5	0.22727273	3.05715673
+produced	themes	5	0.22727273	3.15246691
+produced	themes polemical	5	0.22727273	3.20376021
+produced	themes polemical works	5	0.22727273	3.31498584
+produced	transmission	5	0.22727273	3.44014899
+produced speeches	themes	5	0.22727273	3.04710640
+produced speeches	themes polemical	5	0.22727273	3.09839969
+produced speeches	themes polemical works	5	0.22727273	3.20962533
+produced speeches	transmission	5	0.22727273	3.33478847
+produced speeches	works	5	0.22727273	3.09839969
+produced speeches	works prose	5	0.22727273	3.20962533
+produced speeches	works prose hymns	5	0.22727273	3.20962533
+professionals	provide	10	0.45454545	2.68246328
+professionals	provide everyone	10	0.45454545	2.81599468
+professionals	provide everyone else	10	0.45454545	2.68246328
+professionals	research	10	0.45454545	2.74700181
+professionals	transformative	10	0.45454545	2.41052957
+professionals	transformative experience	10	0.45454545	2.41052957
+professionals doing	provide	10	0.45454545	2.68246328
+professionals doing	provide everyone	10	0.45454545	2.81599468
+professionals doing	provide everyone else	10	0.45454545	2.68246328
+professionals doing	research	10	0.45454545	2.74700181
+professionals doing	transformative	10	0.45454545	2.41052957
+professionals doing	transformative experience	10	0.45454545	2.41052957
+professionals doing	wonderful	10	0.45454545	2.51061303
+professionals doing	wonderful buffet	10	0.45454545	2.56468025
+professionals doing research	provide	10	0.45454545	2.68246328
+professionals doing research	provide everyone	10	0.45454545	2.81599468
+professionals doing research	provide everyone else	10	0.45454545	2.68246328
+professionals doing research	transformative	10	0.45454545	2.41052957
+professionals doing research	transformative experience	10	0.45454545	2.41052957
+professionals doing research	wonderful	10	0.45454545	2.51061303
+professionals doing research	wonderful buffet	10	0.45454545	2.56468025
+prose	themes	5	0.22727273	3.20962533
+prose	themes polemical	5	0.22727273	3.26091862
+prose	themes polemical works	5	0.22727273	3.37214426
+prose	variety	5	0.22727273	3.72045095
+prose	wide	5	0.22727273	3.49730740
+prose	wide variety	5	0.22727273	3.56630027
+prose	works	5	0.22727273	3.26091862
+prose hymns	subjects	5	0.22727273	4.25944745
+prose hymns	themes	5	0.22727273	3.20962533
+prose hymns	themes polemical	5	0.22727273	3.26091862
+prose hymns	themes polemical works	5	0.22727273	3.37214426
+prose hymns	variety	5	0.22727273	3.72045095
+prose hymns	wide	5	0.22727273	3.49730740
+prose hymns	wide variety	5	0.22727273	3.56630027
+prose hymns	works	5	0.22727273	3.26091862
+provide	reading	10	0.45454545	2.86478484
+provide	research	10	0.45454545	2.86478484
+provide	transformative	10	0.45454545	2.52831260
+provide	transformative experience	10	0.45454545	2.52831260
+provide	wonderful	10	0.45454545	2.62839606
+provide	wonderful buffet	10	0.45454545	2.68246328
+provide everyone	reading	10	0.45454545	2.99831623
+provide everyone	research	10	0.45454545	2.99831623
+provide everyone	transformative	10	0.45454545	2.66184400
+provide everyone	transformative experience	10	0.45454545	2.66184400
+provide everyone	wonderful	10	0.45454545	2.76192746
+provide everyone	wonderful buffet	10	0.45454545	2.81599468
+provide everyone else	reading	10	0.45454545	2.86478484
+provide everyone else	research	10	0.45454545	2.86478484
+provide everyone else	transformative	10	0.45454545	2.52831260
+provide everyone else	transformative experience	10	0.45454545	2.52831260
+provide everyone else	wonderful	10	0.45454545	2.62839606
+provide everyone else	wonderful buffet	10	0.45454545	2.68246328
+publishing	publishing workshop	5	0.11904762	5.18984279
+publishing	series	5	0.11904762	4.20189607
+publishing	wing	7	0.16666667	7.13575294
+publishing	workshop	8	0.19047619	5.71868692
+publishing workshop	series	5	0.11904762	4.80543109
+quarterly	reader	7	0.16666667	3.23378027
+quarterly	reader card	7	0.16666667	3.23378027
+quarterly	receive	8	0.19047619	3.91142326
+quarterly	reckless	7	0.16666667	3.23378027
+quarterly	reckless reader	7	0.16666667	3.23378027
+quarterly	reckless reader card	7	0.16666667	3.23378027
+quarterly	tote	7	0.16666667	2.63907316
+quarterly journal	reader	7	0.16666667	3.36875571
+quarterly journal	reader card	7	0.16666667	3.36875571
+quarterly journal	receive	8	0.19047619	4.04639870
+quarterly journal	reckless	7	0.16666667	3.36875571
+quarterly journal	reckless reader	7	0.16666667	3.36875571
+quarterly journal	reckless reader card	7	0.16666667	3.36875571
+quarterly journal	tote	7	0.16666667	2.77404860
+quarterly journal	weekly	7	0.16666667	2.62960517
+quarterly journal	weekly newsletter	7	0.16666667	3.37772438
+question	question listen	5	0.14069264	7.82440847
+reach	roman	10	0.45454545	2.92754716
+reach	roman world	10	0.45454545	3.40378134
+reach	roman world within	10	0.45454545	3.50914186
+reach	things	10	0.45454545	3.30847116
+reach	within	10	0.45454545	3.30847116
+reach	world	10	0.45454545	2.18477919
+reach	world within	10	0.45454545	3.40378134
+reader	reckless	7	0.16666667	3.80354843
+reader	tote	7	0.16666667	3.20884132
+reader	tote print	7	0.16666667	3.86808695
+reader card	reckless	7	0.16666667	3.80354843
+reader card	tote	7	0.16666667	3.20884132
+reader card	tote print	7	0.16666667	3.86808695
+readers	scholars	10	0.45454545	2.51647815
+readers	scholars students	10	0.45454545	2.40525251
+readers	students	10	0.45454545	2.40525251
+readers alike	scholars	10	0.45454545	2.56777144
+readers alike	scholars students	10	0.45454545	2.45654581
+readers alike	students	10	0.45454545	2.45654581
+readily	world	10	0.45454545	2.18477919
+readily accessible	world	10	0.45454545	2.25888716
+readily accessible collection	world	10	0.45454545	2.33892987
+reading	standard	10	0.45454545	3.69146341
+reading	weekly	10	0.45454545	3.12893642
+reading	weekly standard	10	0.45454545	4.02793565
+reading	wonderful	10	0.45454545	2.69293458
+reading	wonderful buffet	10	0.45454545	2.74700181
+real	word	7	0.16666667	7.55696640
+real	word podcast	7	0.16666667	8.25011358
+reckless	tote	7	0.16666667	3.20884132
+reckless	tote print	7	0.16666667	3.86808695
+reckless reader	tote	7	0.16666667	3.20884132
+reckless reader	tote print	7	0.16666667	3.86808695
+reckless reader card	tote	7	0.16666667	3.20884132
+reckless reader card	tote print	7	0.16666667	3.86808695
+redeem	token	10	0.45454545	6.55366430
+redirected	secure	7	0.16666667	5.47752486
+redirected	secure payment	7	0.16666667	6.17067204
+redirected	secure payment system	7	0.16666667	6.86381922
+redirected	system	7	0.16666667	5.47752486
+remains	world	10	0.45454545	2.52125143
+report	states	5	0.11904762	3.47643250
+report	thumbnail	5	0.14069264	6.17555407
+report	united	5	0.11904762	3.36214335
+report	united states	5	0.11904762	3.49910921
+research	transformative	10	0.45454545	2.59285113
+research	transformative experience	10	0.45454545	2.59285113
+research	wonderful	10	0.45454545	2.69293458
+research	wonderful buffet	10	0.45454545	2.74700181
+review	ste	9	0.21428571	2.77904411
+review	submitting	9	0.21428571	3.65451285
+review	sunset	9	0.21428571	3.01265896
+review	sunset blvd	9	0.21428571	2.96136567
+review	sunset blvd ste	9	0.21428571	2.86605549
+rise	roman historian	5	0.22727273	4.45360347
+rise	roman historian presents	5	0.22727273	4.60775415
+rise	rome	5	0.22727273	3.49809202
+rise	traditional	5	0.22727273	4.45360347
+rise	traditional foundation	5	0.22727273	4.60775415
+rise	vivid	5	0.22727273	3.76045629
+rise	vivid narrative	5	0.22727273	3.76045629
+roman	rome	6	0.27272727	2.84750446
+roman	treasures	10	0.45454545	2.85855429
+roman	vivid	5	0.22727273	2.92754716
+roman	vivid narrative	5	0.22727273	2.92754716
+roman	within	10	0.45454545	3.16870922
+roman	world	10	0.45454545	2.04501725
+roman	world within	10	0.45454545	3.26401940
+roman	written	10	0.45454545	2.79074731
+roman	written treasures	10	0.45454545	2.79401577
+roman historian	rome	5	0.22727273	4.19123920
+roman historian	vivid	5	0.22727273	4.45360347
+roman historian	vivid narrative	5	0.22727273	4.45360347
+roman historian presents	rome	5	0.22727273	4.34538988
+roman historian presents	vivid	5	0.22727273	4.60775415
+roman historian presents	vivid narrative	5	0.22727273	4.60775415
+roman world	treasures	10	0.45454545	3.33478847
+roman world	within	10	0.45454545	3.64494340
+roman world	written	10	0.45454545	3.26698149
+roman world	written treasures	10	0.45454545	3.27024995
+roman world within	treasures	10	0.45454545	3.44014899
+roman world within	written	10	0.45454545	3.37234200
+roman world within	written treasures	10	0.45454545	3.37561046
+rome	traditional	5	0.22727273	4.19123920
+rome	traditional foundation	5	0.22727273	4.34538988
+rome	vivid	5	0.22727273	3.49809202
+rome	vivid narrative	5	0.22727273	3.49809202
+rome	volume	5	0.22727273	5.03853706
+scholars	students	10	0.45454545	2.56777144
+scholars	welcome	10	0.45454545	2.73962170
+scholars students	welcome	10	0.45454545	2.62839606
+second	sophistic	7	0.31818182	4.24727692
+second	third	6	0.27272727	6.42850115
+second	transmission	5	0.22727273	3.72045095
+second	versatile	5	0.22727273	3.94359450
+second	versatile authors	5	0.22727273	3.94359450
+second sophistic	transmission	5	0.22727273	3.93262547
+second sophistic	versatile	5	0.22727273	4.15576902
+second sophistic	versatile authors	5	0.22727273	4.15576902
+secure	system	7	0.16666667	6.57613715
+secure payment	system	7	0.16666667	7.26928433
+series	support	8	0.19047619	4.56810290
+series	workshop	5	0.11904762	4.86427159
+signing	thank	9	0.21428571	9.09741145
+site	web	6	0.16450216	9.36179795
+sophistic	transmission	5	0.22727273	3.81282427
+sophistic	versatile	5	0.22727273	4.03596782
+sophistic	versatile authors	5	0.22727273	4.03596782
+speeches	themes	5	0.22727273	2.95179622
+speeches	themes polemical	5	0.22727273	3.00308951
+speeches	themes polemical works	5	0.22727273	3.11431515
+speeches	transmission	5	0.22727273	3.23947829
+speeches	works	5	0.22727273	3.00308951
+speeches	works prose	5	0.22727273	3.11431515
+speeches	works prose hymns	5	0.22727273	3.11431515
+standard	weekly	10	0.45454545	3.89107647
+standard	wonderful	10	0.45454545	3.45507464
+standard	wonderful buffet	10	0.45454545	3.50914186
+start	typing	9	0.21428571	9.09741145
+states	ste	9	0.21428571	2.70941042
+states	sunset blvd	9	0.21428571	2.89173198
+states	sunset blvd ste	9	0.21428571	2.79642180
+states	united	14	0.33333333	3.00506066
+states http	ste	9	0.21428571	2.97491864
+states http	sunset blvd	9	0.21428571	3.15724019
+states http	sunset blvd ste	9	0.21428571	3.06193001
+states http	united	9	0.21428571	2.82873613
+states http lareviewofbooks	ste	9	0.21428571	3.14676889
+states http lareviewofbooks	sunset blvd	9	0.21428571	3.32909045
+states http lareviewofbooks	sunset blvd ste	9	0.21428571	3.23378027
+states http lareviewofbooks	united	9	0.21428571	3.00058638
+ste	sunset	9	0.21428571	2.97491864
+ste	sunset blvd	9	0.21428571	2.92362534
+ste	united	9	0.21428571	2.59512127
+ste	united states	9	0.21428571	2.73208713
+ste	united states http	9	0.21428571	2.97491864
+step	taken	7	0.16666667	6.45835412
+step	website	7	0.16666667	5.94752849
+street	translations	10	0.45454545	1.92217680
+street	wall	10	0.45454545	3.06730911
+street	yet	10	0.45454545	2.81599468
+street	yet another	10	0.45454545	2.99831623
+street	yet another frontier	10	0.45454545	3.22145979
+street journal	translations	10	0.45454545	1.99628477
+street journal	wall	10	0.45454545	3.14141708
+street journal	yet	10	0.45454545	2.89010265
+street journal	yet another	10	0.45454545	3.07242421
+street journal	yet another frontier	10	0.45454545	3.29556776
+students	welcome	10	0.45454545	2.62839606
+subjects	variety	5	0.22727273	4.60775415
+subjects	wide	5	0.22727273	4.38461059
+subjects	wide variety	5	0.22727273	4.45360347
+subjects	works prose hymns	5	0.22727273	4.25944745
+subscribe	weekly	9	0.21428571	3.62638391
+subscribe	weekly newsletter	9	0.21428571	4.37450312
+sunset	united	9	0.21428571	2.82873613
+sunset	united states	9	0.21428571	2.96570198
+sunset	united states http	9	0.21428571	3.20853349
+sunset blvd	united	9	0.21428571	2.77744283
+sunset blvd	united states	9	0.21428571	2.91440869
+sunset blvd	united states http	9	0.21428571	3.15724019
+sunset blvd ste	united	9	0.21428571	2.68213265
+sunset blvd ste	united states	9	0.21428571	2.81909851
+sunset blvd ste	united states http	9	0.21428571	3.06193001
+surprisingly	texts alongside english	10	0.45454545	3.46262184
+surprisingly	translations	10	0.45454545	2.07632748
+surprisingly	ways	10	0.45454545	2.91607814
+surprisingly new	texts alongside english	10	0.45454545	3.64494340
+surprisingly new	translations	10	0.45454545	2.25864904
+surprisingly new	ways	10	0.45454545	3.09839969
+surprisingly new ones	texts alongside english	10	0.45454545	3.75030391
+surprisingly new ones	translations	10	0.45454545	2.36400955
+surprisingly new ones	ways	10	0.45454545	3.20376021
+taken	website	7	0.16666667	5.25438131
+tale	tell	7	0.16666667	7.55696640
+tale	true	7	0.16666667	7.96243151
+tell	true	7	0.16666667	7.55696640
+tell	true tale	7	0.16666667	8.25011358
+texts	translations	10	0.45454545	1.99628477
+texts	ways	10	0.45454545	2.83603543
+texts alongside	translations	10	0.45454545	2.25864904
+texts alongside	ways	10	0.45454545	3.09839969
+texts alongside english	translations	10	0.45454545	2.16333886
+texts alongside english	ways	10	0.45454545	3.00308951
+themes	works	5	0.22727273	3.09839969
+themes	works prose	5	0.22727273	3.20962533
+themes	works prose hymns	5	0.22727273	3.20962533
+themes polemical	wide	5	0.22727273	3.38608176
+themes polemical	wide variety	5	0.22727273	3.45507464
+themes polemical	works	5	0.22727273	3.14969299
+themes polemical	works prose	5	0.22727273	3.26091862
+themes polemical	works prose hymns	5	0.22727273	3.26091862
+themes polemical works	variety	5	0.22727273	3.72045095
+themes polemical works	wide	5	0.22727273	3.49730740
+themes polemical works	wide variety	5	0.22727273	3.56630027
+traditional	vivid	5	0.22727273	4.45360347
+traditional	vivid narrative	5	0.22727273	4.45360347
+traditional foundation	vivid	5	0.22727273	4.60775415
+traditional foundation	vivid narrative	5	0.22727273	4.60775415
+translated	trapp	5	0.22727273	6.09865345
+translated	yardley	6	0.27272727	6.50411856
+translations	wall	10	0.45454545	1.92217680
+translations	wall street	10	0.45454545	2.07632748
+translations	wall street journal	10	0.45454545	2.16333886
+translations	ways	10	0.45454545	1.61679515
+translations	yet	10	0.45454545	1.67086237
+translations	yet another	10	0.45454545	1.85318393
+translations	yet another frontier	10	0.45454545	2.07632748
+treasures	within	10	0.45454545	3.23947829
+treasures	world	10	0.45454545	2.11578632
+treasures	world within	10	0.45454545	3.33478847
+treasures	written	10	0.45454545	2.86151638
+username	valid	9	0.40909091	5.07205975
+variety	wide	5	0.22727273	3.84561409
+variety	works	5	0.22727273	3.60922532
+variety	works prose	5	0.22727273	3.72045095
+variety	works prose hymns	5	0.22727273	3.72045095
+wall	yet	10	0.45454545	2.81599468
+wall	yet another	10	0.45454545	2.99831623
+wall	yet another frontier	10	0.45454545	3.22145979
+wall street	yet	10	0.45454545	2.97014536
+wall street	yet another	10	0.45454545	3.15246691
+wall street	yet another frontier	10	0.45454545	3.37561046
+wall street journal	yet	10	0.45454545	3.05715673
+wall street journal	yet another	10	0.45454545	3.23947829
+wall street journal	yet another frontier	10	0.45454545	3.46262184
+weekly	wonderful	10	0.45454545	2.89254764
+weekly	wonderful buffet	10	0.45454545	2.94661486
+weekly standard	wonderful	10	0.45454545	3.79154687
+weekly standard	wonderful buffet	10	0.45454545	3.84561409
+wide	works	5	0.22727273	3.38608176
+wide	works prose	5	0.22727273	3.49730740
+wide	works prose hymns	5	0.22727273	3.49730740
+wide variety	works	5	0.22727273	3.45507464
+wide variety	works prose	5	0.22727273	3.56630027
+wide variety	works prose hymns	5	0.22727273	3.56630027
+winged	words	10	0.45454545	5.57283504
+within	world	10	0.45454545	2.42594125
+within	written treasures	10	0.45454545	3.17493977
+world	written	11	0.47835498	2.09903450
+world	written treasures	10	0.45454545	2.05124780
+world within	written	10	0.45454545	3.26698149
+world within	written treasures	10	0.45454545	3.27024995

@@ -1,0 +1,1535 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+aaronson	blog	9	0.18750000	3.50884218
+aaronson	scott	9	0.18750000	6.49554690
+about	get	6	0.12500000	5.13592511
+about	more	5	0.11274510	4.54807502
+about	news	5	0.13848039	3.41216865
+about	really	6	0.14215686	5.54568147
+about	talk	6	0.13357843	6.63563569
+academic	books	9	0.18750000	2.26619313
+academic	books category	9	0.18750000	2.72947780
+academic	books category theory	9	0.18750000	2.76584545
+academic	category	9	0.18750000	2.14965931
+academic	category theory	9	0.18750000	2.31217824
+academic	category theory geek	5	0.10416667	2.25501983
+academic	del	5	0.10416667	1.09499891
+academic	geek	9	0.18750000	2.04529929
+academic	geek stuff	9	0.18750000	2.01863105
+academic	life	10	0.20833333	2.84380699
+academic	life books	9	0.18750000	2.86300920
+academic	life books category	9	0.18750000	2.90468189
+academic	stuff	5	0.10416667	1.35318603
+academic	theory	9	0.18750000	2.04054116
+academic	theory geek	5	0.10416667	2.11525788
+academic	theory geek stuff	5	0.10416667	2.03187627
+academic life	books	9	0.18750000	2.47938635
+academic life	books category	9	0.18750000	2.94267103
+academic life	books category theory	9	0.18750000	2.97903867
+academic life	category	9	0.18750000	2.36285253
+academic life	category theory	9	0.18750000	2.52537146
+academic life	category theory geek	5	0.10416667	2.46821305
+academic life	del	5	0.10416667	1.30819213
+academic life	geek	9	0.18750000	2.25849251
+academic life	geek stuff	9	0.18750000	2.23182427
+academic life	stuff	9	0.18750000	2.15416592
+academic life	theory	9	0.18750000	2.25373438
+academic life	theory geek	5	0.10416667	2.32845110
+academic life	theory geek stuff	5	0.10416667	2.24506949
+academic life books	category	9	0.18750000	2.48933668
+academic life books	category theory	9	0.18750000	2.65185561
+academic life books	category theory geek	5	0.10416667	2.59469719
+academic life books	del	5	0.10416667	1.43467628
+academic life books	geek	9	0.18750000	2.38497666
+academic life books	geek stuff	9	0.18750000	2.35830841
+academic life books	stuff	9	0.18750000	2.28065007
+academic life books	theorems	5	0.10416667	1.75211632
+academic life books	theorems ifl	5	0.10416667	1.86714859
+academic life books	theorems ifl italian	5	0.10416667	1.84800925
+academic life books	theory	9	0.18750000	2.38021852
+academic life books	theory geek	5	0.10416667	2.45493525
+academic life books	theory geek stuff	5	0.10416667	2.37155364
+academy	ancient	9	0.18750000	6.09008179
+academy	ancient music	9	0.18750000	6.78322897
+academy	music	9	0.18750000	3.33500665
+address	email	12	0.30147059	2.66451716
+address	fields	6	0.12500000	3.95967380
+address	marked	6	0.12500000	3.82614241
+address	published	6	0.12500000	3.95967380
+address	published required	6	0.12500000	4.29614604
+address	published required fields	6	0.12500000	4.51928959
+address	required	6	0.12500000	4.11382448
+address	required fields	6	0.12500000	4.29614604
+address	send	6	0.17647059	4.75290444
+addresses	check	6	0.17647059	3.62035882
+addresses	email	6	0.17647059	2.55644293
+addresses	post	6	0.17647059	4.54126850
+addresses	sent	6	0.17647059	4.72359006
+addresses	sent check	6	0.17647059	4.94673361
+advice	little	9	0.18750000	2.64095532
+advice	logical	10	0.20833333	3.83315289
+advice	logical snippets	10	0.20833333	4.18769791
+advice	logical snippets plus	9	0.18750000	4.34896605
+advice	plus	10	0.20833333	3.86345824
+advice	snippets	10	0.20833333	3.99479424
+advice	snippets plus	9	0.18750000	4.12582250
+advice	students	10	0.20833333	3.57193739
+again	check	6	0.17647059	2.69687182
+again	check failed	6	0.17647059	3.46363082
+again	check failed please	6	0.17647059	4.02324661
+again	email	6	0.17647059	1.63295594
+again	email check	6	0.17647059	3.21231639
+again	email check failed	6	0.17647059	3.61778150
+again	failed	6	0.17647059	3.12164659
+again	failed please	6	0.17647059	3.61778150
+again	failed please try	6	0.17647059	4.02324661
+again	please	6	0.17647059	3.21231639
+again	please try	6	0.17647059	3.46363082
+again	try	6	0.17647059	3.10695588
+again	work	5	0.10416667	5.40954097
+ago	https	6	0.12500000	8.28730637
+alina	ibragimova	9	0.18750000	7.88184126
+ancient	music	9	0.18750000	3.74047176
+angela	hewitt	9	0.18750000	7.88184126
+any	get	5	0.12132353	6.78759579
+asaf	blog	9	0.18750000	3.50884218
+asaf	karagila	9	0.18750000	6.49554690
+asaf karagila	blog	9	0.18750000	4.20198936
+back	more	5	0.10416667	6.30292994
+background	listen	5	0.12990196	4.65671053
+bad	ben	9	0.18750000	4.54963675
+bad	ben goldacre	9	0.18750000	4.83731882
+bad	goldacre	9	0.18750000	4.54963675
+bad	good	9	0.18750000	4.20479626
+bad	good math	9	0.18750000	4.83731882
+bad	math	9	0.18750000	2.59420161
+bad	science	9	0.18750000	4.32649320
+bad math	good	9	0.18750000	5.05209412
+bad math	good math	9	0.18750000	5.68461668
+bad math	math	9	0.18750000	3.44149947
+bad science	ben	9	0.18750000	5.39693461
+bad science	ben goldacre	9	0.18750000	5.68461668
+bad science	goldacre	9	0.18750000	5.39693461
+bar	listen	5	0.13848039	3.92026654
+bar	part	6	0.15073529	5.64322875
+bartosz	blog	9	0.18750000	3.50884218
+bartosz	milewski	9	0.18750000	6.49554690
+bartosz milewski	blog	9	0.18750000	4.20198936
+ben	goldacre	9	0.18750000	5.10925254
+ben	science	9	0.18750000	4.88610899
+ben goldacre	science	9	0.18750000	5.17379106
+bit	get	5	0.12990196	6.06196315
+bit	little	5	0.13848039	4.12585225
+blog	cannot	6	0.17647059	2.41022989
+blog	cannot share	6	0.17647059	2.81569500
+blog	cannot share posts	6	0.17647059	3.10337707
+blog	david	9	0.18750000	2.81569500
+blog	david hamkin	9	0.18750000	3.50884218
+blog	duchen	9	0.18750000	2.81569500
+blog	email	6	0.17647059	0.42540432
+blog	gowers	9	0.18750000	3.50884218
+blog	hamkin	9	0.18750000	2.81569500
+blog	hott	9	0.18750000	4.20198936
+blog	jessica	9	0.18750000	2.81569500
+blog	jessica duchen	9	0.18750000	3.10337707
+blog	joel	9	0.18750000	2.81569500
+blog	joel david	9	0.18750000	3.50884218
+blog	joel david hamkin	9	0.18750000	4.20198936
+blog	karagila	9	0.18750000	3.50884218
+blog	milewski	9	0.18750000	3.50884218
+blog	music	10	0.20833333	0.85912755
+blog	posts	6	0.17647059	1.99784434
+blog	qiaochu	9	0.18750000	3.50884218
+blog	qiaochu yuan	9	0.18750000	4.20198936
+blog	richard	9	0.18750000	3.31622522
+blog	richard zach	9	0.18750000	4.20198936
+blog	scott	9	0.18750000	3.50884218
+blog	scott aaronson	9	0.18750000	4.20198936
+blog	share	6	0.17647059	1.36877601
+blog	share posts	6	0.17647059	2.59255145
+blog	sorry	6	0.17647059	1.89940427
+blog	tao	9	0.18750000	3.50884218
+blog	terence	9	0.18750000	3.50884218
+blog	terence tao	9	0.18750000	4.20198936
+blog	tim	9	0.18750000	3.50884218
+blog	tim gowers	9	0.18750000	4.20198936
+blog	yuan	9	0.18750000	3.50884218
+blog	zach	9	0.18750000	3.31622522
+blog cannot	email	6	0.17647059	2.55644293
+blog cannot	posts	6	0.17647059	4.12888295
+blog cannot	share	6	0.17647059	3.49981462
+blog cannot	share posts	6	0.17647059	4.72359006
+blog cannot	sorry	6	0.17647059	4.03044288
+blog cannot share	email	6	0.17647059	3.06726856
+blog cannot share	posts	6	0.17647059	4.63970857
+blog cannot share	sorry	6	0.17647059	4.54126850
+blogs	logic	9	0.18750000	1.79150781
+blogs	logic maths	9	0.18750000	6.09008179
+blogs	maths	9	0.18750000	2.85796074
+blogs	other	9	0.18750000	3.41796360
+blogs	some	9	0.18750000	4.47024066
+blogs	some other	9	0.18750000	6.09008179
+book	del	6	0.12500000	1.48066139
+book	guide	9	0.18750000	2.87219411
+book	logic	10	0.20833333	1.26087956
+book	notes	10	0.20833333	2.33588287
+book	other	9	0.18750000	2.78197483
+book	study	9	0.18750000	2.87219411
+book	study guide	9	0.18750000	2.95996972
+book	teach	8	0.16666667	2.99023978
+book	teach yourself	8	0.16666667	3.10271777
+book	teach yourself logic	8	0.16666667	3.21604645
+book	yourself	8	0.16666667	3.00093507
+book	yourself logic	8	0.16666667	3.10271777
+book notes	guide	9	0.18750000	3.03125880
+book notes	logic	10	0.20833333	1.41994425
+book notes	other	10	0.20833333	3.04640004
+book notes	study	9	0.18750000	3.03125880
+book notes	study guide	9	0.18750000	3.11903441
+book notes	teach	8	0.16666667	3.14930448
+book notes	teach yourself	8	0.16666667	3.26178246
+book notes	teach yourself logic	8	0.16666667	3.37511115
+book notes	yourself	8	0.16666667	3.15999977
+book notes	yourself logic	8	0.16666667	3.26178246
+bookmark	permalink	5	0.10416667	8.46962792
+books	category	9	0.18750000	1.79618950
+books	category theory	9	0.18750000	1.95870843
+books	category theory geek	5	0.10416667	1.90155001
+books	category theory lecture	7	0.14583333	3.51098792
+books	del	5	0.10416667	0.74152910
+books	geek	9	0.18750000	1.69182948
+books	geek stuff	9	0.18750000	1.66516123
+books	lecture	8	0.16666667	2.97260436
+books	lecture notes	8	0.16666667	3.19253419
+books	life	9	0.18750000	2.38497666
+books	logic	5	0.10416667	0.01092164
+books	notes	8	0.16666667	1.55592858
+books	online	7	0.14583333	2.56652632
+books	posted	5	0.10416667	2.76905058
+books	stuff	9	0.18750000	1.58750289
+books	theorems	5	0.10416667	1.05896914
+books	theorems ifl	5	0.10416667	1.17400141
+books	theorems ifl italian	5	0.10416667	1.15486206
+books	theory	9	0.18750000	1.68707134
+books	theory geek	5	0.10416667	1.76178807
+books	theory geek stuff	5	0.10416667	1.67840646
+books	theory lecture	7	0.14583333	3.28784437
+books	theory lecture notes	7	0.14583333	3.51098792
+books category	del	9	0.18750000	1.79260044
+books category	geek	9	0.18750000	2.15511416
+books category	geek stuff	9	0.18750000	2.12844591
+books category	ifl	5	0.10416667	1.66669997
+books category	ifl italian	5	0.10416667	1.64699490
+books category	ifl italian matters	5	0.10416667	1.63246680
+books category	life	9	0.18750000	2.84826134
+books category	stuff	9	0.18750000	2.05078757
+books category	theorems	5	0.10416667	1.52225382
+books category	theorems ifl	5	0.10416667	1.63728608
+books category	theorems ifl italian	5	0.10416667	1.61814674
+books category	theory	9	0.18750000	2.15035602
+books category	theory geek	5	0.10416667	2.22507275
+books category	theory geek stuff	5	0.10416667	2.14169114
+books category theory	del	9	0.18750000	1.82896808
+books category theory	geek	9	0.18750000	2.19148180
+books category theory	geek stuff	9	0.18750000	2.16481356
+books category theory	ifl	5	0.10416667	1.70306761
+books category theory	ifl italian	5	0.10416667	1.68336254
+books category theory	ifl italian matters	5	0.10416667	1.66883444
+books category theory	italian	5	0.10416667	1.66883444
+books category theory	italian matters	5	0.10416667	1.65451439
+books category theory	italian matters logic	5	0.10416667	2.17805878
+books category theory	life	9	0.18750000	2.88462899
+books category theory	stuff	9	0.18750000	2.08715521
+books category theory	theorems	5	0.10416667	1.55862147
+books category theory	theorems ifl	5	0.10416667	1.67365373
+books category theory	theorems ifl italian	5	0.10416667	1.65451439
+boole	rings	9	0.18750000	7.88184126
+browser	comment	5	0.10416667	4.16826919
+browser	email	5	0.10416667	1.96865627
+browser	name	5	0.10416667	4.88610899
+browser	name email	5	0.10416667	4.66296543
+browser	next	5	0.10416667	4.44785405
+browser	next time	5	0.10416667	4.66296543
+browser	save	5	0.10416667	4.66296543
+browser	time	5	0.10416667	4.83731882
+browser	website	5	0.10416667	4.19296180
+caf	category	9	0.18750000	4.78074847
+calgary	forall	5	0.14705882	6.09663919
+calgary	logic	7	0.20588235	1.89159127
+calgary	logic project	5	0.14705882	4.93348838
+calgary	open	6	0.17647059	4.08823875
+calgary	open logic	5	0.14705882	4.44798056
+calgary	open logic project	5	0.14705882	6.09663919
+calgary	project	5	0.14705882	4.05002219
+cancel	comment	5	0.10416667	4.53715659
+cancel	leave	11	0.27205882	4.94394096
+cancel	reply	11	0.27205882	5.25499639
+cancel reply	comment	5	0.10416667	4.71232046
+cancel reply	leave	11	0.27205882	5.11910483
+cancel reply	reply	6	0.16789216	4.94746380
+cannot	email	6	0.17647059	2.37412138
+cannot	posts	6	0.17647059	3.94656139
+cannot	share	6	0.17647059	3.31749307
+cannot	share posts	6	0.17647059	4.54126850
+cannot	sorry	6	0.17647059	3.84812132
+cannot share	email	6	0.17647059	2.77958649
+cannot share	posts	6	0.17647059	4.35202650
+cannot share	sorry	6	0.17647059	4.25358643
+cannot share posts	email	6	0.17647059	3.06726856
+cannot share posts	sorry	6	0.17647059	4.54126850
+category	del	9	0.18750000	1.21278194
+category	geek	9	0.18750000	1.57529567
+category	geek stuff	9	0.18750000	1.54862742
+category	ifl	5	0.10416667	1.08688147
+category	ifl italian	5	0.10416667	1.06717640
+category	ifl italian matters	5	0.10416667	1.05264830
+category	lecture	7	0.14583333	2.72253915
+category	lecture notes	7	0.14583333	2.94246898
+category	life	9	0.18750000	2.26844285
+category	life books	9	0.18750000	2.39300557
+category	notes	7	0.14583333	1.30586337
+category	online	7	0.14583333	2.44999250
+category	online books	7	0.14583333	2.58352389
+category	stuff	10	0.20833333	1.57632959
+category	theorems	5	0.10416667	0.94243533
+category	theorems ifl	5	0.10416667	1.05746759
+category	theorems ifl italian	5	0.10416667	1.03832825
+category	theory	11	0.22916667	1.77120822
+category	theory geek	5	0.10416667	1.64525425
+category	theory geek stuff	5	0.10416667	1.56187264
+category	theory lecture	7	0.14583333	3.17131056
+category	theory lecture notes	7	0.14583333	3.39445411
+category theory	del	9	0.18750000	1.37530087
+category theory	geek	9	0.18750000	1.73781459
+category theory	geek stuff	9	0.18750000	1.71114635
+category theory	ifl	5	0.10416667	1.24940040
+category theory	ifl italian	5	0.10416667	1.22969533
+category theory	ifl italian matters	5	0.10416667	1.21516723
+category theory	italian	5	0.10416667	1.21516723
+category theory	italian matters	5	0.10416667	1.20084718
+category theory	italian matters logic	5	0.10416667	1.72439157
+category theory	lecture	7	0.14583333	2.88505808
+category theory	lecture notes	7	0.14583333	3.10498791
+category theory	life	9	0.18750000	2.43096178
+category theory	life books	9	0.18750000	2.55552450
+category theory	notes	7	0.14583333	1.46838230
+category theory	online	7	0.14583333	2.61251143
+category theory	online books	7	0.14583333	2.74604282
+category theory	stuff	9	0.18750000	1.63348800
+category theory	theorems	5	0.10416667	1.10495426
+category theory	theorems ifl	5	0.10416667	1.21998652
+category theory	theorems ifl italian	5	0.10416667	1.20084718
+category theory geek	del	5	0.10416667	1.31814246
+category theory geek	ifl	5	0.10416667	1.78002865
+category theory geek	ifl italian	5	0.10416667	1.76032358
+category theory geek	ifl italian matters	5	0.10416667	1.74579548
+category theory geek	italian	5	0.10416667	1.74579548
+category theory geek	italian matters	5	0.10416667	1.73147543
+category theory geek	italian matters logic	5	0.10416667	2.25501983
+category theory geek	life	5	0.10416667	2.37380336
+category theory geek	life books	5	0.10416667	2.49836608
+category theory geek	matters	5	0.10416667	1.51881316
+category theory geek	matters logic	5	0.10416667	2.25501983
+category theory geek	matters logic math	5	0.10416667	2.33840143
+category theory geek	stuff	5	0.10416667	1.57632959
+category theory geek	theorems	5	0.10416667	1.63558251
+category theory geek	theorems ifl	5	0.10416667	1.75061477
+category theory geek	theorems ifl italian	5	0.10416667	1.73147543
+category theory lecture	notes	7	0.14583333	3.27197623
+category theory lecture	online	7	0.14583333	4.41610536
+category theory lecture	online books	7	0.14583333	4.54963675
+chapter	into	5	0.12990196	8.24884009
+check	email	6	0.17647059	1.45321170
+check	email addresses	6	0.17647059	3.84350237
+check	failed	7	0.20588235	3.09605304
+check	failed please	6	0.17647059	3.43803726
+check	failed please try	6	0.17647059	3.84350237
+check	out	6	0.15931373	4.59199965
+check	please	6	0.17647059	3.03257216
+check	please try	6	0.17647059	3.28388658
+check	please try again	6	0.17647059	3.43803726
+check	post	6	0.17647059	3.43803726
+check	sent	6	0.17647059	3.62035882
+check	try	6	0.17647059	2.92721164
+check	try again	6	0.17647059	3.03257216
+check failed	email	6	0.17647059	2.21997070
+check failed	please	6	0.17647059	3.79933115
+check failed	please try	6	0.17647059	4.05064558
+check failed	please try again	6	0.17647059	4.20479626
+check failed	try	6	0.17647059	3.69397064
+check failed	try again	6	0.17647059	3.79933115
+check failed please	email	6	0.17647059	2.77958649
+check failed please	try	6	0.17647059	4.25358643
+check failed please	try again	6	0.17647059	4.35894694
+chiaroscuro	quartet	9	0.18750000	6.49554690
+click	email	6	0.17647059	1.39329212
+click	facebook	6	0.17647059	3.37811769
+click	facebook opens	6	0.17647059	3.56043925
+click	friend	6	0.17647059	3.37811769
+click	friend opens	6	0.17647059	3.56043925
+click	new	6	0.17647059	2.40644481
+click	new window	6	0.17647059	2.53081983
+click	opens	6	0.17647059	2.77198189
+click	print	6	0.17647059	3.52764942
+click	print opens	6	0.17647059	3.78358280
+click	reddit	6	0.17647059	3.37811769
+click	reddit opens	6	0.17647059	3.56043925
+click	share	6	0.17647059	2.33666381
+click	twitter	6	0.17647059	3.37811769
+click	twitter opens	6	0.17647059	3.56043925
+click	window	6	0.17647059	2.46182696
+cocoon	philosophers	7	0.14583333	8.13315569
+comment	leave	6	0.12500000	3.89043942
+comment	next	5	0.10416667	4.54094448
+comment	next time	5	0.10416667	4.75605586
+comment	reply	5	0.10416667	4.01917328
+comment	time	5	0.10416667	4.93040924
+comment cancel	leave	5	0.10416667	5.11910483
+comment cancel	reply	5	0.10416667	5.43016026
+comment cancel reply	leave	5	0.10416667	5.81225201
+comments	recent	9	0.18750000	7.88184126
+content	logic	5	0.10416667	1.14040887
+content	logic matters	5	0.10416667	5.33362233
+content	logic matters skip	5	0.10416667	6.02676951
+content	matters	5	0.10416667	2.07168702
+content	matters skip	5	0.10416667	5.33362233
+content	skip	28	0.67769608	5.64756545
+cooper	imogen	9	0.18750000	7.88184126
+course	logic	5	0.13848039	3.58326728
+david	fray	9	0.18750000	6.49554690
+david	hamkin	9	0.18750000	5.10925254
+david	joel	9	0.18750000	5.10925254
+david hamkin	joel	9	0.18750000	5.80239972
+deduction	natural	9	0.21323529	6.95767836
+deduction	propositional	5	0.10416667	6.25683883
+del	geek	9	0.18750000	1.10842193
+del	geek stuff	9	0.18750000	1.08175368
+del	ifl	9	0.18750000	1.20779440
+del	ifl italian	9	0.18750000	1.18808933
+del	ifl italian matters	9	0.18750000	1.17356123
+del	introduction	7	0.14583333	2.40963728
+del	italian	9	0.18750000	1.17356123
+del	italian matters	9	0.18750000	1.15924118
+del	italian matters logic	5	0.10416667	1.09499891
+del	just	5	0.10416667	4.31387473
+del	letter	9	0.18750000	3.62072755
+del	life	5	0.10416667	1.21378244
+del	life books	5	0.10416667	1.33834517
+del	life books category	9	0.18750000	1.96780453
+del	logic	9	0.18750000	0.01530075
+del	logic math	9	0.18750000	1.23809975
+del	logic math thought	9	0.18750000	1.23809975
+del	lost	9	0.18750000	3.62072755
+del	lost letter	9	0.18750000	4.31387473
+del	math	9	0.18750000	0.97214524
+del	math thought	9	0.18750000	1.21779449
+del	matters	9	0.18750000	0.94657890
+del	matters logic	5	0.10416667	1.09499891
+del	matters logic math	5	0.10416667	1.17838052
+del	stuff	9	0.18750000	1.00409533
+del	theorems	11	0.22916667	1.26401895
+del	theorems ifl	9	0.18750000	1.17838052
+del	theorems ifl italian	9	0.18750000	1.15924118
+del	theory	9	0.18750000	1.10366379
+del	theory geek	5	0.10416667	1.17838052
+del	theory geek stuff	5	0.10416667	1.09499891
+del	thought	5	0.10416667	0.53881758
+despite	part	6	0.14215686	6.29487620
+don	know	6	0.13357843	8.22093130
+duchen	jessica	9	0.18750000	5.10925254
+duchen	music	9	0.18750000	3.04732458
+duchen	music blog	9	0.18750000	5.39693461
+email	failed	6	0.17647059	1.87798647
+email	failed please	6	0.17647059	2.37412138
+email	failed please try	6	0.17647059	2.77958649
+email	fields	6	0.12500000	2.21997070
+email	friend	6	0.17647059	2.37412138
+email	friend opens	6	0.17647059	2.55644293
+email	name	5	0.10416667	2.77958649
+email	new	6	0.17647059	1.40244850
+email	new window	6	0.17647059	1.52682352
+email	next	5	0.10416667	2.34133155
+email	next time	5	0.10416667	2.55644293
+email	opens	6	0.17647059	1.76798557
+email	please	6	0.17647059	1.96865627
+email	please try	6	0.17647059	2.21997070
+email	please try again	6	0.17647059	2.37412138
+email	post	6	0.17647059	2.37412138
+email	posts	6	0.17647059	1.96173583
+email	published	6	0.12500000	2.21997070
+email	published required	6	0.12500000	2.55644293
+email	published required fields	6	0.12500000	2.77958649
+email	required	6	0.12500000	2.37412138
+email	required fields	6	0.12500000	2.55644293
+email	save	5	0.10416667	2.55644293
+email	send	7	0.20588235	3.16735202
+email	sent	6	0.17647059	2.55644293
+email	sent check	6	0.17647059	2.77958649
+email	share	6	0.17647059	1.33266750
+email	share posts	6	0.17647059	2.55644293
+email	sorry	6	0.17647059	1.86329575
+email	try	6	0.17647059	1.86329575
+email	try again	6	0.17647059	1.96865627
+email	website	5	0.10416667	2.08643930
+email	window	6	0.17647059	1.45783065
+email address	fields	6	0.12500000	4.21176493
+email address	marked	6	0.12500000	4.07823354
+email address	published	6	0.12500000	4.21176493
+email address	published required	6	0.12500000	4.54823717
+email address	published required fields	6	0.12500000	4.77138072
+email address	required	6	0.12500000	4.36591561
+email address	required fields	6	0.12500000	4.54823717
+email address	send	6	0.17647059	5.00499557
+email addresses	post	6	0.17647059	4.76441205
+email addresses	sent	6	0.17647059	4.94673361
+email addresses	sent check	6	0.17647059	5.16987716
+email check	failed	6	0.17647059	3.45734693
+email check	failed please	6	0.17647059	3.95348183
+email check	failed please try	6	0.17647059	4.35894694
+email check	please	6	0.17647059	3.54801673
+email check	please try	6	0.17647059	3.79933115
+email check	please try again	6	0.17647059	3.95348183
+email check	try	6	0.17647059	3.44265621
+email check	try again	6	0.17647059	3.54801673
+email check failed	please	6	0.17647059	3.95348183
+email check failed	please try	6	0.17647059	4.20479626
+email check failed	please try again	6	0.17647059	4.35894694
+email check failed	try	6	0.17647059	3.84812132
+email check failed	try again	6	0.17647059	3.95348183
+enthusiasms	geekery	10	0.20833333	2.98898900
+enthusiasms	latex	10	0.20833333	2.98898900
+enthusiasms	latex geekery	10	0.20833333	3.17131056
+enthusiasms	little	10	0.20833333	2.48495107
+enthusiasms	little latex	10	0.20833333	3.17131056
+enthusiasms	little latex geekery	10	0.20833333	3.27667107
+enthusiasms	logic	10	0.20833333	1.28068219
+enthusiasms	sceptical	10	0.20833333	3.17131056
+enthusiasms	sceptical thoughts	10	0.20833333	3.27667107
+enthusiasms	thoughts	10	0.20833333	2.98898900
+enthusiasms sceptical	geekery	10	0.20833333	3.21213255
+enthusiasms sceptical	latex	10	0.20833333	3.21213255
+enthusiasms sceptical	latex geekery	10	0.20833333	3.39445411
+enthusiasms sceptical	little	10	0.20833333	2.70809462
+enthusiasms sceptical	little latex	10	0.20833333	3.39445411
+enthusiasms sceptical	little latex geekery	10	0.20833333	3.49981462
+enthusiasms sceptical	logic	10	0.20833333	1.50382574
+enthusiasms sceptical	thoughts	10	0.20833333	3.21213255
+enthusiasms sceptical thoughts	geekery	10	0.20833333	3.34566394
+enthusiasms sceptical thoughts	latex	10	0.20833333	3.34566394
+enthusiasms sceptical thoughts	latex geekery	10	0.20833333	3.52798550
+enthusiasms sceptical thoughts	little	10	0.20833333	2.84162601
+enthusiasms sceptical thoughts	little latex	10	0.20833333	3.52798550
+enthusiasms sceptical thoughts	little latex geekery	10	0.20833333	3.63334602
+enthusiasms sceptical thoughts	logic	10	0.20833333	1.63735713
+entry	posted	5	0.10416667	6.34139622
+even	wrong	9	0.18750000	7.88184126
+facebook	new	6	0.17647059	3.38727406
+facebook	new window	6	0.17647059	3.51164908
+facebook	opens	6	0.17647059	3.75281114
+facebook	share	6	0.17647059	3.31749307
+facebook	window	6	0.17647059	3.44265621
+facebook opens	new	6	0.17647059	3.56959562
+facebook opens	new window	6	0.17647059	3.69397064
+facebook opens	share	6	0.17647059	3.49981462
+facebook opens	window	6	0.17647059	3.62497777
+failed	listen	5	0.12132353	1.99412270
+failed	please	6	0.17647059	3.45734693
+failed	please try	6	0.17647059	3.70866135
+failed	please try again	6	0.17647059	3.86281203
+failed	try	6	0.17647059	3.35198641
+failed	try again	6	0.17647059	3.45734693
+failed please	try	6	0.17647059	3.84812132
+failed please	try again	6	0.17647059	3.95348183
+feed	posts	9	0.18750000	4.63970857
+feed	rss	9	0.18750000	6.09008179
+feed	url	9	0.18750000	5.68461668
+fields	marked	6	0.12500000	4.26195468
+fields	published	6	0.12500000	4.39548607
+fields	published required	6	0.12500000	4.73195831
+fields	required	6	0.12500000	4.54963675
+find	out	6	0.14215686	7.40694764
+first	logic	5	0.12990196	2.89012010
+first	order	5	0.12990196	7.55569291
+formal	introduction	11	0.22916667	5.41502154
+formal	logic	13	0.28799020	2.99784748
+formal logic	introduction	11	0.22916667	6.22891823
+friend	new	6	0.17647059	3.38727406
+friend	new window	6	0.17647059	3.51164908
+friend	opens	6	0.17647059	3.75281114
+friend	window	6	0.17647059	3.44265621
+friend opens	new	6	0.17647059	3.56959562
+friend opens	new window	6	0.17647059	3.69397064
+friend opens	window	6	0.17647059	3.62497777
+gavric	ivana	9	0.18750000	7.88184126
+geek	ifl	9	0.18750000	1.57030812
+geek	ifl italian	9	0.18750000	1.55060305
+geek	ifl italian matters	9	0.18750000	1.53607495
+geek	italian	9	0.18750000	1.53607495
+geek	italian matters	9	0.18750000	1.52175490
+geek	italian matters logic	5	0.10416667	1.45751263
+geek	life	9	0.18750000	2.16408283
+geek	life books	9	0.18750000	2.28864555
+geek	life books category	9	0.18750000	2.33031825
+geek	matters	9	0.18750000	1.30909262
+geek	matters logic	5	0.10416667	1.45751263
+geek	matters logic math	5	0.10416667	1.54089424
+geek	stuff	9	0.18750000	1.36660905
+geek	theorems	9	0.18750000	1.42586198
+geek	theorems ifl	9	0.18750000	1.54089424
+geek	theorems ifl italian	9	0.18750000	1.52175490
+geek	theory	9	0.18750000	1.46617751
+geek stuff	ifl	9	0.18750000	1.54363988
+geek stuff	ifl italian	9	0.18750000	1.52393481
+geek stuff	ifl italian matters	9	0.18750000	1.50940670
+geek stuff	italian	9	0.18750000	1.50940670
+geek stuff	italian matters	9	0.18750000	1.49508665
+geek stuff	italian matters logic	5	0.10416667	1.43084438
+geek stuff	life	9	0.18750000	2.13741458
+geek stuff	life books	9	0.18750000	2.26197731
+geek stuff	life books category	9	0.18750000	2.30365000
+geek stuff	logic	5	0.10416667	0.00000000
+geek stuff	logic math	5	0.10416667	0.98615856
+geek stuff	logic math thought	5	0.10416667	0.98615856
+geek stuff	matters	9	0.18750000	1.28242438
+geek stuff	matters logic	5	0.10416667	1.43084438
+geek stuff	matters logic math	5	0.10416667	1.51422599
+geek stuff	theorems	9	0.18750000	1.39919373
+geek stuff	theorems ifl	9	0.18750000	1.51422599
+geek stuff	theorems ifl italian	9	0.18750000	1.49508665
+geek stuff	theory	9	0.18750000	1.43950927
+geekery	latex	10	0.20833333	2.80666744
+geekery	little	10	0.20833333	2.30262951
+geekery	little latex	10	0.20833333	2.98898900
+geekery	logic	10	0.20833333	1.09836063
+geekery	logic enthusiasms	10	0.20833333	3.09434952
+geekery	logic enthusiasms sceptical	10	0.20833333	3.34566394
+geekery	sceptical	10	0.20833333	2.98898900
+geekery	sceptical thoughts	10	0.20833333	3.09434952
+geekery	thoughts	10	0.20833333	2.80666744
+get	more	8	0.18382353	5.18888184
+goldacre	science	9	0.18750000	4.88610899
+good	math	9	0.18750000	2.80897691
+good	math bad	9	0.18750000	5.45755923
+good	math bad math	9	0.18750000	6.15070641
+good	very	5	0.12132353	6.15070641
+good math	math	9	0.18750000	3.44149947
+good math bad	math	9	0.18750000	4.54011176
+gowers	tim	9	0.18750000	6.49554690
+guide	logic	10	0.20833333	1.10672888
+guide	notes	9	0.18750000	2.07637167
+guide	other	9	0.18750000	2.62782415
+guide	other book	9	0.18750000	3.05451566
+guide	other book notes	9	0.18750000	3.16643358
+guide	study	10	0.20833333	2.82340394
+guide	teach	9	0.18750000	2.95387214
+guide	teach yourself	9	0.18750000	3.06635012
+guide	teach yourself logic	9	0.18750000	3.17967881
+guide	yourself	9	0.18750000	2.96456743
+guide	yourself logic	9	0.18750000	3.06635012
+haas	italian matters logic	5	0.10416667	1.37955109
+haas	logic	9	0.18750000	0.29985293
+haas	logic math	9	0.18750000	1.52265193
+haas	logic math thought	9	0.18750000	1.52265193
+haas	math	9	0.18750000	1.25669741
+haas	math thought	9	0.18750000	1.50234667
+haas	maths	9	0.18750000	1.36630586
+haas	maths rants	9	0.18750000	1.73940568
+haas	maths rants religion	9	0.18750000	1.86839781
+haas	matters logic	5	0.10416667	1.37955109
+haas	matters logic math	5	0.10416667	1.46293270
+haas	music	9	0.18750000	1.15020459
+haas	music pavel	9	0.18750000	1.39297411
+haas	objects	9	0.18750000	1.29031995
+haas	objects music	9	0.18750000	1.32338082
+haas	objects music pavel	9	0.18750000	1.33606598
+haas	pavel	9	0.18750000	1.35323378
+haas	phil	9	0.18750000	1.37955109
+haas	quartet	9	0.18750000	3.21213255
+haas	rants	9	0.18750000	1.68366370
+haas	rants religion	9	0.18750000	1.80521890
+haas	rants religion truth	5	0.10416667	1.76521357
+haas	religion	9	0.18750000	1.74579548
+haas	religion truth	5	0.10416667	1.70805516
+haas	religion truth through	5	0.10416667	1.89037671
+haas	thought	9	0.18750000	1.41115643
+haas	through	5	0.10416667	1.82583819
+haas	through proof	5	0.10416667	1.95936958
+haas	through proof tyl	5	0.10416667	2.03347756
+haas	truth	5	0.10416667	1.64351663
+haas	truth through	5	0.10416667	1.82583819
+haas	truth through proof	5	0.10416667	1.95936958
+haas quartet	pavel	9	0.18750000	4.63664813
+hamkin	joel	9	0.18750000	5.10925254
+hamkin	joel david	9	0.18750000	5.80239972
+handouts	notes	11	0.23774510	3.41885104
+handouts	papers	10	0.20833333	5.04402491
+handouts	papers talks	9	0.18750000	5.30638918
+handouts	talks	9	0.18750000	4.61324200
+handouts papers	notes	9	0.18750000	3.96512341
+handouts papers	talks	9	0.18750000	5.39693461
+handouts papers talks	notes	9	0.18750000	4.65827059
+here	type	5	0.10416667	8.46962792
+ifl	italian	9	0.18750000	1.63544743
+ifl	italian matters	9	0.18750000	1.62112737
+ifl	italian matters logic	5	0.10416667	1.55688510
+ifl	life books category	5	0.10416667	1.84190406
+ifl	logic	9	0.18750000	0.47718695
+ifl	logic math	9	0.18750000	1.69998595
+ifl	logic math thought	9	0.18750000	1.69998595
+ifl	math	9	0.18750000	1.43403143
+ifl	math thought	9	0.18750000	1.67968068
+ifl	matters	9	0.18750000	1.40846510
+ifl	matters logic	5	0.10416667	1.55688510
+ifl	matters logic math	5	0.10416667	1.64026671
+ifl	objects	5	0.10416667	0.87986730
+ifl	objects music	5	0.10416667	0.91292817
+ifl	objects music pavel	5	0.10416667	0.92561333
+ifl	stuff	9	0.18750000	1.46598153
+ifl	theorems	9	0.18750000	1.52523445
+ifl	theory	5	0.10416667	0.97776332
+ifl	theory geek	5	0.10416667	1.64026671
+ifl	theory geek stuff	5	0.10416667	1.55688510
+ifl	thought	9	0.18750000	1.58849044
+ifl italian	life books category	5	0.10416667	1.82219899
+ifl italian	logic	9	0.18750000	0.45748188
+ifl italian	logic math	9	0.18750000	1.68028088
+ifl italian	logic math thought	9	0.18750000	1.68028088
+ifl italian	math	9	0.18750000	1.41432636
+ifl italian	math thought	9	0.18750000	1.65997561
+ifl italian	matters	9	0.18750000	1.38876003
+ifl italian	matters logic	5	0.10416667	1.53718003
+ifl italian	matters logic math	5	0.10416667	1.62056164
+ifl italian	music	5	0.10416667	0.72004687
+ifl italian	music pavel	5	0.10416667	0.96281639
+ifl italian	music pavel haas	5	0.10416667	0.93614814
+ifl italian	objects	9	0.18750000	1.44794890
+ifl italian	objects music	9	0.18750000	1.48100976
+ifl italian	objects music pavel	9	0.18750000	1.49369492
+ifl italian	stuff	9	0.18750000	1.44627646
+ifl italian	theorems	9	0.18750000	1.50552938
+ifl italian	theory	5	0.10416667	0.95805825
+ifl italian	theory geek	5	0.10416667	1.62056164
+ifl italian	theory geek stuff	5	0.10416667	1.53718003
+ifl italian	thought	9	0.18750000	1.56878537
+ifl italian matters	life books category	5	0.10416667	1.80767089
+ifl italian matters	logic	9	0.18750000	0.44295378
+ifl italian matters	logic math	9	0.18750000	1.66575278
+ifl italian matters	logic math thought	9	0.18750000	1.66575278
+ifl italian matters	math	9	0.18750000	1.39979826
+ifl italian matters	math thought	9	0.18750000	1.64544751
+ifl italian matters	music	9	0.18750000	1.29330544
+ifl italian matters	music pavel	9	0.18750000	1.53607495
+ifl italian matters	music pavel haas	9	0.18750000	1.50940670
+ifl italian matters	objects	9	0.18750000	1.43342080
+ifl italian matters	objects music	9	0.18750000	1.46648166
+ifl italian matters	objects music pavel	9	0.18750000	1.47916682
+ifl italian matters	pavel	5	0.10416667	0.90854796
+ifl italian matters	pavel haas	5	0.10416667	0.92162004
+ifl italian matters	stuff	9	0.18750000	1.43174836
+ifl italian matters	theorems	9	0.18750000	1.49100128
+ifl italian matters	theory	5	0.10416667	0.94353015
+ifl italian matters	theory geek	5	0.10416667	1.60603354
+ifl italian matters	theory geek stuff	5	0.10416667	1.52265193
+ifl italian matters	thought	9	0.18750000	1.55425727
+improbable	science	9	0.18750000	6.27240335
+info	openlogicproject	8	0.23529412	5.80239972
+info	openlogicproject org	8	0.23529412	6.55617152
+info	org	8	0.23529412	5.41673724
+info openlogicproject	org	8	0.23529412	6.51534953
+internet	listen	5	0.12132353	3.27041617
+internet	news	5	0.12132353	3.57512996
+internet	news report	5	0.12132353	3.95812221
+internet	report	5	0.12132353	3.95812221
+internet listen	listen	5	0.12132353	3.27041617
+internet listen	news	5	0.12132353	3.57512996
+internet listen	news report	5	0.12132353	3.95812221
+internet listen	report	5	0.12132353	3.95812221
+introduction	logic	11	0.22916667	2.13101495
+introduction	theorems	7	0.14583333	2.72707733
+italian	logic	9	0.18750000	0.44295378
+italian	logic math	9	0.18750000	1.66575278
+italian	logic math thought	9	0.18750000	1.66575278
+italian	math	9	0.18750000	1.39979826
+italian	math thought	9	0.18750000	1.64544751
+italian	matters	9	0.18750000	1.37423193
+italian	matters logic	5	0.10416667	1.52265193
+italian	matters logic math	5	0.10416667	1.60603354
+italian	music	5	0.10416667	0.70551877
+italian	music pavel	5	0.10416667	0.94828829
+italian	music pavel haas	5	0.10416667	0.92162004
+italian	objects	9	0.18750000	1.43342080
+italian	objects music	9	0.18750000	1.46648166
+italian	objects music pavel	9	0.18750000	1.47916682
+italian	stuff	9	0.18750000	1.43174836
+italian	theorems	9	0.18750000	1.49100128
+italian	theorems ifl	9	0.18750000	1.60603354
+italian	theory	5	0.10416667	0.94353015
+italian	theory geek	5	0.10416667	1.60603354
+italian	theory geek stuff	5	0.10416667	1.52265193
+italian	thought	9	0.18750000	1.55425727
+italian matters	logic	9	0.18750000	0.42863372
+italian matters	logic math	9	0.18750000	1.65143272
+italian matters	logic math thought	9	0.18750000	1.65143272
+italian matters	math	9	0.18750000	1.38547820
+italian matters	math thought	9	0.18750000	1.63112746
+italian matters	music	9	0.18750000	1.27898538
+italian matters	music pavel	9	0.18750000	1.52175490
+italian matters	music pavel haas	9	0.18750000	1.49508665
+italian matters	objects	9	0.18750000	1.41910074
+italian matters	objects music	9	0.18750000	1.45216161
+italian matters	objects music pavel	9	0.18750000	1.46484677
+italian matters	pavel	5	0.10416667	0.89422790
+italian matters	pavel haas	5	0.10416667	0.90729999
+italian matters	stuff	9	0.18750000	1.41742830
+italian matters	theorems	9	0.18750000	1.47668122
+italian matters	theorems ifl	9	0.18750000	1.59171349
+italian matters	theory	5	0.10416667	0.92921010
+italian matters	theory geek	5	0.10416667	1.59171349
+italian matters	theory geek stuff	5	0.10416667	1.50833188
+italian matters	thought	9	0.18750000	1.53993722
+italian matters logic	math	5	0.10416667	1.32123594
+italian matters logic	math thought	5	0.10416667	1.56688519
+italian matters logic	music	5	0.10416667	1.21474311
+italian matters logic	music pavel	5	0.10416667	1.45751263
+italian matters logic	music pavel haas	5	0.10416667	1.43084438
+italian matters logic	objects	5	0.10416667	1.35485848
+italian matters logic	objects music	5	0.10416667	1.38791934
+italian matters logic	objects music pavel	5	0.10416667	1.40060450
+italian matters logic	pavel	5	0.10416667	1.41777230
+italian matters logic	pavel haas	5	0.10416667	1.43084438
+italian matters logic	stuff	5	0.10416667	1.35318603
+italian matters logic	theorems	5	0.10416667	1.41243895
+italian matters logic	theorems ifl	5	0.10416667	1.52747122
+italian matters logic	theory	5	0.10416667	1.45275449
+italian matters logic	theory geek	5	0.10416667	2.11525788
+italian matters logic	theory geek stuff	5	0.10416667	2.03187627
+italian matters logic	thought	5	0.10416667	1.47569495
+jessica	music	9	0.18750000	3.04732458
+jessica	music blog	9	0.18750000	5.39693461
+jessica duchen	music	9	0.18750000	3.33500665
+jessica duchen	music blog	9	0.18750000	5.68461668
+last	tweets	5	0.10416667	8.46962792
+latex	little	10	0.20833333	2.30262951
+latex	logic	10	0.20833333	1.09836063
+latex	logic enthusiasms	10	0.20833333	3.09434952
+latex	logic enthusiasms sceptical	10	0.20833333	3.34566394
+latex	logicians	10	0.20833333	5.29157409
+latex	sceptical	10	0.20833333	2.98898900
+latex	sceptical thoughts	10	0.20833333	3.09434952
+latex	thoughts	10	0.20833333	2.80666744
+latex geekery	little	10	0.20833333	2.48495107
+latex geekery	logic	10	0.20833333	1.28068219
+latex geekery	logic enthusiasms	10	0.20833333	3.27667107
+latex geekery	logic enthusiasms sceptical	10	0.20833333	3.52798550
+latex geekery	sceptical	10	0.20833333	3.17131056
+latex geekery	sceptical thoughts	10	0.20833333	3.27667107
+latex geekery	thoughts	10	0.20833333	2.98898900
+leave	reply	11	0.27205882	4.42595765
+leave	reply cancel	6	0.16789216	5.11910483
+leave	reply cancel reply	6	0.16789216	5.81225201
+lecture	notes	10	0.22549020	3.03587353
+lecture	online	8	0.16666667	3.87772179
+lecture	online books	7	0.14583333	3.87772179
+lecture	theory	7	0.14583333	2.61342100
+lecture notes	online	8	0.16666667	4.09765162
+lecture notes	online books	7	0.14583333	4.09765162
+lecture notes	theory	7	0.14583333	2.83335083
+letter	lost	9	0.18750000	6.49554690
+life	stuff	9	0.18750000	2.05975624
+life	theory	9	0.18750000	2.15932469
+life	theory geek	5	0.10416667	2.23404142
+life	theory geek stuff	5	0.10416667	2.15065981
+life books	stuff	9	0.18750000	2.18431896
+life books	theorems	5	0.10416667	1.65578521
+life books	theorems ifl	5	0.10416667	1.77081748
+life books	theorems ifl italian	5	0.10416667	1.75167814
+life books	theory	9	0.18750000	2.28388742
+life books	theory geek	5	0.10416667	2.35860414
+life books	theory geek stuff	5	0.10416667	2.27522253
+life books category	stuff	9	0.18750000	2.22599165
+life books category	theorems	5	0.10416667	1.69745791
+life books category	theorems ifl	5	0.10416667	1.81249017
+life books category	theorems ifl italian	5	0.10416667	1.79335083
+life books category	theory	9	0.18750000	2.32556011
+life books category	theory geek	5	0.10416667	2.40027684
+life books category	theory geek stuff	5	0.10416667	2.31689523
+like	more	7	0.14583333	6.30292994
+link	listen	6	0.15073529	4.65671053
+listen	news	13	0.32230392	2.27800970
+listen	news page	11	0.28063725	2.93114063
+listen	news report	12	0.30147059	2.59417946
+listen	news stories	7	0.19730392	3.96356335
+listen	page	11	0.28063725	2.91877571
+listen	part	6	0.15931373	2.90684200
+listen	phone	6	0.15931373	4.65671053
+listen	plg	6	0.14215686	4.65671053
+listen	plz	6	0.15073529	4.00506308
+listen	question	7	0.17156863	4.65671053
+listen	radio	5	0.12132353	4.65671053
+listen	report	12	0.30147059	2.59417946
+listen	states	8	0.20955882	2.92314200
+listen	states listen	5	0.13848039	2.71080038
+listen	stories	7	0.19730392	3.96356335
+listen	united	8	0.20955882	2.92314200
+listen	united states	8	0.20955882	3.11751940
+listen	united states listen	5	0.13848039	2.86495106
+listen	wives	5	0.12132353	4.65671053
+listen	world	5	0.12132353	3.84915300
+little	logic	10	0.20833333	0.59432270
+little	logic enthusiasms	10	0.20833333	2.59031158
+little	logic enthusiasms sceptical	10	0.20833333	2.84162601
+little	logical	9	0.18750000	2.78006812
+little	logical snippets	9	0.18750000	3.13461314
+little	logical snippets plus	9	0.18750000	3.40124180
+little	plus	9	0.18750000	2.81037347
+little	sceptical	10	0.20833333	2.48495107
+little	sceptical thoughts	10	0.20833333	2.59031158
+little	snippets	9	0.18750000	2.94170947
+little	snippets plus	9	0.18750000	3.17809825
+little	students	9	0.18750000	2.51885262
+little	thoughts	10	0.20833333	2.30262951
+little advice	logical	9	0.18750000	3.92846307
+little advice	logical snippets	9	0.18750000	4.28300809
+little advice	logical snippets plus	9	0.18750000	4.54963675
+little advice	plus	9	0.18750000	3.95876842
+little advice	snippets	9	0.18750000	4.09010442
+little advice	snippets plus	9	0.18750000	4.32649320
+little advice	students	9	0.18750000	3.66724757
+little latex	logic	10	0.20833333	1.28068219
+little latex	logic enthusiasms	10	0.20833333	3.27667107
+little latex	logic enthusiasms sceptical	10	0.20833333	3.52798550
+little latex	sceptical	10	0.20833333	3.17131056
+little latex	sceptical thoughts	10	0.20833333	3.27667107
+little latex	thoughts	10	0.20833333	2.98898900
+little latex geekery	logic	10	0.20833333	1.38604270
+little latex geekery	logic enthusiasms	10	0.20833333	3.38203159
+little latex geekery	logic enthusiasms sceptical	10	0.20833333	3.63334602
+little latex geekery	sceptical	10	0.20833333	3.27667107
+little latex geekery	sceptical thoughts	10	0.20833333	3.38203159
+little latex geekery	thoughts	10	0.20833333	3.09434952
+logic	math	9	0.18750000	0.24153778
+logic	math thought	9	0.18750000	0.48718703
+logic	maths	10	0.20833333	0.45650674
+logic	maths blogs	9	0.18750000	3.58326728
+logic	matters	17	0.35416667	0.85196022
+logic	matters skip	5	0.10416667	2.89012010
+logic	matterslogic	7	0.14583333	2.89012010
+logic	matterslogic matters	7	0.14583333	3.58326728
+logic	more	7	0.14583333	1.75304153
+logic	music	10	0.20833333	0.24040547
+logic	music pavel	9	0.18750000	0.37781447
+logic	music pavel haas	9	0.18750000	0.35114623
+logic	notes	10	0.20833333	0.46505713
+logic	objects	9	0.18750000	0.27516032
+logic	objects music	9	0.18750000	0.30822118
+logic	objects music pavel	9	0.18750000	0.32090634
+logic	open	12	0.34436275	2.24340821
+logic	open logic	5	0.14705882	1.93460865
+logic	other	12	0.25857843	1.23256930
+logic	other book	9	0.18750000	1.33784060
+logic	other book notes	9	0.18750000	1.44975852
+logic	page	8	0.19240196	1.46785626
+logic	pavel	9	0.18750000	0.33807415
+logic	pavel haas	9	0.18750000	0.35114623
+logic	posted	5	0.10416667	1.45503557
+logic	project	12	0.34436275	2.38751321
+logic	sceptical	10	0.20833333	1.28068219
+logic	sceptical thoughts	10	0.20833333	1.38604270
+logic	skip	5	0.10416667	1.33135648
+logic	some	5	0.12990196	1.59642732
+logic	study	10	0.20833333	1.10672888
+logic	study guide	10	0.20833333	1.19450449
+logic	stuff	7	0.15441176	0.07933186
+logic	teach	9	0.18750000	1.23719707
+logic	teach yourself	9	0.18750000	1.34967506
+logic	teaching	7	0.19730392	3.58326728
+logic	theorems	10	0.21691176	0.47845261
+logic	theorems ifl	9	0.18750000	0.44777306
+logic	theorems ifl italian	9	0.18750000	0.42863372
+logic	theory	5	0.12132353	0.00000000
+logic	theory geek stuff	5	0.10416667	0.36439145
+logic	thought	9	0.18750000	0.39599679
+logic	thoughts	10	0.20833333	1.09836063
+logic	well	5	0.13848039	3.58326728
+logic	yourself	9	0.18750000	1.24789236
+logic enthusiasms	sceptical	10	0.20833333	3.27667107
+logic enthusiasms	sceptical thoughts	10	0.20833333	3.38203159
+logic enthusiasms	thoughts	10	0.20833333	3.09434952
+logic enthusiasms sceptical	thoughts	10	0.20833333	3.34566394
+logic math	matters	9	0.18750000	1.43877045
+logic math	music	9	0.18750000	1.35784396
+logic math	music pavel	9	0.18750000	1.60061347
+logic math	music pavel haas	9	0.18750000	1.57394523
+logic math	objects	9	0.18750000	1.49795932
+logic math	objects music	9	0.18750000	1.53102018
+logic math	objects music pavel	9	0.18750000	1.54370534
+logic math	pavel	9	0.18750000	1.56087314
+logic math	pavel haas	9	0.18750000	1.57394523
+logic math	stuff	5	0.10416667	0.90850021
+logic math	theorems	9	0.18750000	1.55553980
+logic math	theorems ifl	9	0.18750000	1.67057206
+logic math	theorems ifl italian	9	0.18750000	1.65143272
+logic math	theory geek stuff	5	0.10416667	1.58719045
+logic math	thought	9	0.18750000	1.61879579
+logic math thought	matters	9	0.18750000	1.43877045
+logic math thought	music	9	0.18750000	1.35784396
+logic math thought	music pavel	9	0.18750000	1.60061347
+logic math thought	music pavel haas	9	0.18750000	1.57394523
+logic math thought	objects	9	0.18750000	1.49795932
+logic math thought	objects music	9	0.18750000	1.53102018
+logic math thought	objects music pavel	9	0.18750000	1.54370534
+logic math thought	pavel	9	0.18750000	1.56087314
+logic math thought	pavel haas	9	0.18750000	1.57394523
+logic math thought	phil	9	0.18750000	1.58719045
+logic math thought	stuff	5	0.10416667	0.90850021
+logic math thought	theorems	9	0.18750000	1.55553980
+logic math thought	theorems ifl	9	0.18750000	1.67057206
+logic math thought	theorems ifl italian	9	0.18750000	1.65143272
+logic math thought	theory geek stuff	5	0.10416667	1.58719045
+logic matters	skip	5	0.10416667	5.52456994
+logic matterslogic	matters	7	0.14583333	4.51454543
+logic project	open	11	0.32352941	5.55937199
+logical	plus	9	0.18750000	3.89721052
+logical	snippets	10	0.20833333	4.13390704
+logical	snippets plus	9	0.18750000	4.26493530
+logical	students	11	0.22916667	3.80636037
+logical snippets	plus	9	0.18750000	4.25175554
+logical snippets	students	10	0.20833333	4.06559521
+logical snippets plus	students	9	0.18750000	4.22686336
+marked	published	6	0.12500000	4.26195468
+marked	published required	6	0.12500000	4.59842691
+marked	published required fields	6	0.12500000	4.82157046
+marked	required	6	0.12500000	4.41610536
+marked	required fields	6	0.12500000	4.59842691
+math	math bad	9	0.18750000	3.84696458
+math	matters	9	0.18750000	1.17281593
+math	matters logic	5	0.10416667	1.32123594
+math	music	9	0.18750000	1.09188944
+math	music pavel	9	0.18750000	1.33465896
+math	music pavel haas	9	0.18750000	1.30799071
+math	objects	9	0.18750000	1.23200480
+math	objects music	9	0.18750000	1.26506566
+math	objects music pavel	9	0.18750000	1.27775082
+math	pavel	9	0.18750000	1.29491863
+math	pavel haas	9	0.18750000	1.30799071
+math	theorems	10	0.21691176	1.43529709
+math	theorems ifl	9	0.18750000	1.40461755
+math	theorems ifl italian	9	0.18750000	1.38547820
+math	thought	9	0.18750000	1.35284128
+math thought	matters	9	0.18750000	1.41846518
+math thought	matters logic	5	0.10416667	1.56688519
+math thought	music	9	0.18750000	1.33753869
+math thought	music pavel	9	0.18750000	1.58030821
+math thought	music pavel haas	9	0.18750000	1.55363996
+math thought	objects	9	0.18750000	1.47765405
+math thought	objects music	9	0.18750000	1.51071492
+math thought	objects music pavel	9	0.18750000	1.52340007
+math thought	pavel	9	0.18750000	1.54056788
+math thought	pavel haas	9	0.18750000	1.55363996
+math thought	phil	9	0.18750000	1.56688519
+math thought	theorems	9	0.18750000	1.53523453
+math thought	theorems ifl	9	0.18750000	1.65026680
+math thought	theorems ifl italian	9	0.18750000	1.63112746
+mathematics	philosophy	5	0.12132353	6.86727387
+maths	music	10	0.20833333	1.30685840
+maths	music pavel	9	0.18750000	1.44426740
+maths	music pavel haas	9	0.18750000	1.41759916
+maths	objects	9	0.18750000	1.34161325
+maths	objects music	9	0.18750000	1.37467411
+maths	objects music pavel	9	0.18750000	1.38735927
+maths	pavel	9	0.18750000	1.40452707
+maths	pavel haas	9	0.18750000	1.41759916
+maths	phi	9	0.18750000	3.95657303
+maths	phi philosophy	9	0.18750000	4.64972021
+maths	phil	9	0.18750000	1.43084438
+maths	philosophy	10	0.20833333	3.74051333
+maths	proof	5	0.10416667	1.99647824
+maths	proof tyl	5	0.10416667	2.08477085
+maths	rants	9	0.18750000	1.73495700
+maths	rants religion	9	0.18750000	1.85651220
+maths	rants religion truth	5	0.10416667	1.81650686
+maths	religion	9	0.18750000	1.79708878
+maths	religion truth	5	0.10416667	1.75934845
+maths	religion truth through	5	0.10416667	1.94167001
+maths	through	5	0.10416667	1.87713149
+maths	through proof	5	0.10416667	2.01066288
+maths	through proof tyl	5	0.10416667	2.08477085
+maths	truth	5	0.10416667	1.69480993
+maths	truth through	5	0.10416667	1.87713149
+maths	truth through proof	5	0.10416667	2.01066288
+maths	tyl	8	0.16666667	2.11404123
+maths rants	music	9	0.18750000	1.57459771
+maths rants	music pavel	9	0.18750000	1.81736723
+maths rants	music pavel haas	9	0.18750000	1.79069898
+maths rants	objects	9	0.18750000	1.71471307
+maths rants	objects music	9	0.18750000	1.74777393
+maths rants	objects music pavel	9	0.18750000	1.76045909
+maths rants	pavel	9	0.18750000	1.77762690
+maths rants	pavel haas	9	0.18750000	1.79069898
+maths rants	phil	9	0.18750000	1.80394421
+maths rants	proof	5	0.10416667	2.36957807
+maths rants	proof tyl	5	0.10416667	2.45787067
+maths rants	religion	9	0.18750000	2.17018860
+maths rants	religion truth	5	0.10416667	2.13244827
+maths rants	religion truth through	5	0.10416667	2.31476983
+maths rants	through	5	0.10416667	2.25023131
+maths rants	through proof	5	0.10416667	2.38376270
+maths rants	through proof tyl	5	0.10416667	2.45787067
+maths rants	truth	5	0.10416667	2.06790975
+maths rants	truth through	5	0.10416667	2.25023131
+maths rants	truth through proof	5	0.10416667	2.38376270
+maths rants	tyl	8	0.16666667	2.48714106
+maths rants religion	music	9	0.18750000	1.70358983
+maths rants religion	music pavel	9	0.18750000	1.94635935
+maths rants religion	music pavel haas	9	0.18750000	1.91969110
+maths rants religion	objects	9	0.18750000	1.84370519
+maths rants religion	objects music	9	0.18750000	1.87676605
+maths rants religion	objects music pavel	9	0.18750000	1.88945121
+maths rants religion	pavel	9	0.18750000	1.90661902
+maths rants religion	pavel haas	9	0.18750000	1.91969110
+maths rants religion	phil	9	0.18750000	1.93293633
+maths rants religion	proof	5	0.10416667	2.49857019
+maths rants religion	proof tyl	5	0.10416667	2.58686279
+maths rants religion	through	5	0.10416667	2.37922343
+maths rants religion	through proof	5	0.10416667	2.51275482
+maths rants religion	through proof tyl	5	0.10416667	2.58686279
+maths rants religion	truth	5	0.10416667	2.19690187
+maths rants religion	truth through	5	0.10416667	2.37922343
+maths rants religion	truth through proof	5	0.10416667	2.51275482
+maths rants religion	tyl	8	0.16666667	2.61613318
+matters	matterslogic	7	0.14583333	3.82139825
+matters	music	10	0.20833333	1.17168362
+matters	music pavel	9	0.18750000	1.30909262
+matters	music pavel haas	9	0.18750000	1.28242438
+matters	objects	9	0.18750000	1.20643847
+matters	objects music	9	0.18750000	1.23949933
+matters	objects music pavel	9	0.18750000	1.25218449
+matters	page	5	0.10416667	1.78553986
+matters	pavel	5	0.10416667	0.68156563
+matters	pavel haas	5	0.10416667	0.69463771
+matters	skip	5	0.10416667	2.26263463
+matters	stuff	9	0.18750000	1.20476603
+matters	theorems	9	0.18750000	1.26401895
+matters	theorems ifl	9	0.18750000	1.37905121
+matters	theorems ifl italian	9	0.18750000	1.35991187
+matters	theory geek	5	0.10416667	1.37905121
+matters	theory geek stuff	5	0.10416667	1.29566960
+matters	thought	9	0.18750000	1.32727494
+matters logic	music	5	0.10416667	1.21474311
+matters logic	music pavel	5	0.10416667	1.45751263
+matters logic	music pavel haas	5	0.10416667	1.43084438
+matters logic	objects	5	0.10416667	1.35485848
+matters logic	objects music	5	0.10416667	1.38791934
+matters logic	objects music pavel	5	0.10416667	1.40060450
+matters logic	pavel	5	0.10416667	1.41777230
+matters logic	pavel haas	5	0.10416667	1.43084438
+matters logic	stuff	5	0.10416667	1.35318603
+matters logic	theorems	5	0.10416667	1.41243895
+matters logic	theorems ifl	5	0.10416667	1.52747122
+matters logic	theorems ifl italian	5	0.10416667	1.50833188
+matters logic	theory geek	5	0.10416667	2.11525788
+matters logic	theory geek stuff	5	0.10416667	2.03187627
+matters logic	thought	5	0.10416667	1.47569495
+matters logic math	music	5	0.10416667	1.29812472
+matters logic math	music pavel	5	0.10416667	1.54089424
+matters logic math	music pavel haas	5	0.10416667	1.51422599
+matters logic math	objects	5	0.10416667	1.43824008
+matters logic math	objects music	5	0.10416667	1.47130095
+matters logic math	objects music pavel	5	0.10416667	1.48398611
+matters logic math	pavel	5	0.10416667	1.50115391
+matters logic math	pavel haas	5	0.10416667	1.51422599
+matters logic math	stuff	5	0.10416667	1.43656764
+matters logic math	theorems	5	0.10416667	1.49582056
+matters logic math	theorems ifl	5	0.10416667	1.61085283
+matters logic math	theorems ifl italian	5	0.10416667	1.59171349
+matters logic math	theory geek	5	0.10416667	2.19863949
+matters logic math	theory geek stuff	5	0.10416667	2.11525788
+matters logic math	thought	5	0.10416667	1.55907656
+model	theory	8	0.18382353	4.67163032
+moid	rowsety	8	0.16666667	7.99962429
+more	say	5	0.10416667	6.30292994
+more	some	5	0.11274510	4.17443947
+music	objects	9	0.18750000	1.12551198
+music	pavel	9	0.18750000	1.18842581
+music	pavel haas	9	0.18750000	1.20149789
+music	phil	9	0.18750000	1.21474311
+music	rants	9	0.18750000	1.51885573
+music	rants religion	9	0.18750000	1.64041093
+music	rants religion truth	5	0.10416667	1.60040559
+music	religion	9	0.18750000	1.58098751
+music	religion truth	5	0.10416667	1.54324718
+music	religion truth through	5	0.10416667	1.72556874
+music	theorems ifl italian	5	0.10416667	0.69119872
+music	thought	9	0.18750000	1.24634845
+music pavel	objects	9	0.18750000	1.36828150
+music pavel	phil	9	0.18750000	1.45751263
+music pavel	rants	9	0.18750000	1.76162524
+music pavel	rants religion	9	0.18750000	1.88318044
+music pavel	rants religion truth	5	0.10416667	1.84317511
+music pavel	religion	9	0.18750000	1.82375702
+music pavel	religion truth	5	0.10416667	1.78601670
+music pavel	religion truth through	5	0.10416667	1.96833825
+music pavel	theorems ifl italian	5	0.10416667	0.93396823
+music pavel	thought	9	0.18750000	1.48911797
+music pavel	truth	5	0.10416667	1.72147818
+music pavel	truth through	5	0.10416667	1.90379973
+music pavel	truth through proof	5	0.10416667	2.03733112
+music pavel haas	objects	9	0.18750000	1.34161325
+music pavel haas	phil	9	0.18750000	1.43084438
+music pavel haas	rants	9	0.18750000	1.73495700
+music pavel haas	rants religion	9	0.18750000	1.85651220
+music pavel haas	rants religion truth	5	0.10416667	1.81650686
+music pavel haas	religion	9	0.18750000	1.79708878
+music pavel haas	religion truth	5	0.10416667	1.75934845
+music pavel haas	religion truth through	5	0.10416667	1.94167001
+music pavel haas	theorems ifl italian	5	0.10416667	0.90729999
+music pavel haas	thought	9	0.18750000	1.46244972
+music pavel haas	through	5	0.10416667	1.87713149
+music pavel haas	through proof	5	0.10416667	2.01066288
+music pavel haas	through proof tyl	5	0.10416667	2.08477085
+music pavel haas	truth	5	0.10416667	1.69480993
+music pavel haas	truth through	5	0.10416667	1.87713149
+music pavel haas	truth through proof	5	0.10416667	2.01066288
+musicians	sites	9	0.18750000	7.88184126
+name	save	5	0.10416667	5.47389565
+name	website	5	0.10416667	5.00389202
+name email	next	5	0.10416667	5.03564072
+name email	next time	5	0.10416667	5.25075210
+name email	save	5	0.10416667	5.25075210
+name email	website	5	0.10416667	4.78074847
+natural	propositional	5	0.10416667	6.25683883
+natural deduction	propositional	5	0.10416667	7.37101564
+new	opens	6	0.17647059	2.78113826
+new	print	7	0.20588235	3.69095648
+new	print opens	6	0.17647059	3.79273917
+new	reddit	6	0.17647059	3.38727406
+new	reddit opens	6	0.17647059	3.56959562
+new	share	6	0.17647059	2.34582019
+new	twitter	6	0.17647059	3.38727406
+new	twitter opens	6	0.17647059	3.56959562
+new	version	5	0.12132353	5.17903353
+new	window	6	0.17647059	2.47098333
+new window	opens	6	0.17647059	2.90551328
+new window	print	6	0.17647059	3.66118082
+new window	print opens	6	0.17647059	3.91711419
+new window	reddit	6	0.17647059	3.51164908
+new window	reddit opens	6	0.17647059	3.69397064
+new window	share	6	0.17647059	2.47019521
+new window	twitter	6	0.17647059	3.51164908
+new window	twitter opens	6	0.17647059	3.69397064
+news	news page	11	0.28063725	3.23585442
+news	news report	12	0.30147059	2.89889325
+news	news stories	7	0.19730392	4.26827714
+news	page	11	0.28063725	3.22348950
+news	really	6	0.15931373	3.98541436
+news	report	12	0.30147059	2.89889325
+news	states	8	0.20955882	3.22785579
+news	states listen	5	0.13848039	3.01551417
+news	stories	7	0.19730392	4.26827714
+news	united	8	0.20955882	3.22785579
+news	united states	8	0.20955882	3.42223320
+news	united states listen	5	0.13848039	3.16966485
+news	world	6	0.15073529	4.37093130
+news page	news report	9	0.23039216	3.42156663
+news page	report	9	0.23039216	3.42156663
+news page	states	5	0.13848039	3.60514301
+news page	states listen	5	0.13848039	3.80707713
+news page	united states	5	0.13848039	3.79952042
+news page	united states listen	5	0.13848039	3.96122781
+news report	page	9	0.23039216	3.40920171
+news report	report	6	0.15931373	2.64408842
+news report	states	8	0.20955882	3.61084804
+news report	states listen	5	0.13848039	3.39850643
+news report	united	8	0.20955882	3.61084804
+news report	united states	8	0.20955882	3.80522545
+news report	united states listen	5	0.13848039	3.55265711
+next	time	6	0.12500000	5.39231566
+next	website	5	0.10416667	4.56563709
+next time	website	5	0.10416667	4.78074847
+notes	online	7	0.14583333	2.32751462
+notes	online books	7	0.14583333	2.46104601
+notes	other	12	0.26715686	2.34020954
+notes	other book	9	0.18750000	2.41284391
+notes	papers	10	0.20833333	3.29729404
+notes	papers talks	9	0.18750000	3.55965830
+notes	study	9	0.18750000	2.07637167
+notes	study guide	9	0.18750000	2.16414728
+notes	talks	9	0.18750000	2.86651112
+notes	teach yourself	8	0.16666667	2.30689533
+notes	teach yourself logic	8	0.16666667	2.42022402
+notes	theory	7	0.14583333	1.19674522
+notes	theory lecture	7	0.14583333	3.04883268
+notes	yourself	8	0.16666667	2.20511264
+notes	yourself logic	8	0.16666667	2.30689533
+notes handouts	papers	10	0.20833333	5.38588477
+notes handouts	papers talks	9	0.18750000	5.64824904
+notes handouts	talks	9	0.18750000	4.95510186
+notes handouts papers	talks	9	0.18750000	6.09008179
+objects	pavel	9	0.18750000	1.32854117
+objects	pavel haas	9	0.18750000	1.34161325
+objects	phil	9	0.18750000	1.35485848
+objects	rants	9	0.18750000	1.65897109
+objects	rants religion	9	0.18750000	1.78052629
+objects	rants religion truth	5	0.10416667	1.74052096
+objects	theorems ifl	5	0.10416667	0.85045342
+objects	theorems ifl italian	9	0.18750000	1.41910074
+objects	thought	9	0.18750000	1.38646381
+objects music	pavel	9	0.18750000	1.36160203
+objects music	pavel haas	9	0.18750000	1.37467411
+objects music	phil	9	0.18750000	1.38791934
+objects music	rants	9	0.18750000	1.69203195
+objects music	rants religion	9	0.18750000	1.81358715
+objects music	rants religion truth	5	0.10416667	1.77358182
+objects music	religion	9	0.18750000	1.75416373
+objects music	religion truth	5	0.10416667	1.71642340
+objects music	religion truth through	5	0.10416667	1.89874496
+objects music	theorems ifl	5	0.10416667	0.88351428
+objects music	theorems ifl italian	9	0.18750000	1.45216161
+objects music	thought	9	0.18750000	1.41952468
+objects music pavel	phil	9	0.18750000	1.40060450
+objects music pavel	rants	9	0.18750000	1.70471711
+objects music pavel	rants religion	9	0.18750000	1.82627231
+objects music pavel	rants religion truth	5	0.10416667	1.78626698
+objects music pavel	religion	9	0.18750000	1.76684889
+objects music pavel	religion truth	5	0.10416667	1.72910856
+objects music pavel	religion truth through	5	0.10416667	1.91143012
+objects music pavel	theorems ifl	5	0.10416667	0.89619944
+objects music pavel	theorems ifl italian	9	0.18750000	1.46484677
+objects music pavel	thought	9	0.18750000	1.43220984
+objects music pavel	truth	5	0.10416667	1.66457004
+objects music pavel	truth through	5	0.10416667	1.84689160
+objects music pavel	truth through proof	5	0.10416667	1.98042299
+online	theory	7	0.14583333	2.34087435
+online	theory lecture	7	0.14583333	4.19296180
+online	theory lecture notes	7	0.14583333	4.41610536
+online books	theory	7	0.14583333	2.47440574
+online books	theory lecture	7	0.14583333	4.32649320
+online books	theory lecture notes	7	0.14583333	4.54963675
+open	open logic	5	0.14705882	4.28540681
+open	project	11	0.32352941	4.67590580
+open logic	project	11	0.32352941	5.21796918
+openlogicproject	org	9	0.26470588	5.87936076
+opens	print	6	0.17647059	3.90234287
+opens	reddit	6	0.17647059	3.75281114
+opens	share	6	0.17647059	2.71135726
+opens	twitter	6	0.17647059	3.75281114
+opens	window	6	0.17647059	2.83652041
+other	some	10	0.20833333	3.69524246
+other	study	9	0.18750000	2.62782415
+other	study guide	9	0.18750000	2.71559976
+other	teach	8	0.16666667	2.74586983
+other	teach yourself	8	0.16666667	2.85834781
+other	teach yourself logic	8	0.16666667	2.97167650
+other	yourself	8	0.16666667	2.75656512
+other	yourself logic	8	0.16666667	2.85834781
+other blogs	some	9	0.18750000	6.26200013
+other book	study	9	0.18750000	3.05451566
+other book	study guide	9	0.18750000	3.14229127
+other book	teach	8	0.16666667	3.17256134
+other book	teach yourself	8	0.16666667	3.28503932
+other book	teach yourself logic	8	0.16666667	3.39836801
+other book	yourself	8	0.16666667	3.18325663
+other book	yourself logic	8	0.16666667	3.28503932
+other book notes	study	9	0.18750000	3.16643358
+other book notes	study guide	9	0.18750000	3.25420919
+other book notes	teach	8	0.16666667	3.28447926
+other book notes	teach yourself	8	0.16666667	3.39695724
+other book notes	teach yourself logic	8	0.16666667	3.51028592
+other book notes	yourself	8	0.16666667	3.29517454
+other book notes	yourself logic	8	0.16666667	3.39695724
+page	report	9	0.23039216	3.40920171
+page	states listen	5	0.13848039	3.79471221
+page	united states listen	5	0.13848039	3.94886289
+papers	talks	9	0.18750000	4.62374472
+part	part part	7	0.16299020	5.66777243
+part	part part part	7	0.16299020	5.66777243
+part	plz	5	0.13848039	5.55843222
+part part	part part part	6	0.14215686	6.63096358
+pavel	phil	9	0.18750000	1.41777230
+pavel	quartet	9	0.18750000	3.25035376
+pavel	rants	9	0.18750000	1.72188491
+pavel	rants religion	9	0.18750000	1.84344012
+pavel	rants religion truth	5	0.10416667	1.80343478
+pavel	religion	9	0.18750000	1.78401670
+pavel	religion truth	5	0.10416667	1.74627637
+pavel	religion truth through	5	0.10416667	1.92859792
+pavel	thought	9	0.18750000	1.44937764
+pavel	truth	5	0.10416667	1.68173785
+pavel	truth through	5	0.10416667	1.86405940
+pavel	truth through proof	5	0.10416667	1.99759080
+pavel haas	phil	9	0.18750000	1.43084438
+pavel haas	quartet	9	0.18750000	3.26342585
+pavel haas	rants	9	0.18750000	1.73495700
+pavel haas	rants religion	9	0.18750000	1.85651220
+pavel haas	rants religion truth	5	0.10416667	1.81650686
+pavel haas	religion	9	0.18750000	1.79708878
+pavel haas	religion truth	5	0.10416667	1.75934845
+pavel haas	religion truth through	5	0.10416667	1.94167001
+pavel haas	thought	9	0.18750000	1.46244972
+pavel haas	through	5	0.10416667	1.87713149
+pavel haas	through proof	5	0.10416667	2.01066288
+pavel haas	through proof tyl	5	0.10416667	2.08477085
+pavel haas	truth	5	0.10416667	1.69480993
+pavel haas	truth through	5	0.10416667	1.87713149
+pavel haas	truth through proof	5	0.10416667	2.01066288
+peter	posted	9	0.18750000	5.59418182
+peter	smith	10	0.20833333	6.49277297
+peter smith	posted	9	0.18750000	6.34139622
+phi	philosophy	9	0.18750000	6.17412669
+phil	proof	5	0.10416667	2.00972347
+phil	proof tyl	5	0.10416667	2.09801608
+phil	rants	9	0.18750000	1.74820222
+phil	rants religion	9	0.18750000	1.86975742
+phil	rants religion truth	5	0.10416667	1.82975209
+phil	religion	9	0.18750000	1.81033400
+phil	religion truth	5	0.10416667	1.77259368
+phil	religion truth through	5	0.10416667	1.95491523
+phil	thought	9	0.18750000	1.47569495
+phil	through	5	0.10416667	1.89037671
+phil	through proof	5	0.10416667	2.02390810
+phil	through proof tyl	5	0.10416667	2.09801608
+phil	truth	5	0.10416667	1.70805516
+phil	truth through	5	0.10416667	1.89037671
+phil	truth through proof	5	0.10416667	2.02390810
+phil	tyl	8	0.16666667	2.12728646
+philosopher	stone	9	0.18750000	7.88184126
+please	try	6	0.17647059	3.44265621
+please	try again	6	0.17647059	3.54801673
+plus	snippets	9	0.18750000	4.05885188
+plus	students	10	0.20833333	3.74135554
+podger	rachel	9	0.18750000	7.88184126
+post	sent	6	0.17647059	4.54126850
+post	sent check	6	0.17647059	4.76441205
+posted	smith	9	0.18750000	5.59418182
+posts	share	6	0.17647059	2.90510752
+posts	sorry	6	0.17647059	3.43573577
+powered	proudly	10	0.20833333	6.39018638
+powered	wordpress	10	0.20833333	5.98472127
+print	window	6	0.17647059	3.59218794
+print opens	window	6	0.17647059	3.84812132
+problem	why	5	0.12132353	8.31715933
+proof	rants	5	0.10416667	2.31383608
+proof	rants religion	5	0.10416667	2.43539128
+proof	rants religion truth	5	0.10416667	2.98317262
+proof	religion	5	0.10416667	2.37596786
+proof	religion truth	5	0.10416667	2.92601420
+proof	religion truth through	5	0.10416667	3.10833576
+proof	through	5	0.10416667	3.04379724
+proof	truth	6	0.12500000	3.04379724
+proof	truth through	5	0.10416667	3.04379724
+proof	tyl	5	0.10416667	2.81070335
+proof tyl	rants	5	0.10416667	2.40212869
+proof tyl	rants religion	5	0.10416667	2.52368389
+proof tyl	rants religion truth	5	0.10416667	3.07146522
+proof tyl	religion	5	0.10416667	2.46426047
+proof tyl	religion truth	5	0.10416667	3.01430681
+proof tyl	religion truth through	5	0.10416667	3.19662837
+proof tyl	through	5	0.10416667	3.13208984
+proof tyl	truth	5	0.10416667	2.94976829
+proof tyl	truth through	5	0.10416667	3.13208984
+proudly	wordpress	10	0.20833333	5.98472127
+proudly powered	wordpress	10	0.20833333	6.67786845
+published	required	6	0.12500000	4.54963675
+published	required fields	6	0.12500000	4.73195831
+qiaochu	yuan	9	0.18750000	6.49554690
+rants	religion	9	0.18750000	2.11444662
+rants	religion truth	5	0.10416667	2.07670629
+rants	religion truth through	5	0.10416667	2.25902785
+rants	through	5	0.10416667	2.19448933
+rants	through proof	5	0.10416667	2.32802072
+rants	through proof tyl	5	0.10416667	2.40212869
+rants	truth	5	0.10416667	2.01216777
+rants	truth through	5	0.10416667	2.19448933
+rants	truth through proof	5	0.10416667	2.32802072
+rants	tyl	8	0.16666667	2.43139907
+rants religion	through	5	0.10416667	2.31604453
+rants religion	through proof	5	0.10416667	2.44957592
+rants religion	through proof tyl	5	0.10416667	2.52368389
+rants religion	truth	5	0.10416667	2.13372297
+rants religion	truth through	5	0.10416667	2.31604453
+rants religion	truth through proof	5	0.10416667	2.44957592
+rants religion	tyl	8	0.16666667	2.55295427
+rants religion truth	through	5	0.10416667	2.86382586
+rants religion truth	through proof	5	0.10416667	2.99735725
+rants religion truth	through proof tyl	5	0.10416667	3.07146522
+rants religion truth	tyl	5	0.10416667	2.63073198
+really	want	5	0.12132353	7.06873476
+reddit	share	6	0.17647059	3.31749307
+reddit	window	6	0.17647059	3.44265621
+reddit opens	share	6	0.17647059	3.49981462
+reddit opens	window	6	0.17647059	3.62497777
+religion	through	5	0.10416667	2.25662111
+religion	through proof	5	0.10416667	2.39015250
+religion	through proof tyl	5	0.10416667	2.46426047
+religion	truth	5	0.10416667	2.07429955
+religion	truth through	5	0.10416667	2.25662111
+religion	truth through proof	5	0.10416667	2.39015250
+religion	tyl	8	0.16666667	2.49353085
+religion truth	through	5	0.10416667	2.80666744
+religion truth	through proof	5	0.10416667	2.94019884
+religion truth	through proof tyl	5	0.10416667	3.01430681
+religion truth	tyl	5	0.10416667	2.57357356
+religion truth through	tyl	5	0.10416667	2.75589512
+reply	reply cancel	6	0.16789216	5.43016026
+report	states	8	0.20955882	3.61084804
+report	states listen	5	0.13848039	3.39850643
+report	united	8	0.20955882	3.61084804
+report	united states	8	0.20955882	3.80522545
+report	united states listen	5	0.13848039	3.55265711
+richard	zach	12	0.26715686	6.46437012
+rss	url	9	0.18750000	6.09008179
+rss feed	url	9	0.18750000	6.78322897
+save	website	5	0.10416667	4.78074847
+sceptical	thoughts	10	0.20833333	2.98898900
+scroll	top	7	0.14583333	8.13315569
+set	theory	8	0.16666667	4.67163032
+share	sorry	6	0.17647059	2.80666744
+share	twitter	6	0.17647059	3.31749307
+share	twitter opens	6	0.17647059	3.49981462
+share	window	6	0.17647059	2.40120234
+share posts	sorry	6	0.17647059	4.03044288
+snippets	students	10	0.20833333	3.87269154
+snippets plus	students	9	0.18750000	4.00371981
+some	there	5	0.12132353	6.26200013
+states	united	8	0.20955882	4.30347856
+states listen	united	5	0.13848039	4.09113694
+study	teach	9	0.18750000	2.95387214
+study	teach yourself	9	0.18750000	3.06635012
+study	teach yourself logic	9	0.18750000	3.17967881
+study	yourself	9	0.18750000	2.96456743
+study	yourself logic	9	0.18750000	3.06635012
+study guide	teach	9	0.18750000	3.04164775
+study guide	teach yourself	9	0.18750000	3.15412573
+study guide	teach yourself logic	9	0.18750000	3.26745442
+study guide	yourself	9	0.18750000	3.05234304
+study guide	yourself logic	9	0.18750000	3.15412573
+stuff	theorems	9	0.18750000	1.32153538
+stuff	theorems ifl	9	0.18750000	1.43656764
+stuff	theorems ifl italian	9	0.18750000	1.41742830
+stuff	theory	9	0.18750000	1.36185092
+stuff	theory geek	5	0.10416667	1.43656764
+tao	terence	9	0.18750000	6.49554690
+teach	yourself	9	0.18750000	3.20039614
+teach	yourself logic	9	0.18750000	3.30217883
+theorems	theory	6	0.13357843	1.08201380
+theorems	theory geek	5	0.10416667	1.49582056
+theorems	theory geek stuff	5	0.10416667	1.41243895
+theorems	thought	9	0.18750000	1.44404429
+theorems ifl	theory	5	0.10416667	0.94834944
+theorems ifl	theory geek	5	0.10416667	1.61085283
+theorems ifl	theory geek stuff	5	0.10416667	1.52747122
+theorems ifl	thought	9	0.18750000	1.55907656
+theorems ifl italian	theory	5	0.10416667	0.92921010
+theorems ifl italian	theory geek	5	0.10416667	1.59171349
+theorems ifl italian	theory geek stuff	5	0.10416667	1.50833188
+theorems ifl italian	thought	9	0.18750000	1.53993722
+through	truth	5	0.10416667	2.74212892
+through	tyl	5	0.10416667	2.69135660
+through proof	truth	5	0.10416667	2.87566032
+through proof	tyl	5	0.10416667	2.82488799
+through proof tyl	truth	5	0.10416667	2.94976829
+time	website	5	0.10416667	4.95510186
+truth	tyl	5	0.10416667	2.50903504
+truth through	tyl	5	0.10416667	2.69135660
+truth through proof	tyl	5	0.10416667	2.82488799
+twitter	window	6	0.17647059	3.44265621
+twitter opens	window	6	0.17647059	3.62497777
