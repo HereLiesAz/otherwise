@@ -1,0 +1,39 @@
+{
+  "documents": 236,
+  "fields": [
+    {
+      "sector": "society",
+      "field": "current_events",
+      "documents": 81,
+      "nodes": 2793,
+      "edges": 2818,
+      "nonempty_vectors": 829
+    },
+    {
+      "sector": "society",
+      "field": "politics",
+      "documents": 155,
+      "nodes": 6654,
+      "edges": 38244,
+      "nonempty_vectors": 4412
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "society",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
