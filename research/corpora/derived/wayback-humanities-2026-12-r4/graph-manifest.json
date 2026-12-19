@@ -1,0 +1,63 @@
+{
+  "documents": 576,
+  "fields": [
+    {
+      "sector": "humanities",
+      "field": "history",
+      "documents": 208,
+      "nodes": 5418,
+      "edges": 24118,
+      "nonempty_vectors": 3435
+    },
+    {
+      "sector": "humanities",
+      "field": "linguistics",
+      "documents": 163,
+      "nodes": 2831,
+      "edges": 5661,
+      "nonempty_vectors": 1497
+    },
+    {
+      "sector": "humanities",
+      "field": "literature",
+      "documents": 32,
+      "nodes": 854,
+      "edges": 3082,
+      "nonempty_vectors": 602
+    },
+    {
+      "sector": "humanities",
+      "field": "logic",
+      "documents": 41,
+      "nodes": 699,
+      "edges": 1534,
+      "nonempty_vectors": 390
+    },
+    {
+      "sector": "humanities",
+      "field": "philosophy",
+      "documents": 132,
+      "nodes": 10821,
+      "edges": 30923,
+      "nonempty_vectors": 3799
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "humanities",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}
