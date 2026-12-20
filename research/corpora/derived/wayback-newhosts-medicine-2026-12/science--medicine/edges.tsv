@@ -1,0 +1,2173 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+2019doi	accesspublished	5	0.10000000	3.78663317
+2019doi	doi	5	0.10000000	3.47569424
+2019doi	doi org	5	0.10000000	3.81044382
+2019doi	ebiom	5	0.10000000	3.67540754
+2019doi	https	5	0.10000000	3.87257560
+2019doi	https doi	5	0.10000000	4.02459181
+2019doi	https doi org	5	0.10000000	4.20393274
+2019doi	open	5	0.10000000	2.77289551
+2019doi	open accesspublished	5	0.10000000	3.91179631
+2019doi	org	5	0.10000000	3.31295981
+2019doi https	accesspublished	5	0.10000000	4.14330811
+2019doi https	doi	5	0.10000000	3.83236918
+2019doi https	doi org	5	0.10000000	4.16711876
+2019doi https	ebiom	5	0.10000000	4.03208248
+2019doi https	open	5	0.10000000	3.12957045
+2019doi https	open accesspublished	5	0.10000000	4.26847126
+2019doi https	org	5	0.10000000	3.66963476
+2019doi https doi	accesspublished	5	0.10000000	4.47978035
+2019doi https doi	ebiom	5	0.10000000	4.36855472
+2019doi https doi	open	5	0.10000000	3.46604269
+2019doi https doi	open accesspublished	5	0.10000000	4.60494349
+2019doi https doi	org	5	0.10000000	4.00610699
+3090d553	ad288fa52ace	7	0.17500000	8.36281582
+3rd	contains	6	0.15000000	3.12333895
+3rd	contains material	6	0.15000000	4.13493986
+3rd	contains material copyrighted	6	0.15000000	4.26847126
+3rd	copyrighted	6	0.15000000	3.91179631
+3rd	llc	6	0.15000000	3.56348962
+3rd	material	6	0.15000000	3.64943205
+3rd	material copyrighted	6	0.15000000	4.13493986
+3rd	parties	6	0.15000000	4.13493986
+3rd	webmd llc	6	0.15000000	3.66233545
+3rd	website	6	0.15000000	3.38116806
+3rd parties	contains	6	0.15000000	3.22869947
+3rd parties	contains material	6	0.15000000	4.24030038
+3rd parties	contains material copyrighted	6	0.15000000	4.37383177
+3rd parties	copyrighted	6	0.15000000	4.01715683
+3rd parties	llc	6	0.15000000	3.66885013
+3rd parties	material	6	0.15000000	3.75479256
+3rd parties	material copyrighted	6	0.15000000	4.24030038
+3rd parties	webmd llc	6	0.15000000	3.76769597
+3rd parties	website	6	0.15000000	3.48652858
+about	concerned	5	0.11000000	5.28221733
+about	country	9	0.19500000	3.65498987
+about	listen	10	0.22000000	0.75292241
+about	more	6	0.14000000	3.69809722
+about	news	10	0.21000000	1.30320345
+about	news stories	9	0.19000000	3.20277578
+about	people	6	0.14000000	4.43237169
+about	problem	6	0.13500000	3.08088597
+about	situation	6	0.12500000	4.97473263
+about	stories	9	0.19000000	3.05475286
+about	talk	5	0.11500000	5.97536451
+about	why	6	0.13500000	3.05061120
+above	image	17	0.38500000	3.40989612
+above	image listen	13	0.30000000	4.98498455
+above	linking	5	0.11000000	3.50789809
+above	listen	21	0.48000000	1.55430192
+above	news	6	0.14500000	0.95405062
+above	question	9	0.21000000	3.17889819
+above	report	10	0.23500000	2.00288442
+above image	listen	15	0.34500000	2.43610845
+above image	question	9	0.21000000	4.39094641
+above image listen	listen	13	0.30000000	2.39075619
+above image listen	question	9	0.20500000	4.46125854
+above report	listen	9	0.21000000	2.91153215
+acad	natl	7	0.14000000	5.81337065
+acad	proc	7	0.14000000	5.40790554
+acad	proc natl	7	0.14000000	6.10105272
+acad	sci	7	0.14000000	5.40790554
+acad sci	natl	7	0.14000000	6.10105272
+acad sci	proc	7	0.14000000	5.69558761
+acad sci	proc natl	7	0.14000000	6.38873479
+access	elsevier	10	0.20000000	4.17749948
+access	license	10	0.20000000	3.79846763
+access	license policy	10	0.20000000	5.23355215
+access	open	10	0.20000000	3.46604269
+access	policy	10	0.20000000	4.67393637
+access license	elsevier	10	0.20000000	4.68832510
+access license	open	10	0.20000000	3.97686831
+access license	policy	10	0.20000000	5.18476199
+access license policy	elsevier	10	0.20000000	5.09379021
+access license policy	open	10	0.20000000	4.38233342
+accesspublished	doi	10	0.20000000	3.63821316
+accesspublished	doi org	10	0.20000000	3.97296275
+accesspublished	https	10	0.20000000	4.03509453
+accesspublished	https doi	10	0.20000000	4.18711074
+accesspublished	https doi org	10	0.20000000	4.36645167
+accesspublished	open	10	0.20000000	2.93541443
+accesspublished	org	10	0.20000000	3.47547874
+accompanying	box	10	0.22000000	6.43327265
+accompanying	listen	8	0.17500000	1.85175969
+accompanying	message	5	0.11000000	4.64788263
+accompanying box	listen	8	0.17500000	2.42382894
+accompanying box	message	5	0.11000000	5.21995188
+according	instructions	5	0.10000000	5.91477076
+according	manufacturer	6	0.12000000	7.52783844
+account	address	9	0.18000000	3.33705736
+account	address matches	9	0.18000000	4.42262194
+account	create	9	0.18000000	4.13493986
+account	don	9	0.18000000	4.64576549
+account	email	9	0.18000000	2.69985534
+account	free	9	0.18000000	4.99060597
+account	login	9	0.18000000	6.03205985
+account	matches	9	0.18000000	4.24030038
+account	sent	9	0.18000000	3.78957868
+account	valid	9	0.18000000	4.24030038
+acids	nucleic	5	0.10000000	7.13067214
+acids	res	5	0.10000000	6.05453271
+acids res	nucleic	5	0.10000000	7.82381932
+activation	cells	5	0.10000000	5.08513215
+adaptations	article	8	0.16000000	3.15975149
+adaptations	distribute	8	0.16000000	5.96752133
+adaptations	distribute translations	8	0.16000000	6.37298644
+adaptations	translations	8	0.16000000	5.96752133
+add	alerts	5	0.12500000	4.35185287
+add	bymendeley	11	0.22000000	4.35185287
+add	email	5	0.12500000	2.04129960
+add	email alerts	5	0.12500000	5.04500005
+add	librarypowered	11	0.22000000	4.63953494
+add	librarypowered bymendeley	11	0.22000000	5.04500005
+add	list	12	0.24000000	5.04500005
+add	online	11	0.22000000	4.35185287
+add	online librarypowered	11	0.22000000	5.04500005
+add	online librarypowered bymendeley	11	0.22000000	5.73814723
+add	reading	12	0.24000000	4.69669335
+add	reading list	12	0.24000000	5.73814723
+added	study	7	0.14000000	5.20156911
+added	value	7	0.14000000	7.19966501
+added value	study	7	0.14000000	5.89471629
+additional	resources	6	0.15000000	8.51696650
+address	below	6	0.13000000	5.00591870
+address	button	9	0.18000000	3.44241788
+address	clicking	9	0.18000000	3.24174718
+address	email	12	0.25500000	2.65574464
+address	entering	9	0.18000000	3.33705736
+address	matches	9	0.18000000	3.84788299
+address	password	9	0.18000000	2.74927070
+address	password button	9	0.18000000	3.56020091
+address	please	5	0.12000000	2.89344049
+address	reset	9	0.18000000	3.24174718
+address	reset password	9	0.18000000	3.69373231
+address	reset password button	9	0.18000000	3.69373231
+address	valid	9	0.18000000	3.84788299
+address	valid account	9	0.18000000	4.03020454
+address matches	email	9	0.18000000	3.39300252
+address matches	sent	9	0.18000000	4.48272586
+address matches	valid	9	0.18000000	4.93344756
+address matches	valid account	9	0.18000000	5.11576912
+ads	disable	7	0.14000000	6.79419990
+ads	flag	7	0.14000000	6.79419990
+ads flag	disable	7	0.14000000	7.48734708
+after	cell	6	0.12000000	2.99817581
+after	cells	5	0.10000000	2.68723688
+after	data	5	0.10000000	3.35275212
+after	each	5	0.10000000	4.27324454
+after	fig	6	0.12000000	3.12891000
+after	into	5	0.10000000	5.73607897
+after	patients	6	0.12500000	3.86567638
+after	results	5	0.10000000	4.89529579
+after	treatment	5	0.10500000	5.45818491
+after	weeks	6	0.13000000	6.52453633
+against	fight	7	0.16000000	6.75910858
+against	part	7	0.16000000	2.69758856
+against	part part	5	0.11500000	3.48114384
+age	years	8	0.18000000	8.33464494
+aids	hiv	6	0.15000000	8.51696650
+ais	fran	6	0.15000000	8.51696650
+alert	citation	11	0.22000000	5.93674967
+alert	create	11	0.22000000	5.33891267
+alert	create citation	11	0.22000000	7.03536196
+alerts	email	5	0.12500000	3.61614607
+alerts	manage	5	0.12500000	6.21438141
+alerts	manage email	5	0.12500000	7.31299369
+all	animal	5	0.10000000	3.74154734
+all	authors	8	0.16000000	4.11974342
+all	available	8	0.16000000	4.42512507
+all	available evidence	6	0.12000000	4.69705878
+all	cells	5	0.10000000	1.55290650
+all	copyright	6	0.15000000	3.31076442
+all	copyright copyright	6	0.15000000	3.31076442
+all	data	7	0.14000000	2.55489398
+all	evidence	6	0.12000000	3.57782721
+all	experiments	6	0.12000000	4.61701607
+all	implications	7	0.14000000	4.07801957
+all	listen	8	0.18500000	0.00000000
+all	material	6	0.15000000	2.82525661
+all	news	7	0.16000000	0.44611119
+all	news report	5	0.11500000	0.75928328
+all	over	8	0.17500000	4.58884520
+all	patients	6	0.12500000	2.73134601
+all	protected	6	0.15000000	3.19298139
+all	report	5	0.11500000	0.68185154
+all	samples	5	0.10000000	4.69705878
+all	stories	5	0.11000000	1.92305061
+all	study	5	0.10000000	2.36249064
+all	three	6	0.12000000	4.52520853
+all	types	5	0.10500000	4.15806228
+all	used	5	0.10000000	3.19855243
+all	website	6	0.15000000	2.55699262
+all material	copyright	6	0.15000000	5.05123060
+all material	copyright copyright	6	0.15000000	5.05123060
+all material	protected	6	0.15000000	4.93344756
+all material	website	6	0.15000000	4.29745879
+all over	news	5	0.11500000	2.40972092
+all over	news report	5	0.11500000	3.05313469
+all over	report	5	0.11500000	2.97570295
+allergy	immunology	7	0.17500000	8.36281582
+analysis	cell	5	0.10000000	2.27989266
+analysis	cells	5	0.10000000	2.15127528
+analysis	collection	5	0.10000000	4.16402545
+analysis	data	9	0.18000000	3.40457718
+analysis	design	5	0.10000000	3.92806121
+analysis	expression	5	0.10000000	2.73820025
+analysis	fig	7	0.14000000	2.74709908
+analysis	gene	6	0.12000000	4.30681616
+analysis	interpretation	5	0.10000000	4.04266459
+analysis	performed	7	0.14000000	4.88996245
+analysis	performed using	5	0.10000000	5.98857474
+analysis	statistical	7	0.14000000	5.98857474
+analysis	study	5	0.10000000	2.96085942
+analysis	test	5	0.10000000	5.29542756
+analysis	using	8	0.16000000	3.54351400
+analysis	writing	5	0.10000000	4.37913682
+animal	approved	5	0.10000000	7.27377298
+animal	conducted	5	0.10000000	7.27377298
+animal	models	5	0.10000000	7.27377298
+animal	use	6	0.12000000	4.45289025
+anova	one	5	0.10000000	5.27437415
+anova	one way	5	0.10000000	7.75928080
+anova	way	6	0.12000000	6.91198294
+answer	question	5	0.11000000	4.66965981
+answer	see	5	0.11000000	5.27959609
+anti	antibody	6	0.12000000	8.74011005
+any	declare	5	0.12500000	4.27558219
+any	fuck	7	0.15000000	5.15659111
+any	hell	10	0.20500000	5.15659111
+any	idea	16	0.34000000	5.36272332
+any	interest	5	0.12000000	4.12005125
+any	must	5	0.12500000	4.46344393
+any	must declare	5	0.12500000	4.86890904
+any	tone	5	0.12500000	4.17576186
+any	topic	5	0.12500000	4.06243317
+any idea	fuck	7	0.15000000	6.55687172
+any idea	hell	10	0.20500000	6.55687172
+appendix	supplementary	7	0.14000000	7.27377298
+arrive	bar	7	0.16500000	2.95306550
+arrive	listen	10	0.21000000	1.17693109
+arrive	page	5	0.11000000	2.06614189
+arrive	part	14	0.32000000	2.38437319
+arrive	plz	5	0.11500000	2.67663665
+arrive	top	6	0.13500000	5.79048635
+arrive	wives	6	0.13500000	3.10185424
+article	captiondownloadsee	12	0.24000000	3.44743356
+article	captiondownloadsee figure	12	0.24000000	3.85289867
+article	comments	5	0.12000000	1.62827512
+article	distribute	8	0.16000000	3.44743356
+article	distribute translations	8	0.16000000	3.85289867
+article	distribution	8	0.16000000	2.24346076
+article	extracts	10	0.20000000	2.60013570
+article	figure	12	0.24000000	2.95341506
+article	final	10	0.20000000	3.44743356
+article	following	14	0.29500000	2.30101806
+article	hide	12	0.24000000	3.15975149
+article	hide captiondownloadsee	12	0.24000000	3.85289867
+article	hide captiondownloadsee figure	12	0.24000000	4.54604585
+article	info	11	0.22000000	4.54604585
+article	news	9	0.20500000	0.00000000
+article	only	9	0.18500000	2.51860910
+article	other	10	0.20000000	2.05490865
+article	other works	10	0.20000000	2.93660794
+article	page	5	0.11500000	0.21074629
+article	part	6	0.13500000	0.00000000
+article	portions	10	0.20000000	2.75428638
+article	private	8	0.16000000	2.75428638
+article	private use	8	0.16000000	3.15975149
+article	private use only	8	0.16000000	3.44743356
+article	read	11	0.24000000	2.13872544
+article	really	5	0.11000000	1.26718732
+article	redistribute	10	0.20000000	3.15975149
+article	republish	10	0.20000000	3.15975149
+article	reuse	10	0.20000000	2.93660794
+article	reuse portions	10	0.20000000	2.93660794
+article	sciencedirect	11	0.22000000	3.85289867
+article	sciencedirectaccess	11	0.22000000	3.85289867
+article	translate	10	0.20000000	2.44191170
+article	translations	8	0.16000000	3.44743356
+article	use	8	0.16000000	2.01284519
+article	use only	8	0.16000000	2.93660794
+article	version	8	0.17000000	4.02935511
+article	viewpoint	7	0.15500000	3.67596796
+article	web	6	0.13000000	1.50152341
+article	works	10	0.20000000	2.93660794
+article	world	9	0.19500000	1.86572706
+article private	distribution	8	0.16000000	4.54040497
+article private	only	8	0.16000000	4.67037130
+article private	translate	8	0.16000000	4.51571236
+article private	use	8	0.16000000	4.30978941
+article private	use only	8	0.16000000	5.23355215
+article private use	distribution	8	0.16000000	5.05123060
+article private use	only	8	0.16000000	5.18119692
+article private use	translate	8	0.16000000	5.02653798
+articles	author	12	0.24000000	5.62960854
+articles	new	5	0.12500000	4.23993008
+articles	receive	5	0.12500000	3.83086784
+articles	search	12	0.24000000	6.24141008
+assay	using	5	0.10000000	6.00736724
+associated	cancer	6	0.13000000	4.98864711
+associated	cells	5	0.10000000	3.57000491
+associated	expression	5	0.10000000	4.15692988
+associated	levels	6	0.12500000	6.04121272
+association	between	5	0.10500000	6.48881825
+attitude	same	5	0.11000000	5.77612648
+attribution	commons	10	0.20000000	3.39777580
+attribution	creative	10	0.20000000	3.41612494
+attribution	creative commons	10	0.20000000	3.71622953
+attribution	license	10	0.20000000	2.97429218
+attribution	license creative	10	0.20000000	3.62091935
+attribution	license creative commons	10	0.20000000	4.00391160
+attribution	noderivs	8	0.16000000	3.08762087
+attribution	noncommercial	8	0.16000000	3.23072171
+attribution	noncommercial noderivs	8	0.16000000	3.31076442
+attribution	user	10	0.20000000	3.17100248
+attribution	user license	10	0.20000000	3.41612494
+attribution	user license creative	10	0.20000000	3.74154734
+attribution noncommercial	commons	8	0.16000000	3.52880406
+attribution noncommercial	creative	8	0.16000000	3.54715320
+attribution noncommercial	creative commons	8	0.16000000	3.84725779
+attribution noncommercial	license	8	0.16000000	3.10532045
+attribution noncommercial	license creative	8	0.16000000	3.75194761
+attribution noncommercial	license creative commons	8	0.16000000	4.13493986
+attribution noncommercial	noderivs	8	0.16000000	3.44179268
+attribution noncommercial	user	8	0.16000000	3.30203074
+attribution noncommercial	user license	8	0.16000000	3.54715320
+attribution noncommercial	user license creative	8	0.16000000	3.87257560
+attribution noncommercial noderivs	commons	8	0.16000000	3.63416458
+attribution noncommercial noderivs	creative	8	0.16000000	3.65251372
+attribution noncommercial noderivs	creative commons	8	0.16000000	3.95261831
+attribution noncommercial noderivs	license	8	0.16000000	3.21068096
+attribution noncommercial noderivs	license creative	8	0.16000000	3.85730813
+attribution noncommercial noderivs	license creative commons	8	0.16000000	4.24030038
+attribution noncommercial noderivs	user	8	0.16000000	3.40739126
+attribution noncommercial noderivs	user license	8	0.16000000	3.65251372
+attribution noncommercial noderivs	user license creative	8	0.16000000	3.97793612
+author	contributions	8	0.16000000	6.74201415
+author	corresponding	7	0.14500000	6.74201415
+author	footnotes	5	0.10000000	5.35571979
+author	search	12	0.24000000	6.04886697
+authors	elsevier	7	0.14000000	4.38294345
+authors	interest	5	0.10500000	4.91328189
+authors	published	8	0.16500000	5.47997596
+authors published	elsevier	7	0.14000000	5.78693739
+available	evidence	6	0.12000000	5.67496833
+available	implications	7	0.14000000	6.17516069
+available evidence	implications	6	0.12000000	6.58062580
+background	background listen	11	0.24000000	2.13263672
+background	background thumbnail	8	0.17500000	2.76536485
+background	background thumbnail image	8	0.17500000	2.94089836
+background	ground	12	0.25500000	2.91068156
+background	ground listen	12	0.25500000	2.83499533
+background	image	14	0.31000000	2.18430873
+background	internet	7	0.15500000	1.99355105
+background	internet listen	6	0.13500000	2.24087315
+background	listen	21	0.47000000	0.52433216
+background	news	21	0.47000000	1.12113322
+background	news listen	5	0.10500000	2.92624608
+background	news page	12	0.26500000	1.65411780
+background	news report	21	0.47000000	1.76454700
+background	pictures	5	0.11000000	3.77464647
+background	radio	9	0.20000000	2.49239968
+background	radio listen	8	0.18000000	2.26673925
+background	report	21	0.47000000	1.68711526
+background	see	7	0.15500000	2.47623571
+background	thumbnail	12	0.26000000	2.22595663
+background	thumbnail image	12	0.26000000	2.67171228
+background listen	background thumbnail	8	0.17500000	2.96962622
+background listen	background thumbnail image	8	0.17500000	3.14515972
+background listen	ground	11	0.23000000	3.01175869
+background listen	ground listen	11	0.23000000	2.93607246
+background listen	internet	5	0.11500000	1.89931942
+background listen	internet listen	5	0.11500000	2.28479186
+background listen	listen	19	0.42000000	0.61611554
+background listen	news	19	0.42000000	1.21291660
+background listen	news page	12	0.26500000	1.85837917
+background listen	news report	19	0.42000000	1.85633038
+background listen	page	12	0.26500000	1.69142862
+background listen	radio	7	0.15500000	2.44176879
+background listen	radio listen	7	0.15500000	2.32146888
+background listen	report	19	0.42000000	1.77889864
+background listen	thumbnail	9	0.19500000	2.14253592
+background listen	thumbnail image	8	0.17500000	2.48007799
+background thumbnail	image	12	0.26000000	3.16126051
+background thumbnail	listen	10	0.22000000	0.91806946
+background thumbnail	news	11	0.24000000	1.60188190
+background thumbnail	news report	10	0.21500000	2.13529478
+background thumbnail	report	10	0.21500000	2.05786304
+background thumbnail	thumbnail	5	0.11500000	2.56304957
+background thumbnail image	listen	10	0.22000000	1.09360296
+background thumbnail image	news	11	0.24000000	1.77741540
+background thumbnail image	news report	10	0.21500000	2.31082828
+background thumbnail image	report	10	0.21500000	2.23339654
+background thumbnail image	thumbnail	5	0.11500000	2.73858308
+bad	listen	6	0.13500000	2.20003583
+bad	too	6	0.14000000	7.91083070
+bar	bar bar	17	0.39500000	4.12212673
+bar	bar bar bar	9	0.21000000	3.98436701
+bar	bar failed	5	0.12000000	4.92882861
+bar	bar part	7	0.16500000	3.36274114
+bar	downloads	9	0.20000000	4.92882861
+bar	failed	13	0.29000000	2.62280118
+bar	listen	20	0.46000000	0.44398546
+bar	news	11	0.25000000	0.43102095
+bar	note	5	0.11500000	3.12984890
+bar	page	8	0.17500000	1.01338290
+bar	part	21	0.48000000	1.27277371
+bar	part bar	9	0.21000000	3.45156248
+bar	part bar part	5	0.12000000	4.21506215
+bar	part part	11	0.25500000	1.75404811
+bar	part part part	9	0.21000000	2.13416394
+bar	pix	6	0.14500000	3.55992600
+bar	plg	5	0.11000000	2.02341898
+bar	plz	16	0.37000000	2.32814294
+bar	plz part	9	0.21500000	2.65934347
+bar	wives	16	0.37000000	2.59301787
+bar	wives bar	7	0.15500000	4.31976455
+bar	www	5	0.12000000	2.89739629
+bar	yfrog	5	0.12000000	3.50171226
+bar bar	bar bar bar	8	0.18500000	5.67080083
+bar bar	listen	5	0.11000000	0.82642487
+bar bar	part	8	0.19500000	2.18517269
+bar bar bar	part	6	0.14500000	2.38292538
+bar listen	listen	7	0.16000000	2.40697614
+bar listen	part	5	0.10500000	2.77199130
+bar part	part	9	0.20500000	2.34873781
+bar part	part bar	6	0.14000000	4.97283760
+bar part	part part	6	0.14000000	3.08116722
+bar part	part part part	6	0.14000000	3.65543907
+based	evidence	5	0.11500000	6.92773129
+before	evidence	6	0.12000000	6.15454141
+before	study	7	0.14000000	5.27567708
+believers	listen	9	0.20000000	2.91153215
+below	listed	5	0.11500000	8.02634358
+best	get	7	0.15000000	3.69894555
+best	same	6	0.13000000	4.35209179
+best	same sex	6	0.13000000	5.13283703
+best	sex	6	0.13000000	4.70723181
+between	difference	7	0.15000000	6.48881825
+between	differences	5	0.10500000	6.48881825
+between	expression	6	0.12000000	3.42076532
+between	fig	5	0.10000000	2.91087036
+between	groups	5	0.10500000	5.12662144
+between	link	6	0.13000000	3.76046278
+between	one	5	0.11000000	4.09922178
+between	positive	5	0.11000000	5.45272632
+between	significant	5	0.10500000	4.42739522
+bible	read	5	0.10000000	5.63964246
+biol	cell	6	0.12000000	4.60761372
+biol	chem	5	0.10000000	8.13397425
+bit	get	16	0.36000000	3.68059641
+bit	http	10	0.21500000	5.86930839
+bit	listen	8	0.18500000	0.94650096
+bit	little	16	0.36000000	5.14661022
+bit	more	9	0.20000000	4.42162244
+bit more	get	6	0.13000000	4.11084155
+bit more	little	8	0.18000000	5.90227776
+body	weight	6	0.12500000	8.69928806
+book	failed	5	0.11500000	5.55169343
+both	cell	5	0.10000000	3.77866500
+both	expression	5	0.10000000	4.23697259
+both	fig	6	0.12000000	4.09172075
+both	vivo	5	0.10000000	7.48734708
+box	listen	9	0.19500000	1.92113344
+box	message	5	0.11000000	4.60904279
+breast	cancer	6	0.13000000	6.24141008
+business	medicine	8	0.20000000	5.98062768
+button	clicking	9	0.18000000	3.73952509
+button	contains	9	0.18000000	3.22869947
+button	email	9	0.18000000	2.80521585
+button	email address	9	0.18000000	4.05797882
+button	password	9	0.18000000	3.24704861
+button	receive	9	0.18000000	3.39837406
+button	reset	9	0.18000000	3.73952509
+button	reset password	9	0.18000000	4.19151022
+bymendeley	librarypowered	11	0.22000000	5.64906760
+bymendeley	online	11	0.22000000	5.36138552
+bymendeley	online librarypowered	11	0.22000000	6.05453271
+cancer	cell	7	0.14000000	2.86920023
+cancer	cells	5	0.10000000	2.40411062
+cancer	colorectal	5	0.11000000	6.24141008
+cancer	data	5	0.10000000	3.06962586
+cancer	expression	5	0.10000000	2.99103559
+cancer	lung	5	0.10500000	6.24141008
+cancer	new	5	0.11000000	3.41894953
+cancer	res	5	0.10000000	4.06665836
+cancer	signaling	5	0.10000000	5.45295272
+cancer	therapy	5	0.10500000	6.24141008
+cancer	types	6	0.13000000	5.22284050
+captiondownloadsee	figure	12	0.24000000	5.35571979
+captiondownloadsee	hide	12	0.24000000	5.56205622
+captiondownloadsee figure	hide	12	0.24000000	5.96752133
+care	critical	7	0.17000000	8.39180336
+careful	why	7	0.15500000	5.69757371
+cell	cells	8	0.16000000	1.84645370
+cell	culture	6	0.12000000	4.60761372
+cell	derived	7	0.14000000	4.21522070
+cell	different	5	0.10000000	3.28222811
+cell	epithelial	5	0.10000000	3.26783938
+cell	expression	6	0.12000000	2.14569659
+cell	fig	6	0.12000000	1.81812319
+cell	function	5	0.10000000	4.42529217
+cell	gene	6	0.12000000	3.53199095
+cell	growth	5	0.10000000	4.52060235
+cell	human	6	0.12000000	2.77503226
+cell	immune	6	0.12000000	5.21374953
+cell	including	5	0.10000000	3.90541671
+cell	induces	5	0.10000000	5.21374953
+cell	line	5	0.10000000	5.21374953
+cell	lines	7	0.14000000	4.26928792
+cell	mol	6	0.12000000	4.60761372
+cell	mouse	5	0.10000000	3.77866500
+cell	non	5	0.10000000	3.15962579
+cell	other	7	0.14000000	2.36593738
+cell	potential	5	0.10000000	5.21374953
+cell	primary	5	0.10000000	4.33828079
+cell	signaling	6	0.12000000	4.60761372
+cell	study	7	0.14000000	2.52250644
+cell	survival	5	0.10000000	5.21374953
+cell	tissue	6	0.12000000	5.21374953
+cell	treatment	5	0.10000000	4.09860794
+cell	used	5	0.10000000	3.02209599
+cell	using	5	0.10000000	2.29868516
+cell	vitro	5	0.10000000	4.52060235
+cell	within	5	0.10000000	4.52060235
+cell lines	cells	6	0.12000000	5.08513215
+cells	culture	5	0.10000000	4.29667479
+cells	cultured	6	0.12000000	5.08513215
+cells	derived	6	0.12000000	3.93245264
+cells	detected	5	0.10000000	5.08513215
+cells	different	5	0.10000000	3.15361074
+cells	expressed	7	0.14000000	4.48551103
+cells	expression	7	0.14000000	2.17122989
+cells	fig	7	0.14000000	1.84365649
+cells	following	5	0.10000000	1.75829918
+cells	function	6	0.12000000	4.47899634
+cells	human	8	0.16000000	2.93409695
+cells	increased	5	0.10000000	3.79040498
+cells	into	6	0.12000000	4.47899634
+cells	level	5	0.10000000	5.08513215
+cells	lines	6	0.12000000	3.98651986
+cells	mice	5	0.10000000	4.39198497
+cells	more	5	0.10000000	2.47139263
+cells	mouse	5	0.10000000	3.65004762
+cells	non	5	0.10000000	3.03100841
+cells	only	5	0.10000000	2.44250975
+cells	positive	5	0.10000000	3.95373004
+cells	primary	7	0.14000000	4.54613565
+cells	reduced	5	0.10000000	4.39198497
+cells	shown	8	0.16000000	4.59962433
+cells	significantly	5	0.10000000	3.24458251
+cells	study	5	0.10000000	2.05741683
+cells	treated	6	0.12000000	5.08513215
+cells	type	6	0.12000000	5.08513215
+cells	using	6	0.12000000	2.35238933
+cells	vitro	5	0.10000000	4.39198497
+cells	well	6	0.12000000	4.08879871
+cells	while	5	0.10000000	5.08513215
+cells	within	5	0.10000000	4.39198497
+center	medicine	5	0.11000000	5.31047001
+center	university	5	0.10500000	6.02533647
+changes	significant	5	0.11000000	6.81221841
+children	sex	5	0.11000000	5.07917423
+children	wives	9	0.20500000	4.84872539
+citation	create	11	0.22000000	5.33891267
+citation	export	11	0.22000000	7.03536196
+citation alert	create	11	0.22000000	6.43752496
+clicking	email	9	0.18000000	2.60454516
+clicking	email address	9	0.18000000	3.85730813
+clicking	entering	9	0.18000000	3.63416458
+clicking	password	9	0.18000000	3.04637791
+clicking	password button	9	0.18000000	3.85730813
+clicking	receive	9	0.18000000	3.19770337
+clicking	reset	9	0.18000000	3.53885440
+clicking	reset password	9	0.18000000	3.99083952
+clicking	reset password button	9	0.18000000	3.99083952
+clinical	patients	5	0.10000000	5.34728092
+clinical	study	5	0.10000000	5.20156911
+collection	data	6	0.12000000	4.10841965
+collection	design	5	0.10000000	5.03736878
+collection	interpretation	5	0.10000000	5.15197217
+collection	study	5	0.10000000	4.07016700
+collection	writing	5	0.10000000	5.48844440
+com	www	5	0.12000000	6.70867773
+comment	commenting	5	0.12500000	4.82808704
+comment	limited	5	0.12500000	4.96161844
+comment	medical	5	0.12500000	4.45308114
+comment	medical professionals	5	0.12500000	5.29809067
+comment	please	5	0.12500000	4.20214861
+comment	professionals	5	0.12500000	4.96161844
+comment please	commenting	5	0.12500000	5.01040860
+comment please	limited	5	0.12500000	5.14393999
+comment please	medical	5	0.12500000	4.63540270
+comment please	medical professionals	5	0.12500000	5.48041223
+comment please	professionals	5	0.12500000	5.14393999
+commentary	expert	8	0.20000000	8.22928443
+commenting	guide	5	0.12500000	5.54826290
+commenting	limited	5	0.12500000	4.67393637
+commenting	medical	5	0.12500000	4.16539907
+commenting	medical professionals	5	0.12500000	5.01040860
+commenting	please	5	0.12500000	3.91446654
+commenting	professionals	5	0.12500000	4.67393637
+comments	medscape	8	0.20000000	3.23834177
+comments	medscape net	5	0.12500000	4.03057985
+comments	moderated	5	0.12500000	5.12919214
+comments	net	5	0.12500000	3.74289778
+comments	news	6	0.15000000	0.81370603
+comments	news medscape	5	0.12500000	3.87642917
+comments	news medscape net	5	0.12500000	4.03057985
+comments	news tips	5	0.12500000	3.62511474
+comments	please	5	0.12500000	3.11695935
+comments	please see	5	0.12500000	5.12919214
+comments	responses	5	0.12500000	4.43604496
+comments	responses please	5	0.12500000	5.12919214
+comments	responses please see	5	0.12500000	5.82233932
+comments	see	5	0.12500000	3.09579453
+comments	send	5	0.12500000	3.62511474
+comments	tips	5	0.12500000	3.62511474
+commercial	non	8	0.16000000	5.31016326
+commercial	purposes	10	0.20000000	5.36822706
+commercial	sell	10	0.20000000	5.50798900
+commercial	use	10	0.20000000	4.58422625
+commercial purposes	non	8	0.16000000	5.61554490
+commercial purposes	sell	10	0.20000000	5.81337065
+commercial purposes	use	10	0.20000000	4.88960790
+commons	creative	10	0.20000000	3.45184302
+commons	license	10	0.20000000	3.01001027
+commons	license creative	10	0.20000000	3.65663743
+commons	noderivs	8	0.16000000	3.12333895
+commons	noncommercial	8	0.16000000	3.26643980
+commons	noncommercial noderivs	8	0.16000000	3.34648250
+commons	user	10	0.20000000	3.20672056
+commons	user license	10	0.20000000	3.45184302
+commons	user license creative	10	0.20000000	3.77726542
+commons attribution	creative	10	0.20000000	3.72150659
+commons attribution	license	10	0.20000000	3.27967383
+commons attribution	license creative	10	0.20000000	3.92630100
+commons attribution	noderivs	8	0.16000000	3.39300252
+commons attribution	noncommercial	8	0.16000000	3.53610336
+commons attribution	noncommercial noderivs	8	0.16000000	3.61614607
+commons attribution	user	10	0.20000000	3.47638413
+commons attribution	user license	10	0.20000000	3.72150659
+commons attribution	user license creative	10	0.20000000	4.04692899
+commons attribution noncommercial	creative	8	0.16000000	3.90382814
+commons attribution noncommercial	license	8	0.16000000	3.46199539
+commons attribution noncommercial	license creative	8	0.16000000	4.10862256
+commons attribution noncommercial	noderivs	8	0.16000000	3.79846763
+commons attribution noncommercial	user	8	0.16000000	3.65870569
+commons attribution noncommercial	user license	8	0.16000000	3.90382814
+commons attribution noncommercial	user license creative	8	0.16000000	4.22925054
+commun	nat	5	0.10000000	8.13397425
+compared	control	6	0.12000000	5.57216209
+compared	expression	5	0.10000000	3.58638502
+compared	fig	8	0.16000000	3.72881525
+compared	higher	6	0.12500000	5.54477583
+compared	patients	5	0.10000000	3.95475601
+compared	reduced	5	0.10000000	6.14361234
+compared	significant	5	0.10000000	4.72654632
+competing	declaration	6	0.12000000	7.15314499
+competing	interest	5	0.10000000	5.81650054
+competing interest	declaration	5	0.10000000	7.75928080
+concerned	why	5	0.11000000	5.00442653
+concerned about	why	5	0.11000000	5.69757371
+conditions	procedures	8	0.20000000	6.17516069
+conditions	related	8	0.20000000	5.82685400
+conditions	under	6	0.12000000	7.27377298
+conditions procedures	related	8	0.20000000	6.78236544
+conflicts	declare	6	0.14000000	5.27274787
+conflicts	interest	9	0.20500000	5.53940648
+conflicts	interest related	5	0.12500000	7.13904039
+conflicts	related	5	0.12500000	5.22211778
+consistent	reports	5	0.10000000	8.92243161
+console	gpt	7	0.14000000	6.79419990
+console	open	7	0.14000000	3.97686831
+console	open gpt	7	0.14000000	7.48734708
+contact	please	7	0.15000000	4.20214861
+contact	problem	7	0.15000000	3.93608901
+contact	problem please	7	0.15000000	6.03205985
+contact	similar	7	0.15000000	4.65413374
+contact	similar problem	7	0.15000000	5.33061387
+contact	similar problem please	7	0.15000000	6.72520703
+contains	copyrighted	6	0.15000000	3.12333895
+contains	email	9	0.18000000	2.09371954
+contains	link	9	0.18000000	3.02299098
+contains	llc	6	0.15000000	2.77503226
+contains	material	6	0.15000000	2.86097469
+contains	material copyrighted	6	0.15000000	3.34648250
+contains	parties	6	0.15000000	3.34648250
+contains	password	9	0.18000000	2.53555229
+contains	password button	9	0.18000000	3.34648250
+contains	receive	9	0.18000000	2.68687774
+contains	reset password button	9	0.18000000	3.48001390
+contains	resetting	9	0.18000000	3.34648250
+contains	secure	9	0.18000000	3.63416458
+contains	secure link	9	0.18000000	3.81648613
+contains	webmd	6	0.15000000	2.91361842
+contains	webmd llc	6	0.15000000	2.87387809
+contains	website	6	0.15000000	2.59271070
+contains material	copyrighted	6	0.15000000	4.13493986
+contains material	llc	6	0.15000000	3.78663317
+contains material	parties	6	0.15000000	4.35808342
+contains material	webmd	6	0.15000000	3.92521933
+contains material	webmd llc	6	0.15000000	3.88547900
+contains material	website	6	0.15000000	3.60431161
+contains material copyrighted	llc	6	0.15000000	3.92016456
+contains material copyrighted	parties	6	0.15000000	4.49161481
+contains material copyrighted	webmd	6	0.15000000	4.05875073
+contains material copyrighted	webmd llc	6	0.15000000	4.01901040
+contains material copyrighted	website	6	0.15000000	3.73784301
+content	continue	7	0.14000000	6.20113618
+content	main	12	0.24000000	6.20113618
+content	scroll	7	0.14000000	6.20113618
+content	skip	12	0.24000000	5.79567107
+context	research	7	0.14000000	7.08985014
+contextual	initial	7	0.14000000	5.94690204
+contextual	initial segments	7	0.14000000	6.64004922
+contextual	ready	7	0.14000000	5.94690204
+contextual	segments	7	0.14000000	5.03061131
+contextual	url	7	0.14000000	6.64004922
+contextual	used	7	0.14000000	4.78486793
+contextual	used segments	7	0.14000000	6.64004922
+contextual initial	segments	7	0.14000000	6.97652146
+contextual used	segments	7	0.14000000	6.97652146
+continue	scroll	7	0.14000000	7.19966501
+control	fig	5	0.10000000	3.89756473
+control	groups	5	0.10500000	6.11331581
+control	using	5	0.10000000	4.56044825
+copy	get	5	0.10500000	4.97987940
+copyright	llc	6	0.15000000	3.78663317
+copyright	material	6	0.15000000	3.87257560
+copyright	protected	6	0.15000000	4.24030038
+copyright	webmd	6	0.15000000	3.92521933
+copyright	webmd llc	6	0.15000000	3.88547900
+copyright	website	6	0.15000000	3.60431161
+copyright copyright	llc	6	0.15000000	3.78663317
+copyright copyright	material	6	0.15000000	3.87257560
+copyright copyright	protected	6	0.15000000	4.24030038
+copyright copyright	webmd	6	0.15000000	3.92521933
+copyright copyright	webmd llc	6	0.15000000	3.88547900
+copyright copyright	website	6	0.15000000	3.60431161
+copyrighted	llc	6	0.15000000	3.56348962
+copyrighted	material	6	0.15000000	3.64943205
+copyrighted	parties	6	0.15000000	4.13493986
+copyrighted	webmd	6	0.15000000	3.70207578
+copyrighted	webmd llc	6	0.15000000	3.66233545
+copyrighted	website	6	0.15000000	3.38116806
+council	research	5	0.10000000	7.08985014
+country	despite	6	0.13000000	2.26574710
+country	listen	8	0.16500000	0.42410343
+country	news	12	0.25500000	1.45622256
+country	news page	6	0.13000000	1.88848091
+country	news stories	8	0.16500000	3.02056028
+country	news stories about	7	0.14500000	4.85887217
+country	page	7	0.15500000	1.89742103
+country	part	5	0.11000000	0.80486695
+country	population	5	0.11500000	5.93422760
+country	situation	5	0.11000000	4.80576235
+country	stories	8	0.16500000	2.87253736
+country	stories about	7	0.14500000	4.76892394
+coverage	covid	6	0.15000000	5.21007980
+coverage	global	6	0.15000000	6.30869209
+coverage	internet	7	0.16500000	3.37709437
+coverage	languages	6	0.14500000	4.51693262
+coverage	part	10	0.23000000	1.91693038
+coverage	post	6	0.14500000	4.22925054
+coverage	special	16	0.38000000	4.92899841
+coverage covid	special	6	0.15000000	6.20773686
+coverage languages	internet	6	0.14500000	4.10376425
+coverage languages	part	6	0.14500000	2.31146642
+coverage languages	post	6	0.14500000	5.08513215
+coverage languages	special	6	0.14500000	4.82144250
+covid	special	6	0.15000000	5.10912457
+covid	special coverage	6	0.15000000	5.70155778
+create	free	9	0.18000000	5.39607108
+create	free account	9	0.18000000	6.43752496
+creative	license	10	0.20000000	3.02835941
+creative	noderivs	8	0.16000000	3.14168809
+creative	noncommercial	8	0.16000000	3.28478894
+creative	noncommercial noderivs	8	0.16000000	3.36483164
+creative	user	10	0.20000000	3.22506970
+creative	user license	10	0.20000000	3.47019216
+creative commons	license	10	0.20000000	3.32846400
+creative commons	noderivs	8	0.16000000	3.44179268
+creative commons	noncommercial	8	0.16000000	3.58489353
+creative commons	noncommercial noderivs	8	0.16000000	3.66493624
+creative commons	user	10	0.20000000	3.52517429
+creative commons	user license	10	0.20000000	3.77029675
+creative commons attribution	license	10	0.20000000	3.72150659
+creative commons attribution	noderivs	8	0.16000000	3.83483527
+creative commons attribution	noncommercial	8	0.16000000	3.97793612
+creative commons attribution	noncommercial noderivs	8	0.16000000	4.05797882
+creative commons attribution	user	10	0.20000000	3.91821688
+creative commons attribution	user license	10	0.20000000	4.16333934
+cry	listen	8	0.18000000	2.91153215
+cup	nations	8	0.16500000	6.50206348
+cup	world	10	0.21000000	4.99446495
+custom	getting	5	0.11000000	8.00614088
+custom	targeting	7	0.14000000	8.00614088
+data	design	6	0.12000000	3.87245541
+data	expression	5	0.10000000	2.50027290
+data	fig	6	0.12000000	2.35502105
+data	human	5	0.10000000	3.12960857
+data	indicate	5	0.10000000	5.75064739
+data	interpretation	5	0.10000000	3.80473724
+data	mean	5	0.10000000	5.75064739
+data	mine	10	0.20000000	4.65203510
+data	report	5	0.10000000	0.90253103
+data	study	5	0.10000000	2.72293207
+data	supplementary	8	0.16000000	4.57199239
+data	text	10	0.20000000	4.04136414
+data	using	7	0.14500000	3.20714658
+data	writing	5	0.10000000	4.14120948
+data mine	text	10	0.20000000	6.52000118
+dealings	part	5	0.11500000	3.69776078
+declaration	interest	5	0.10000000	5.44180709
+declare	interest	6	0.14000000	4.73866538
+declare	must	5	0.12500000	4.92790738
+declare	professional	5	0.12500000	4.64022531
+declare	tone	5	0.12500000	4.64022531
+declare	topic	5	0.12500000	4.52689662
+declare any	must	5	0.12500000	5.52123423
+declare any	professional	5	0.12500000	5.23355215
+declare any	tone	5	0.12500000	5.23355215
+declare any	topic	5	0.12500000	5.12022347
+decreased	fig	5	0.10000000	5.34448371
+department	hospital	5	0.10000000	6.16337149
+department	medicine	5	0.10000000	4.63255453
+department	university	9	0.18500000	6.00912664
+derived	human	6	0.12000000	5.14871327
+described	previously	5	0.10000000	8.92243161
+design	funders	5	0.10000000	6.16877089
+design	interpretation	5	0.10000000	4.91600793
+design	role	5	0.10000000	5.38031353
+design	study	8	0.16500000	4.33497804
+despite	despite despite	15	0.34000000	3.49736175
+despite	despite despite despite	5	0.11000000	4.29843967
+despite	despite part	9	0.20000000	3.39219927
+despite	doing	7	0.16000000	4.48703084
+despite	fact	5	0.12000000	4.99158685
+despite	happening	5	0.10500000	4.29843967
+despite	message	7	0.15000000	2.64658104
+despite	page	9	0.20500000	1.23436514
+despite	page part	8	0.18000000	3.28683876
+despite	part	25	0.56000000	1.48968262
+despite	part despite	20	0.46000000	3.32511130
+despite	part despite despite	7	0.16000000	3.99141463
+despite	part part	22	0.50000000	2.49015090
+despite	part part despite	13	0.30500000	3.41548536
+despite	part part part	17	0.39000000	2.81596138
+despite	que	6	0.13500000	3.94361829
+despite	responsibilities	5	0.12000000	4.99158685
+despite	story	8	0.19000000	2.94559324
+despite	used	5	0.11500000	2.93969526
+despite	work	8	0.17500000	3.67173759
+despite	work despite	5	0.11000000	4.19080900
+despite	world	8	0.17500000	2.20305447
+despite despite	despite part	6	0.13500000	4.21200091
+despite despite	part	15	0.34000000	2.20353568
+despite despite	part despite	7	0.15500000	3.45015416
+despite despite	part part	9	0.21000000	2.83549456
+despite despite	part part despite	5	0.11000000	3.60849817
+despite despite	part part part	5	0.11500000	2.80759100
+despite despite	work	5	0.11000000	4.42027621
+despite despite despite	part	5	0.11000000	3.00461360
+despite part	part	10	0.22500000	2.21615624
+despite part	part despite	5	0.11500000	3.57712694
+despite part	part part	8	0.18000000	3.10680965
+despite part	part part part	6	0.13500000	3.39339942
+diabetes	endocrinology	7	0.17000000	8.39180336
+different	each	5	0.10000000	4.73961840
+different	three	8	0.16500000	6.44436649
+different	types	6	0.12500000	5.93311990
+different	using	5	0.10000000	4.07584583
+disable	flag	7	0.14000000	6.38873479
+disable ads	flag	7	0.14000000	7.48734708
+discretion	posts	5	0.12500000	5.14393999
+discretion	remove	5	0.12500000	5.14393999
+discretion	remove posts	5	0.12500000	5.29809067
+discretion	right	5	0.12500000	4.91509842
+discretion	sole	5	0.12500000	5.29809067
+disease	patients	8	0.16500000	6.04042810
+diseases	drugs	6	0.15000000	7.82381932
+diseases	infectious	6	0.15000000	7.82381932
+distribute	translations	8	0.16000000	6.25520340
+distribution	only	8	0.16000000	3.97722412
+distribution	private	8	0.16000000	4.35808342
+distribution	private use	8	0.16000000	4.76354852
+distribution	private use only	8	0.16000000	5.05123060
+distribution	translate	8	0.16000000	3.82256518
+distribution	use	8	0.16000000	3.61664223
+distribution	use only	8	0.16000000	4.54040497
+docx	download	5	0.10000000	4.94837321
+docx	files	5	0.10000000	7.53613725
+doi	doi https	11	0.22000000	4.41497449
+doi	doi org	11	0.22000000	3.75733399
+doi	ebiom	10	0.20000000	3.52698753
+doi	https	11	0.22000000	3.81946577
+doi	https doi	11	0.22000000	3.97148198
+doi	https doi org	11	0.22000000	4.15082291
+doi	open	10	0.20000000	2.62447550
+doi	open accesspublished	10	0.20000000	3.76337631
+doi	org	11	0.22000000	3.25984999
+doi https	doi org	11	0.22000000	4.74972407
+doi https	ebiom	10	0.20000000	4.51937761
+doi https	org	11	0.22000000	4.25224006
+doi https doi	ebiom	10	0.20000000	5.23605528
+doi https doi	org	11	0.22000000	4.96891774
+doi org	ebiom	10	0.20000000	3.86173711
+doi org	https	11	0.22000000	4.15421536
+doi org	open	10	0.20000000	2.95922508
+doi org	open accesspublished	10	0.20000000	4.09812589
+doing	listen	5	0.10500000	1.98576267
+don	password	9	0.18000000	4.05797882
+don	remember	9	0.18000000	5.56205622
+don	reset	9	0.18000000	4.55045531
+download	figures	11	0.22000000	4.94837321
+download	figures ppt	11	0.22000000	5.64152039
+download	full	5	0.10000000	3.39550565
+download	full issue	5	0.10000000	5.64152039
+download	image	12	0.24000000	2.58222664
+download	issue	5	0.10000000	3.18193155
+download	pdf	8	0.16000000	3.82914163
+download	ppt	12	0.24000000	4.60006652
+download	print	10	0.20000000	4.94837321
+download	read	10	0.20000000	3.05187842
+download	read print	10	0.20000000	5.64152039
+download	res	12	0.24000000	4.34223741
+download	res image	12	0.24000000	5.64152039
+download	started	5	0.10000000	5.64152039
+download figures	ppt	11	0.22000000	7.00550899
+download full	issue	5	0.10000000	6.46284277
+each	married	8	0.18000000	4.35202541
+each	number	6	0.12000000	6.04253115
+each	other	11	0.24500000	4.38294345
+each	per	5	0.10000000	6.67113981
+each	wives	5	0.10500000	3.07578641
+each other	married	8	0.18000000	5.55599822
+each other	wives	5	0.10500000	4.27975922
+ebiom	https	10	0.20000000	3.92386889
+ebiom	https doi	10	0.20000000	4.07588510
+ebiom	https doi org	10	0.20000000	4.25522603
+ebiom	org	10	0.20000000	3.36425311
+edition	english	6	0.15000000	7.20863368
+effect	significant	5	0.10500000	6.81221841
+either	fig	5	0.10000000	5.34448371
+elsevier	license	10	0.20000000	2.96555850
+elsevier	license policy	10	0.20000000	4.40064303
+elsevier	open	10	0.20000000	2.63313356
+elsevier	open access	10	0.20000000	4.40064303
+elsevier	open access license	10	0.20000000	5.09379021
+elsevier	policy	10	0.20000000	3.84102724
+elsevier	published	11	0.22000000	4.37262999
+email	entering	9	0.18000000	2.69985534
+email	instructions	9	0.18000000	3.37102361
+email	link	9	0.18000000	2.59950737
+email	manage	5	0.12500000	3.90382814
+email	matches	9	0.18000000	3.21068096
+email	new	5	0.12500000	2.30781325
+email	password	9	0.18000000	2.11206867
+email	password button	9	0.18000000	2.92299889
+email	published	5	0.12500000	3.02281923
+email	receive	14	0.30500000	2.79074906
+email	reset	9	0.18000000	2.60454516
+email	reset password	9	0.18000000	3.05653028
+email	reset password button	9	0.18000000	3.05653028
+email	resetting	9	0.18000000	2.92299889
+email	secure	9	0.18000000	3.21068096
+email	secure link	9	0.18000000	3.39300252
+email	sent	12	0.25500000	3.10826596
+email	username	9	0.18000000	5.00244043
+email	valid	9	0.18000000	3.21068096
+email	valid account	9	0.18000000	3.39300252
+email address	entering	9	0.18000000	3.95261831
+email address	password	9	0.18000000	3.36483164
+email address	password button	9	0.18000000	4.17576186
+email address	reset	9	0.18000000	3.85730813
+email address	reset password	9	0.18000000	4.30929325
+email address	reset password button	9	0.18000000	4.30929325
+email alerts	manage	5	0.12500000	6.90752859
+emergency	medicine	6	0.15000000	5.98062768
+emt	epithelial	5	0.10000000	5.59022710
+emt	mesenchymal	5	0.10000000	6.14984288
+emt	mesenchymal transition	5	0.10000000	6.84299007
+emt	transition	5	0.10000000	6.43752496
+eng	eng eng	14	0.31500000	6.08112783
+eng	eng eng eng	12	0.27500000	6.01553055
+eng	part	10	0.21500000	2.24947474
+eng	part part	5	0.11000000	2.69311404
+eng eng	eng eng eng	12	0.27500000	6.45433208
+english	listen	9	0.20500000	1.91557401
+english	news	9	0.20000000	2.48768246
+entering	password	9	0.18000000	3.14168809
+entering	password button	9	0.18000000	3.95261831
+entering	remember	9	0.18000000	4.64576549
+entering	reset	9	0.18000000	3.63416458
+entering	reset password	9	0.18000000	4.08614970
+entering	reset password button	9	0.18000000	4.08614970
+enthusiastically	enthusiastically enthusiastically	5	0.11500000	8.08952248
+enthusiastically	part	5	0.11500000	3.00461360
+entire	listen	8	0.17500000	1.86171002
+entire	read	9	0.19500000	4.69803392
+entire	window	6	0.13000000	7.31299369
+epithelial	mesenchymal	5	0.10000000	5.59022710
+epithelial	mesenchymal transition	5	0.10000000	6.28337428
+epithelial	mesenchymal transition emt	5	0.10000000	6.97652146
+epithelial	transition	5	0.10000000	5.87790917
+epithelial	transition emt	5	0.10000000	6.28337428
+equal	listen	6	0.13000000	2.91153215
+even	find	6	0.14500000	2.51625746
+even	get	8	0.18000000	2.72566789
+even	get married	6	0.13000000	4.69413907
+even	married	6	0.13000000	3.43589664
+even	problem	6	0.14000000	3.22232254
+even	read	7	0.15500000	3.23589921
+even	same	12	0.26500000	3.90868794
+even	same sex	10	0.22500000	4.52580376
+even	sex	10	0.22500000	4.10019854
+even	single	5	0.12000000	3.38355653
+even find	single	5	0.12000000	6.04323315
+evidence	implications	6	0.12000000	5.46139423
+evidence	study	7	0.14000000	4.23648821
+evidence before	study	6	0.12000000	5.89471629
+exciting	news	16	0.35000000	2.22739936
+exciting	news page	13	0.28000000	3.11024326
+exciting	page	13	0.28000000	2.94329271
+exciting	really	16	0.35000000	4.26732905
+experiments	performed	7	0.14000000	6.86830787
+expressed	views	5	0.11500000	7.29319107
+expression	fig	8	0.16000000	2.56411285
+expression	gene	9	0.18000000	4.39576365
+expression	genes	5	0.10000000	5.67205712
+expression	higher	5	0.10000000	4.15692988
+expression	human	7	0.14000000	3.38749053
+expression	levels	7	0.14000000	4.41929415
+expression	profiles	6	0.12000000	5.67205712
+expression	protein	7	0.14000000	4.78475392
+expression	regulate	5	0.10000000	5.67205712
+expression	relative	5	0.10000000	5.67205712
+expression	significant	5	0.10000000	3.56184391
+expression	significantly	6	0.12000000	4.01382904
+expression	using	5	0.10000000	2.75699274
+extracellular	matrix	5	0.10000000	8.92243161
+extracted	rna	5	0.10000000	7.35381569
+extracted	using	5	0.10000000	5.31422006
+extracts	other	10	0.20000000	3.79223708
+extracts	other works	10	0.20000000	4.67393637
+extracts	portions	10	0.20000000	4.49161481
+extracts	reuse	10	0.20000000	4.67393637
+extracts	reuse portions	10	0.20000000	4.67393637
+extracts	works	10	0.20000000	4.67393637
+factor	growth	5	0.10000000	8.22928443
+factors	risk	5	0.11500000	8.08952248
+failed	get	18	0.41000000	3.02012820
+failed	get rid	8	0.17000000	4.29893046
+failed	listen	14	0.31500000	0.68819643
+failed	news	6	0.13500000	0.43769963
+failed	out	6	0.12500000	3.84331557
+failed	part	12	0.27500000	1.33862352
+failed	picture	6	0.13000000	4.85854625
+failed	plz	8	0.18000000	2.23046160
+failed	problem	5	0.10000000	2.35711030
+failed	question	5	0.10500000	2.04085898
+failed	read	7	0.14500000	2.64046784
+failed	rid	8	0.17000000	3.95408998
+failed	wives	6	0.13500000	2.20765447
+failed	word	5	0.11000000	3.65912926
+family	medicine	6	0.15000000	5.43058134
+family	members	5	0.11000000	7.96692016
+fif	listen	6	0.14000000	2.91153215
+fig	gene	5	0.10000000	3.48040358
+fig	increased	6	0.12000000	4.23207810
+fig	levels	5	0.10000000	3.75524851
+fig	lower	6	0.12000000	5.34448371
+fig	normal	5	0.10000000	5.34448371
+fig	note	5	0.10000000	3.40574205
+fig	observed	6	0.12000000	4.73834791
+fig	other	5	0.10000000	2.16019933
+fig	over	5	0.10000000	3.98350716
+fig	patients	6	0.12000000	2.64480176
+fig	positive	5	0.10000000	4.21308160
+fig	results	5	0.10000000	3.71524317
+fig	shown	5	0.10000000	4.38897227
+fig	significant	5	0.10000000	3.23427051
+fig	significantly	7	0.14000000	3.84040632
+fig	suggesting	5	0.10000000	5.34448371
+fig	supplementary	6	0.12000000	3.87814664
+fig	supplementary fig	5	0.10000000	5.34448371
+fig	table	8	0.16000000	3.53210496
+fight	part	7	0.16000000	3.00461360
+fight against	part	7	0.16000000	3.69776078
+figure	hide	12	0.24000000	5.06803771
+figure	hide captiondownloadsee	12	0.24000000	5.76118490
+figure	viewer	11	0.22000000	6.45433208
+figures	ppt	11	0.22000000	6.31236181
+file	write	5	0.12000000	7.03536196
+files	pdf	5	0.10000000	5.94690204
+final	redistribute	10	0.20000000	5.74437778
+final	republish	10	0.20000000	5.74437778
+final article	redistribute	10	0.20000000	6.14984288
+final article	republish	10	0.20000000	6.14984288
+find	get	9	0.21500000	1.80960771
+find	get rid	5	0.12000000	3.38562241
+find	happened	6	0.13500000	3.88807979
+find	idea	6	0.13500000	3.17054115
+find	issue	14	0.31500000	3.67450569
+find	listen	12	0.27000000	0.00000000
+find	married	6	0.13500000	2.37989561
+find	match	7	0.17000000	4.15634377
+find	news	5	0.11500000	0.00000000
+find	out	14	0.31500000	4.20257312
+find	phone	8	0.18000000	2.77719741
+find	problem	14	0.32000000	2.95525975
+find	really	7	0.15000000	2.01798847
+find	rid	5	0.12000000	3.04078193
+find	similar	9	0.19500000	3.17798305
+find	similar problem	7	0.15500000	3.62488873
+find	single	20	0.45500000	3.62262085
+find	single match	7	0.17000000	4.98669208
+find	single single	9	0.20500000	4.98669208
+find	single thing	9	0.20000000	4.54843714
+find	student	7	0.17000000	4.11860345
+find	teenager	9	0.20000000	4.12169464
+find	thing	9	0.20000000	3.63861893
+find	wealth	5	0.10500000	4.20257312
+find	why	10	0.22500000	2.57276439
+find out	get	5	0.12000000	4.22610759
+find out	happened	6	0.13500000	6.88772596
+following	following questions	5	0.10500000	3.57121688
+following	listen	17	0.37500000	0.90645502
+following	news	8	0.18000000	0.76928691
+following	part	6	0.13000000	0.63329208
+following	question	7	0.16000000	2.50597765
+following	questions	15	0.33000000	4.46713339
+following	questions listen	8	0.18000000	4.29631566
+following	questions why	6	0.12000000	4.90245146
+following	read	5	0.10500000	2.36159965
+following	report	5	0.11500000	0.88724422
+following	used	5	0.10000000	3.40394511
+following	why	10	0.22000000	3.15919810
+following	year	12	0.27000000	4.96946217
+following article	part	5	0.11000000	3.69776078
+following questions	listen	15	0.33000000	2.03228269
+following questions	question	6	0.14000000	3.62610730
+following questions	why	10	0.22000000	4.41285914
+following questions listen	listen	8	0.18000000	1.93070289
+following questions listen	question	6	0.14000000	4.13066331
+following questions listen	why	7	0.16000000	4.59896142
+following questions why	listen	6	0.12000000	2.91153215
+footnotes	footnoteshide	5	0.10000000	6.84299007
+footnotes	show	5	0.10000000	6.14984288
+footnotes	show footnoteshide	5	0.10000000	7.53613725
+footnoteshide	show	5	0.10000000	6.84299007
+footnoteshide footnotes	show	5	0.10000000	7.53613725
+forgot	password	9	0.18000000	5.44427318
+form	received	10	0.20000000	6.43752496
+form	revised	10	0.20000000	6.84299007
+free	sign	6	0.15000000	7.29319107
+fuck	idea	7	0.15000000	5.70756380
+full	issue	5	0.10000000	4.21682802
+full	pdf	12	0.24000000	5.26950322
+full	text	13	0.26500000	5.24854608
+full	text pdf	12	0.24000000	6.67641687
+full text	pdf	12	0.24000000	6.64004922
+funders	role	5	0.10000000	6.74767989
+funding	sources	7	0.14000000	8.58595937
+further	guide	5	0.12000000	6.93455726
+further	information	5	0.12000000	5.83138915
+gene	novel	6	0.12500000	7.05835148
+general	surgery	6	0.15000000	7.82381932
+genre	part	6	0.14000000	3.69776078
+get	going	5	0.11500000	4.97987940
+get	listen	11	0.24000000	0.00000000
+get	little	15	0.33500000	3.71230134
+get	little bit	15	0.33500000	4.31703757
+get	little bit more	6	0.13000000	4.97987940
+get	married	7	0.15500000	2.51123327
+get	more	6	0.13000000	2.62850414
+get	part	9	0.21000000	0.49714592
+get	phone	5	0.12000000	2.36491962
+get	picture	6	0.13000000	4.28673222
+get	plz	5	0.11000000	1.16617108
+get	problem	8	0.18000000	2.37308293
+get	question	5	0.10500000	1.46904494
+get	rid	12	0.27000000	3.84489946
+get	same	12	0.26000000	2.78908571
+get	same sex	12	0.26000000	3.56983095
+get	sex	12	0.26000000	3.14422573
+get	want	6	0.14000000	4.30475072
+get married	same	6	0.13000000	4.38983211
+get married	same sex	6	0.13000000	5.17057735
+get married	sex	6	0.13000000	4.74497214
+get rid	listen	6	0.12500000	1.35128448
+get rid	problem	8	0.18000000	4.53224392
+girls	wives	6	0.13000000	5.27828805
+god	world	5	0.10000000	5.57428345
+google	scholar	12	0.24000000	8.04696287
+got	part	6	0.12000000	3.69776078
+gpt	open	7	0.14000000	4.38233342
+gpt console	open	7	0.14000000	5.07548060
+ground	listen	17	0.37000000	1.20678406
+ground	news	17	0.37000000	1.80358512
+ground	news page	7	0.16000000	2.07124337
+ground	news report	15	0.32500000	2.31732107
+ground	report	15	0.32500000	2.23988933
+ground listen	listen	17	0.37000000	1.13109783
+ground listen	news	17	0.37000000	1.72789889
+ground listen	news page	7	0.16000000	1.99555715
+ground listen	news report	15	0.32500000	2.24163484
+ground listen	page	7	0.16000000	1.82860660
+ground listen	report	15	0.32500000	2.16420310
+groups	one	5	0.10000000	5.02653798
+groups	two	5	0.10000000	5.89205639
+guide	information	5	0.12000000	5.41213072
+gustavo	listen	7	0.15000000	2.91153215
+gyn	health	6	0.15000000	6.07172511
+gyn	women	6	0.15000000	7.13067214
+gyn women	health	6	0.15000000	6.76487229
+happened	out	6	0.13500000	5.89229791
+happening	world	5	0.10500000	4.88113627
+health	national	5	0.10000000	5.63347017
+health	public	8	0.19000000	6.76487229
+health	university	6	0.12500000	4.80759838
+health	women	6	0.15000000	6.07172511
+healthcare	professionals	5	0.12500000	6.75337791
+hear	listen	5	0.11500000	2.91153215
+heed	listen	9	0.19500000	2.44795941
+heed	wives	5	0.11500000	4.28664788
+heeding	listen	7	0.15000000	2.26967826
+heeding	word	6	0.13500000	6.18734286
+hell	idea	10	0.20500000	5.70756380
+hematology	oncology	6	0.15000000	8.51696650
+here	listen	5	0.11500000	2.91153215
+high	low	5	0.10000000	7.80729002
+high	patients	5	0.10500000	4.97407667
+high	throughput	5	0.10000000	7.80729002
+higher	patients	5	0.10500000	4.57409103
+higher	significantly	6	0.12500000	5.78989829
+him	listen	9	0.19000000	2.91153215
+history	publication	11	0.22000000	8.13397425
+hospital	medicine	9	0.21000000	5.31157805
+hospital	university	5	0.10000000	5.33102717
+however	patients	5	0.10000000	5.32258831
+however	there	5	0.10500000	7.51144463
+http	listen	6	0.13000000	1.93552218
+https	open	10	0.20000000	3.02135686
+https	open accesspublished	10	0.20000000	4.16025767
+https	org	11	0.22000000	3.65673135
+https doi	open	10	0.20000000	3.17337307
+https doi	open accesspublished	10	0.20000000	4.31227388
+https doi	org	11	0.22000000	3.80874756
+https doi org	open	10	0.20000000	3.35271400
+https doi org	open accesspublished	10	0.20000000	4.49161481
+human	including	5	0.11500000	5.13282191
+human	mice	5	0.10000000	5.60824560
+human	model	5	0.10000000	5.60824560
+human	mouse	6	0.12000000	5.04862981
+human	non	5	0.10000000	4.24726905
+human	obtained	5	0.10000000	5.58355299
+human	protein	5	0.10000000	5.07761735
+image	large	11	0.22000000	4.29452193
+image	lead	6	0.15000000	4.98766911
+image	listen	19	0.43000000	0.43538468
+image	news	15	0.33500000	0.78253106
+image	news report	13	0.28500000	1.26430348
+image	page	7	0.16500000	1.01338290
+image	question	9	0.21000000	2.16998184
+image	report	14	0.30500000	1.25469434
+image	res	12	0.24000000	3.68838613
+image	showing	5	0.10500000	3.12691677
+image	states	5	0.10500000	1.46974746
+image	states thumbnail	5	0.10500000	3.88905683
+image	thumbnail	17	0.37500000	2.59220103
+image	united	5	0.10500000	1.30715791
+image	united states	5	0.10500000	1.51747886
+image	united states thumbnail	5	0.10500000	4.29452193
+image	view	11	0.22000000	3.88905683
+image	view large	11	0.22000000	4.98766911
+image	web	6	0.13500000	1.98088701
+image listen	listen	14	0.32000000	1.96446976
+image listen	question	9	0.20500000	3.97043358
+image showing	news	5	0.10500000	2.81518603
+image showing	thumbnail	5	0.10500000	4.51206050
+image thumbnail	news	6	0.14500000	2.81518603
+image thumbnail	thumbnail	6	0.14500000	4.51206050
+including	several	7	0.15500000	7.61409879
+increase	risk	5	0.11500000	8.08952248
+increased	significantly	7	0.14500000	6.15871836
+information	more	5	0.12000000	4.09311837
+information	patient	5	0.11500000	5.74800754
+information	posts	5	0.12500000	4.57862619
+information	remove	5	0.12500000	4.57862619
+information	remove posts	5	0.12500000	4.73277687
+information	reserve	5	0.12500000	4.57862619
+information	right	5	0.12500000	4.34978461
+init	moat	7	0.14000000	7.89281219
+initial	segments	7	0.14000000	6.28337428
+institute	national	5	0.11000000	7.14440233
+institute	research	5	0.10000000	6.34791280
+instructions	manufacturer	5	0.10000000	5.91477076
+instructions	password	9	0.18000000	3.81285637
+instructions	resetting	9	0.18000000	4.62378658
+instructions	sent	9	0.18000000	4.46074695
+interest	related	5	0.12500000	4.68803529
+interest	topic	5	0.12000000	4.37136568
+interested	why	5	0.11000000	5.69757371
+internal	medicine	6	0.15000000	5.98062768
+internet	languages	6	0.14500000	3.69829914
+internet	listen	12	0.26500000	0.45371879
+internet	news	12	0.26500000	1.05051985
+internet	news report	11	0.24500000	1.61546201
+internet	part	7	0.16500000	0.76616307
+internet	post	6	0.14500000	3.41061707
+internet	report	11	0.24500000	1.53803027
+internet	special	7	0.16500000	3.27613915
+internet	special coverage	7	0.16500000	3.86857236
+internet	special coverage languages	6	0.14500000	4.39144632
+internet	united	9	0.19500000	2.42858661
+internet	united states	9	0.19500000	2.63890756
+internet	united states listen	8	0.17500000	2.85714255
+internet listen	listen	11	0.24500000	0.76071961
+internet listen	news	11	0.24500000	1.35752067
+internet listen	news report	11	0.24500000	2.00093445
+internet listen	report	11	0.24500000	1.92350271
+internet listen	states	8	0.17500000	2.86843501
+internet listen	states listen	8	0.17500000	3.16938742
+internet listen	united	8	0.17500000	2.70584547
+internet listen	united states	8	0.17500000	2.91616642
+internet listen	united states listen	8	0.17500000	3.24261499
+interpretation	report	5	0.10000000	2.12840509
+interpretation	study	5	0.10000000	3.94880614
+interpretation	writing	5	0.10000000	5.36708355
+invalid	sizes	7	0.14000000	8.58595937
+issue	listen	7	0.16000000	0.92194693
+issue	single	8	0.17500000	4.14326010
+issue	single thing	5	0.11000000	5.42675083
+issue	thing	5	0.11000000	4.51693262
+jan25	listen	5	0.11000000	0.67469843
+jan25	news	9	0.20000000	1.86933649
+jan25	news page	9	0.20000000	2.97532394
+jan25	news report	7	0.15000000	2.22506820
+jan25	page	9	0.20000000	2.80837339
+jan25	report	8	0.17000000	2.27279960
+jehovah	witnesses	7	0.14500000	7.89281219
+just	part	5	0.12000000	3.69776078
+justly	listen	8	0.16500000	2.91153215
+keywords	open	7	0.14000000	3.97686831
+keywords	open oracle	7	0.14000000	7.48734708
+keywords	oracle	7	0.14000000	6.79419990
+kit	using	6	0.12000000	6.00736724
+know	people	5	0.12000000	6.34981938
+know	really	5	0.12000000	4.85511572
+known	well	5	0.10500000	7.74377661
+lab	medicine	6	0.15000000	5.28748050
+lab	pathology	6	0.15000000	6.60004389
+lab medicine	pathology	6	0.15000000	7.29319107
+language	listen	5	0.10500000	2.19485447
+language	own	5	0.11000000	8.15696377
+languages	part	6	0.14500000	1.90600131
+languages	post	6	0.14500000	4.67966704
+languages	special	6	0.14500000	4.41597739
+languages	special coverage	6	0.14500000	5.00841060
+large	view	11	0.22000000	6.34221478
+large image	view	11	0.22000000	7.03536196
+laughter	listen	9	0.20000000	2.91153215
+laughter listen	listen	5	0.11500000	2.91153215
+law	listen	10	0.21500000	2.91153215
+laws	wives	5	0.12000000	5.27828805
+least	one	5	0.11000000	6.43752496
+left	right	5	0.10000000	6.52453633
+letter	write	7	0.15500000	7.03536196
+levels	patients	6	0.12500000	4.67433645
+librarypowered	online	11	0.22000000	5.64906760
+librarypowered bymendeley	online	11	0.22000000	6.05453271
+license	noderivs	8	0.16000000	2.69985534
+license	noncommercial	8	0.16000000	2.84295618
+license	noncommercial noderivs	8	0.16000000	2.92299889
+license	open	10	0.20000000	2.25410171
+license	open access	10	0.20000000	4.02161118
+license	policy	10	0.20000000	3.46199539
+license	user	10	0.20000000	2.78323695
+license creative	noderivs	8	0.16000000	3.34648250
+license creative	noncommercial	8	0.16000000	3.48958335
+license creative	noncommercial noderivs	8	0.16000000	3.56962606
+license creative	user	10	0.20000000	3.42986411
+license creative commons	noderivs	8	0.16000000	3.72947476
+license creative commons	noncommercial	8	0.16000000	3.87257560
+license creative commons	noncommercial noderivs	8	0.16000000	3.95261831
+license creative commons	user	10	0.20000000	3.81285637
+license policy	open	10	0.20000000	3.68918624
+license policy	open access	10	0.20000000	5.45669570
+life	quality	5	0.11500000	8.13397425
+life	real	5	0.10500000	6.31868428
+lifestyle	medical	6	0.15000000	6.24484061
+like	listen	8	0.19000000	2.91153215
+limited	medical	5	0.12500000	4.29893046
+limited	medical professionals	5	0.12500000	5.14393999
+limited	please	5	0.12500000	4.04799793
+limited	professionals	5	0.12500000	4.80746776
+lines	other	5	0.10000000	4.45721338
+link	linking	7	0.15000000	3.75317943
+link	listen	13	0.29000000	0.98552315
+link	news	6	0.12500000	0.74075703
+link	org	5	0.10500000	2.67361534
+link	password	9	0.18000000	3.04134012
+link	phone	5	0.11000000	3.22974072
+link	receive	9	0.18000000	3.19266557
+link	resetting	9	0.18000000	3.85227033
+link	secure	9	0.18000000	4.13995241
+link listen	listen	5	0.10000000	2.91153215
+linking	listen	15	0.32500000	1.50618959
+linking	news	7	0.14500000	1.29589921
+linking	page	6	0.12500000	2.08651611
+linking	report	8	0.17000000	2.02094594
+linking	site	5	0.10000000	3.52302534
+linking	web	5	0.10000000	3.03154735
+linking	web site	5	0.10000000	3.76201230
+list	reading	12	0.24000000	6.31236181
+listen	listen listen	17	0.37000000	2.91153215
+listen	listen listen listen	6	0.13500000	2.91153215
+listen	listener	8	0.18000000	2.91153215
+listen	little	6	0.13500000	0.73509834
+listen	little bit	6	0.13500000	1.33983456
+listen	look	14	0.31500000	2.44949669
+listen	matter	15	0.33000000	2.62385007
+listen	matter listen	8	0.17000000	2.91153215
+listen	message	14	0.31500000	1.30846368
+listen	miracle	5	0.11000000	2.91153215
+listen	name	5	0.11500000	2.91153215
+listen	news	25	0.56000000	0.00000000
+listen	news listen	11	0.24000000	1.67678768
+listen	news news	12	0.26000000	1.72111231
+listen	news news news	5	0.10500000	2.91153215
+listen	news news report	5	0.11000000	2.21838497
+listen	news news stories	9	0.19500000	2.48074923
+listen	news page	25	0.56000000	0.32618779
+listen	news page jan25	7	0.15000000	1.40745475
+listen	news report	25	0.56000000	0.00000000
+listen	news stories	23	0.52000000	1.14574816
+listen	news stories about	6	0.13000000	1.72697743
+listen	news story	5	0.11000000	2.91153215
+listen	note	13	0.29500000	2.05459566
+listen	note listen	5	0.11000000	2.91153215
+listen	org	7	0.15000000	0.01011055
+listen	out	5	0.11500000	1.11977268
+listen	page	25	0.56000000	0.15923724
+listen	page jan25	7	0.15000000	1.40745475
+listen	part	25	0.56000000	0.00000000
+listen	part part	16	0.35000000	0.05342125
+listen	part part part	7	0.16000000	0.00000000
+listen	pass	8	0.17000000	2.41254098
+listen	past	16	0.37500000	1.66833863
+listen	past listen	5	0.12000000	1.47446546
+listen	people	5	0.11000000	1.12737728
+listen	phone	21	0.47500000	1.67239543
+listen	phone listen	10	0.23000000	2.30935675
+listen	pix	10	0.22000000	1.95952333
+listen	pixbu	16	0.35500000	2.18377944
+listen	pixbu listen	6	0.12500000	2.91153215
+listen	pixbuf	7	0.16500000	2.91153215
+listen	pixel	6	0.13500000	2.29534601
+listen	plac	6	0.12500000	2.91153215
+listen	plc	5	0.11000000	2.19591211
+listen	plg	14	0.30000000	1.00942462
+listen	plg part	5	0.11000000	1.48078602
+listen	plg plg	9	0.19500000	1.80440917
+listen	plg plg plg	5	0.10500000	2.91153215
+listen	plk	11	0.25000000	2.46684633
+listen	plo	5	0.12500000	2.21838497
+listen	pls	18	0.40500000	2.03298174
+listen	pls pls	6	0.13000000	2.91153215
+listen	plsg	5	0.11500000	2.91153215
+listen	plz	24	0.54000000	0.68891260
+listen	plz bar	5	0.11500000	2.91153215
+listen	plz listen	6	0.13500000	2.31554872
+listen	plz part	16	0.36500000	1.17130633
+listen	plz plz	11	0.25000000	1.89630147
+listen	plz plz part	6	0.14000000	2.21838497
+listen	portion	5	0.11000000	2.91153215
+listen	problem	8	0.17000000	0.24757727
+listen	program	17	0.38500000	2.91153215
+listen	question	25	0.56000000	1.07467413
+listen	question listen	15	0.33500000	2.24869032
+listen	question why	6	0.14500000	2.30853606
+listen	questions	15	0.33000000	1.78306690
+listen	questions listen	8	0.18000000	1.61224916
+listen	questions why	6	0.12000000	2.21838497
+listen	radio	20	0.43500000	1.19329138
+listen	radio listen	19	0.41500000	1.02592395
+listen	read	9	0.19500000	0.29657237
+listen	real	7	0.15500000	1.48570695
+listen	really	12	0.26000000	0.49287488
+listen	report	25	0.56000000	0.00000000
+listen	report listen	7	0.16000000	1.60658343
+listen	response	14	0.31000000	1.96349272
+listen	rid	6	0.12500000	1.00644399
+listen	same	7	0.15500000	0.20348195
+listen	see	17	0.37500000	1.28359965
+listen	share	5	0.11500000	2.91153215
+listen	single	5	0.12000000	0.21465525
+listen	site	10	0.22000000	0.88458079
+listen	states	21	0.46500000	0.88168755
+listen	states listen	15	0.33500000	0.85473308
+listen	stories	23	0.52000000	0.99772524
+listen	stories about	6	0.13000000	1.63702919
+listen	story	8	0.17000000	0.75431290
+listen	teenager	7	0.16000000	1.82339116
+listen	tender	7	0.15500000	2.33818617
+listen	thing	6	0.13500000	1.17041641
+listen	thumbnail	18	0.40500000	0.59302510
+listen	thumbnail image	15	0.33000000	0.83398634
+listen	united	21	0.46500000	0.71909800
+listen	united states	21	0.46500000	0.92941895
+listen	united states listen	15	0.33500000	0.92796064
+listen	unjustly	12	0.26500000	2.91153215
+listen	unjustly listen	5	0.10500000	2.91153215
+listen	video	6	0.13000000	2.91153215
+listen	web	14	0.31000000	0.73604756
+listen	web site	10	0.22000000	1.12356775
+listen	why	12	0.26500000	0.66123389
+listen	witnesses	6	0.13500000	2.18201732
+listen	wives	23	0.52000000	0.91604721
+listen	wives listen	5	0.11000000	2.19591211
+listen	wives wives	8	0.18500000	2.91153215
+listen	word	14	0.32000000	2.08680861
+listen	world	11	0.23500000	0.41779932
+listen	www	12	0.27500000	1.70937918
+listen	year	5	0.12000000	1.47446546
+listen	yfrog	8	0.18000000	1.88988090
+little	more	8	0.18000000	4.41994035
+little bit	more	8	0.18000000	5.02467657
+llc	material	6	0.15000000	3.30112535
+llc	material copyrighted	6	0.15000000	3.78663317
+llc	medscape	5	0.12500000	2.81207353
+llc	protected	6	0.15000000	3.66885013
+llc	webmd	8	0.20000000	3.64145116
+llc	website	6	0.15000000	3.03286137
+long	term	7	0.14500000	8.55086805
+look	phone	8	0.18500000	5.13089800
+main	skip	12	0.24000000	6.25520340
+main content	skip	12	0.24000000	6.94835058
+make	sure	5	0.12000000	8.74011005
+markers	protein	5	0.10000000	7.69865618
+married	other	9	0.20000000	3.52439335
+married	same	5	0.11500000	3.00898736
+married	same sex	9	0.20000000	4.34311784
+married	sex	9	0.20000000	3.91751262
+married	wives	8	0.18000000	2.95917365
+married	yet	7	0.15500000	5.38907474
+match	single	9	0.22000000	5.47071396
+matches	sent	9	0.18000000	4.30040430
+matches	valid	9	0.18000000	4.75112600
+matches	valid account	9	0.18000000	4.93344756
+material	parties	6	0.15000000	3.87257560
+material	protected	6	0.15000000	3.75479256
+material	webmd	6	0.15000000	3.43971152
+material	webmd llc	6	0.15000000	3.39997119
+material	website	6	0.15000000	3.11880380
+material copyrighted	parties	6	0.15000000	4.35808342
+material copyrighted	webmd	6	0.15000000	3.92521933
+material copyrighted	webmd llc	6	0.15000000	3.88547900
+material copyrighted	website	6	0.15000000	3.60431161
+materials	methods	8	0.16000000	8.45242798
+matter	see	5	0.11000000	4.58644891
+med	mol	5	0.10000000	8.13397425
+medical	medscape	7	0.17500000	3.52731167
+medical	news	5	0.12500000	1.05388577
+medical	please	5	0.12500000	3.53946064
+medical	professionals	5	0.12500000	4.29893046
+medical	students	6	0.15000000	6.24484061
+medical	university	5	0.10500000	4.11321332
+medical news	medscape	5	0.12500000	5.64528687
+medical professionals	please	5	0.12500000	4.38447017
+medicine	pathology	9	0.21000000	5.09332448
+medicine	pathology lab	6	0.15000000	5.98062768
+medicine	pulmonary	6	0.15000000	5.98062768
+medicine	university	8	0.16500000	4.30098550
+medscape	moderated	5	0.12500000	4.95213969
+medscape	net	5	0.12500000	3.56584533
+medscape	news	5	0.12500000	0.45433203
+medscape	news tips	5	0.12500000	3.44806230
+medscape	next	8	0.20000000	4.95213969
+medscape	professional	5	0.12500000	3.56584533
+medscape	read	8	0.20000000	3.05564490
+medscape	read next	8	0.20000000	5.64528687
+medscape	send	5	0.12500000	3.44806230
+medscape	send comments	5	0.12500000	3.56584533
+medscape	tips	5	0.12500000	3.44806230
+medscape	today	6	0.15000000	5.64528687
+medscape	webmd	6	0.15000000	3.13298125
+medscape	webmd llc	5	0.12500000	2.91091936
+medscape medical	news	5	0.12500000	3.50833321
+medscape net	news	5	0.12500000	1.71657374
+medscape net	news tips	5	0.12500000	4.71030401
+medscape net	send	5	0.12500000	4.71030401
+medscape net	send comments	5	0.12500000	4.82808704
+medscape net	tips	5	0.12500000	4.71030401
+mesenchymal	transition	5	0.10000000	6.43752496
+mesenchymal	transition emt	5	0.10000000	6.84299007
+message	part	16	0.35000000	2.20005283
+message	part part	9	0.20500000	2.77892662
+message	part part part	5	0.10500000	2.68414884
+message	plz	5	0.11000000	2.35825237
+mine	text	10	0.20000000	5.42138889
+mine	text data	10	0.20000000	7.13067214
+moat	ready	7	0.14000000	7.19966501
+model	mouse	5	0.10000000	6.79419990
+money	wealth	6	0.12500000	8.08952248
+more	other	5	0.11000000	3.21971789
+more	patients	5	0.10500000	3.47547874
+more	recently	5	0.10000000	6.30869209
+most	one	7	0.14500000	5.89279778
+most	patients	5	0.10500000	5.17292753
+muscle	smooth	5	0.10000000	8.92243161
+must	professional	5	0.12500000	4.82808704
+must	tone	5	0.12500000	4.82808704
+must	topic	5	0.12500000	4.71475836
+must declare	professional	5	0.12500000	5.23355215
+must declare	tone	5	0.12500000	5.23355215
+must declare	topic	5	0.12500000	5.12022347
+must declare any	professional	5	0.12500000	5.52123423
+must declare any	tone	5	0.12500000	5.52123423
+must declare any	topic	5	0.12500000	5.40790554
+nat	rev	6	0.12000000	8.13397425
+national	research	5	0.10000000	5.95844803
+nations	world	8	0.16500000	4.47567116
+nations	world cup	8	0.16500000	6.75910858
+natl	proc	7	0.14000000	5.40790554
+natl	sci	7	0.14000000	5.40790554
+natl acad	proc	7	0.14000000	6.10105272
+natl acad	sci	7	0.14000000	6.10105272
+natl acad sci	proc	7	0.14000000	6.79419990
+necessarily	views	5	0.11500000	8.08952248
+net	news	5	0.12500000	1.42889167
+net	news medscape	5	0.12500000	4.67393637
+net	news tips	5	0.12500000	4.42262194
+net	send	5	0.12500000	4.42262194
+net	send comments	5	0.12500000	4.54040497
+net	tips	5	0.12500000	4.42262194
+new	open	10	0.20500000	2.87554966
+new	open table	9	0.18000000	4.90604859
+new	published	6	0.14500000	4.17345967
+new	receive	5	0.12500000	2.90097146
+new	receive email	5	0.12500000	5.31151369
+new	tab	9	0.18000000	4.61836651
+new	table	9	0.18000000	4.31006515
+new	world	8	0.17500000	3.21612850
+new	york	8	0.17500000	6.00466088
+new articles	receive	5	0.12500000	5.59559864
+new tab	open	9	0.18000000	3.97686831
+new tab	open table	9	0.18000000	6.13742036
+new tab	table	9	0.18000000	5.54143693
+news	news listen	10	0.22000000	2.18657737
+news	news medscape	5	0.12500000	1.56242306
+news	news medscape net	5	0.12500000	1.71657374
+news	news news	11	0.24500000	2.25848995
+news	news news report	5	0.11000000	2.81518603
+news	news news stories	5	0.10500000	2.45851108
+news	news page	25	0.56000000	0.92298885
+news	news page jan25	8	0.17500000	2.15840649
+news	news report	25	0.56000000	0.46041518
+news	news stories	17	0.38500000	1.44196375
+news	news stories about	7	0.15000000	2.46687933
+news	news tips	5	0.12500000	1.31110863
+news	newspaper	5	0.11000000	2.40972092
+news	org	6	0.12500000	0.42459006
+news	over	5	0.11500000	2.28711860
+news	page	25	0.56000000	0.75603830
+news	page jan25	8	0.17500000	2.15840649
+news	part	14	0.32500000	0.00000000
+news	past	14	0.32500000	2.12203885
+news	past listen	6	0.14500000	2.26050852
+news	people	8	0.18000000	2.21665482
+news	phone	5	0.10500000	0.75984204
+news	plainly	5	0.11000000	1.61576904
+news	plz	11	0.25000000	0.51560544
+news	plz part	5	0.12500000	0.69652377
+news	radio	20	0.43500000	1.79009244
+news	radio listen	19	0.41500000	1.62272501
+news	read	9	0.18500000	0.84072970
+news	really	19	0.41500000	1.55727283
+news	really exciting	16	0.35000000	2.03980075
+news	report	26	0.58000000	0.41807476
+news	report listen	6	0.13500000	2.03348545
+news	response	11	0.24000000	2.30436040
+news	see	10	0.21500000	1.32411271
+news	send	5	0.12500000	1.31110863
+news	send comments	5	0.12500000	1.42889167
+news	showing	7	0.15000000	2.00425581
+news	site	10	0.21500000	1.45839233
+news	situation	5	0.10500000	2.33334794
+news	states	20	0.44500000	1.43452548
+news	states listen	16	0.36000000	1.52350764
+news	states thumbnail	5	0.10500000	2.40972092
+news	states thumbnail image	5	0.10500000	2.81518603
+news	stories	25	0.56500000	1.67752322
+news	stories about	9	0.19000000	2.61331987
+news	story	9	0.20000000	1.51363289
+news	thing	5	0.10000000	1.46711288
+news	thumbnail	19	0.42000000	1.22619381
+news	thumbnail image	15	0.33500000	1.44582528
+news	thumbnail image showing	5	0.10500000	2.40972092
+news	thumbnail image thumbnail	6	0.14500000	3.50833321
+news	tips	5	0.12500000	1.31110863
+news	united	21	0.47000000	1.32659435
+news	united states	21	0.47000000	1.53691530
+news	united states listen	16	0.36000000	1.59673520
+news	united states thumbnail	5	0.10500000	2.81518603
+news	web	13	0.28500000	1.24876550
+news	web site	10	0.21500000	1.69737929
+news	wives	8	0.18000000	0.45197631
+news	world	11	0.25000000	1.07647578
+news	www	11	0.25000000	2.21087006
+news	year	5	0.11500000	2.02870691
+news listen	news report	6	0.13000000	2.30389805
+news listen	report	6	0.13000000	2.22646631
+news medscape	news tips	5	0.12500000	4.55615333
+news medscape	send	5	0.12500000	4.55615333
+news medscape	send comments	5	0.12500000	4.67393637
+news medscape	tips	5	0.12500000	4.55615333
+news medscape net	news tips	5	0.12500000	4.71030401
+news medscape net	send	5	0.12500000	4.71030401
+news medscape net	send comments	5	0.12500000	4.82808704
+news medscape net	tips	5	0.12500000	4.71030401
+news news	report	7	0.15500000	2.36663889
+news news	stories	9	0.19500000	3.88186417
+news page	news report	25	0.56000000	1.56640263
+news page	page	12	0.28000000	1.16887857
+news page	part	6	0.14000000	0.00000000
+news page	plainly	5	0.11500000	2.76620825
+news page	plz	6	0.14000000	1.04177440
+news page	radio	17	0.37000000	2.73423686
+news page	radio listen	17	0.37000000	2.61393695
+news page	really	14	0.30000000	2.33876423
+news page	really exciting	13	0.28000000	2.92264464
+news page	report	25	0.56000000	1.48897089
+news page	site	6	0.13500000	2.09901653
+news page	states	12	0.26500000	2.02216848
+news page	states listen	12	0.26500000	2.32312088
+news page	thumbnail	7	0.16000000	1.36710036
+news page	united states	12	0.26500000	2.06989988
+news page	united states listen	12	0.26500000	2.39634845
+news page	web	6	0.13500000	1.60753855
+news page	web site	6	0.13500000	2.33800349
+news page	world	5	0.11000000	1.36148267
+news page jan25	news report	8	0.17500000	2.80182027
+news page jan25	report	8	0.17500000	2.72438853
+news report	news stories	6	0.13500000	1.03740897
+news report	newspaper	5	0.11000000	3.05313469
+news report	page	25	0.56000000	1.39945208
+news report	page jan25	8	0.17500000	2.80182027
+news report	part	6	0.14000000	0.00000000
+news report	pictures	6	0.13000000	3.10577843
+news report	plz	7	0.15500000	0.68098342
+news report	radio	19	0.41500000	2.38643870
+news report	radio listen	19	0.41500000	2.26613879
+news report	really	15	0.32500000	1.95623327
+news report	really exciting	14	0.30500000	2.54559315
+news report	report	21	0.46500000	0.84049784
+news report	report listen	6	0.13500000	2.67689922
+news report	response	6	0.12500000	2.29544899
+news report	showing	5	0.10500000	2.29099464
+news report	site	6	0.13500000	1.63644286
+news report	states	15	0.33000000	1.77895763
+news report	states listen	13	0.28500000	1.93330657
+news report	stories	6	0.13500000	0.88938605
+news report	thumbnail	14	0.30500000	1.54966465
+news report	thumbnail image	13	0.28500000	1.92759770
+news report	thumbnail image showing	5	0.10500000	3.05313469
+news report	united	15	0.33000000	1.61636808
+news report	united states	15	0.33000000	1.82668903
+news report	united states listen	13	0.28500000	2.00653413
+news report	web	8	0.17500000	1.40447607
+news report	web site	6	0.13500000	1.87542982
+news report	world	7	0.16000000	1.27360245
+news stories	past	13	0.30000000	4.04165193
+news stories	past listen	5	0.12000000	4.07092231
+news stories	states	12	0.27000000	2.93452895
+news stories	states listen	6	0.14500000	2.61379314
+news stories	stories	5	0.12500000	2.16866702
+news stories	united	12	0.27000000	2.77193940
+news stories	united states	12	0.27000000	2.98226035
+news stories	united states listen	6	0.14500000	2.68702071
+news tips	send	5	0.12500000	4.30483890
+news tips	send comments	5	0.12500000	4.42262194
+newspaper	report	5	0.11000000	2.97570295
+next	read	8	0.20000000	4.94649528
+noderivs	noncommercial	8	0.16000000	3.17942842
+noderivs	user	8	0.16000000	2.89656563
+noderivs	user license	8	0.16000000	3.14168809
+noderivs	user license creative	8	0.16000000	3.46711049
+non	purposes	8	0.16000000	5.11910802
+non commercial	purposes	8	0.16000000	6.70322812
+noncommercial	user	8	0.16000000	3.03966648
+noncommercial	user license	8	0.16000000	3.28478894
+noncommercial	user license creative	8	0.16000000	3.61021134
+noncommercial noderivs	user	8	0.16000000	3.11970918
+noncommercial noderivs	user license	8	0.16000000	3.36483164
+noncommercial noderivs	user license creative	8	0.16000000	3.69025404
+note	part	8	0.18500000	2.37420476
+nucleic	res	5	0.10000000	5.64906760
+nucleic acids	res	5	0.10000000	6.74767989
+number	total	5	0.10500000	7.34936134
+observed	significant	5	0.10000000	6.02376105
+obtained	results	5	0.10500000	6.62414144
+occupy	worldwide	5	0.11500000	8.78266966
+one	plos	8	0.16000000	6.43752496
+one	same	5	0.11500000	3.43098177
+one	two	5	0.10000000	4.81813671
+one	way	8	0.16000000	5.87790917
+one	way anova	5	0.10000000	6.43752496
+only	private	8	0.16000000	4.48804974
+only	private use	8	0.16000000	4.89351485
+only	translate	8	0.16000000	3.95253151
+only	use	8	0.16000000	3.74660855
+open	oracle	7	0.14000000	4.38233342
+open	oracle keywords	7	0.14000000	5.07548060
+open	org	10	0.20000000	2.46174108
+open	policy	10	0.20000000	3.12957045
+open	tab	9	0.18000000	3.68918624
+open	table	9	0.18000000	3.38088488
+open access	policy	10	0.20000000	4.89707992
+open access license	policy	10	0.20000000	5.59022710
+open accesspublished	org	10	0.20000000	3.60064188
+open table	tab	9	0.18000000	5.84973829
+org	www	7	0.15000000	3.80725613
+other	patients	5	0.10000000	2.85614372
+other	person	5	0.11500000	5.73814723
+other	portions	10	0.20000000	3.94638776
+other	reuse	10	0.20000000	4.12870931
+other	reuse portions	10	0.20000000	4.12870931
+other	wives	5	0.10500000	2.14279383
+other	works	10	0.20000000	4.12870931
+other works	portions	10	0.20000000	4.82808704
+other works	reuse	10	0.20000000	5.01040860
+other works	reuse portions	10	0.20000000	5.01040860
+page	page part	8	0.18500000	2.77002099
+page	part	17	0.38500000	0.57077243
+page	part despite	5	0.10500000	1.30362842
+page	part part	11	0.25000000	1.25278697
+page	phone	5	0.12000000	1.83241033
+page	plainly	5	0.11500000	2.59925770
+page	plz	7	0.16500000	1.03912690
+page	radio listen	17	0.37000000	2.44698640
+page	read	6	0.13500000	1.46468555
+page	really	14	0.30000000	2.17181369
+page	really exciting	13	0.28000000	2.75569410
+page	report	25	0.56000000	1.32202034
+page	site	10	0.22500000	2.44289160
+page	states listen	12	0.26500000	2.15617034
+page	story	6	0.14500000	2.13108617
+page	thumbnail	10	0.22500000	1.54107640
+page	thumbnail image	6	0.14000000	1.51237407
+page	united states listen	12	0.26500000	2.22939790
+page	web	12	0.27000000	2.13373518
+page	web site	10	0.22500000	2.68187856
+page	world	6	0.13500000	1.39932654
+page jan25	report	8	0.17500000	2.72438853
+page part	part	13	0.29000000	2.46993676
+page part	part despite	5	0.11000000	3.53267518
+page part	part part	10	0.22500000	3.32995320
+page part despite	part	5	0.10500000	3.69776078
+paper	research	9	0.18500000	7.08985014
+part	part bar	12	0.28000000	2.50817671
+part	part bar part	5	0.12500000	3.02481631
+part	part despite	23	0.52000000	2.15388756
+part	part despite despite	7	0.16000000	2.69758856
+part	part despite part	5	0.11000000	3.00461360
+part	part part	25	0.56000000	1.30965351
+part	part part bar	5	0.12500000	3.69776078
+part	part part despite	14	0.32500000	2.18517269
+part	part part part	25	0.56000000	1.88392536
+part	part time	6	0.12500000	3.69776078
+part	pass	5	0.11000000	2.76345154
+part	pix	9	0.20500000	2.67513440
+part	pixbu	12	0.27000000	2.69631224
+part	pixel	5	0.11500000	2.92123199
+part	plc	5	0.11500000	3.02659251
+part	pld	5	0.11000000	3.69776078
+part	plg	22	0.48500000	2.27601967
+part	plg part	9	0.21000000	2.91364182
+part	plg plg	10	0.22000000	2.71126579
+part	plk	6	0.14000000	2.67325646
+part	plo	5	0.12500000	3.00461360
+part	pls	10	0.21500000	2.18596134
+part	plz	24	0.54000000	1.47514124
+part	plz part	18	0.41000000	2.07379477
+part	plz part part	7	0.16000000	3.69776078
+part	plz plz	10	0.23000000	2.59914849
+part	plz plz part	6	0.14000000	3.00461360
+part	post	6	0.14500000	1.61831924
+part	que	6	0.13500000	2.64979222
+part	que que	5	0.11500000	3.00461360
+part	que que que	5	0.11500000	3.69776078
+part	report	8	0.19000000	0.00000000
+part	seg	7	0.15000000	3.69776078
+part	special	10	0.23000000	1.81597516
+part	special coverage	10	0.23000000	2.40840836
+part	special coverage languages	6	0.14500000	2.59914849
+part	story	19	0.43000000	2.46852831
+part	story part	7	0.15000000	3.14771444
+part	tender	5	0.12000000	2.86848143
+part	thumbnail	7	0.16000000	0.45054048
+part	time	7	0.15000000	2.45456726
+part	treasure	5	0.11000000	3.69776078
+part	web	6	0.13500000	0.69097867
+part	wives	15	0.34500000	1.29199145
+part	work	12	0.26500000	2.79285537
+part	work despite	6	0.13500000	3.10177735
+part	work part	5	0.11000000	3.69776078
+part	yfrog	9	0.20000000	2.78147005
+part bar	part part	6	0.14500000	2.96391782
+part bar	part part part	6	0.14500000	3.53818966
+part despite	part part	20	0.45500000	3.13415313
+part despite	part part despite	9	0.21500000	3.80412452
+part despite	part part part	13	0.30000000	3.29191003
+part despite despite	part part	5	0.11500000	3.48114384
+part despite part	part part	5	0.11000000	4.11841056
+part part	part part despite	13	0.30500000	3.23545625
+part part	part part part	23	0.52000000	2.92361435
+part part	plg	13	0.29000000	2.87554866
+part part	plg part	6	0.14000000	3.62197368
+part part	plz	15	0.34500000	2.14091348
+part part	plz part	11	0.24500000	2.67269278
+part part	story	10	0.22500000	2.93464047
+part part	work	5	0.10500000	2.98088286
+part part despite	part part part	9	0.21500000	3.46005435
+part part part	plg	6	0.13500000	2.68521437
+part part part	plz	7	0.16500000	1.97758638
+part part part	plz part	6	0.14000000	2.68734884
+parties	website	6	0.15000000	3.60431161
+password	receive	9	0.18000000	2.70522688
+password	remember	9	0.18000000	4.05797882
+password	reset	9	0.18000000	3.04637791
+password	resetting	9	0.18000000	3.36483164
+password	secure	9	0.18000000	3.65251372
+password	secure link	9	0.18000000	3.83483527
+password	sent	9	0.18000000	3.20179202
+password button	receive	9	0.18000000	3.51615710
+password button	reset	9	0.18000000	3.85730813
+past	stories	13	0.30000000	3.89362901
+past listen	stories	5	0.12000000	3.92289939
+patient	use	6	0.13500000	5.30304118
+patients	there	5	0.10500000	5.34728092
+patients	treatment	5	0.10000000	4.92528651
+patients	two	5	0.10000000	4.42103986
+pcr	real	5	0.10000000	5.95973919
+pcr	real time	5	0.10000000	7.82381932
+pcr	time	5	0.10000000	6.17516069
+pdf	text	12	0.24000000	5.11308753
+penicillin	streptomycin	5	0.10000000	8.92243161
+people	world	5	0.10500000	3.74360856
+performed	using	7	0.14000000	4.90875495
+phone	phone listen	8	0.19000000	5.33191963
+phone	see	7	0.15500000	3.61371687
+picks	top	5	0.12500000	7.96692016
+pictures	report	6	0.13000000	3.02834669
+pixbu	plz	5	0.11000000	3.11402298
+plainly	site	6	0.13000000	4.38151280
+plainly	web	6	0.13000000	3.89003482
+plainly	web site	6	0.13000000	4.62049976
+plastic	surgery	6	0.15000000	7.82381932
+plates	well	5	0.10000000	7.74377661
+play	role	5	0.10000000	7.44082707
+please	problem	7	0.15000000	3.20479006
+please	professionals	5	0.12500000	4.04799793
+please	responses	5	0.12500000	4.60761372
+please	see	6	0.15000000	3.44968486
+please	similar	7	0.15000000	3.92283479
+please	similar problem	7	0.15000000	4.59931492
+please contact	problem	7	0.15000000	4.62923619
+please contact	similar	7	0.15000000	5.34728092
+please contact	similar problem	7	0.15000000	6.02376105
+please see	responses	5	0.12500000	6.61984651
+plg	plg plg	8	0.17500000	4.70637523
+plg	pls	6	0.13000000	3.90680877
+plg	plz	11	0.25000000	2.92898403
+plg	plz part	6	0.13500000	3.18686340
+pls	plz	10	0.22500000	3.54707604
+plz	plz listen	5	0.11000000	4.21263527
+plz	plz part	14	0.32500000	3.15711512
+plz	plz plz	9	0.21000000	3.82382904
+plz	report	9	0.20500000	0.88313654
+plz	wives	9	0.20000000	2.06241673
+plz	word	7	0.16500000	3.52631405
+plz part	wives	5	0.12000000	2.42565662
+portions	reuse	10	0.20000000	4.82808704
+portions	works	10	0.20000000	4.82808704
+post	special	6	0.14500000	4.12829532
+post	special coverage	6	0.14500000	4.72072853
+post	special coverage languages	6	0.14500000	5.37281422
+posts	remove	5	0.12500000	4.80746776
+posts	reserve	5	0.12500000	4.80746776
+posts	right	5	0.12500000	4.57862619
+posts	sole	5	0.12500000	4.96161844
+posts	sole discretion	5	0.12500000	5.14393999
+print	read	10	0.20000000	4.94649528
+print download	read	10	0.20000000	5.63964246
+private	translate	8	0.16000000	4.33339080
+private	use	8	0.16000000	4.12746785
+private	use only	8	0.16000000	5.05123060
+private use	translate	8	0.16000000	4.73885591
+private use only	translate	8	0.16000000	5.02653798
+problem	rid	7	0.15500000	4.03787170
+problem	same	5	0.12000000	2.76386490
+problem	similar	11	0.24500000	4.14739810
+problem	single	5	0.11500000	2.98841196
+problem	why	6	0.13000000	2.76535484
+problem please	similar	7	0.15000000	5.75274603
+problem please contact	similar	7	0.15000000	6.44589321
+proc	sci	7	0.14000000	5.00244043
+proc natl	sci	7	0.14000000	5.69558761
+proc natl acad	sci	7	0.14000000	6.79419990
+procedures	related	8	0.20000000	5.68375316
+procedures	related conditions	8	0.20000000	7.13067214
+professional	tone	5	0.12500000	4.54040497
+professional	topic	5	0.12500000	4.42707629
+protected	webmd	6	0.15000000	3.80743630
+protected	webmd llc	6	0.15000000	3.76769597
+protected	website	6	0.15000000	3.48652858
+published	receive	5	0.12500000	3.61597743
+published	receive email	5	0.12500000	6.02651967
+purposes	sell	10	0.20000000	5.31693376
+purposes	use	10	0.20000000	4.39317102
+que	que que	5	0.11500000	6.88121128
+question	question listen	14	0.31500000	4.63840726
+question	question why	5	0.12000000	4.57056891
+question	questions	6	0.14000000	3.37689151
+question	questions listen	6	0.14000000	3.81220958
+question	see	6	0.13500000	2.71322325
+question	why	8	0.18500000	2.75313473
+question	wives	5	0.12000000	1.90098499
+questions	why	10	0.22000000	4.16364335
+questions listen	why	7	0.16000000	4.28050769
+radio	report	19	0.41500000	2.30900696
+radio listen	report	19	0.41500000	2.18870705
+read	united	5	0.10000000	1.91034109
+read	whole	5	0.11000000	5.63964246
+reading	recommended	8	0.20000000	7.00550899
+real	student	5	0.12000000	5.84195615
+real	time	8	0.16500000	5.91046814
+really	report	15	0.32500000	1.87880153
+really	see	6	0.13000000	2.86093883
+really	want	6	0.13500000	4.83676658
+really exciting	report	14	0.30500000	2.46816141
+receive	reset	9	0.18000000	3.19770337
+receive	reset password	9	0.18000000	3.64968849
+receive	reset password button	9	0.18000000	3.64968849
+receive	secure	9	0.18000000	3.80383917
+receive	secure link	9	0.18000000	3.98616073
+received	revised	10	0.20000000	6.43752496
+received	revised form	10	0.20000000	7.13067214
+redistribute	republish	10	0.20000000	5.45669570
+refresh	values	7	0.14000000	8.58595937
+remember	reset	9	0.18000000	4.55045531
+remove	reserve	5	0.12500000	4.80746776
+remove	right	5	0.12500000	4.57862619
+remove	sole	5	0.12500000	4.96161844
+remove	sole discretion	5	0.12500000	5.14393999
+remove posts	reserve	5	0.12500000	4.96161844
+remove posts	right	5	0.12500000	4.73277687
+remove posts	sole	5	0.12500000	5.11576912
+remove posts	sole discretion	5	0.12500000	5.29809067
+report	report listen	7	0.16000000	2.76936652
+report	response	6	0.12500000	2.21801725
+report	showing	5	0.10500000	2.21356290
+report	site	7	0.15500000	1.69716145
+report	states	15	0.33000000	1.70152589
+report	states listen	13	0.28500000	1.85587483
+report	thumbnail	14	0.30500000	1.47223291
+report	thumbnail image	13	0.28500000	1.85016596
+report	thumbnail image showing	5	0.10500000	2.97570295
+report	united	15	0.33000000	1.53893634
+report	united states	15	0.33000000	1.74925729
+report	united states listen	13	0.28500000	1.92910239
+report	web	9	0.19500000	1.43525791
+report	web site	7	0.15500000	1.93614841
+report	world	7	0.16000000	1.19617071
+report	writing	5	0.10000000	2.46487733
+reserve	right	5	0.12500000	4.57862619
+reserve	sole	5	0.12500000	4.96161844
+reserve	sole discretion	5	0.12500000	5.14393999
+resetting	secure	9	0.18000000	4.46344393
+resetting	secure link	9	0.18000000	4.64576549
+resetting	sent	9	0.18000000	4.01272223
+responses	see	5	0.12500000	4.58644891
+responses please	see	5	0.12500000	5.27959609
+results	show	5	0.10000000	5.90689671
+results	two	5	0.10500000	5.72259299
+reuse portions	works	10	0.20000000	5.01040860
+right	sole	5	0.12500000	4.73277687
+right	sole discretion	5	0.12500000	4.91509842
+rna	using	7	0.14000000	5.46837074
+role	study	7	0.14000000	4.74958398
+same	sex	20	0.45500000	4.50008860
+same	time	5	0.10500000	4.17625801
+same	using	5	0.10000000	2.86106210
+same	wives	5	0.12000000	2.31430447
+same	write	6	0.14500000	4.26062038
+same sex	write	5	0.12000000	4.85212362
+samples	used	5	0.10000000	6.03763089
+science	technology	8	0.19000000	7.85772087
+science	university	5	0.10000000	5.67730341
+sciencedirect	sciencedirectaccess	11	0.22000000	6.74767989
+segments	used	7	0.14000000	5.12134016
+sell	use	10	0.20000000	4.53293296
+send	tips	5	0.12500000	4.30483890
+send comments	tips	5	0.12500000	4.42262194
+sent	valid	9	0.18000000	4.30040430
+sent	valid account	9	0.18000000	4.48272586
+sex	write	5	0.12000000	4.42651841
+showed	significant	5	0.10500000	6.81221841
+showing	thumbnail	5	0.10500000	3.34445534
+showing	thumbnail image	5	0.10500000	3.79021099
+sina	weibo	12	0.24000000	8.04696287
+single	student	5	0.11500000	4.78427821
+single	teenager	5	0.11500000	4.62485047
+single	thing	10	0.22500000	4.81294304
+site	web	16	0.35500000	4.06708379
+site plainly	web	5	0.10500000	5.61554490
+software	using	5	0.10000000	6.00736724
+states	stories	12	0.27000000	2.78650603
+states	thumbnail	5	0.10500000	1.68728602
+states	thumbnail image	5	0.10500000	2.13304168
+states	united	24	0.53000000	3.29412524
+states	united states	6	0.14500000	2.20830293
+states listen	stories	6	0.14500000	2.46577022
+states listen	united	16	0.36000000	3.20830467
+states thumbnail	united	5	0.10500000	4.09451795
+states thumbnail image	united	5	0.10500000	4.49998306
+stories	united	12	0.27000000	2.62391648
+stories	united states	12	0.27000000	2.83423743
+stories	united states listen	6	0.14500000	2.53899778
+story	story part	5	0.11000000	5.37438285
+study	used	5	0.10000000	3.70306276
+study	value	7	0.14000000	5.20156911
+supplementary	table	5	0.10000000	4.99139060
+system	using	5	0.10000000	6.00736724
+tab	table	9	0.18000000	5.25375486
+target	therapeutic	5	0.10000000	8.92243161
+test	two	5	0.10000000	6.60989618
+thumbnail	thumbnail image	12	0.27000000	2.92699118
+thumbnail	united	5	0.10500000	1.52469648
+thumbnail	united states	5	0.10500000	1.73501743
+thumbnail	web	6	0.13500000	2.19842557
+thumbnail image	united	5	0.10500000	1.97045213
+thumbnail image	united states	5	0.10500000	2.18077308
+thumbnail image	web	6	0.13500000	2.64418122
+thumbstrip	toggle	12	0.24000000	8.04696287
+tone	topic	5	0.12500000	4.42707629
+total	using	6	0.12000000	5.37875858
+translate	use	8	0.16000000	3.59194961
+translate	use only	8	0.16000000	4.51571236
+trust	why	5	0.11000000	5.69757371
+united	united states	6	0.14500000	2.04571338
+version	world	5	0.11500000	4.66672639
+viewpoint	world	10	0.21500000	5.03141847
+war	world	5	0.11000000	5.57428345
+webmd	website	6	0.15000000	3.17144753
+webmd llc	website	6	0.15000000	3.13170720
+wives	wives bar	6	0.13000000	4.49333332
+wives	wives listen	5	0.11500000	4.60711977
+wives	yet	6	0.13500000	4.51368190
+wives	yet married	6	0.13500000	5.27828805
+world	world cup	6	0.12500000	4.73271626
