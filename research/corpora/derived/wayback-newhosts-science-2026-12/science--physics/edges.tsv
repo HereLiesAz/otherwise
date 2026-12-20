@@ -1,0 +1,314 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	news	6	0.26086957	2.28155036
+about	science	5	0.21739130	1.85290766
+access	address	15	0.65217391	0.66160980
+access	archives	15	0.65217391	0.90673226
+access	digital	9	0.39130435	0.76054975
+access	digital editions	9	0.39130435	0.97127078
+access	editions	9	0.39130435	0.97127078
+access	enter	15	0.65217391	1.16701536
+access	full	9	0.39130435	0.46044515
+access	mail	15	0.65217391	0.67804853
+access	mail address	15	0.65217391	0.75258158
+access	news	16	0.69565217	0.27120315
+access	news archives	15	0.65217391	1.08075501
+access	science	16	0.69565217	0.02488202
+access	science news	16	0.69565217	0.41563114
+access	science news archives	15	0.65217391	1.11437162
+access	subscribers	15	0.65217391	1.34394606
+access	subscribers enter	15	0.65217391	1.31219737
+address	archives	15	0.65217391	1.08086823
+address	enter	15	0.65217391	1.34115133
+address	full	9	0.39130435	0.63458113
+address	full access	9	0.39130435	0.63458113
+address	mail	16	0.69565217	0.91672302
+address	news	15	0.65217391	0.38080061
+address	news archives	15	0.65217391	1.25489098
+address	science	15	0.65217391	0.13447947
+address	science news	15	0.65217391	0.52522859
+address	science news archives	15	0.65217391	1.28850759
+address	subscribers	15	0.65217391	1.51808204
+address	subscribers enter	15	0.65217391	1.48633334
+ago	years	8	0.34782609	6.47812554
+all	areas	7	0.30434783	3.27581474
+all	latest	6	0.26086957	3.37297848
+all	news	11	0.47826087	1.35375580
+all	science	10	0.43478261	1.01212448
+all	science news	7	0.30434783	1.04619866
+all	topics	10	0.43478261	4.62574145
+all areas	news	7	0.30434783	1.88915733
+all areas	science	7	0.30434783	1.64283619
+all areas	science news	5	0.21739130	1.69711308
+archives	digital	9	0.39130435	1.17980818
+archives	digital editions	9	0.39130435	1.39052921
+archives	editions	9	0.39130435	1.39052921
+archives	full	9	0.39130435	0.87970358
+archives	full access	9	0.39130435	0.87970358
+archives	mail	6	0.26086957	0.18101622
+archives	mail address	15	0.65217391	1.17184001
+archives	news	16	0.69565217	0.69046159
+archives	science	16	0.69565217	0.44414045
+archives	science news	16	0.69565217	0.83488957
+areas	news	7	0.30434783	1.53775945
+areas	science	8	0.34782609	1.42496970
+areas	science news	5	0.21739130	1.34571519
+arrow	date	10	0.43478261	3.07692816
+arrow	keys	10	0.43478261	3.48239327
+arrow	select	10	0.43478261	3.25924972
+arrow	use	10	0.43478261	3.25924972
+arrow keys	date	10	0.43478261	3.36461023
+arrow keys	select	10	0.43478261	3.54693179
+arrow keys	use	10	0.43478261	3.54693179
+articles	news	6	0.26086957	1.78907387
+articles	science	6	0.26086957	1.54275273
+articles	science news	6	0.26086957	1.93350186
+artificial	intelligence	10	0.43478261	6.25498199
+atom	cosmos	5	0.21739130	6.94812917
+become	now	15	0.65217391	3.38141735
+become	one	15	0.65217391	3.90360674
+become	one now	15	0.65217391	4.75090460
+become one	now	15	0.65217391	4.48002964
+bethany	brookshire	5	0.21739130	5.15636970
+bethany	scicurious	5	0.21739130	5.15636970
+bethany brookshire	scicurious	5	0.21739130	5.84951688
+black	hole	7	0.30434783	6.61165694
+body	brain	5	0.21739130	6.94812917
+brookshire	scicurious	5	0.21739130	4.75090460
+brookshire	scicurious bethany	5	0.21739130	5.84951688
+calendar	open	10	0.43478261	6.25498199
+carolyn	gramling	5	0.21739130	6.25498199
+carolyn	gramlingjanuary	5	0.21739130	6.25498199
+cdc	covid	5	0.21739130	4.28090097
+cdc	vaccines	5	0.21739130	5.56183481
+cells	genes	5	0.21739130	6.94812917
+change	climate	6	0.26086957	6.76580762
+client	key	15	0.65217391	5.84951688
+content	main	5	0.21739130	4.64554408
+content	skip	20	0.86956522	4.93322615
+context	siegfried	5	0.21739130	4.75090460
+context	tom	5	0.21739130	5.15636970
+context	tom siegfried	5	0.21739130	5.84951688
+context tom	siegfried	5	0.21739130	5.84951688
+coronavirus	pandemic	5	0.21739130	6.25498199
+covid	know	5	0.21739130	4.97404815
+covid	pandemic	5	0.21739130	4.28090097
+covid	pfizer	5	0.21739130	4.28090097
+covid	there	5	0.21739130	4.97404815
+covid	vaccine	6	0.26086957	4.36791234
+covid	vaccines	5	0.21739130	4.28090097
+current	issue	5	0.21739130	6.94812917
+curve	growth	5	0.21739130	3.77007534
+curve	laura	5	0.21739130	4.17554045
+curve	laura sanders	5	0.21739130	4.46322252
+curve	sanders	5	0.21739130	3.77007534
+curve laura	growth	5	0.21739130	4.46322252
+curve laura	sanders	5	0.21739130	4.46322252
+curve laura sanders	growth	5	0.21739130	5.15636970
+date	keys	10	0.43478261	3.07692816
+date	range	10	0.43478261	4.46322252
+date	select	10	0.43478261	2.85378461
+date	use	10	0.43478261	2.85378461
+digital	editions	9	0.39130435	1.75517232
+digital	full	9	0.39130435	1.24434670
+digital	full access	9	0.39130435	1.24434670
+digital	news	10	0.43478261	0.58510107
+digital	news archives	9	0.39130435	1.35383093
+digital	print	6	0.26086957	3.95239690
+digital	science	11	0.47826087	0.43409011
+digital	science news	10	0.43478261	0.72952905
+digital	science news archives	9	0.39130435	1.38744754
+digital editions	full	9	0.39130435	1.45506773
+digital editions	full access	9	0.39130435	1.45506773
+digital editions	news	9	0.39130435	0.69046159
+digital editions	news archives	9	0.39130435	1.56455196
+digital editions	science	9	0.39130435	0.44414045
+digital editions	science news	9	0.39130435	0.83488957
+digital editions	science news archives	9	0.39130435	1.59816857
+earth	environment	5	0.21739130	6.94812917
+editions	full access	9	0.39130435	1.45506773
+editions	news	9	0.39130435	0.69046159
+editions	news archives	9	0.39130435	1.56455196
+editions	science	9	0.39130435	0.44414045
+editions	science news	9	0.39130435	0.83488957
+editions	science news archives	9	0.39130435	1.59816857
+editor	picks	5	0.21739130	6.94812917
+energy	matter	5	0.21739130	6.94812917
+enter	full	9	0.39130435	1.13998668
+enter	full access	9	0.39130435	1.13998668
+enter	mail	15	0.65217391	1.35759005
+enter	mail address	15	0.65217391	1.43212311
+enter	science	6	0.26086957	0.00000000
+enter	science news	6	0.26086957	0.11434341
+enter	science news archives	6	0.26086957	0.87762242
+enter	subscribers	15	0.65217391	2.02348759
+erin	garcia	8	0.34782609	6.47812554
+evolution	life	6	0.26086957	6.76580762
+faq	find	5	0.21739130	4.17554045
+faq	looking	5	0.21739130	3.95239690
+faq	page	5	0.21739130	4.46322252
+faq	visit	5	0.21739130	3.95239690
+faq page	find	5	0.21739130	4.46322252
+faq page	looking	5	0.21739130	4.24007897
+faq page	visit	5	0.21739130	4.24007897
+find	looking	5	0.21739130	3.95239690
+find	visit	5	0.21739130	3.95239690
+full	mail	9	0.39130435	0.65101985
+full	mail address	9	0.39130435	0.72555291
+full	news	9	0.39130435	0.17963596
+full	news archives	9	0.39130435	1.05372634
+full	science	9	0.39130435	0.00000000
+full	science news	9	0.39130435	0.32406395
+full	science news archives	9	0.39130435	1.08734295
+full	subscribers	9	0.39130435	1.31691739
+full	subscribers enter	9	0.39130435	1.28516869
+full access	mail	9	0.39130435	0.65101985
+full access	mail address	9	0.39130435	0.72555291
+full access	news	9	0.39130435	0.17963596
+full access	news archives	9	0.39130435	1.05372634
+full access	science	9	0.39130435	0.00000000
+full access	science news	9	0.39130435	0.32406395
+full access	science news archives	9	0.39130435	1.08734295
+full access	subscribers	9	0.39130435	1.31691739
+full access	subscribers enter	9	0.39130435	1.28516869
+gravitational	wave	5	0.21739130	6.94812917
+growth	laura	5	0.21739130	3.77007534
+growth	laura sanders	5	0.21739130	4.05775742
+growth	sanders	5	0.21739130	3.36461023
+growth curve	laura	5	0.21739130	4.46322252
+growth curve	laura sanders	5	0.21739130	4.75090460
+growth curve	sanders	5	0.21739130	4.05775742
+growth curve laura	sanders	5	0.21739130	5.15636970
+guptajanuary	sujata	5	0.21739130	6.94812917
+health	medicine	11	0.47826087	6.15967181
+hesman	tina	7	0.30434783	6.61165694
+humans	society	5	0.21739130	4.91998093
+journalism	nonprofit	10	0.43478261	4.46322252
+journalism	support	10	0.43478261	4.05775742
+journalism	support nonprofit	10	0.43478261	5.15636970
+keys	select	10	0.43478261	3.25924972
+keys	use	10	0.43478261	3.25924972
+latest	news	5	0.21739130	1.45260164
+latest	research	5	0.21739130	5.51304465
+latest	science	5	0.21739130	1.20628050
+latest science	news	5	0.21739130	2.88768616
+laura	sanders	5	0.21739130	3.77007534
+looking	page	5	0.21739130	4.24007897
+looking	visit	5	0.21739130	3.72925335
+magazine	news	8	0.34782609	1.74825188
+magazine	science	9	0.39130435	1.61971378
+magazine	science news	8	0.34782609	1.89267986
+mail	news	17	0.73913043	0.52240248
+mail	news archives	15	0.65217391	1.27132971
+mail	science	17	0.73913043	0.27608134
+mail	science news	17	0.73913043	0.66683046
+mail	science news archives	15	0.65217391	1.30494632
+mail	subscribers	15	0.65217391	1.53452076
+mail	subscribers enter	15	0.65217391	1.50277206
+mail address	news	15	0.65217391	0.47177238
+mail address	news archives	15	0.65217391	1.34586276
+mail address	science	15	0.65217391	0.22545124
+mail address	science news	15	0.65217391	0.61620037
+mail address	science news archives	15	0.65217391	1.37947937
+mail address	subscribers	15	0.65217391	1.60905381
+mail address	subscribers enter	15	0.65217391	1.57730512
+main	skip	5	0.21739130	4.46322252
+main content	skip	5	0.21739130	5.15636970
+materials	science	10	0.43478261	2.64136502
+math	technology	6	0.26086957	6.76580762
+milky	way	5	0.21739130	6.94812917
+more	see	6	0.26086957	6.76580762
+needs	news	10	0.43478261	1.78907387
+needs	science	10	0.43478261	1.54275273
+needs	science news	10	0.43478261	1.93350186
+news	org	7	0.30434783	2.34868966
+news	public	9	0.39130435	1.27824825
+news	public science	5	0.21739130	1.50139180
+news	published	5	0.21739130	1.78907387
+news	readers	5	0.21739130	1.78907387
+news	science	20	0.86956522	0.00000000
+news	science news	10	0.43478261	0.00000000
+news	science ticker	5	0.21739130	1.09592669
+news	science ticker science	5	0.21739130	1.78907387
+news	searched	9	0.39130435	1.71761491
+news	society	5	0.21739130	0.85953792
+news	staff	5	0.21739130	0.48979089
+news	ticker	5	0.21739130	1.09592669
+news	ticker science	5	0.21739130	1.50139180
+news archives	science	16	0.69565217	0.61816320
+news articles	science	5	0.21739130	2.64136502
+news needs	science	10	0.43478261	2.64136502
+news staff	public	5	0.21739130	2.80499445
+news staff	public science	5	0.21739130	3.61592466
+news staff	science	5	0.21739130	0.69545487
+news staff	science ticker	5	0.21739130	3.21045955
+news staff	science ticker science	5	0.21739130	3.90360674
+news staff	ticker	5	0.21739130	3.21045955
+news staff	ticker science	5	0.21739130	3.61592466
+nonprofit	support	10	0.43478261	4.46322252
+nonprofit journalism	support	10	0.43478261	5.15636970
+now	one	15	0.65217391	3.63273178
+now	subscribe	14	0.60869565	4.48002964
+one	other	5	0.21739130	5.00221902
+org	sciencenews	5	0.21739130	6.07266044
+page	visit	5	0.21739130	4.24007897
+particle	physics	10	0.43478261	5.56183481
+pfizer	vaccine	5	0.21739130	5.46652463
+physics	quantum	10	0.43478261	5.56183481
+planetary	science	10	0.43478261	2.64136502
+public	science	8	0.34782609	0.91414407
+public	science news	8	0.34782609	1.30489320
+public	science news staff	5	0.21739130	3.36461023
+public	society	5	0.21739130	2.72275635
+public	staff	5	0.21739130	2.35300932
+public science	science	5	0.21739130	1.25507066
+public science	staff	5	0.21739130	3.16393954
+public science news	science	5	0.21739130	1.94821784
+public science news	staff	5	0.21739130	3.85708672
+published	science	5	0.21739130	1.54275273
+published	science news	5	0.21739130	1.93350186
+readers	science	5	0.21739130	1.54275273
+readers	science news	5	0.21739130	1.93350186
+sarah	things	5	0.21739130	4.17554045
+sarah	wild	5	0.21739130	3.77007534
+sarah	wild things	5	0.21739130	4.46322252
+sarah	zielinski	5	0.21739130	3.77007534
+sarah zielinski	things	5	0.21739130	4.46322252
+sarah zielinski	wild	5	0.21739130	4.05775742
+sarah zielinski	wild things	5	0.21739130	4.75090460
+science	science news	13	0.56521739	0.00000000
+science	science news staff	5	0.21739130	1.25507066
+science	science ticker	5	0.21739130	0.84960555
+science	searched	10	0.43478261	1.57665429
+science	society	16	0.69565217	1.77636759
+science	staff	5	0.21739130	0.24346975
+science	subscribers enter	6	0.26086957	0.00000000
+science	ticker	5	0.21739130	0.84960555
+science	ticker science	5	0.21739130	1.25507066
+science	ticker science news	5	0.21739130	1.94821784
+science news	science ticker	5	0.21739130	1.24035468
+science news	searched	10	0.43478261	1.96740341
+science news	society	7	0.30434783	1.34043814
+science news	staff	5	0.21739130	0.63421887
+science news	subscribers enter	6	0.26086957	0.25952542
+science news	ticker	5	0.21739130	1.24035468
+science news archives	subscribers enter	6	0.26086957	1.02280443
+science news staff	science ticker	5	0.21739130	3.77007534
+science news staff	ticker	5	0.21739130	3.77007534
+science ticker	staff	5	0.21739130	2.75847443
+science ticker science	staff	5	0.21739130	3.45162161
+scientists	watch	5	0.21739130	6.94812917
+select	use	10	0.43478261	3.03610617
+siegfried	tom	5	0.21739130	5.15636970
+solar	system	5	0.21739130	6.94812917
+staff	ticker	5	0.21739130	2.75847443
+staff	ticker science	5	0.21739130	3.16393954
+staff	ticker science news	5	0.21739130	3.85708672
+states	united	8	0.34782609	6.47812554
+things	wild	5	0.21739130	3.77007534
+things	zielinski	5	0.21739130	3.77007534
+things sarah	wild	5	0.21739130	4.46322252
+things sarah	zielinski	5	0.21739130	4.46322252
+things sarah zielinski	wild	5	0.21739130	5.15636970
+wild	zielinski	5	0.21739130	3.36461023
+wild things	zielinski	5	0.21739130	4.05775742
+wild things sarah	zielinski	5	0.21739130	5.15636970

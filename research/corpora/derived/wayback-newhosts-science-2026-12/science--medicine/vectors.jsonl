@@ -1,0 +1,535 @@
+{"term": "able", "context": {}}
+{"term": "about", "context": {"author": 0.49840066, "concerns": 0.49840066, "health": 0.13580233, "little": 0.49840066, "new": 0.35986451, "one": 0.32687246}}
+{"term": "academia", "context": {}}
+{"term": "access", "context": {}}
+{"term": "according", "context": {}}
+{"term": "across", "context": {}}
+{"term": "act", "context": {}}
+{"term": "addiction", "context": {}}
+{"term": "address", "context": {"email": 0.44893444, "enter": 0.36922754, "please": 0.28473482, "please enter": 0.40574429, "valid": 0.40574429, "valid email": 0.5017949}}
+{"term": "administration", "context": {}}
+{"term": "advertisement", "context": {}}
+{"term": "advertising", "context": {}}
+{"term": "advocacy", "context": {}}
+{"term": "affect", "context": {}}
+{"term": "after", "context": {}}
+{"term": "against", "context": {}}
+{"term": "all", "context": {}}
+{"term": "allow", "context": {}}
+{"term": "almost", "context": {}}
+{"term": "along", "context": {}}
+{"term": "already", "context": {}}
+{"term": "alternative", "context": {}}
+{"term": "always", "context": {}}
+{"term": "americans", "context": {}}
+{"term": "among", "context": {}}
+{"term": "andrew", "context": {}}
+{"term": "another", "context": {"one": 1.0}}
+{"term": "any", "context": {}}
+{"term": "anyone", "context": {}}
+{"term": "approach", "context": {}}
+{"term": "approved", "context": {}}
+{"term": "argued", "context": {}}
+{"term": "around", "context": {}}
+{"term": "article", "context": {}}
+{"term": "asked", "context": {}}
+{"term": "associated", "context": {}}
+{"term": "author", "context": {"about": 1.0}}
+{"term": "available", "context": {}}
+{"term": "away", "context": {}}
+{"term": "back", "context": {}}
+{"term": "based", "context": {}}
+{"term": "became", "context": {}}
+{"term": "because", "context": {"said": 1.0}}
+{"term": "become", "context": {}}
+{"term": "before", "context": {}}
+{"term": "began", "context": {}}
+{"term": "believe", "context": {}}
+{"term": "best", "context": {}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {}}
+{"term": "big", "context": {}}
+{"term": "biggest", "context": {}}
+{"term": "billion", "context": {}}
+{"term": "biotech", "context": {}}
+{"term": "blood", "context": {}}
+{"term": "board", "context": {}}
+{"term": "boston", "context": {"globe": 1.0}}
+{"term": "boston globe", "context": {}}
+{"term": "both", "context": {}}
+{"term": "brain", "context": {}}
+{"term": "break", "context": {}}
+{"term": "bring", "context": {}}
+{"term": "business", "context": {}}
+{"term": "call", "context": {}}
+{"term": "called", "context": {}}
+{"term": "cambridge", "context": {}}
+{"term": "came", "context": {}}
+{"term": "cancer", "context": {}}
+{"term": "care", "context": {"health": 1.0}}
+{"term": "case", "context": {}}
+{"term": "cause", "context": {}}
+{"term": "cells", "context": {}}
+{"term": "center", "context": {"medical": 0.57049614, "research": 0.7238105, "said": 0.38811404}}
+{"term": "chance", "context": {}}
+{"term": "change", "context": {}}
+{"term": "changed", "context": {}}
+{"term": "changes", "context": {}}
+{"term": "changing", "context": {}}
+{"term": "children", "context": {}}
+{"term": "clinical", "context": {}}
+{"term": "code", "context": {}}
+{"term": "com", "context": {}}
+{"term": "come", "context": {}}
+{"term": "comes", "context": {}}
+{"term": "coming", "context": {}}
+{"term": "comments", "context": {}}
+{"term": "communications", "context": {}}
+{"term": "companies", "context": {}}
+{"term": "company", "context": {}}
+{"term": "completely", "context": {}}
+{"term": "complicated", "context": {}}
+{"term": "concern", "context": {}}
+{"term": "concerns", "context": {"about": 1.0}}
+{"term": "concerns about", "context": {}}
+{"term": "conducted", "context": {}}
+{"term": "consultancy", "context": {"firm": 1.0}}
+{"term": "consultancy firm", "context": {}}
+{"term": "contact", "context": {"please": 1.0}}
+{"term": "content", "context": {"main": 0.73808838, "skip": 0.67470404}}
+{"term": "control", "context": {}}
+{"term": "conventional", "context": {}}
+{"term": "correction", "context": {}}
+{"term": "cost", "context": {}}
+{"term": "costs", "context": {}}
+{"term": "course", "context": {}}
+{"term": "cover", "context": {}}
+{"term": "covers", "context": {}}
+{"term": "covid", "context": {}}
+{"term": "create", "context": {}}
+{"term": "crispr", "context": {}}
+{"term": "current", "context": {}}
+{"term": "daily", "context": {}}
+{"term": "data", "context": {}}
+{"term": "day", "context": {"every": 1.0}}
+{"term": "days", "context": {}}
+{"term": "deal", "context": {}}
+{"term": "debate", "context": {}}
+{"term": "demand", "context": {}}
+{"term": "department", "context": {}}
+{"term": "described", "context": {}}
+{"term": "developed", "context": {}}
+{"term": "development", "context": {}}
+{"term": "device", "context": {"medical": 1.0}}
+{"term": "didn", "context": {}}
+{"term": "different", "context": {}}
+{"term": "difficult", "context": {}}
+{"term": "director", "context": {}}
+{"term": "disease", "context": {}}
+{"term": "diseases", "context": {}}
+{"term": "doctor", "context": {}}
+{"term": "doctors", "context": {}}
+{"term": "doesn", "context": {}}
+{"term": "doing", "context": {}}
+{"term": "don", "context": {}}
+{"term": "done", "context": {}}
+{"term": "down", "context": {}}
+{"term": "driving", "context": {}}
+{"term": "drug", "context": {"prices": 0.87012537, "said": 0.49283044}}
+{"term": "drug prices", "context": {}}
+{"term": "drugs", "context": {}}
+{"term": "during", "context": {}}
+{"term": "each", "context": {}}
+{"term": "early", "context": {}}
+{"term": "education", "context": {}}
+{"term": "effective", "context": {}}
+{"term": "effects", "context": {}}
+{"term": "elizabeth", "context": {}}
+{"term": "email", "context": {"address": 0.47795522, "enter": 0.43907789, "please": 0.34912325, "please enter": 0.47795522, "valid": 0.47795522}}
+{"term": "email address", "context": {"enter": 0.50024774, "please": 0.40940469, "please enter": 0.53950904, "valid": 0.53950904}}
+{"term": "empty", "context": {"field": 0.61722112, "human": 0.55634436, "leave": 0.55634436}}
+{"term": "end", "context": {}}
+{"term": "enough", "context": {}}
+{"term": "enter", "context": {"address": 0.33402693, "email": 0.37309951, "email address": 0.42092048, "please": 0.224554, "valid": 0.33402693, "valid email": 0.42092048, "valid email address": 0.48257244}}
+{"term": "eric", "context": {}}
+{"term": "especially", "context": {}}
+{"term": "even", "context": {}}
+{"term": "ever", "context": {}}
+{"term": "every", "context": {"day": 1.0}}
+{"term": "every day", "context": {}}
+{"term": "evidence", "context": {}}
+{"term": "example", "context": {}}
+{"term": "expert", "context": {}}
+{"term": "experts", "context": {}}
+{"term": "explain", "context": {}}
+{"term": "explained", "context": {}}
+{"term": "facebook", "context": {}}
+{"term": "family", "context": {}}
+{"term": "far", "context": {}}
+{"term": "fda", "context": {}}
+{"term": "federal", "context": {}}
+{"term": "feel", "context": {}}
+{"term": "few", "context": {}}
+{"term": "fewer", "context": {}}
+{"term": "field", "context": {"empty": 0.61722112, "human": 0.55634436, "leave": 0.55634436}}
+{"term": "field empty", "context": {"human": 0.70710678, "leave": 0.70710678}}
+{"term": "fight", "context": {}}
+{"term": "financial", "context": {"services": 1.0}}
+{"term": "financial services", "context": {}}
+{"term": "find", "context": {}}
+{"term": "finding", "context": {}}
+{"term": "findings", "context": {}}
+{"term": "finds", "context": {}}
+{"term": "firm", "context": {"consultancy": 1.0}}
+{"term": "first", "context": {}}
+{"term": "five", "context": {}}
+{"term": "flu", "context": {}}
+{"term": "focus", "context": {}}
+{"term": "food", "context": {}}
+{"term": "former", "context": {}}
+{"term": "found", "context": {}}
+{"term": "free", "context": {}}
+{"term": "full", "context": {}}
+{"term": "function", "context": {}}
+{"term": "funding", "context": {}}
+{"term": "further", "context": {}}
+{"term": "future", "context": {}}
+{"term": "gene", "context": {}}
+{"term": "general", "context": {}}
+{"term": "get", "context": {}}
+{"term": "gets", "context": {}}
+{"term": "global", "context": {}}
+{"term": "globe", "context": {"boston": 1.0}}
+{"term": "goal", "context": {}}
+{"term": "going", "context": {}}
+{"term": "good", "context": {}}
+{"term": "got", "context": {}}
+{"term": "government", "context": {}}
+{"term": "group", "context": {}}
+{"term": "harvard", "context": {"school": 1.0}}
+{"term": "having", "context": {}}
+{"term": "head", "context": {}}
+{"term": "health", "context": {"about": 0.11261794, "care": 0.38505418, "medicine": 0.312597, "national": 0.38505418, "policy": 0.38505418, "public": 0.38505418, "really": 0.38505418, "tech": 0.38505418}}
+{"term": "health care", "context": {}}
+{"term": "health tech", "context": {}}
+{"term": "healthcare", "context": {"payer": 0.70710678, "provider": 0.70710678}}
+{"term": "healthcare payer", "context": {}}
+{"term": "healthcare provider", "context": {}}
+{"term": "help", "context": {}}
+{"term": "here", "context": {}}
+{"term": "high", "context": {}}
+{"term": "him", "context": {}}
+{"term": "hit", "context": {}}
+{"term": "home", "context": {}}
+{"term": "hospital", "context": {}}
+{"term": "hospitals", "context": {}}
+{"term": "hot", "context": {}}
+{"term": "however", "context": {}}
+{"term": "human", "context": {"empty": 0.4923446, "field": 0.4923446, "field empty": 0.56827535, "leave": 0.43847088}}
+{"term": "hundreds", "context": {}}
+{"term": "idea", "context": {}}
+{"term": "important", "context": {}}
+{"term": "include", "context": {}}
+{"term": "includes", "context": {}}
+{"term": "including", "context": {}}
+{"term": "independent", "context": {}}
+{"term": "industry", "context": {}}
+{"term": "infection", "context": {}}
+{"term": "inside", "context": {}}
+{"term": "institute", "context": {}}
+{"term": "insurance", "context": {}}
+{"term": "interest", "context": {}}
+{"term": "interview", "context": {"stat": 1.0}}
+{"term": "into", "context": {}}
+{"term": "investigation", "context": {}}
+{"term": "iowa", "context": {}}
+{"term": "isn", "context": {}}
+{"term": "issue", "context": {}}
+{"term": "job", "context": {}}
+{"term": "journal", "context": {}}
+{"term": "journalism", "context": {}}
+{"term": "just", "context": {}}
+{"term": "keep", "context": {}}
+{"term": "key", "context": {}}
+{"term": "kind", "context": {}}
+{"term": "know", "context": {}}
+{"term": "known", "context": {}}
+{"term": "lab", "context": {}}
+{"term": "last", "context": {"year": 1.0}}
+{"term": "last year", "context": {}}
+{"term": "later", "context": {}}
+{"term": "latest", "context": {}}
+{"term": "lead", "context": {}}
+{"term": "leading", "context": {}}
+{"term": "leads", "context": {}}
+{"term": "learned", "context": {}}
+{"term": "least", "context": {}}
+{"term": "leave", "context": {"empty": 0.4923446, "field": 0.4923446, "field empty": 0.56827535, "human": 0.43847088}}
+{"term": "less", "context": {}}
+{"term": "life", "context": {}}
+{"term": "like", "context": {}}
+{"term": "list", "context": {}}
+{"term": "little", "context": {"about": 1.0}}
+{"term": "lives", "context": {}}
+{"term": "long", "context": {"term": 1.0}}
+{"term": "long term", "context": {}}
+{"term": "longer", "context": {}}
+{"term": "look", "context": {}}
+{"term": "lot", "context": {}}
+{"term": "low", "context": {}}
+{"term": "lower", "context": {}}
+{"term": "made", "context": {}}
+{"term": "main", "context": {"content": 0.74904114, "skip": 0.66252348}}
+{"term": "main content", "context": {"skip": 1.0}}
+{"term": "major", "context": {}}
+{"term": "make", "context": {}}
+{"term": "makes", "context": {}}
+{"term": "making", "context": {}}
+{"term": "many", "context": {"patients": 1.0}}
+{"term": "mark", "context": {}}
+{"term": "market", "context": {}}
+{"term": "marketing", "context": {}}
+{"term": "mean", "context": {}}
+{"term": "means", "context": {}}
+{"term": "media", "context": {}}
+{"term": "medical", "context": {"center": 0.59322617, "device": 0.80503585}}
+{"term": "medical device", "context": {}}
+{"term": "medicare", "context": {}}
+{"term": "medication", "context": {}}
+{"term": "medicine", "context": {"health": 0.55057883, "school": 0.83478318}}
+{"term": "message", "context": {}}
+{"term": "middle", "context": {}}
+{"term": "million", "context": {}}
+{"term": "moment", "context": {}}
+{"term": "money", "context": {}}
+{"term": "month", "context": {}}
+{"term": "months", "context": {}}
+{"term": "more", "context": {"new": 0.49791792, "patients": 0.50806816, "years": 0.70281185}}
+{"term": "most", "context": {"one": 1.0}}
+{"term": "move", "context": {}}
+{"term": "moving", "context": {}}
+{"term": "much", "context": {}}
+{"term": "multiple", "context": {}}
+{"term": "must", "context": {}}
+{"term": "name", "context": {"please": 1.0}}
+{"term": "national", "context": {"health": 1.0}}
+{"term": "nature", "context": {}}
+{"term": "need", "context": {}}
+{"term": "needed", "context": {}}
+{"term": "new", "context": {"about": 0.46151213, "more": 0.5954778, "stat": 0.65758098}}
+{"term": "news", "context": {}}
+{"term": "newsletter", "context": {"sign": 1.0}}
+{"term": "next", "context": {}}
+{"term": "non", "context": {"profit": 1.0}}
+{"term": "non profit", "context": {}}
+{"term": "noted", "context": {}}
+{"term": "now", "context": {}}
+{"term": "number", "context": {}}
+{"term": "off", "context": {}}
+{"term": "officials", "context": {}}
+{"term": "often", "context": {}}
+{"term": "old", "context": {"year": 1.0}}
+{"term": "once", "context": {}}
+{"term": "one", "context": {"about": 0.33258727, "another": 0.66685295, "most": 0.66685295}}
+{"term": "only", "context": {}}
+{"term": "other", "context": {}}
+{"term": "others", "context": {}}
+{"term": "out", "context": {}}
+{"term": "outside", "context": {}}
+{"term": "over", "context": {}}
+{"term": "own", "context": {}}
+{"term": "page", "context": {"please": 1.0}}
+{"term": "pain", "context": {}}
+{"term": "part", "context": {}}
+{"term": "past", "context": {}}
+{"term": "patient", "context": {}}
+{"term": "patients", "context": {"many": 0.7399162, "more": 0.54324341, "said": 0.39675007}}
+{"term": "pay", "context": {}}
+{"term": "payer", "context": {"healthcare": 1.0}}
+{"term": "people", "context": {"said": 1.0}}
+{"term": "percent", "context": {}}
+{"term": "person", "context": {}}
+{"term": "pharma", "context": {}}
+{"term": "pharmaceutical", "context": {}}
+{"term": "pharmalot", "context": {}}
+{"term": "place", "context": {}}
+{"term": "plan", "context": {}}
+{"term": "plans", "context": {}}
+{"term": "please", "context": {"address": 0.18646954, "contact": 0.46443683, "email": 0.21475427, "email address": 0.24937198, "enter": 0.16255515, "name": 0.46443683, "page": 0.46443683, "valid": 0.18646954, "valid email": 0.24937198, "valid email address": 0.29400197}}
+{"term": "please enter", "context": {"address": 0.34802123, "email": 0.38506694, "email address": 0.43040724, "valid": 0.34802123, "valid email": 0.43040724, "valid email address": 0.48886104}}
+{"term": "point", "context": {}}
+{"term": "policy", "context": {"health": 1.0}}
+{"term": "politics", "context": {}}
+{"term": "potential", "context": {}}
+{"term": "president", "context": {}}
+{"term": "press", "context": {}}
+{"term": "prevent", "context": {}}
+{"term": "price", "context": {}}
+{"term": "prices", "context": {"drug": 1.0}}
+{"term": "privacy", "context": {}}
+{"term": "private", "context": {}}
+{"term": "probably", "context": {}}
+{"term": "problem", "context": {}}
+{"term": "problems", "context": {}}
+{"term": "product", "context": {}}
+{"term": "professor", "context": {}}
+{"term": "profit", "context": {"non": 1.0}}
+{"term": "program", "context": {}}
+{"term": "protect", "context": {}}
+{"term": "protected", "context": {}}
+{"term": "provide", "context": {}}
+{"term": "provider", "context": {"healthcare": 1.0}}
+{"term": "public", "context": {"health": 1.0}}
+{"term": "public health", "context": {}}
+{"term": "put", "context": {}}
+{"term": "question", "context": {}}
+{"term": "quite", "context": {}}
+{"term": "read", "context": {}}
+{"term": "real", "context": {}}
+{"term": "really", "context": {"health": 1.0}}
+{"term": "recent", "context": {}}
+{"term": "recently", "context": {}}
+{"term": "recommended", "context": {"stories": 1.0}}
+{"term": "recommended stories", "context": {}}
+{"term": "reduce", "context": {}}
+{"term": "related", "context": {}}
+{"term": "report", "context": {}}
+{"term": "reporting", "context": {}}
+{"term": "reprints", "context": {}}
+{"term": "request", "context": {}}
+{"term": "research", "context": {"center": 1.0}}
+{"term": "researchers", "context": {}}
+{"term": "response", "context": {}}
+{"term": "results", "context": {}}
+{"term": "review", "context": {}}
+{"term": "right", "context": {}}
+{"term": "risk", "context": {}}
+{"term": "risks", "context": {}}
+{"term": "robert", "context": {}}
+{"term": "role", "context": {}}
+{"term": "safety", "context": {}}
+{"term": "said", "context": {"because": 0.47623551, "center": 0.31232034, "drug": 0.35286148, "patients": 0.31232034, "people": 0.47623551, "there": 0.47623551}}
+{"term": "sales", "context": {}}
+{"term": "same", "context": {}}
+{"term": "say", "context": {}}
+{"term": "says", "context": {}}
+{"term": "school", "context": {"harvard": 0.77628881, "medicine": 0.63037741}}
+{"term": "science", "context": {}}
+{"term": "scientific", "context": {}}
+{"term": "scientists", "context": {}}
+{"term": "see", "context": {}}
+{"term": "seemed", "context": {}}
+{"term": "senior", "context": {"writer": 1.0}}
+{"term": "senior writer", "context": {}}
+{"term": "serious", "context": {}}
+{"term": "services", "context": {"financial": 1.0}}
+{"term": "several", "context": {}}
+{"term": "severe", "context": {}}
+{"term": "short", "context": {}}
+{"term": "show", "context": {}}
+{"term": "shows", "context": {}}
+{"term": "side", "context": {}}
+{"term": "sign", "context": {"newsletter": 1.0}}
+{"term": "significant", "context": {}}
+{"term": "silverman", "context": {}}
+{"term": "similar", "context": {}}
+{"term": "since", "context": {}}
+{"term": "single", "context": {}}
+{"term": "six", "context": {}}
+{"term": "skip", "context": {"content": 0.54359344, "main": 0.52597471, "main content": 0.65410762}}
+{"term": "some", "context": {}}
+{"term": "something", "context": {}}
+{"term": "soon", "context": {}}
+{"term": "source", "context": {}}
+{"term": "spent", "context": {}}
+{"term": "start", "context": {}}
+{"term": "started", "context": {}}
+{"term": "stat", "context": {"interview": 0.80825476, "new": 0.58883296}}
+{"term": "states", "context": {"united": 1.0}}
+{"term": "step", "context": {}}
+{"term": "steps", "context": {}}
+{"term": "still", "context": {}}
+{"term": "stop", "context": {}}
+{"term": "stories", "context": {"recommended": 1.0}}
+{"term": "story", "context": {}}
+{"term": "study", "context": {}}
+{"term": "suggested", "context": {}}
+{"term": "suggests", "context": {}}
+{"term": "support", "context": {}}
+{"term": "sure", "context": {}}
+{"term": "system", "context": {}}
+{"term": "tags", "context": {}}
+{"term": "take", "context": {}}
+{"term": "taken", "context": {}}
+{"term": "taking", "context": {}}
+{"term": "team", "context": {}}
+{"term": "tech", "context": {"health": 1.0}}
+{"term": "technology", "context": {}}
+{"term": "term", "context": {"long": 1.0}}
+{"term": "test", "context": {}}
+{"term": "therapies", "context": {}}
+{"term": "therapy", "context": {}}
+{"term": "there", "context": {"said": 1.0}}
+{"term": "thing", "context": {}}
+{"term": "things", "context": {}}
+{"term": "think", "context": {}}
+{"term": "though", "context": {}}
+{"term": "thought", "context": {}}
+{"term": "thousands", "context": {}}
+{"term": "three", "context": {}}
+{"term": "through", "context": {}}
+{"term": "time", "context": {}}
+{"term": "today", "context": {}}
+{"term": "together", "context": {}}
+{"term": "told", "context": {}}
+{"term": "too", "context": {}}
+{"term": "took", "context": {}}
+{"term": "tool", "context": {}}
+{"term": "top", "context": {}}
+{"term": "toward", "context": {}}
+{"term": "treatment", "context": {}}
+{"term": "treatments", "context": {}}
+{"term": "trending", "context": {}}
+{"term": "trying", "context": {}}
+{"term": "turn", "context": {}}
+{"term": "twitter", "context": {}}
+{"term": "two", "context": {}}
+{"term": "under", "context": {}}
+{"term": "united", "context": {"states": 1.0}}
+{"term": "united states", "context": {}}
+{"term": "university", "context": {}}
+{"term": "use", "context": {}}
+{"term": "used", "context": {}}
+{"term": "useful", "context": {}}
+{"term": "using", "context": {}}
+{"term": "vaccine", "context": {}}
+{"term": "valid", "context": {"address": 0.40574429, "email": 0.44893444, "email address": 0.5017949, "enter": 0.36922754, "please": 0.28473482, "please enter": 0.40574429}}
+{"term": "valid email", "context": {"address": 0.53950904, "enter": 0.50024774, "please": 0.40940469, "please enter": 0.53950904}}
+{"term": "valid email address", "context": {"enter": 0.59235954, "please": 0.49853217, "please enter": 0.63291062}}
+{"term": "very", "context": {}}
+{"term": "via", "context": {}}
+{"term": "virus", "context": {}}
+{"term": "vulnerable", "context": {}}
+{"term": "want", "context": {}}
+{"term": "washington", "context": {}}
+{"term": "wasn", "context": {}}
+{"term": "watch", "context": {}}
+{"term": "way", "context": {}}
+{"term": "week", "context": {}}
+{"term": "well", "context": {}}
+{"term": "went", "context": {}}
+{"term": "whether", "context": {}}
+{"term": "while", "context": {}}
+{"term": "why", "context": {}}
+{"term": "work", "context": {}}
+{"term": "worked", "context": {}}
+{"term": "working", "context": {}}
+{"term": "works", "context": {}}
+{"term": "world", "context": {}}
+{"term": "wouldn", "context": {}}
+{"term": "writer", "context": {"senior": 1.0}}
+{"term": "year", "context": {"last": 0.70710678, "old": 0.70710678}}
+{"term": "year old", "context": {}}
+{"term": "years", "context": {"more": 1.0}}
+{"term": "yet", "context": {}}
+{"term": "young", "context": {}}
