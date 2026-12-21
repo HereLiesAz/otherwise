@@ -108,3 +108,7 @@ Aive builds a `BisociativeGraph` from its own memory (Category tags are the hubs
   - [ ] Az: sign, publish and store submission; Aive's expected package shape is unconfirmed (asset kind with TSV files is my choice)
 - [x] `js/test/cli.test.mjs`: the `rank` helper passes `--no-secondary`; with `research/corpora/derived` present the CLI appended the evidence section and the column checks failed (pre-existing on main, not from this work)
 - [ ] Python and JS ports of items 1 to 5 (decision for Az); version bump and tag (Az)
+
+## Superseded runs out of evidence (2026-12-21)
+- [x] Data packages omit runs in `derived-superseded.txt`; Python and JS `SecondaryGraph` skip them beside `derived/` (override with an empty list); regression tests in `python/tests/test_secondary.py`, `test_data_packages.py`, `js/test/secondary.test.mjs`
+- [ ] Az: new release with the 2026-12-21 snapshot assets, then re-run the Python publish (data package first) now that trusted publishers are registered

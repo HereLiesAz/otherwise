@@ -36,3 +36,18 @@ class DataPackages(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SupersededNotShipped(unittest.TestCase):
+    """Regression: the packages carry no run that derived-superseded.txt retires."""
+
+    def test_evidence_has_no_superseded_run(self):
+        lines = (ROOT / "research" / "corpora" / "derived-superseded.txt").read_text(encoding="utf-8").splitlines()
+        retired = {l.strip() for l in lines if l.strip() and not l.lstrip().startswith("#")}
+        self.assertTrue(retired)
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data_packages.py")], check=True, capture_output=True)
+        for evidence in ((ROOT / "dist" / "npm" / "otherwise-data" / "evidence"),
+                         (ROOT / "dist" / "python" / "otherwise-engine-data" / "otherwise_data" / "evidence")):
+            shipped = {p.name for p in evidence.iterdir()}
+            self.assertEqual(set(), shipped & retired)
+            self.assertIn("ai-wayback-2026-12-r3", shipped)

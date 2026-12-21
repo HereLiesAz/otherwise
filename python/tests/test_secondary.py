@@ -137,3 +137,31 @@ class SecondaryCliTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SupersededTest(unittest.TestCase):
+    """Regression: a run listed in derived-superseded.txt is not loaded next to its replacement."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.derived = Path(self.tmp.name) / "derived"
+        write_space(self.derived, "run-r1", "science--physics", "title", {"wave": {"old": 1.0}})
+        write_space(self.derived, "run-r2", "science--physics", "title", {"wave": {"new": 1.0}})
+        (Path(self.tmp.name) / "derived-superseded.txt").write_text("# retired\nrun-r1\n")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def collections(self, **kw):
+        return sorted(s.collection for s in SecondaryGraph(self.derived, **kw).spaces)
+
+    def test_listed_run_is_skipped_beside_derived(self):
+        self.assertEqual(["run-r2"], self.collections())
+
+    def test_empty_list_loads_everything(self):
+        self.assertEqual(["run-r1", "run-r2"], self.collections(superseded=()))
+
+    def test_other_directory_names_read_no_list(self):
+        other = Path(self.tmp.name) / "evidence"
+        derived_copy = self.derived.rename(other)
+        self.assertEqual(["run-r1", "run-r2"], sorted(s.collection for s in SecondaryGraph(derived_copy).spaces))
