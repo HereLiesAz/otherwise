@@ -26,6 +26,9 @@ kotlin {
     }
 }
 
+// The bundled research evidence parses to roughly 0.6 GB if every space is touched; the default test heap is too small for that.
+tasks.withType<Test>().configureEach { maxHeapSize = "2g" }
+
 // No Maven Central. GitHub Packages is the registry; JitPack builds tags from source and ignores this block.
 // Publishing happens only through the central workflow, which supplies GITHUB_ACTOR and GITHUB_TOKEN.
 publishing {
