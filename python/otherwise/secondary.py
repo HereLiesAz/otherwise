@@ -23,6 +23,12 @@ from typing import Dict, Iterable, List, Optional, Tuple, Union
 EXCLUDED_FIELDS = frozenset({"benchmark--crossbee", "creative--archives_and_libraries"})
 
 
+def read_superseded(path: Union[str, Path]) -> List[str]:
+    """Names listed in a ``derived-superseded.txt`` (one directory name per line, ``#`` comments)."""
+    lines = Path(path).read_text(encoding="utf-8").splitlines()
+    return [l.strip() for l in lines if l.strip() and not l.lstrip().startswith("#")]
+
+
 def normalize(term: str) -> str:
     """Normalize as the corpus builder does: lowercase alphanumeric words joined by one space."""
     return " ".join(re.findall(r"[a-z0-9]+", term.lower()))
@@ -68,17 +74,27 @@ def _cosine(a: Dict[str, float], b: Dict[str, float]) -> float:
 
 
 class SecondaryGraph:
-    """Lookup over every materialized graph below ``root`` (any depth)."""
+    """Lookup over every materialized graph below ``root`` (any depth).
 
-    def __init__(self, root: Union[str, Path], exclude: Iterable[str] = EXCLUDED_FIELDS):
+    Collections named in ``superseded`` are skipped: a newer run replaced them, and loading both would count the same
+    sources twice. Left as ``None``, the list is read from ``derived-superseded.txt`` beside a directory named
+    ``derived`` (the repository layout); pass ``()`` to load every collection.
+    """
+
+    def __init__(self, root: Union[str, Path], exclude: Iterable[str] = EXCLUDED_FIELDS,
+                 superseded: Optional[Iterable[str]] = None):
         self.root = Path(root)
         if not self.root.is_dir():
             raise FileNotFoundError(f"secondary evidence directory not found: {self.root}")
         excluded = set(exclude)
+        if superseded is None:
+            listing = self.root.parent / "derived-superseded.txt"
+            superseded = read_superseded(listing) if self.root.name == "derived" and listing.is_file() else ()
+        retired = set(superseded)
         self.spaces: List[_Space] = []
         for nodes in sorted(self.root.glob("**/nodes.tsv")):
             directory = nodes.parent
-            if directory.name in excluded or not (directory / "vectors.jsonl").is_file():
+            if directory.name in excluded or directory.parent.name in retired or not (directory / "vectors.jsonl").is_file():
                 continue
             manifest = directory.parent / "graph-manifest.json"
             kind = json.loads(manifest.read_text(encoding="utf-8")).get("record_kind", "unknown") if manifest.is_file() else "unknown"

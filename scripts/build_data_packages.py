@@ -26,7 +26,12 @@ def copy(dirs, dest):
     for d in dirs:
         shutil.copytree(ROOT / "data" / d, dest / d)
     # Observed term graphs and sparse vectors (no text) that every rank run reads for research evidence.
-    shutil.copytree(ROOT / "research" / "corpora" / "derived", dest / "evidence")
+    # Runs a newer run replaced (derived-superseded.txt) stay out: shipping both would count the same sources twice.
+    derived = ROOT / "research" / "corpora" / "derived"
+    lines = (ROOT / "research" / "corpora" / "derived-superseded.txt").read_text(encoding="utf-8").splitlines()
+    retired = {l.strip() for l in lines if l.strip() and not l.lstrip().startswith("#")}
+    shutil.copytree(derived, dest / "evidence",
+                    ignore=lambda d, names: [n for n in names if Path(d) == derived and n in retired])
 
 
 def licenses(names, dest):
