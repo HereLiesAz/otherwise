@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.hereliesaz"
-version = "0.6.0"
+version = "0.7.4"
 
 // The repository's data/ directory ships as classpath resources, SWOW and idioms included. See ../../NOTICE.md for terms.
 // The licence texts travel with the jar.

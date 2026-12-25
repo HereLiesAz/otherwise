@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-VERSION = "0.6.0"
+VERSION = "0.7.4"
 DATA_DIRS = ["core", "norms", "idioms", "vectors", "swow"]
 LICENSE_FILES = ["CC-BY-4.0.txt", "CC-BY-SA-4.0.txt", "CC-BY-NC-ND-3.0.txt"]
 

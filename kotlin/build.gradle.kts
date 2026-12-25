@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "com.hereliesaz"
-version = "0.6.0"
+version = "0.7.4"
 
 kotlin {
     jvm()
