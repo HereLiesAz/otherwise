@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/otherwise",
+  "repository_id": "1484472913",
+  "workflow_path": ".github/workflows/publish-kotlin.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "51698843645",
+  "attempt": "1",
+  "created_at": "2026-12-25T01:05:06Z",
+  "conclusion": "success",
+  "target_sha": "ca28ee615b3c14a9ca28323afc33df1a5b383e89",
+  "target_ref": "v0.7.4",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 62008,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 62008,
+        "sha": "b1799ff0828792f8099b340dfad1d8bac8d4311d"
+      }
+    ]
+  }
+}
