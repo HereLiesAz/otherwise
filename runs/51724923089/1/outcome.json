@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/otherwise",
+  "repository_id": "1484472913",
+  "workflow_path": ".github/workflows/build-dist.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "51724923089",
+  "attempt": "1",
+  "created_at": "2026-12-25T04:31:01Z",
+  "conclusion": "success",
+  "target_sha": "cabe2a7c71a9be4e76e0c83be111ed09134297ed",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 67504,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 67504,
+        "sha": "31d01122e5dbf63bb5af37e41fc307710899d7da"
+      }
+    ]
+  }
+}
