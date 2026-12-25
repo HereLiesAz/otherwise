@@ -4,7 +4,7 @@
 // the same quota. Every source keeps its own context space; vectors are compared only inside their own space.
 // The research corpora carry noncommercial and attribution terms and are not bundled; callers must supply the directory.
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
-import { join, basename, dirname } from 'node:path';
+import { join, basename, dirname, resolve } from 'node:path';
 
 export const EXCLUDED_FIELDS = new Set(['benchmark--crossbee', 'creative--archives_and_libraries']);
 
@@ -51,14 +51,21 @@ class Space {
 const sortedObject = (map) => Object.fromEntries([...map].sort((a, b) => cmp(a[0], b[0])));
 
 /** Lookup over every materialized graph below `root` (any depth). */
+/** Names in a derived-superseded.txt: one directory name per line, `#` comments. */
+export const readSuperseded = (path) => readFileSync(path, 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+
 export class SecondaryGraph {
-  constructor(root, exclude = EXCLUDED_FIELDS) {
+  /** Collections named in `superseded` are skipped (a newer run replaced them). Left undefined, the list is read from
+   * derived-superseded.txt beside a directory named `derived`; pass [] to load every collection. */
+  constructor(root, exclude = EXCLUDED_FIELDS, superseded = undefined) {
     if (!existsSync(root) || !statSync(root).isDirectory()) throw new Error(`secondary evidence directory not found: ${root}`);
     const excluded = new Set(exclude);
+    const listing = join(dirname(resolve(root)), 'derived-superseded.txt');
+    const retired = new Set(superseded ?? (basename(resolve(root)) === 'derived' && existsSync(listing) ? readSuperseded(listing) : []));
     this.spaces = [];
     for (const nodes of walk(root)) {
       const directory = dirname(nodes);
-      if (excluded.has(basename(directory)) || !existsSync(join(directory, 'vectors.jsonl'))) continue;
+      if (excluded.has(basename(directory)) || retired.has(basename(dirname(directory))) || !existsSync(join(directory, 'vectors.jsonl'))) continue;
       const manifest = join(dirname(directory), 'graph-manifest.json');
       const kind = existsSync(manifest) ? JSON.parse(readFileSync(manifest, 'utf8')).record_kind ?? 'unknown' : 'unknown';
       this.spaces.push(new Space(basename(dirname(directory)), basename(directory), kind, directory));

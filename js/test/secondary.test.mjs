@@ -100,3 +100,14 @@ test('rank finds the repository evidence with no flag at all', () => {
   assert.equal(out.status, 0, out.stderr);
   assert.ok(out.stdout.includes('\n#evidence\n'));
 });
+
+test('a run listed in derived-superseded.txt is not loaded beside its replacement', () => {
+  const base = mkdtempSync(join(tmpdir(), 'superseded-'));
+  const derived = join(base, 'derived');
+  space(derived, 'run-r1', 'science--physics', 'title', { wave: { old: 1 } });
+  space(derived, 'run-r2', 'science--physics', 'title', { wave: { new: 1 } });
+  writeFileSync(join(base, 'derived-superseded.txt'), '# retired\nrun-r1\n');
+  const names = (g) => g.spaces.map((s) => s.collection).sort();
+  assert.deepEqual(names(new SecondaryGraph(derived)), ['run-r2']);
+  assert.deepEqual(names(new SecondaryGraph(derived, undefined, [])), ['run-r1', 'run-r2']);
+});
