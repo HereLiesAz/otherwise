@@ -1,0 +1,36 @@
+{
+  "assets": {
+    "otherwise-2026-12-21-filtered.tar.gz": {
+      "bytes": 25383792,
+      "sha256": "1c4979b0e3bb5379495efe5cd207268c473819e10b3e587679018c38efe107e7"
+    },
+    "otherwise-2026-12-21-lexicon.tar.gz": {
+      "bytes": 141431,
+      "sha256": "e04dae9d994f0ea232a5bba24c0cb93067639be968a95d76b77087ba16b0faf2"
+    },
+    "otherwise-2026-12-21-removed.tar.gz": {
+      "bytes": 869533,
+      "sha256": "7540d646c533293fd067e8dee909a2fc6fe7be6d9b85c6baa440310ada175459"
+    },
+    "otherwise-2026-12-21-removed_own.tar.gz": {
+      "bytes": 93750,
+      "sha256": "f9283739c35723801469964b525c943ef3e9792babb360fde6ac1f070a54189e"
+    },
+    "otherwise-2026-12-21-removed_own_global.tar.gz": {
+      "bytes": 11922,
+      "sha256": "3041b39eeef25546f6458e7183406294c085f22e9ccf9ad5b69d0a4f2065d739"
+    },
+    "otherwise-2026-12-21-vectors-fields.tar.gz": {
+      "bytes": 35986597,
+      "sha256": "379357463b68f7c282029d10f048f3027c23b82d23a40ca641219f3400b28d8e"
+    },
+    "otherwise-2026-12-21-vectors-global.tar.gz": {
+      "bytes": 26136175,
+      "sha256": "6b4cb069318c6ed1691ac82ac87a98c0db263913a16ed23d3340d3f222c9fd0a"
+    }
+  },
+  "derived_tree": "2490a105ef473d857199042570ffc8e37e134881",
+  "release_tag": "0.7.3",
+  "snapshot": "2026-12-21",
+  "source_commit": "28b4109e80eab0df63ffddc13905c78c40dfbd9f"
+}
