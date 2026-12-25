@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/otherwise",
+  "repository_id": "1484472913",
+  "workflow_path": ".github/workflows/publish-npm.yml",
+  "execution_repository": "Azcamehere/workflows-overflow",
+  "run_id": "51698857410",
+  "attempt": "1",
+  "created_at": "2026-12-25T01:05:12Z",
+  "conclusion": "failure",
+  "target_sha": "ca28ee615b3c14a9ca28323afc33df1a5b383e89",
+  "target_ref": "v0.7.4",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 71553,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 71553,
+        "sha": "52cf994f4136f5291fb39d1fb31e1a92c68e5734"
+      }
+    ]
+  }
+}
