@@ -119,7 +119,7 @@ class AssociationGraph private constructor(
                 val f = line.split('\t')
                 if (f.size < 3) continue
                 val w = f[2].toDoubleOrNull() ?: continue
-                if (!w.isFinite() || w <= 0.0) continue
+                if (!w.isFinite() || w <= 0.0 || w > 1.0) continue // strengths are probabilities; w > 1 would make -ln(w) negative and loop Dijkstra
                 add(f[0], f[1], w); add(f[1], f[0], w)
                 responses.getOrPut(f[0]) { hashMapOf() }[f[1]] = w
             }
@@ -129,9 +129,10 @@ class AssociationGraph private constructor(
     }
 }
 
-/** Cheapest association cost for every (tension, vehicle) pair whose concepts both have a cue word.
+/** Cheapest association cost for every (tension, vehicle) pair whose concepts are both in the graph.
+ * A concept with no entry in [words] is looked up by its id.
  * [rows] are concept rows (`id<TAB>ROLE<TAB>domain<TAB>bridges`); [words] is `id<TAB>word` text.
- * Returns `anchor<TAB>remote<TAB>cost` lines; pairs with an unknown word or no path are omitted (unknown, not zero).
+ * Returns `anchor<TAB>remote<TAB>cost` lines; pairs with a word not in the graph, or no path, are omitted (unknown, not zero).
  */
 fun associationCosts(graph: AssociationGraph, words: String, rows: List<String>): List<String> {
     val cue = words.lines().filter { it.isNotBlank() && !it.startsWith("#") }.map { it.split('\t') }
@@ -140,11 +141,11 @@ fun associationCosts(graph: AssociationGraph, words: String, rows: List<String>)
     val vehicles = parsed.filter { it[1] == "DOMAIN_VEHICLE" }.map { it[0] }
     val out = mutableListOf<String>()
     for (anchor in parsed.filter { it[1] == "PROBLEM_TENSION" }.map { it[0] }) {
-        val from = cue[anchor] ?: continue
+        val from = cue[anchor] ?: anchor.lowercase()
         if (from !in graph) continue
         val costs = graph.costsFrom(from)
         for (vehicle in vehicles) {
-            val cost = cue[vehicle]?.let { costs[it] } ?: continue
+            val cost = costs[cue[vehicle] ?: vehicle.lowercase()] ?: continue
             out.add("$anchor\t$vehicle\t$cost")
         }
     }

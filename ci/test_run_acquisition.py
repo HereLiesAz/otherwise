@@ -75,14 +75,30 @@ class RunAcquisitionTests(unittest.TestCase):
 
     def test_timeout_kills_descendants(self):
         marker = self.root / "child-ran"
+        spawned = self.root / "spawned"
+        child = f"import time, pathlib; time.sleep(3); pathlib.Path({str(marker)!r}).write_text('x')"
         (self.root / "research" / "spawn.py").write_text(
-            "import subprocess, sys, time\n"
-            f"subprocess.Popen([sys.executable, '-c', 'import time, pathlib; time.sleep(3); pathlib.Path({str(marker)!r}).write_text(\"x\")'])\n"
+            "import pathlib, subprocess, sys, time\n"
+            f"subprocess.Popen([sys.executable, '-c', {child!r}])\n"
+            f"pathlib.Path({str(spawned)!r}).write_text('x')\n"
             "time.sleep(60)\n")
         import subprocess, time
-        with unittest.mock.patch("subprocess.Popen.wait", side_effect=[subprocess.TimeoutExpired("x", 1), 0]):
+        real_wait = subprocess.Popen.wait
+        calls = []
+
+        def wait(process, timeout=None):
+            if calls:
+                return real_wait(process, timeout=timeout)
+            calls.append(1)
+            deadline = time.time() + 30
+            while not spawned.exists() and time.time() < deadline:
+                time.sleep(0.05)  # time out only once the grandchild exists
+            raise subprocess.TimeoutExpired("x", 1)
+
+        with unittest.mock.patch("subprocess.Popen.wait", wait):
             with self.assertRaises(subprocess.TimeoutExpired):
                 run("research/spawn.py", "research/", "[]", 1, self.root / "o4", self.root)
+        self.assertTrue(spawned.exists())
         time.sleep(4)
         self.assertFalse(marker.exists())
 

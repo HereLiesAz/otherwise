@@ -59,16 +59,21 @@ class PromptContext(
         if (mode == SynthesisMode.CREATIVE_WRITING || mode == SynthesisMode.RHETORICAL_REFRAME) {
             val lines = chosen.mapNotNull { b ->
                 val hits = idiomRows.mapNotNull { r -> r.cosines[b]?.takeIf { it >= idiomMinCosine }?.let { r to it } }
-                    .sortedByDescending { it.second }.take(4)
+                    .sortedByDescending { it.second }
+                    .distinctBy { it.first.text.lowercase() } // one slot per idiom, whatever its capitalisation
+                    .take(4)
                 if (hits.isEmpty()) null
                 else "- $b: " + hits.joinToString("; ") { (r, _) -> "\"${r.text}\"" + if (r.meaning.isNotEmpty()) " (${r.meaning})" else "" }
             }
-            if (lines.isNotEmpty()) out.add("Idioms (IdiomKB, matched to each mechanism by embedding at cosine >= $idiomMinCosine; noisy, optional, use only a fit):\n" + lines.joinToString("\n"))
+            if (lines.isNotEmpty()) out.add("Idioms (IdiomKB, matched to each mechanism by embedding at cosine >= ${decimal(idiomMinCosine)}; noisy, optional, use only a fit):\n" + lines.joinToString("\n"))
         }
         return out.joinToString("\n")
     }
 
     private companion object {
+        /** JS prints a whole double as "1"; the JVM and the Python port print "1.0". */
+        fun decimal(value: Double): String = value.toString().let { if (value % 1.0 == 0.0 && '.' !in it && 'E' !in it) "$it.0" else it }
+
         fun tsvLines(text: String): List<List<String>> =
             text.lines().filter { it.isNotBlank() && !it.startsWith("#") }.map { it.split('\t') }
     }

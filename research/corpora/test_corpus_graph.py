@@ -49,5 +49,13 @@ class CorpusGraphTests(unittest.TestCase):
             self.assertTrue(docs[0]["text"].startswith('"Hadron'))
 
 
+class PlainTitleTests(unittest.TestCase):
+    def test_markup_and_entities_never_become_terms(self):
+        from corpus_graph import plain_title
+        self.assertEqual(plain_title("H<sub>2</sub>O &amp; <i>E. coli</i>:&nbsp;a &lt;sup&gt;13&lt;/sup&gt;C study"),
+                         "H2O & E. coli: a 13C study")
+        self.assertEqual(plain_title("p < 0.05 and x > y"), "p < 0.05 and x > y")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -11,3 +11,6 @@
 - The GitHub Actions runner takes at most 64 arguments per script; split long `--scope` lists into batches of 30.
 - Tests that read `rank` output must pass `--no-secondary`: with `research/corpora/derived` in the checkout the CLI appends an evidence section by default (js/test/cli.test.mjs broke when the derived graphs landed).
 - The Kotlin module is the source of truth; run `scripts/kotlin-check.sh`, then `node scripts/build-engine.mjs` before the JS tests, since `js/engine` is generated and absent from a fresh checkout.
+
+- A test that mocks away the wait, or generates a script it never checks ran, can pass with the guard removed. Assert the script got as far as the thing being guarded (2026-12-25).
+- In a central run `GITHUB_REF_NAME` is the controller's ref; the released tag is `TARGET_REF_NAME` (2026-12-25).

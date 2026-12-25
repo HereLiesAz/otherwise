@@ -8,6 +8,7 @@ Vectors are sparse positive-PMI context profiles, not neural embeddings.
 import argparse
 import csv
 import hashlib
+import html
 import json
 import math
 import re
@@ -210,6 +211,17 @@ def json_documents(paths):
                     yield json.loads(line)
 
 
+INLINE_TAGS = re.compile(r"</?(?:sub|sup|i|b|u|em|strong|italic|bold|sc|scp|inf)(?:\s[^<>]*)?/?>", re.I)
+TAGS = re.compile(r"</?[A-Za-z][A-Za-z0-9:-]*(?:\s[^<>]*)?/?>")
+
+
+def plain_title(title):
+    """A catalog title as text: entities decoded, markup removed (inline tags join, as in H<sub>2</sub>O)."""
+    for _ in range(2):  # some records are double-encoded
+        title = html.unescape(title)
+    return " ".join(TAGS.sub(" ", INLINE_TAGS.sub("", title)).split())
+
+
 def title_documents(paths, hierarchy):
     """Adapt existing three-column bibliographic and catalog title collections."""
     mapping = {}
@@ -224,7 +236,7 @@ def title_documents(paths, hierarchy):
             for id_, domain, title in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE):  # titles hold literal quotation marks
                 r = mapping[domain]
                 yield {"id":id_,"sector":r["sector"],"field":r["field"],"subfield":r["subfield"],
-                       "source":path.name,"domain":domain,"record_kind":r["record_kind"],"text":title}
+                       "source":path.name,"domain":domain,"record_kind":r["record_kind"],"text":plain_title(title)}
 
 
 def main():

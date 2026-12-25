@@ -1,4 +1,5 @@
 term	document_frequency	balanced_rate
+13c	2	0.00066225
 21st	2	0.00066225
 21st century	2	0.00066225
 ability	6	0.00215563
@@ -26,7 +27,6 @@ acid	13	0.00616225
 acid signaling	2	0.00100000
 acidification	3	0.00150000
 acids	9	0.00382450
-acific	4	0.00132450
 acoustic	7	0.00265563
 acquired	2	0.00100000
 acquisition	2	0.00083113
@@ -92,6 +92,7 @@ african	12	0.00431126
 after	15	0.00581126
 again	2	0.00100000
 against	16	0.00732450
+agamid	2	0.00066225
 age	20	0.00763576
 age dependent	2	0.00083113
 aggregation	7	0.00316225
@@ -135,14 +136,13 @@ alzheimer	3	0.00150000
 amacrine	2	0.00100000
 amazon	3	0.00099338
 amazonian	3	0.00099338
-america	9	0.00331788
-american	13	0.00430464
+america	11	0.00398013
+american	14	0.00463576
 amino	7	0.00299338
 amino acid	4	0.00183113
 amino acids	3	0.00116225
 among	32	0.01059603
 among populations	2	0.00066225
-amp	2	0.00083113
 amphibians	3	0.00099338
 amphipod	3	0.00099338
 amplicon	4	0.00149338
@@ -169,9 +169,9 @@ anion	2	0.00100000
 annotation	2	0.00083113
 annual	8	0.00264901
 annual variation	2	0.00066225
-anolis	2	0.00066225
+anolis	3	0.00099338
 anomalies	2	0.00066225
-ant	11	0.00398013
+ant	10	0.00364901
 antagonistic	3	0.00133113
 antarctic	2	0.00066225
 anterior	2	0.00100000
@@ -186,10 +186,8 @@ antidepressant	2	0.00100000
 antigen	3	0.00150000
 antimicrobial	3	0.00133113
 antioxidant	3	0.00099338
-antipodarum	2	0.00066225
 antipredator	2	0.00066225
 ants	7	0.00231788
-apan	2	0.00066225
 aphids	3	0.00099338
 apis	3	0.00099338
 apis mellifera	2	0.00066225
@@ -215,7 +213,7 @@ arc	2	0.00083113
 archaea	2	0.00100000
 archipelago	6	0.00198675
 architecture	9	0.00399338
-arctic	14	0.00497351
+arctic	13	0.00464238
 area	10	0.00331126
 areas	17	0.00647351
 arid	7	0.00231788
@@ -227,9 +225,10 @@ arthropod	3	0.00099338
 article	3	0.00133113
 artificial	8	0.00298675
 asexual	3	0.00099338
-asia	3	0.00099338
-asian	5	0.00165563
+asia	4	0.00132450
+asian	6	0.00198675
 asiatic	2	0.00066225
+asparagaceae	2	0.00066225
 aspects	2	0.00066225
 assemblage	2	0.00066225
 assemblages	16	0.00529801
@@ -253,6 +252,7 @@ asymmetry	4	0.00183113
 asynchrony	2	0.00066225
 atlantic	9	0.00298013
 atlantic salmon	4	0.00132450
+atlantic salmon salmo	2	0.00066225
 atlas	3	0.00150000
 atmospheric	3	0.00099338
 atp	2	0.00100000
@@ -274,7 +274,7 @@ auditory processing	3	0.00150000
 aureus	2	0.00100000
 australia	9	0.00298013
 australian	10	0.00331126
-australis	3	0.00099338
+australis	2	0.00066225
 authentication	2	0.00100000
 autism	6	0.00300000
 autism spectrum	3	0.00150000
@@ -308,6 +308,8 @@ bacterial community structure	2	0.00066225
 bacteriocin	2	0.00083113
 bacteriophage	3	0.00150000
 badger	3	0.00099338
+badger meles	2	0.00066225
+badger meles meles	2	0.00066225
 baiting	2	0.00066225
 balance	3	0.00150000
 balanced	2	0.00083113
@@ -315,7 +317,7 @@ bald	2	0.00066225
 baltic	2	0.00066225
 bamboo	3	0.00099338
 band	3	0.00116225
-barcoding	7	0.00231788
+barcoding	6	0.00198675
 barren	2	0.00066225
 barriers	12	0.00448013
 basal	6	0.00266225
@@ -331,10 +333,15 @@ bass	2	0.00066225
 bat	19	0.00696689
 bat assemblages	2	0.00066225
 bat echolocation	2	0.00066225
+bat myotis	2	0.00066225
+bat myotis lucifugus	2	0.00066225
+batrachochytrium	2	0.00066225
+batrachochytrium dendrobatidis	2	0.00066225
 bats	9	0.00314901
 bay	3	0.00099338
 bdnf	2	0.00100000
 bear	5	0.00165563
+bear ursus	2	0.00066225
 bearing	2	0.00066225
 bears	5	0.00165563
 beauty	2	0.00083113
@@ -342,7 +349,7 @@ bedside	2	0.00100000
 bee	12	0.00431126
 beech	2	0.00066225
 bees	10	0.00348013
-beetle	19	0.00629139
+beetle	18	0.00596026
 beetle species	2	0.00066225
 beetles	4	0.00132450
 before	2	0.00066225
@@ -372,7 +379,6 @@ between native	2	0.00066225
 between plant	2	0.00066225
 between population	2	0.00066225
 between population density	2	0.00066225
-between sympatric	2	0.00066225
 between two	5	0.00165563
 beyond	7	0.00299338
 bias	6	0.00266225
@@ -409,7 +415,7 @@ bird species	5	0.00165563
 birds	25	0.00912252
 bison	2	0.00066225
 bivalvia	2	0.00066225
-black	4	0.00132450
+black	5	0.00165563
 blackbird	2	0.00066225
 blood	4	0.00166225
 blue	4	0.00132450
@@ -437,7 +443,8 @@ brain dynamics	2	0.00100000
 brain imaging	2	0.00100000
 brains	2	0.00100000
 branching	2	0.00100000
-brassica	2	0.00066225
+brassica	3	0.00099338
+brassica napus	2	0.00066225
 brazilian	3	0.00099338
 breaking	2	0.00100000
 breast	3	0.00150000
@@ -446,6 +453,7 @@ breeding	19	0.00646026
 breeding birds	2	0.00066225
 breeding system	2	0.00066225
 breeds	2	0.00066225
+british	2	0.00066225
 broad	5	0.00199338
 broad leaved	3	0.00099338
 broadening	3	0.00133113
@@ -454,11 +462,15 @@ brood	6	0.00198675
 brood parasitism	4	0.00132450
 brown	14	0.00480464
 brown bat	3	0.00099338
+brown bat myotis	2	0.00066225
 brown bears	4	0.00132450
 brown trout	2	0.00066225
 bud	2	0.00083113
 budworm	2	0.00066225
+bufo	2	0.00066225
 bug	2	0.00066225
+bug oncopeltus	2	0.00066225
+bug oncopeltus fasciatus	2	0.00066225
 bugs	2	0.00066225
 building	3	0.00133113
 bulb	2	0.00100000
@@ -514,7 +526,7 @@ cardiac	3	0.00150000
 cardiometabolic	2	0.00100000
 care	2	0.00100000
 career	4	0.00166225
-caribbean	3	0.00099338
+caribbean	4	0.00132450
 caribou	4	0.00132450
 carnivore	5	0.00165563
 carryover	2	0.00066225
@@ -532,10 +544,9 @@ caucasus	2	0.00066225
 caulobacter	2	0.00100000
 cause	6	0.00266225
 caused	2	0.00083113
-causes	8	0.00349338
+causes	7	0.00316225
 causing	3	0.00133113
 cave	4	0.00132450
-cave dwelling	2	0.00066225
 cavity	2	0.00066225
 cedrela	2	0.00066225
 cell	80	0.04000000
@@ -600,7 +611,7 @@ chemotaxis	2	0.00100000
 chemotherapy	2	0.00100000
 children	3	0.00150000
 chimpanzee	2	0.00083113
-china	33	0.01092715
+china	34	0.01125828
 china based	2	0.00066225
 chinensis	2	0.00066225
 chinese	5	0.00165563
@@ -660,6 +671,7 @@ clutch	3	0.00099338
 clutch size	2	0.00066225
 cns	5	0.00250000
 cns myelination	2	0.00100000
+co2	8	0.00281788
 coast	3	0.00099338
 coastal	9	0.00298013
 coccinellidae	2	0.00066225
@@ -727,7 +739,7 @@ complementary	2	0.00066225
 complete	5	0.00165563
 complete mitochondrial	4	0.00132450
 complete mitochondrial genome	3	0.00099338
-complex	43	0.01846026
+complex	42	0.01812914
 complexity	6	0.00249338
 component	2	0.00100000
 components	8	0.00349338
@@ -805,7 +817,7 @@ coral	15	0.00513576
 coral reef	6	0.00198675
 coral reef fish	3	0.00099338
 coral reefs	3	0.00116225
-corals	4	0.00132450
+corals	3	0.00099338
 cord	2	0.00100000
 core	3	0.00116225
 coregonus	2	0.00066225
@@ -847,7 +859,7 @@ creation	2	0.00100000
 creek	2	0.00066225
 crested	2	0.00066225
 crispr	6	0.00283113
-crispr cas9	4	0.00200000
+crispr cas9	5	0.00233113
 critical	14	0.00649338
 critical roles	2	0.00100000
 critically	4	0.00132450
@@ -881,16 +893,17 @@ cypress	2	0.00066225
 cyprinidae	4	0.00132450
 cytokine	3	0.00150000
 cytokinesis	2	0.00100000
-cytoplasmic	4	0.00166225
+cytoplasmic	3	0.00133113
 cytoskeleton	2	0.00100000
 dace	2	0.00066225
+dace rhinichthys	2	0.00066225
 daily	2	0.00066225
 daily activity	2	0.00066225
 damage	6	0.00232450
 dams	2	0.00066225
 danio	2	0.00066225
 danio rerio	2	0.00066225
-daphnia	4	0.00132450
+daphnia	5	0.00165563
 dark	2	0.00066225
 data	50	0.01807616
 data reveal	5	0.00182450
@@ -935,7 +948,7 @@ delayed	2	0.00083113
 delimiting	2	0.00066225
 delivery	4	0.00200000
 delivery using	2	0.00100000
-delta	3	0.00133113
+delta	4	0.00166225
 delta phase	2	0.00100000
 demographic	13	0.00430464
 demographic history	3	0.00099338
@@ -1073,14 +1086,13 @@ diversity hotspots	2	0.00066225
 diversity patterns	4	0.00132450
 diving	2	0.00083113
 division	3	0.00150000
-dna	47	0.01809603
-dna barcoding	3	0.00099338
+dna	41	0.01610927
+dna analyses	2	0.00066225
+dna barcoding	5	0.00165563
+dna based	2	0.00083113
 dna damage	2	0.00100000
+dna metabarcoding	5	0.00165563
 dna repair	2	0.00100000
-dna scp	22	0.00728477
-dna scp barcoding	3	0.00099338
-dna scp metabarcoding	4	0.00132450
-dna scp reveals	2	0.00066225
 dog	4	0.00149338
 dogs	4	0.00149338
 domain	7	0.00350000
@@ -1108,10 +1120,10 @@ driven	12	0.00515563
 drivers	21	0.00695364
 drives	18	0.00731126
 driving	5	0.00199338
-drosophila	54	0.02446689
+drosophila	53	0.02413576
 drosophila male	2	0.00100000
 drosophila male germline	2	0.00100000
-drosophila melanogaster	6	0.00232450
+drosophila melanogaster	7	0.00265563
 drosophila montana	2	0.00066225
 drosophila ovary	3	0.00150000
 drought	11	0.00364238
@@ -1133,7 +1145,7 @@ during aging	2	0.00100000
 during inflammation	2	0.00100000
 dwarf	3	0.00099338
 dwarf bamboo	2	0.00066225
-dwelling	6	0.00198675
+dwelling	5	0.00165563
 dynamic	20	0.00848013
 dynamics	67	0.02623841
 dysfunction	2	0.00100000
@@ -1183,8 +1195,7 @@ edges	2	0.00066225
 editing	4	0.00200000
 editorial	2	0.00100000
 edna	6	0.00198675
-edna scp	4	0.00132450
-edna scp metabarcoding	2	0.00066225
+edna metabarcoding	3	0.00099338
 educational	2	0.00100000
 educational outreach	2	0.00100000
 eel	2	0.00066225
@@ -1210,11 +1221,11 @@ electric	2	0.00083113
 electron	5	0.00250000
 electron microscopy	2	0.00100000
 electron tomography	2	0.00100000
-elegans	14	0.00666225
+elegans	13	0.00633113
 element	2	0.00083113
 elements	5	0.00233113
 elevated	4	0.00132450
-elevated scp	3	0.00099338
+elevated co2	3	0.00099338
 elevation	7	0.00231788
 elevational	8	0.00264901
 elevational gradient	6	0.00198675
@@ -1257,7 +1268,7 @@ enhancer	2	0.00100000
 enhances	7	0.00299338
 enhancing	4	0.00183113
 enough	2	0.00083113
-enrichment	4	0.00149338
+enrichment	3	0.00116225
 ensure	4	0.00166225
 entanglement	2	0.00066225
 entrainment	3	0.00150000
@@ -1269,13 +1280,11 @@ environmental	56	0.01955629
 environmental change	2	0.00083113
 environmental conditions	3	0.00099338
 environmental correlates	2	0.00066225
-environmental dna	3	0.00099338
+environmental dna	8	0.00264901
 environmental drivers	2	0.00066225
 environmental effects	3	0.00099338
 environmental factors	2	0.00066225
 environmental gradients	2	0.00066225
-environmental scp	5	0.00165563
-environmental scp dna	5	0.00165563
 environmental variability	2	0.00066225
 environmental variables	2	0.00066225
 environments	14	0.00531126
@@ -1297,6 +1306,8 @@ erinaceus	2	0.00066225
 erosion	2	0.00066225
 error	5	0.00216225
 escape	5	0.00216225
+esox	2	0.00066225
+esox lucius	2	0.00066225
 essential	9	0.00433113
 established	5	0.00165563
 establishing	3	0.00133113
@@ -1314,8 +1325,9 @@ eucalypt forest	2	0.00066225
 eurasian	4	0.00132450
 eurasian lynx	2	0.00066225
 europe	10	0.00331126
-european	19	0.00629139
+european	21	0.00695364
 european badger	2	0.00066225
+european badger meles	2	0.00066225
 european starling	2	0.00066225
 european whitefish	2	0.00066225
 eusocial	2	0.00066225
@@ -1420,7 +1432,6 @@ feather	3	0.00116225
 feathers	2	0.00066225
 feature	2	0.00100000
 features	7	0.00316225
-fecal	2	0.00066225
 fecundity	2	0.00066225
 fed	2	0.00083113
 feedback	4	0.00200000
@@ -1429,10 +1440,8 @@ feeding groups	2	0.00066225
 female	19	0.00696689
 female fitness	2	0.00066225
 females	7	0.00231788
-ferrugineus	2	0.00066225
 fertilization	3	0.00116225
 few	2	0.00083113
-ficedula	2	0.00066225
 fidelity	2	0.00100000
 field	18	0.00714238
 field conditions	3	0.00116225
@@ -1457,7 +1466,7 @@ fish species	4	0.00132450
 fish trophic	3	0.00116225
 fish trophic guilds	2	0.00083113
 fisheries	2	0.00066225
-fishes	10	0.00331126
+fishes	9	0.00298013
 fishing	2	0.00083113
 fission	4	0.00200000
 fitness	19	0.00730464
@@ -1491,7 +1500,6 @@ fluid protein	2	0.00066225
 fluorescent	3	0.00150000
 fly	5	0.00182450
 flycatcher	2	0.00066225
-flycatchers	2	0.00066225
 flying	3	0.00099338
 fmri	2	0.00100000
 foliar	3	0.00099338
@@ -1596,7 +1604,7 @@ generalization	3	0.00133113
 generalized	5	0.00182450
 generate	4	0.00183113
 generation	4	0.00183113
-genes	21	0.00914901
+genes	20	0.00881788
 genes associated	2	0.00100000
 genetic	132	0.04590397
 genetic analyses	3	0.00116225
@@ -1631,7 +1639,7 @@ genotype	8	0.00315563
 genotype environment	2	0.00066225
 genotype environment associations	2	0.00066225
 genotypes	3	0.00099338
-genus	8	0.00281788
+genus	7	0.00248675
 geographic	12	0.00397351
 geographic distribution	2	0.00066225
 geographic range	2	0.00066225
@@ -1684,6 +1692,7 @@ grazing	9	0.00298013
 great	10	0.00348013
 great basin	2	0.00066225
 great tits	2	0.00066225
+great tits parus	2	0.00066225
 greater	7	0.00231788
 greater sage	3	0.00099338
 greater sage grouse	3	0.00099338
@@ -1718,7 +1727,6 @@ habitat use	3	0.00099338
 habitats	16	0.00529801
 habits	3	0.00116225
 haemosporidian	2	0.00066225
-hagoletis	2	0.00066225
 hair	2	0.00083113
 hand	2	0.00100000
 handling	2	0.00066225
@@ -1729,6 +1737,7 @@ hardware	2	0.00100000
 harvest	2	0.00066225
 harvest mouse	2	0.00066225
 hatching	2	0.00066225
+hawaii	2	0.00066225
 hawaiian	2	0.00066225
 health	15	0.00716225
 healthy	3	0.00150000
@@ -1767,7 +1776,7 @@ heterozygosity fitness correlations	2	0.00066225
 hidden	3	0.00133113
 hierarchical	5	0.00182450
 hierarchy	3	0.00150000
-high	54	0.02159603
+high	53	0.02126490
 high diversity	2	0.00066225
 high fidelity	2	0.00100000
 high genetic	2	0.00083113
@@ -1778,7 +1787,6 @@ high level	2	0.00100000
 high level resistance	2	0.00100000
 high resolution	7	0.00265563
 high resolution studies	2	0.00066225
-high scp	2	0.00066225
 high throughput	9	0.00382450
 high throughput sequencing	3	0.00133113
 higher	8	0.00281788
@@ -1814,7 +1822,7 @@ honeybees	2	0.00100000
 horizontal	4	0.00200000
 hormones	2	0.00083113
 horn	2	0.00083113
-host	58	0.02224503
+host	57	0.02191391
 host cell	2	0.00100000
 host genotype	2	0.00083113
 host parasite	3	0.00116225
@@ -1848,7 +1856,6 @@ hybrid	9	0.00348675
 hybrid zone	2	0.00066225
 hybridization	20	0.00662252
 hybridization between	3	0.00099338
-hybrids	3	0.00099338
 hydrocephalus	2	0.00100000
 hyena	2	0.00066225
 hyper	2	0.00083113
@@ -1888,7 +1895,7 @@ importance	13	0.00447351
 important	13	0.00481126
 improve	11	0.00499338
 improved	2	0.00083113
-improves	9	0.00416225
+improves	8	0.00383113
 inbreeding	6	0.00198675
 inbreeding depression	3	0.00099338
 incipient	2	0.00066225
@@ -2025,7 +2032,7 @@ invasion	23	0.00829139
 invasion history	2	0.00066225
 invasion success	3	0.00099338
 invasions	4	0.00149338
-invasive	36	0.01192053
+invasive	35	0.01158940
 invasive cane	2	0.00066225
 invasive cane toads	2	0.00066225
 invasive pest	3	0.00099338
@@ -2044,7 +2051,7 @@ ion	4	0.00200000
 iran	6	0.00198675
 ireland	3	0.00099338
 iron	3	0.00150000
-island	19	0.00646026
+island	20	0.00679139
 island populations	2	0.00066225
 islands	12	0.00397351
 isolated	4	0.00132450
@@ -2054,7 +2061,7 @@ isotopes	2	0.00066225
 isotopic	3	0.00099338
 italian	2	0.00066225
 items	2	0.00066225
-japan	5	0.00165563
+japan	7	0.00231788
 japanese	2	0.00066225
 japonica	3	0.00099338
 japonicus	2	0.00083113
@@ -2085,7 +2092,7 @@ lab	2	0.00083113
 labile	2	0.00066225
 labor	3	0.00150000
 laboratory	8	0.00332450
-lack	5	0.00182450
+lack	4	0.00149338
 lake	16	0.00529801
 lake stream	2	0.00066225
 lake stream stickleback	2	0.00066225
@@ -2109,7 +2116,7 @@ larger	2	0.00066225
 largest	2	0.00066225
 larva	2	0.00066225
 larvae	6	0.00249338
-larval	10	0.00364901
+larval	9	0.00331788
 larval development	3	0.00099338
 larval dispersal	2	0.00083113
 last	5	0.00165563
@@ -2134,7 +2141,7 @@ learning	20	0.00932450
 learning methods	2	0.00066225
 leaved	3	0.00099338
 leaves	3	0.00099338
-led	3	0.00133113
+led	2	0.00100000
 leech	2	0.00066225
 legacy	5	0.00182450
 lemur	4	0.00149338
@@ -2201,6 +2208,7 @@ liver	5	0.00250000
 livestock	3	0.00099338
 living	9	0.00331788
 lizard	8	0.00264901
+lizard anolis	2	0.00066225
 lizard species	2	0.00066225
 lizards	7	0.00248675
 load	5	0.00182450
@@ -2230,7 +2238,7 @@ longitudinal	3	0.00133113
 loop	2	0.00100000
 loss	13	0.00582450
 lost	2	0.00083113
-low	22	0.00897351
+low	21	0.00864238
 low genetic	2	0.00083113
 low levels	3	0.00116225
 lower	4	0.00166225
@@ -2241,7 +2249,7 @@ lunar	2	0.00066225
 lung	3	0.00150000
 lyme	2	0.00083113
 lyme disease	2	0.00083113
-lynx	2	0.00066225
+lynx	3	0.00099338
 lysosomal	4	0.00200000
 macaque	3	0.00133113
 macaques	2	0.00100000
@@ -2366,8 +2374,6 @@ membrane	10	0.00500000
 membrane protein	2	0.00100000
 memories	4	0.00200000
 memory	12	0.00600000
-merica	2	0.00066225
-merican	2	0.00066225
 mesocosms	2	0.00066225
 meta	16	0.00681788
 meta analyses	2	0.00083113
@@ -2393,7 +2399,6 @@ methionine	2	0.00100000
 method	6	0.00198675
 methodological	3	0.00150000
 methods	14	0.00497351
-methylation	2	0.00083113
 metric	2	0.00083113
 metrics	2	0.00066225
 mexicanus	2	0.00066225
@@ -2415,18 +2420,19 @@ microglial	4	0.00200000
 microhabitat	2	0.00066225
 microhabitats	3	0.00099338
 microorganisms	3	0.00099338
-micropterus	2	0.00066225
 microsatellite	7	0.00231788
 microsatellite markers	3	0.00099338
 microscopy	3	0.00150000
 microtubule	4	0.00200000
 microtubules	2	0.00100000
 midge	2	0.00066225
+midge chironomus	2	0.00066225
 migrant	3	0.00099338
 migration	9	0.00314901
 migratory	7	0.00231788
 milkweed	2	0.00066225
 milkweed bug	2	0.00066225
+milkweed bug oncopeltus	2	0.00066225
 mimicry	3	0.00133113
 minnow	2	0.00066225
 minor	3	0.00099338
@@ -2445,11 +2451,10 @@ mitigate human	2	0.00066225
 mitigation	2	0.00083113
 mitochondria	7	0.00350000
 mitochondrial	24	0.00929801
-mitochondrial dna	2	0.00083113
+mitochondrial dna	4	0.00149338
+mitochondrial dna analyses	2	0.00066225
 mitochondrial genome	4	0.00132450
 mitochondrial lineages	2	0.00066225
-mitochondrial scp	2	0.00066225
-mitochondrial scp dna	2	0.00066225
 mitosis	3	0.00150000
 mixed	8	0.00264901
 mixed forest	2	0.00066225
@@ -2517,7 +2522,7 @@ movement proteins	2	0.00100000
 movements	3	0.00133113
 moving	4	0.00166225
 mrna	6	0.00283113
-mtdna	2	0.00066225
+mtdna	3	0.00099338
 mud	2	0.00066225
 multi	7	0.00282450
 multi omics	2	0.00100000
@@ -2554,8 +2559,8 @@ mycorrhizal fungi	3	0.00099338
 myelination	3	0.00150000
 mykiss	2	0.00066225
 myocardial	2	0.00100000
-myotis	2	0.00066225
-myotis lucifugus	2	0.00066225
+myotis	3	0.00099338
+myotis lucifugus	3	0.00099338
 nanodomain	2	0.00100000
 napus	2	0.00066225
 nascent	2	0.00100000
@@ -2586,7 +2591,6 @@ negatively regulates	4	0.00200000
 neighborhood	3	0.00099338
 neighbors	2	0.00066225
 nematode	4	0.00132450
-nematodes	2	0.00066225
 neotropical	6	0.00198675
 neotropical palm	2	0.00066225
 nepal	8	0.00264901
@@ -2645,8 +2649,6 @@ niche models	3	0.00099338
 night	4	0.00183113
 nine	2	0.00066225
 nine spined	2	0.00066225
-nited	2	0.00066225
-nited scp	2	0.00066225
 nitrogen	15	0.00530464
 nlr	3	0.00150000
 nocturnal	5	0.00165563
@@ -2664,9 +2666,9 @@ nonconsumptive	3	0.00099338
 nonconsumptive effects	2	0.00066225
 noninvasive	4	0.00149338
 nonlinear	2	0.00066225
-north	19	0.00662914
-north america	5	0.00182450
-north american	4	0.00132450
+north	21	0.00729139
+north america	6	0.00215563
+north american	5	0.00165563
 north china	3	0.00099338
 north sea	2	0.00066225
 northeast	2	0.00066225
@@ -2674,7 +2676,10 @@ northeastern	2	0.00066225
 northern	23	0.00778477
 northern china	2	0.00066225
 northern edge	2	0.00066225
+northern south	2	0.00066225
+northern south america	2	0.00066225
 northwest	5	0.00165563
+northwestern	2	0.00066225
 nosed	2	0.00066225
 nosed wombat	2	0.00066225
 notch	5	0.00250000
@@ -2729,8 +2734,7 @@ omics	4	0.00183113
 omnivorous	2	0.00066225
 oncopeltus	2	0.00066225
 oncopeltus fasciatus	2	0.00066225
-oncorhynchus	4	0.00132450
-oncorhynchus mykiss	2	0.00066225
+oncorhynchus	3	0.00099338
 one	8	0.00281788
 online	4	0.00149338
 only	2	0.00066225
@@ -2746,7 +2750,7 @@ opsin	2	0.00083113
 optimal	3	0.00116225
 optimizing	4	0.00132450
 orchestrates	5	0.00250000
-orchidaceae	2	0.00066225
+orchidaceae	3	0.00099338
 orchids	2	0.00066225
 organ	5	0.00199338
 organelle	2	0.00100000
@@ -2762,19 +2766,16 @@ oriental	2	0.00066225
 origin	8	0.00349338
 origins	3	0.00099338
 ornaments	2	0.00066225
-orth	2	0.00066225
-orth scp	2	0.00066225
 orthoptera	2	0.00066225
 oscillations	5	0.00233113
 oscillatory	3	0.00150000
+ostrinia	2	0.00066225
 other	5	0.00199338
 others	3	0.00133113
 out	4	0.00166225
 outbreak	2	0.00083113
 outcome	2	0.00083113
 outcomes	2	0.00066225
-outh	2	0.00066225
-outh scp	2	0.00066225
 outperform	2	0.00066225
 output	5	0.00216225
 outreach	4	0.00200000
@@ -2788,7 +2789,7 @@ oxidative stress	3	0.00116225
 oxygen	4	0.00183113
 oxygen delivery	2	0.00100000
 p38	2	0.00100000
-pacific	10	0.00348013
+pacific	13	0.00447351
 pacific northwest	2	0.00066225
 pacific salmon	2	0.00066225
 package	4	0.00132450
@@ -2827,7 +2828,8 @@ partitioning between	2	0.00066225
 partners	2	0.00066225
 parus	2	0.00066225
 parus major	2	0.00066225
-passer	2	0.00066225
+passer	3	0.00099338
+passer domesticus	2	0.00066225
 passeriformes	2	0.00066225
 passerine	6	0.00198675
 passerine bird	2	0.00066225
@@ -2838,7 +2840,7 @@ patch	5	0.00182450
 patches	5	0.00165563
 paternal	2	0.00066225
 paternity	4	0.00132450
-pathogen	23	0.00896689
+pathogen	22	0.00863576
 pathogen interaction	2	0.00083113
 pathogen species	3	0.00099338
 pathogenesis	2	0.00100000
@@ -2938,9 +2940,10 @@ pictus	2	0.00066225
 pig	2	0.00066225
 pigment	2	0.00066225
 pike	2	0.00066225
+pike esox	2	0.00066225
+pike esox lucius	2	0.00066225
 pine	14	0.00463576
 pine marten	2	0.00066225
-pinus	2	0.00066225
 plain	2	0.00066225
 plan	2	0.00100000
 planning	4	0.00166225
@@ -2967,7 +2970,7 @@ plasmodium falciparum	4	0.00200000
 plasmodium vivax	2	0.00083113
 plastic	3	0.00133113
 plasticity	28	0.01079139
-plateau	18	0.00596026
+plateau	19	0.00629139
 platform	3	0.00133113
 playback	2	0.00066225
 pleistocene	5	0.00165563
@@ -3029,8 +3032,6 @@ postnatal	2	0.00100000
 posttranslational	2	0.00100000
 posttranslational modifications	2	0.00100000
 potamidae	2	0.00066225
-potamopyrgus	2	0.00066225
-potamopyrgus antipodarum	2	0.00066225
 potassium	5	0.00216225
 potato	2	0.00066225
 potent	2	0.00100000
@@ -3161,14 +3162,15 @@ public health	3	0.00150000
 publications	2	0.00100000
 published	3	0.00150000
 pungitius	2	0.00066225
+pungitius pungitius	2	0.00066225
 purple	2	0.00066225
 pyrenean	2	0.00066225
 python	2	0.00066225
-qinghai	9	0.00298013
+qinghai	10	0.00331126
 qinghai tibet	6	0.00198675
 qinghai tibet plateau	6	0.00198675
-qinghai tibetan	3	0.00099338
-qinghai tibetan plateau	3	0.00099338
+qinghai tibetan	4	0.00132450
+qinghai tibetan plateau	4	0.00132450
 quality	18	0.00646689
 quantifying	6	0.00198675
 quantitative	9	0.00365563
@@ -3181,8 +3183,8 @@ quickly	2	0.00100000
 quorum	2	0.00100000
 quorum sensing	2	0.00100000
 race	2	0.00083113
-rad	4	0.00132450
-rad scp	3	0.00099338
+rad	3	0.00099338
+rad sequencing	2	0.00066225
 radial	2	0.00100000
 radiation	7	0.00282450
 rain	3	0.00099338
@@ -3191,7 +3193,6 @@ rainbow	2	0.00066225
 rainbow trout	2	0.00066225
 rainfall	3	0.00099338
 rainforest	2	0.00066225
-rana	2	0.00066225
 random	2	0.00066225
 range	46	0.01607616
 range boundary	2	0.00066225
@@ -3213,8 +3214,6 @@ rates	14	0.00497351
 rather	5	0.00199338
 ratio	5	0.00182450
 ratios	5	0.00182450
-rayadito	2	0.00066225
-rctic	2	0.00066225
 reactive	2	0.00066225
 reader	2	0.00100000
 reading	2	0.00100000
@@ -3240,11 +3239,11 @@ recovery	8	0.00298675
 recruitment	5	0.00182450
 recruits	2	0.00083113
 recurrent	3	0.00133113
-red	18	0.00629801
+red	19	0.00662914
 red deer	3	0.00099338
 red flour	2	0.00066225
 red flour beetles	2	0.00066225
-red sea	2	0.00066225
+red sea	3	0.00099338
 reduce	6	0.00232450
 reduced	9	0.00365563
 reduces	9	0.00382450
@@ -3375,7 +3374,7 @@ reveal critical roles	2	0.00100000
 reveal multiple	2	0.00066225
 revealed	9	0.00331788
 revealing	2	0.00066225
-reveals	61	0.02695364
+reveals	59	0.02629139
 reveals distinct	4	0.00183113
 reveals high	2	0.00083113
 reveals new	4	0.00200000
@@ -3383,11 +3382,10 @@ reverse	2	0.00100000
 review	9	0.00348675
 revisiting	2	0.00066225
 reward	2	0.00083113
+rhagoletis	2	0.00066225
 rhinichthys	2	0.00066225
 rhizosphere	3	0.00116225
 rhododendron	2	0.00066225
-rhynchophorus	2	0.00066225
-rhynchophorus ferrugineus	2	0.00066225
 rhythm	6	0.00266225
 rhythmic	2	0.00100000
 rhythms	4	0.00183113
@@ -3408,7 +3406,7 @@ risks	3	0.00133113
 river	18	0.00596026
 riverine	2	0.00066225
 rivers	4	0.00132450
-rna	18	0.00849338
+rna	17	0.00816225
 rna splicing	2	0.00100000
 rna viruses	2	0.00100000
 robust	4	0.00166225
@@ -3425,7 +3423,6 @@ rotational	2	0.00066225
 round	2	0.00066225
 round goby	2	0.00066225
 routes	2	0.00100000
-rubra	2	0.00066225
 rule	5	0.00182450
 run	3	0.00116225
 safety	3	0.00133113
@@ -3435,7 +3432,6 @@ sagebrush	2	0.00066225
 sahara	2	0.00066225
 sake	2	0.00100000
 salamander	5	0.00165563
-salamanders	2	0.00066225
 salar	2	0.00066225
 salience	2	0.00083113
 salinity	3	0.00099338
@@ -3443,11 +3439,15 @@ salivary	2	0.00066225
 salmo	2	0.00066225
 salmo salar	2	0.00066225
 salmon	14	0.00463576
+salmon salmo	2	0.00066225
+salmon salmo salar	2	0.00066225
 salmonella	4	0.00200000
 salmonella typhimurium	2	0.00100000
 salt	6	0.00215563
 salt marsh	3	0.00099338
 salt marsh harvest	2	0.00066225
+salvelinus	2	0.00066225
+salvelinus alpinus	2	0.00066225
 same	3	0.00116225
 sample	2	0.00066225
 samples	3	0.00150000
@@ -3476,43 +3476,12 @@ scientific	16	0.00749338
 scientific knowledge	2	0.00100000
 scientists	3	0.00150000
 scleractinia	2	0.00066225
-scp	140	0.04635762
-scp acific	4	0.00132450
-scp apan	2	0.00066225
-scp barcoding	3	0.00099338
-scp dna	22	0.00728477
-scp dna scp	22	0.00728477
-scp edna	4	0.00132450
-scp edna scp	4	0.00132450
-scp hagoletis	2	0.00066225
-scp merica	2	0.00066225
-scp merican	2	0.00066225
-scp metabarcoding	6	0.00198675
-scp metabarcoding reveals	2	0.00066225
-scp model	2	0.00066225
-scp nited	2	0.00066225
-scp nited scp	2	0.00066225
-scp orth	2	0.00066225
-scp orth scp	2	0.00066225
-scp outh	2	0.00066225
-scp outh scp	2	0.00066225
-scp rad	3	0.00099338
-scp rad scp	3	0.00099338
-scp rctic	2	0.00066225
-scp reveals	2	0.00066225
-scp scp	2	0.00066225
-scp sian	2	0.00066225
-scp sub	8	0.00264901
-scp tates	2	0.00066225
-scp uropean	2	0.00066225
-scp usa	4	0.00132450
-scp usa scp	4	0.00132450
 screen	3	0.00150000
-sea	24	0.00828477
+sea	25	0.00861589
 sea ice	2	0.00066225
 sea urchin	3	0.00116225
 seabird	5	0.00165563
-seagrass	4	0.00132450
+seagrass	3	0.00099338
 seal	2	0.00066225
 seals	3	0.00099338
 searching	2	0.00066225
@@ -3531,7 +3500,6 @@ secretion system	2	0.00083113
 section	2	0.00066225
 sediment	2	0.00066225
 seed	27	0.00927815
-seed beetle	2	0.00066225
 seed dispersal	5	0.00165563
 seed disperser	3	0.00099338
 seed size	3	0.00116225
@@ -3626,7 +3594,6 @@ shows	6	0.00266225
 shrimp	5	0.00165563
 shrub	7	0.00231788
 shrubs	2	0.00066225
-sian	2	0.00066225
 sibling	2	0.00066225
 sierra	2	0.00066225
 signal	11	0.00448675
@@ -3678,7 +3645,7 @@ small populations	2	0.00066225
 small scale	5	0.00165563
 sminthopsis	2	0.00066225
 sminthopsis douglasi	2	0.00066225
-snail	8	0.00281788
+snail	7	0.00248675
 snails	3	0.00099338
 snake	2	0.00066225
 snow	4	0.00149338
@@ -3708,11 +3675,12 @@ sound	3	0.00116225
 sounds	2	0.00100000
 source	5	0.00199338
 sources	6	0.00232450
-south	13	0.00447351
+south	15	0.00513576
+south america	2	0.00066225
 south american	2	0.00066225
 south china	2	0.00066225
 southeast	3	0.00099338
-southeastern	4	0.00132450
+southeastern	3	0.00099338
 southern	12	0.00397351
 southern giant	2	0.00066225
 southwest	6	0.00198675
@@ -3738,7 +3706,7 @@ specialist	7	0.00248675
 specialization	7	0.00248675
 specialized	2	0.00083113
 speciation	7	0.00248675
-species	213	0.07272517
+species	212	0.07239404
 species across	2	0.00066225
 species along	2	0.00066225
 species coexistence	2	0.00083113
@@ -3815,7 +3783,7 @@ starling	2	0.00066225
 starvation	2	0.00100000
 stasis	3	0.00116225
 state	16	0.00698675
-states	12	0.00532450
+states	14	0.00598675
 statistical	3	0.00133113
 statistics	2	0.00100000
 status	11	0.00381126
@@ -3870,8 +3838,7 @@ student	2	0.00083113
 studies	10	0.00381788
 study	36	0.01259603
 study using	2	0.00066225
-sub	14	0.00463576
-sub enrichment	2	0.00066225
+sub	2	0.00066225
 subalpine	2	0.00066225
 subarctic	2	0.00066225
 subcellular	2	0.00100000
@@ -3894,7 +3861,6 @@ suggests	6	0.00198675
 suitability	2	0.00066225
 sulfur	2	0.00100000
 summer	4	0.00132450
-sup	4	0.00132450
 superantigen	2	0.00100000
 supplementary	2	0.00083113
 supply	2	0.00066225
@@ -3927,7 +3893,7 @@ symbionts	5	0.00165563
 symbiosis	3	0.00116225
 symbiotic	4	0.00149338
 symmetric	3	0.00133113
-sympatric	14	0.00463576
+sympatric	12	0.00397351
 sympatry	2	0.00066225
 synapse	4	0.00200000
 synapses	2	0.00100000
@@ -3952,11 +3918,10 @@ systems	11	0.00465563
 tachycineta	2	0.00066225
 tackling	3	0.00133113
 tadpole	3	0.00099338
-tadpoles	3	0.00099338
+tadpoles	2	0.00066225
 tagging	3	0.00133113
 tailed	7	0.00231788
 tailed deer	3	0.00099338
-tailed rayadito	2	0.00066225
 take	2	0.00100000
 talin	2	0.00100000
 tall	2	0.00066225
@@ -3968,7 +3933,6 @@ targeted	2	0.00083113
 targeting	6	0.00300000
 task	5	0.00250000
 taste	3	0.00150000
-tates	2	0.00066225
 tau	4	0.00200000
 taxa	6	0.00215563
 taxon	3	0.00133113
@@ -4031,32 +3995,34 @@ thinning	2	0.00083113
 thistle	2	0.00066225
 thorn	2	0.00066225
 thorn tailed	2	0.00066225
-thorn tailed rayadito	2	0.00066225
 threat	5	0.00199338
 threatened	10	0.00331126
 threatened julia	2	0.00066225
 threatened julia creek	2	0.00066225
 threats	2	0.00066225
-three	15	0.00530464
+three	14	0.00497351
 three spined	2	0.00066225
 threespine	3	0.00116225
 threespine stickleback	2	0.00083113
 threshold	2	0.00083113
 thresholds	4	0.00149338
-through	56	0.02512914
+through	55	0.02479801
 throughout	4	0.00149338
 throughput	9	0.00382450
 throughput sequencing	3	0.00133113
 thymic	2	0.00100000
-thymus	2	0.00083113
 tibet	7	0.00231788
 tibet plateau	6	0.00198675
-tibetan	11	0.00364238
-tibetan plateau	9	0.00298013
+tibetan	12	0.00397351
+tibetan plateau	10	0.00331126
 tidal	2	0.00066225
 tidal marsh	2	0.00066225
+tiger	2	0.00066225
 tigers	3	0.00116225
+tigers panthera	2	0.00083113
+tigers panthera tigris	2	0.00083113
 tigris	3	0.00116225
+tilia	2	0.00066225
 time	26	0.01012914
 time scale	2	0.00083113
 time series	2	0.00066225
@@ -4066,8 +4032,11 @@ tissue	12	0.00549338
 tissue specific	2	0.00100000
 tissues	2	0.00100000
 tits	4	0.00132450
+tits parus	2	0.00066225
+tits parus major	2	0.00066225
 tnf	3	0.00150000
 toad	2	0.00066225
+toad bufo	2	0.00066225
 toads	3	0.00099338
 tobacco	2	0.00066225
 tolerance	8	0.00298675
@@ -4159,11 +4128,12 @@ tropical forests	3	0.00099338
 tropical river	2	0.00066225
 tropics	2	0.00066225
 trout	7	0.00231788
+trout oncorhynchus	2	0.00066225
 true	4	0.00149338
 tube	2	0.00083113
 tuberculosis	3	0.00150000
 tumor	4	0.00200000
-tundra	5	0.00165563
+tundra	4	0.00132450
 tuning	3	0.00133113
 turnover	4	0.00149338
 turtle	2	0.00066225
@@ -4193,7 +4163,7 @@ under climate	4	0.00132450
 under climate change	3	0.00099338
 under different	3	0.00116225
 under elevated	2	0.00066225
-under elevated scp	2	0.00066225
+under elevated co2	2	0.00066225
 undergraduate	4	0.00166225
 undergraduate research	2	0.00083113
 underlie	3	0.00150000
@@ -4207,8 +4177,8 @@ unexpected	3	0.00116225
 ungulate	2	0.00066225
 ungulates	2	0.00066225
 unique	8	0.00315563
-united	5	0.00182450
-united states	5	0.00182450
+united	7	0.00248675
+united states	7	0.00248675
 universal	3	0.00133113
 unraveling	2	0.00066225
 untangling	2	0.00066225
@@ -4222,11 +4192,9 @@ urbanization	6	0.00198675
 urchin	3	0.00116225
 urgent	2	0.00100000
 urgently	2	0.00100000
-uropean	2	0.00066225
 ursinus	2	0.00066225
 ursus	2	0.00066225
 usa	10	0.00331126
-usa scp	4	0.00132450
 use	36	0.01242715
 used	5	0.00216225
 users	2	0.00100000
@@ -4237,7 +4205,6 @@ using citizen science	2	0.00066225
 using deep	2	0.00083113
 using microsatellite	2	0.00066225
 using microsatellite markers	2	0.00066225
-using scp	2	0.00066225
 using wearable	2	0.00100000
 utilization	3	0.00133113
 vaccine	4	0.00200000
@@ -4321,7 +4288,7 @@ webs	4	0.00132450
 weevils	2	0.00066225
 weight	3	0.00150000
 well	2	0.00083113
-western	15	0.00496689
+western	13	0.00430464
 western china	2	0.00066225
 western ghats	2	0.00066225
 wetland	8	0.00264901
@@ -4361,7 +4328,7 @@ withdrawal	2	0.00100000
 within	32	0.01160927
 within lake	2	0.00066225
 within pair	2	0.00066225
-without	10	0.00415563
+without	9	0.00382450
 wnt	5	0.00250000
 wnt5a	2	0.00100000
 wolbachia	6	0.00232450
@@ -4393,6 +4360,8 @@ yunnan	4	0.00132450
 zealand	2	0.00066225
 zebra	2	0.00066225
 zebrafish	10	0.00449338
+zebrafish danio	2	0.00066225
+zebrafish danio rerio	2	0.00066225
 zinc	2	0.00100000
 zone	16	0.00648013
 zone between	2	0.00066225

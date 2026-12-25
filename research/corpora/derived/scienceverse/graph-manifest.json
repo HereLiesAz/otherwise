@@ -5,33 +5,33 @@
       "sector": "science",
       "field": "biology",
       "documents": 2510,
-      "nodes": 4401,
-      "edges": 6270,
-      "nonempty_vectors": 2160
+      "nodes": 4370,
+      "edges": 6137,
+      "nonempty_vectors": 2127
     },
     {
       "sector": "science",
       "field": "medicine",
       "documents": 4161,
-      "nodes": 8366,
-      "edges": 35990,
-      "nonempty_vectors": 5893
+      "nodes": 8365,
+      "edges": 35995,
+      "nonempty_vectors": 5895
     },
     {
       "sector": "science",
       "field": "neuroscience",
       "documents": 831,
-      "nodes": 1585,
+      "nodes": 1583,
       "edges": 3646,
-      "nonempty_vectors": 1024
+      "nonempty_vectors": 1023
     },
     {
       "sector": "science",
       "field": "psychology",
       "documents": 944,
-      "nodes": 1489,
-      "edges": 1821,
-      "nonempty_vectors": 770
+      "nodes": 1488,
+      "edges": 1824,
+      "nonempty_vectors": 771
     }
   ],
   "min_df": 2,
@@ -40,5 +40,5 @@
   "raw_text_retained": false,
   "record_kind": "title",
   "method": "corpus_graph.py local-context count; exact-text deduplication; equal subfield rates; sparse PPMI",
-  "source_revision": "167f6b267236683d3857537c187c7424075c17c6"
+  "source_revision": "687573c+title-markup-cleanup"
 }

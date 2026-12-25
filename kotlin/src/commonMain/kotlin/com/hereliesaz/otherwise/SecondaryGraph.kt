@@ -1,6 +1,6 @@
 package com.hereliesaz.otherwise
 
-import kotlin.math.round
+import kotlin.math.floor
 import kotlin.math.sqrt
 
 /** Secondary research evidence: observed term graphs and sparse context vectors (port of `otherwise.secondary`).
@@ -27,6 +27,8 @@ class EvidenceSpace(
     internal val nodes: Map<String, Pair<Int, Double>> = parseNodes(nodesTsv)
     /** Read and parsed only when a term of this space is looked up, so a large bundle costs memory only where it is used. */
     internal val vectors: Map<String, Map<String, Double>> by lazy { parseVectors(vectorsSource()) }
+    /** Vector lengths, computed once per space. */
+    internal val norms: Map<String, Double> by lazy { vectors.mapValues { (_, v) -> sqrt(v.values.sumOf { it * it }) } }
 
     private companion object {
         fun parseNodes(text: String): Map<String, Pair<Int, Double>> {
@@ -112,8 +114,10 @@ class SecondaryGraph(spaces: List<EvidenceSpace>, exclude: Set<String> = EXCLUDE
         for (space in spaces) {
             val (frequency, rate) = space.nodes[wanted] ?: continue
             val vector = space.vectors[wanted].orEmpty()
-            val similar = if (vector.isEmpty()) emptyList() else space.vectors.entries.filter { it.key != wanted }
-                .map { it.key to cosine(vector, it.value) }.filter { it.second > 0 }
+            // A vector sharing no context term has cosine 0 and is never listed, so skip it outright.
+            val similar = if (vector.isEmpty()) emptyList() else space.vectors.entries
+                .filter { (key, other) -> key != wanted && vector.keys.any(other::containsKey) }
+                .map { it.key to cosine(vector, it.value, space.norm(wanted) * space.norm(it.key)) }.filter { it.second > 0 }
             found.getOrPut(space.field) { mutableListOf() }.add(
                 TermEvidence(space.collection, space.recordKind, wanted, frequency, rate, top(vector.entries.map { it.key to it.value }, limit), top(similar, limit)))
         }
@@ -132,7 +136,7 @@ class SecondaryGraph(spaces: List<EvidenceSpace>, exclude: Set<String> = EXCLUDE
             val vb = space.vectors[b].orEmpty()
             val shared = va.keys.intersect(vb.keys).map { it to minOf(va.getValue(it), vb.getValue(it)) }
             found.getOrPut(space.field) { mutableListOf() }.add(
-                BridgeEvidence(space.collection, space.recordKind, a, b, rounded(cosine(va, vb)),
+                BridgeEvidence(space.collection, space.recordKind, a, b, rounded(cosine(va, vb, space.norm(a) * space.norm(b))),
                     rounded(maxOf(va[b] ?: 0.0, vb[a] ?: 0.0)), top(shared, limit)))
         }
         return found.byField()
@@ -141,17 +145,24 @@ class SecondaryGraph(spaces: List<EvidenceSpace>, exclude: Set<String> = EXCLUDE
     /** Evidence for a pair of concept ids, as the Python `rank` evidence section builds it: lookup terms for each id come from
      * [terms] (its cue word if [words] has one, then its spelled-out id), every anchor term is bridged to every remote term, and each term's own evidence is kept.
      */
-    fun forPair(anchor: String, remote: String, words: Map<String, String> = emptyMap(), limit: Int = 5): PairEvidence {
+    fun forPair(anchor: String, remote: String, words: Map<String, String> = emptyMap(), limit: Int = 5): PairEvidence =
+        pair(anchor, remote, words, limit) { evidence(it, limit) }
+
+    /** Evidence for each gap, in order. */
+    fun forGaps(gaps: List<StructuralGap>, words: Map<String, String> = emptyMap(), limit: Int = 5): List<PairEvidence> {
+        val memo = HashMap<String, Map<String, List<TermEvidence>>>() // a term recurs across many pairs
+        return gaps.map { pair(it.nodeA.id, it.nodeB.id, words, limit) { term -> memo.getOrPut(term) { evidence(term, limit) } } }
+    }
+
+    private fun pair(anchor: String, remote: String, words: Map<String, String>, limit: Int, own: (String) -> Map<String, List<TermEvidence>>): PairEvidence {
         val anchorTerms = terms(anchor, words)
         val remoteTerms = terms(remote, words)
         val shared = LinkedHashMap<String, MutableList<BridgeEvidence>>()
         for (a in anchorTerms) for (b in remoteTerms) for ((field, hits) in bridge(a, b, limit)) shared.getOrPut(field) { mutableListOf() }.addAll(hits)
-        return PairEvidence(anchor, remote, shared.byField(), anchorTerms.associateWith { evidence(it, limit) }, remoteTerms.associateWith { evidence(it, limit) })
+        return PairEvidence(anchor, remote, shared.byField(), anchorTerms.associateWith(own), remoteTerms.associateWith(own))
     }
 
-    /** Evidence for each gap, in order. */
-    fun forGaps(gaps: List<StructuralGap>, words: Map<String, String> = emptyMap(), limit: Int = 5): List<PairEvidence> =
-        gaps.map { forPair(it.nodeA.id, it.nodeB.id, words, limit) }
+    private fun EvidenceSpace.norm(term: String) = norms[term] ?: 0.0
 
     companion object {
         /** A benchmark topic is not a scientific field and archival catalogue records are not creative work; the research index excludes both. */
@@ -167,15 +178,15 @@ class SecondaryGraph(spaces: List<EvidenceSpace>, exclude: Set<String> = EXCLUDE
         fun terms(identifier: String, words: Map<String, String> = emptyMap()): List<String> =
             listOfNotNull(words[identifier]?.let(::normalizeTerm), normalizeTerm(identifier.replace('_', ' '))).filter { it.isNotEmpty() }.distinct()
 
-        private fun rounded(value: Double) = round(value * 1_000_000.0) / 1_000_000.0
+        /** Six decimals, computed the same way in Python, JS and Kotlin. */
+        private fun rounded(value: Double) = floor(value * 1_000_000.0 + 0.5) / 1_000_000.0
 
         private fun top(items: List<Pair<String, Double>>, limit: Int): List<ContextTerm> =
             items.sortedWith(compareByDescending<Pair<String, Double>> { it.second }.thenBy { it.first }).take(limit).map { ContextTerm(it.first, rounded(it.second)) }
 
-        private fun cosine(a: Map<String, Double>, b: Map<String, Double>): Double {
+        private fun cosine(a: Map<String, Double>, b: Map<String, Double>, norm: Double): Double {
             val (small, large) = if (a.size > b.size) b to a else a to b
             val dot = small.entries.sumOf { it.value * (large[it.key] ?: 0.0) }
-            val norm = sqrt(a.values.sumOf { it * it }) * sqrt(b.values.sumOf { it * it })
             return if (norm == 0.0) 0.0 else dot / norm
         }
     }

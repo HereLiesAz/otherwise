@@ -36,8 +36,12 @@ Useful flags:
 | `--history FILE` | pairs already used count as observed and are penalized |
 | `--no-vectors` | drop the MiniLM cosine |
 | `--no-word-vectors` | drop the SWOW word vectors (the pre-0.2.0 scores) |
+| `--keep-bundled-vectors` | use the bundled vectors beside your `embeddings` |
+| `--secondary-pairs N` | pairs, best first, that get research evidence; default `20`, `0` for all |
 
-Your own vehicles go in as extra rows (`DOMAIN_VEHICLE`). Any bridge you name needs its own `MECHANISM_BRIDGE` row; the CLIs add missing ones and list them on stderr, so check that list for typos. Supply your own vectors as `"embeddings":["id<TAB>v1,v2,..."]` from one real encoder. Never invent vectors.
+Your own vehicles go in as extra rows (`DOMAIN_VEHICLE`). Any bridge you name needs its own `MECHANISM_BRIDGE` row; the CLIs add missing ones and list them on stderr, so check that list for typos. Supply your own vectors as `"embeddings":["id<TAB>v1,v2,..."]` from one real encoder. Never invent vectors. When you supply any, the bundled MiniLM vectors are left out; add `--keep-bundled-vectors` only if yours come from that same encoder.
+
+Research evidence, when available, follows the ranked rows after a `#evidence` line; `select pick` reads up to that line.
 
 ## 3. Pick a pair (JS CLI and library)
 

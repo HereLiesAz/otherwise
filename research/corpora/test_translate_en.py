@@ -1,6 +1,11 @@
 import unittest
 
-from translate_en import MAX_LANGUAGES, Translator, Unavailable, chunks, download
+import tempfile
+import zipfile
+from pathlib import Path
+
+from translate_en import (INDEX, MAX_LANGUAGES, REQUIREMENTS, SameHostRedirects, Translator, Unavailable, chunks,
+                          download, extract_model)
 
 
 class TranslateTests(unittest.TestCase):
@@ -14,6 +19,31 @@ class TranslateTests(unittest.TestCase):
         for bad in ("http://argos-net.com/v1/m.argosmodel", "https://example.org/m.argosmodel", "file:///etc/passwd"):
             with self.assertRaises(ValueError, msg=bad):
                 download(bad, None)
+
+    def test_archive_members_cannot_leave_the_model_directory(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            for bad in ("pkg/model/../../../escaped", "pkg/model/../../escaped"):
+                with zipfile.ZipFile(tmp / "a.zip", "w") as z:
+                    z.writestr(bad, "x")
+                with self.assertRaises(ValueError, msg=bad):
+                    extract_model(tmp / "a.zip", tmp / "a" / "b")
+                self.assertEqual([p.name for p in tmp.rglob("escaped")], [], bad)
+            with zipfile.ZipFile(tmp / "ok.zip", "w") as z:
+                z.writestr("pkg/model/model.bin", "x")
+                z.writestr("pkg/README.md", "x")
+            extract_model(tmp / "ok.zip", tmp / "root")
+            self.assertEqual([p.relative_to(tmp / "root").as_posix() for p in (tmp / "root").rglob("*") if p.is_file()],
+                             ["model/model.bin"])
+
+    def test_redirects_off_the_model_host_are_refused(self):
+        with self.assertRaises(ValueError):
+            SameHostRedirects().redirect_request(None, None, 302, "", {}, "https://example.org/m")
+
+    def test_index_and_dependencies_are_pinned(self):
+        self.assertRegex(INDEX, r"/[0-9a-f]{40}/index\.json$")
+        entries = [b for b in REQUIREMENTS.read_text().replace("\\\n", " ").splitlines() if b and not b.startswith("#")]
+        self.assertTrue(entries and all("==" in e and "--hash=sha256:" in e for e in entries))
 
     def test_models_are_loaded_once_per_language_and_capped(self):
         loads = []

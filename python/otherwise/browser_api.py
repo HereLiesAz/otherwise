@@ -4,7 +4,7 @@ from __future__ import annotations
 import math
 from typing import Dict, List, Optional, Sequence
 
-from ._fmt import js_number
+from ._fmt import js_number, u16
 from .association import AssociationGraph, association_costs
 from .bisociative import BisociativeGraph, ConceptNode, NodeRole, StructuralGap
 from .concept_rows import parse_concept_rows as _parse_rows
@@ -79,7 +79,7 @@ def rank_associations(rows: Sequence[str], observations: Sequence[str], embeddin
     for anchor in (c for c in graph.concepts() if c.role == NodeRole.PROBLEM_TENSION):
         gaps.extend(graph.find_structural_gaps(anchor.id, NodeRole.DOMAIN_VEHICLE, len(rows), math.inf,
                                                remoteness_weight=remoteness_weight))
-    gaps.sort(key=lambda g: (-g.novelty_score, g.node_a.id, g.node_b.id))
+    gaps.sort(key=lambda g: (-g.novelty_score, u16(g.node_a.id), u16(g.node_b.id)))
     return ["\t".join([
         g.node_a.id, g.node_b.id, js_number(g.novelty_score), js_number(g.observed_cooccurrence),
         "|".join(g.shared_bridges),

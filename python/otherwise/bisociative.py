@@ -7,7 +7,7 @@ from dataclasses import dataclass, replace
 from enum import Enum
 from typing import Callable, Dict, List, Optional, Sequence, Tuple
 
-from ._fmt import kotlin_double
+from ._fmt import kotlin_double, u16
 
 
 class NodeRole(Enum):
@@ -154,14 +154,14 @@ class BisociativeGraph:
             adjacency[b].append((a, weight))
         for _ in range(iterations):
             changed = False
-            for node_id in sorted(self._nodes):
+            for node_id in sorted(self._nodes, key=u16):
                 scores: Dict[str, float] = {}
                 for neighbor, weight in adjacency[node_id]:
                     label = labels[neighbor]
                     scores[label] = scores.get(label, 0.0) + weight
                 if not scores:
                     continue
-                best = min(scores.items(), key=lambda kv: (-kv[1], kv[0]))[0]
+                best = min(scores.items(), key=lambda kv: (-kv[1], u16(kv[0])))[0]
                 if labels[node_id] != best:
                     labels[node_id] = best
                     changed = True
@@ -190,6 +190,8 @@ class BisociativeGraph:
         """
         if top_k < 0 or max_cooccurrence < 0 or math.isnan(max_cooccurrence):
             raise ValueError("Invalid top_k or max_cooccurrence")
+        if not (_finite(remoteness_weight) and remoteness_weight >= 0):
+            raise ValueError("remoteness_weight must be finite and not negative")
         source = self._nodes.get(source_id)
         if source is None:
             return []
@@ -232,11 +234,12 @@ class BisociativeGraph:
                 scored.append(gap)
                 continue
             remote = scale(gap.associative_cost)
-            if dist_scale is not None and gap.node_b.id in from_swow:
+            if gap.node_b.id in from_swow:
                 # SWOW already counted once through the word-vector distance: only the remoteness it does not show adds.
-                remote = max(0.0, remote - dist_scale(gap.semantic_distance))
+                # With fewer than two such candidates that excess cannot be measured, so nothing adds.
+                remote = 0.0 if dist_scale is None else max(0.0, remote - dist_scale(gap.semantic_distance))
             scored.append(replace(gap, novelty_score=gap.novelty_score + remoteness_weight * remote))
-        scored.sort(key=lambda g: (-g.novelty_score, g.node_b.id))
+        scored.sort(key=lambda g: (-g.novelty_score, u16(g.node_b.id)))
         return scored[:top_k]
 
     def export_to_gexf(self) -> str:
@@ -269,12 +272,14 @@ def _xml(value: str) -> str:
 
 
 def _percentile_scale(costs: List[float]) -> Optional[Callable[[float], float]]:
-    """Map a cost to [0,1] between the 10th and 90th percentile of ``costs``; None when fewer than two."""
+    """Map a cost to [0,1] between the 10th and 90th percentile of ``costs`` (the maximum when ten or fewer);
+    None when fewer than two."""
     if len(costs) < 2:
         return None
     s = sorted(costs)
+    # Ten or fewer costs have no 90th percentile: span the whole range rather than collapse onto the median.
     low = s[int((len(s) - 1) * 0.1)]
-    high = s[int((len(s) - 1) * 0.9)]
+    high = s[-1] if len(s) <= 10 else s[int((len(s) - 1) * 0.9)]
     return lambda cost: 0.0 if high <= low else min(1.0, max(0.0, (cost - low) / (high - low)))
 
 

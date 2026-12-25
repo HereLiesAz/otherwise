@@ -116,3 +116,11 @@ Aive builds a `BisociativeGraph` from its own memory (Category tags are the hubs
 ## Release v0.7.4 (Az, 2026-12-25)
 - [x] Versions aligned at 0.7.4 (`version.properties`, Kotlin, JS, Python, azp, `build_data_packages.py`); the 2026-12-21 snapshot pin points at release `v0.7.4`
 - [ ] Az: republish the snapshot release as `v0.7.4` (publishes npm, PyPI, Kotlin; Python data package before the engine)
+
+## Audit fixes: data and release (2026-12-25)
+- [x] Release gate (`scripts/release_gate.py`): tag must match every version; tests run before npm and PyPI publishes; Maven publish refuses a mismatched tag
+- [x] Translation: zip-slip, redirect and index pinning, hash-checked dependencies
+- [x] Saved graphs: contents checked, not only names; package size guard; process-group timeout test now runs its script
+- [x] Idiom encoding repaired; HTML markup kept out of title terms (scienceverse, materials rebuilt; business, creative, music, crossbee do not rebuild byte-identically and are unchanged)
+- [ ] Az: the controller changes and tag/branch protection listed in docs/PUBLISHING.md
+- Licensing findings: excluded by Az; nothing changed

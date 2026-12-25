@@ -65,3 +65,8 @@ def kotlin_double(x: float) -> str:
         frac = (("0" * -n if n < 0 else "") + d[max(n, 0):]) or "0"
         return f"{sign}{whole}.{frac}"
     return f"{sign}{d[0]}.{d[1:] or '0'}E{n - 1}"
+
+
+def u16(value: str) -> bytes:
+    """Sort key giving Kotlin/JS string order (UTF-16 code units, not code points)."""
+    return value.encode("utf-16-be", "surrogatepass")

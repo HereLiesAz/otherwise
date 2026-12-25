@@ -56,7 +56,7 @@ class MechanismSuggester(vocabulary: Map<String, List<String>>) {
         }
         val matched = LinkedHashMap<String, MutableList<String>>()
         for (phrase in found) for (mechanism in phrases.getValue(phrase)) if (only == null || mechanism in only) matched.getOrPut(mechanism) { mutableListOf() }.add(phrase.joinToString(" "))
-        return matched.filter { it.value.size >= minMatches }
+        return matched.mapValues { distinctWords(it.value) }.filter { it.value.size >= minMatches }
             .map { (mechanism, hits) -> MechanismSuggestion(mechanism, hits.sumOf { 1.0 / owners.getValue(it) }, hits.sorted()) }
             .sortedWith(compareByDescending<MechanismSuggestion> { it.score }.thenBy { it.mechanism })
             .take(topK)
@@ -70,6 +70,16 @@ class MechanismSuggester(vocabulary: Map<String, List<String>>) {
             if (phrase in phrases) return phrase
         }
         return null
+    }
+
+    /** Drop inflections of a word already counted: "buffer" and "buffering" are one word, not two. */
+    private fun distinctWords(phrases: List<String>): List<String> {
+        val kept = mutableListOf<List<String>>()
+        for (phrase in phrases.sorted().map { it.split(' ') }) {
+            val stems = forms(phrase.last())
+            if (kept.none { it.dropLast(1) == phrase.dropLast(1) && forms(it.last()).any(stems::contains) }) kept.add(phrase)
+        }
+        return kept.map { it.joinToString(" ") }
     }
 
     /** The word and the base forms a plain plural or `-ed`/`-ing` suffix could hide. */

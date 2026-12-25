@@ -7,7 +7,7 @@
 // that used the same concepts; 20% of picks are uniform over the tier, and every candidate keeps a positive chance.
 // History is a JSON array (at most 1,000 records, one per distinct premise); ratings are [{core, vote}]. Both live in files you choose.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { selectAssociation, rememberAssociation } from '../src/selection.mjs';
+import { selectAssociation, rememberAssociation, parseRanked } from '../src/selection.mjs';
 
 const [mode, ...rest] = process.argv.slice(2);
 const flags = {};
@@ -33,10 +33,8 @@ const rng = (seed) => {
 if (mode === 'pick') {
   let input = '';
   for await (const chunk of process.stdin) input += chunk;
-  const ranked = input.split('\n').filter(Boolean).map((line) => {
-    const f = line.split('\t');
-    return { anchor: f[0], remote: f[1], novelty: Number(f[2]), observed: Number(f[3]), bridges: f[4].split('|'), semanticDistance: f[5] ? Number(f[5]) : null };
-  });
+  let ranked;
+  try { ranked = parseRanked(input.split('\n')); } catch { fail('stdin is not `otherwise rank` output'); }
   if (ranked.some((g) => !Number.isFinite(g.novelty) || !Number.isFinite(g.observed) || !g.bridges[0])) fail('stdin is not `otherwise rank` output');
   const history = load(flags.history, 'records').filter((r) => typeof r?.core === 'string' && typeof r.anchor === 'string' && typeof r.remote === 'string' && Array.isArray(r.bridges));
   const ratings = load(flags.ratings, '{core, vote} objects').filter((r) => typeof r?.core === 'string' && [1, -1].includes(r.vote));

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build data/norms/norms.tsv: "word<TAB>zipf" for every word in data/core/lexicon.tsv.
 
-Zipf = log10(occurrences per billion words), from the `wordfreq` package (pip install wordfreq).
+Zipf = log10(occurrences per billion words), from the `wordfreq` package (pip install wordfreq==3.1.1, which reproduces the committed file byte for byte).
 Higher means more common, which is the order --norms expects. Words wordfreq has never seen get 0.
 Words: the lexicon's WordNet terms and VerbNet verbs, the SWOW cue words in swow-words.tsv, the bridge names, and
 the strongest SWOW associates (top 12 by R123 strength) of each of those, so the list covers the vocabulary a rewrite reaches for.

@@ -18,6 +18,8 @@ import re
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple, Union
 
+from ._fmt import u16
+
 # A benchmark topic is not a scientific field and archival catalogue records are not creative
 # work; the research index excludes both, so retrieval does too unless a caller overrides it.
 EXCLUDED_FIELDS = frozenset({"benchmark--crossbee", "creative--archives_and_libraries"})
@@ -44,6 +46,7 @@ class _Space:
             for row in csv.DictReader(f, delimiter="\t"):
                 self.nodes[row["term"]] = (int(row["document_frequency"]), float(row["balanced_rate"]))
         self._vectors: Optional[Dict[str, Dict[str, float]]] = None
+        self._norms: Dict[str, float] = {}
 
     @property
     def vectors(self) -> Dict[str, Dict[str, float]]:
@@ -56,21 +59,36 @@ class _Space:
                         self._vectors[row["term"]] = row["context"]
         return self._vectors
 
+    def norm(self, term: str) -> float:
+        value = self._norms.get(term)
+        if value is None:
+            value = self._norms[term] = _norm(self.vectors.get(term, {}))
+        return value
+
     def label(self) -> dict:
         return {"collection": self.collection, "record_kind": self.record_kind}
 
 
+def _round6(x: float) -> float:
+    """Six decimals, computed the same way in Python, JS and Kotlin (the languages' own rounders differ at ties)."""
+    return math.floor(x * 1e6 + 0.5) / 1e6
+
+
 def _top(items: Iterable[Tuple[str, float]], limit: int) -> List[dict]:
-    ranked = sorted(items, key=lambda kv: (-kv[1], kv[0]))[:limit]
-    return [{"term": t, "weight": round(w, 6)} for t, w in ranked]
+    ranked = sorted(items, key=lambda kv: (-kv[1], u16(kv[0])))[:limit]
+    return [{"term": t, "weight": _round6(w)} for t, w in ranked]
 
 
-def _cosine(a: Dict[str, float], b: Dict[str, float]) -> float:
+def _norm(a: Dict[str, float]) -> float:
+    return math.sqrt(sum(w * w for w in a.values()))
+
+
+def _cosine(a: Dict[str, float], b: Dict[str, float], norms: float) -> float:
+    """``norms`` is the product of the two vector lengths, precomputed by the caller."""
     if len(a) > len(b):
         a, b = b, a
     dot = sum(w * b.get(t, 0.0) for t, w in a.items())
-    norm = math.sqrt(sum(w * w for w in a.values())) * math.sqrt(sum(w * w for w in b.values()))
-    return dot / norm if norm else 0.0
+    return dot / norms if norms else 0.0
 
 
 class SecondaryGraph:
@@ -101,6 +119,7 @@ class SecondaryGraph:
             self.spaces.append(_Space(directory.parent.name, directory.name, kind, directory))
         if not self.spaces:
             raise FileNotFoundError(f"no materialized graphs under {self.root}")
+        self._memo: Dict[Tuple[str, int], Dict[str, List[dict]]] = {}
 
     def fields(self) -> List[str]:
         return sorted({s.field for s in self.spaces})
@@ -110,18 +129,24 @@ class SecondaryGraph:
         if limit < 0:
             raise ValueError("limit must be nonnegative")
         wanted = normalize(term)
+        if (wanted, limit) in self._memo:  # a term recurs across many ranked pairs
+            return self._memo[wanted, limit]
         found: Dict[str, List[dict]] = {}
         for space in self.spaces:
             if wanted not in space.nodes:
                 continue
             frequency, rate = space.nodes[wanted]
             vector = space.vectors.get(wanted, {})
-            similar = ((t, _cosine(vector, v)) for t, v in space.vectors.items() if t != wanted and vector)
+            keys = vector.keys()
+            # A vector sharing no context term has cosine 0 and is never listed, so skip it outright.
+            similar = ((t, _cosine(vector, v, space.norm(wanted) * space.norm(t))) for t, v in space.vectors.items()
+                       if t != wanted and not keys.isdisjoint(v))
             found.setdefault(space.field, []).append({
                 **space.label(), "term": wanted, "document_frequency": frequency, "balanced_rate": rate,
                 "context": _top(vector.items(), limit),
                 "similar": _top(((t, c) for t, c in similar if c > 0), limit)})
-        return dict(sorted(found.items()))
+        self._memo[wanted, limit] = dict(sorted(found.items()))
+        return self._memo[wanted, limit]
 
     def bridge(self, first: str, second: str, limit: int = 5) -> Dict[str, List[dict]]:
         """Context shared by two terms inside the same space; spaces lacking either term are skipped."""
@@ -135,8 +160,8 @@ class SecondaryGraph:
             va, vb = space.vectors.get(a, {}), space.vectors.get(b, {})
             shared = [(t, min(va[t], vb[t])) for t in va.keys() & vb.keys()]
             found.setdefault(space.field, []).append({
-                **space.label(), "first": a, "second": b, "cosine": round(_cosine(va, vb), 6),
-                "direct_context": round(max(va.get(b, 0.0), vb.get(a, 0.0)), 6),
+                **space.label(), "first": a, "second": b, "cosine": _round6(_cosine(va, vb, space.norm(a) * space.norm(b))),
+                "direct_context": _round6(max(va.get(b, 0.0), vb.get(a, 0.0))),
                 "shared_context": _top(shared, limit)})
         return dict(sorted(found.items()))
 

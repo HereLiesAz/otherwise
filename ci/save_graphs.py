@@ -9,6 +9,7 @@ An unsharded crawler run (`acquisition-output`) also carries the collector's own
 failures). It is not part of a merged graph, so it is skipped and never copied; every other unexpected file is still refused.
 """
 import argparse
+import json
 import re
 import shutil
 import sys
@@ -20,6 +21,53 @@ SKIPPED = {"manifest.json"}
 PER_FIELD = {"nodes.tsv", "edges.tsv", "vectors.jsonl"}
 NAME = re.compile(r"[a-z0-9][a-z0-9._-]{0,62}")
 FIELD_DIR = re.compile(r"[a-z0-9_]+--[a-z0-9_]+")
+
+
+# What a merged graph may say. Anything else (a page body, a new field) is refused until it is added here on purpose.
+PROVENANCE_KEYS = {
+    "id", "sector", "field", "subfield", "source", "content_sha256", "nodes", "edges", "record_kind", "domain", "url",
+    "rights", "acquisition", "title", "license", "doi", "year", "category", "warc_id", "date", "pageid", "revid",
+    "journal", "fulltext_url", "used_fulltext", "task", "downloads", "likes", "pmcid", "duplicate_of_shard",
+}
+TITLE_LIMIT, VALUE_LIMIT, TERM_LIMIT, TERM_WORDS = 1000, 4000, 512, 3
+HEADERS = {"nodes.tsv": ["term", "document_frequency", "balanced_rate"],
+           "edges.tsv": ["left", "right", "document_frequency", "balanced_rate", "context_ppmi"]}
+
+
+def _term(value):
+    return isinstance(value, str) and len(value) <= TERM_LIMIT and len(value.split()) <= TERM_WORDS
+
+
+def check_contents(path):
+    """Raise ValueError if a graph file holds anything that could be source text."""
+    with path.open(encoding="utf-8") as lines:
+        for number, line in enumerate(lines, 1):
+            line = line.rstrip("\r\n")
+            if not line:
+                continue
+            try:
+                if path.name in HEADERS:
+                    cells, header = line.split("\t"), HEADERS[path.name]
+                    cells = [c[1:-1].replace('""', '"') if len(c) > 1 and c[0] == c[-1] == '"' else c for c in cells]
+                    terms = 1 if path.name == "nodes.tsv" else 2
+                    if number == 1:
+                        ok = cells == header
+                    else:
+                        ok = len(cells) == len(header) and all(map(_term, cells[:terms]))
+                        [float(c) for c in cells[terms:]]
+                else:
+                    row = json.loads(line)
+                    if path.name == "vectors.jsonl":
+                        ok = (set(row) == {"term", "context"} and _term(row["term"])
+                              and all(_term(k) and isinstance(v, (int, float)) for k, v in row["context"].items()))
+                    else:
+                        ok = set(row) <= PROVENANCE_KEYS and all(
+                            not isinstance(v, (dict, list)) and len(str(v)) <= (TITLE_LIMIT if k == "title" else VALUE_LIMIT)
+                            for k, v in row.items())
+            except (ValueError, TypeError, AttributeError):
+                ok = False
+            if not ok:
+                raise ValueError(f"{path.parent.name}/{path.name} line {number}: not graph data")
 
 
 def check(source):
@@ -40,6 +88,8 @@ def check(source):
             raise ValueError(f"Unexpected file in merged graph: {rel}")
         if path.stat().st_size > LIMIT:
             raise ValueError(f"{rel} is larger than {LIMIT} bytes")
+        if path.name != "graph-manifest.json":
+            check_contents(path)
         files.append(rel)
     if not any(f.name == "nodes.tsv" for f in files):
         raise ValueError("The merged graph has no field graphs")

@@ -19,7 +19,7 @@ Novelty and remoteness are evidence for a candidate analogy, not proof that it h
 | Claude skill | `dist/otherwise.skill` | [skill/SKILL.md](skill/SKILL.md) |
 | `.azp` package | `dist/otherwise-<version>.azp` | [docs/AZP.md](docs/AZP.md) |
 
-Registry status: as of 2026-12-06 `@hereliesaz/otherwise` and `otherwise-engine` are not on npm or PyPI; tag `v0.2.0` exists on GitHub. Until a release lands, install from a checkout (below). See [docs/PUBLISHING.md](docs/PUBLISHING.md).
+Registry status (2026-12-25): npm has 0.6.0; PyPI has nothing yet; JitPack and GitHub Packages have 0.7.4. For PyPI, install from a checkout (below). See [docs/PUBLISHING.md](docs/PUBLISHING.md).
 
 Every install brings its data with it, so the SWOW and idiom paths work out of the box. That makes an installed bundle non-commercial; see [Data and licenses](#data-and-licenses).
 

@@ -14,7 +14,7 @@ object ConceptRows {
         val rows = mutableListOf<String>()
         val ids = mutableSetOf<String>()
         val bridges = mutableSetOf<String>()
-        val references = mutableListOf<Pair<String, String>>()
+        val references = mutableListOf<Triple<Int, String, String>>()
         text.lines().forEachIndexed { index, line ->
             if (line.isBlank() || line.startsWith("#")) return@forEachIndexed
             val fields = line.split('\t')
@@ -24,10 +24,13 @@ object ConceptRows {
             require(fields[1] in roles) { "$where (${fields[0]}): role must be one of ${roles.sorted().joinToString(", ")}; got \"${fields[1]}\"" }
             require(ids.add(fields[0])) { "$where: duplicate id \"${fields[0]}\"" }
             if (fields[1] == NodeRole.MECHANISM_BRIDGE.name) bridges.add(fields[0])
-            fields[3].split('|').filter { it.isNotEmpty() }.forEach { references.add(fields[0] to it) }
+            fields[3].split('|').filter { it.isNotEmpty() }.forEach {
+                require(it != fields[0]) { "$where (${fields[0]}): bridge \"$it\" references itself" }
+                references.add(Triple(index + 1, fields[0], it))
+            }
             rows.add(line)
         }
-        for ((id, bridge) in references) require(bridge in bridges) { "$id: bridge \"$bridge\" has no MECHANISM_BRIDGE row" }
+        for ((line, id, bridge) in references) require(bridge in bridges) { "line $line ($id): bridge \"$bridge\" has no MECHANISM_BRIDGE row" }
         return rows
     }
 }
