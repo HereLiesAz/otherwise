@@ -10,18 +10,23 @@ import kotlin.math.sqrt
  * grouped by field, each space capped at the same `limit` whatever its size. It never alters a ranking and asserts no mechanism.
  * Every source keeps its own context space: vectors from different sources are compared only inside their own space.
  *
- * The research corpora carry their own terms and are not bundled with the engine; the caller supplies them.
+ * The JVM artifact bundles the research graphs (`BundledEvidence`); on other platforms the caller supplies them.
  */
 class EvidenceSpace(
     val collection: String,
     val field: String,
     val recordKind: String,
     nodesTsv: String,
-    private val vectorsJsonl: String
+    private val vectorsSource: () -> String
 ) {
+    /** Text inputs, as before: the vectors are parsed on first use. */
+    constructor(collection: String, field: String, recordKind: String, nodesTsv: String, vectorsJsonl: String) :
+        this(collection, field, recordKind, nodesTsv, { vectorsJsonl })
+
     /** term -> (document frequency, balanced rate). */
     internal val nodes: Map<String, Pair<Int, Double>> = parseNodes(nodesTsv)
-    internal val vectors: Map<String, Map<String, Double>> by lazy { parseVectors(vectorsJsonl) }
+    /** Read and parsed only when a term of this space is looked up, so a large bundle costs memory only where it is used. */
+    internal val vectors: Map<String, Map<String, Double>> by lazy { parseVectors(vectorsSource()) }
 
     private companion object {
         fun parseNodes(text: String): Map<String, Pair<Int, Double>> {

@@ -15,6 +15,40 @@ sourceSets.main {
 // NOTICE.md travels with the jar, as it does in every other distribution.
 tasks.processResources { from("../../NOTICE.md") }
 
+// Research evidence (term graphs and sparse vectors, no text) from every current run in research/corpora/derived.
+// Runs named in derived-superseded.txt are left out, as in the npm and PyPI data packages. evidence/index.tsv lists each
+// space (collection, field, record kind) because a classpath cannot be listed.
+val corpora = file("../../research/corpora")
+val evidenceDir = layout.buildDirectory.dir("generated/evidence")
+val bundleEvidence = tasks.register("bundleEvidence") {
+    val derived = File(corpora, "derived")
+    val superseded = File(corpora, "derived-superseded.txt")
+    inputs.dir(derived)
+    inputs.file(superseded)
+    outputs.dir(evidenceDir)
+    doLast {
+        val out = evidenceDir.get().asFile.resolve("evidence")
+        out.deleteRecursively()
+        out.mkdirs()
+        val retired = superseded.readLines().map { it.trim() }.filter { it.isNotEmpty() && !it.startsWith("#") }.toSet()
+        val index = StringBuilder()
+        derived.listFiles { f -> f.isDirectory && f.name !in retired }!!.sortedBy { it.name }.forEach { run ->
+            val kind = Regex("\"record_kind\"\\s*:\\s*\"([^\"]*)\"")
+                .find(File(run, "graph-manifest.json").takeIf { it.isFile }?.readText().orEmpty())?.groupValues?.get(1) ?: "unknown"
+            run.listFiles { f -> f.isDirectory && File(f, "nodes.tsv").isFile && File(f, "vectors.jsonl").isFile }!!
+                .sortedBy { it.name }.forEach { field ->
+                    val target = File(out, "${run.name}/${field.name}").apply { mkdirs() }
+                    File(field, "nodes.tsv").copyTo(File(target, "nodes.tsv"))
+                    File(field, "vectors.jsonl").copyTo(File(target, "vectors.jsonl"))
+                    index.append("${run.name}\t${field.name}\t$kind\n")
+                }
+        }
+        File(out, "index.tsv").writeText(index.toString())
+    }
+}
+sourceSets.main { resources.srcDir(evidenceDir) }
+tasks.processResources { dependsOn(bundleEvidence) }
+
 publishing {
     publications { create<MavenPublication>("maven") { from(components["java"]) } }
     repositories {

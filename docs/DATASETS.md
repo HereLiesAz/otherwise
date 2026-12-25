@@ -49,7 +49,7 @@ What such an app still gets, all with no bundled file:
 - ranking by structure: typed mechanisms (`linkMechanism`), observed use (`addEdge`), domains and communities, `BisociativeGraph.rankCandidates` and `findStructuralGaps`;
 - semantic distance from the caller's own embeddings (`ConceptNode.embedding`, one encoder and dimension); without them distance is unknown and adds nothing, never zero;
 - all four prompt modes, pair records, the untrusted-text option and `PromptContext` fed with whatever definition, lexicon, norm and idiom texts the caller owns;
-- `MechanismSuggester` with the caller's own word lists, and `SecondaryGraph` over research evidence the caller loads.
+- `MechanismSuggester` with the caller's own word lists, and `SecondaryGraph`; on the JVM, `BundledEvidence.load()` returns it over the research evidence bundled in the data artifact (elsewhere the caller loads the spaces).
 
 What it does not get: SWOW word vectors (`ConceptNode.wordVector`, `WordVectors`), SWOW remoteness (`setAssociativeCost`, `remotenessWeight` has nothing to scale and adds 0, exactly as if the weight were 0), and the bundled library, definitions, lexicon, norms and idioms. Excluding the artifact drops all of them together. The other files carry their own terms (see the table): the project's own files are MIT, the lexicon and norms need attribution (norms stay CC BY-SA), IdiomKB states no license and VerbNet is unconfirmed. An app that wants some of them ships them itself with the notices intact.
 
