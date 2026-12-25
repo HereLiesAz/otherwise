@@ -1,10 +1,10 @@
 # otherwise (Kotlin Multiplatform)
 
-Coordinates: `com.hereliesaz:otherwise:0.6.0` (with `com.hereliesaz:otherwise-data`, which it depends on). Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free apart from the bundled data (below); Kotlin 2.5.0, Gradle 9.8.1, JDK 17 or 21.
+Coordinates: `com.hereliesaz:otherwise:0.7.4` (with `com.hereliesaz:otherwise-data`, which it depends on). Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free apart from the bundled data (below); Kotlin 2.5.0, Gradle 9.8.1, JDK 17 or 21.
 
 Not published to Maven Central, and not yet released to JitPack or GitHub Packages (see [docs/PUBLISHING.md](../docs/PUBLISHING.md)). Routes:
 
-- **JitPack** (builds the tag from source): `implementation("com.github.HereLiesAz:otherwise:0.6.0")` with `maven("https://jitpack.io")`.
+- **JitPack** (builds the tag from source): `implementation("com.github.HereLiesAz:otherwise:0.7.4")` with `maven("https://jitpack.io")`.
 - **GitHub Packages**, published by the central `maven-package-publish` workflow: repository `https://maven.pkg.github.com/HereLiesAz/otherwise`; resolving needs a GitHub token with `read:packages`.
 - **Composite build:** `includeBuild("path/to/otherwise/kotlin")`, or `gradle -p kotlin publishToMavenLocal`.
 

@@ -112,3 +112,7 @@ Aive builds a `BisociativeGraph` from its own memory (Category tags are the hubs
 ## Superseded runs out of evidence (2026-12-21)
 - [x] Data packages omit runs in `derived-superseded.txt`; Python and JS `SecondaryGraph` skip them beside `derived/` (override with an empty list); regression tests in `python/tests/test_secondary.py`, `test_data_packages.py`, `js/test/secondary.test.mjs`
 - [ ] Az: new release with the 2026-12-21 snapshot assets, then re-run the Python publish (data package first) now that trusted publishers are registered
+
+## Release v0.7.4 (Az, 2026-12-25)
+- [x] Versions aligned at 0.7.4 (`version.properties`, Kotlin, JS, Python, azp, `build_data_packages.py`); the 2026-12-21 snapshot pin points at release `v0.7.4`
+- [ ] Az: republish the snapshot release as `v0.7.4` (publishes npm, PyPI, Kotlin; Python data package before the engine)
