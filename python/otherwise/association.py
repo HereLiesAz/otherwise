@@ -5,7 +5,7 @@ import math
 from dataclasses import dataclass
 from typing import Dict, List, Optional, Tuple
 
-from ._fmt import is_blank, js_number, kotlin_lines
+from ._fmt import is_blank, js_number, kotlin_lines, u16
 
 
 @dataclass(frozen=True)
@@ -84,7 +84,7 @@ class AssociationGraph:
     def near(self, word: str, count: int = 15) -> List[Tuple[str, float]]:
         """Strongest associates of ``word``, strongest first (ties by word)."""
         items = self._undirected.get(word.lower(), {}).items()
-        return sorted(items, key=lambda kv: (-kv[1], kv[0]))[: max(count, 0)]
+        return sorted(items, key=lambda kv: (-kv[1], u16(kv[0])))[: max(count, 0)]
 
     def costs_from(self, source: str) -> Dict[str, float]:
         """Cheapest cost from ``source`` to every reachable word (one Dijkstra run)."""
@@ -166,7 +166,8 @@ class AssociationGraph:
                 w = float(f[2])
             except ValueError:
                 continue
-            if not math.isfinite(w) or w <= 0.0:
+            # Strengths are probabilities: w > 1 makes -ln(w) negative and Dijkstra loops forever.
+            if not math.isfinite(w) or w <= 0.0 or w > 1.0:
                 continue
             add(f[0], f[1], w)
             add(f[1], f[0], w)
@@ -177,10 +178,12 @@ class AssociationGraph:
 
 
 def association_costs(graph: AssociationGraph, words: str, rows: List[str]) -> List[str]:
-    """Cheapest association cost for every (tension, vehicle) pair whose concepts both have a cue word.
+    """Cheapest association cost for every (tension, vehicle) pair whose concepts are both in the graph.
+
+    A concept with no entry in ``words`` is looked up by its id.
 
     ``rows`` are concept rows (``id<TAB>ROLE<TAB>domain<TAB>bridges``); ``words`` is ``id<TAB>word`` text.
-    Returns ``anchor<TAB>remote<TAB>cost`` lines; pairs with an unknown word or no path are omitted.
+    Returns ``anchor<TAB>remote<TAB>cost`` lines; pairs with a word not in the graph, or no path, are omitted.
     """
     cue: Dict[str, str] = {}
     for line in kotlin_lines(words):
@@ -193,13 +196,13 @@ def association_costs(graph: AssociationGraph, words: str, rows: List[str]) -> L
     vehicles = [p[0] for p in parsed if p[1] == "DOMAIN_VEHICLE"]
     out: List[str] = []
     for anchor in (p[0] for p in parsed if p[1] == "PROBLEM_TENSION"):
-        source = cue.get(anchor)
-        if source is None or source not in graph:
+        source = cue.get(anchor, anchor.lower())
+        if source not in graph:
             continue
         costs = graph.costs_from(source)
         for vehicle in vehicles:
-            word = cue.get(vehicle)
-            if word is None or word not in costs:
+            word = cue.get(vehicle, vehicle.lower())
+            if word not in costs:
                 continue
             out.append(f"{anchor}\t{vehicle}\t{js_number(costs[word])}")
     return out

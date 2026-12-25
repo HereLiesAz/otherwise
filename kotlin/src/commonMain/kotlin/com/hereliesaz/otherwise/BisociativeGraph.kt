@@ -151,6 +151,7 @@ class BisociativeGraph {
         remotenessWeight: Double = 0.0
     ): List<StructuralGap> {
         require(topK >= 0 && maxCooccurrence >= 0 && !maxCooccurrence.isNaN())
+        require(remotenessWeight.isFinite() && remotenessWeight >= 0.0) { "remotenessWeight must be finite and not negative" }
         if (sourceId !in nodes) return emptyList()
         return gapsFrom(sourceId, targetRole, topK, maxCooccurrence, requireBridge, requireCrossDomain, remotenessWeight, detectCommunities())
     }
@@ -199,7 +200,8 @@ class BisociativeGraph {
             if (scale == null || cost == null) gap
             else {
                 var remote = scale(cost)
-                if (distScale != null && swow) remote = maxOf(0.0, remote - distScale(gap.semanticDistance!!))
+                // With fewer than two word-vector candidates the excess cannot be measured, so nothing adds.
+                if (swow) remote = if (distScale == null) 0.0 else maxOf(0.0, remote - distScale(gap.semanticDistance!!))
                 gap.copy(noveltyScore = gap.noveltyScore + remotenessWeight * remote)
             }
         }.sortedWith(compareByDescending<StructuralGap> { it.noveltyScore }.thenBy { it.nodeB.id }).take(topK)
@@ -209,8 +211,9 @@ class BisociativeGraph {
     private fun percentileScale(costs: List<Double>): ((Double) -> Double)? {
         if (costs.size < 2) return null
         val sorted = costs.sorted()
+        // Ten or fewer costs have no 90th percentile: span the whole range rather than collapse onto the median.
         val low = sorted[((sorted.size - 1) * 0.1).toInt()]
-        val high = sorted[((sorted.size - 1) * 0.9).toInt()]
+        val high = if (sorted.size <= 10) sorted.last() else sorted[((sorted.size - 1) * 0.9).toInt()]
         return { cost -> if (high <= low) 0.0 else ((cost - low) / (high - low)).coerceIn(0.0, 1.0) }
     }
 

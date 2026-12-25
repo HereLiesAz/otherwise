@@ -2,7 +2,7 @@
 
 Coordinates: `com.hereliesaz:otherwise:0.7.4` (with `com.hereliesaz:otherwise-data`, which it depends on). Targets: `jvm`, `js` (browser and Node, ES modules) and `wasmJs`. Common code has no Android or JVM-specific APIs, so it also runs on Android and desktop JVM; native targets can be added by consumers. Dependency-free apart from the bundled data (below); Kotlin 2.5.0, Gradle 9.8.1, JDK 17 or 21.
 
-Not published to Maven Central, and not yet released to JitPack or GitHub Packages (see [docs/PUBLISHING.md](../docs/PUBLISHING.md)). Routes:
+Not published to Maven Central. Released on JitPack (tags from v0.6.0); 0.7.4 is on JitPack and GitHub Packages. See [docs/PUBLISHING.md](../docs/PUBLISHING.md). Routes:
 
 - **JitPack** (builds the tag from source): `implementation("com.github.HereLiesAz:otherwise:0.7.4")` with `maven("https://jitpack.io")`.
 - **GitHub Packages**, published by the central `maven-package-publish` workflow: repository `https://maven.pkg.github.com/HereLiesAz/otherwise`; resolving needs a GitHub token with `read:packages`.
@@ -10,7 +10,7 @@ Not published to Maven Central, and not yet released to JitPack or GitHub Packag
 
 On the JVM the data comes with the dependency (see Bundled data). The engine itself takes data as text you pass in, so JS and Wasm consumers read the TSVs from the npm data package or `data/` in a checkout.
 
-`rankAssociationRows(rows, observations, embeddings, remoteness, remotenessWeight)` ranks every tension-to-vehicle pair of a concept catalog from its text rows and the observed uses, least-used first; Infinite Prompts calls it.
+`rankAssociationRows(rows, observations, embeddings, remoteness, remotenessWeight, wordVectors)` ranks every tension-to-vehicle pair of a concept catalog from its text rows and the observed uses, highest novelty first (use lowers novelty); Infinite Prompts calls it. `wordVectors` defaults to none; the CLIs pass the bundled ones.
 
 ~~~kotlin
 import com.hereliesaz.otherwise.*

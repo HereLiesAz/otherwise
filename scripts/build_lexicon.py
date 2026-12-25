@@ -1,6 +1,6 @@
 """Build data/core/lexicon.tsv from Open English WordNet 2024 and English VerbNet 3.4 (build-time only; the skill never needs this at runtime).
 
-Setup: pip install "wn>=0.9"; python3 -c "import wn; wn.download('oewn:2024')"; git clone --depth 1 https://github.com/cu-clear/verbnet.git
+Setup: pip install "wn>=0.9"; python3 -c "import wn; wn.download('oewn:2024')"; git clone https://github.com/cu-clear/verbnet.git && git -C verbnet checkout ae8e9cfdc2c0d3414b748763612f1a0a34194cc1
 Run:   python3 -I scripts/build_lexicon.py /path/to/verbnet/verbnet3.4 > data/core/lexicon.tsv
 Synsets and VerbNet classes below are hand-chosen by definition check; the data is derived from them mechanically.
 """

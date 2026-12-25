@@ -4,7 +4,7 @@ The otherwise engine for JavaScript. The ranking and prompt builders are the Kot
 
 Tutorial and reference: [docs/USAGE.md](../docs/USAGE.md). How the ranking works: [docs/HOW-IT-WORKS.md](../docs/HOW-IT-WORKS.md).
 
-Node 18 or newer. One install brings everything, SWOW and the idioms included:
+Node 18.19 or newer. One install brings everything, SWOW and the idioms included:
 
 ~~~sh
 npm install @hereliesaz/otherwise
@@ -43,7 +43,7 @@ npx otherwise swow path bundled surge_then_lull mast_seeding
 npx otherwise secondary research/corpora/derived wave echo --bridge
 ~~~
 
-`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Research evidence is returned by default: after the ranked rows, a `#evidence` line and one JSON object per ranked pair, from the graphs bundled in the data package; the ranked rows are unchanged. `--no-secondary` leaves it out, `--secondary DIR` reads another directory, `--secondary-json FILE` also writes it to a file, `--secondary-limit N` sets items per field. Run `npx otherwise` for the command list.
+`rank` flags: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--history FILE`, `--swow [DIR]`, `--remote-weight W`; prompt flags: `--norms FILE`, `--idiom-min X`. Research evidence is returned by default: after the ranked rows, a `#evidence` line and one JSON object per ranked pair, from the graphs bundled in the data package; the ranked rows are unchanged. `--no-secondary` leaves it out, `--secondary DIR` reads another directory, `--secondary-json FILE` also writes it to a file, `--secondary-limit N` sets items per field, `--secondary-pairs N` how many pairs, best first, get evidence (default 20, `0` = all). Supplied `embeddings` replace the bundled vectors unless `--keep-bundled-vectors`. Run `npx otherwise` for the command list.
 
 ## Secondary research evidence
 

@@ -16,6 +16,8 @@
 //     --secondary DIR      read evidence from this directory instead of the bundled graphs
 //     --secondary-json FILE  also write the evidence to this file
 //     --secondary-limit N  evidence items per field (default 5)
+//     --secondary-pairs N  pairs, best first, that get evidence (default 20; 0 = all)
+//     --keep-bundled-vectors  use the bundled MiniLM vectors beside supplied embeddings (same encoder only)
 //   --prompt MODE ANCHOR REMOTE "bridge1|bridge2" [DEVICE] [--norms FILE] [--idiom-min X]  ->  synthesis prompt plus reference blocks
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { rankAssociations, synthesisPromptWithContext, parseConceptRows, AssociationIndex, WordVectorIndex } from '../engine/index.mjs';
@@ -54,6 +56,11 @@ if (promptAt > 0) {
   } catch (e) {
     fail(`stdin is not valid JSON (${e.message})`);
   }
+  const isObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+  if (!isObject(parsed)) fail('stdin must be a JSON object');
+  const strings = (v) => Array.isArray(v) && v.every((x) => typeof x === 'string');
+  for (const key of ['rows', 'observations', 'embeddings']) if (parsed[key] !== undefined && !strings(parsed[key])) fail(`"${key}" must be an array of strings`);
+  if (parsed.words !== undefined && !(isObject(parsed.words) && strings(Object.values(parsed.words)))) fail('"words" must be an object of id to word');
   const { embeddings: supplied = [] } = parsed;
   let rows = parsed.rows ?? [];
   const observations = [...(parsed.observations ?? [])];
@@ -63,11 +70,13 @@ if (promptAt > 0) {
     rows = [...rows, ...lines(dataText('core/library.tsv')).filter((l) => !have.has(l.split('\t')[0]))];
   }
   const a = flag('--anchors');
+  const dropped = new Set();
   if (a > 0) {
     const keep = new Set((argv[a + 1] ?? '').split(',').filter(Boolean));
     if (!keep.size) fail('--anchors needs a comma-separated list of PROBLEM_TENSION ids');
     const tensions = new Set(rows.filter((r) => r.split('\t')[1] === 'PROBLEM_TENSION').map((r) => r.split('\t')[0]));
     for (const id of keep) if (!tensions.has(id)) fail(`--anchors: "${id}" is not a PROBLEM_TENSION row`);
+    for (const id of tensions) if (!keep.has(id)) dropped.add(id);
     rows = rows.filter((r) => { const f = r.split('\t'); return f[1] !== 'PROBLEM_TENSION' || keep.has(f[0]); });
   }
 
@@ -82,24 +91,29 @@ if (promptAt > 0) {
   if (added.length) console.error(`otherwise rank: added ${added.length} missing MECHANISM_BRIDGE row(s): ${added.join(', ')}`);
   rows = [...rows, ...added.map((b) => `${b}\tMECHANISM_BRIDGE\t\t`)];
   try {
-    parseConceptRows(rows.join('\n'));
+    rows = [...parseConceptRows(rows.join('\n'))]; // also drops blank and "#" rows
   } catch (e) {
     fail(e.message);
   }
 
   const known = new Set(rows.map((r) => r.split('\t')[0]));
   const suppliedIds = new Set();
-  supplied.forEach((row, n) => {
+  const own = supplied.filter((row) => !dropped.has(row.split('\t')[0]));
+  own.forEach((row, n) => {
     const f = row.split('\t');
     if (f.length !== 2 || !known.has(f[0]) || suppliedIds.has(f[0])) fail(`embedding ${n}: need "id<TAB>v1,v2,..." with a known, unique id`);
     suppliedIds.add(f[0]);
   });
-  const embeddings = [...supplied];
-  if (flag('--no-vectors') < 0) {  // on by default; --vectors is accepted and does nothing
+  const embeddings = [...own];
+  // Cosine is only meaningful inside one encoder, so supplied vectors are used alone unless the caller says they come
+  // from the bundled encoder.
+  if (own.length && flag('--no-vectors') < 0 && flag('--keep-bundled-vectors') < 0) {
+    console.error('otherwise rank: using the supplied embeddings only; --keep-bundled-vectors adds the bundled ones if both come from the same encoder');
+  } else if (flag('--no-vectors') < 0) {  // on by default; --vectors is accepted and does nothing
     let bundled = lines(dataText('vectors/vectors.tsv')).filter((l) => known.has(l.split('\t')[0]) && !suppliedIds.has(l.split('\t')[0]));
     // Supplied vectors of another dimension cannot be compared with the bundled ones; use the supplied set alone.
     const dim = (row) => row.split('\t')[1].split(',').length;
-    if (bundled.length && supplied.some((e) => dim(e) !== dim(bundled[0]))) {
+    if (bundled.length && own.some((e) => dim(e) !== dim(bundled[0]))) {
       console.error('otherwise rank: supplied embeddings differ in dimension from the bundled vectors; not appending bundled vectors');
       bundled = [];
     }
@@ -111,7 +125,8 @@ if (promptAt > 0) {
   if (flag('--history') > 0) {
     const file = value('--history');
     if (!file) fail('--history needs a file path');
-    const history = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : [];
+    let history;
+    try { history = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : []; } catch (e) { fail(`${file}: ${e.message}`); }
     if (!Array.isArray(history)) fail(`${file}: expected a JSON array`);
     for (const h of history) if (h?.anchor && h?.remote) observations.push(`${h.anchor}\t${h.remote}`);
   }
@@ -125,10 +140,13 @@ if (promptAt > 0) {
   if (swowAt > 0 || weight > 0) {
     const next = argv[swowAt + 1];
     const dir = swowAt > 0 && next && !next.startsWith('--') ? next : null;
-    const edges = dir ? `${dir}/edges.tsv` : dataPath('swow/edges.tsv');
-    index = new AssociationIndex(readFileSync(edges, 'utf8'));
     for (const [id, w] of Object.entries(parsed.words ?? {})) wordOf.set(id, w);
-    costs = index.costs([...wordOf].map(([id, w]) => `${id}\t${w}`).join('\n'), rows);
+    let edges = dir ? `${dir}/edges.tsv` : null;
+    try { edges ??= dataPath('swow/edges.tsv'); } catch { console.error('otherwise rank: no swow/edges.tsv in this data directory; remoteness is unknown'); }
+    if (edges) {
+      try { index = new AssociationIndex(readFileSync(edges, 'utf8')); } catch (e) { fail(e.message); }
+      costs = index.costs([...wordOf].map(([id, w]) => `${id}\t${w}`).join('\n'), rows);
+    }
   }
   for (const [id, w] of Object.entries(parsed.words ?? {})) wordOf.set(id, w);
   let wordVectors = [];
@@ -141,7 +159,7 @@ if (promptAt > 0) {
     const f = line.split('\t');
     const base = f.slice(0, 6);
     if (!(swowAt > 0)) return base.join('\t');
-    const found = index.path((wordOf.get(f[0]) ?? f[0]).toLowerCase(), (wordOf.get(f[1]) ?? f[1]).toLowerCase());
+    const found = index?.path((wordOf.get(f[0]) ?? f[0]).toLowerCase(), (wordOf.get(f[1]) ?? f[1]).toLowerCase());
     const [hops, cost] = found ? found.split('\t') : ['', ''];
     return [...base, hops, cost ? Number(cost).toFixed(3) : ''].join('\t');
   });
@@ -151,11 +169,14 @@ if (promptAt > 0) {
     if (flag('--secondary') > 0 && (!dir || dir.startsWith('--'))) fail('--secondary needs a directory of materialized graphs');
     const limit = value('--secondary-limit') === undefined ? 5 : Number(value('--secondary-limit'));
     if (!Number.isInteger(limit) || limit < 0) fail('--secondary-limit needs a nonnegative integer');
+    const pairs = value('--secondary-pairs') === undefined ? 20 : Number(value('--secondary-pairs'));
+    if (!Number.isInteger(pairs) || pairs < 0) fail('--secondary-pairs needs a nonnegative integer');
     if (!dir) console.error('otherwise rank: no research evidence found (install @hereliesaz/otherwise-data or pass --secondary DIR); ranking without it');
     else {
       let graph;
       try { graph = new SecondaryGraph(dir); } catch (e) { fail(e.message); }
-      evidence = out.map((line) => {
+      if (pairs && out.length > pairs) console.error(`otherwise rank: research evidence for the top ${pairs} of ${out.length} pairs; --secondary-pairs 0 for all`);
+      evidence = (pairs ? out.slice(0, pairs) : out).map((line) => {
         const [anchor, remote] = line.split('\t');
         const pair = { anchor, remote, bridge: {} };
         for (const a of termsFor(anchor, wordOf)) for (const b of termsFor(remote, wordOf)) {

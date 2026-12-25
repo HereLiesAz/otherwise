@@ -1,4 +1,4 @@
-// Locates the otherwise data files. Order: $OTHERWISE_DATA, installed data packages, the repository's data/ folder.
+// Locates the otherwise data files. $OTHERWISE_DATA, when set, is used alone; otherwise installed data packages, then the repository's data/ folder.
 // Layout under a data root: core/, norms/, idioms/, vectors/, swow/. One package carries all of it:
 //   @hereliesaz/otherwise-data  (mixed licenses; swow/ is CC BY-NC-ND 3.0, see its NOTICE.md and LICENSE-* files)
 import { existsSync, readFileSync, statSync } from 'node:fs';
@@ -8,8 +8,9 @@ import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 
 function roots() {
+  // An explicit root is exclusive: a silent fallback would reload data (SWOW, say) the caller had removed.
+  if (process.env.OTHERWISE_DATA) return [process.env.OTHERWISE_DATA];
   const found = [];
-  if (process.env.OTHERWISE_DATA) found.push(process.env.OTHERWISE_DATA);
   for (const name of ['@hereliesaz/otherwise-data']) {
     try { found.push(dirname(fileURLToPath(import.meta.resolve(`${name}/package.json`)))); } catch { /* not installed */ }
   }

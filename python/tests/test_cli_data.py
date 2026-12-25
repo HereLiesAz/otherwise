@@ -39,7 +39,7 @@ class VectorsTest(unittest.TestCase):
         code, out, err = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-word-vectors"],
                              json.dumps({"embeddings": ["surge_then_lull\t1,0"]}))
         self.assertEqual(0, code, err)
-        self.assertIn("not appending bundled vectors", err)
+        self.assertIn("using the supplied embeddings only", err)
 
     def test_bundled_vectors_are_on_by_default(self):
         code, out, err = run(["rank", "--library", "--anchors", "surge_then_lull", "--no-secondary"], "{}")

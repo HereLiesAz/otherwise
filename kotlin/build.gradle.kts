@@ -7,7 +7,18 @@ plugins {
 }
 
 group = "com.hereliesaz"
-version = "0.7.4"
+// The publish job may pass -PpublicationVersion; anything that is not a version number (a branch name) is ignored.
+version = (findProperty("publicationVersion") as String?)?.takeIf { it.matches(Regex("""\d+\.\d+\.\d+([-+].*)?""")) } ?: "0.7.4"
+
+// A release tag that disagrees with the version must not publish. The central run exposes the tag as TARGET_REF_NAME.
+tasks.withType<PublishToMavenRepository>().configureEach {
+    doFirst {
+        val tag = System.getenv("TARGET_REF_NAME")
+        check(System.getenv("TARGET_REF_TYPE") != "tag" || tag?.removePrefix("v") == project.version.toString()) {
+            "tag $tag does not match version ${project.version}"
+        }
+    }
+}
 
 kotlin {
     jvm()

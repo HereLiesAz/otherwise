@@ -50,7 +50,7 @@ assert.equal(rank({ rows: [], embeddings: ['ghost\t1,0'] }, ['--library']).statu
 // Supplied vectors of another dimension than the bundled ones: the bundled append is skipped, not an error.
 const mixed = rank({ rows: [], embeddings: ['surge_then_lull\t1,0'] }, ['--library', '--anchors', 'surge_then_lull', '--no-word-vectors']);
 assert.equal(mixed.status, 0, mixed.stderr);
-assert.match(mixed.stderr, /not appending bundled vectors/);
+assert.match(mixed.stderr, /using the supplied embeddings only/);
 assert.ok(mixed.stdout.trim());
 
 // Association columns, and a positive remote weight raises novelty only where a cost exists.

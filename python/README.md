@@ -10,8 +10,7 @@ analogy, never proof that it is valid. The package makes no network requests.
 ## Install
 
 ~~~sh
-pip install otherwise-engine   # once released; installs otherwise-engine-data with it
-pip install ./python          # from a checkout, repository root; the data comes from the checkout's data/
+pip install -e ./python        # from a checkout, repository root; editable, so the data comes from the checkout's data/
 python3 -m otherwise --help   # or: otherwise-engine --help
 ~~~
 
@@ -19,9 +18,11 @@ Tutorial and reference: [docs/USAGE.md](../docs/USAGE.md). How the ranking works
 
 or run in place with `PYTHONPATH=python`.
 
+Neither package is on PyPI yet, and `otherwise-engine` depends on `otherwise-engine-data`. Build that wheel first with `python3 scripts/build_data_packages.py` (output under `dist/python/`) and install it, or add `--no-deps` to the editable install.
+
 ## Data
 
-`pip install otherwise-engine` installs the data with it, SWOW and the idioms included. `otherwise-engine-data` (library, lexicon, norms, idioms, vectors and the SWOW association graph) is a hard dependency; its files keep their own licences. **SWOW is CC BY-NC-ND 3.0, non-commercial**, so the package as a whole is non-commercial.
+An installed `otherwise-engine` brings the data with it, SWOW and the idioms included. `otherwise-engine-data` (library, lexicon, norms, idioms, vectors and the SWOW association graph) is a hard dependency; its files keep their own licences. **SWOW is CC BY-NC-ND 3.0, non-commercial**, so the package as a whole is non-commercial.
 
 The loader searches the folder given to `DataDir(path)`, else the env var `OTHERWISE_DATA` (either is used alone), then the
 installed data packages, then the repository's `data/`. A missing file raises `DataFileNotFoundError` naming the file.
@@ -70,7 +71,7 @@ python3 -m otherwise prompt CREATIVE_WRITING surge_then_lull mast_seeding "buffe
 ~~~
 
 `rank` options: `--library`, `--anchors a,b`, `--no-vectors` (bundled MiniLM vectors are on by default), `--no-word-vectors` (SWOW-derived word vectors are on by default and decide the cosine term for pairs whose concepts both have a cue word; MiniLM is the fallback), `--swow [DIR]` (adds hops and cost columns), `--remote-weight W`,
-`--history FILE`. Global `--data DIR` selects the data directory. Errors print `otherwise: ...` to stderr and exit 1.
+`--history FILE`, `--keep-bundled-vectors` (supplied `embeddings` otherwise replace the bundled ones), `--secondary DIR`, `--no-secondary`, `--secondary-limit N`, `--secondary-pairs N` (research evidence for the top `N` pairs; default 20, `0` = all). Global `--data DIR` selects the data directory. Errors print `otherwise: ...` to stderr and exit 1.
 
 ## Tests
 

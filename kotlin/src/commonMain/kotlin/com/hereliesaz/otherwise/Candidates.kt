@@ -53,5 +53,8 @@ fun BisociativeGraph.rankCandidates(options: CandidateOptions = CandidateOptions
             if (kept == null || ordered.compare(gap, kept) < 0) best[key] = gap
         }
     }
-    return best.values.sortedWith(ordered).take(options.topK)
+    val unordered = options.anchors == null && options.anchorRole == null
+    // Each direction can score differently (remoteness is scaled per source); the better one wins, listed smaller id first.
+    return best.values.map { if (unordered && it.nodeA.id > it.nodeB.id) it.copy(nodeA = it.nodeB, nodeB = it.nodeA) else it }
+        .sortedWith(ordered).take(options.topK)
 }

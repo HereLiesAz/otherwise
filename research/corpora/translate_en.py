@@ -4,10 +4,12 @@ Language is detected from the text itself (a missing or foreign `lang` attribute
 then translated with the open Argos Translate models, run directly through CTranslate2 so no
 torch or stanza install is needed. Translated text feeds term counting only and is never stored.
 
-Dependencies are installed lazily, pinned, into a throwaway directory, so importing this module
-and running the tests need nothing beyond the standard library. Models come from the Argos
-package index over HTTPS, one per detected language, at most MAX_LANGUAGES per run; each
-downloaded model's SHA-256 is recorded for the run manifest.
+Dependencies are installed lazily, hash-checked against translate-requirements.txt, into a throwaway
+directory, so importing this module and running the tests need nothing beyond the standard library.
+Models come from the Argos package index (read at a fixed commit) over HTTPS, one per detected
+language, at most MAX_LANGUAGES per run; redirects off the model host are refused and archive members
+cannot leave the extraction directory. The index publishes no model hashes, so the archives themselves
+are not hash-pinned; each downloaded model's SHA-256 is recorded for the run manifest.
 """
 import hashlib
 import json
@@ -19,10 +21,11 @@ import tempfile
 import zipfile
 from pathlib import Path
 from urllib.parse import urlsplit
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 
-PINS = ("ctranslate2==4.9.2", "sentencepiece==0.2.3", "langdetect==1.0.9", "numpy==2.5.5", "sacremoses==0.1.1", "subword-nmt==0.3.8")
-INDEX = "https://raw.githubusercontent.com/argosopentech/argospm-index/main/index.json"
+REQUIREMENTS = Path(__file__).resolve().parent / "translate-requirements.txt"
+PINS = tuple(line.split()[0] for line in REQUIREMENTS.read_text(encoding="utf-8").splitlines() if "==" in line and not line.startswith("#"))
+INDEX = "https://raw.githubusercontent.com/argosopentech/argospm-index/ff90de60728f7c1338ff6b75974e4c89b2442d22/index.json"
 MODEL_HOST = "argos-net.com"
 MAX_MODEL_BYTES = 600_000_000
 MAX_LANGUAGES = 4
@@ -59,16 +62,45 @@ def chunks(text, size=CHUNK):
 
 def install_dependencies(target):
     subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "--no-input", "--disable-pip-version-check",
-                    "--target", str(target), *PINS], check=True)
+                    "--require-hashes", "--target", str(target), "-r", str(REQUIREMENTS)], check=True)
     sys.path.insert(0, str(target))
 
 
-def download(url, destination):
+def check_model_url(url):
     u = urlsplit(url)
     if u.scheme != "https" or u.hostname != MODEL_HOST:
         raise ValueError(f"model host not allowed: {url}")
+
+
+class SameHostRedirects(HTTPRedirectHandler):
+    """urllib follows redirects anywhere; a model may only be redirected within the model host."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        check_model_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def extract_model(archive, root):
+    """Unpack the model files of an Argos archive into `root`, refusing any member that would land outside it."""
+    root = Path(root).resolve()
+    with zipfile.ZipFile(archive) as z:
+        for name in z.namelist():
+            parts = Path(name).parts
+            if name.endswith("/") or len(parts) < 2 or not (parts[1] == "model" or parts[-1] in {"bpe.model", "sentencepiece.model"}):
+                continue
+            target = root.joinpath(*parts[1:]).resolve()
+            if ".." in parts or Path(name).is_absolute() or root not in target.parents:
+                raise ValueError(f"archive member escapes the model directory: {name}")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            with z.open(name) as src, target.open("wb") as dst:
+                shutil.copyfileobj(src, dst)
+
+
+def download(url, destination):
+    check_model_url(url)
     digest, size = hashlib.sha256(), 0
-    with urlopen(Request(url, headers={"User-Agent": AGENT}), timeout=120) as r, destination.open("wb") as out:
+    opener = build_opener(SameHostRedirects)
+    with opener.open(Request(url, headers={"User-Agent": AGENT}), timeout=120) as r, destination.open("wb") as out:
         while block := r.read(1 << 20):
             size += len(block)
             if size > MAX_MODEL_BYTES:
@@ -147,14 +179,7 @@ class Translator:
         digest = download(package["links"][0], archive)
         self.used.append({"from": code, "package_version": str(package["package_version"]), "sha256": digest})
         root = self.workdir / f"model-{code}"
-        with zipfile.ZipFile(archive) as z:
-            for name in z.namelist():
-                parts = Path(name).parts
-                if len(parts) >= 2 and (parts[1:] and (parts[1] == "model" or parts[-1] in {"bpe.model", "sentencepiece.model"})) and not name.endswith("/"):
-                    target = root / Path(*parts[1:])
-                    target.parent.mkdir(parents=True, exist_ok=True)
-                    with z.open(name) as src, target.open("wb") as dst:
-                        shutil.copyfileobj(src, dst)
+        extract_model(archive, root)
         archive.unlink()
         import ctranslate2
         engine = ctranslate2.Translator(str(root / "model"), device="cpu", inter_threads=1)

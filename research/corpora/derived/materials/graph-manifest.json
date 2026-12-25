@@ -16,5 +16,5 @@
   "raw_text_retained": false,
   "record_kind": "title",
   "method": "corpus_graph.py local-context count; exact-text deduplication; equal subfield rates; sparse PPMI",
-  "source_revision": "167f6b267236683d3857537c187c7424075c17c6"
+  "source_revision": "687573c+title-markup-cleanup"
 }

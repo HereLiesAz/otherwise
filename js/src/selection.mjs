@@ -51,7 +51,8 @@ export function selectAssociation(ranked, history, ratings, rng = Math.random) {
 
 /** Parse `otherwise rank` / rankAssociations output lines into gap objects for selectAssociation. */
 export function parseRanked(lines) {
-  return lines.map((line) => {
+  const end = lines.indexOf('#evidence'); // `rank` appends research evidence after this marker
+  return (end < 0 ? lines : lines.slice(0, end)).filter(Boolean).map((line) => {
     const f = line.split('\t');
     return { anchor: f[0], remote: f[1], novelty: Number(f[2]), observed: Number(f[3]), bridges: f[4].split('|'), semanticDistance: f[5] ? Number(f[5]) : null };
   });

@@ -30,6 +30,10 @@ def _lines(body: str) -> List[str]:
 def _prompt(args, data: DataDir) -> str:
     if args.mode not in MODES:
         raise _Fail(f'MODE must be one of {", ".join(MODES)}; got "{args.mode}"')
+    if not args.anchor or not args.remote:
+        raise _Fail("prompt needs a non-empty ANCHOR and REMOTE")
+    if not math.isfinite(args.idiom_min):
+        raise _Fail("--idiom-min needs a number between 0 and 1")
     norms = Path(args.norms).read_text(encoding="utf-8") if args.norms else (data.read("norms") if args.bundled_norms else "")
     return synthesis_prompt_with_context(args.anchor, args.remote, args.bridges, args.mode, args.device,
                                          data.read("definitions"), data.read("lexicon"), norms, data.read("idioms"),
@@ -42,16 +46,29 @@ def _rank(args, data: DataDir) -> str:
         parsed = json.loads(text.strip() or "{}")
     except ValueError as e:
         raise _Fail(f"stdin is not valid JSON ({e})")
+    if not isinstance(parsed, dict):
+        raise _Fail("stdin must be a JSON object")
+    for key in ("rows", "observations", "embeddings"):
+        value = parsed.get(key, [])
+        if not isinstance(value, list) or not all(isinstance(x, str) for x in value):
+            raise _Fail(f'"{key}" must be an array of strings')
+    words = parsed.get("words", {})
+    if not isinstance(words, dict) or not all(isinstance(x, str) for x in words.values()):
+        raise _Fail('"words" must be an object of id to word')
     rows = list(parsed.get("rows", []))
     observations = list(parsed.get("observations", []))
     if args.library:
         have = {r.split("\t")[0] for r in rows}
         rows += [l for l in _lines(data.read("library")) if l.split("\t")[0] not in have]
-    if args.anchors:
+    dropped = set()
+    if args.anchors is not None:
         keep = {a for a in args.anchors.split(",") if a}
+        if not keep:
+            raise _Fail("--anchors needs a comma-separated list of PROBLEM_TENSION ids")
         tensions = {r.split("\t")[0] for r in rows if r.split("\t")[1:2] == ["PROBLEM_TENSION"]}
         for a in sorted(keep - tensions):
             raise _Fail(f'--anchors: "{a}" is not a PROBLEM_TENSION row')
+        dropped = tensions - keep
         rows = [r for r in rows if r.split("\t")[1:2] != ["PROBLEM_TENSION"] or r.split("\t")[0] in keep]
     # A bridge named in a row but never declared gets an empty MECHANISM_BRIDGE row, reported on stderr.
     declared = {f[0] for f in (r.split("\t") for r in rows) if f[1:2] == ["MECHANISM_BRIDGE"]}
@@ -67,11 +84,15 @@ def _rank(args, data: DataDir) -> str:
         print(f"otherwise: added {len(added)} missing MECHANISM_BRIDGE row(s): {', '.join(added)}", file=sys.stderr)
     rows += [f"{b}\tMECHANISM_BRIDGE\t\t" for b in added]
     try:
-        parse_concept_rows("\n".join(rows))
+        rows = parse_concept_rows("\n".join(rows))  # also drops blank and "#" rows
     except ValueError as e:
         raise _Fail(str(e))
-    embeddings = list(parsed.get("embeddings", []))
-    if not args.no_vectors:
+    embeddings = [e for e in parsed.get("embeddings", []) if e.split("\t")[0] not in dropped]
+    # Cosine is only meaningful inside one encoder, so supplied vectors are used alone unless the caller says they
+    # come from the bundled encoder.
+    if embeddings and not args.no_vectors and not args.keep_bundled_vectors:
+        print("otherwise: using the supplied embeddings only; --keep-bundled-vectors adds the bundled ones if both come from the same encoder", file=sys.stderr)
+    elif not args.no_vectors:
         known = {r.split("\t")[0] for r in rows}
         supplied_ids = {e.split("\t")[0] for e in embeddings}
         try:
@@ -95,6 +116,7 @@ def _rank(args, data: DataDir) -> str:
         history = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
         if not isinstance(history, list):
             raise _Fail(f"{p}: expected a JSON array")
+        history = [h for h in history if isinstance(h, dict)]
         observations += [f"{h['anchor']}\t{h['remote']}" for h in history if h.get("anchor") and h.get("remote")]
     weight = args.remote_weight
     if not math.isfinite(weight) or weight < 0:
@@ -104,10 +126,13 @@ def _rank(args, data: DataDir) -> str:
     index = None
     word_of = data.swow_words()
     if swow or weight > 0:
+        word_of.update(words)
         edges = Path(args.swow) / "edges.tsv" if args.swow else data.path("edges")
-        index = AssociationIndex(edges.read_text(encoding="utf-8"))
-        word_of.update(parsed.get("words", {}))
-        costs = index.costs("\n".join(f"{i}\t{w}" for i, w in word_of.items()), rows)
+        if args.swow or edges.is_file():
+            index = AssociationIndex(edges.read_text(encoding="utf-8"))
+            costs = index.costs("\n".join(f"{i}\t{w}" for i, w in word_of.items()), rows)
+        else:  # data/swow/ deleted: the engine works, remoteness is unknown
+            print("otherwise: no swow/edges.tsv in this data directory; remoteness is unknown", file=sys.stderr)
     out = []
     word_vecs: List[str] = []
     if not args.no_word_vectors:
@@ -126,7 +151,7 @@ def _rank(args, data: DataDir) -> str:
         if not swow:
             out.append("\t".join(base))
             continue
-        found = index.path(word_of.get(f[0], f[0]).lower(), word_of.get(f[1], f[1]).lower())
+        found = index.path(word_of.get(f[0], f[0]).lower(), word_of.get(f[1], f[1]).lower()) if index else ""
         hops, cost = found.split("\t")[:2] if found else ("", "")
         out.append("\t".join(base + [hops, f"{float(cost):.3f}" if cost else ""]))
     evidence = None if args.no_secondary else _evidence(args, data, out, {**word_of, **parsed.get("words", {})})
@@ -146,8 +171,13 @@ def _evidence(args, data: DataDir, ranked: List[str], words) -> Optional[list]:
     if directory is None:
         print("otherwise: no research evidence found (install otherwise-engine-data or pass --secondary DIR); ranking without it", file=sys.stderr)
         return None
+    if args.secondary_limit < 0 or args.secondary_pairs < 0:
+        raise _Fail("--secondary-limit and --secondary-pairs need a nonnegative integer")
     graph = SecondaryGraph(directory)
     report = []
+    if args.secondary_pairs and len(ranked) > args.secondary_pairs:
+        print(f"otherwise: research evidence for the top {args.secondary_pairs} of {len(ranked)} pairs; --secondary-pairs 0 for all", file=sys.stderr)
+        ranked = ranked[:args.secondary_pairs]
     for line in ranked:
         anchor, remote = line.split("\t")[:2]
         pair = {"anchor": anchor, "remote": remote, "bridge": {}}
@@ -192,6 +222,9 @@ def main(argv: Optional[List[str]] = None) -> int:
     r.add_argument("--no-secondary", action="store_true", help="leave the research evidence section out of the output")
     r.add_argument("--secondary-json", metavar="FILE", help="also write the per-pair research evidence to this file")
     r.add_argument("--secondary-limit", type=int, default=5, help="evidence items per field (default 5)")
+    r.add_argument("--secondary-pairs", type=int, default=20, help="pairs, best first, that get research evidence (default 20; 0 = all)")
+    r.add_argument("--keep-bundled-vectors", action="store_true",
+                   help="also use the bundled MiniLM vectors beside supplied embeddings (only if yours are from the same encoder)")
     r.add_argument("--history", help="JSON array of earlier choices ({anchor, remote}); counted as observed")
     p = sub.add_parser("prompt", help="print a synthesis prompt with reference blocks")
     p.add_argument("mode", help="one of " + ", ".join(MODES))
@@ -222,7 +255,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         else:
             data = DataDir(args.data)
             print(_rank(args, data) if args.command == "rank" else _prompt(args, data))
-    except (_Fail, FileNotFoundError, ValueError, KeyError) as e:
+    except (_Fail, OSError, ValueError, KeyError, TypeError, AttributeError, IndexError) as e:
         print(f"otherwise: {e}", file=sys.stderr)
         return 1
     return 0

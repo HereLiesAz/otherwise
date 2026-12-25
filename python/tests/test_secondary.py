@@ -56,6 +56,11 @@ class SecondaryGraphTest(unittest.TestCase):
         self.assertEqual({}, SecondaryGraph(self.tmp.name).evidence("missing"))
 
     def test_limit_applies_per_field_not_per_corpus_size(self):
+        with tempfile.TemporaryDirectory() as d:
+            write_space(d, "big", "science--physics", "title", {"wave": {f"t{i}": 1.0 - i / 100 for i in range(9)}})
+            write_space(d, "small", "creative--music", "title", {"wave": {f"t{i}": 1.0 - i / 100 for i in range(3)}})
+            found = SecondaryGraph(d).evidence("wave", limit=2)
+            self.assertEqual({"science--physics": 2, "creative--music": 2}, {f: len(e[0]["context"]) for f, e in found.items()})
         found = SecondaryGraph(self.tmp.name).evidence("wave", limit=0)
         self.assertTrue(all(e["context"] == [] and e["similar"] == [] for es in found.values() for e in es))
         with self.assertRaises(ValueError):
@@ -66,7 +71,10 @@ class SecondaryGraphTest(unittest.TestCase):
         self.assertEqual({"creative--music", "science--physics"}, set(found))
         papers = next(e for e in found["science--physics"] if e["collection"] == "papers")
         self.assertEqual(["field", "pulse"], [t["term"] for t in papers["shared_context"]])  # tie at 0.6 sorts by term
-        self.assertEqual({}, SecondaryGraph(self.tmp.name).bridge("wave", "rock-only-in-one-space-missing"))
+        with tempfile.TemporaryDirectory() as d:  # both terms exist, but never in the same space
+            write_space(d, "papers", "science--physics", "title", {"wave": {"pulse": 1.0}})
+            write_space(d, "essays", "science--physics", "title", {"echo": {"pulse": 1.0}})
+            self.assertEqual({}, SecondaryGraph(d).bridge("wave", "echo"))
 
     def test_empty_directory_is_an_error(self):
         with tempfile.TemporaryDirectory() as empty, self.assertRaises(FileNotFoundError):

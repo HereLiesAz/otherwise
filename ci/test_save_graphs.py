@@ -5,11 +5,18 @@ from pathlib import Path
 import save_graphs as sg
 
 
+SAMPLE = {
+    "nodes.tsv": "term\tdocument_frequency\tbalanced_rate\nwave\t2\t0.5\n",
+    "edges.tsv": "left\tright\tdocument_frequency\tbalanced_rate\tcontext_ppmi\nwave\techo\t2\t0.5\t1.0\n",
+    "vectors.jsonl": '{"term": "wave", "context": {"echo": 1.0}}\n',
+}
+
+
 def graph(root, extra=None):
     root = Path(root)
     (root / "science--physics").mkdir(parents=True)
     for name in ("nodes.tsv", "edges.tsv", "vectors.jsonl"):
-        (root / "science--physics" / name).write_text("x", encoding="utf-8")
+        (root / "science--physics" / name).write_text(SAMPLE[name], encoding="utf-8")
     (root / "graph-manifest.json").write_text("{}", encoding="utf-8")
     (root / "provenance.jsonl").write_text("", encoding="utf-8")
     for rel in extra or []:
@@ -49,6 +56,27 @@ class SaveGraphTests(unittest.TestCase):
             empty.mkdir()
             with self.assertRaises(ValueError):
                 sg.check(empty)
+
+    def test_source_text_is_refused_wherever_it_hides(self):
+        text = "the quick brown fox jumps over the lazy dog " * 40
+        leaks = {
+            "science--physics/nodes.tsv": SAMPLE["nodes.tsv"] + text + "\t1\t0.1\n",
+            "science--physics/edges.tsv": SAMPLE["edges.tsv"] + "a\tb\t1\t0.1\t" + text + "\n",
+            "science--physics/vectors.jsonl": '{"term": "a", "context": {}, "page": "x"}\n',
+            "provenance.jsonl": '{"id": "1", "body": "page"}\n',
+        }
+        for name, body in {**leaks, "provenance.jsonl ": '{"title": "%s"}\n' % text}.items():
+            with tempfile.TemporaryDirectory() as tmp:
+                src = graph(Path(tmp) / "src")
+                (src / name.strip()).write_text(body, encoding="utf-8")
+                with self.assertRaises(ValueError, msg=name):
+                    sg.check(src)
+
+    def test_every_committed_graph_passes(self):
+        derived = Path(__file__).resolve().parent.parent / "research" / "corpora" / "derived"
+        for path in derived.glob("*/**/*"):
+            if path.name in ("nodes.tsv", "edges.tsv", "vectors.jsonl", "provenance.jsonl"):
+                sg.check_contents(path)
 
     def test_rejects_oversized_files_and_bad_names(self):
         with tempfile.TemporaryDirectory() as tmp:

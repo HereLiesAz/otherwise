@@ -18,7 +18,7 @@ def parse_concept_rows(text: str) -> List[str]:
     rows: List[str] = []
     ids: Set[str] = set()
     bridges: Set[str] = set()
-    references: List[Tuple[str, str]] = []
+    references: List[Tuple[int, str, str]] = []
     for index, line in enumerate(kotlin_lines(text)):
         if is_blank(line) or line.startswith("#"):
             continue
@@ -35,9 +35,12 @@ def parse_concept_rows(text: str) -> List[str]:
         ids.add(fields[0])
         if fields[1] == "MECHANISM_BRIDGE":
             bridges.add(fields[0])
-        references.extend((fields[0], b) for b in fields[3].split("|") if b)
+        for bridge in (b for b in fields[3].split("|") if b):
+            if bridge == fields[0]:
+                raise ValueError(f"{where} ({fields[0]}): bridge \"{bridge}\" references itself")
+            references.append((index + 1, fields[0], bridge))
         rows.append(line)
-    for ident, bridge in references:
+    for line_number, ident, bridge in references:
         if bridge not in bridges:
-            raise ValueError(f"{ident}: bridge \"{bridge}\" has no MECHANISM_BRIDGE row")
+            raise ValueError(f"line {line_number} ({ident}): bridge \"{bridge}\" has no MECHANISM_BRIDGE row")
     return rows

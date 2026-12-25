@@ -5,9 +5,12 @@ Each package carries every data directory, SWOW included, so its license is a mi
 CC BY-NC-ND 3.0 (non-commercial) and the rest keep their own terms (see NOTICE.md). One package, one place to attribute.
 Nothing is published here; `npm pack` / `python -m build` on each directory produce the artifacts.
 """
+import io
 import json
+import os
 import shutil
 import sys
+import tarfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,6 +18,30 @@ DIST = ROOT / "dist"
 VERSION = "0.7.4"
 DATA_DIRS = ["core", "norms", "idioms", "vectors", "swow"]
 LICENSE_FILES = ["CC-BY-4.0.txt", "CC-BY-SA-4.0.txt", "CC-BY-NC-ND-3.0.txt"]
+
+SIZE_LIMIT = 100_000_000  # PyPI's default per-file limit, on the compressed archive
+
+
+class _Counter(io.RawIOBase):
+    size = 0
+
+    def write(self, data):
+        self.size += len(data)
+        return len(data)
+
+    def writable(self):
+        return True
+
+
+def check_size(directory, limit=SIZE_LIMIT):
+    """Compressed size of a package directory; exits above `limit` so an oversized package fails before upload."""
+    counter = _Counter()
+    with tarfile.open(fileobj=counter, mode="w|gz") as archive:
+        archive.add(directory, arcname=directory.name)
+    if counter.size > limit:
+        sys.exit(f"{directory.name} compresses to {counter.size} bytes, over the {limit} byte limit")
+    return counter.size
+
 
 def clean(path):
     if path.exists():
@@ -86,12 +113,19 @@ include-package-data = true
 
 
 def main():
+    if (os.environ.get("TARGET_REF_TYPE") or os.environ.get("GITHUB_REF_TYPE")) == "tag":
+        # The central PyPI publish runs only this script before uploading, so the release checks live here.
+        import release_gate
+        release_gate.check_tag()
+        release_gate.run_tests(node=False)
     notice = (ROOT / "NOTICE.md").read_text(encoding="utf-8")
     desc = ("Data for the otherwise engine: concept library, lexicon, norms, idioms, vectors, the SWOW word-association graph and research evidence graphs. "
             "Mixed licenses; the SWOW files are CC BY-NC-ND 3.0 (non-commercial). See NOTICE.md.")
     license_field = "SEE LICENSE IN NOTICE.md"
     npm("@hereliesaz/otherwise-data", desc, license_field, DATA_DIRS, LICENSE_FILES, notice)
     py("otherwise-engine-data", "otherwise_data", desc, license_field, DATA_DIRS, LICENSE_FILES, notice)
+    for package in (DIST / "npm" / "otherwise-data", DIST / "python" / "otherwise-engine-data"):
+        print(f"{package.name}: {check_size(package)} bytes compressed")
     print("data packages written under", DIST)
 
 

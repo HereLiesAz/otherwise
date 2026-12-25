@@ -50,6 +50,8 @@ test:
   script:
     - python3 -m unittest discover -s ci -p 'test_*.py'
     - python3 -m unittest discover -s research/corpora -p 'test_*.py'
+    - apt-get update -qq && apt-get install -qq -y git >/dev/null
+    - PYTHONPATH=python python3 -m unittest discover -s python/tests
 
 acquire:
   stage: build

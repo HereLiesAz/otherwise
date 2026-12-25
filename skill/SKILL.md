@@ -35,6 +35,8 @@ Most requests need no hand-built graph. Read `data/core/concepts.md`, then write
 echo '{"rows":["signups\tPROBLEM_TENSION\tvolunteering\tsynchronization|buffering"]}' | node bin/rank.mjs --library --anchors signups
 ~~~
 
+The bundle carries no research evidence graphs; pass `--no-secondary` to leave the evidence step out.
+
 Or skip the custom row and use an archetype id (e.g. `--anchors surge_then_lull`) when the problem has a recognizable shape. Library vehicles are broad on purpose; add the user's own vehicles as rows when they name a domain. A row you supply replaces a library row with the same id. Without `--anchors`, every library tension is ranked and the output is long.
 
 ## Procedure

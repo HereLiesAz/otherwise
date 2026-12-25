@@ -119,7 +119,10 @@ class PromptContext:
             for b in chosen:
                 hits: List[Tuple[_Idiom, float]] = [(r, r.cosines[b]) for r in self._idiom_rows
                                                     if b in r.cosines and r.cosines[b] >= self.idiom_min_cosine]
-                hits = sorted(hits, key=lambda h: h[1], reverse=True)[:4]
+                slots: Dict[str, Tuple[_Idiom, float]] = {}  # one slot per idiom, whatever its capitalisation
+                for hit in sorted(hits, key=lambda h: h[1], reverse=True):
+                    slots.setdefault(hit[0].text.lower(), hit)
+                hits = list(slots.values())[:4]
                 if hits:
                     lines.append(f"- {b}: " + "; ".join(f'"{r.text}"' + (f" ({r.meaning})" if r.meaning else "") for r, _ in hits))
             if lines:
